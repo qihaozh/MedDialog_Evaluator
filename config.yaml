@@ -1,0 +1,39 @@
+input_path: "simplified_simulated_dialogues/aggregate/dialogues.json"
+output_dir: "outputs"
+
+llm:
+  provider: "openai_compatible"
+  model: "gemini-3-flash-preview"
+  api_key_env: "GEMINI_API_KEY"
+  base_url_env: "GEMINI_BASE_URL"
+  temperature: 0.0
+  max_tokens: 4096
+  timeout: 120
+  max_retries: 3
+
+rubric_generation:
+  num_rubrics: 10
+  overwrite: false
+
+judge:
+  mode: "single_pass_all_rubrics"
+  overwrite: false
+  include_doctor_acts: false
+  include_patient_acts: false
+
+scoring:
+  total_score_weights:
+    case_specific: 0.55
+    universal: 0.30
+    persona: 0.15
+
+universal_dimensions:
+  - 主诉澄清
+  - 症状特征
+  - 危险信号
+  - 鉴别诊断
+  - 病史风险
+  - 用药过敏
+  - 社会生活
+  - 检查信息
+ 
