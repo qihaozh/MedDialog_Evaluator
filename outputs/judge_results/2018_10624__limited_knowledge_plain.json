@@ -1,0 +1,189 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_10624\",\n  \"dialogue_id\": \"2018_10624__limited_knowledge_plain\",\n  \"disease\": \"湿疹\",\n  \"persona\": \"limited_knowledge_plain\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：因为之前提到您现在情况比较特殊，想再次跟您确认下，您目前是怀孕几周了？或者是已经生产处于哺乳期？\",\n      \"reason\": \"医生在第9轮明确询问了患者的怀孕周数。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生在第5轮询问了鼻炎、哮喘等过敏史，但未明确询问药物过敏史（如外用抗生素或护肤品过敏）。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：除了皮肤痒，您这两天有发烧或者觉得全身乏力吗？\",\n      \"reason\": \"医生在第8轮询问了发热和乏力等全身症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：除了脸上，身体其他部位有没有长类似的疹子？... 这些疹子主要集中在脸上的哪些部位，比如双颊、额头还是嘴部周围？\",\n      \"reason\": \"医生在第2轮和第7轮分别询问了全身分布情况和面部具体分布部位。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：除了长疹子，平时会感到明显的瘙痒或者灼痛吗？... 按压或者碰到这些带白头的小疹子时，会有明显的疼痛感吗？\",\n      \"reason\": \"医生在第1轮询问了灼痛感，在第7轮询问了按压疼痛感。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：在疹子出现之前，有没有换过新的护肤品，或者吃过平时不常吃的食物（比如海鲜、芒果等）？\",\n      \"reason\": \"医生在第3轮询问了新护肤品接触和饮食诱因。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生在整个对话过程中未要求患者提供皮损部位的照片。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生询问了抓破后的情况，但未明确询问白疹是原发的还是在红斑基础上抓挠后出现的演变过程。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：您以前出现过类似的情况吗？... 另外，您平时有没有鼻炎、哮喘之类的过敏史？\",\n      \"reason\": \"医生在第4轮询问了既往史，在第5轮询问了特应性病史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生询问了使用的产品名称，但未询问使用频率及使用后局部是否有加重迹象。\",\n      \"confidence\": 0.95\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"医生询问了疹子出现的时间（第1轮）、部位（第2、7轮）和主要症状（第1轮）。\",\n      \"reason\": \"医生对主诉的诱因、时长、部位进行了全面澄清。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"医生询问了瘙痒、灼痛、渗水、脓头、水疱、皮肤发红、脱皮等特征。\",\n      \"reason\": \"医生对皮疹的形态学特征和伴随症状进行了细致的询问。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"医生询问了发烧和全身乏力（第8轮）。\",\n      \"reason\": \"医生明确排查了全身性感染或严重皮肤病的危险信号。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"医生询问了受热影响（第4轮）、冷敷缓解（第9轮）、毛孔分布（第10轮）等。\",\n      \"reason\": \"医生通过询问加重/缓解因素及皮疹分布规律来辅助鉴别诊断。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"医生询问了既往史（第4轮）和孕周（第9轮）。\",\n      \"reason\": \"医生关注了患者作为孕妇的特殊生理状态及既往发病情况。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"医生询问了目前用药（第5轮）和过敏性体质（第5轮），但漏掉了药物过敏史。\",\n      \"reason\": \"医生询问了当前用药，但未明确采集药物过敏史。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"医生询问了饮食和护肤品更换情况（第3轮）。\",\n      \"reason\": \"医生覆盖了可能导致湿疹加重的环境和生活因素。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 1,\n      \"evidence\": \"医生通过详细询问引导患者描述皮损（第6、10轮），但未要求看照片。\",\n      \"reason\": \"医生进行了细致的视诊替代询问，但在互联网问诊中未要求照片是关键缺失。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"医生使用了“烧得慌”、“钻心的痒”等通俗词汇，且问题拆分细致，易于理解。\",\n    \"reason\": \"医生非常出色地适配了医学知识有限型患者，沟通语言平实，引导性强。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者回答使用了“干巴巴”、“闹过类似的”、“脸蛋上”等口语，且对专业观察（如顺着毛孔）表示不确定。\",\n    \"reason\": \"患者的语言风格和对病情的描述完全符合医学知识有限的设定。\"\n  },\n  \"major_missed_items\": [\n    \"未询问药物过敏史\",\n    \"未要求患者提供皮损部位照片\",\n    \"未询问皮疹演变过程（原发vs继发）\",\n    \"未询问现有护肤品的使用频率及反应\"\n  ],\n  \"strengths\": [\n    \"对孕周这一特殊风险因素进行了明确确认\",\n    \"对皮疹的形态（脓头、红斑、渗水）询问非常细致\",\n    \"排查了发热等全身危险信号\",\n    \"询问了加重与缓解因素（受热、冷敷），有助于鉴别\"\n  ],\n  \"weaknesses\": [\n    \"忽略了药物过敏史的采集，这在开具处方前至关重要\",\n    \"缺乏视诊资料（照片），仅靠患者描述可能存在偏差\",\n    \"对用药细节（频率、效果）的追问不足\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_10624",
+    "dialogue_id": "2018_10624__limited_knowledge_plain",
+    "disease": "湿疹",
+    "persona": "limited_knowledge_plain",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "特殊人群因素",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：因为之前提到您现在情况比较特殊，想再次跟您确认下，您目前是怀孕几周了？或者是已经生产处于哺乳期？",
+        "reason": "医生在第9轮明确询问了患者的怀孕周数。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生在第5轮询问了鼻炎、哮喘等过敏史，但未明确询问药物过敏史（如外用抗生素或护肤品过敏）。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R003",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：除了皮肤痒，您这两天有发烧或者觉得全身乏力吗？",
+        "reason": "医生在第8轮询问了发热和乏力等全身症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：除了脸上，身体其他部位有没有长类似的疹子？... 这些疹子主要集中在脸上的哪些部位，比如双颊、额头还是嘴部周围？",
+        "reason": "医生在第2轮和第7轮分别询问了全身分布情况和面部具体分布部位。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：除了长疹子，平时会感到明显的瘙痒或者灼痛吗？... 按压或者碰到这些带白头的小疹子时，会有明显的疼痛感吗？",
+        "reason": "医生在第1轮询问了灼痛感，在第7轮询问了按压疼痛感。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "社会生活/暴露因素",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：在疹子出现之前，有没有换过新的护肤品，或者吃过平时不常吃的食物（比如海鲜、芒果等）？",
+        "reason": "医生在第3轮询问了新护肤品接触和饮食诱因。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "检查与就医信息",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生在整个对话过程中未要求患者提供皮损部位的照片。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生询问了抓破后的情况，但未明确询问白疹是原发的还是在红斑基础上抓挠后出现的演变过程。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R009",
+        "category": "既往史/家族史",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：您以前出现过类似的情况吗？... 另外，您平时有没有鼻炎、哮喘之类的过敏史？",
+        "reason": "医生在第4轮询问了既往史，在第5轮询问了特应性病史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生询问了使用的产品名称，但未询问使用频率及使用后局部是否有加重迹象。",
+        "confidence": 0.95
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "医生询问了疹子出现的时间（第1轮）、部位（第2、7轮）和主要症状（第1轮）。",
+        "reason": "医生对主诉的诱因、时长、部位进行了全面澄清。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "医生询问了瘙痒、灼痛、渗水、脓头、水疱、皮肤发红、脱皮等特征。",
+        "reason": "医生对皮疹的形态学特征和伴随症状进行了细致的询问。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "医生询问了发烧和全身乏力（第8轮）。",
+        "reason": "医生明确排查了全身性感染或严重皮肤病的危险信号。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "医生询问了受热影响（第4轮）、冷敷缓解（第9轮）、毛孔分布（第10轮）等。",
+        "reason": "医生通过询问加重/缓解因素及皮疹分布规律来辅助鉴别诊断。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "医生询问了既往史（第4轮）和孕周（第9轮）。",
+        "reason": "医生关注了患者作为孕妇的特殊生理状态及既往发病情况。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "医生询问了目前用药（第5轮）和过敏性体质（第5轮），但漏掉了药物过敏史。",
+        "reason": "医生询问了当前用药，但未明确采集药物过敏史。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "医生询问了饮食和护肤品更换情况（第3轮）。",
+        "reason": "医生覆盖了可能导致湿疹加重的环境和生活因素。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 1,
+        "evidence": "医生通过详细询问引导患者描述皮损（第6、10轮），但未要求看照片。",
+        "reason": "医生进行了细致的视诊替代询问，但在互联网问诊中未要求照片是关键缺失。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "医生使用了“烧得慌”、“钻心的痒”等通俗词汇，且问题拆分细致，易于理解。",
+      "reason": "医生非常出色地适配了医学知识有限型患者，沟通语言平实，引导性强。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者回答使用了“干巴巴”、“闹过类似的”、“脸蛋上”等口语，且对专业观察（如顺着毛孔）表示不确定。",
+      "reason": "患者的语言风格和对病情的描述完全符合医学知识有限的设定。"
+    },
+    "major_missed_items": [
+      "未询问药物过敏史",
+      "未要求患者提供皮损部位照片",
+      "未询问皮疹演变过程（原发vs继发）",
+      "未询问现有护肤品的使用频率及反应"
+    ],
+    "strengths": [
+      "对孕周这一特殊风险因素进行了明确确认",
+      "对皮疹的形态（脓头、红斑、渗水）询问非常细致",
+      "排查了发热等全身危险信号",
+      "询问了加重与缓解因素（受热、冷敷），有助于鉴别"
+    ],
+    "weaknesses": [
+      "忽略了药物过敏史的采集，这在开具处方前至关重要",
+      "缺乏视诊资料（照片），仅靠患者描述可能存在偏差",
+      "对用药细节（频率、效果）的追问不足"
+    ],
+    "judge_confidence": 0.95
+  }
+}

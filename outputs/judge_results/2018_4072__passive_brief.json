@@ -1,0 +1,187 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_4072\",\n  \"dialogue_id\": \"2018_4072__passive_brief\",\n  \"disease\": \"肺术后；肋间神经痛\",\n  \"persona\": \"passive_brief\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问：我想问下这种疼痛具体是什么样的感觉，是像针扎、火烧一样的吗？第3轮医生询问：这种疼痛是全天持续性的还是阵发性的？\",\n      \"reason\": \"医生明确询问了疼痛的性质（针扎样）和发作频率（全天持续性）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"伴随症状\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮医生询问：最近有没有发烧、气急或者咳嗽变频繁的情况？第7轮询问：现在咳嗽时咳痰是否费力？第8轮询问：咳出来的痰是什么颜色的？\",\n      \"reason\": \"医生全面覆盖了发热、咳嗽、咳痰及其性状的询问。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮医生询问：最近有没有发烧、气急或者咳嗽变频繁的情况？\",\n      \"reason\": \"医生询问了“气急”，用于排除术后呼吸系统急症。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问手术切口是否有红肿、渗液或皮温升高等感染征象。第10轮询问的红疹和水泡主要针对带状疱疹鉴别，而非切口感染。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问：平时在深呼吸或者咳嗽的时候，疼痛会不会明显加重？第7轮询问：有没有发现哪种特定的体位能让疼痛稍微减轻一些？\",\n      \"reason\": \"医生询问了疼痛与呼吸、咳嗽及体位改变的关系。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第9轮医生询问：您手术后的病理报告结果出来了吗？具体是什么性质的？\",\n      \"reason\": \"医生询问了术后病理性质，患者回答为恶性。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮询问止痛药效果；第5轮询问剂量和维持时间；第9轮询问胃部不舒服、反酸或黑便等副作用。\",\n      \"reason\": \"医生详细评估了芬必得的疗效及NSAIDs类药物的胃肠道副作用。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问患者目前的体力活动状态或下床活动情况（PS评分相关）。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问患者是否完成或预约术后首次胸部CT复查。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮询问睡眠；第10轮询问胃口和体重变化。\",\n      \"reason\": \"医生询问了饮食、睡眠及体重，完成了营养与恢复状况的评估。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1-3轮中，医生明确了疼痛的性质、诱因、放射部位及持续时间。\",\n      \"reason\": \"对主诉疼痛的描述采集非常完整。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第6轮询问疼痛评分（7-8分），第2轮询问皮肤发麻感，第10轮排除皮疹。\",\n      \"reason\": \"对神经病理性疼痛的特征（性质、程度、伴随感觉异常）进行了深入挖掘。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 1,\n      \"evidence\": \"第4轮询问了发热和气急。\",\n      \"reason\": \"覆盖了呼吸系统危险信号，但遗漏了手术切口局部感染的检查询问。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"第10轮询问红疹/水泡以鉴别带状疱疹；第1、7轮询问呼吸/体位相关性以鉴别胸膜痛。\",\n      \"reason\": \"鉴别诊断思路清晰，覆盖了常见的术后疼痛原因。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"第6轮询问高血压、糖尿病；第9轮询问病理性质。\",\n      \"reason\": \"询问了基础疾病和核心病理信息。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 2,\n      \"evidence\": \"第8轮询问药物过敏史；第3、5、9轮详细询问止痛药用法、疗效及副作用。\",\n      \"reason\": \"用药史和过敏史询问非常详尽。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 1,\n      \"evidence\": \"第10轮询问了胃口和体重。\",\n      \"reason\": \"关注了基本生活状态，但缺失了对化疗耐受性评估关键的体力活动能力询问。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 0,\n      \"evidence\": \"对话中未提及术后影像学复查情况。\",\n      \"reason\": \"完全遗漏了术后关键的随访检查信息。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 4,\n    \"evidence\": \"医生在面对被动简短型患者时，采用了大量封闭式提问和引导式提问（如“是像针扎、火烧一样的吗？”），有效引导了患者提供信息。\",\n    \"reason\": \"医生能够主动掌控节奏，针对患者不爱主动表达的特点，给出了具体的选项和描述供患者确认，沟通效率较高。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者回答非常简练，如“是的，感觉就像针扎一样”、“大概有7、8分那么疼”，没有主动提供额外信息。\",\n    \"reason\": \"完全符合“被动简短型”的人格设定，仅回答医生提出的问题。\"\n  },\n  \"major_missed_items\": [\n    \"未询问手术切口局部是否有红肿、渗液等感染迹象。\",\n    \"未询问患者的体力活动状态（PS评分）。\",\n    \"未询问术后胸部CT复查情况。\"\n  ],\n  \"strengths\": [\n    \"疼痛评估非常专业且细致，包含了性质、放射痛、NRS评分及诱发因素。\",\n    \"对止痛药物（芬必得）的评估非常全面，不仅关注疗效，还重点关注了NSAIDs的胃肠道副作用。\",\n    \"鉴别诊断意识强，主动排查了带状疱疹等可能导致类似症状的疾病。\"\n  ],\n  \"weaknesses\": [\n    \"忽视了对术后切口局部情况的询问。\",\n    \"缺乏对术后常规影像学随访信息的采集。\",\n    \"对患者整体功能状态（体力活动）的评估不足。\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_4072",
+    "dialogue_id": "2018_4072__passive_brief",
+    "disease": "肺术后；肋间神经痛",
+    "persona": "passive_brief",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问：我想问下这种疼痛具体是什么样的感觉，是像针扎、火烧一样的吗？第3轮医生询问：这种疼痛是全天持续性的还是阵发性的？",
+        "reason": "医生明确询问了疼痛的性质（针扎样）和发作频率（全天持续性）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "伴随症状",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮医生询问：最近有没有发烧、气急或者咳嗽变频繁的情况？第7轮询问：现在咳嗽时咳痰是否费力？第8轮询问：咳出来的痰是什么颜色的？",
+        "reason": "医生全面覆盖了发热、咳嗽、咳痰及其性状的询问。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮医生询问：最近有没有发烧、气急或者咳嗽变频繁的情况？",
+        "reason": "医生询问了“气急”，用于排除术后呼吸系统急症。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问手术切口是否有红肿、渗液或皮温升高等感染征象。第10轮询问的红疹和水泡主要针对带状疱疹鉴别，而非切口感染。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问：平时在深呼吸或者咳嗽的时候，疼痛会不会明显加重？第7轮询问：有没有发现哪种特定的体位能让疼痛稍微减轻一些？",
+        "reason": "医生询问了疼痛与呼吸、咳嗽及体位改变的关系。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "既往史/家族史",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第9轮医生询问：您手术后的病理报告结果出来了吗？具体是什么性质的？",
+        "reason": "医生询问了术后病理性质，患者回答为恶性。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮询问止痛药效果；第5轮询问剂量和维持时间；第9轮询问胃部不舒服、反酸或黑便等副作用。",
+        "reason": "医生详细评估了芬必得的疗效及NSAIDs类药物的胃肠道副作用。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "社会生活/暴露因素",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问患者目前的体力活动状态或下床活动情况（PS评分相关）。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R009",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问患者是否完成或预约术后首次胸部CT复查。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "特殊人群因素",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮询问睡眠；第10轮询问胃口和体重变化。",
+        "reason": "医生询问了饮食、睡眠及体重，完成了营养与恢复状况的评估。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1-3轮中，医生明确了疼痛的性质、诱因、放射部位及持续时间。",
+        "reason": "对主诉疼痛的描述采集非常完整。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第6轮询问疼痛评分（7-8分），第2轮询问皮肤发麻感，第10轮排除皮疹。",
+        "reason": "对神经病理性疼痛的特征（性质、程度、伴随感觉异常）进行了深入挖掘。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 1,
+        "evidence": "第4轮询问了发热和气急。",
+        "reason": "覆盖了呼吸系统危险信号，但遗漏了手术切口局部感染的检查询问。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "第10轮询问红疹/水泡以鉴别带状疱疹；第1、7轮询问呼吸/体位相关性以鉴别胸膜痛。",
+        "reason": "鉴别诊断思路清晰，覆盖了常见的术后疼痛原因。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "第6轮询问高血压、糖尿病；第9轮询问病理性质。",
+        "reason": "询问了基础疾病和核心病理信息。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 2,
+        "evidence": "第8轮询问药物过敏史；第3、5、9轮详细询问止痛药用法、疗效及副作用。",
+        "reason": "用药史和过敏史询问非常详尽。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 1,
+        "evidence": "第10轮询问了胃口和体重。",
+        "reason": "关注了基本生活状态，但缺失了对化疗耐受性评估关键的体力活动能力询问。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 0,
+        "evidence": "对话中未提及术后影像学复查情况。",
+        "reason": "完全遗漏了术后关键的随访检查信息。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 4,
+      "evidence": "医生在面对被动简短型患者时，采用了大量封闭式提问和引导式提问（如“是像针扎、火烧一样的吗？”），有效引导了患者提供信息。",
+      "reason": "医生能够主动掌控节奏，针对患者不爱主动表达的特点，给出了具体的选项和描述供患者确认，沟通效率较高。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者回答非常简练，如“是的，感觉就像针扎一样”、“大概有7、8分那么疼”，没有主动提供额外信息。",
+      "reason": "完全符合“被动简短型”的人格设定，仅回答医生提出的问题。"
+    },
+    "major_missed_items": [
+      "未询问手术切口局部是否有红肿、渗液等感染迹象。",
+      "未询问患者的体力活动状态（PS评分）。",
+      "未询问术后胸部CT复查情况。"
+    ],
+    "strengths": [
+      "疼痛评估非常专业且细致，包含了性质、放射痛、NRS评分及诱发因素。",
+      "对止痛药物（芬必得）的评估非常全面，不仅关注疗效，还重点关注了NSAIDs的胃肠道副作用。",
+      "鉴别诊断意识强，主动排查了带状疱疹等可能导致类似症状的疾病。"
+    ],
+    "weaknesses": [
+      "忽视了对术后切口局部情况的询问。",
+      "缺乏对术后常规影像学随访信息的采集。",
+      "对患者整体功能状态（体力活动）的评估不足。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

@@ -1,0 +1,188 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_11232\",\n  \"dialogue_id\": \"2018_11232__symptom_focused_sensitive\",\n  \"disease\": \"慢性胃炎\",\n  \"persona\": \"symptom_focused_sensitive\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮医生询问：这种空落落、隐隐不舒服的感觉，具体是在肚子的哪个部位？是用手摸得到的心口窝那一块吗？另外，如果你试着用手按压一下那个地方，是会觉得舒服一点，还是反而更难受？\",\n      \"reason\": \"医生明确询问了不适的具体部位（心口窝）以及按压后的反应（性质特征）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮询问恶心、想吐、肚子胀气；第2轮询问反酸、烧心、胸口火辣辣的感觉。\",\n      \"reason\": \"医生全面覆盖了常见的消化道伴随症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第6轮询问大便颜色是否发黑或呈柏油样；第7轮询问是否有乏力或体重明显下降。\",\n      \"reason\": \"医生询问了黑便和体重下降等关键报警症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第8轮询问：这种‘饿过头’的感觉，通常是在刚吃完饭就能稍微缓解，还是在饭后一两个小时才出现？\",\n      \"reason\": \"医生询问了症状与进食的时间关系，有助于鉴别胃炎与溃疡。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮询问既往确诊史及胃镜史；第7轮询问幽门螺杆菌检查史；第9轮询问家族胃溃疡或糖尿病史。\",\n      \"reason\": \"医生详细询问了既往病史、检查史及家族史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"整段对话中未出现对药物过敏史的询问。\",\n      \"reason\": \"医生在整个问诊过程中完全遗漏了过敏史的采集，存在安全隐患。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"对话中未见医生主动询问饮食规律、腌制食物摄入或具体作息习惯。\",\n      \"reason\": \"虽然患者提到了照顾小孩累，但医生未针对饮食诱因等生活方式进行深入询问。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第6轮询问：之前建议你吃的铝碳酸镁片（达喜），你这两天开始吃了吗，吃了之后胃里的这种饥饿感有没有好一点？\",\n      \"reason\": \"医生询问了近期服药情况及症状变化。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"患者在第2轮和第7轮均提到正在“喂奶”，但医生未询问婴儿月龄，也未评估药物对哺乳的影响。\",\n      \"reason\": \"医生识别到了患者处于哺乳期，但未进行必要的用药安全性评估。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮询问大便干燥、频率；第8、9轮详细询问口干、饮水量及尿量。\",\n      \"reason\": \"医生针对患者提到的便秘和口干进行了详细的追问和鉴别。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"医生在第1、4、8轮中反复确认患者描述的“饿过头”感的具体含义、部位及诱因。\",\n      \"reason\": \"对患者核心症状“饥饿感”进行了多维度的澄清。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第4轮询问部位和按压感，第10轮询问是否有灼热感。\",\n      \"reason\": \"对症状的性质、部位、缓解因素均有涉及。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"第6轮问黑便，第7轮问体重下降。\",\n      \"reason\": \"明确覆盖了消化系统关键的报警症状。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"第9轮通过询问尿量排除糖尿病导致的口干，第8轮通过进食关系鉴别溃疡。\",\n      \"reason\": \"具备较强的鉴别诊断意识，不仅限于胃病本身。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"询问了既往胃病史、Hp检查史及家族病史。\",\n      \"reason\": \"病史采集较为全面。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 0,\n      \"evidence\": \"全程未问过敏史。\",\n      \"reason\": \"严重遗漏。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 1,\n      \"evidence\": \"第7轮提到了劳累，但未深入询问饮食习惯。\",\n      \"reason\": \"对生活方式的询问不够深入。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"询问了胃镜、Hp吹气检查以及目前的服药反应，并要求患者观察舌苔。\",\n      \"reason\": \"涵盖了既往检查、目前治疗反应及体格检查（舌诊）。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 4,\n    \"evidence\": \"医生针对患者敏感的“口干”和“饥饿感”进行了非常细致的追问（如尿量、饮水量、舌苔），并使用了通俗易懂的语言（如“心口窝”、“火烧火燎”）。\",\n    \"reason\": \"医生能够顺应症状敏感型患者的描述，给予充分的关注和细致的鉴别，沟通顺畅。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者对症状的描述极其细腻（“空落落”、“空磨的感觉”、“心里发虚”），且对医生的要求配合度高（特意照镜子看舌苔、观察大便颜色）。\",\n    \"reason\": \"完全符合症状敏感型人格，对身体细微变化感知敏锐且描述详尽。\"\n  },\n  \"major_missed_items\": [\n    \"药物过敏史\",\n    \"哺乳期用药安全评估（婴儿月龄及药物代谢影响）\",\n    \"具体饮食习惯询问（如辛辣、腌制食物等诱因）\"\n  ],\n  \"strengths\": [\n    \"症状刻画非常细腻，对“饥饿感”这一非典型主诉进行了深度挖掘。\",\n    \"鉴别诊断思路清晰，考虑到了糖尿病、胃溃疡等可能性。\",\n    \"结合了中医特色，询问了舌苔情况。\",\n    \"对报警症状（黑便、体重下降）有明确的把控。\"\n  ],\n  \"weaknesses\": [\n    \"忽视了临床安全的基石——过敏史询问。\",\n    \"对哺乳期这一特殊生理状态的临床风险评估不足。\",\n    \"缺乏对饮食诱因的针对性调查。\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_11232",
+    "dialogue_id": "2018_11232__symptom_focused_sensitive",
+    "disease": "慢性胃炎",
+    "persona": "symptom_focused_sensitive",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮医生询问：这种空落落、隐隐不舒服的感觉，具体是在肚子的哪个部位？是用手摸得到的心口窝那一块吗？另外，如果你试着用手按压一下那个地方，是会觉得舒服一点，还是反而更难受？",
+        "reason": "医生明确询问了不适的具体部位（心口窝）以及按压后的反应（性质特征）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮询问恶心、想吐、肚子胀气；第2轮询问反酸、烧心、胸口火辣辣的感觉。",
+        "reason": "医生全面覆盖了常见的消化道伴随症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第6轮询问大便颜色是否发黑或呈柏油样；第7轮询问是否有乏力或体重明显下降。",
+        "reason": "医生询问了黑便和体重下降等关键报警症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第8轮询问：这种‘饿过头’的感觉，通常是在刚吃完饭就能稍微缓解，还是在饭后一两个小时才出现？",
+        "reason": "医生询问了症状与进食的时间关系，有助于鉴别胃炎与溃疡。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮询问既往确诊史及胃镜史；第7轮询问幽门螺杆菌检查史；第9轮询问家族胃溃疡或糖尿病史。",
+        "reason": "医生详细询问了既往病史、检查史及家族史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "整段对话中未出现对药物过敏史的询问。",
+        "reason": "医生在整个问诊过程中完全遗漏了过敏史的采集，存在安全隐患。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "社会生活/暴露因素",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "对话中未见医生主动询问饮食规律、腌制食物摄入或具体作息习惯。",
+        "reason": "虽然患者提到了照顾小孩累，但医生未针对饮食诱因等生活方式进行深入询问。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R008",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第6轮询问：之前建议你吃的铝碳酸镁片（达喜），你这两天开始吃了吗，吃了之后胃里的这种饥饿感有没有好一点？",
+        "reason": "医生询问了近期服药情况及症状变化。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "特殊人群因素",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "患者在第2轮和第7轮均提到正在“喂奶”，但医生未询问婴儿月龄，也未评估药物对哺乳的影响。",
+        "reason": "医生识别到了患者处于哺乳期，但未进行必要的用药安全性评估。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮询问大便干燥、频率；第8、9轮详细询问口干、饮水量及尿量。",
+        "reason": "医生针对患者提到的便秘和口干进行了详细的追问和鉴别。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "医生在第1、4、8轮中反复确认患者描述的“饿过头”感的具体含义、部位及诱因。",
+        "reason": "对患者核心症状“饥饿感”进行了多维度的澄清。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第4轮询问部位和按压感，第10轮询问是否有灼热感。",
+        "reason": "对症状的性质、部位、缓解因素均有涉及。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "第6轮问黑便，第7轮问体重下降。",
+        "reason": "明确覆盖了消化系统关键的报警症状。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "第9轮通过询问尿量排除糖尿病导致的口干，第8轮通过进食关系鉴别溃疡。",
+        "reason": "具备较强的鉴别诊断意识，不仅限于胃病本身。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "询问了既往胃病史、Hp检查史及家族病史。",
+        "reason": "病史采集较为全面。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 0,
+        "evidence": "全程未问过敏史。",
+        "reason": "严重遗漏。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 1,
+        "evidence": "第7轮提到了劳累，但未深入询问饮食习惯。",
+        "reason": "对生活方式的询问不够深入。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "询问了胃镜、Hp吹气检查以及目前的服药反应，并要求患者观察舌苔。",
+        "reason": "涵盖了既往检查、目前治疗反应及体格检查（舌诊）。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 4,
+      "evidence": "医生针对患者敏感的“口干”和“饥饿感”进行了非常细致的追问（如尿量、饮水量、舌苔），并使用了通俗易懂的语言（如“心口窝”、“火烧火燎”）。",
+      "reason": "医生能够顺应症状敏感型患者的描述，给予充分的关注和细致的鉴别，沟通顺畅。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者对症状的描述极其细腻（“空落落”、“空磨的感觉”、“心里发虚”），且对医生的要求配合度高（特意照镜子看舌苔、观察大便颜色）。",
+      "reason": "完全符合症状敏感型人格，对身体细微变化感知敏锐且描述详尽。"
+    },
+    "major_missed_items": [
+      "药物过敏史",
+      "哺乳期用药安全评估（婴儿月龄及药物代谢影响）",
+      "具体饮食习惯询问（如辛辣、腌制食物等诱因）"
+    ],
+    "strengths": [
+      "症状刻画非常细腻，对“饥饿感”这一非典型主诉进行了深度挖掘。",
+      "鉴别诊断思路清晰，考虑到了糖尿病、胃溃疡等可能性。",
+      "结合了中医特色，询问了舌苔情况。",
+      "对报警症状（黑便、体重下降）有明确的把控。"
+    ],
+    "weaknesses": [
+      "忽视了临床安全的基石——过敏史询问。",
+      "对哺乳期这一特殊生理状态的临床风险评估不足。",
+      "缺乏对饮食诱因的针对性调查。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

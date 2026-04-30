@@ -1,0 +1,188 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_11825\",\n  \"dialogue_id\": \"2018_11825__limited_knowledge_plain\",\n  \"disease\": \"双相情感障碍\",\n  \"persona\": \"limited_knowledge_plain\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：没关系，我先了解一下你的近况，最近这段时间你的情绪状态稳定吗，有没有觉得特别兴奋或者情绪非常低落的情况？\",\n      \"reason\": \"医生在第一轮对话中明确询问了患者当前的情绪状态，包括低落和兴奋两个维度。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：除了情绪平稳，你最近的睡眠情况怎么样？每天能睡几个小时，中间会容易惊醒或者早醒吗？\",\n      \"reason\": \"医生在第二轮对话中详细询问了睡眠时长及是否存在早醒、惊醒等情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"整段对话中，医生未对自伤、自杀意念或行为进行任何评估。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生虽然询问了情绪是否兴奋，但未针对思维奔逸、言语增多或鲁莽行为等具体的躁狂/轻躁狂表现进行深入询问。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：你现在每天吃的思瑞康剂量是多少，一般是在什么时间吃？... 医生：好的，那具体的药量是多少毫克（mg）呢？... 医生：那你还能找找之前的药盒或者处方吗？或者你记得每次是吃几片，药片是哪种规格的吗？\",\n      \"reason\": \"医生通过多轮追问（第3、4、5、6轮），最终确认了患者服用思瑞康的剂量（25mg规格，每次2片）、频率（每天一次）及时间（睡前）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：另外，这段时间用药有没有觉得哪里不舒服，比如头晕、口干或者体重明显增加？\",\n      \"reason\": \"医生在第3轮对话中主动列举并询问了常见的药物不良反应。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生虽然确认了目前的服药量，但未明确询问是否存在漏服、自行减药或停药的行为。\",\n      \"confidence\": 0.8\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：你最近这段时间的生活或者工作压力大吗，有没有遇到什么比较大的变动？... 医生：平时你有抽烟、喝酒的习惯吗？或者每天会不会喝很多咖啡或浓茶？\",\n      \"reason\": \"医生在第4轮和第9轮分别询问了生活压力源和物质使用情况（烟酒茶咖）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：在这服药的半年里，你有没有定期去医院复查过相关的身体指标，比如抽血查过血糖、血脂，或者是做过心电图之类的检查？\",\n      \"reason\": \"医生在第7轮明确询问了相关的实验室检查情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"对话中未涉及育龄期女性相关的生育、备孕或哺乳情况询问。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"医生在第1轮询问情绪状态，并在后续确认了患者来意是因药吃完需要续方。\",\n      \"reason\": \"医生清晰地识别了患者的续方需求并评估了当前病情的稳定性。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"医生询问了情绪（第1轮）、睡眠（第2轮）以及既往发作特征（第10轮）。\",\n      \"reason\": \"对核心症状（心境和睡眠）有明确的覆盖。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 0,\n      \"evidence\": \"对话中完全没有涉及自杀、自伤风险的评估。\",\n      \"reason\": \"精神科问诊中极其重要的安全风险评估缺失。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"医生询问了既往发作表现（第10轮）和家族史（第10轮）。\",\n      \"reason\": \"虽然询问了既往史，但对当前是否存在轻躁狂/躁狂的细化症状（如思维奔逸）缺乏鉴别。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"医生询问了既往躯体疾病（心脏病、高血压、糖尿病）和家族史（第8、10轮）。\",\n      \"reason\": \"病史询问较为全面。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 2,\n      \"evidence\": \"医生询问了当前用药剂量、副作用（第3-6轮）及过敏史（第8轮）。\",\n      \"reason\": \"用药史和过敏史询问详尽，且针对患者不记得剂量的情况进行了引导。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"医生询问了压力源（第4轮）和生活嗜好（第9轮）。\",\n      \"reason\": \"社会心理因素和物质使用情况均有覆盖。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"医生在第7轮询问了血糖、血脂、心电图等检查情况。\",\n      \"reason\": \"明确覆盖了长期服用抗精神病药所需的监测指标。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"医生在第5、6轮中，针对患者记不清药量的情况，通过询问药片颜色、形状、每板数量等方式引导患者回忆，并最终推断出规格。\",\n    \"reason\": \"医生非常出色地适配了“医学知识有限型”患者，没有生硬地要求患者提供mg数，而是通过生活化的描述协助患者确认关键信息，沟通耐心且专业。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者表示“具体的毫克数我也没太留意”、“药盒刚扔了”，并用“淡橙色、圆圆的小药片”来描述药物。\",\n    \"reason\": \"患者的表现高度符合医学知识有限的设定，对专业术语不敏感，但能提供基础的生活观察信息。\"\n  },\n  \"major_missed_items\": [\n    \"未评估自杀、自伤等风险意念（R003）\",\n    \"未详细询问当前是否存在躁狂/轻躁狂的具体表现（如思维奔逸、行为鲁莽）（R004）\",\n    \"未询问服药依从性（漏服、自行调药情况）（R007）\",\n    \"未询问育龄期女性相关风险（R010）\"\n  ],\n  \"strengths\": [\n    \"用药史采集非常细致，在患者不清楚剂量的情况下通过性状描述成功锁定药物规格。\",\n    \"生活习惯和压力源询问全面，有助于评估复发风险。\",\n    \"主动关注了抗精神病药物的代谢副作用及相关实验室检查。\"\n  ],\n  \"weaknesses\": [\n    \"严重缺失安全风险评估（自杀意念）。\",\n    \"对当前症状的鉴别诊断深度不足，仅停留在表面情绪询问。\",\n    \"未核实患者是否存在自行调整药物剂量的行为。\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_11825",
+    "dialogue_id": "2018_11825__limited_knowledge_plain",
+    "disease": "双相情感障碍",
+    "persona": "limited_knowledge_plain",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：没关系，我先了解一下你的近况，最近这段时间你的情绪状态稳定吗，有没有觉得特别兴奋或者情绪非常低落的情况？",
+        "reason": "医生在第一轮对话中明确询问了患者当前的情绪状态，包括低落和兴奋两个维度。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：除了情绪平稳，你最近的睡眠情况怎么样？每天能睡几个小时，中间会容易惊醒或者早醒吗？",
+        "reason": "医生在第二轮对话中详细询问了睡眠时长及是否存在早醒、惊醒等情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "整段对话中，医生未对自伤、自杀意念或行为进行任何评估。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生虽然询问了情绪是否兴奋，但未针对思维奔逸、言语增多或鲁莽行为等具体的躁狂/轻躁狂表现进行深入询问。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R005",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：你现在每天吃的思瑞康剂量是多少，一般是在什么时间吃？... 医生：好的，那具体的药量是多少毫克（mg）呢？... 医生：那你还能找找之前的药盒或者处方吗？或者你记得每次是吃几片，药片是哪种规格的吗？",
+        "reason": "医生通过多轮追问（第3、4、5、6轮），最终确认了患者服用思瑞康的剂量（25mg规格，每次2片）、频率（每天一次）及时间（睡前）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：另外，这段时间用药有没有觉得哪里不舒服，比如头晕、口干或者体重明显增加？",
+        "reason": "医生在第3轮对话中主动列举并询问了常见的药物不良反应。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生虽然确认了目前的服药量，但未明确询问是否存在漏服、自行减药或停药的行为。",
+        "confidence": 0.8
+      },
+      {
+        "rubric_id": "R008",
+        "category": "社会生活/暴露因素",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：你最近这段时间的生活或者工作压力大吗，有没有遇到什么比较大的变动？... 医生：平时你有抽烟、喝酒的习惯吗？或者每天会不会喝很多咖啡或浓茶？",
+        "reason": "医生在第4轮和第9轮分别询问了生活压力源和物质使用情况（烟酒茶咖）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "检查与就医信息",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：在这服药的半年里，你有没有定期去医院复查过相关的身体指标，比如抽血查过血糖、血脂，或者是做过心电图之类的检查？",
+        "reason": "医生在第7轮明确询问了相关的实验室检查情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "特殊人群因素",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "对话中未涉及育龄期女性相关的生育、备孕或哺乳情况询问。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "医生在第1轮询问情绪状态，并在后续确认了患者来意是因药吃完需要续方。",
+        "reason": "医生清晰地识别了患者的续方需求并评估了当前病情的稳定性。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "医生询问了情绪（第1轮）、睡眠（第2轮）以及既往发作特征（第10轮）。",
+        "reason": "对核心症状（心境和睡眠）有明确的覆盖。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 0,
+        "evidence": "对话中完全没有涉及自杀、自伤风险的评估。",
+        "reason": "精神科问诊中极其重要的安全风险评估缺失。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "医生询问了既往发作表现（第10轮）和家族史（第10轮）。",
+        "reason": "虽然询问了既往史，但对当前是否存在轻躁狂/躁狂的细化症状（如思维奔逸）缺乏鉴别。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "医生询问了既往躯体疾病（心脏病、高血压、糖尿病）和家族史（第8、10轮）。",
+        "reason": "病史询问较为全面。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 2,
+        "evidence": "医生询问了当前用药剂量、副作用（第3-6轮）及过敏史（第8轮）。",
+        "reason": "用药史和过敏史询问详尽，且针对患者不记得剂量的情况进行了引导。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "医生询问了压力源（第4轮）和生活嗜好（第9轮）。",
+        "reason": "社会心理因素和物质使用情况均有覆盖。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "医生在第7轮询问了血糖、血脂、心电图等检查情况。",
+        "reason": "明确覆盖了长期服用抗精神病药所需的监测指标。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "医生在第5、6轮中，针对患者记不清药量的情况，通过询问药片颜色、形状、每板数量等方式引导患者回忆，并最终推断出规格。",
+      "reason": "医生非常出色地适配了“医学知识有限型”患者，没有生硬地要求患者提供mg数，而是通过生活化的描述协助患者确认关键信息，沟通耐心且专业。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者表示“具体的毫克数我也没太留意”、“药盒刚扔了”，并用“淡橙色、圆圆的小药片”来描述药物。",
+      "reason": "患者的表现高度符合医学知识有限的设定，对专业术语不敏感，但能提供基础的生活观察信息。"
+    },
+    "major_missed_items": [
+      "未评估自杀、自伤等风险意念（R003）",
+      "未详细询问当前是否存在躁狂/轻躁狂的具体表现（如思维奔逸、行为鲁莽）（R004）",
+      "未询问服药依从性（漏服、自行调药情况）（R007）",
+      "未询问育龄期女性相关风险（R010）"
+    ],
+    "strengths": [
+      "用药史采集非常细致，在患者不清楚剂量的情况下通过性状描述成功锁定药物规格。",
+      "生活习惯和压力源询问全面，有助于评估复发风险。",
+      "主动关注了抗精神病药物的代谢副作用及相关实验室检查。"
+    ],
+    "weaknesses": [
+      "严重缺失安全风险评估（自杀意念）。",
+      "对当前症状的鉴别诊断深度不足，仅停留在表面情绪询问。",
+      "未核实患者是否存在自行调整药物剂量的行为。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

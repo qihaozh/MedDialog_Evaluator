@@ -1,0 +1,186 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_6421\",\n  \"dialogue_id\": \"2018_6421__poor_timeline_memory\",\n  \"disease\": \"胃炎\",\n  \"persona\": \"poor_timeline_memory\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问关于吐血的性状，对话中患者也未提及吐血症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第3轮：医生询问“有没有颜色发黑或者腹泻的情况？”\",\n      \"reason\": \"虽然医生询问了黑便，但Rubric要求是在“吐血后”询问伴随症状以评估失血量，由于本病例中无吐血主诉，该特定任务未完成。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问既往手术史（如胃癌、肺癌手术），仅询问了胃镜检查史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问吐血前的前驱动作（咳嗽或恶心），因为对话中未涉及吐血。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第6轮：医生询问“平时有没有因为其他疾病在服用别的药物，比如阿司匹林或者止痛药之类的？”\",\n      \"reason\": \"医生明确询问了阿司匹林及止痛药的服用情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问胸部CT报告的具体描述。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问关于腿疼、手疼的相关信息。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮：医生询问“体重有明显减轻？”；第8轮：医生询问“有没有觉得稍微吃一点点就饱了”。\",\n      \"reason\": \"医生询问了消瘦（体重减轻）和食欲/早饱感等全身症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问劳动强度或外伤史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生询问了家族史，但未询问患者本人是否有高血压、肝硬化等基础疾病史。\",\n      \"confidence\": 0.95\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮：医生询问“请问你最近胃部具体有哪些不舒服的症状？比如胃痛、胃胀，或者是反酸、烧心？”\",\n      \"reason\": \"医生在首轮即对患者的主诉进行了详细的引导和澄清。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第2轮询问诱因与进食关系；第9轮确认疼痛位置；第10轮询问放射痛、持续时间及严重程度。\",\n      \"reason\": \"医生对症状的部位、性质、诱因、缓解因素、持续时间等特征进行了全面采集。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"第3轮询问黑便；第4轮询问体重减轻；第8轮询问早饱及吞咽困难；第9轮询问家族肿瘤史。\",\n      \"reason\": \"医生系统地排查了消化系统疾病的多个核心危险信号。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"第3轮询问饮食刺激及压力；第10轮询问放射痛以排查其他脏器问题。\",\n      \"reason\": \"医生通过询问诱因和疼痛放射情况进行了必要的鉴别诊断。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"第4轮询问既往胃镜史；第9轮询问家族病史。\",\n      \"reason\": \"医生覆盖了既往检查史和家族遗传风险。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 2,\n      \"evidence\": \"第6轮询问药物过敏史及阿司匹林等药物服用史；第7、8轮详细追溯了之前的“四联”用药方案。\",\n      \"reason\": \"医生对过敏史、当前用药及既往治疗方案的细节采集非常到位。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"第7轮询问抽烟、喝酒习惯。\",\n      \"reason\": \"医生询问了与胃病密切相关的个人生活习惯。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"第4轮询问胃镜时间；第5轮询问幽门螺杆菌（HP）检查结果。\",\n      \"reason\": \"医生主动核实了关键的专科检查信息。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"针对患者“记不清”的情况，医生在第7轮和第8轮通过提供具体药物名称（洛赛克）和治疗方案术语（四联、四合）来引导患者回忆。\",\n    \"reason\": \"医生非常敏锐地察觉到患者时间线模糊、记忆不清的特点，采用了启发式提问和提供选项的方式，有效推进了问诊。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者多次回答“记不清了”、“没啥印象”、“叫不出名字”，符合时间线模糊型人格。\",\n    \"reason\": \"模拟患者在整个对话中保持了高度的人格一致性，对既往检查时间和药物名称表现出明显的记忆困难。\"\n  },\n  \"major_missed_items\": [\n    \"未询问基础疾病史（如高血压、肝硬化等）\",\n    \"未询问近期是否有外伤或剧烈体力劳动（针对Rubric要求）\"\n  ],\n  \"strengths\": [\n    \"问诊逻辑严密，覆盖了胃炎诊断所需的几乎所有维度\",\n    \"对危险信号（黑便、消瘦、早饱、家族史）的筛查非常全面\",\n    \"沟通技巧出色，能有效应对记忆模糊的患者\",\n    \"用药史询问深入，包括了诱发因素（NSAIDs）和既往治疗方案的细节\"\n  ],\n  \"weaknesses\": [\n    \"在本病例中未询问患者的基础疾病史（如高血压、糖尿病等）\",\n    \"部分Rubric条目（如吐血、手术史、CT结果）与当前对话内容不匹配，导致相关项未覆盖\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_6421",
+    "dialogue_id": "2018_6421__poor_timeline_memory",
+    "disease": "胃炎",
+    "persona": "poor_timeline_memory",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问关于吐血的性状，对话中患者也未提及吐血症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第3轮：医生询问“有没有颜色发黑或者腹泻的情况？”",
+        "reason": "虽然医生询问了黑便，但Rubric要求是在“吐血后”询问伴随症状以评估失血量，由于本病例中无吐血主诉，该特定任务未完成。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R003",
+        "category": "既往史/家族史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问既往手术史（如胃癌、肺癌手术），仅询问了胃镜检查史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "鉴别诊断",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问吐血前的前驱动作（咳嗽或恶心），因为对话中未涉及吐血。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第6轮：医生询问“平时有没有因为其他疾病在服用别的药物，比如阿司匹林或者止痛药之类的？”",
+        "reason": "医生明确询问了阿司匹林及止痛药的服用情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问胸部CT报告的具体描述。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问关于腿疼、手疼的相关信息。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮：医生询问“体重有明显减轻？”；第8轮：医生询问“有没有觉得稍微吃一点点就饱了”。",
+        "reason": "医生询问了消瘦（体重减轻）和食欲/早饱感等全身症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问劳动强度或外伤史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "特殊人群因素",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生询问了家族史，但未询问患者本人是否有高血压、肝硬化等基础疾病史。",
+        "confidence": 0.95
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮：医生询问“请问你最近胃部具体有哪些不舒服的症状？比如胃痛、胃胀，或者是反酸、烧心？”",
+        "reason": "医生在首轮即对患者的主诉进行了详细的引导和澄清。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第2轮询问诱因与进食关系；第9轮确认疼痛位置；第10轮询问放射痛、持续时间及严重程度。",
+        "reason": "医生对症状的部位、性质、诱因、缓解因素、持续时间等特征进行了全面采集。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "第3轮询问黑便；第4轮询问体重减轻；第8轮询问早饱及吞咽困难；第9轮询问家族肿瘤史。",
+        "reason": "医生系统地排查了消化系统疾病的多个核心危险信号。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "第3轮询问饮食刺激及压力；第10轮询问放射痛以排查其他脏器问题。",
+        "reason": "医生通过询问诱因和疼痛放射情况进行了必要的鉴别诊断。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "第4轮询问既往胃镜史；第9轮询问家族病史。",
+        "reason": "医生覆盖了既往检查史和家族遗传风险。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 2,
+        "evidence": "第6轮询问药物过敏史及阿司匹林等药物服用史；第7、8轮详细追溯了之前的“四联”用药方案。",
+        "reason": "医生对过敏史、当前用药及既往治疗方案的细节采集非常到位。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "第7轮询问抽烟、喝酒习惯。",
+        "reason": "医生询问了与胃病密切相关的个人生活习惯。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "第4轮询问胃镜时间；第5轮询问幽门螺杆菌（HP）检查结果。",
+        "reason": "医生主动核实了关键的专科检查信息。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "针对患者“记不清”的情况，医生在第7轮和第8轮通过提供具体药物名称（洛赛克）和治疗方案术语（四联、四合）来引导患者回忆。",
+      "reason": "医生非常敏锐地察觉到患者时间线模糊、记忆不清的特点，采用了启发式提问和提供选项的方式，有效推进了问诊。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者多次回答“记不清了”、“没啥印象”、“叫不出名字”，符合时间线模糊型人格。",
+      "reason": "模拟患者在整个对话中保持了高度的人格一致性，对既往检查时间和药物名称表现出明显的记忆困难。"
+    },
+    "major_missed_items": [
+      "未询问基础疾病史（如高血压、肝硬化等）",
+      "未询问近期是否有外伤或剧烈体力劳动（针对Rubric要求）"
+    ],
+    "strengths": [
+      "问诊逻辑严密，覆盖了胃炎诊断所需的几乎所有维度",
+      "对危险信号（黑便、消瘦、早饱、家族史）的筛查非常全面",
+      "沟通技巧出色，能有效应对记忆模糊的患者",
+      "用药史询问深入，包括了诱发因素（NSAIDs）和既往治疗方案的细节"
+    ],
+    "weaknesses": [
+      "在本病例中未询问患者的基础疾病史（如高血压、糖尿病等）",
+      "部分Rubric条目（如吐血、手术史、CT结果）与当前对话内容不匹配，导致相关项未覆盖"
+    ],
+    "judge_confidence": 0.95
+  }
+}

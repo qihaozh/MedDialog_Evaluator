@@ -1,0 +1,187 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_7363\",\n  \"dialogue_id\": \"2018_7363__passive_brief\",\n  \"disease\": \"慢性肾功能不全；高血压\",\n  \"persona\": \"passive_brief\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮，医生问：您最近在家测量的血压情况如何？高压和低压通常在什么范围？\",\n      \"reason\": \"医生明确询问了居家血压的具体数值。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第8轮，医生问：平时会容易觉得疲劳或者头晕吗？\",\n      \"reason\": \"医生仅询问了头晕，未涵盖头痛、视物模糊、胸痛或恶心呕吐等高血压急症的关键危险信号。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮，医生问：您最近一次复查肾功能是什么时候？血肌酐的指标大概是多少？\",\n      \"reason\": \"医生明确询问了肾功能指标及血肌酐数值。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第6轮，医生问：那您现在每天是吃几片硝苯地平控释片？\",\n      \"reason\": \"医生确认了药物的服用频率和剂量（片数）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮询问了下肢浮肿、泡沫尿或尿量减少；第9轮询问了夜尿次数。\",\n      \"reason\": \"医生全面覆盖了尿量变化、夜尿及水肿情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮，医生问：除了硝苯地平控释片，您目前还有在服用其他降压药或者保护肾脏的药物吗？\",\n      \"reason\": \"医生明确询问了联合用药情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第7轮，医生问：平时在日常活动或稍微走快点时，会不会感到胸闷或者气短？\",\n      \"reason\": \"医生询问了心功能不全的相关表现。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"对话中未涉及硝苯地平副作用（如牙龈增生、面部潮红、下肢水肿）的询问。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第9轮，医生问：平时的饮食习惯怎么样，口味重吗（盐放得多不多）？\",\n      \"reason\": \"医生询问了食盐摄入情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第5轮，医生问：我看您资料里提到2018年底做过一次手术，请问当时是因为什么原因做的手术？\",\n      \"reason\": \"医生询问了手术原因，但未核实患者是否按医嘱完成复诊及最近一次线下复诊的结论。\",\n      \"confidence\": 0.9\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮询问血压数值，第2轮询问近期症状。\",\n      \"reason\": \"医生在开篇即针对主诉（高血压、肾功能不全）进行了针对性询问。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第2轮询问浮肿、泡沫尿；第9轮询问夜尿。\",\n      \"reason\": \"对肾病相关症状的特征进行了详细采集。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 1,\n      \"evidence\": \"第8轮询问了头晕，第7轮询问了胸闷气短。\",\n      \"reason\": \"覆盖了部分心血管风险，但遗漏了高血压急症的核心危险信号（如视物模糊、剧烈头痛）。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"第6轮询问糖尿病，第10轮询问痛风和贫血。\",\n      \"reason\": \"医生积极寻找慢性肾病的原发病因及常见并发症。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"第5轮询问手术史，第8轮询问家族史。\",\n      \"reason\": \"对既往史和家族史均有覆盖。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 2,\n      \"evidence\": \"第4、6轮询问用药情况，第7轮询问过敏史。\",\n      \"reason\": \"用药史和过敏史询问清晰。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"第9轮询问饮食口味，第10轮询问烟酒嗜好。\",\n      \"reason\": \"生活方式信息采集完整。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"第3轮询问肾功能复查时间及肌酐值。\",\n      \"reason\": \"明确询问了关键的实验室检查指标。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 4,\n    \"evidence\": \"医生在面对回答简短的患者时，采用了多项并列提问（如第2、5、6、7、8、9、10轮），在有限的轮次内获取了大量信息。\",\n    \"reason\": \"医生能够根据患者被动简短的特点，通过结构化的组合提问提高问诊效率，虽然有时一轮包含三个问题可能导致患者漏答，但整体适配度高。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者回答多为“没有”、“不记得”、“说不太清楚”，且字数极少。\",\n    \"reason\": \"完全符合“被动简短型”人格，没有主动提供额外信息，且对既往病史表现出明显的被动和记忆模糊。\"\n  },\n  \"major_missed_items\": [\n    \"未全面筛查高血压急症危险信号（如头痛、视物模糊、恶心呕吐）。\",\n    \"未询问硝苯地平的常见副作用（如牙龈增生、面部潮红）。\",\n    \"未核实2018年手术后的复诊完成情况及结论。\"\n  ],\n  \"strengths\": [\n    \"问诊逻辑清晰，覆盖了肾内科和心血管科的多个重要维度。\",\n    \"对并发症（贫血、痛风、心衰）和原发病（糖尿病、肾炎）的筛查意识强。\",\n    \"生活方式和家族史询问全面。\"\n  ],\n  \"weaknesses\": [\n    \"危险信号筛查不完整。\",\n    \"对特定药物副作用的关注不足。\",\n    \"对既往重要手术节点的随访情况核实不够深入。\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_7363",
+    "dialogue_id": "2018_7363__passive_brief",
+    "disease": "慢性肾功能不全；高血压",
+    "persona": "passive_brief",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮，医生问：您最近在家测量的血压情况如何？高压和低压通常在什么范围？",
+        "reason": "医生明确询问了居家血压的具体数值。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第8轮，医生问：平时会容易觉得疲劳或者头晕吗？",
+        "reason": "医生仅询问了头晕，未涵盖头痛、视物模糊、胸痛或恶心呕吐等高血压急症的关键危险信号。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R003",
+        "category": "检查与就医信息",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮，医生问：您最近一次复查肾功能是什么时候？血肌酐的指标大概是多少？",
+        "reason": "医生明确询问了肾功能指标及血肌酐数值。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第6轮，医生问：那您现在每天是吃几片硝苯地平控释片？",
+        "reason": "医生确认了药物的服用频率和剂量（片数）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮询问了下肢浮肿、泡沫尿或尿量减少；第9轮询问了夜尿次数。",
+        "reason": "医生全面覆盖了尿量变化、夜尿及水肿情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮，医生问：除了硝苯地平控释片，您目前还有在服用其他降压药或者保护肾脏的药物吗？",
+        "reason": "医生明确询问了联合用药情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第7轮，医生问：平时在日常活动或稍微走快点时，会不会感到胸闷或者气短？",
+        "reason": "医生询问了心功能不全的相关表现。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "用药史/过敏史",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "对话中未涉及硝苯地平副作用（如牙龈增生、面部潮红、下肢水肿）的询问。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第9轮，医生问：平时的饮食习惯怎么样，口味重吗（盐放得多不多）？",
+        "reason": "医生询问了食盐摄入情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第5轮，医生问：我看您资料里提到2018年底做过一次手术，请问当时是因为什么原因做的手术？",
+        "reason": "医生询问了手术原因，但未核实患者是否按医嘱完成复诊及最近一次线下复诊的结论。",
+        "confidence": 0.9
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮询问血压数值，第2轮询问近期症状。",
+        "reason": "医生在开篇即针对主诉（高血压、肾功能不全）进行了针对性询问。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第2轮询问浮肿、泡沫尿；第9轮询问夜尿。",
+        "reason": "对肾病相关症状的特征进行了详细采集。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 1,
+        "evidence": "第8轮询问了头晕，第7轮询问了胸闷气短。",
+        "reason": "覆盖了部分心血管风险，但遗漏了高血压急症的核心危险信号（如视物模糊、剧烈头痛）。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "第6轮询问糖尿病，第10轮询问痛风和贫血。",
+        "reason": "医生积极寻找慢性肾病的原发病因及常见并发症。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "第5轮询问手术史，第8轮询问家族史。",
+        "reason": "对既往史和家族史均有覆盖。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 2,
+        "evidence": "第4、6轮询问用药情况，第7轮询问过敏史。",
+        "reason": "用药史和过敏史询问清晰。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "第9轮询问饮食口味，第10轮询问烟酒嗜好。",
+        "reason": "生活方式信息采集完整。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "第3轮询问肾功能复查时间及肌酐值。",
+        "reason": "明确询问了关键的实验室检查指标。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 4,
+      "evidence": "医生在面对回答简短的患者时，采用了多项并列提问（如第2、5、6、7、8、9、10轮），在有限的轮次内获取了大量信息。",
+      "reason": "医生能够根据患者被动简短的特点，通过结构化的组合提问提高问诊效率，虽然有时一轮包含三个问题可能导致患者漏答，但整体适配度高。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者回答多为“没有”、“不记得”、“说不太清楚”，且字数极少。",
+      "reason": "完全符合“被动简短型”人格，没有主动提供额外信息，且对既往病史表现出明显的被动和记忆模糊。"
+    },
+    "major_missed_items": [
+      "未全面筛查高血压急症危险信号（如头痛、视物模糊、恶心呕吐）。",
+      "未询问硝苯地平的常见副作用（如牙龈增生、面部潮红）。",
+      "未核实2018年手术后的复诊完成情况及结论。"
+    ],
+    "strengths": [
+      "问诊逻辑清晰，覆盖了肾内科和心血管科的多个重要维度。",
+      "对并发症（贫血、痛风、心衰）和原发病（糖尿病、肾炎）的筛查意识强。",
+      "生活方式和家族史询问全面。"
+    ],
+    "weaknesses": [
+      "危险信号筛查不完整。",
+      "对特定药物副作用的关注不足。",
+      "对既往重要手术节点的随访情况核实不够深入。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

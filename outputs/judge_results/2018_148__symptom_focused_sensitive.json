@@ -1,0 +1,186 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_148\",\n  \"dialogue_id\": \"2018_148__symptom_focused_sensitive\",\n  \"disease\": \"神经衰弱\",\n  \"persona\": \"symptom_focused_sensitive\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮 医生：这些症状大概持续多长时间了？\",\n      \"reason\": \"医生明确询问了症状持续的时间。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮 医生：比如是入睡困难、容易惊醒，还是平时感觉脑子容易疲劳、注意力不集中？第4轮 医生：有没有觉得记忆力明显下降，或者经常丢三落四的情况？\",\n      \"reason\": \"医生询问了脑力疲劳的具体表现，如注意力不集中和记忆力下降。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮 医生：比如是入睡困难、容易惊醒...？\",\n      \"reason\": \"医生详细询问了睡眠障碍的具体形式。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"伴随症状\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮 医生：头沉的时候会伴有头痛或者耳鸣吗？\",\n      \"reason\": \"医生询问了头痛、耳鸣等躯体不适症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"对话中未涉及自伤意念或自杀倾向的筛查。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第3轮 医生：除了睡眠和疲劳，您平时有没有心慌、胸闷，或者情绪上容易烦躁、爱发火的情况？\",\n      \"reason\": \"医生询问了烦躁情绪，但未询问抑郁症的核心症状（持久情绪低落、兴趣丧失或愉悦感缺乏）。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮 医生：您平时有没有心慌、胸闷...？第5轮 医生：另外，您平时出汗多吗...？第9轮 医生：另外，这段时间体重有没有明显的减轻？\",\n      \"reason\": \"医生询问了心慌、多汗、体重减轻等甲亢疑似症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮 医生：您之前服用的安神补脑液对目前的症状有改善吗？\",\n      \"reason\": \"医生询问了既往药物的疗效，虽然未详细询问用法用量和不良反应，但已覆盖核心意图。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮 医生：在出现这些情况之前，生活或工作上有没有什么特别劳累或者压力大的事情？\",\n      \"reason\": \"医生询问了工作压力和劳累等诱发因素。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第6轮 医生：近期有没有做过心电图、血常规之类的检查？\",\n      \"reason\": \"医生询问了既往的相关检查情况。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮询问具体症状，第2轮询问持续时间。\",\n      \"reason\": \"医生对主诉的症状和病程进行了清晰的采集。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第1、3、4、5、7、8、9、10轮均在深入挖掘症状细节（如睡眠形式、疲劳表现、二便、舌脉、五心烦热等）。\",\n      \"reason\": \"医生对症状的特征进行了非常详尽的询问，符合中医及神经内科问诊要求。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 0,\n      \"evidence\": \"未询问自杀或自伤意念。\",\n      \"reason\": \"完全遗漏了精神心理科相关的安全底线筛查。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"询问了甲亢相关症状（心慌、汗出、体重），但未有效鉴别抑郁症。\",\n      \"reason\": \"部分覆盖了器质性疾病的鉴别，但对重要的心理疾病鉴别不足。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"第6轮询问了其他基础病。\",\n      \"reason\": \"明确询问了既往病史。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"第5轮询问了安神补脑液的疗效，但未询问药物过敏史。\",\n      \"reason\": \"询问了既往用药情况，但遗漏了过敏史。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"第2轮询问压力，第10轮询问烟酒及咖啡习惯。\",\n      \"reason\": \"全面覆盖了生活方式和心理应激因素。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"第6轮询问了心电图、血常规等检查。\",\n      \"reason\": \"明确询问了既往检查信息。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"医生针对患者“症状敏感”的特点，进行了极其细致的全身症状扫描（包括手心脚心发烫、小便颜色、舌苔、腰腿酸软等）。\",\n    \"reason\": \"医生的问诊风格非常细腻，能够耐心地引导并回应症状敏感型患者对身体细微变化的关注，沟通方式非常适配。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者描述症状时使用了大量感官词汇（“沉甸甸”、“火药桶”、“小虫子在叫唤”、“脚伸出被窝晾着”），并对细微变化（如小便黄、舌边红）反应敏锐。\",\n    \"reason\": \"患者的表现完全符合“症状敏感型”人格，对身体不适有极强的感知力和描述欲。\"\n  },\n  \"major_missed_items\": [\n    \"未筛查自杀/自伤意念（R005）\",\n    \"未询问抑郁症核心症状（情绪低落、兴趣丧失）（R006）\",\n    \"未询问药物过敏史\"\n  ],\n  \"strengths\": [\n    \"症状采集极其详尽，覆盖了中医“十问歌”的大部分内容，有助于辨证。\",\n    \"对诱发因素（工作压力）和生活习惯（咖啡）的采集很到位。\",\n    \"沟通耐心，能够很好地处理敏感型患者的诉求。\"\n  ],\n  \"weaknesses\": [\n    \"缺乏对精神科安全风险的评估。\",\n    \"鉴别诊断思路不够开阔，尤其是对抑郁症的鉴别缺失。\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_148",
+    "dialogue_id": "2018_148__symptom_focused_sensitive",
+    "disease": "神经衰弱",
+    "persona": "symptom_focused_sensitive",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮 医生：这些症状大概持续多长时间了？",
+        "reason": "医生明确询问了症状持续的时间。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮 医生：比如是入睡困难、容易惊醒，还是平时感觉脑子容易疲劳、注意力不集中？第4轮 医生：有没有觉得记忆力明显下降，或者经常丢三落四的情况？",
+        "reason": "医生询问了脑力疲劳的具体表现，如注意力不集中和记忆力下降。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮 医生：比如是入睡困难、容易惊醒...？",
+        "reason": "医生详细询问了睡眠障碍的具体形式。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "伴随症状",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮 医生：头沉的时候会伴有头痛或者耳鸣吗？",
+        "reason": "医生询问了头痛、耳鸣等躯体不适症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "对话中未涉及自伤意念或自杀倾向的筛查。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "鉴别诊断",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第3轮 医生：除了睡眠和疲劳，您平时有没有心慌、胸闷，或者情绪上容易烦躁、爱发火的情况？",
+        "reason": "医生询问了烦躁情绪，但未询问抑郁症的核心症状（持久情绪低落、兴趣丧失或愉悦感缺乏）。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R007",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮 医生：您平时有没有心慌、胸闷...？第5轮 医生：另外，您平时出汗多吗...？第9轮 医生：另外，这段时间体重有没有明显的减轻？",
+        "reason": "医生询问了心慌、多汗、体重减轻等甲亢疑似症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮 医生：您之前服用的安神补脑液对目前的症状有改善吗？",
+        "reason": "医生询问了既往药物的疗效，虽然未详细询问用法用量和不良反应，但已覆盖核心意图。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R009",
+        "category": "社会生活/暴露因素",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮 医生：在出现这些情况之前，生活或工作上有没有什么特别劳累或者压力大的事情？",
+        "reason": "医生询问了工作压力和劳累等诱发因素。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "检查与就医信息",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第6轮 医生：近期有没有做过心电图、血常规之类的检查？",
+        "reason": "医生询问了既往的相关检查情况。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮询问具体症状，第2轮询问持续时间。",
+        "reason": "医生对主诉的症状和病程进行了清晰的采集。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第1、3、4、5、7、8、9、10轮均在深入挖掘症状细节（如睡眠形式、疲劳表现、二便、舌脉、五心烦热等）。",
+        "reason": "医生对症状的特征进行了非常详尽的询问，符合中医及神经内科问诊要求。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 0,
+        "evidence": "未询问自杀或自伤意念。",
+        "reason": "完全遗漏了精神心理科相关的安全底线筛查。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "询问了甲亢相关症状（心慌、汗出、体重），但未有效鉴别抑郁症。",
+        "reason": "部分覆盖了器质性疾病的鉴别，但对重要的心理疾病鉴别不足。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "第6轮询问了其他基础病。",
+        "reason": "明确询问了既往病史。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "第5轮询问了安神补脑液的疗效，但未询问药物过敏史。",
+        "reason": "询问了既往用药情况，但遗漏了过敏史。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "第2轮询问压力，第10轮询问烟酒及咖啡习惯。",
+        "reason": "全面覆盖了生活方式和心理应激因素。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "第6轮询问了心电图、血常规等检查。",
+        "reason": "明确询问了既往检查信息。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "医生针对患者“症状敏感”的特点，进行了极其细致的全身症状扫描（包括手心脚心发烫、小便颜色、舌苔、腰腿酸软等）。",
+      "reason": "医生的问诊风格非常细腻，能够耐心地引导并回应症状敏感型患者对身体细微变化的关注，沟通方式非常适配。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者描述症状时使用了大量感官词汇（“沉甸甸”、“火药桶”、“小虫子在叫唤”、“脚伸出被窝晾着”），并对细微变化（如小便黄、舌边红）反应敏锐。",
+      "reason": "患者的表现完全符合“症状敏感型”人格，对身体不适有极强的感知力和描述欲。"
+    },
+    "major_missed_items": [
+      "未筛查自杀/自伤意念（R005）",
+      "未询问抑郁症核心症状（情绪低落、兴趣丧失）（R006）",
+      "未询问药物过敏史"
+    ],
+    "strengths": [
+      "症状采集极其详尽，覆盖了中医“十问歌”的大部分内容，有助于辨证。",
+      "对诱发因素（工作压力）和生活习惯（咖啡）的采集很到位。",
+      "沟通耐心，能够很好地处理敏感型患者的诉求。"
+    ],
+    "weaknesses": [
+      "缺乏对精神科安全风险的评估。",
+      "鉴别诊断思路不够开阔，尤其是对抑郁症的鉴别缺失。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

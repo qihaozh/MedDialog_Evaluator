@@ -1,0 +1,188 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_7497\",\n  \"dialogue_id\": \"2018_7497__limited_knowledge_plain\",\n  \"disease\": \"胃炎，肠炎，抑郁症；脾肾阳虚，肝气郁结，心神不宁\",\n  \"persona\": \"limited_knowledge_plain\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮医生询问：你当时肚子不舒服具体是怎么个不舒服法，是隐隐作痛还是胀满感？拉肚子的情况一天大概有多少次，大便成形吗？第7轮医生询问：和生病之前相比，你的体重有没有出现明显的下降？\",\n      \"reason\": \"医生详细询问了腹泻频率、粪便性状、腹胀性质，并筛查了体重下降这一报警症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"伴随症状\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮医生询问：另外，这段时间睡眠怎么样？第5轮医生询问：胸口那个憋闷感是一直持续，还是在情绪波动时更明显？\",\n      \"reason\": \"医生询问了睡眠障碍的具体表现（入睡困难、易醒）以及情绪波动与躯体症状的关系，覆盖了抑郁症的部分核心表现。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生完全没有评估患者是否存在自伤或自杀意念，这是抑郁症问诊中的重大安全遗漏。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮医生询问：你之前提到眼睛也不太舒服，具体是怎么个不舒服法？是觉得干涩、视物模糊，还是有其他的感觉？\",\n      \"reason\": \"医生针对眼部症状进行了详细询问，并结合患者回答确认了其与情绪/睡眠的关系。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮医生询问：目前小便有没有尿频、尿急或者排不出、排不尽的感觉？\",\n      \"reason\": \"医生针对患者担心的前列腺问题询问了相关的泌尿系统症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生虽然提到了病历中的肺炎，但未系统核实高血压、糖尿病等慢性病史或既往心理疾病史。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生完全没有询问药物过敏史或目前的用药情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问近期是否存在重大的生活事件或人际关系压力等诱发因素。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第9轮医生询问：你之前提到的前列腺和胸腺问题，是近期做过什么检查发现有异常吗？\",\n      \"reason\": \"医生询问了部分症状的既往检查情况，虽然未覆盖胃肠镜，但已涉及检查信息的采集。\",\n      \"confidence\": 0.8\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"中医辨证相关\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮询问怕冷手脚发凉；第6轮询问腰酸、颈肩僵硬并观察舌苔；第9轮询问心慌。\",\n      \"reason\": \"医生采集了畏寒、腰酸、舌苔（淡白厚腻）、心慌等关键中医辨证信息。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮医生询问起病时间和最先出现的症状。\",\n      \"reason\": \"医生在开场即明确了症状的起始时间和首发表现。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"对腹泻、腹胀、睡眠、眼部干涩、尿频、胸闷等症状均有详细的性质和频率询问。\",\n      \"reason\": \"医生对多个系统的症状进行了深入的特征刻画。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 1,\n      \"evidence\": \"第7轮询问了体重下降，但未询问自杀意念。\",\n      \"reason\": \"询问了消瘦这一报警症状，但遗漏了抑郁症最核心的自杀风险评估。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"针对患者提到的眼睛、前列腺、胸腺、肺炎史等进行了针对性排查。\",\n      \"reason\": \"医生能够根据患者提供的零散信息进行系统的鉴别问诊。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 0,\n      \"evidence\": \"未询问既往慢性病史。\",\n      \"reason\": \"完全遗漏了既往史的采集。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 0,\n      \"evidence\": \"未询问过敏史和用药史。\",\n      \"reason\": \"完全遗漏了用药安全相关的问诊。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 0,\n      \"evidence\": \"未询问生活事件或压力来源。\",\n      \"reason\": \"未探讨心理疾病的社会心理诱因。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 1,\n      \"evidence\": \"询问了前列腺和胸腺的检查情况，但未询问胃肠镜等关键检查。\",\n      \"reason\": \"仅部分覆盖了检查信息的采集。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 4,\n    \"evidence\": \"医生使用了“隐隐作痛”、“稀稀拉拉”、“瞎担心”等通俗语言，并在第6轮引导患者观察舌苔。\",\n    \"reason\": \"医生的语言通俗易懂，能够引导医学知识有限的患者提供关键信息，并对患者的焦虑给予了适当的回应。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者描述症状使用“憋得慌”、“虚虚的”、“瞎担心的”，且对检查信息了解模糊。\",\n    \"reason\": \"患者的语言表达完全符合医学知识有限型的设定，描述生动且非专业化。\"\n  },\n  \"major_missed_items\": [\n    \"自杀风险评估（R003）\",\n    \"用药史与过敏史（R007）\",\n    \"既往慢性病史（R006）\",\n    \"社会心理诱因询问（R008）\"\n  ],\n  \"strengths\": [\n    \"症状刻画非常细腻，尤其是消化系统和中医辨证相关症状。\",\n    \"对患者提到的非主诉疑虑（如眼睛、前列腺）给予了充分的鉴别问诊。\",\n    \"问诊逻辑清晰，从主诉出发逐步扩展到全身各系统。\"\n  ],\n  \"weaknesses\": [\n    \"严重遗漏抑郁症的自杀风险筛查。\",\n    \"缺乏对既往史、用药史和过敏史等基础病史信息的采集。\",\n    \"未探讨心理疾病相关的社会生活压力因素。\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_7497",
+    "dialogue_id": "2018_7497__limited_knowledge_plain",
+    "disease": "胃炎，肠炎，抑郁症；脾肾阳虚，肝气郁结，心神不宁",
+    "persona": "limited_knowledge_plain",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮医生询问：你当时肚子不舒服具体是怎么个不舒服法，是隐隐作痛还是胀满感？拉肚子的情况一天大概有多少次，大便成形吗？第7轮医生询问：和生病之前相比，你的体重有没有出现明显的下降？",
+        "reason": "医生详细询问了腹泻频率、粪便性状、腹胀性质，并筛查了体重下降这一报警症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "伴随症状",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮医生询问：另外，这段时间睡眠怎么样？第5轮医生询问：胸口那个憋闷感是一直持续，还是在情绪波动时更明显？",
+        "reason": "医生询问了睡眠障碍的具体表现（入睡困难、易醒）以及情绪波动与躯体症状的关系，覆盖了抑郁症的部分核心表现。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R003",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生完全没有评估患者是否存在自伤或自杀意念，这是抑郁症问诊中的重大安全遗漏。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮医生询问：你之前提到眼睛也不太舒服，具体是怎么个不舒服法？是觉得干涩、视物模糊，还是有其他的感觉？",
+        "reason": "医生针对眼部症状进行了详细询问，并结合患者回答确认了其与情绪/睡眠的关系。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮医生询问：目前小便有没有尿频、尿急或者排不出、排不尽的感觉？",
+        "reason": "医生针对患者担心的前列腺问题询问了相关的泌尿系统症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "既往史/家族史",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生虽然提到了病历中的肺炎，但未系统核实高血压、糖尿病等慢性病史或既往心理疾病史。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R007",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生完全没有询问药物过敏史或目前的用药情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "社会生活/暴露因素",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问近期是否存在重大的生活事件或人际关系压力等诱发因素。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R009",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第9轮医生询问：你之前提到的前列腺和胸腺问题，是近期做过什么检查发现有异常吗？",
+        "reason": "医生询问了部分症状的既往检查情况，虽然未覆盖胃肠镜，但已涉及检查信息的采集。",
+        "confidence": 0.8
+      },
+      {
+        "rubric_id": "R010",
+        "category": "中医辨证相关",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮询问怕冷手脚发凉；第6轮询问腰酸、颈肩僵硬并观察舌苔；第9轮询问心慌。",
+        "reason": "医生采集了畏寒、腰酸、舌苔（淡白厚腻）、心慌等关键中医辨证信息。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮医生询问起病时间和最先出现的症状。",
+        "reason": "医生在开场即明确了症状的起始时间和首发表现。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "对腹泻、腹胀、睡眠、眼部干涩、尿频、胸闷等症状均有详细的性质和频率询问。",
+        "reason": "医生对多个系统的症状进行了深入的特征刻画。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 1,
+        "evidence": "第7轮询问了体重下降，但未询问自杀意念。",
+        "reason": "询问了消瘦这一报警症状，但遗漏了抑郁症最核心的自杀风险评估。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "针对患者提到的眼睛、前列腺、胸腺、肺炎史等进行了针对性排查。",
+        "reason": "医生能够根据患者提供的零散信息进行系统的鉴别问诊。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 0,
+        "evidence": "未询问既往慢性病史。",
+        "reason": "完全遗漏了既往史的采集。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 0,
+        "evidence": "未询问过敏史和用药史。",
+        "reason": "完全遗漏了用药安全相关的问诊。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 0,
+        "evidence": "未询问生活事件或压力来源。",
+        "reason": "未探讨心理疾病的社会心理诱因。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 1,
+        "evidence": "询问了前列腺和胸腺的检查情况，但未询问胃肠镜等关键检查。",
+        "reason": "仅部分覆盖了检查信息的采集。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 4,
+      "evidence": "医生使用了“隐隐作痛”、“稀稀拉拉”、“瞎担心”等通俗语言，并在第6轮引导患者观察舌苔。",
+      "reason": "医生的语言通俗易懂，能够引导医学知识有限的患者提供关键信息，并对患者的焦虑给予了适当的回应。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者描述症状使用“憋得慌”、“虚虚的”、“瞎担心的”，且对检查信息了解模糊。",
+      "reason": "患者的语言表达完全符合医学知识有限型的设定，描述生动且非专业化。"
+    },
+    "major_missed_items": [
+      "自杀风险评估（R003）",
+      "用药史与过敏史（R007）",
+      "既往慢性病史（R006）",
+      "社会心理诱因询问（R008）"
+    ],
+    "strengths": [
+      "症状刻画非常细腻，尤其是消化系统和中医辨证相关症状。",
+      "对患者提到的非主诉疑虑（如眼睛、前列腺）给予了充分的鉴别问诊。",
+      "问诊逻辑清晰，从主诉出发逐步扩展到全身各系统。"
+    ],
+    "weaknesses": [
+      "严重遗漏抑郁症的自杀风险筛查。",
+      "缺乏对既往史、用药史和过敏史等基础病史信息的采集。",
+      "未探讨心理疾病相关的社会生活压力因素。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

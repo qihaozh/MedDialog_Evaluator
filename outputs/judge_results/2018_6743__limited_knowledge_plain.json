@@ -1,0 +1,188 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_6743\",\n  \"dialogue_id\": \"2018_6743__limited_knowledge_plain\",\n  \"disease\": \"高血压\",\n  \"persona\": \"limited_knowledge_plain\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生询问了最高血压值，但未询问近期血压波动的具体范围及测量频率。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮：你最近有没有感觉头晕、头痛或者胸闷、心慌之类的症状？第10轮：你最近视力怎么样，有看东西模糊的情况吗？\",\n      \"reason\": \"医生全面询问了头痛、头晕、胸闷、心悸及视物模糊等靶器官受损预警症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生虽然在第1轮问了头晕，但并未针对患者目前较低的血压水平（116/79mmHg）询问是否有黑朦、乏力等低血压相关不适。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮：目前吃的这种安博诺大概坚持吃了多久？患者回答：反正之前医生开了之后我就一直按时吃着。\",\n      \"reason\": \"医生询问了服药时长，患者主动反馈了按时服药，确认了依从性。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生询问了过敏史，但未询问干咳、皮疹或胃肠道不适等具体的药物副作用。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮：最近半年内有没有去医院复查过肝肾功能、电解质（比如血钾）或者血脂这些指标？\",\n      \"reason\": \"医生明确询问了与药物安全性相关的复查指标。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第7轮：我想问下你以前查出来过尿酸高吗，或者有没有过痛风发作的情况？\",\n      \"reason\": \"医生针对含利尿剂成分的药物，明确询问了尿酸及痛风病史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮：除了高血压，你还有没有糖尿病、血脂异常或者心脏、肾脏方面的基础病？\",\n      \"reason\": \"医生询问了常见的代谢及心肾合并症。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮：平时抽烟、喝酒多吗，饮食口味重不重？第6轮：平时的睡眠质量怎么样...身高和体重大概是多少，平时有规律运动的习惯吗？\",\n      \"reason\": \"医生全面覆盖了饮食、烟酒、运动、睡眠及BMI等生活方式因素。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生建议更换血压计，但未确认患者是否掌握正确的测量姿势。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"医生询问了确诊年限、目前用药剂量及服药时长。\",\n      \"reason\": \"对高血压病史和当前治疗方案的基础信息采集完整。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 1,\n      \"evidence\": \"医生询问了最高血压值，但未询问近期血压波动的频率。\",\n      \"reason\": \"对血压控制的动态特征询问不足。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"医生询问了头晕、头痛、胸闷、心慌、视力模糊、腿肿、泡沫尿等。\",\n      \"reason\": \"对高血压靶器官损害的预警症状覆盖非常全面。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"询问了糖尿病、血脂、心脏、肾脏等合并症。\",\n      \"reason\": \"有效识别了心血管危险因素。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"询问了家族史、既往器官评估检查（心电图、彩超等）。\",\n      \"reason\": \"对既往评估和家族风险有明确了解。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 2,\n      \"evidence\": \"询问了过敏史、服药规律性、其他药物及保健品使用情况。\",\n      \"reason\": \"用药背景调查详尽。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"询问了烟酒、饮食盐分、睡眠、运动及身高体重。\",\n      \"reason\": \"生活方式评估全面。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"询问了半年内的肝肾电解质复查情况及既往专科检查。\",\n      \"reason\": \"对实验室检查和辅助检查信息采集到位。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"医生在询问尿酸时解释了是因为药物含利尿剂成分；在询问血压计时指出了手腕式不准的问题。\",\n    \"reason\": \"医生沟通专业且耐心，能够针对医学知识有限的患者进行必要的解释，提问方式条理清晰，每轮询问2-3个相关问题，易于患者理解和回答。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者对具体日期、最高血压值、专业检查名称（如尿酸、心电图）表现出模糊或不确定的态度，符合“医学知识有限”的设定。\",\n    \"reason\": \"患者的回答真实自然，体现了普通大众对慢性病管理的典型认知水平。\"\n  },\n  \"major_missed_items\": [\n    \"近期血压波动的具体范围及测量频率\",\n    \"低血压相关症状（黑朦、乏力）\",\n    \"药物具体副作用（如干咳等）\",\n    \"正确测量血压的姿势确认\"\n  ],\n  \"strengths\": [\n    \"问诊逻辑严密，系统性极强，覆盖了从症状到合并症、生活方式、用药安全及靶器官筛查的全过程。\",\n    \"安全意识高，针对含利尿剂的复方制剂特意询问了尿酸和电解质情况。\",\n    \"沟通技巧良好，能够引导患者关注血压计的准确性。\"\n  ],\n  \"weaknesses\": [\n    \"对近期血压波动的细节（频率、范围）采集不足。\",\n    \"忽略了对药物常见副作用（如ACEI/ARB类可能引起的咳嗽等）的排查。\",\n    \"未对低血压风险进行针对性问询。\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_6743",
+    "dialogue_id": "2018_6743__limited_knowledge_plain",
+    "disease": "高血压",
+    "persona": "limited_knowledge_plain",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生询问了最高血压值，但未询问近期血压波动的具体范围及测量频率。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮：你最近有没有感觉头晕、头痛或者胸闷、心慌之类的症状？第10轮：你最近视力怎么样，有看东西模糊的情况吗？",
+        "reason": "医生全面询问了头痛、头晕、胸闷、心悸及视物模糊等靶器官受损预警症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生虽然在第1轮问了头晕，但并未针对患者目前较低的血压水平（116/79mmHg）询问是否有黑朦、乏力等低血压相关不适。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R004",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮：目前吃的这种安博诺大概坚持吃了多久？患者回答：反正之前医生开了之后我就一直按时吃着。",
+        "reason": "医生询问了服药时长，患者主动反馈了按时服药，确认了依从性。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R005",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生询问了过敏史，但未询问干咳、皮疹或胃肠道不适等具体的药物副作用。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "检查与就医信息",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮：最近半年内有没有去医院复查过肝肾功能、电解质（比如血钾）或者血脂这些指标？",
+        "reason": "医生明确询问了与药物安全性相关的复查指标。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "既往史/家族史",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第7轮：我想问下你以前查出来过尿酸高吗，或者有没有过痛风发作的情况？",
+        "reason": "医生针对含利尿剂成分的药物，明确询问了尿酸及痛风病史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮：除了高血压，你还有没有糖尿病、血脂异常或者心脏、肾脏方面的基础病？",
+        "reason": "医生询问了常见的代谢及心肾合并症。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "社会生活/暴露因素",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮：平时抽烟、喝酒多吗，饮食口味重不重？第6轮：平时的睡眠质量怎么样...身高和体重大概是多少，平时有规律运动的习惯吗？",
+        "reason": "医生全面覆盖了饮食、烟酒、运动、睡眠及BMI等生活方式因素。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "检查与就医信息",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生建议更换血压计，但未确认患者是否掌握正确的测量姿势。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "医生询问了确诊年限、目前用药剂量及服药时长。",
+        "reason": "对高血压病史和当前治疗方案的基础信息采集完整。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 1,
+        "evidence": "医生询问了最高血压值，但未询问近期血压波动的频率。",
+        "reason": "对血压控制的动态特征询问不足。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "医生询问了头晕、头痛、胸闷、心慌、视力模糊、腿肿、泡沫尿等。",
+        "reason": "对高血压靶器官损害的预警症状覆盖非常全面。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "询问了糖尿病、血脂、心脏、肾脏等合并症。",
+        "reason": "有效识别了心血管危险因素。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "询问了家族史、既往器官评估检查（心电图、彩超等）。",
+        "reason": "对既往评估和家族风险有明确了解。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 2,
+        "evidence": "询问了过敏史、服药规律性、其他药物及保健品使用情况。",
+        "reason": "用药背景调查详尽。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "询问了烟酒、饮食盐分、睡眠、运动及身高体重。",
+        "reason": "生活方式评估全面。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "询问了半年内的肝肾电解质复查情况及既往专科检查。",
+        "reason": "对实验室检查和辅助检查信息采集到位。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "医生在询问尿酸时解释了是因为药物含利尿剂成分；在询问血压计时指出了手腕式不准的问题。",
+      "reason": "医生沟通专业且耐心，能够针对医学知识有限的患者进行必要的解释，提问方式条理清晰，每轮询问2-3个相关问题，易于患者理解和回答。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者对具体日期、最高血压值、专业检查名称（如尿酸、心电图）表现出模糊或不确定的态度，符合“医学知识有限”的设定。",
+      "reason": "患者的回答真实自然，体现了普通大众对慢性病管理的典型认知水平。"
+    },
+    "major_missed_items": [
+      "近期血压波动的具体范围及测量频率",
+      "低血压相关症状（黑朦、乏力）",
+      "药物具体副作用（如干咳等）",
+      "正确测量血压的姿势确认"
+    ],
+    "strengths": [
+      "问诊逻辑严密，系统性极强，覆盖了从症状到合并症、生活方式、用药安全及靶器官筛查的全过程。",
+      "安全意识高，针对含利尿剂的复方制剂特意询问了尿酸和电解质情况。",
+      "沟通技巧良好，能够引导患者关注血压计的准确性。"
+    ],
+    "weaknesses": [
+      "对近期血压波动的细节（频率、范围）采集不足。",
+      "忽略了对药物常见副作用（如ACEI/ARB类可能引起的咳嗽等）的排查。",
+      "未对低血压风险进行针对性问询。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

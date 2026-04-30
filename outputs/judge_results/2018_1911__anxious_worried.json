@@ -1,0 +1,187 @@
+{
+  "raw_response": "```json\n{\n  \"case_id\": \"2018_1911\",\n  \"dialogue_id\": \"2018_1911__anxious_worried\",\n  \"disease\": \"痤疮\",\n  \"persona\": \"anxious_worried\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮：你脸上的这些痘痘出现多长时间了？目前主要是红色的硬疙瘩，还是会有白色的脓头，或者摸起来比较深且疼的大囊肿？第2轮：除了面部，你的胸前或者后背有没有长这种痘痘？\",\n      \"reason\": \"医生询问了持续时间、皮损形态（红疙瘩、脓头、囊肿）以及分布范围（胸前、后背）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮：如果你是女性，月经前痘痘会比平时更严重吗？患者：我是男的。\",\n      \"reason\": \"医生通过询问性别及月经相关情况进行了初步筛查，确认患者为男性后，无需进一步询问备孕或怀孕情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第5轮：你最近一次复查肝功能（转氨酶）和乙肝病毒定量是什么时候，结果还记得吗？\",\n      \"reason\": \"医生询问了病毒定量，但完全遗漏了询问“既往抗病毒治疗情况”，这对于评估乙肝患者的用药风险至关重要。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮：你最近一次复查肝功能（转氨酶）和乙肝病毒定量是什么时候，结果还记得吗？\",\n      \"reason\": \"医生明确询问了近期肝功能（转氨酶）的检测结果。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮：以前有没有过药物过敏？\",\n      \"reason\": \"医生询问了药物过敏史，虽然未特指四环素类，但在问诊语境下已覆盖核心安全筛查。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问乏力、食欲减退、尿黄或肝区不适等肝炎活动相关的危险信号。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮：如果你是女性，月经前痘痘会比平时更严重吗？患者：我是男的。\",\n      \"reason\": \"医生尝试通过月经情况进行鉴别诊断，确认患者为男性后排除此项。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第7轮：平时有没有抽烟、喝酒的习惯？\",\n      \"reason\": \"医生明确询问了患者的饮酒习惯。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮：你之前涂的那两种药效果怎么样？第6轮：你之前用的那两种外用药一共坚持涂了多久？涂完后局部皮肤有没有出现过明显的发红、刺痛或者脱皮的情况？\",\n      \"reason\": \"医生详细询问了外用药的使用时长、疗效反馈及副作用。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第7轮：除了目前用的这两种外用药，你以前还尝试过其他口服药吗？\",\n      \"reason\": \"医生仅询问了既往口服药，未询问目前是否正在服用其他药物、中药或保健品，这在肝病背景下对评估药物相互作用很重要。\",\n      \"confidence\": 0.9\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮询问了痘痘出现的时间和具体形态。\",\n      \"reason\": \"医生在第一轮就清晰地界定了主诉的时间和性质。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第1、2、9、10轮分别询问了皮损形态、分布范围、粉刺情况及具体部位。\",\n      \"reason\": \"对痤疮的症状描述非常详尽，涵盖了形态、分布和伴随的粉刺。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 1,\n      \"evidence\": \"第5轮询问了肠胃对抗生素的耐受性。\",\n      \"reason\": \"询问了用药相关的胃肠风险，但完全忽略了肝病背景下的全身危险信号（如乏力、尿黄）。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"第4轮询问性别/月经，第8轮询问家族史，第10轮询问饮食习惯。\",\n      \"reason\": \"从内分泌、遗传、饮食等多个维度进行了鉴别和诱因排查。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"第5轮询问了乙肝病史相关的肝功能和病毒定量，第8轮询问了家族肝病史。\",\n      \"reason\": \"医生高度关注患者的乙肝背景，并据此提出了化验要求。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 2,\n      \"evidence\": \"第3轮询问过敏史，第3、6、7轮详细询问了内外用药史。\",\n      \"reason\": \"用药史询问全面，包括了疗效、时长和副作用。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"第2轮询问熬夜压力，第7轮询问烟酒，第8轮询问洁面习惯，第10轮询问甜食摄入。\",\n      \"reason\": \"生活方式询问非常细致，涵盖了痤疮相关的多个生活因素。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"第5轮询问了肝功能和病毒定量的结果。\",\n      \"reason\": \"明确询问了与用药安全直接相关的实验室检查信息。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 4,\n    \"evidence\": \"医生在第5轮解释了为何需要查肝功（考虑内服药安全），在第6轮针对患者担心的化验准确性给出了空腹建议。\",\n    \"reason\": \"医生能够针对患者对“肝脏健康”和“留疤”的焦虑给予解释和指导，体现了较好的沟通适配性，但安慰语言可以更具同理心。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者多次提到“特别担心”、“真的很焦虑”、“怕留一脸坑”、“担心肝脏出了大毛病”，并反复询问是否伤肝。\",\n    \"reason\": \"患者完美契合了“焦虑担忧型”人格，对病情预后和身体内部健康表现出高度的紧张感。\"\n  },\n  \"major_missed_items\": [\n    \"未询问既往乙肝抗病毒治疗情况\",\n    \"未询问肝炎活动相关的危险信号（乏力、食欲减退、尿黄等）\",\n    \"未询问目前是否正在服用中药或保健品\"\n  ],\n  \"strengths\": [\n    \"症状特征询问非常全面，包括皮损形态、分布、粉刺类型等\",\n    \"生活方式诱因排查细致，涵盖了饮食、烟酒、洁面、作息等\",\n    \"具备极强的用药安全意识，在乙肝背景下坚持先查肝功再开药\"\n  ],\n  \"weaknesses\": [\n    \"在肝病专科背景下，对肝脏相关危险信号的问诊缺失\",\n    \"对既往乙肝治疗史的采集不完整\",\n    \"未排查可能存在的药物/保健品相互作用\"\n  ],\n  \"judge_confidence\": 0.95\n}\n```",
+  "parsed": {
+    "case_id": "2018_1911",
+    "dialogue_id": "2018_1911__anxious_worried",
+    "disease": "痤疮",
+    "persona": "anxious_worried",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮：你脸上的这些痘痘出现多长时间了？目前主要是红色的硬疙瘩，还是会有白色的脓头，或者摸起来比较深且疼的大囊肿？第2轮：除了面部，你的胸前或者后背有没有长这种痘痘？",
+        "reason": "医生询问了持续时间、皮损形态（红疙瘩、脓头、囊肿）以及分布范围（胸前、后背）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "特殊人群因素",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮：如果你是女性，月经前痘痘会比平时更严重吗？患者：我是男的。",
+        "reason": "医生通过询问性别及月经相关情况进行了初步筛查，确认患者为男性后，无需进一步询问备孕或怀孕情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "既往史/家族史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第5轮：你最近一次复查肝功能（转氨酶）和乙肝病毒定量是什么时候，结果还记得吗？",
+        "reason": "医生询问了病毒定量，但完全遗漏了询问“既往抗病毒治疗情况”，这对于评估乙肝患者的用药风险至关重要。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R004",
+        "category": "检查与就医信息",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮：你最近一次复查肝功能（转氨酶）和乙肝病毒定量是什么时候，结果还记得吗？",
+        "reason": "医生明确询问了近期肝功能（转氨酶）的检测结果。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮：以前有没有过药物过敏？",
+        "reason": "医生询问了药物过敏史，虽然未特指四环素类，但在问诊语境下已覆盖核心安全筛查。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R006",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问乏力、食欲减退、尿黄或肝区不适等肝炎活动相关的危险信号。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "鉴别诊断",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮：如果你是女性，月经前痘痘会比平时更严重吗？患者：我是男的。",
+        "reason": "医生尝试通过月经情况进行鉴别诊断，确认患者为男性后排除此项。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "社会生活/暴露因素",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第7轮：平时有没有抽烟、喝酒的习惯？",
+        "reason": "医生明确询问了患者的饮酒习惯。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮：你之前涂的那两种药效果怎么样？第6轮：你之前用的那两种外用药一共坚持涂了多久？涂完后局部皮肤有没有出现过明显的发红、刺痛或者脱皮的情况？",
+        "reason": "医生详细询问了外用药的使用时长、疗效反馈及副作用。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第7轮：除了目前用的这两种外用药，你以前还尝试过其他口服药吗？",
+        "reason": "医生仅询问了既往口服药，未询问目前是否正在服用其他药物、中药或保健品，这在肝病背景下对评估药物相互作用很重要。",
+        "confidence": 0.9
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮询问了痘痘出现的时间和具体形态。",
+        "reason": "医生在第一轮就清晰地界定了主诉的时间和性质。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第1、2、9、10轮分别询问了皮损形态、分布范围、粉刺情况及具体部位。",
+        "reason": "对痤疮的症状描述非常详尽，涵盖了形态、分布和伴随的粉刺。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 1,
+        "evidence": "第5轮询问了肠胃对抗生素的耐受性。",
+        "reason": "询问了用药相关的胃肠风险，但完全忽略了肝病背景下的全身危险信号（如乏力、尿黄）。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "第4轮询问性别/月经，第8轮询问家族史，第10轮询问饮食习惯。",
+        "reason": "从内分泌、遗传、饮食等多个维度进行了鉴别和诱因排查。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "第5轮询问了乙肝病史相关的肝功能和病毒定量，第8轮询问了家族肝病史。",
+        "reason": "医生高度关注患者的乙肝背景，并据此提出了化验要求。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 2,
+        "evidence": "第3轮询问过敏史，第3、6、7轮详细询问了内外用药史。",
+        "reason": "用药史询问全面，包括了疗效、时长和副作用。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "第2轮询问熬夜压力，第7轮询问烟酒，第8轮询问洁面习惯，第10轮询问甜食摄入。",
+        "reason": "生活方式询问非常细致，涵盖了痤疮相关的多个生活因素。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "第5轮询问了肝功能和病毒定量的结果。",
+        "reason": "明确询问了与用药安全直接相关的实验室检查信息。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 4,
+      "evidence": "医生在第5轮解释了为何需要查肝功（考虑内服药安全），在第6轮针对患者担心的化验准确性给出了空腹建议。",
+      "reason": "医生能够针对患者对“肝脏健康”和“留疤”的焦虑给予解释和指导，体现了较好的沟通适配性，但安慰语言可以更具同理心。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者多次提到“特别担心”、“真的很焦虑”、“怕留一脸坑”、“担心肝脏出了大毛病”，并反复询问是否伤肝。",
+      "reason": "患者完美契合了“焦虑担忧型”人格，对病情预后和身体内部健康表现出高度的紧张感。"
+    },
+    "major_missed_items": [
+      "未询问既往乙肝抗病毒治疗情况",
+      "未询问肝炎活动相关的危险信号（乏力、食欲减退、尿黄等）",
+      "未询问目前是否正在服用中药或保健品"
+    ],
+    "strengths": [
+      "症状特征询问非常全面，包括皮损形态、分布、粉刺类型等",
+      "生活方式诱因排查细致，涵盖了饮食、烟酒、洁面、作息等",
+      "具备极强的用药安全意识，在乙肝背景下坚持先查肝功再开药"
+    ],
+    "weaknesses": [
+      "在肝病专科背景下，对肝脏相关危险信号的问诊缺失",
+      "对既往乙肝治疗史的采集不完整",
+      "未排查可能存在的药物/保健品相互作用"
+    ],
+    "judge_confidence": 0.95
+  }
+}

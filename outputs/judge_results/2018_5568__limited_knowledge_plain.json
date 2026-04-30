@@ -1,0 +1,186 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_5568\",\n  \"dialogue_id\": \"2018_5568__limited_knowledge_plain\",\n  \"disease\": \"关节痛\",\n  \"persona\": \"limited_knowledge_plain\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问“具体是哪些部位的关节在痛”，第3轮询问“身体其他部位的关节，比如肩膀、膝盖或者脚趾，有没有出现过类似的疼痛或肿胀”。\",\n      \"reason\": \"医生明确询问了关节痛的具体部位，并排查了全身多处关节，确认了受累范围。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问“这种情况持续多久了？”，患者回答“快半年了”。\",\n      \"reason\": \"医生询问了症状持续时长，确认了病程超过6周，属于慢性病程。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮医生询问“早上起来的时候会不会觉得手指僵硬，需要活动好一会儿才能缓解？”，患者回答“得反复活动个半个来钟头才能好转”。\",\n      \"reason\": \"医生询问了晨僵现象及其持续时间，虽然患者回答为半小时，但医生已完成确认任务。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮医生询问“这些关节平时有没有红肿的情况？”，第4轮询问“疼痛缓解的情况怎么样？”，第8轮询问“手指关节的形状有没有发生改变”。\",\n      \"reason\": \"医生询问了红肿、剧烈疼痛及关节畸形等关键体征。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮医生询问“这段时间有没有出现过发烧”，第1轮和第9轮涉及了“没力气”和“使不上劲”的描述。\",\n      \"reason\": \"医生询问了发热等全身性症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮医生询问“皮肤起红疹或者嘴巴里经常溃疡的情况”。\",\n      \"reason\": \"医生明确询问了皮疹和口腔溃疡等结缔组织病的皮肤粘膜表现。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第10轮医生询问“有没有觉得口干得厉害，或者眼睛总是有干涩、像进沙子一样的感觉”。\",\n      \"reason\": \"医生针对干燥综合征的典型症状进行了筛查。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮医生询问“之前给您开的西乐葆，您服用后疼痛缓解的情况怎么样？另外，吃这个药期间胃肠道有没有觉得不舒服？”\",\n      \"reason\": \"医生评估了西乐葆的疗效及胃肠道副作用。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"整段对话中未提及任何关于类风湿因子、血沉、尿酸或影像学检查的询问。\",\n      \"reason\": \"医生完全遗漏了对既往实验室检查和影像学检查结果的询问。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第6轮医生询问“您的直系亲属中……有没有人也患类风湿关节炎或其他类似的关节疾病？”\",\n      \"reason\": \"医生询问了相关的家族遗传病史。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮明确了部位（手指、手腕）和时长（半年），第3轮排查了其他关节。\",\n      \"reason\": \"医生对主诉的部位、性质、持续时间进行了充分澄清。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"询问了晨僵（第2轮）、红肿（第2轮）、活动与休息对疼痛的影响（第9轮）。\",\n      \"reason\": \"对炎症性关节痛的特征（晨僵、活动后缓解）进行了深入挖掘。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"询问了发热（第5轮）、关节红肿（第2轮）及功能受限（第1轮）。\",\n      \"reason\": \"覆盖了主要的全身及局部危险信号。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"询问了皮疹、溃疡（第5轮）、眼干口干（第10轮）及家族史（第6轮）。\",\n      \"reason\": \"通过伴随症状有效地进行了系统性红斑狼疮、干燥综合征等疾病的鉴别。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"询问了高血压、糖尿病、心肾疾病（第7轮）及吸烟史（第8轮）。\",\n      \"reason\": \"既往史和生活习惯询问较为全面。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"询问了西乐葆的疗效和副作用（第4轮），但未询问药物过敏史。\",\n      \"reason\": \"对特定药物的评估很好，但缺乏常规的过敏史询问。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 1,\n      \"evidence\": \"询问了吸烟史（第8轮）。\",\n      \"reason\": \"询问了吸烟，但未涉及职业（患者提到干活）等其他社会因素。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 0,\n      \"evidence\": \"对话中完全没有涉及既往检查结果。\",\n      \"reason\": \"医生未询问任何化验或影像学检查信息。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"医生使用了“腰子”指代肾脏，询问方式通俗易懂，如“像被粘住了一样”描述晨僵。\",\n    \"reason\": \"医生非常成功地适配了医学知识有限型患者，语言平实，沟通顺畅。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者使用“闹心”、“腰子”、“使不上劲”等口语化表达，且对病情的描述符合非专业人士的观察。\",\n    \"reason\": \"患者表现完全符合设定，语言风格一致。\"\n  },\n  \"major_missed_items\": [\n    \"既往实验室检查（如类风湿因子、抗CCP抗体、血沉等）\",\n    \"既往影像学检查（如手部X线）\",\n    \"药物过敏史\"\n  ],\n  \"strengths\": [\n    \"对关节痛的炎症性特征（晨僵时间、活动后缓解）询问非常专业且细致。\",\n    \"鉴别诊断思路清晰，覆盖了风湿科常见的多种伴随症状。\",\n    \"沟通语言非常接地气，适合患者人格。\"\n  ],\n  \"weaknesses\": [\n    \"完全忽略了对既往检查信息的采集，这在复诊或慢性病管理中非常重要。\",\n    \"未询问药物过敏史。\"\n  ],\n  \"judge_confidence\": 1.0\n}",
+  "parsed": {
+    "case_id": "2018_5568",
+    "dialogue_id": "2018_5568__limited_knowledge_plain",
+    "disease": "关节痛",
+    "persona": "limited_knowledge_plain",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问“具体是哪些部位的关节在痛”，第3轮询问“身体其他部位的关节，比如肩膀、膝盖或者脚趾，有没有出现过类似的疼痛或肿胀”。",
+        "reason": "医生明确询问了关节痛的具体部位，并排查了全身多处关节，确认了受累范围。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问“这种情况持续多久了？”，患者回答“快半年了”。",
+        "reason": "医生询问了症状持续时长，确认了病程超过6周，属于慢性病程。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮医生询问“早上起来的时候会不会觉得手指僵硬，需要活动好一会儿才能缓解？”，患者回答“得反复活动个半个来钟头才能好转”。",
+        "reason": "医生询问了晨僵现象及其持续时间，虽然患者回答为半小时，但医生已完成确认任务。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮医生询问“这些关节平时有没有红肿的情况？”，第4轮询问“疼痛缓解的情况怎么样？”，第8轮询问“手指关节的形状有没有发生改变”。",
+        "reason": "医生询问了红肿、剧烈疼痛及关节畸形等关键体征。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮医生询问“这段时间有没有出现过发烧”，第1轮和第9轮涉及了“没力气”和“使不上劲”的描述。",
+        "reason": "医生询问了发热等全身性症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮医生询问“皮肤起红疹或者嘴巴里经常溃疡的情况”。",
+        "reason": "医生明确询问了皮疹和口腔溃疡等结缔组织病的皮肤粘膜表现。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第10轮医生询问“有没有觉得口干得厉害，或者眼睛总是有干涩、像进沙子一样的感觉”。",
+        "reason": "医生针对干燥综合征的典型症状进行了筛查。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮医生询问“之前给您开的西乐葆，您服用后疼痛缓解的情况怎么样？另外，吃这个药期间胃肠道有没有觉得不舒服？”",
+        "reason": "医生评估了西乐葆的疗效及胃肠道副作用。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "整段对话中未提及任何关于类风湿因子、血沉、尿酸或影像学检查的询问。",
+        "reason": "医生完全遗漏了对既往实验室检查和影像学检查结果的询问。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "既往史/家族史",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第6轮医生询问“您的直系亲属中……有没有人也患类风湿关节炎或其他类似的关节疾病？”",
+        "reason": "医生询问了相关的家族遗传病史。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮明确了部位（手指、手腕）和时长（半年），第3轮排查了其他关节。",
+        "reason": "医生对主诉的部位、性质、持续时间进行了充分澄清。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "询问了晨僵（第2轮）、红肿（第2轮）、活动与休息对疼痛的影响（第9轮）。",
+        "reason": "对炎症性关节痛的特征（晨僵、活动后缓解）进行了深入挖掘。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "询问了发热（第5轮）、关节红肿（第2轮）及功能受限（第1轮）。",
+        "reason": "覆盖了主要的全身及局部危险信号。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "询问了皮疹、溃疡（第5轮）、眼干口干（第10轮）及家族史（第6轮）。",
+        "reason": "通过伴随症状有效地进行了系统性红斑狼疮、干燥综合征等疾病的鉴别。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "询问了高血压、糖尿病、心肾疾病（第7轮）及吸烟史（第8轮）。",
+        "reason": "既往史和生活习惯询问较为全面。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "询问了西乐葆的疗效和副作用（第4轮），但未询问药物过敏史。",
+        "reason": "对特定药物的评估很好，但缺乏常规的过敏史询问。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 1,
+        "evidence": "询问了吸烟史（第8轮）。",
+        "reason": "询问了吸烟，但未涉及职业（患者提到干活）等其他社会因素。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 0,
+        "evidence": "对话中完全没有涉及既往检查结果。",
+        "reason": "医生未询问任何化验或影像学检查信息。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "医生使用了“腰子”指代肾脏，询问方式通俗易懂，如“像被粘住了一样”描述晨僵。",
+      "reason": "医生非常成功地适配了医学知识有限型患者，语言平实，沟通顺畅。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者使用“闹心”、“腰子”、“使不上劲”等口语化表达，且对病情的描述符合非专业人士的观察。",
+      "reason": "患者表现完全符合设定，语言风格一致。"
+    },
+    "major_missed_items": [
+      "既往实验室检查（如类风湿因子、抗CCP抗体、血沉等）",
+      "既往影像学检查（如手部X线）",
+      "药物过敏史"
+    ],
+    "strengths": [
+      "对关节痛的炎症性特征（晨僵时间、活动后缓解）询问非常专业且细致。",
+      "鉴别诊断思路清晰，覆盖了风湿科常见的多种伴随症状。",
+      "沟通语言非常接地气，适合患者人格。"
+    ],
+    "weaknesses": [
+      "完全忽略了对既往检查信息的采集，这在复诊或慢性病管理中非常重要。",
+      "未询问药物过敏史。"
+    ],
+    "judge_confidence": 1.0
+  }
+}

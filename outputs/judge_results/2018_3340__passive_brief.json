@@ -1,0 +1,185 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_3340\",\n  \"dialogue_id\": \"2018_3340__passive_brief\",\n  \"disease\": \"高血压；慢性肾炎\",\n  \"persona\": \"passive_brief\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮 医生：既然尿微量白蛋白偏高，你最近血压在家测量的情况稳定吗？具体数值大概是多少？\",\n      \"reason\": \"医生明确询问了血压的具体数值。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"对话中完全没有提及末次月经或妊娠相关询问，考虑到患者在妇幼保健院就诊且使用了普利类禁忌药物，此项遗漏较为严重。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮、第4轮、第5轮、第7轮对话中，医生分别核实了雷米普利（剂量1片/天）、护肝片、黄芪粉、罗盖全的使用情况。\",\n      \"reason\": \"医生对患者目前及既往的多种药物进行了详细的核对。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮 医生：另外，近期有没有查过24小时尿蛋白定量？\",\n      \"reason\": \"医生明确询问了24小时尿蛋白定量这一关键指标。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮 医生：之前你提到过尿道口不舒服、尿频的情况，最近还有吗？第2轮询问了发烧情况。\",\n      \"reason\": \"医生针对尿路感染相关的尿频、尿道不适及发热进行了询问。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮 医生：比如下肢有没有浮肿，尿里的泡沫有没有明显增多，或者平时尿量有没有明显变化？\",\n      \"reason\": \"医生在首轮即询问了水肿和尿量变化。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第7轮询问了头晕，第9轮询问了恶心、想吐。\",\n      \"reason\": \"医生询问了恶心、呕吐、头晕等可能预示病情恶化的症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第6轮 医生：尤其是盐分和蛋白质的摄入，还是按照之前要求的低盐低蛋白饮食在做吗？\",\n      \"reason\": \"医生详细询问了饮食控制情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问糖尿病、系统性红斑狼疮等继发性肾病病史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"伴随症状\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第7轮 医生：平时会不会觉得容易疲劳、头晕... 第8轮询问了血红蛋白。\",\n      \"reason\": \"医生询问了疲劳、头晕等贫血相关症状，并试图核实血红蛋白指标。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"医生在第1轮通过化验单结果切入，询问近期身体不适感，有效引导了主诉。\",\n      \"reason\": \"主诉引导清晰，结合了客观检查结果。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"医生详细询问了尿量、泡沫尿、水肿、血压数值、起夜次数等。\",\n      \"reason\": \"对肾病和高血压的核心症状询问非常全面。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"询问了恶心、呕吐、头晕、乏力等症状。\",\n      \"reason\": \"覆盖了尿毒症早期及高血压相关的危险信号。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"询问了尿路感染相关症状，但未涉及继发性肾病的鉴别。\",\n      \"reason\": \"部分覆盖，但对病因学的鉴别不足。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 1,\n      \"evidence\": \"医生详细核对了用药史，但完全遗漏了妊娠状态这一重大风险点。\",\n      \"reason\": \"用药史核对极佳，但妊娠风险遗漏严重。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 2,\n      \"evidence\": \"详细询问了雷米普利、护肝片、黄芪、罗盖全，并询问了普利类药物的干咳副作用。\",\n      \"reason\": \"用药核查非常细致，包括了剂量和副作用。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"明确询问了低盐低蛋白饮食的执行情况。\",\n      \"reason\": \"对慢性肾病患者的饮食管理询问到位。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"询问了24小时尿蛋白、肌酐、血钾、血红蛋白、肝功能等。\",\n      \"reason\": \"对实验室检查指标的追踪非常专业且全面。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"医生面对“被动简短型”患者，采用了大量具体的闭合式问题（如“具体数值是多少”、“有没有向上或向下的箭头”），并耐心解释为什么需要这些信息。\",\n    \"reason\": \"医生非常成功地通过结构化提问引导患者提供了关键信息，适配度极高。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者回答简短，多次表示“看不大懂”、“没怎么留意”、“不清楚”，符合被动简短型的设定。\",\n    \"reason\": \"患者表现始终如一，没有主动提供额外信息，完全符合人格设定。\"\n  },\n  \"major_missed_items\": [\n    \"妊娠状态确认（末次月经/妊娠试验）\",\n    \"继发性肾病病史（糖尿病、红斑狼疮等）\"\n  ],\n  \"strengths\": [\n    \"用药史核对极其详尽，包括了剂量、频次及特定副作用（干咳）。\",\n    \"对实验室指标的追问非常专业，能够引导看不懂化验单的患者通过“箭头”提供信息。\",\n    \"饮食控制情况询问具体。\"\n  ],\n  \"weaknesses\": [\n    \"在妇科背景下，对使用普利类药物的育龄女性未确认妊娠状态，存在严重用药安全隐患。\",\n    \"缺乏对慢性肾炎病因（继发性因素）的探寻。\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_3340",
+    "dialogue_id": "2018_3340__passive_brief",
+    "disease": "高血压；慢性肾炎",
+    "persona": "passive_brief",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮 医生：既然尿微量白蛋白偏高，你最近血压在家测量的情况稳定吗？具体数值大概是多少？",
+        "reason": "医生明确询问了血压的具体数值。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "特殊人群因素",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "对话中完全没有提及末次月经或妊娠相关询问，考虑到患者在妇幼保健院就诊且使用了普利类禁忌药物，此项遗漏较为严重。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮、第4轮、第5轮、第7轮对话中，医生分别核实了雷米普利（剂量1片/天）、护肝片、黄芪粉、罗盖全的使用情况。",
+        "reason": "医生对患者目前及既往的多种药物进行了详细的核对。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "检查与就医信息",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮 医生：另外，近期有没有查过24小时尿蛋白定量？",
+        "reason": "医生明确询问了24小时尿蛋白定量这一关键指标。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮 医生：之前你提到过尿道口不舒服、尿频的情况，最近还有吗？第2轮询问了发烧情况。",
+        "reason": "医生针对尿路感染相关的尿频、尿道不适及发热进行了询问。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮 医生：比如下肢有没有浮肿，尿里的泡沫有没有明显增多，或者平时尿量有没有明显变化？",
+        "reason": "医生在首轮即询问了水肿和尿量变化。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第7轮询问了头晕，第9轮询问了恶心、想吐。",
+        "reason": "医生询问了恶心、呕吐、头晕等可能预示病情恶化的症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "社会生活/暴露因素",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第6轮 医生：尤其是盐分和蛋白质的摄入，还是按照之前要求的低盐低蛋白饮食在做吗？",
+        "reason": "医生详细询问了饮食控制情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问糖尿病、系统性红斑狼疮等继发性肾病病史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "伴随症状",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第7轮 医生：平时会不会觉得容易疲劳、头晕... 第8轮询问了血红蛋白。",
+        "reason": "医生询问了疲劳、头晕等贫血相关症状，并试图核实血红蛋白指标。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "医生在第1轮通过化验单结果切入，询问近期身体不适感，有效引导了主诉。",
+        "reason": "主诉引导清晰，结合了客观检查结果。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "医生详细询问了尿量、泡沫尿、水肿、血压数值、起夜次数等。",
+        "reason": "对肾病和高血压的核心症状询问非常全面。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "询问了恶心、呕吐、头晕、乏力等症状。",
+        "reason": "覆盖了尿毒症早期及高血压相关的危险信号。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "询问了尿路感染相关症状，但未涉及继发性肾病的鉴别。",
+        "reason": "部分覆盖，但对病因学的鉴别不足。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 1,
+        "evidence": "医生详细核对了用药史，但完全遗漏了妊娠状态这一重大风险点。",
+        "reason": "用药史核对极佳，但妊娠风险遗漏严重。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 2,
+        "evidence": "详细询问了雷米普利、护肝片、黄芪、罗盖全，并询问了普利类药物的干咳副作用。",
+        "reason": "用药核查非常细致，包括了剂量和副作用。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "明确询问了低盐低蛋白饮食的执行情况。",
+        "reason": "对慢性肾病患者的饮食管理询问到位。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "询问了24小时尿蛋白、肌酐、血钾、血红蛋白、肝功能等。",
+        "reason": "对实验室检查指标的追踪非常专业且全面。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "医生面对“被动简短型”患者，采用了大量具体的闭合式问题（如“具体数值是多少”、“有没有向上或向下的箭头”），并耐心解释为什么需要这些信息。",
+      "reason": "医生非常成功地通过结构化提问引导患者提供了关键信息，适配度极高。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者回答简短，多次表示“看不大懂”、“没怎么留意”、“不清楚”，符合被动简短型的设定。",
+      "reason": "患者表现始终如一，没有主动提供额外信息，完全符合人格设定。"
+    },
+    "major_missed_items": [
+      "妊娠状态确认（末次月经/妊娠试验）",
+      "继发性肾病病史（糖尿病、红斑狼疮等）"
+    ],
+    "strengths": [
+      "用药史核对极其详尽，包括了剂量、频次及特定副作用（干咳）。",
+      "对实验室指标的追问非常专业，能够引导看不懂化验单的患者通过“箭头”提供信息。",
+      "饮食控制情况询问具体。"
+    ],
+    "weaknesses": [
+      "在妇科背景下，对使用普利类药物的育龄女性未确认妊娠状态，存在严重用药安全隐患。",
+      "缺乏对慢性肾炎病因（继发性因素）的探寻。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

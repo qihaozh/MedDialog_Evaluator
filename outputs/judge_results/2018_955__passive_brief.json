@@ -1,0 +1,186 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_955\",\n  \"dialogue_id\": \"2018_955__passive_brief\",\n  \"disease\": \"发热；胆囊炎？\",\n  \"persona\": \"passive_brief\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮，医生询问：“请问你目前发烧最高到多少度了，这种发热症状持续了几天？”\",\n      \"reason\": \"医生明确询问了发热的最高体温和持续时间。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮询问部位，第2轮询问性质（阵发性绞痛还是持续性隐痛）及放射痛，第4轮询问与进食油腻的关系。\",\n      \"reason\": \"医生全面覆盖了腹痛的部位、性质、放射痛及诱因。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"伴随症状\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮，医生询问：“有没有咳嗽、咳痰或者呼吸时胸痛的感觉？”\",\n      \"reason\": \"医生明确询问了呼吸道相关症状以排除肺部感染。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮询问恶心呕吐，第5轮询问眼白皮肤发黄及小便颜色。\",\n      \"reason\": \"医生询问了消化道症状及黄疸体征。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第5轮仅询问了“怕冷、打寒战”。\",\n      \"reason\": \"医生仅询问了寒战，未涉及意识模糊、呼吸急促、心慌或尿量减少等其他重要的全身中毒症状。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第9轮，医生询问：“这两天小便的时候有没有尿急、尿痛的感觉？”\",\n      \"reason\": \"医生询问了尿路刺激症状以排除泌尿系感染。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第6轮，医生询问：“以前有没有过类似的腹痛发作，或者体检查出过胆结石、胆囊息肉之类的病史？”\",\n      \"reason\": \"医生明确询问了既往胆囊相关病史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"整个对话中未出现过敏史询问。\",\n      \"reason\": \"医生未询问患者是否有药物过敏史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第8、9轮询问了血项检查的具体时间及原因。\",\n      \"reason\": \"医生追问了既往检查的时间背景。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"对话中未涉及不洁饮食或受凉感冒史的询问。\",\n      \"reason\": \"医生未询问可能的诱发因素。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"医生在第1轮就明确了发热的度数、时长以及腹痛的初步位置。\",\n      \"reason\": \"主诉信息采集完整。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第2轮询问疼痛性质和放射痛，第4轮询问进食影响，第7轮询问按压加重情况。\",\n      \"reason\": \"对核心症状腹痛的特征进行了多维度挖掘。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 1,\n      \"evidence\": \"询问了寒战，但未询问意识、呼吸频率、心率等全身性危险信号。\",\n      \"reason\": \"危险信号覆盖不全。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"通过询问呼吸道症状（第3轮）和泌尿道症状（第9轮）进行了有效的鉴别。\",\n      \"reason\": \"鉴别诊断思路清晰且覆盖了常见感染源。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"第6轮询问了既往胆囊病史。\",\n      \"reason\": \"既往史询问到位。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 0,\n      \"evidence\": \"全程未询问过敏史。\",\n      \"reason\": \"完全遗漏了用药安全相关的过敏史询问。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 0,\n      \"evidence\": \"未询问饮食习惯或近期受凉史。\",\n      \"reason\": \"未覆盖诱发因素。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"详细询问了血项高的时间（第8、9轮）以及既往胆囊检查结果（第6轮）。\",\n      \"reason\": \"对既往检查信息的采集非常详细。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"医生在每一轮都采用了“组合式提问”（如第1轮问体温+时长+疼痛部位，第5轮问寒战+黄疸+尿色），这种方式非常适合应对被动简短型患者，能有效提高信息获取效率。\",\n    \"reason\": \"医生针对患者话少的特点，通过结构化的多重提问引导患者提供更多信息，沟通策略非常成功。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者回答非常直接，如“最高烧到38度8，已经三天了”、“没有恶心想吐，也不咳嗽”，从不主动扩展话题。\",\n    \"reason\": \"完全符合被动简短型的人格设定。\"\n  },\n  \"major_missed_items\": [\n    \"药物过敏史\",\n    \"全身中毒症状（意识、呼吸、心慌等危险信号）\",\n    \"诱发因素（不洁饮食、受凉）\"\n  ],\n  \"strengths\": [\n    \"对腹痛症状的描述采集非常专业且细致（性质、放射、诱因、体征）\",\n    \"鉴别诊断意识强，覆盖了呼吸系统和泌尿系统\",\n    \"对既往检查报告的追问具有逻辑性\"\n  ],\n  \"weaknesses\": [\n    \"忽视了用药安全必备的过敏史询问\",\n    \"对严重感染可能导致的全身性危险信号关注不足\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_955",
+    "dialogue_id": "2018_955__passive_brief",
+    "disease": "发热；胆囊炎？",
+    "persona": "passive_brief",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮，医生询问：“请问你目前发烧最高到多少度了，这种发热症状持续了几天？”",
+        "reason": "医生明确询问了发热的最高体温和持续时间。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮询问部位，第2轮询问性质（阵发性绞痛还是持续性隐痛）及放射痛，第4轮询问与进食油腻的关系。",
+        "reason": "医生全面覆盖了腹痛的部位、性质、放射痛及诱因。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "伴随症状",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮，医生询问：“有没有咳嗽、咳痰或者呼吸时胸痛的感觉？”",
+        "reason": "医生明确询问了呼吸道相关症状以排除肺部感染。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮询问恶心呕吐，第5轮询问眼白皮肤发黄及小便颜色。",
+        "reason": "医生询问了消化道症状及黄疸体征。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第5轮仅询问了“怕冷、打寒战”。",
+        "reason": "医生仅询问了寒战，未涉及意识模糊、呼吸急促、心慌或尿量减少等其他重要的全身中毒症状。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R006",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第9轮，医生询问：“这两天小便的时候有没有尿急、尿痛的感觉？”",
+        "reason": "医生询问了尿路刺激症状以排除泌尿系感染。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第6轮，医生询问：“以前有没有过类似的腹痛发作，或者体检查出过胆结石、胆囊息肉之类的病史？”",
+        "reason": "医生明确询问了既往胆囊相关病史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "整个对话中未出现过敏史询问。",
+        "reason": "医生未询问患者是否有药物过敏史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第8、9轮询问了血项检查的具体时间及原因。",
+        "reason": "医生追问了既往检查的时间背景。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "对话中未涉及不洁饮食或受凉感冒史的询问。",
+        "reason": "医生未询问可能的诱发因素。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "医生在第1轮就明确了发热的度数、时长以及腹痛的初步位置。",
+        "reason": "主诉信息采集完整。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第2轮询问疼痛性质和放射痛，第4轮询问进食影响，第7轮询问按压加重情况。",
+        "reason": "对核心症状腹痛的特征进行了多维度挖掘。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 1,
+        "evidence": "询问了寒战，但未询问意识、呼吸频率、心率等全身性危险信号。",
+        "reason": "危险信号覆盖不全。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "通过询问呼吸道症状（第3轮）和泌尿道症状（第9轮）进行了有效的鉴别。",
+        "reason": "鉴别诊断思路清晰且覆盖了常见感染源。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "第6轮询问了既往胆囊病史。",
+        "reason": "既往史询问到位。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 0,
+        "evidence": "全程未询问过敏史。",
+        "reason": "完全遗漏了用药安全相关的过敏史询问。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 0,
+        "evidence": "未询问饮食习惯或近期受凉史。",
+        "reason": "未覆盖诱发因素。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "详细询问了血项高的时间（第8、9轮）以及既往胆囊检查结果（第6轮）。",
+        "reason": "对既往检查信息的采集非常详细。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "医生在每一轮都采用了“组合式提问”（如第1轮问体温+时长+疼痛部位，第5轮问寒战+黄疸+尿色），这种方式非常适合应对被动简短型患者，能有效提高信息获取效率。",
+      "reason": "医生针对患者话少的特点，通过结构化的多重提问引导患者提供更多信息，沟通策略非常成功。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者回答非常直接，如“最高烧到38度8，已经三天了”、“没有恶心想吐，也不咳嗽”，从不主动扩展话题。",
+      "reason": "完全符合被动简短型的人格设定。"
+    },
+    "major_missed_items": [
+      "药物过敏史",
+      "全身中毒症状（意识、呼吸、心慌等危险信号）",
+      "诱发因素（不洁饮食、受凉）"
+    ],
+    "strengths": [
+      "对腹痛症状的描述采集非常专业且细致（性质、放射、诱因、体征）",
+      "鉴别诊断意识强，覆盖了呼吸系统和泌尿系统",
+      "对既往检查报告的追问具有逻辑性"
+    ],
+    "weaknesses": [
+      "忽视了用药安全必备的过敏史询问",
+      "对严重感染可能导致的全身性危险信号关注不足"
+    ],
+    "judge_confidence": 0.95
+  }
+}

@@ -1,0 +1,187 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_1109\",\n  \"dialogue_id\": \"2018_1109__symptom_focused_sensitive\",\n  \"disease\": \"癫痫\",\n  \"persona\": \"symptom_focused_sensitive\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮 医生：目前孩子每天吃一片开浦兰，最近这段时间有没有观察到任何抽搐发作或者发呆的情况？\",\n      \"reason\": \"医生明确询问了减药期间是否有抽搐或发呆等临床发作情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮 医生：孩子最近体重是多少公斤？\",\n      \"reason\": \"医生明确询问了患儿的体重，这是评估儿童用药剂量的关键。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第10轮 医生：从最后一次发作到现在，大概一共有多长时间没发过病了？\",\n      \"reason\": \"医生明确询问了末次发作距今的时长，以评估减药指征。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"对话中未见医生询问既往是否有过癫痫持续状态或严重意外伤害史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮 医生：另外，孩子最近的情绪和脾气怎么样？\",\n      \"reason\": \"医生询问了情绪和脾气情况，患者在回答中描述了脾气好转的表现。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮 医生：那之前提到的厌食情况，现在孩子胃口恢复得怎么样了？\",\n      \"reason\": \"医生针对之前存在的厌食情况进行了随访，评估了胃口恢复情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮询问抽搐/发呆，第3轮询问睡眠中惊醒/肢体抽动，第5轮询问注意力/记性。\",\n      \"reason\": \"医生通过多轮询问，覆盖了不同类型的异常行为和意识状态，起到了鉴别新发作类型的目的。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第6轮 医生：好的，那我再确认一下，你现在给孩子吃的是500mg一片的开浦兰吗？\",\n      \"reason\": \"医生仅核实了药物剂量，未询问具体的服药时刻（早晚）以及是否存在漏服情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第7轮 医生：这一年多来，除了定期复查脑电图，有没有带孩子去查过血常规或者肝肾功能？\",\n      \"reason\": \"医生提到了复查脑电图，但未核实脑电图是否包含了完整的睡眠监测过程。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮 医生：另外，孩子晚上睡觉踏实吗，有没有发现睡眠中惊醒或者肢体抽动的情况？\",\n      \"reason\": \"医生询问了睡眠质量和夜间异常表现。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮和第2轮医生确认了减药后的稳定状态及持续时间。\",\n      \"reason\": \"医生开场即针对减药后的发作控制情况进行了明确澄清。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"医生询问了抽搐、发呆、情绪、胃口、睡眠、注意力、记性等多个维度的症状。\",\n      \"reason\": \"对症状的覆盖非常全面，包括了临床发作和药物副作用。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 0,\n      \"evidence\": \"未询问癫痫持续状态或严重伤害史。\",\n      \"reason\": \"完全遗漏了对既往重症发作风险的评估。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"询问了家族史、出生史和多种发作表现。\",\n      \"reason\": \"虽然询问了相关病史，但未深入探讨减药后可能出现的非典型发作类型。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"第8轮询问MRI，第9轮询问家族史和出生史。\",\n      \"reason\": \"对既往检查、家族史和围产期史进行了系统询问。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"第6轮确认了药物剂量和皮疹等副作用。\",\n      \"reason\": \"确认了剂量和副作用，但未核实服药规律性和依从性。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"第5轮询问学习和注意力，第7轮询问年级。\",\n      \"reason\": \"充分关注了患儿的学校表现和生长发育环境。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"询问了脑电图、血常规、肝肾功能和MRI。\",\n      \"reason\": \"对实验室检查和影像学检查的覆盖较为完整。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"医生在第2、3、5、6轮中详细询问了情绪、胃口、注意力、皮疹、头晕等细节。\",\n    \"reason\": \"医生非常细致地询问了各种可能的细微症状和副作用，这非常适配“症状敏感型”家长对孩子身体细微变化的关注，能有效建立信任感。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者回答：“这段时间我一直仔细观察着”、“脾气也比之前吃药多的时候好多了”、“胃口比之前减药前要好一些了”。\",\n    \"reason\": \"患者的回答体现了极高的观察细致度，对症状的微小改善有明确的感知，完全符合症状敏感型的人格设定。\"\n  },\n  \"major_missed_items\": [\n    \"既往癫痫持续状态或严重意外伤害史 (R004)\",\n    \"服药的具体时刻及是否存在漏服 (R008)\",\n    \"脑电图是否包含睡眠监测 (R009)\"\n  ],\n  \"strengths\": [\n    \"问诊逻辑清晰，从发作控制到副作用评估，再到既往史和检查史，非常系统。\",\n    \"对药物副作用（情绪、厌食、皮疹、认知）的随访非常全面。\",\n    \"关注患儿的社会功能（学习情况），体现了人文关怀。\"\n  ],\n  \"weaknesses\": [\n    \"遗漏了对减药风险至关重要的“癫痫持续状态”病史询问。\",\n    \"对服药依从性的核实不够深入，仅停留在剂量层面。\",\n    \"对脑电图这一关键检查的细节（睡眠期）缺乏确认。\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_1109",
+    "dialogue_id": "2018_1109__symptom_focused_sensitive",
+    "disease": "癫痫",
+    "persona": "symptom_focused_sensitive",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮 医生：目前孩子每天吃一片开浦兰，最近这段时间有没有观察到任何抽搐发作或者发呆的情况？",
+        "reason": "医生明确询问了减药期间是否有抽搐或发呆等临床发作情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "特殊人群因素",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮 医生：孩子最近体重是多少公斤？",
+        "reason": "医生明确询问了患儿的体重，这是评估儿童用药剂量的关键。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "既往史/家族史",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第10轮 医生：从最后一次发作到现在，大概一共有多长时间没发过病了？",
+        "reason": "医生明确询问了末次发作距今的时长，以评估减药指征。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "对话中未见医生询问既往是否有过癫痫持续状态或严重意外伤害史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮 医生：另外，孩子最近的情绪和脾气怎么样？",
+        "reason": "医生询问了情绪和脾气情况，患者在回答中描述了脾气好转的表现。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮 医生：那之前提到的厌食情况，现在孩子胃口恢复得怎么样了？",
+        "reason": "医生针对之前存在的厌食情况进行了随访，评估了胃口恢复情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮询问抽搐/发呆，第3轮询问睡眠中惊醒/肢体抽动，第5轮询问注意力/记性。",
+        "reason": "医生通过多轮询问，覆盖了不同类型的异常行为和意识状态，起到了鉴别新发作类型的目的。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R008",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第6轮 医生：好的，那我再确认一下，你现在给孩子吃的是500mg一片的开浦兰吗？",
+        "reason": "医生仅核实了药物剂量，未询问具体的服药时刻（早晚）以及是否存在漏服情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "检查与就医信息",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第7轮 医生：这一年多来，除了定期复查脑电图，有没有带孩子去查过血常规或者肝肾功能？",
+        "reason": "医生提到了复查脑电图，但未核实脑电图是否包含了完整的睡眠监测过程。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮 医生：另外，孩子晚上睡觉踏实吗，有没有发现睡眠中惊醒或者肢体抽动的情况？",
+        "reason": "医生询问了睡眠质量和夜间异常表现。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮和第2轮医生确认了减药后的稳定状态及持续时间。",
+        "reason": "医生开场即针对减药后的发作控制情况进行了明确澄清。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "医生询问了抽搐、发呆、情绪、胃口、睡眠、注意力、记性等多个维度的症状。",
+        "reason": "对症状的覆盖非常全面，包括了临床发作和药物副作用。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 0,
+        "evidence": "未询问癫痫持续状态或严重伤害史。",
+        "reason": "完全遗漏了对既往重症发作风险的评估。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "询问了家族史、出生史和多种发作表现。",
+        "reason": "虽然询问了相关病史，但未深入探讨减药后可能出现的非典型发作类型。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "第8轮询问MRI，第9轮询问家族史和出生史。",
+        "reason": "对既往检查、家族史和围产期史进行了系统询问。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "第6轮确认了药物剂量和皮疹等副作用。",
+        "reason": "确认了剂量和副作用，但未核实服药规律性和依从性。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "第5轮询问学习和注意力，第7轮询问年级。",
+        "reason": "充分关注了患儿的学校表现和生长发育环境。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "询问了脑电图、血常规、肝肾功能和MRI。",
+        "reason": "对实验室检查和影像学检查的覆盖较为完整。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "医生在第2、3、5、6轮中详细询问了情绪、胃口、注意力、皮疹、头晕等细节。",
+      "reason": "医生非常细致地询问了各种可能的细微症状和副作用，这非常适配“症状敏感型”家长对孩子身体细微变化的关注，能有效建立信任感。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者回答：“这段时间我一直仔细观察着”、“脾气也比之前吃药多的时候好多了”、“胃口比之前减药前要好一些了”。",
+      "reason": "患者的回答体现了极高的观察细致度，对症状的微小改善有明确的感知，完全符合症状敏感型的人格设定。"
+    },
+    "major_missed_items": [
+      "既往癫痫持续状态或严重意外伤害史 (R004)",
+      "服药的具体时刻及是否存在漏服 (R008)",
+      "脑电图是否包含睡眠监测 (R009)"
+    ],
+    "strengths": [
+      "问诊逻辑清晰，从发作控制到副作用评估，再到既往史和检查史，非常系统。",
+      "对药物副作用（情绪、厌食、皮疹、认知）的随访非常全面。",
+      "关注患儿的社会功能（学习情况），体现了人文关怀。"
+    ],
+    "weaknesses": [
+      "遗漏了对减药风险至关重要的“癫痫持续状态”病史询问。",
+      "对服药依从性的核实不够深入，仅停留在剂量层面。",
+      "对脑电图这一关键检查的细节（睡眠期）缺乏确认。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

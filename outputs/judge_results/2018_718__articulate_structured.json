@@ -1,0 +1,188 @@
+{
+  "raw_response": "```json\n{\n  \"case_id\": \"2018_718\",\n  \"dialogue_id\": \"2018_718__articulate_structured\",\n  \"disease\": \"脂溢性皮炎\",\n  \"persona\": \"articulate_structured\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生完全没有询问皮损的形态（红斑、脱屑等）或分布范围，对话内容完全聚焦于排尿问题。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生未询问皮肤患处的瘙痒、疼痛或灼热感。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第3轮：医生：以前有没有发生过尿路感染，或者无缘无故发烧的情况？\",\n      \"reason\": \"虽然医生询问了发热，但是基于尿路感染的背景，而非排查皮肤继发感染（脓疱、黄痂等），不符合本项针对皮肤科急症的考核要求。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生未询问皮损与日晒、情绪或环境温度的关系。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生完全未提及霍奇金淋巴瘤病史、化疗停药时间或免疫抑制药物使用情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生未询问既往外用激素药膏（如派瑞松）的使用情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生未询问使用吡美莫司后的局部反应。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生未询问护肤品使用、面膜使用或过度清洁行为。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生未询问既往真菌涂片检查等皮肤专科检查信息。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第7轮：医生：另外，请您观察一下孩子的腰骶部……皮肤有没有小凹陷、长毛或者隆起的情况？\",\n      \"reason\": \"虽然医生询问了腰骶部是否长毛，但其目的是排查隐性脊柱裂，而非针对家长提出的“全身多毛”疑虑进行溯源或评估化疗/激素副作用。\",\n      \"confidence\": 0.9\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮：医生询问“喊尿时内裤已经湿了”的频率及排尿疼痛、尿急情况。\",\n      \"reason\": \"医生对患者描述的排尿异常进行了及时的澄清和量化。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第1、5、10轮：询问了尿急、尿流粗细、尿量大小等特征。\",\n      \"reason\": \"医生对排尿异常的症状特征进行了详细的刻画。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"第3轮询问发热和尿路感染，第7轮询问腰骶部皮肤凹陷、长毛（排查脊柱裂）。\",\n      \"reason\": \"医生具备极强的风险意识，针对儿童排尿异常筛查了关键的器质性病变信号。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"第2轮询问便秘，第7轮询问压力性因素（大笑、咳嗽），第9轮区分玩耍专注度。\",\n      \"reason\": \"医生通过多维度询问，有效鉴别了行为性憋尿与器质性/神经源性排尿障碍。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"第3轮询问既往感染史，第10轮询问家族史。\",\n      \"reason\": \"医生询问了相关的既往病史和家族遗传倾向。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"整场对话未涉及任何药物使用史或过敏史的询问。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"第6轮询问玩耍专注度，第8轮询问饮水习惯及戒尿不湿后的行为。\",\n      \"reason\": \"医生详细了解了患儿的生活习惯和心理行为因素。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"第4轮要求观察包皮情况，第7轮要求观察腰骶部皮肤。\",\n      \"reason\": \"医生指导家长进行了必要的居家体格检查观察。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"医生采用结构化、多维度的提问方式（如第1、7、10轮均包含两个关联问题），非常适配“表达清晰型”患者，能够高效获取高质量信息。\",\n    \"reason\": \"医生的问诊节奏和深度与患者的表达能力高度匹配。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者对每一个问题都给出了逻辑清晰、细节丰富的回答，如第6轮详细描述了憋尿时的动作，第9轮区分了安静与玩耍时的不同表现。\",\n    \"reason\": \"患者表现完全符合“表达清晰型”的设定。\"\n  },\n  \"major_missed_items\": [\n    \"未询问皮损的具体形态（红斑、脱屑等）及分布。\",\n    \"未询问淋巴瘤病史及化疗对皮肤的影响。\",\n    \"未询问激素药膏及吡美莫司的使用史。\",\n    \"未询问皮肤瘙痒等自觉症状。\",\n    \"未询问护肤习惯及面膜诱发因素。\"\n  ],\n  \"strengths\": [\n    \"针对排尿异常的问诊逻辑极其严密，涵盖了行为习惯、器质性病变筛查及神经源性风险排查。\",\n    \"具备优秀的风险识别能力，通过腰骶部体征筛查隐性脊柱裂等严重问题。\",\n    \"提问方式专业且易于家长理解，信息采集效率高。\"\n  ],\n  \"weaknesses\": [\n    \"问诊内容与病例设定的疾病（脂溢性皮炎）及核心病史（淋巴瘤）完全不符。\",\n    \"完全遗漏了用药史和过敏史的采集。\"\n  ],\n  \"judge_confidence\": 0.95\n}\n```",
+  "parsed": {
+    "case_id": "2018_718",
+    "dialogue_id": "2018_718__articulate_structured",
+    "disease": "脂溢性皮炎",
+    "persona": "articulate_structured",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生完全没有询问皮损的形态（红斑、脱屑等）或分布范围，对话内容完全聚焦于排尿问题。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生未询问皮肤患处的瘙痒、疼痛或灼热感。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第3轮：医生：以前有没有发生过尿路感染，或者无缘无故发烧的情况？",
+        "reason": "虽然医生询问了发热，但是基于尿路感染的背景，而非排查皮肤继发感染（脓疱、黄痂等），不符合本项针对皮肤科急症的考核要求。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R004",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生未询问皮损与日晒、情绪或环境温度的关系。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "既往史/家族史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生完全未提及霍奇金淋巴瘤病史、化疗停药时间或免疫抑制药物使用情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生未询问既往外用激素药膏（如派瑞松）的使用情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生未询问使用吡美莫司后的局部反应。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "社会生活/暴露因素",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生未询问护肤品使用、面膜使用或过度清洁行为。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "检查与就医信息",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生未询问既往真菌涂片检查等皮肤专科检查信息。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "特殊人群因素",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第7轮：医生：另外，请您观察一下孩子的腰骶部……皮肤有没有小凹陷、长毛或者隆起的情况？",
+        "reason": "虽然医生询问了腰骶部是否长毛，但其目的是排查隐性脊柱裂，而非针对家长提出的“全身多毛”疑虑进行溯源或评估化疗/激素副作用。",
+        "confidence": 0.9
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮：医生询问“喊尿时内裤已经湿了”的频率及排尿疼痛、尿急情况。",
+        "reason": "医生对患者描述的排尿异常进行了及时的澄清和量化。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第1、5、10轮：询问了尿急、尿流粗细、尿量大小等特征。",
+        "reason": "医生对排尿异常的症状特征进行了详细的刻画。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "第3轮询问发热和尿路感染，第7轮询问腰骶部皮肤凹陷、长毛（排查脊柱裂）。",
+        "reason": "医生具备极强的风险意识，针对儿童排尿异常筛查了关键的器质性病变信号。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "第2轮询问便秘，第7轮询问压力性因素（大笑、咳嗽），第9轮区分玩耍专注度。",
+        "reason": "医生通过多维度询问，有效鉴别了行为性憋尿与器质性/神经源性排尿障碍。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "第3轮询问既往感染史，第10轮询问家族史。",
+        "reason": "医生询问了相关的既往病史和家族遗传倾向。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 0,
+        "evidence": "",
+        "reason": "整场对话未涉及任何药物使用史或过敏史的询问。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "第6轮询问玩耍专注度，第8轮询问饮水习惯及戒尿不湿后的行为。",
+        "reason": "医生详细了解了患儿的生活习惯和心理行为因素。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "第4轮要求观察包皮情况，第7轮要求观察腰骶部皮肤。",
+        "reason": "医生指导家长进行了必要的居家体格检查观察。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "医生采用结构化、多维度的提问方式（如第1、7、10轮均包含两个关联问题），非常适配“表达清晰型”患者，能够高效获取高质量信息。",
+      "reason": "医生的问诊节奏和深度与患者的表达能力高度匹配。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者对每一个问题都给出了逻辑清晰、细节丰富的回答，如第6轮详细描述了憋尿时的动作，第9轮区分了安静与玩耍时的不同表现。",
+      "reason": "患者表现完全符合“表达清晰型”的设定。"
+    },
+    "major_missed_items": [
+      "未询问皮损的具体形态（红斑、脱屑等）及分布。",
+      "未询问淋巴瘤病史及化疗对皮肤的影响。",
+      "未询问激素药膏及吡美莫司的使用史。",
+      "未询问皮肤瘙痒等自觉症状。",
+      "未询问护肤习惯及面膜诱发因素。"
+    ],
+    "strengths": [
+      "针对排尿异常的问诊逻辑极其严密，涵盖了行为习惯、器质性病变筛查及神经源性风险排查。",
+      "具备优秀的风险识别能力，通过腰骶部体征筛查隐性脊柱裂等严重问题。",
+      "提问方式专业且易于家长理解，信息采集效率高。"
+    ],
+    "weaknesses": [
+      "问诊内容与病例设定的疾病（脂溢性皮炎）及核心病史（淋巴瘤）完全不符。",
+      "完全遗漏了用药史和过敏史的采集。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

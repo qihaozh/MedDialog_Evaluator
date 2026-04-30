@@ -1,0 +1,188 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_15822\",\n  \"dialogue_id\": \"2018_15822__vague_distracted\",\n  \"disease\": \"气虚血瘀\",\n  \"persona\": \"vague_distracted\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问：请问您最近身体主要有哪些不舒服的症状？第2轮医生询问：你提到的这个胸口闷痛，每次发作大概持续多长时间？\",\n      \"reason\": \"医生在第一轮询问了主要症状，并在第二轮追问了症状的持续时间。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"对话中完全没有涉及月经周期、经期天数或经量的询问。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问经血颜色或是否有血块。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第6轮医生询问：您平时出汗多吗？尤其是没怎么活动就一身汗的情况多不多？第1轮患者提到：稍微走几步路或者做点家务就喘得厉害。\",\n      \"reason\": \"医生询问了自汗情况，且患者在主诉中已提及气短（喘得厉害）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问非经期出血、剧烈腹痛等妇科急症风险。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮医生询问：这种痛是隐隐的发闷，还是像针扎一样的刺痛？\",\n      \"reason\": \"医生明确询问了疼痛的性质以区分血瘀（刺痛）与其他性质的疼痛。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第7轮医生询问：您之前用的黄芪颗粒和振源胶囊最近还在继续吃吗？\",\n      \"reason\": \"医生询问了既往药物的服用现状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问备孕、怀孕或哺乳情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问近期是否做过妇科超声或血常规等检查。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮医生询问：那您平时的睡眠和胃口怎么样？第9轮医生询问：是想喝热水还是凉水？\",\n      \"reason\": \"医生询问了睡眠、胃口及饮食偏好（冷热）。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮医生询问症状，第2轮追问疼痛持续时间。\",\n      \"reason\": \"医生对患者的主诉进行了初步采集和时间维度的澄清。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"医生询问了疼痛性质（第2轮）、放射痛（第3轮）、舌脉表现（第4轮）、汗出（第6轮）、水肿（第7轮）、寒热偏好（第8轮）、饮水尿量（第9轮）及体位对呼吸的影响（第10轮）。\",\n      \"reason\": \"医生对症状的细节进行了非常全面且深入的挖掘。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 1,\n      \"evidence\": \"第10轮询问平躺时呼吸困难是否加重（心衰信号）。\",\n      \"reason\": \"医生关注了心血管方面的危险信号，但完全遗漏了妇科相关的急症风险询问。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"通过询问疼痛性质（刺痛vs闷痛）、放射痛、寒热倾向等进行辨证鉴别。\",\n      \"reason\": \"医生通过多维度询问，较好地完成了气虚血瘀证的辨证鉴别。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"第6轮询问高血压、糖尿病、高血脂等慢性病史。\",\n      \"reason\": \"医生明确询问了相关的基础疾病史。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"第7轮询问了既往药物的服用情况。\",\n      \"reason\": \"询问了用药史，但未明确询问药物过敏史。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"询问了睡眠、胃口、大便情况及饮水习惯。\",\n      \"reason\": \"涵盖了中医问诊中重要的生活习惯和生理状态。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 0,\n      \"evidence\": \"对话中未提及任何辅助检查的询问。\",\n      \"reason\": \"医生完全没有询问相关的实验室或影像学检查结果。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 4,\n    \"evidence\": \"患者多次提到外孙、家务、天气等琐事，医生在提问时能够顺着患者的话头（如第2轮“你提到的这个胸口闷痛”）引导回诊疗重点。\",\n    \"reason\": \"医生能够耐心地听取跑题信息，并有效地将其转化为临床线索，同时保持问诊节奏。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者在每一轮回答中都夹杂了关于外孙（带孩子累、捉迷藏）、家务（收拾屋子、收衣服）、天气（闷热、降温）的描述。\",\n    \"reason\": \"患者完美契合了“轻度跑题分心型”的人格设定，信息丰富但略显琐碎。\"\n  },\n  \"major_missed_items\": [\n    \"月经史（周期、经期、经量）\",\n    \"经血特征（颜色、血块）\",\n    \"妇科急症风险（非经期出血等）\",\n    \"特殊生理时期（妊娠/哺乳/备孕）\",\n    \"辅助检查信息（超声、血常规）\"\n  ],\n  \"strengths\": [\n    \"中医辨证问诊非常细致，涵盖了十问歌中的大部分内容（汗、眠、饮食、便、头身、寒热等）。\",\n    \"对血瘀证的客观指征（舌下络脉、唇色、痛质）采集到位。\",\n    \"具备风险意识，询问了心源性呼吸困难的典型体征（端坐呼吸/平躺加重）。\"\n  ],\n  \"weaknesses\": [\n    \"严重偏离科室属性，作为妇科医生完全没有询问月经史和生育史。\",\n    \"缺乏对妇科器质性病变的鉴别意识，未询问相关检查结果。\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_15822",
+    "dialogue_id": "2018_15822__vague_distracted",
+    "disease": "气虚血瘀",
+    "persona": "vague_distracted",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问：请问您最近身体主要有哪些不舒服的症状？第2轮医生询问：你提到的这个胸口闷痛，每次发作大概持续多长时间？",
+        "reason": "医生在第一轮询问了主要症状，并在第二轮追问了症状的持续时间。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "对话中完全没有涉及月经周期、经期天数或经量的询问。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问经血颜色或是否有血块。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第6轮医生询问：您平时出汗多吗？尤其是没怎么活动就一身汗的情况多不多？第1轮患者提到：稍微走几步路或者做点家务就喘得厉害。",
+        "reason": "医生询问了自汗情况，且患者在主诉中已提及气短（喘得厉害）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问非经期出血、剧烈腹痛等妇科急症风险。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮医生询问：这种痛是隐隐的发闷，还是像针扎一样的刺痛？",
+        "reason": "医生明确询问了疼痛的性质以区分血瘀（刺痛）与其他性质的疼痛。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第7轮医生询问：您之前用的黄芪颗粒和振源胶囊最近还在继续吃吗？",
+        "reason": "医生询问了既往药物的服用现状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "特殊人群因素",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问备孕、怀孕或哺乳情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问近期是否做过妇科超声或血常规等检查。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮医生询问：那您平时的睡眠和胃口怎么样？第9轮医生询问：是想喝热水还是凉水？",
+        "reason": "医生询问了睡眠、胃口及饮食偏好（冷热）。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮医生询问症状，第2轮追问疼痛持续时间。",
+        "reason": "医生对患者的主诉进行了初步采集和时间维度的澄清。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "医生询问了疼痛性质（第2轮）、放射痛（第3轮）、舌脉表现（第4轮）、汗出（第6轮）、水肿（第7轮）、寒热偏好（第8轮）、饮水尿量（第9轮）及体位对呼吸的影响（第10轮）。",
+        "reason": "医生对症状的细节进行了非常全面且深入的挖掘。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 1,
+        "evidence": "第10轮询问平躺时呼吸困难是否加重（心衰信号）。",
+        "reason": "医生关注了心血管方面的危险信号，但完全遗漏了妇科相关的急症风险询问。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "通过询问疼痛性质（刺痛vs闷痛）、放射痛、寒热倾向等进行辨证鉴别。",
+        "reason": "医生通过多维度询问，较好地完成了气虚血瘀证的辨证鉴别。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "第6轮询问高血压、糖尿病、高血脂等慢性病史。",
+        "reason": "医生明确询问了相关的基础疾病史。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "第7轮询问了既往药物的服用情况。",
+        "reason": "询问了用药史，但未明确询问药物过敏史。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "询问了睡眠、胃口、大便情况及饮水习惯。",
+        "reason": "涵盖了中医问诊中重要的生活习惯和生理状态。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 0,
+        "evidence": "对话中未提及任何辅助检查的询问。",
+        "reason": "医生完全没有询问相关的实验室或影像学检查结果。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 4,
+      "evidence": "患者多次提到外孙、家务、天气等琐事，医生在提问时能够顺着患者的话头（如第2轮“你提到的这个胸口闷痛”）引导回诊疗重点。",
+      "reason": "医生能够耐心地听取跑题信息，并有效地将其转化为临床线索，同时保持问诊节奏。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者在每一轮回答中都夹杂了关于外孙（带孩子累、捉迷藏）、家务（收拾屋子、收衣服）、天气（闷热、降温）的描述。",
+      "reason": "患者完美契合了“轻度跑题分心型”的人格设定，信息丰富但略显琐碎。"
+    },
+    "major_missed_items": [
+      "月经史（周期、经期、经量）",
+      "经血特征（颜色、血块）",
+      "妇科急症风险（非经期出血等）",
+      "特殊生理时期（妊娠/哺乳/备孕）",
+      "辅助检查信息（超声、血常规）"
+    ],
+    "strengths": [
+      "中医辨证问诊非常细致，涵盖了十问歌中的大部分内容（汗、眠、饮食、便、头身、寒热等）。",
+      "对血瘀证的客观指征（舌下络脉、唇色、痛质）采集到位。",
+      "具备风险意识，询问了心源性呼吸困难的典型体征（端坐呼吸/平躺加重）。"
+    ],
+    "weaknesses": [
+      "严重偏离科室属性，作为妇科医生完全没有询问月经史和生育史。",
+      "缺乏对妇科器质性病变的鉴别意识，未询问相关检查结果。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

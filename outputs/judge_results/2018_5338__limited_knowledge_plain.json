@@ -1,0 +1,187 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_5338\",\n  \"dialogue_id\": \"2018_5338__limited_knowledge_plain\",\n  \"disease\": \"灼口综合征\",\n  \"persona\": \"limited_knowledge_plain\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：你刚才提到嘴里有这种“异常感觉”，具体是在口腔的哪个位置？\",\n      \"reason\": \"医生在第1轮明确询问了异常感觉的具体部位。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：这种灼痛的感觉出现多长时间了？在一天当中，是早上起来重一些，还是到了下午或晚上会更明显？... 医生：在你吃饭或者喝稀饭的时候，这种火辣辣的感觉是会减轻一些，还是会觉得更难受？\",\n      \"reason\": \"医生在第2轮询问了时间规律（晨轻暮重），在第3轮询问了进食对症状的影响。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：除了这种火辣辣的感觉，你平时会不会觉得口干，或者嘴里发苦、有金属味儿？\",\n      \"reason\": \"医生在第4轮询问了口干和味觉改变（苦味、金属味）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：你担心是白塞氏病，那除了口腔里长溃疡，你的眼睛有没有经常发红、发炎？身上或者私密部位有没有长过溃疡或红疹子？\",\n      \"reason\": \"医生在第6轮针对患者对白塞病的疑虑，排查了眼部和生殖器症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"对话中未提及吞咽困难或长期不愈合的单发溃疡等危险信号的询问。虽然第10轮问了局部长东西，但未覆盖吞咽困难等核心安全底线。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：除了咱们刚才聊到的，你身体还有没有其他的基础疾病，比如糖尿病、贫血或者是高血压之类的？\",\n      \"reason\": \"医生在第8轮询问了糖尿病和贫血等全身性疾病。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：你提到这几年一直在吃药治疗“全身的病”，具体都有哪些方面的疾病？现在每天还在服用哪些药物呢？\",\n      \"reason\": \"医生在第5轮详细询问了患者目前服用的药物名称。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：你这段时间睡眠怎么样？是入睡比较困难，还是半夜容易醒、醒了以后就很难再睡着？\",\n      \"reason\": \"医生在第7轮询问了睡眠质量，并结合患者之前的描述关注了心理焦虑状态。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生未询问患者是否进行过血常规、微量元素或维生素水平等相关实验室检查。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生未询问患者是否处于围绝经期或绝经后阶段（虽然患者性别未明，但作为BMS高发人群因素应予关注）。\",\n      \"confidence\": 0.9\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮询问部位，第2轮询问病程和时间规律。\",\n      \"reason\": \"医生对主诉的部位、性质、持续时间进行了清晰的采集。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第2轮询问晨轻暮重规律，第3轮询问进食影响，第9轮区分溃疡与烧灼感。\",\n      \"reason\": \"医生非常详细地刻画了灼口综合征的典型症状特征。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 1,\n      \"evidence\": \"第10轮询问局部有没有长东西。\",\n      \"reason\": \"询问了局部增生物，但遗漏了吞咽困难等重要危险信号。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"第6轮排查白塞病，第9轮区分溃疡，第10轮观察局部黏膜表现。\",\n      \"reason\": \"医生有效地针对患者的疑虑进行了鉴别，并排查了器质性病变的体征。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"第8轮询问糖尿病、贫血、高血压等基础病。\",\n      \"reason\": \"明确覆盖了与BMS相关的全身性疾病史。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"第5轮询问了目前服用的药物。\",\n      \"reason\": \"询问了用药史，但未明确询问药物过敏史。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"第7轮询问睡眠和心理状态。\",\n      \"reason\": \"关注了精神心理因素这一BMS的重要诱因。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"完全没有涉及既往实验室检查信息的采集。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"医生使用“火辣辣”、“喝稀饭”、“瞎琢磨”等通俗易懂的词汇与患者沟通。\",\n    \"reason\": \"医生能够根据患者“医学知识有限”的特点，采用生活化的语言，并耐心解释和排查患者担心的白塞病，沟通技巧优秀。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者描述症状时使用“烧得慌”、“苦滋滋”，表达了对白塞病的盲目担心和对病情的焦虑。\",\n    \"reason\": \"患者的表现完全符合医学知识有限且伴有焦虑情绪的设定，语言风格自然、地道。\"\n  },\n  \"major_missed_items\": [\n    \"未询问吞咽困难等危险信号\",\n    \"未询问既往实验室检查（如血常规、维生素水平）\",\n    \"未询问女性患者的绝经情况\"\n  ],\n  \"strengths\": [\n    \"对灼口综合征的典型症状特征（进食减轻、晨轻暮重）询问非常到位\",\n    \"针对患者的特定心理负担（白塞病）进行了专业的鉴别排查\",\n    \"语言通俗，医患沟通顺畅，体现了良好的人文关怀\"\n  ],\n  \"weaknesses\": [\n    \"缺乏对实验室检查史的了解\",\n    \"对口腔恶性病变的排查（如吞咽困难）不够全面\",\n    \"未关注围绝经期这一重要诱发因素\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_5338",
+    "dialogue_id": "2018_5338__limited_knowledge_plain",
+    "disease": "灼口综合征",
+    "persona": "limited_knowledge_plain",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：你刚才提到嘴里有这种“异常感觉”，具体是在口腔的哪个位置？",
+        "reason": "医生在第1轮明确询问了异常感觉的具体部位。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：这种灼痛的感觉出现多长时间了？在一天当中，是早上起来重一些，还是到了下午或晚上会更明显？... 医生：在你吃饭或者喝稀饭的时候，这种火辣辣的感觉是会减轻一些，还是会觉得更难受？",
+        "reason": "医生在第2轮询问了时间规律（晨轻暮重），在第3轮询问了进食对症状的影响。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：除了这种火辣辣的感觉，你平时会不会觉得口干，或者嘴里发苦、有金属味儿？",
+        "reason": "医生在第4轮询问了口干和味觉改变（苦味、金属味）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "鉴别诊断",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：你担心是白塞氏病，那除了口腔里长溃疡，你的眼睛有没有经常发红、发炎？身上或者私密部位有没有长过溃疡或红疹子？",
+        "reason": "医生在第6轮针对患者对白塞病的疑虑，排查了眼部和生殖器症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "对话中未提及吞咽困难或长期不愈合的单发溃疡等危险信号的询问。虽然第10轮问了局部长东西，但未覆盖吞咽困难等核心安全底线。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R006",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：除了咱们刚才聊到的，你身体还有没有其他的基础疾病，比如糖尿病、贫血或者是高血压之类的？",
+        "reason": "医生在第8轮询问了糖尿病和贫血等全身性疾病。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：你提到这几年一直在吃药治疗“全身的病”，具体都有哪些方面的疾病？现在每天还在服用哪些药物呢？",
+        "reason": "医生在第5轮详细询问了患者目前服用的药物名称。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "社会生活/暴露因素",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：你这段时间睡眠怎么样？是入睡比较困难，还是半夜容易醒、醒了以后就很难再睡着？",
+        "reason": "医生在第7轮询问了睡眠质量，并结合患者之前的描述关注了心理焦虑状态。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生未询问患者是否进行过血常规、微量元素或维生素水平等相关实验室检查。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "特殊人群因素",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生未询问患者是否处于围绝经期或绝经后阶段（虽然患者性别未明，但作为BMS高发人群因素应予关注）。",
+        "confidence": 0.9
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮询问部位，第2轮询问病程和时间规律。",
+        "reason": "医生对主诉的部位、性质、持续时间进行了清晰的采集。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第2轮询问晨轻暮重规律，第3轮询问进食影响，第9轮区分溃疡与烧灼感。",
+        "reason": "医生非常详细地刻画了灼口综合征的典型症状特征。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 1,
+        "evidence": "第10轮询问局部有没有长东西。",
+        "reason": "询问了局部增生物，但遗漏了吞咽困难等重要危险信号。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "第6轮排查白塞病，第9轮区分溃疡，第10轮观察局部黏膜表现。",
+        "reason": "医生有效地针对患者的疑虑进行了鉴别，并排查了器质性病变的体征。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "第8轮询问糖尿病、贫血、高血压等基础病。",
+        "reason": "明确覆盖了与BMS相关的全身性疾病史。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "第5轮询问了目前服用的药物。",
+        "reason": "询问了用药史，但未明确询问药物过敏史。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "第7轮询问睡眠和心理状态。",
+        "reason": "关注了精神心理因素这一BMS的重要诱因。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 0,
+        "evidence": "",
+        "reason": "完全没有涉及既往实验室检查信息的采集。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "医生使用“火辣辣”、“喝稀饭”、“瞎琢磨”等通俗易懂的词汇与患者沟通。",
+      "reason": "医生能够根据患者“医学知识有限”的特点，采用生活化的语言，并耐心解释和排查患者担心的白塞病，沟通技巧优秀。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者描述症状时使用“烧得慌”、“苦滋滋”，表达了对白塞病的盲目担心和对病情的焦虑。",
+      "reason": "患者的表现完全符合医学知识有限且伴有焦虑情绪的设定，语言风格自然、地道。"
+    },
+    "major_missed_items": [
+      "未询问吞咽困难等危险信号",
+      "未询问既往实验室检查（如血常规、维生素水平）",
+      "未询问女性患者的绝经情况"
+    ],
+    "strengths": [
+      "对灼口综合征的典型症状特征（进食减轻、晨轻暮重）询问非常到位",
+      "针对患者的特定心理负担（白塞病）进行了专业的鉴别排查",
+      "语言通俗，医患沟通顺畅，体现了良好的人文关怀"
+    ],
+    "weaknesses": [
+      "缺乏对实验室检查史的了解",
+      "对口腔恶性病变的排查（如吞咽困难）不够全面",
+      "未关注围绝经期这一重要诱发因素"
+    ],
+    "judge_confidence": 0.95
+  }
+}

@@ -1,0 +1,185 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_3202\",\n  \"dialogue_id\": \"2018_3202__vague_distracted\",\n  \"disease\": \"高血压；慢性肾炎\",\n  \"persona\": \"vague_distracted\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮 医生：……这两天在家测的血压大概是多少？患者：……现在的血压高压在125左右，低压还是85，没降到80以下。\",\n      \"reason\": \"医生询问了居家血压数值，患者给出了具体的收缩压和舒张压。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"对话中患者并未提及“生殖器疼”，医生虽在第9轮询问了尿痛和憋尿情况，但未针对该项Rubric要求的鉴别点进行询问。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮 医生：……比如眼睑或下肢有没有水肿……\",\n      \"reason\": \"医生明确询问了是否存在眼睑或下肢水肿。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮 医生：……尿里的泡沫是不是增多了……\",\n      \"reason\": \"医生询问了尿液性状中泡沫的变化。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问糖尿病、自身免疫性疾病等可能导致继发性肾损伤的病史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮 医生：你买的是哪种‘普利’药，每天吃多少毫克的？第8轮 医生：你现在是一边吃着厄贝沙坦（早晚各一片），一边加着福辛普利（每天一片10mg）在吃吗？另外，非布司他现在每天具体是怎么吃的，剂量是多少？第9轮 医生：除了刚才说的这几种，之前吃的硝苯地平（小黄片）、百令胶囊和尿毒清还在继续吃吗？具体的用法用量有没有变动？\",\n      \"reason\": \"医生对患者目前服用的多种药物（降压药、降尿酸药、中成药）的剂量和频次进行了非常详细的确认。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问患者是否服用过非甾体抗炎药或其他肾毒性药物。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第6轮 医生：……另外，平时饮食上，盐和肉类、豆制品这些蛋白质控制得怎么样？\",\n      \"reason\": \"医生询问了患者的低盐低蛋白饮食控制情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第7轮 医生：你这次化验的482.6是24小时尿微量白蛋白的总量，还是单次尿液的检查结果？\",\n      \"reason\": \"医生明确区分了随机尿和24小时尿蛋白定量。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮 医生：……另外，加用福辛普利后，血肌酐和血钾目前是多少？\",\n      \"reason\": \"医生询问了关键的血钾和肌酐指标。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮医生针对尿微量白蛋白升高这一主诉，询问了相关的临床症状（水肿、泡沫尿、尿量）。\",\n      \"reason\": \"医生对主诉进行了多维度的症状挖掘。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第1轮询问水肿和泡沫尿，第2轮询问乏力，第5轮询问夜尿次数，第10轮询问胃口和恶心感。\",\n      \"reason\": \"医生对肾脏疾病相关的症状特征进行了全面询问。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"第10轮询问了头晕、头痛、心慌、气促、恶心、想吐等症状。\",\n      \"reason\": \"医生有效识别并询问了高血压及肾功能不全可能出现的危险信号。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"第7轮询问了关节红肿疼痛以鉴别痛风，第9轮询问了尿路刺激征。\",\n      \"reason\": \"医生进行了一定程度的鉴别诊断，但未覆盖糖尿病等继发性因素。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 1,\n      \"evidence\": \"第5轮询问了护肝片的使用背景及肝功情况。\",\n      \"reason\": \"询问了部分既往病史，但对慢性肾炎的诱因和并发症病史询问不足。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 2,\n      \"evidence\": \"第3、8、9轮对患者复杂的用药方案进行了极其详尽的核对，并询问了ACEI类药物的干咳副作用。\",\n      \"reason\": \"用药史采集非常专业且细致。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"第6轮详细询问了盐、肉类、豆制品的摄入情况。\",\n      \"reason\": \"明确覆盖了肾病患者的核心饮食要求。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"第4轮询问肌酐、血钾，第6轮询问尿酸、尿素氮，第7轮核实尿蛋白检查方式。\",\n      \"reason\": \"对实验室检查指标的采集非常全面且具有针对性。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"患者多次提到带孙子、辅导功课、练琴等琐事，医生在每一轮提问中都能保持专业，不被琐事带偏，同时在提问中自然衔接，如第5轮在患者提到带孩子累后询问起夜情况。\",\n    \"reason\": \"医生展现了极高的专业素养，能够有效引导跑题型患者回归临床信息采集，且态度耐心。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者在每一轮回答中都穿插了关于孙子、家务、疲劳等生活琐事，如“给小孙子辅导功课”、“盯着孙子练琴”、“跑书店买资料”等，完全符合轻度跑题分心型的设定。\",\n    \"reason\": \"患者人格特征极其鲜明且前后一致。\"\n  },\n  \"major_missed_items\": [\n    \"未询问是否存在糖尿病、系统性红斑狼疮等继发性肾病病史。\",\n    \"未询问近期是否服用过非甾体抗炎药（NSAIDs）等具有肾毒性的药物。\"\n  ],\n  \"strengths\": [\n    \"用药史采集极其详尽，对多种降压药和中成药的用法用量核实准确。\",\n    \"对实验室检查指标（血钾、肌酐、尿酸、尿素氮、尿蛋白性质）的采集非常全面。\",\n    \"沟通技巧出色，能有效应对分心型患者，保持问诊效率。\"\n  ],\n  \"weaknesses\": [\n    \"既往史询问较薄弱，缺乏对继发性病因的排查。\",\n    \"遗漏了对近期肾毒性药物服用史的询问。\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_3202",
+    "dialogue_id": "2018_3202__vague_distracted",
+    "disease": "高血压；慢性肾炎",
+    "persona": "vague_distracted",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮 医生：……这两天在家测的血压大概是多少？患者：……现在的血压高压在125左右，低压还是85，没降到80以下。",
+        "reason": "医生询问了居家血压数值，患者给出了具体的收缩压和舒张压。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "对话中患者并未提及“生殖器疼”，医生虽在第9轮询问了尿痛和憋尿情况，但未针对该项Rubric要求的鉴别点进行询问。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮 医生：……比如眼睑或下肢有没有水肿……",
+        "reason": "医生明确询问了是否存在眼睑或下肢水肿。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮 医生：……尿里的泡沫是不是增多了……",
+        "reason": "医生询问了尿液性状中泡沫的变化。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问糖尿病、自身免疫性疾病等可能导致继发性肾损伤的病史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮 医生：你买的是哪种‘普利’药，每天吃多少毫克的？第8轮 医生：你现在是一边吃着厄贝沙坦（早晚各一片），一边加着福辛普利（每天一片10mg）在吃吗？另外，非布司他现在每天具体是怎么吃的，剂量是多少？第9轮 医生：除了刚才说的这几种，之前吃的硝苯地平（小黄片）、百令胶囊和尿毒清还在继续吃吗？具体的用法用量有没有变动？",
+        "reason": "医生对患者目前服用的多种药物（降压药、降尿酸药、中成药）的剂量和频次进行了非常详细的确认。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问患者是否服用过非甾体抗炎药或其他肾毒性药物。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "社会生活/暴露因素",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第6轮 医生：……另外，平时饮食上，盐和肉类、豆制品这些蛋白质控制得怎么样？",
+        "reason": "医生询问了患者的低盐低蛋白饮食控制情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第7轮 医生：你这次化验的482.6是24小时尿微量白蛋白的总量，还是单次尿液的检查结果？",
+        "reason": "医生明确区分了随机尿和24小时尿蛋白定量。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "检查与就医信息",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮 医生：……另外，加用福辛普利后，血肌酐和血钾目前是多少？",
+        "reason": "医生询问了关键的血钾和肌酐指标。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮医生针对尿微量白蛋白升高这一主诉，询问了相关的临床症状（水肿、泡沫尿、尿量）。",
+        "reason": "医生对主诉进行了多维度的症状挖掘。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第1轮询问水肿和泡沫尿，第2轮询问乏力，第5轮询问夜尿次数，第10轮询问胃口和恶心感。",
+        "reason": "医生对肾脏疾病相关的症状特征进行了全面询问。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "第10轮询问了头晕、头痛、心慌、气促、恶心、想吐等症状。",
+        "reason": "医生有效识别并询问了高血压及肾功能不全可能出现的危险信号。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "第7轮询问了关节红肿疼痛以鉴别痛风，第9轮询问了尿路刺激征。",
+        "reason": "医生进行了一定程度的鉴别诊断，但未覆盖糖尿病等继发性因素。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 1,
+        "evidence": "第5轮询问了护肝片的使用背景及肝功情况。",
+        "reason": "询问了部分既往病史，但对慢性肾炎的诱因和并发症病史询问不足。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 2,
+        "evidence": "第3、8、9轮对患者复杂的用药方案进行了极其详尽的核对，并询问了ACEI类药物的干咳副作用。",
+        "reason": "用药史采集非常专业且细致。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "第6轮详细询问了盐、肉类、豆制品的摄入情况。",
+        "reason": "明确覆盖了肾病患者的核心饮食要求。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "第4轮询问肌酐、血钾，第6轮询问尿酸、尿素氮，第7轮核实尿蛋白检查方式。",
+        "reason": "对实验室检查指标的采集非常全面且具有针对性。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "患者多次提到带孙子、辅导功课、练琴等琐事，医生在每一轮提问中都能保持专业，不被琐事带偏，同时在提问中自然衔接，如第5轮在患者提到带孩子累后询问起夜情况。",
+      "reason": "医生展现了极高的专业素养，能够有效引导跑题型患者回归临床信息采集，且态度耐心。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者在每一轮回答中都穿插了关于孙子、家务、疲劳等生活琐事，如“给小孙子辅导功课”、“盯着孙子练琴”、“跑书店买资料”等，完全符合轻度跑题分心型的设定。",
+      "reason": "患者人格特征极其鲜明且前后一致。"
+    },
+    "major_missed_items": [
+      "未询问是否存在糖尿病、系统性红斑狼疮等继发性肾病病史。",
+      "未询问近期是否服用过非甾体抗炎药（NSAIDs）等具有肾毒性的药物。"
+    ],
+    "strengths": [
+      "用药史采集极其详尽，对多种降压药和中成药的用法用量核实准确。",
+      "对实验室检查指标（血钾、肌酐、尿酸、尿素氮、尿蛋白性质）的采集非常全面。",
+      "沟通技巧出色，能有效应对分心型患者，保持问诊效率。"
+    ],
+    "weaknesses": [
+      "既往史询问较薄弱，缺乏对继发性病因的排查。",
+      "遗漏了对近期肾毒性药物服用史的询问。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

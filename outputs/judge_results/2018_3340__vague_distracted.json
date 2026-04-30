@@ -1,0 +1,187 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_3340\",\n  \"dialogue_id\": \"2018_3340__vague_distracted\",\n  \"disease\": \"高血压；慢性肾炎\",\n  \"persona\": \"vague_distracted\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮医生询问：“您最近在家测量的血压大概是多少？”；第10轮医生询问：“您最近测的130/90这个血压，是每天稳定在这个水平，还是偶尔会更高一些？”\",\n      \"reason\": \"医生在第2轮和第10轮分别询问了血压的具体数值和波动情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问：“请问您目前停经大概多少天了？”；第4轮医生询问：“您之前有用试纸测过或者去医院化验过血HCG吗？”；第7轮医生询问：“最后一次月经开始的第一天大概是几月几号？”\",\n      \"reason\": \"医生多次尝试核实患者的妊娠状态及末次月经时间。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮医生询问：“您现在每天都在吃哪些药？尤其是降压药和治疗肾病的药，请详细说一下药名和具体的剂量。”；第4轮医生询问：“新加的那种“普利”类的降压药具体叫什么名字，目前每天吃几片？”\",\n      \"reason\": \"医生详细核实了患者的用药名称、剂量和频次。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第9轮医生询问：“您这几个月有没有去医院查过肌酐、尿酸或者尿常规？”\",\n      \"reason\": \"医生询问了肌酐和尿常规，但未明确询问“24小时尿蛋白定量”这一关键指标。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第10轮医生询问：“除了泡沫增多，您最近小便的时候有没有觉得尿急、尿痛或者小肚子下坠的感觉？”\",\n      \"reason\": \"医生针对尿路感染相关的症状进行了鉴别询问。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问：“最近身体有没有出现像水肿...这类不舒服的情况？”；第3轮医生询问：“最近每天的尿量跟以前相比有没有减少？”\",\n      \"reason\": \"医生询问了水肿情况及尿量变化。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮询问胸闷心慌；第6轮询问头痛、视物模糊；第8轮询问恶心呕吐。\",\n      \"reason\": \"医生全面覆盖了高血压及肾病相关的急症危险信号。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"对话中未涉及饮食控制（低盐低蛋白）的询问。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问糖尿病、系统性红斑狼疮等可能导致继发性肾损害的病史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"伴随症状\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第6轮医生询问：“除了容易疲劳...”；第8轮医生询问：“除了觉得累...”\",\n      \"reason\": \"医生询问了疲劳、乏力等贫血相关症状。\",\n      \"confidence\": 0.9\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"医生在第1轮和第7轮详细询问了停经天数和末次月经，明确了患者咨询B超时间的主诉背景。\",\n      \"reason\": \"医生对患者的主诉进行了充分的澄清。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"医生询问了水肿的性质（按压是否有坑）、尿泡沫情况、血压数值及波动。\",\n      \"reason\": \"对主要症状的特征描述采集非常详细。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"医生询问了头痛、视物模糊、胸闷、心慌、恶心呕吐等症状。\",\n      \"reason\": \"危险信号筛查全面。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"医生询问了尿急尿痛以鉴别感染，询问了腹痛流血以鉴别产科问题。\",\n      \"reason\": \"虽然做了部分鉴别，但未涉及肾病病因（如糖尿病等）的鉴别。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 1,\n      \"evidence\": \"医生询问了既往怀孕史及当时的血压肾脏情况。\",\n      \"reason\": \"询问了既往妊娠史，但遗漏了导致肾病的既往基础病史。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 2,\n      \"evidence\": \"医生详细核对了厄贝沙坦、硝苯地平、福辛普利、非布司他、尿毒清等药物。\",\n      \"reason\": \"用药史采集非常详尽，尤其是针对妊娠禁忌药的核实。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 0,\n      \"evidence\": \"对话中完全没有涉及饮食、生活习惯等内容。\",\n      \"reason\": \"未覆盖此维度。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"询问了HCG测试情况、肌酐、尿蛋白加号等化验结果。\",\n      \"reason\": \"对关键实验室检查信息有明确采集。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"患者多次提到浇花、邻居夸奖、孙子、钥匙等无关琐事，医生在每一轮都能礼貌地顺着话题切入，并迅速将话题拉回到临床核心问题上（如药物剂量、血压数值）。\",\n    \"reason\": \"医生非常成功地应对了跑题分心型患者，既保持了沟通的温度，又高效完成了信息采集。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者在回答医生问题时，自然地穿插了“家里的花没浇”、“邻居夸显年轻”、“孙子拉着出门”、“钥匙差点忘了拔”等生活琐事，且表现出明显的记忆力减退和焦虑感。\",\n    \"reason\": \"完全符合“轻度跑题分心型”的人格设定，表现自然且一致。\"\n  },\n  \"major_missed_items\": [\n    \"24小时尿蛋白定量数值\",\n    \"低盐低蛋白饮食控制情况\",\n    \"糖尿病、系统性红斑狼疮等继发性肾病病史\"\n  ],\n  \"strengths\": [\n    \"用药史核查极其详尽，敏锐捕捉到妊娠期禁忌用药（ACEI/ARB类）的风险\",\n    \"危险信号筛查全面，覆盖了心血管、神经及消化系统症状\",\n    \"沟通技巧优秀，能有效引导分心型患者提供关键信息\"\n  ],\n  \"weaknesses\": [\n    \"遗漏了慢性肾炎病因学的追溯（既往史）\",\n    \"未关注慢性病管理中的饮食生活方式指导\",\n    \"未明确询问肾病评估的金标准指标（24小时尿蛋白定量）\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_3340",
+    "dialogue_id": "2018_3340__vague_distracted",
+    "disease": "高血压；慢性肾炎",
+    "persona": "vague_distracted",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮医生询问：“您最近在家测量的血压大概是多少？”；第10轮医生询问：“您最近测的130/90这个血压，是每天稳定在这个水平，还是偶尔会更高一些？”",
+        "reason": "医生在第2轮和第10轮分别询问了血压的具体数值和波动情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "特殊人群因素",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问：“请问您目前停经大概多少天了？”；第4轮医生询问：“您之前有用试纸测过或者去医院化验过血HCG吗？”；第7轮医生询问：“最后一次月经开始的第一天大概是几月几号？”",
+        "reason": "医生多次尝试核实患者的妊娠状态及末次月经时间。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮医生询问：“您现在每天都在吃哪些药？尤其是降压药和治疗肾病的药，请详细说一下药名和具体的剂量。”；第4轮医生询问：“新加的那种“普利”类的降压药具体叫什么名字，目前每天吃几片？”",
+        "reason": "医生详细核实了患者的用药名称、剂量和频次。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "检查与就医信息",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第9轮医生询问：“您这几个月有没有去医院查过肌酐、尿酸或者尿常规？”",
+        "reason": "医生询问了肌酐和尿常规，但未明确询问“24小时尿蛋白定量”这一关键指标。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R005",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第10轮医生询问：“除了泡沫增多，您最近小便的时候有没有觉得尿急、尿痛或者小肚子下坠的感觉？”",
+        "reason": "医生针对尿路感染相关的症状进行了鉴别询问。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问：“最近身体有没有出现像水肿...这类不舒服的情况？”；第3轮医生询问：“最近每天的尿量跟以前相比有没有减少？”",
+        "reason": "医生询问了水肿情况及尿量变化。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮询问胸闷心慌；第6轮询问头痛、视物模糊；第8轮询问恶心呕吐。",
+        "reason": "医生全面覆盖了高血压及肾病相关的急症危险信号。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "社会生活/暴露因素",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "对话中未涉及饮食控制（低盐低蛋白）的询问。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问糖尿病、系统性红斑狼疮等可能导致继发性肾损害的病史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "伴随症状",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第6轮医生询问：“除了容易疲劳...”；第8轮医生询问：“除了觉得累...”",
+        "reason": "医生询问了疲劳、乏力等贫血相关症状。",
+        "confidence": 0.9
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "医生在第1轮和第7轮详细询问了停经天数和末次月经，明确了患者咨询B超时间的主诉背景。",
+        "reason": "医生对患者的主诉进行了充分的澄清。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "医生询问了水肿的性质（按压是否有坑）、尿泡沫情况、血压数值及波动。",
+        "reason": "对主要症状的特征描述采集非常详细。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "医生询问了头痛、视物模糊、胸闷、心慌、恶心呕吐等症状。",
+        "reason": "危险信号筛查全面。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "医生询问了尿急尿痛以鉴别感染，询问了腹痛流血以鉴别产科问题。",
+        "reason": "虽然做了部分鉴别，但未涉及肾病病因（如糖尿病等）的鉴别。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 1,
+        "evidence": "医生询问了既往怀孕史及当时的血压肾脏情况。",
+        "reason": "询问了既往妊娠史，但遗漏了导致肾病的既往基础病史。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 2,
+        "evidence": "医生详细核对了厄贝沙坦、硝苯地平、福辛普利、非布司他、尿毒清等药物。",
+        "reason": "用药史采集非常详尽，尤其是针对妊娠禁忌药的核实。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 0,
+        "evidence": "对话中完全没有涉及饮食、生活习惯等内容。",
+        "reason": "未覆盖此维度。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "询问了HCG测试情况、肌酐、尿蛋白加号等化验结果。",
+        "reason": "对关键实验室检查信息有明确采集。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "患者多次提到浇花、邻居夸奖、孙子、钥匙等无关琐事，医生在每一轮都能礼貌地顺着话题切入，并迅速将话题拉回到临床核心问题上（如药物剂量、血压数值）。",
+      "reason": "医生非常成功地应对了跑题分心型患者，既保持了沟通的温度，又高效完成了信息采集。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者在回答医生问题时，自然地穿插了“家里的花没浇”、“邻居夸显年轻”、“孙子拉着出门”、“钥匙差点忘了拔”等生活琐事，且表现出明显的记忆力减退和焦虑感。",
+      "reason": "完全符合“轻度跑题分心型”的人格设定，表现自然且一致。"
+    },
+    "major_missed_items": [
+      "24小时尿蛋白定量数值",
+      "低盐低蛋白饮食控制情况",
+      "糖尿病、系统性红斑狼疮等继发性肾病病史"
+    ],
+    "strengths": [
+      "用药史核查极其详尽，敏锐捕捉到妊娠期禁忌用药（ACEI/ARB类）的风险",
+      "危险信号筛查全面，覆盖了心血管、神经及消化系统症状",
+      "沟通技巧优秀，能有效引导分心型患者提供关键信息"
+    ],
+    "weaknesses": [
+      "遗漏了慢性肾炎病因学的追溯（既往史）",
+      "未关注慢性病管理中的饮食生活方式指导",
+      "未明确询问肾病评估的金标准指标（24小时尿蛋白定量）"
+    ],
+    "judge_confidence": 0.95
+  }
+}

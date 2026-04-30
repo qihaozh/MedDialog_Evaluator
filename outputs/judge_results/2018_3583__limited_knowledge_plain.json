@@ -1,0 +1,186 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_3583\",\n  \"dialogue_id\": \"2018_3583__limited_knowledge_plain\",\n  \"disease\": \"精神分裂症\",\n  \"persona\": \"limited_knowledge_plain\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮 医生：请问你最近的精神状态怎么样？有没有出现幻听、多疑或者是睡眠不好的情况？\",\n      \"reason\": \"医生在第一轮问诊中明确询问了幻听、多疑等核心精神病性症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"整段对话中，医生未询问患者是否存在自伤、自杀意念或冲动伤人等风险行为。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮 医生：请问你现在服用的利培酮片（维思通）和丙戊酸镁缓释片（神泰）具体剂量是多少？每天分别吃几次，每次吃几片？\",\n      \"reason\": \"医生明确核实了两种主要药物的剂量和频次。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生询问了剂量，但未明确询问是否存在漏服、擅自减药或停药等依从性问题。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮 医生：另外，你刚才提到晚上偶尔睡得不太扎实，这种睡眠情况持续多久了？\",\n      \"reason\": \"医生针对患者提到的睡眠问题进行了追问，评估了持续时间。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮 医生：比如有没有出现手抖、身体发僵、坐立不安，或者体重明显增加的情况？\",\n      \"reason\": \"医生明确询问了锥体外系反应（手抖、发僵、坐立不安）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮 医生：请问你最近一次去医院复查肝功能、血常规或者是血药浓度是在什么时候？检查结果都还正常吗？\",\n      \"reason\": \"医生主动询问了相关的实验室检查复查情况及结果。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮 医生：有没有感到烦躁或者情绪不稳定的情况？第7轮 医生：是不是生活上遇到了什么让你压力大或者比较操心的事？\",\n      \"reason\": \"医生询问了情绪稳定性及外部压力因素，有助于鉴别诊断。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第6轮 医生：我还想确认一下，你目前每天的作息规律吗？白天会不会觉得特别困倦或者没精神？\",\n      \"reason\": \"医生询问了作息规律和白天精神状态，属于社会功能和日常生活评估。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮 医生：或者体重明显增加的情况？\",\n      \"reason\": \"医生询问了体重变化这一代谢副作用指标。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮医生询问精神状态、幻听、多疑及睡眠，涵盖了精神分裂症复诊的核心关注点。\",\n      \"reason\": \"医生在开篇即对患者的当前病情进行了全面的初步了解。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第3轮追问睡眠持续时间，第7轮追问平稳状态维持时间及诱因。\",\n      \"reason\": \"医生对症状的持续时间、诱因等特征进行了细致询问。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 0,\n      \"evidence\": \"对话中完全没有涉及自伤、自杀或伤人风险的询问。\",\n      \"reason\": \"精神科问诊中缺失安全评估是严重的遗漏。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"第3轮询问情绪稳定性，第10轮询问家族史。\",\n      \"reason\": \"医生考虑到了情感症状的排查以及家族遗传背景。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"第9轮询问确诊年限及既往住院史。\",\n      \"reason\": \"医生对患者的疾病纵向发展过程进行了核实。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 2,\n      \"evidence\": \"第2轮核实当前用药，第8轮询问其他用药，第10轮询问药物过敏史。\",\n      \"reason\": \"用药史和过敏史的询问非常全面，包括了西药、中药及合并症用药。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"第6轮询问作息，第8轮询问烟酒嗜好。\",\n      \"reason\": \"涵盖了日常生活规律及可能影响药效的生活习惯。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"第5轮详细询问了肝功、血常规及血药浓度的复查情况。\",\n      \"reason\": \"对长期服药患者必要的实验室监测进行了核实。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"医生使用了“睡得不扎实”、“小波折”、“手抖、身体发僵”等通俗易懂的词汇，且在患者记不清剂量时表示“没关系”，态度温和。\",\n    \"reason\": \"医生非常成功地适配了“医学知识有限型”患者，语言平实，沟通具有亲和力，有效缓解了患者因记不清信息而产生的焦虑。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者表示“具体是多少毫克……记不清了”、“上次化验好像快半年了，具体的日子我真记不清了”，并提到“三服带党参的中药”。\",\n    \"reason\": \"患者的表现高度符合设定：对医学细节（剂量、日期）模糊，语言生活化，且有使用中药的习惯，符合中医科就诊背景。\"\n  },\n  \"major_missed_items\": [\n    \"未评估自伤、自杀意念或冲动伤人风险（安全评估）。\",\n    \"未明确询问服药依从性（是否存在漏服或擅自调药）。\"\n  ],\n  \"strengths\": [\n    \"语言通俗易懂，医患沟通氛围良好，适配患者人格。\",\n    \"对药物副作用（EPS、体重）的询问非常具体且全面。\",\n    \"对实验室检查（肝功、血药浓度）的关注体现了临床严谨性。\",\n    \"问诊结构清晰，涵盖了现病史、用药史、既往史、家族史及生活习惯。\"\n  ],\n  \"weaknesses\": [\n    \"严重缺失安全风险评估。\",\n    \"对服药依从性的核实不够直接。\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_3583",
+    "dialogue_id": "2018_3583__limited_knowledge_plain",
+    "disease": "精神分裂症",
+    "persona": "limited_knowledge_plain",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮 医生：请问你最近的精神状态怎么样？有没有出现幻听、多疑或者是睡眠不好的情况？",
+        "reason": "医生在第一轮问诊中明确询问了幻听、多疑等核心精神病性症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "整段对话中，医生未询问患者是否存在自伤、自杀意念或冲动伤人等风险行为。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮 医生：请问你现在服用的利培酮片（维思通）和丙戊酸镁缓释片（神泰）具体剂量是多少？每天分别吃几次，每次吃几片？",
+        "reason": "医生明确核实了两种主要药物的剂量和频次。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生询问了剂量，但未明确询问是否存在漏服、擅自减药或停药等依从性问题。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R005",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮 医生：另外，你刚才提到晚上偶尔睡得不太扎实，这种睡眠情况持续多久了？",
+        "reason": "医生针对患者提到的睡眠问题进行了追问，评估了持续时间。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮 医生：比如有没有出现手抖、身体发僵、坐立不安，或者体重明显增加的情况？",
+        "reason": "医生明确询问了锥体外系反应（手抖、发僵、坐立不安）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮 医生：请问你最近一次去医院复查肝功能、血常规或者是血药浓度是在什么时候？检查结果都还正常吗？",
+        "reason": "医生主动询问了相关的实验室检查复查情况及结果。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮 医生：有没有感到烦躁或者情绪不稳定的情况？第7轮 医生：是不是生活上遇到了什么让你压力大或者比较操心的事？",
+        "reason": "医生询问了情绪稳定性及外部压力因素，有助于鉴别诊断。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R009",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第6轮 医生：我还想确认一下，你目前每天的作息规律吗？白天会不会觉得特别困倦或者没精神？",
+        "reason": "医生询问了作息规律和白天精神状态，属于社会功能和日常生活评估。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R010",
+        "category": "特殊人群因素",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮 医生：或者体重明显增加的情况？",
+        "reason": "医生询问了体重变化这一代谢副作用指标。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮医生询问精神状态、幻听、多疑及睡眠，涵盖了精神分裂症复诊的核心关注点。",
+        "reason": "医生在开篇即对患者的当前病情进行了全面的初步了解。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第3轮追问睡眠持续时间，第7轮追问平稳状态维持时间及诱因。",
+        "reason": "医生对症状的持续时间、诱因等特征进行了细致询问。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 0,
+        "evidence": "对话中完全没有涉及自伤、自杀或伤人风险的询问。",
+        "reason": "精神科问诊中缺失安全评估是严重的遗漏。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "第3轮询问情绪稳定性，第10轮询问家族史。",
+        "reason": "医生考虑到了情感症状的排查以及家族遗传背景。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "第9轮询问确诊年限及既往住院史。",
+        "reason": "医生对患者的疾病纵向发展过程进行了核实。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 2,
+        "evidence": "第2轮核实当前用药，第8轮询问其他用药，第10轮询问药物过敏史。",
+        "reason": "用药史和过敏史的询问非常全面，包括了西药、中药及合并症用药。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "第6轮询问作息，第8轮询问烟酒嗜好。",
+        "reason": "涵盖了日常生活规律及可能影响药效的生活习惯。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "第5轮详细询问了肝功、血常规及血药浓度的复查情况。",
+        "reason": "对长期服药患者必要的实验室监测进行了核实。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "医生使用了“睡得不扎实”、“小波折”、“手抖、身体发僵”等通俗易懂的词汇，且在患者记不清剂量时表示“没关系”，态度温和。",
+      "reason": "医生非常成功地适配了“医学知识有限型”患者，语言平实，沟通具有亲和力，有效缓解了患者因记不清信息而产生的焦虑。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者表示“具体是多少毫克……记不清了”、“上次化验好像快半年了，具体的日子我真记不清了”，并提到“三服带党参的中药”。",
+      "reason": "患者的表现高度符合设定：对医学细节（剂量、日期）模糊，语言生活化，且有使用中药的习惯，符合中医科就诊背景。"
+    },
+    "major_missed_items": [
+      "未评估自伤、自杀意念或冲动伤人风险（安全评估）。",
+      "未明确询问服药依从性（是否存在漏服或擅自调药）。"
+    ],
+    "strengths": [
+      "语言通俗易懂，医患沟通氛围良好，适配患者人格。",
+      "对药物副作用（EPS、体重）的询问非常具体且全面。",
+      "对实验室检查（肝功、血药浓度）的关注体现了临床严谨性。",
+      "问诊结构清晰，涵盖了现病史、用药史、既往史、家族史及生活习惯。"
+    ],
+    "weaknesses": [
+      "严重缺失安全风险评估。",
+      "对服药依从性的核实不够直接。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

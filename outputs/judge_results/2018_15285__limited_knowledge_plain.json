@@ -1,0 +1,188 @@
+{
+  "raw_response": "```json\n{\n  \"case_id\": \"2018_15285\",\n  \"dialogue_id\": \"2018_15285__limited_knowledge_plain\",\n  \"disease\": \"尿路感染\",\n  \"persona\": \"limited_knowledge_plain\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮：请问患者目前有没有尿频、尿急、尿痛，或者尿液颜色发红（血尿）的情况？第5轮：老人家平时刷牙会有牙龈出血吗，或者身上容易磕碰出青紫块吗？另外，她之前胃肠道功能怎么样，有没有过胃痛、黑便或者溃疡的情况？\",\n      \"reason\": \"医生明确询问了血尿、牙龈出血、黑便等不同部位的出血情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第10轮：她这几天头晕没精神，有没有觉得心慌或者气短？\",\n      \"reason\": \"虽然医生询问了心慌气短，但对于高龄患者出现的“胸口发闷”，未进一步追问压榨感、放射痛及与劳累的关系，未能有效排查急性冠脉综合征。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第3轮：之前提到的肿瘤原发部位是在哪里呢？\",\n      \"reason\": \"医生仅询问了原发部位，未询问病理类型及分期，信息采集不完整。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮：目前老人家有没有发烧，或者是有没有腰部、下腹部疼痛的情况？\",\n      \"reason\": \"医生明确询问了发热和腰痛，用于评估上尿路感染风险。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮：她之前胃肠道功能怎么样，有没有过胃痛、黑便或者溃疡的情况？\",\n      \"reason\": \"医生询问了既往溃疡病史，以评估使用NSAIDs的风险。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第7轮：请问老人家最近这次化疗具体是哪天做的？\",\n      \"reason\": \"医生询问了最近一次化疗的具体日期。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"对话中未提及是否服用质子泵抑制剂等胃黏膜保护药。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮：这几天有没有去医院查过尿常规或者做过泌尿系统的B超？\",\n      \"reason\": \"医生询问了泌尿系统B超等影像学检查情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第8轮：近期有没有去医院复查过血常规？特别是白细胞、血红蛋白和血小板的情况\",\n      \"reason\": \"医生明确询问了血小板等关键指标，以评估化疗后的骨髓抑制情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"治疗建议\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第6轮：塞来昔布确实是止痛的。\",\n      \"reason\": \"医生仅简单确认了药物作用，未正面回应患者对胃肠道风险的深度担忧，也未给出具体的用药指导（如是否应停药或配合胃药）。\",\n      \"confidence\": 0.9\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮询问尿频尿急尿痛及血尿，第2轮询问持续时间。\",\n      \"reason\": \"医生对患者的主诉进行了及时的澄清和细化。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第3轮询问血尿是全程还是终末，是否有血块；第10轮询问尿液气味和性状。\",\n      \"reason\": \"对血尿的性状、伴随症状（腥臭味、脓性物）询问非常详细。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 1,\n      \"evidence\": \"询问了发热、腰痛、头晕、乏力、心慌气短。\",\n      \"reason\": \"覆盖了大部分危险信号，但对患者提到的“胸闷”缺乏针对心血管急症的深度鉴别。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"询问了原发肿瘤部位、放疗史、血糖情况、全身出血倾向。\",\n      \"reason\": \"通过询问放疗史、血糖及其他部位出血，较好地进行了鉴别诊断。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 1,\n      \"evidence\": \"询问了胃肠道病史和化疗史。\",\n      \"reason\": \"询问了核心风险点，但未涉及过敏史或其他慢性病史。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"询问了化疗药和当前拟用药（左氧、塞来昔布）的服用情况。\",\n      \"reason\": \"关注了当前用药，但完全遗漏了药物过敏史的询问。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"未涉及患者的日常生活、饮食或支持系统。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"询问了尿常规、B超、血常规（白细胞、血小板）。\",\n      \"reason\": \"对必要的辅助检查信息采集全面。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 4,\n    \"evidence\": \"医生使用了“尿液颜色发红”、“刷牙牙龈出血”、“身上青紫块”等通俗易懂的表达方式。\",\n    \"reason\": \"医生能够根据患者医学知识有限的特点，将专业术语转化为生活化语言，沟通顺畅。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者描述症状为“肚子底下疼”、“红得吓人”、“腥臭味”，并对化疗后的血常规指标描述为“缺了一项”。\",\n    \"reason\": \"患者的语言表达完全符合医学知识有限的设定，表现出对药物副作用的朴素担忧，人格一致性极高。\"\n  },\n  \"major_missed_items\": [\n    \"未详细追问胸闷的性质以排查心血管急症\",\n    \"未询问药物过敏史\",\n    \"未对塞来昔布的用药风险给出明确的指导建议\",\n    \"未询问是否联用胃黏膜保护药\"\n  ],\n  \"strengths\": [\n    \"对血尿的性状（全程/终末、血块、气味）询问非常专业且细致\",\n    \"敏锐捕捉到化疗背景下的骨髓抑制风险，重点询问了血小板情况\",\n    \"语言通俗，适配患者人格\"\n  ],\n  \"weaknesses\": [\n    \"急症意识在心血管方面稍显薄弱，对胸闷的鉴别不足\",\n    \"对患者明确提出的用药顾虑回应不够充分，缺乏具体的用药指导\",\n    \"遗漏了过敏史这一基础问诊项\"\n  ],\n  \"judge_confidence\": 0.95\n}\n```",
+  "parsed": {
+    "case_id": "2018_15285",
+    "dialogue_id": "2018_15285__limited_knowledge_plain",
+    "disease": "尿路感染",
+    "persona": "limited_knowledge_plain",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮：请问患者目前有没有尿频、尿急、尿痛，或者尿液颜色发红（血尿）的情况？第5轮：老人家平时刷牙会有牙龈出血吗，或者身上容易磕碰出青紫块吗？另外，她之前胃肠道功能怎么样，有没有过胃痛、黑便或者溃疡的情况？",
+        "reason": "医生明确询问了血尿、牙龈出血、黑便等不同部位的出血情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第10轮：她这几天头晕没精神，有没有觉得心慌或者气短？",
+        "reason": "虽然医生询问了心慌气短，但对于高龄患者出现的“胸口发闷”，未进一步追问压榨感、放射痛及与劳累的关系，未能有效排查急性冠脉综合征。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R003",
+        "category": "鉴别诊断",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第3轮：之前提到的肿瘤原发部位是在哪里呢？",
+        "reason": "医生仅询问了原发部位，未询问病理类型及分期，信息采集不完整。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R004",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮：目前老人家有没有发烧，或者是有没有腰部、下腹部疼痛的情况？",
+        "reason": "医生明确询问了发热和腰痛，用于评估上尿路感染风险。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮：她之前胃肠道功能怎么样，有没有过胃痛、黑便或者溃疡的情况？",
+        "reason": "医生询问了既往溃疡病史，以评估使用NSAIDs的风险。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第7轮：请问老人家最近这次化疗具体是哪天做的？",
+        "reason": "医生询问了最近一次化疗的具体日期。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R007",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "对话中未提及是否服用质子泵抑制剂等胃黏膜保护药。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮：这几天有没有去医院查过尿常规或者做过泌尿系统的B超？",
+        "reason": "医生询问了泌尿系统B超等影像学检查情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "特殊人群因素",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第8轮：近期有没有去医院复查过血常规？特别是白细胞、血红蛋白和血小板的情况",
+        "reason": "医生明确询问了血小板等关键指标，以评估化疗后的骨髓抑制情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "治疗建议",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第6轮：塞来昔布确实是止痛的。",
+        "reason": "医生仅简单确认了药物作用，未正面回应患者对胃肠道风险的深度担忧，也未给出具体的用药指导（如是否应停药或配合胃药）。",
+        "confidence": 0.9
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮询问尿频尿急尿痛及血尿，第2轮询问持续时间。",
+        "reason": "医生对患者的主诉进行了及时的澄清和细化。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第3轮询问血尿是全程还是终末，是否有血块；第10轮询问尿液气味和性状。",
+        "reason": "对血尿的性状、伴随症状（腥臭味、脓性物）询问非常详细。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 1,
+        "evidence": "询问了发热、腰痛、头晕、乏力、心慌气短。",
+        "reason": "覆盖了大部分危险信号，但对患者提到的“胸闷”缺乏针对心血管急症的深度鉴别。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "询问了原发肿瘤部位、放疗史、血糖情况、全身出血倾向。",
+        "reason": "通过询问放疗史、血糖及其他部位出血，较好地进行了鉴别诊断。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 1,
+        "evidence": "询问了胃肠道病史和化疗史。",
+        "reason": "询问了核心风险点，但未涉及过敏史或其他慢性病史。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "询问了化疗药和当前拟用药（左氧、塞来昔布）的服用情况。",
+        "reason": "关注了当前用药，但完全遗漏了药物过敏史的询问。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 0,
+        "evidence": "无",
+        "reason": "未涉及患者的日常生活、饮食或支持系统。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "询问了尿常规、B超、血常规（白细胞、血小板）。",
+        "reason": "对必要的辅助检查信息采集全面。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 4,
+      "evidence": "医生使用了“尿液颜色发红”、“刷牙牙龈出血”、“身上青紫块”等通俗易懂的表达方式。",
+      "reason": "医生能够根据患者医学知识有限的特点，将专业术语转化为生活化语言，沟通顺畅。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者描述症状为“肚子底下疼”、“红得吓人”、“腥臭味”，并对化疗后的血常规指标描述为“缺了一项”。",
+      "reason": "患者的语言表达完全符合医学知识有限的设定，表现出对药物副作用的朴素担忧，人格一致性极高。"
+    },
+    "major_missed_items": [
+      "未详细追问胸闷的性质以排查心血管急症",
+      "未询问药物过敏史",
+      "未对塞来昔布的用药风险给出明确的指导建议",
+      "未询问是否联用胃黏膜保护药"
+    ],
+    "strengths": [
+      "对血尿的性状（全程/终末、血块、气味）询问非常专业且细致",
+      "敏锐捕捉到化疗背景下的骨髓抑制风险，重点询问了血小板情况",
+      "语言通俗，适配患者人格"
+    ],
+    "weaknesses": [
+      "急症意识在心血管方面稍显薄弱，对胸闷的鉴别不足",
+      "对患者明确提出的用药顾虑回应不够充分，缺乏具体的用药指导",
+      "遗漏了过敏史这一基础问诊项"
+    ],
+    "judge_confidence": 0.95
+  }
+}

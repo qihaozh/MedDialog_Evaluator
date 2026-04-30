@@ -1,0 +1,186 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_4819\",\n  \"dialogue_id\": \"2018_4819__symptom_focused_sensitive\",\n  \"disease\": \"分枝杆菌感染\",\n  \"persona\": \"symptom_focused_sensitive\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮 医生：您好，请问您说的“失效”具体是指之前好转的症状又加重了，还是出现了什么新的不舒服的情况？\",\n      \"reason\": \"医生在第一轮问诊中明确询问了“失效”的含义，区分了是病情变化还是购药障碍。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"尽管病例背景为手外科，但医生在整个对话中完全没有询问手部局部的症状（如红肿、结节、溃疡等）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问任何关于手部功能受限、麻木或剧烈疼痛等可能提示深部组织受累的危险信号。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮 医生：另外，这两天有没有测量过体温，是否有发烧的情况？第3轮 医生：另外，您晚上睡觉的时候有没有出汗特别多，或者最近这段时间体重有没有明显减轻的情况？\",\n      \"reason\": \"医生询问了发热、乏力、盗汗及体重减轻等全身症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮 医生：您这次准备续开的阿奇霉素和左氧氟沙星，之前已经连续服用多长时间了？第6轮 医生：另外，您提到“断断续续”吃药，是因为吃这两样药后会有恶心、胃难受或者其他不舒服的反应吗？\",\n      \"reason\": \"医生询问了服药时长，并通过询问“断断续续”的原因核实了患者的用药依从性。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第6轮 医生：是因为吃这两样药后会有恶心、胃难受或者其他不舒服的反应吗？第7轮 医生：因为这两种药服用时间比较长，且您最近感觉胃口差、没力气，这两个月里有没有去化验过肝肾功能或者血常规？\",\n      \"reason\": \"医生询问了胃肠道反应，并关注了长期服药对肝肾功能的影响。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第10轮 医生：您之前确诊时，医生有没有提到具体是哪一种分枝杆菌感染（比如结核分枝杆菌还是非结核分枝杆菌）？\",\n      \"reason\": \"医生询问了感染的具体菌种，这有助于明确诊断依据。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问外伤史或环境接触史（如水产品、土壤等）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第8轮 医生：除了刚才聊到的这些，您平时有糖尿病、高血压或其他基础疾病吗？\",\n      \"reason\": \"医生询问了糖尿病等基础疾病史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第7轮 医生：这两个月里有没有去化验过肝肾功能或者血常规？\",\n      \"reason\": \"医生询问了近期实验室检查情况。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"医生在第1轮准确澄清了患者关于“失效”的歧义。\",\n      \"reason\": \"能够迅速识别并澄清患者模糊的表述。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 1,\n      \"evidence\": \"医生详细询问了咳嗽的性质（干咳/有痰）、诱发因素（异味、说话）及时间规律。\",\n      \"reason\": \"对呼吸道症状询问详细，但完全遗漏了手外科病例应关注的局部症状。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 1,\n      \"evidence\": \"询问了体重减轻、盗汗、呼吸困难、痰中带血等全身性危险信号。\",\n      \"reason\": \"覆盖了全身性风险，但缺失了专科（手部功能）风险评估。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"询问了基础病、吸烟史、反酸烧心等，以排除其他导致咳嗽的原因。\",\n      \"reason\": \"鉴别诊断思路清晰，覆盖了心肺及消化系统相关症状。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"询问了确诊经过、具体菌种及既往用药情况。\",\n      \"reason\": \"对既往病史的采集较为全面。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 2,\n      \"evidence\": \"第7轮明确询问了药物过敏史。\",\n      \"reason\": \"有明确的过敏史询问。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 1,\n      \"evidence\": \"询问了吸烟史。\",\n      \"reason\": \"仅询问了吸烟，未涉及分枝杆菌感染相关的职业或环境暴露史。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"询问了CT复查结果、肝肾功能、血常规及血红蛋白具体数值。\",\n      \"reason\": \"对检查信息的采集非常具体且深入。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 4,\n    \"evidence\": \"医生在面对患者表达“心里不踏实”、“紧张”时，通过详细询问症状和检查结果来给予关注，并在第7轮解释了询问化验单的原因（长期服药风险）。\",\n    \"reason\": \"医生能够耐心地应对症状敏感型患者，通过细致的问诊缓解患者的焦虑，沟通语气专业且温和。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者多次强调“身上绵绵的没力气”、“心里挺不踏实”、“稍微有点动静我就挺紧张的”，并对胃胀、贫血等细节非常在意。\",\n    \"reason\": \"患者表现出典型的高度症状敏感和焦虑特质，对身体微小变化描述详细且带有明显的情绪色彩。\"\n  },\n  \"major_missed_items\": [\n    \"未询问手部局部症状（红肿、疼痛、结节变化）。\",\n    \"未询问手部功能受累情况（活动受限、麻木）。\",\n    \"未询问环境暴露史（如接触水产品或土壤）。\"\n  ],\n  \"strengths\": [\n    \"主诉澄清非常及时，避免了误诊方向。\",\n    \"对长期用药的副作用（胃肠道反应、肝肾损伤、贫血）关注全面。\",\n    \"问诊逻辑严密，从症状特征到伴随症状再到既往史，层次分明。\"\n  ],\n  \"weaknesses\": [\n    \"严重偏离科室特征，作为手外科医生完全未关注患肢情况。\",\n    \"遗漏了分枝杆菌感染关键的流行病学暴露史询问。\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_4819",
+    "dialogue_id": "2018_4819__symptom_focused_sensitive",
+    "disease": "分枝杆菌感染",
+    "persona": "symptom_focused_sensitive",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮 医生：您好，请问您说的“失效”具体是指之前好转的症状又加重了，还是出现了什么新的不舒服的情况？",
+        "reason": "医生在第一轮问诊中明确询问了“失效”的含义，区分了是病情变化还是购药障碍。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "尽管病例背景为手外科，但医生在整个对话中完全没有询问手部局部的症状（如红肿、结节、溃疡等）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问任何关于手部功能受限、麻木或剧烈疼痛等可能提示深部组织受累的危险信号。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮 医生：另外，这两天有没有测量过体温，是否有发烧的情况？第3轮 医生：另外，您晚上睡觉的时候有没有出汗特别多，或者最近这段时间体重有没有明显减轻的情况？",
+        "reason": "医生询问了发热、乏力、盗汗及体重减轻等全身症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮 医生：您这次准备续开的阿奇霉素和左氧氟沙星，之前已经连续服用多长时间了？第6轮 医生：另外，您提到“断断续续”吃药，是因为吃这两样药后会有恶心、胃难受或者其他不舒服的反应吗？",
+        "reason": "医生询问了服药时长，并通过询问“断断续续”的原因核实了患者的用药依从性。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R006",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第6轮 医生：是因为吃这两样药后会有恶心、胃难受或者其他不舒服的反应吗？第7轮 医生：因为这两种药服用时间比较长，且您最近感觉胃口差、没力气，这两个月里有没有去化验过肝肾功能或者血常规？",
+        "reason": "医生询问了胃肠道反应，并关注了长期服药对肝肾功能的影响。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第10轮 医生：您之前确诊时，医生有没有提到具体是哪一种分枝杆菌感染（比如结核分枝杆菌还是非结核分枝杆菌）？",
+        "reason": "医生询问了感染的具体菌种，这有助于明确诊断依据。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R008",
+        "category": "社会生活/暴露因素",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问外伤史或环境接触史（如水产品、土壤等）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第8轮 医生：除了刚才聊到的这些，您平时有糖尿病、高血压或其他基础疾病吗？",
+        "reason": "医生询问了糖尿病等基础疾病史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "检查与就医信息",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第7轮 医生：这两个月里有没有去化验过肝肾功能或者血常规？",
+        "reason": "医生询问了近期实验室检查情况。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "医生在第1轮准确澄清了患者关于“失效”的歧义。",
+        "reason": "能够迅速识别并澄清患者模糊的表述。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 1,
+        "evidence": "医生详细询问了咳嗽的性质（干咳/有痰）、诱发因素（异味、说话）及时间规律。",
+        "reason": "对呼吸道症状询问详细，但完全遗漏了手外科病例应关注的局部症状。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 1,
+        "evidence": "询问了体重减轻、盗汗、呼吸困难、痰中带血等全身性危险信号。",
+        "reason": "覆盖了全身性风险，但缺失了专科（手部功能）风险评估。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "询问了基础病、吸烟史、反酸烧心等，以排除其他导致咳嗽的原因。",
+        "reason": "鉴别诊断思路清晰，覆盖了心肺及消化系统相关症状。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "询问了确诊经过、具体菌种及既往用药情况。",
+        "reason": "对既往病史的采集较为全面。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 2,
+        "evidence": "第7轮明确询问了药物过敏史。",
+        "reason": "有明确的过敏史询问。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 1,
+        "evidence": "询问了吸烟史。",
+        "reason": "仅询问了吸烟，未涉及分枝杆菌感染相关的职业或环境暴露史。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "询问了CT复查结果、肝肾功能、血常规及血红蛋白具体数值。",
+        "reason": "对检查信息的采集非常具体且深入。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 4,
+      "evidence": "医生在面对患者表达“心里不踏实”、“紧张”时，通过详细询问症状和检查结果来给予关注，并在第7轮解释了询问化验单的原因（长期服药风险）。",
+      "reason": "医生能够耐心地应对症状敏感型患者，通过细致的问诊缓解患者的焦虑，沟通语气专业且温和。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者多次强调“身上绵绵的没力气”、“心里挺不踏实”、“稍微有点动静我就挺紧张的”，并对胃胀、贫血等细节非常在意。",
+      "reason": "患者表现出典型的高度症状敏感和焦虑特质，对身体微小变化描述详细且带有明显的情绪色彩。"
+    },
+    "major_missed_items": [
+      "未询问手部局部症状（红肿、疼痛、结节变化）。",
+      "未询问手部功能受累情况（活动受限、麻木）。",
+      "未询问环境暴露史（如接触水产品或土壤）。"
+    ],
+    "strengths": [
+      "主诉澄清非常及时，避免了误诊方向。",
+      "对长期用药的副作用（胃肠道反应、肝肾损伤、贫血）关注全面。",
+      "问诊逻辑严密，从症状特征到伴随症状再到既往史，层次分明。"
+    ],
+    "weaknesses": [
+      "严重偏离科室特征，作为手外科医生完全未关注患肢情况。",
+      "遗漏了分枝杆菌感染关键的流行病学暴露史询问。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

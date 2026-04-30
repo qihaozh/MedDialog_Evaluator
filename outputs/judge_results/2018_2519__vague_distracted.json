@@ -1,0 +1,187 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_2519\",\n  \"dialogue_id\": \"2018_2519__vague_distracted\",\n  \"disease\": \"胃炎；焦虑抑郁\",\n  \"persona\": \"vague_distracted\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮 医生：这种肚子胀和咕噜响在吃完饭后会变得更明显吗？\",\n      \"reason\": \"医生询问了症状与进食这一特定诱发因素的关系。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮 医生：平时还会觉得胃疼、反酸或者胃胀吗？ 第8轮 医生：平时除了胀，会觉得恶心或者想吐吗？\",\n      \"reason\": \"医生询问了胃疼、反酸、胃胀、恶心、呕吐等典型胃炎症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮 医生：最近这段时间你的体重有没有明显的减轻？ 第10轮 医生：另外，你观察过大便的颜色吗，有没有像柏油一样发黑的情况？\",\n      \"reason\": \"医生询问了消瘦（体重减轻）和黑便这两个重要的消化系统报警症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生未询问是否存在自伤、自杀意念或行为，这在焦虑抑郁患者的评估中是缺失的。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮 医生：你最近大便的情况怎么样，有拉肚子或者便秘吗？ 第8轮 医生：在排气或者上完厕所之后，那种‘肚子硬邦邦’和胀满的感觉会有所减轻吗？\",\n      \"reason\": \"医生询问了排便情况以及排便后症状是否缓解，有助于鉴别肠易激综合征。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮 医生：之前诊断胃炎的时候，有没有做过胃镜，具体结果是怎么说的？\",\n      \"reason\": \"医生询问了既往胃镜检查的情况及结果。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮 医生：你提到的黛力新和舒肝解郁胶囊，目前是一直在吃吗？大概吃了多久了，你感觉吃了之后对睡眠和肚子紧的情况有没有一些改善？\",\n      \"reason\": \"医生询问了相关药物的服用时长及疗效，虽然未明确询问具体剂量，但核心信息已覆盖。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生未询问是否服用NSAIDs、阿司匹林等可能损伤胃黏膜的药物。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮 医生：你现在每天晚上大约能睡几个小时？ 第7轮 医生：如果你注意力真的被别的事情分散了...肚子胀和咕噜响的感觉是不是就完全没有了？\",\n      \"reason\": \"医生询问了睡眠情况，并探讨了心理压力/注意力与症状的关系。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生未询问幽门螺杆菌（Hp）的检测或治疗情况。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"医生在第1、2轮中明确了患者“肚子发紧”和“咕咕叫”的主诉，并询问了具体位置。\",\n      \"reason\": \"主诉明确，且在后续问诊中紧扣主诉展开。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第3轮询问进食影响，第7轮询问注意力分散后的变化，第8轮询问排便后的缓解情况。\",\n      \"reason\": \"对症状的诱发、缓解因素进行了多维度的深入挖掘。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 1,\n      \"evidence\": \"询问了体重减轻（第3轮）和黑便（第10轮）。\",\n      \"reason\": \"覆盖了消化系统报警症状，但完全遗漏了精神科核心危险信号（自杀风险评估）。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"第2、8轮排查肠易激综合征，第9、10轮通过触诊询问和症状关联排查器质性肿块。\",\n      \"reason\": \"鉴别思路清晰，区分了功能性与器质性病变的可能性。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 1,\n      \"evidence\": \"第4轮询问了既往胃镜结果。\",\n      \"reason\": \"询问了关键既往检查，但未涉及家族史或药物风险因素（NSAIDs）。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"第5轮详细询问了当前精神类药物的使用情况。\",\n      \"reason\": \"对现有药物疗效有评估，但未询问药物过敏史及其他胃药使用细节（虽在第6轮问了其他胃药，但未问过敏）。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"第4轮询问睡眠，第7轮结合生活场景（看电视、聊天）评估心理因素。\",\n      \"reason\": \"较好地结合了患者的生活状态来评估病情。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 1,\n      \"evidence\": \"第4轮询问了胃镜结果。\",\n      \"reason\": \"询问了最重要的既往检查，但遗漏了Hp检测这一重要病因学检查。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"医生在第7轮利用患者提到的“看电视”、“跟人聊天”等生活细节进行引导，并在第10轮针对患者描述的“疙瘩”进行针对性解释和排查。\",\n    \"reason\": \"医生非常擅长处理“轻度跑题分心型”患者，能够顺着患者的话题（如邻居、孙女、看电视）将其引回到病情评估上，沟通极具亲和力且有效。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者在回答中多次提到“家里人”、“邻居”、“小孙女”、“看电视”等琐碎生活细节，且表现出明显的疑神疑鬼和焦虑特征。\",\n    \"reason\": \"完全符合“轻度跑题分心型”的人格设定，语言风格自然，体现了焦虑患者的心理状态。\"\n  },\n  \"major_missed_items\": [\n    \"自伤、自杀意念或行为的风险评估\",\n    \"幽门螺杆菌（Hp）检测及治疗史\",\n    \"非甾体抗炎药（NSAIDs）或阿司匹林服用史\",\n    \"药物过敏史\"\n  ],\n  \"strengths\": [\n    \"对躯体症状与心理因素的关联性挖掘非常深入（如注意力分散后的症状消失）。\",\n    \"鉴别诊断思路清晰，有效排查了IBS及腹部器质性肿块。\",\n    \"沟通技巧优秀，能很好地适配患者的人格特征，引导患者提供有效信息。\"\n  ],\n  \"weaknesses\": [\n    \"作为涉及焦虑抑郁的病例，缺失了核心的安全风险评估（自杀风险）。\",\n    \"病因学排查不完整，遗漏了Hp和药物损伤因素。\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_2519",
+    "dialogue_id": "2018_2519__vague_distracted",
+    "disease": "胃炎；焦虑抑郁",
+    "persona": "vague_distracted",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮 医生：这种肚子胀和咕噜响在吃完饭后会变得更明显吗？",
+        "reason": "医生询问了症状与进食这一特定诱发因素的关系。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮 医生：平时还会觉得胃疼、反酸或者胃胀吗？ 第8轮 医生：平时除了胀，会觉得恶心或者想吐吗？",
+        "reason": "医生询问了胃疼、反酸、胃胀、恶心、呕吐等典型胃炎症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮 医生：最近这段时间你的体重有没有明显的减轻？ 第10轮 医生：另外，你观察过大便的颜色吗，有没有像柏油一样发黑的情况？",
+        "reason": "医生询问了消瘦（体重减轻）和黑便这两个重要的消化系统报警症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生未询问是否存在自伤、自杀意念或行为，这在焦虑抑郁患者的评估中是缺失的。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮 医生：你最近大便的情况怎么样，有拉肚子或者便秘吗？ 第8轮 医生：在排气或者上完厕所之后，那种‘肚子硬邦邦’和胀满的感觉会有所减轻吗？",
+        "reason": "医生询问了排便情况以及排便后症状是否缓解，有助于鉴别肠易激综合征。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "既往史/家族史",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮 医生：之前诊断胃炎的时候，有没有做过胃镜，具体结果是怎么说的？",
+        "reason": "医生询问了既往胃镜检查的情况及结果。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮 医生：你提到的黛力新和舒肝解郁胶囊，目前是一直在吃吗？大概吃了多久了，你感觉吃了之后对睡眠和肚子紧的情况有没有一些改善？",
+        "reason": "医生询问了相关药物的服用时长及疗效，虽然未明确询问具体剂量，但核心信息已覆盖。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R008",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生未询问是否服用NSAIDs、阿司匹林等可能损伤胃黏膜的药物。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "社会生活/暴露因素",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮 医生：你现在每天晚上大约能睡几个小时？ 第7轮 医生：如果你注意力真的被别的事情分散了...肚子胀和咕噜响的感觉是不是就完全没有了？",
+        "reason": "医生询问了睡眠情况，并探讨了心理压力/注意力与症状的关系。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生未询问幽门螺杆菌（Hp）的检测或治疗情况。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "医生在第1、2轮中明确了患者“肚子发紧”和“咕咕叫”的主诉，并询问了具体位置。",
+        "reason": "主诉明确，且在后续问诊中紧扣主诉展开。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第3轮询问进食影响，第7轮询问注意力分散后的变化，第8轮询问排便后的缓解情况。",
+        "reason": "对症状的诱发、缓解因素进行了多维度的深入挖掘。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 1,
+        "evidence": "询问了体重减轻（第3轮）和黑便（第10轮）。",
+        "reason": "覆盖了消化系统报警症状，但完全遗漏了精神科核心危险信号（自杀风险评估）。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "第2、8轮排查肠易激综合征，第9、10轮通过触诊询问和症状关联排查器质性肿块。",
+        "reason": "鉴别思路清晰，区分了功能性与器质性病变的可能性。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 1,
+        "evidence": "第4轮询问了既往胃镜结果。",
+        "reason": "询问了关键既往检查，但未涉及家族史或药物风险因素（NSAIDs）。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "第5轮详细询问了当前精神类药物的使用情况。",
+        "reason": "对现有药物疗效有评估，但未询问药物过敏史及其他胃药使用细节（虽在第6轮问了其他胃药，但未问过敏）。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "第4轮询问睡眠，第7轮结合生活场景（看电视、聊天）评估心理因素。",
+        "reason": "较好地结合了患者的生活状态来评估病情。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 1,
+        "evidence": "第4轮询问了胃镜结果。",
+        "reason": "询问了最重要的既往检查，但遗漏了Hp检测这一重要病因学检查。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "医生在第7轮利用患者提到的“看电视”、“跟人聊天”等生活细节进行引导，并在第10轮针对患者描述的“疙瘩”进行针对性解释和排查。",
+      "reason": "医生非常擅长处理“轻度跑题分心型”患者，能够顺着患者的话题（如邻居、孙女、看电视）将其引回到病情评估上，沟通极具亲和力且有效。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者在回答中多次提到“家里人”、“邻居”、“小孙女”、“看电视”等琐碎生活细节，且表现出明显的疑神疑鬼和焦虑特征。",
+      "reason": "完全符合“轻度跑题分心型”的人格设定，语言风格自然，体现了焦虑患者的心理状态。"
+    },
+    "major_missed_items": [
+      "自伤、自杀意念或行为的风险评估",
+      "幽门螺杆菌（Hp）检测及治疗史",
+      "非甾体抗炎药（NSAIDs）或阿司匹林服用史",
+      "药物过敏史"
+    ],
+    "strengths": [
+      "对躯体症状与心理因素的关联性挖掘非常深入（如注意力分散后的症状消失）。",
+      "鉴别诊断思路清晰，有效排查了IBS及腹部器质性肿块。",
+      "沟通技巧优秀，能很好地适配患者的人格特征，引导患者提供有效信息。"
+    ],
+    "weaknesses": [
+      "作为涉及焦虑抑郁的病例，缺失了核心的安全风险评估（自杀风险）。",
+      "病因学排查不完整，遗漏了Hp和药物损伤因素。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

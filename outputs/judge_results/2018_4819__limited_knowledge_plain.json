@@ -1,0 +1,189 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_4819\",\n  \"dialogue_id\": \"2018_4819__limited_knowledge_plain\",\n  \"disease\": \"分枝杆菌感染\",\n  \"persona\": \"limited_knowledge_plain\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：您说的“失效了”是指服用阿奇霉素和左氧氟沙星后，之前的症状没有好转甚至加重了吗？能否具体描述一下您目前最主要的不适？患者：我是说刚才那个开药的链接显示失效了。其实这药我吃了几天，感觉还是没什么力气，偶尔还是会咳嗽，没觉得怎么好转。\",\n      \"reason\": \"医生在第一轮问诊中明确询问了“失效了”的含义，并区分了是药效问题还是购药链接问题。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生在整个对话中完全没有询问手部（患处）的具体表现，如红肿、疼痛、结节或溃疡的情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问手部活动功能、麻木或屈伸障碍等手外科关键危险信号。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：除了乏力和咳嗽，您最近有没有发热、夜间盗汗或者体重明显下降的情况？\",\n      \"reason\": \"医生在第二轮询问了发热、盗汗、体重下降等全身性伴随症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：您目前这两种药每天分别吃多少剂量，吃了几次？...您能看一下药盒上的规格吗，阿奇霉素和左氧氟沙星一粒分别是多少毫克（mg）的？\",\n      \"reason\": \"医生在第八、九轮详细询问了药物的剂量、频次及具体规格。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：这两天您的胃口怎么样，有没有觉得恶心、想吐或者胃部不舒服的情况？\",\n      \"reason\": \"医生在第八轮询问了服药后的胃肠道副作用。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：您之前确诊这个病的时候，有没有做过胸部CT或者痰培养之类的检查？当时医生有没有说明具体是哪种分枝杆菌（比如是结核还是非结核分枝杆菌）？\",\n      \"reason\": \"医生在第五轮询问了确诊依据，包括CT、痰培养及具体菌种。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问手部外伤史或水产品、土壤接触史等环境暴露因素。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：另外，您以前有没有过药物过敏的情况，或者患有糖尿病等其他慢性病？\",\n      \"reason\": \"医生在第七轮询问了糖尿病等慢性病史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问近期是否复查过血常规、CRP、肝肾功能等实验室指标。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"医生在第一轮明确了患者关于“失效”的描述是指链接失效还是药效失效。\",\n      \"reason\": \"主诉澄清非常到位，解决了患者最直接的困惑并引导至病情描述。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 1,\n      \"evidence\": \"医生详细询问了咳嗽、痰液颜色、乏力、气短等呼吸道症状。\",\n      \"reason\": \"虽然呼吸道症状询问详细，但作为手外科病例，完全遗漏了手部局部症状的特征描述。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 1,\n      \"evidence\": \"询问了活动后气促、消瘦、盗汗等全身性危险信号。\",\n      \"reason\": \"覆盖了全身性风险，但遗漏了手部功能受损等专科危险信号。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"询问了肺部基础疾病（支扩、慢支、哮喘）以及糖尿病等慢性病。\",\n      \"reason\": \"鉴别诊断思路清晰，覆盖了常见的干扰因素和易感因素。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"询问了既往肺部疾病史、慢性病史及家族/接触史。\",\n      \"reason\": \"病史采集较为全面，有助于评估整体风险。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 2,\n      \"evidence\": \"详细核对了当前用药剂量、规格、副作用及既往过敏史。\",\n      \"reason\": \"用药史采集非常细致，符合分枝杆菌长疗程用药的评估需求。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 1,\n      \"evidence\": \"询问了抽烟习惯和身边人接触史。\",\n      \"reason\": \"覆盖了部分生活习惯，但缺失了与分枝杆菌感染密切相关的环境暴露史询问。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"询问了胸部CT、痰培养结果及具体的诊断结论。\",\n      \"reason\": \"对既往关键检查信息的采集比较完整。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"医生使用了“影子”、“空洞”、“气不够用”等通俗易懂的词汇，并耐心解释了“失效”的歧义。\",\n    \"reason\": \"医生非常成功地适配了“医学知识有限型”患者，沟通语言平实，引导性强，没有使用深奥的医学术语。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者关注“开药链接失效”，描述症状使用“没力气”、“气有点短”、“吐过痰去化验”，且不记得CT报告的具体术语。\",\n    \"reason\": \"患者表现高度符合设定，语言朴实，对医学术语不敏感，关注点在于实际生活和购药便利性。\"\n  },\n  \"major_missed_items\": [\n    \"未询问手部局部症状（红肿、结节、溃疡）的变化情况。\",\n    \"未询问手部功能障碍（麻木、活动受限）。\",\n    \"未询问环境暴露史（如接触水产品、土壤、外伤史）。\",\n    \"未询问近期实验室复查指标（血常规、肝肾功能等）。\"\n  ],\n  \"strengths\": [\n    \"主诉澄清非常及时且准确。\",\n    \"用药史采集极其详尽，包括剂量、规格和副作用评估。\",\n    \"沟通语言非常通俗，完美适配患者人格。\",\n    \"系统性回顾了呼吸系统相关症状和既往史。\"\n  ],\n  \"weaknesses\": [\n    \"严重偏离科室属性，作为手外科医生完全忽略了手部局部体征的问诊。\",\n    \"缺失了分枝杆菌感染特有的环境暴露史询问。\",\n    \"未关注长期用药所需的实验室安全性监测指标。\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_4819",
+    "dialogue_id": "2018_4819__limited_knowledge_plain",
+    "disease": "分枝杆菌感染",
+    "persona": "limited_knowledge_plain",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：您说的“失效了”是指服用阿奇霉素和左氧氟沙星后，之前的症状没有好转甚至加重了吗？能否具体描述一下您目前最主要的不适？患者：我是说刚才那个开药的链接显示失效了。其实这药我吃了几天，感觉还是没什么力气，偶尔还是会咳嗽，没觉得怎么好转。",
+        "reason": "医生在第一轮问诊中明确询问了“失效了”的含义，并区分了是药效问题还是购药链接问题。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生在整个对话中完全没有询问手部（患处）的具体表现，如红肿、疼痛、结节或溃疡的情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问手部活动功能、麻木或屈伸障碍等手外科关键危险信号。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：除了乏力和咳嗽，您最近有没有发热、夜间盗汗或者体重明显下降的情况？",
+        "reason": "医生在第二轮询问了发热、盗汗、体重下降等全身性伴随症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：您目前这两种药每天分别吃多少剂量，吃了几次？...您能看一下药盒上的规格吗，阿奇霉素和左氧氟沙星一粒分别是多少毫克（mg）的？",
+        "reason": "医生在第八、九轮详细询问了药物的剂量、频次及具体规格。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：这两天您的胃口怎么样，有没有觉得恶心、想吐或者胃部不舒服的情况？",
+        "reason": "医生在第八轮询问了服药后的胃肠道副作用。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：您之前确诊这个病的时候，有没有做过胸部CT或者痰培养之类的检查？当时医生有没有说明具体是哪种分枝杆菌（比如是结核还是非结核分枝杆菌）？",
+        "reason": "医生在第五轮询问了确诊依据，包括CT、痰培养及具体菌种。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "社会生活/暴露因素",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问手部外伤史或水产品、土壤接触史等环境暴露因素。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：另外，您以前有没有过药物过敏的情况，或者患有糖尿病等其他慢性病？",
+        "reason": "医生在第七轮询问了糖尿病等慢性病史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "检查与就医信息",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问近期是否复查过血常规、CRP、肝肾功能等实验室指标。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "医生在第一轮明确了患者关于“失效”的描述是指链接失效还是药效失效。",
+        "reason": "主诉澄清非常到位，解决了患者最直接的困惑并引导至病情描述。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 1,
+        "evidence": "医生详细询问了咳嗽、痰液颜色、乏力、气短等呼吸道症状。",
+        "reason": "虽然呼吸道症状询问详细，但作为手外科病例，完全遗漏了手部局部症状的特征描述。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 1,
+        "evidence": "询问了活动后气促、消瘦、盗汗等全身性危险信号。",
+        "reason": "覆盖了全身性风险，但遗漏了手部功能受损等专科危险信号。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "询问了肺部基础疾病（支扩、慢支、哮喘）以及糖尿病等慢性病。",
+        "reason": "鉴别诊断思路清晰，覆盖了常见的干扰因素和易感因素。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "询问了既往肺部疾病史、慢性病史及家族/接触史。",
+        "reason": "病史采集较为全面，有助于评估整体风险。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 2,
+        "evidence": "详细核对了当前用药剂量、规格、副作用及既往过敏史。",
+        "reason": "用药史采集非常细致，符合分枝杆菌长疗程用药的评估需求。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 1,
+        "evidence": "询问了抽烟习惯和身边人接触史。",
+        "reason": "覆盖了部分生活习惯，但缺失了与分枝杆菌感染密切相关的环境暴露史询问。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "询问了胸部CT、痰培养结果及具体的诊断结论。",
+        "reason": "对既往关键检查信息的采集比较完整。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "医生使用了“影子”、“空洞”、“气不够用”等通俗易懂的词汇，并耐心解释了“失效”的歧义。",
+      "reason": "医生非常成功地适配了“医学知识有限型”患者，沟通语言平实，引导性强，没有使用深奥的医学术语。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者关注“开药链接失效”，描述症状使用“没力气”、“气有点短”、“吐过痰去化验”，且不记得CT报告的具体术语。",
+      "reason": "患者表现高度符合设定，语言朴实，对医学术语不敏感，关注点在于实际生活和购药便利性。"
+    },
+    "major_missed_items": [
+      "未询问手部局部症状（红肿、结节、溃疡）的变化情况。",
+      "未询问手部功能障碍（麻木、活动受限）。",
+      "未询问环境暴露史（如接触水产品、土壤、外伤史）。",
+      "未询问近期实验室复查指标（血常规、肝肾功能等）。"
+    ],
+    "strengths": [
+      "主诉澄清非常及时且准确。",
+      "用药史采集极其详尽，包括剂量、规格和副作用评估。",
+      "沟通语言非常通俗，完美适配患者人格。",
+      "系统性回顾了呼吸系统相关症状和既往史。"
+    ],
+    "weaknesses": [
+      "严重偏离科室属性，作为手外科医生完全忽略了手部局部体征的问诊。",
+      "缺失了分枝杆菌感染特有的环境暴露史询问。",
+      "未关注长期用药所需的实验室安全性监测指标。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

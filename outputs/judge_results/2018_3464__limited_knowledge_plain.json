@@ -1,0 +1,185 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_3464\",\n  \"dialogue_id\": \"2018_3464__limited_knowledge_plain\",\n  \"disease\": \"前列腺增生\",\n  \"persona\": \"limited_knowledge_plain\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮：有没有发烧或者怕冷、打冷颤的情况？第5轮：老人家现在的体温恢复正常了吗？\",\n      \"reason\": \"医生明确询问了发热、寒战等全身感染症状，并跟进了治疗后的体温变化。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮：血的颜色深吗，有没有伴随明显的血块？第3轮：老人家当时觉得小肚子胀痛吗？\",\n      \"reason\": \"医生询问了血尿的颜色、是否有血块以及是否伴随疼痛（小肚子胀痛）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮：平时还有没有高血压、心脏病或者糖尿病等其他慢性病？\",\n      \"reason\": \"医生明确询问了高龄患者常见的基础慢性病。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第6轮：有没有做过彩超或者抽血查过“前列腺特异性抗原（PSA）”？\",\n      \"reason\": \"医生明确询问了PSA这一关键筛查指标。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"对话中医生询问了前列腺药物和感冒药，但未询问抗凝或抗血小板药物（如阿司匹林）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮：老人家平时的排尿情况怎么样？比如会不会尿频、尿急，或者晚上起夜次数特别多？\",\n      \"reason\": \"医生详细询问了插管前的夜尿次数及排尿困难情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第6轮：医生有没有说老人家前列腺肥大的程度怎么样？有没有做过彩超...？\",\n      \"reason\": \"医生询问了超声检查及前列腺肥大程度。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生虽然在第8轮询问了肾功能和积水，但未询问浮肿、食欲减退、恶心呕吐等具体临床表现。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第9轮：平时走远路或者爬楼梯会觉得喘不上气吗？\",\n      \"reason\": \"医生通过询问日常活动耐受力（爬楼梯、走远路）来评估高龄患者的身体状态。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第8轮：老人家这段时间大便通畅吗，有没有便秘的情况？\",\n      \"reason\": \"医生询问了便秘情况，符合Rubric要求。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮询问血尿持续时间和特征，第2轮询问插管前的排尿背景。\",\n      \"reason\": \"医生对血尿和尿潴留这两个核心主诉的发生背景和现状进行了清晰的采集。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第1、2、3轮详细询问了血尿颜色、尿频尿急、夜尿次数、腹痛等特征。\",\n      \"reason\": \"对症状的性质、严重程度和伴随情况有深入了解。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"第3轮询问发热寒战，第9轮询问心脏功能和呼吸困难。\",\n      \"reason\": \"覆盖了感染性风险和高龄患者的心肺耐受风险。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"第8轮询问便秘，第10轮询问感冒药诱因。\",\n      \"reason\": \"考虑到了药物诱发和便秘影响，但未涉及腰椎疾病等神经源性因素。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"第4轮询问慢性病史，第9轮询问既往排尿困难史。\",\n      \"reason\": \"全面覆盖了既往病史和基础疾病。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 2,\n      \"evidence\": \"第4、7轮询问前列腺药物，第10轮询问过敏史和感冒药。\",\n      \"reason\": \"对相关用药史和过敏史有明确询问。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 1,\n      \"evidence\": \"第9轮询问了日常活动能力（走远路、爬楼梯）。\",\n      \"reason\": \"涉及了患者的体能状态，但未深入了解生活自理能力。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"第6轮询问PSA和彩超，第8轮询问肾功能和积水。\",\n      \"reason\": \"对前列腺相关的关键检查项目均有覆盖。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"医生使用了“老人家”、“吊水”、“药片”、“憋得不行”等通俗易懂的词汇。\",\n    \"reason\": \"医生非常敏锐地察觉到患者家属医学知识有限，沟通中完全避开了生僻术语，且在患者表示不记得检查结果时，通过具体描述（如“抽血查的抗原”）来引导，适配度极高。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者回答“不记得具体叫什么了”、“医生说是发炎了”、“身体底子一直不太好”等。\",\n    \"reason\": \"患者的回答方式非常符合“医学知识有限型”的设定，对专业检查名称模糊，但对症状和生活感受描述清晰，符合其人格特征。\"\n  },\n  \"major_missed_items\": [\n    \"未询问抗凝/抗血小板药物服用史（R005）\",\n    \"未询问肾功能不全的全身表现如浮肿、食欲减退等（R008）\"\n  ],\n  \"strengths\": [\n    \"沟通语言通俗化，极好地适配了医学知识有限的患者家属。\",\n    \"对高龄患者的手术耐受性评估意识强，询问了心肺功能和活动能力。\",\n    \"问诊逻辑清晰，从主诉特征到既往史、检查史、诱因逐一排查。\"\n  ],\n  \"weaknesses\": [\n    \"遗漏了抗凝药物的询问，这对于84岁可能面临手术的患者至关重要。\",\n    \"对肾功能受损的症状观察询问不足。\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_3464",
+    "dialogue_id": "2018_3464__limited_knowledge_plain",
+    "disease": "前列腺增生",
+    "persona": "limited_knowledge_plain",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮：有没有发烧或者怕冷、打冷颤的情况？第5轮：老人家现在的体温恢复正常了吗？",
+        "reason": "医生明确询问了发热、寒战等全身感染症状，并跟进了治疗后的体温变化。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮：血的颜色深吗，有没有伴随明显的血块？第3轮：老人家当时觉得小肚子胀痛吗？",
+        "reason": "医生询问了血尿的颜色、是否有血块以及是否伴随疼痛（小肚子胀痛）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "既往史/家族史",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮：平时还有没有高血压、心脏病或者糖尿病等其他慢性病？",
+        "reason": "医生明确询问了高龄患者常见的基础慢性病。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第6轮：有没有做过彩超或者抽血查过“前列腺特异性抗原（PSA）”？",
+        "reason": "医生明确询问了PSA这一关键筛查指标。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "对话中医生询问了前列腺药物和感冒药，但未询问抗凝或抗血小板药物（如阿司匹林）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮：老人家平时的排尿情况怎么样？比如会不会尿频、尿急，或者晚上起夜次数特别多？",
+        "reason": "医生详细询问了插管前的夜尿次数及排尿困难情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第6轮：医生有没有说老人家前列腺肥大的程度怎么样？有没有做过彩超...？",
+        "reason": "医生询问了超声检查及前列腺肥大程度。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生虽然在第8轮询问了肾功能和积水，但未询问浮肿、食欲减退、恶心呕吐等具体临床表现。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R009",
+        "category": "特殊人群因素",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第9轮：平时走远路或者爬楼梯会觉得喘不上气吗？",
+        "reason": "医生通过询问日常活动耐受力（爬楼梯、走远路）来评估高龄患者的身体状态。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "鉴别诊断",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第8轮：老人家这段时间大便通畅吗，有没有便秘的情况？",
+        "reason": "医生询问了便秘情况，符合Rubric要求。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮询问血尿持续时间和特征，第2轮询问插管前的排尿背景。",
+        "reason": "医生对血尿和尿潴留这两个核心主诉的发生背景和现状进行了清晰的采集。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第1、2、3轮详细询问了血尿颜色、尿频尿急、夜尿次数、腹痛等特征。",
+        "reason": "对症状的性质、严重程度和伴随情况有深入了解。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "第3轮询问发热寒战，第9轮询问心脏功能和呼吸困难。",
+        "reason": "覆盖了感染性风险和高龄患者的心肺耐受风险。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "第8轮询问便秘，第10轮询问感冒药诱因。",
+        "reason": "考虑到了药物诱发和便秘影响，但未涉及腰椎疾病等神经源性因素。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "第4轮询问慢性病史，第9轮询问既往排尿困难史。",
+        "reason": "全面覆盖了既往病史和基础疾病。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 2,
+        "evidence": "第4、7轮询问前列腺药物，第10轮询问过敏史和感冒药。",
+        "reason": "对相关用药史和过敏史有明确询问。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 1,
+        "evidence": "第9轮询问了日常活动能力（走远路、爬楼梯）。",
+        "reason": "涉及了患者的体能状态，但未深入了解生活自理能力。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "第6轮询问PSA和彩超，第8轮询问肾功能和积水。",
+        "reason": "对前列腺相关的关键检查项目均有覆盖。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "医生使用了“老人家”、“吊水”、“药片”、“憋得不行”等通俗易懂的词汇。",
+      "reason": "医生非常敏锐地察觉到患者家属医学知识有限，沟通中完全避开了生僻术语，且在患者表示不记得检查结果时，通过具体描述（如“抽血查的抗原”）来引导，适配度极高。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者回答“不记得具体叫什么了”、“医生说是发炎了”、“身体底子一直不太好”等。",
+      "reason": "患者的回答方式非常符合“医学知识有限型”的设定，对专业检查名称模糊，但对症状和生活感受描述清晰，符合其人格特征。"
+    },
+    "major_missed_items": [
+      "未询问抗凝/抗血小板药物服用史（R005）",
+      "未询问肾功能不全的全身表现如浮肿、食欲减退等（R008）"
+    ],
+    "strengths": [
+      "沟通语言通俗化，极好地适配了医学知识有限的患者家属。",
+      "对高龄患者的手术耐受性评估意识强，询问了心肺功能和活动能力。",
+      "问诊逻辑清晰，从主诉特征到既往史、检查史、诱因逐一排查。"
+    ],
+    "weaknesses": [
+      "遗漏了抗凝药物的询问，这对于84岁可能面临手术的患者至关重要。",
+      "对肾功能受损的症状观察询问不足。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

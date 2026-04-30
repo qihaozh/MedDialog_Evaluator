@@ -1,0 +1,184 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_7474\",\n  \"dialogue_id\": \"2018_7474__poor_timeline_memory\",\n  \"disease\": \"风热上扰\",\n  \"persona\": \"poor_timeline_memory\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮 医生：你好，请问你目前具体有哪些不舒服的症状，这种不舒服的情况出现多久了？\",\n      \"reason\": \"医生在第一轮就询问了症状出现的时间和持续时长。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第6轮 医生：...除了头晕外有没有头痛？ 第8轮 医生：你现在嗓子疼得影响吞咽吗？\",\n      \"reason\": \"医生询问了头痛的性质（胀痛）以及咽痛是否影响吞咽，符合对症状性质的深入探究。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"伴随症状\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮 医生：...你现在有发烧吗？测过体温是多少度？ 第3轮 医生：那你现在有没有怕冷或者怕风的感觉？\",\n      \"reason\": \"医生明确询问了发热情况以及是否有怕冷、怕风的感觉，这是区分风热与风寒的关键。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮 医生：...这种不舒服的情况出现多久了？（患者回答有黄痰） 第6轮 医生：请问服用这两天药后，嗓子疼和咳黄痰的症状有没有减轻...\",\n      \"reason\": \"医生确认了咳嗽及黄痰的性状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第7轮 医生：你现在咳嗽的时候觉得胸闷或者胸痛吗？\",\n      \"reason\": \"医生询问了胸痛、胸闷（气不顺）等危险信号，排除了严重并发症。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮 医生：...现在口渴想喝水的情况明显吗... 第3轮 医生：...最近大便的情况怎么样，是否比较干结？ 第4轮 医生：...最近这两天的尿液颜色黄不黄？\",\n      \"reason\": \"医生全面询问了口渴、便秘、尿黄等内热表现。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"体征/中医辨证\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮 医生：请问你现在的舌头颜色红吗？舌苔是什么颜色的，是黄色还是白色的？\",\n      \"reason\": \"医生主动询问了舌质和舌苔的情况，符合中医辨证要求。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第6轮 医生：...另外，你平时是否有高血压、糖尿病等慢性病史？\",\n      \"reason\": \"医生询问了基础慢性病史，虽然未特指鼻炎史，但已覆盖了基础病史的采集。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮 医生：这几天针对这些症状，你自己有吃过什么药吗？另外，你以前有没有过药物过敏的情况？\",\n      \"reason\": \"医生同时询问了近期用药史和药物过敏史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问患者是否处于妊娠期、哺乳期等特殊生理阶段，存在用药安全风险。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮医生询问了症状及持续时间。\",\n      \"reason\": \"医生在首轮即明确了主诉及病程。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第6轮询问头痛性质，第8轮询问吞咽痛，第10轮询问咳嗽频率。\",\n      \"reason\": \"医生对主要症状的性质、频率、诱因等进行了详细刻画。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"第7轮询问胸闷胸痛。\",\n      \"reason\": \"医生有意识地排除了心肺受累的危险信号。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"第3轮询问恶风，第9轮询问眼耳症状，第10轮询问口苦。\",\n      \"reason\": \"医生通过询问伴随症状和局部症状（眼、耳、口）进行了充分的鉴别。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 1,\n      \"evidence\": \"第6轮询问了高血压、糖尿病。\",\n      \"reason\": \"询问了通用慢性病史，但未针对呼吸道或心血管专科背景深入询问既往病史。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 2,\n      \"evidence\": \"第5轮询问了用药史和过敏史。\",\n      \"reason\": \"用药和过敏史采集完整。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"第7轮询问了熬夜和辛辣饮食。\",\n      \"reason\": \"医生询问了与风热上扰相关的诱发因素（饮食、作息）。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"第4轮询问了舌象。\",\n      \"reason\": \"医生主动获取了中医诊断所需的舌诊信息。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 4,\n    \"evidence\": \"医生提问方式直接且结构化，每轮包含2-3个具体问题。\",\n    \"reason\": \"面对时间线模糊型患者，医生采用了封闭式提问和引导式询问，有助于患者回忆和确认症状，有效控制了问诊节奏。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 3,\n    \"evidence\": \"患者回答“大概已经有个三四天了吧”、“这两天”、“前阵子”。\",\n    \"reason\": \"患者虽然使用了模糊词汇，但整体逻辑清晰，并未表现出明显的记忆混乱或时间线极度模糊，与设定的人格特征契合度中等。\"\n  },\n  \"major_missed_items\": [\n    \"未询问特殊生理时期（妊娠/哺乳期）\"\n  ],\n  \"strengths\": [\n    \"中医辨证要素采集非常全面（舌、脉、便、尿、口渴、口苦等）\",\n    \"问诊逻辑清晰，从主诉到伴随症状再到诱因，层层递进\",\n    \"关注了生活方式对疾病的影响\"\n  ],\n  \"weaknesses\": [\n    \"遗漏了对女性患者至关重要的特殊生理期询问\",\n    \"对既往史的询问略显宽泛，未针对性询问呼吸系统既往史\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_7474",
+    "dialogue_id": "2018_7474__poor_timeline_memory",
+    "disease": "风热上扰",
+    "persona": "poor_timeline_memory",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮 医生：你好，请问你目前具体有哪些不舒服的症状，这种不舒服的情况出现多久了？",
+        "reason": "医生在第一轮就询问了症状出现的时间和持续时长。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第6轮 医生：...除了头晕外有没有头痛？ 第8轮 医生：你现在嗓子疼得影响吞咽吗？",
+        "reason": "医生询问了头痛的性质（胀痛）以及咽痛是否影响吞咽，符合对症状性质的深入探究。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "伴随症状",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮 医生：...你现在有发烧吗？测过体温是多少度？ 第3轮 医生：那你现在有没有怕冷或者怕风的感觉？",
+        "reason": "医生明确询问了发热情况以及是否有怕冷、怕风的感觉，这是区分风热与风寒的关键。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮 医生：...这种不舒服的情况出现多久了？（患者回答有黄痰） 第6轮 医生：请问服用这两天药后，嗓子疼和咳黄痰的症状有没有减轻...",
+        "reason": "医生确认了咳嗽及黄痰的性状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第7轮 医生：你现在咳嗽的时候觉得胸闷或者胸痛吗？",
+        "reason": "医生询问了胸痛、胸闷（气不顺）等危险信号，排除了严重并发症。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮 医生：...现在口渴想喝水的情况明显吗... 第3轮 医生：...最近大便的情况怎么样，是否比较干结？ 第4轮 医生：...最近这两天的尿液颜色黄不黄？",
+        "reason": "医生全面询问了口渴、便秘、尿黄等内热表现。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "体征/中医辨证",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮 医生：请问你现在的舌头颜色红吗？舌苔是什么颜色的，是黄色还是白色的？",
+        "reason": "医生主动询问了舌质和舌苔的情况，符合中医辨证要求。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第6轮 医生：...另外，你平时是否有高血压、糖尿病等慢性病史？",
+        "reason": "医生询问了基础慢性病史，虽然未特指鼻炎史，但已覆盖了基础病史的采集。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R009",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮 医生：这几天针对这些症状，你自己有吃过什么药吗？另外，你以前有没有过药物过敏的情况？",
+        "reason": "医生同时询问了近期用药史和药物过敏史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "特殊人群因素",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问患者是否处于妊娠期、哺乳期等特殊生理阶段，存在用药安全风险。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮医生询问了症状及持续时间。",
+        "reason": "医生在首轮即明确了主诉及病程。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第6轮询问头痛性质，第8轮询问吞咽痛，第10轮询问咳嗽频率。",
+        "reason": "医生对主要症状的性质、频率、诱因等进行了详细刻画。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "第7轮询问胸闷胸痛。",
+        "reason": "医生有意识地排除了心肺受累的危险信号。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "第3轮询问恶风，第9轮询问眼耳症状，第10轮询问口苦。",
+        "reason": "医生通过询问伴随症状和局部症状（眼、耳、口）进行了充分的鉴别。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 1,
+        "evidence": "第6轮询问了高血压、糖尿病。",
+        "reason": "询问了通用慢性病史，但未针对呼吸道或心血管专科背景深入询问既往病史。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 2,
+        "evidence": "第5轮询问了用药史和过敏史。",
+        "reason": "用药和过敏史采集完整。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "第7轮询问了熬夜和辛辣饮食。",
+        "reason": "医生询问了与风热上扰相关的诱发因素（饮食、作息）。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "第4轮询问了舌象。",
+        "reason": "医生主动获取了中医诊断所需的舌诊信息。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 4,
+      "evidence": "医生提问方式直接且结构化，每轮包含2-3个具体问题。",
+      "reason": "面对时间线模糊型患者，医生采用了封闭式提问和引导式询问，有助于患者回忆和确认症状，有效控制了问诊节奏。"
+    },
+    "patient_persona_consistency": {
+      "score": 3,
+      "evidence": "患者回答“大概已经有个三四天了吧”、“这两天”、“前阵子”。",
+      "reason": "患者虽然使用了模糊词汇，但整体逻辑清晰，并未表现出明显的记忆混乱或时间线极度模糊，与设定的人格特征契合度中等。"
+    },
+    "major_missed_items": [
+      "未询问特殊生理时期（妊娠/哺乳期）"
+    ],
+    "strengths": [
+      "中医辨证要素采集非常全面（舌、脉、便、尿、口渴、口苦等）",
+      "问诊逻辑清晰，从主诉到伴随症状再到诱因，层层递进",
+      "关注了生活方式对疾病的影响"
+    ],
+    "weaknesses": [
+      "遗漏了对女性患者至关重要的特殊生理期询问",
+      "对既往史的询问略显宽泛，未针对性询问呼吸系统既往史"
+    ],
+    "judge_confidence": 0.95
+  }
+}

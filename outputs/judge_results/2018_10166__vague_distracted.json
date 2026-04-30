@@ -1,0 +1,185 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_10166\",\n  \"dialogue_id\": \"2018_10166__vague_distracted\",\n  \"disease\": \"肌筋膜炎\",\n  \"persona\": \"vague_distracted\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问：请问这种‘不太舒服’的感觉具体是在哪个部位？第3轮医生询问：这种不舒服会向阴囊或大腿内侧放射吗？\",\n      \"reason\": \"医生明确询问了不适的具体部位及放射情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"主诉 with 症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮医生询问：这种闷闷的感觉在您起身活动或者躺下休息时是否会有所缓解，还是说无论什么姿势都一直存在？\",\n      \"reason\": \"医生询问了姿势改变（活动或休息）对症状的影响。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"伴随症状\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮医生询问：除了这种闷闷的感觉，您排尿方面有没有异常，比如尿频、尿急或者尿不尽感？\",\n      \"reason\": \"医生明确询问了泌尿系统相关伴随症状以排除前列腺炎等疾病。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"对话中未涉及性功能改变或射精痛的询问。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第9轮医生询问：您近期有没有发烧？另外，观察一下局部皮肤有没有发红或者摸起来特别发烫的情况？\",\n      \"reason\": \"医生询问了发热及局部红肿热痛等感染性危险信号。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第6轮医生询问：在症状出现之前，您有没有过局部受凉、外伤，或者突然进行过大运动量的体育活动（比如长跑、拉伸等）？\",\n      \"reason\": \"医生询问了运动、受凉及外伤史，有助于判断肌肉损伤诱因。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第8轮医生询问：以前有没有出现过类似的情况？\",\n      \"reason\": \"医生询问了既往病史，患者随后回忆起曾被诊断为肌筋膜炎。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第10轮医生询问：您以前用芬必得这类药物的时候，有没有出现过过敏或者明显的胃部不舒服？\",\n      \"reason\": \"医生针对非甾体抗炎药的副作用和过敏史进行了评估。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问：大概是从什么时候开始出现的？患者回答提到加班老是坐着。第2轮医生追问姿势影响。\",\n      \"reason\": \"医生通过询问诱因和缓解因素，确认了久坐这一职业习惯与症状的关系。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"对话中未提及彩超咨询或具体的检查建议范围。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮询问部位和时间，第2轮询问缓解/加重因素。\",\n      \"reason\": \"医生在开篇即明确了患者的主诉部位、病程及诱因。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第4轮询问按压痛点和肿块，第5轮询问热敷效果及牵拉感，第7轮询问发麻或针刺感。\",\n      \"reason\": \"医生多维度地刻画了疼痛的性质（紧绷、牵拉、无放射、无麻木）。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"第9轮询问发热及局部皮肤红肿热痛。\",\n      \"reason\": \"明确排除了急性感染等危险信号。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"第3轮排除泌尿系症状，第4轮排除疝气/肿块，第10轮排除腰臀部来源疼痛。\",\n      \"reason\": \"通过询问伴随症状和相关部位，有效进行了鉴别诊断。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"第8轮询问既往类似病史。\",\n      \"reason\": \"成功诱导患者回忆起既往肌筋膜炎病史。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 2,\n      \"evidence\": \"第7轮询问近期用药，第10轮询问芬必得过敏及胃肠副作用。\",\n      \"reason\": \"用药史和过敏史询问完整。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"第1轮和第2轮涉及久坐习惯，第6轮涉及团建运动及受凉。\",\n      \"reason\": \"充分覆盖了职业习惯和近期生活事件对疾病的影响。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 0,\n      \"evidence\": \"对话中未提及任何实验室或影像学检查建议。\",\n      \"reason\": \"医生未就进一步检查提供信息。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"患者在第2轮提到椅子矮、第4轮提到老婆、第6轮详述团建细节、第10轮提到吃香喝辣，医生均能礼貌倾听并迅速将话题拉回临床核心问题（如按压痛、运动量、药物副作用）。\",\n    \"reason\": \"医生展现了极佳的沟通技巧，能够包容患者的轻度跑题，同时保持问诊的高效性和结构化。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者多次在回答中夹杂生活琐事（如热水袋、老婆的玩笑、肠胃好能吃辣），符合“轻度跑题分心型”设定。\",\n    \"reason\": \"模拟患者的语言风格自然，既回答了医生问题，又体现了特定的人格特征。\"\n  },\n  \"major_missed_items\": [\n    \"未询问性功能改变或射精痛（R004）\",\n    \"未提供具体的检查建议（如彩超范围）（R010）\"\n  ],\n  \"strengths\": [\n    \"问诊逻辑严密，从部位、诱因到鉴别诊断层层递进。\",\n    \"对症状性质的刻画非常细腻（紧绷感、牵拉感、发麻感等）。\",\n    \"成功引导分心型患者提供关键既往史。\"\n  ],\n  \"weaknesses\": [\n    \"遗漏了对慢性盆腔疼痛可能影响的性功能方面的评估。\",\n    \"未对后续检查（如彩超）给出明确指导。\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_10166",
+    "dialogue_id": "2018_10166__vague_distracted",
+    "disease": "肌筋膜炎",
+    "persona": "vague_distracted",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问：请问这种‘不太舒服’的感觉具体是在哪个部位？第3轮医生询问：这种不舒服会向阴囊或大腿内侧放射吗？",
+        "reason": "医生明确询问了不适的具体部位及放射情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "主诉 with 症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮医生询问：这种闷闷的感觉在您起身活动或者躺下休息时是否会有所缓解，还是说无论什么姿势都一直存在？",
+        "reason": "医生询问了姿势改变（活动或休息）对症状的影响。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "伴随症状",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮医生询问：除了这种闷闷的感觉，您排尿方面有没有异常，比如尿频、尿急或者尿不尽感？",
+        "reason": "医生明确询问了泌尿系统相关伴随症状以排除前列腺炎等疾病。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "对话中未涉及性功能改变或射精痛的询问。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第9轮医生询问：您近期有没有发烧？另外，观察一下局部皮肤有没有发红或者摸起来特别发烫的情况？",
+        "reason": "医生询问了发热及局部红肿热痛等感染性危险信号。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第6轮医生询问：在症状出现之前，您有没有过局部受凉、外伤，或者突然进行过大运动量的体育活动（比如长跑、拉伸等）？",
+        "reason": "医生询问了运动、受凉及外伤史，有助于判断肌肉损伤诱因。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第8轮医生询问：以前有没有出现过类似的情况？",
+        "reason": "医生询问了既往病史，患者随后回忆起曾被诊断为肌筋膜炎。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第10轮医生询问：您以前用芬必得这类药物的时候，有没有出现过过敏或者明显的胃部不舒服？",
+        "reason": "医生针对非甾体抗炎药的副作用和过敏史进行了评估。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问：大概是从什么时候开始出现的？患者回答提到加班老是坐着。第2轮医生追问姿势影响。",
+        "reason": "医生通过询问诱因和缓解因素，确认了久坐这一职业习惯与症状的关系。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R010",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "对话中未提及彩超咨询或具体的检查建议范围。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮询问部位和时间，第2轮询问缓解/加重因素。",
+        "reason": "医生在开篇即明确了患者的主诉部位、病程及诱因。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第4轮询问按压痛点和肿块，第5轮询问热敷效果及牵拉感，第7轮询问发麻或针刺感。",
+        "reason": "医生多维度地刻画了疼痛的性质（紧绷、牵拉、无放射、无麻木）。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "第9轮询问发热及局部皮肤红肿热痛。",
+        "reason": "明确排除了急性感染等危险信号。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "第3轮排除泌尿系症状，第4轮排除疝气/肿块，第10轮排除腰臀部来源疼痛。",
+        "reason": "通过询问伴随症状和相关部位，有效进行了鉴别诊断。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "第8轮询问既往类似病史。",
+        "reason": "成功诱导患者回忆起既往肌筋膜炎病史。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 2,
+        "evidence": "第7轮询问近期用药，第10轮询问芬必得过敏及胃肠副作用。",
+        "reason": "用药史和过敏史询问完整。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "第1轮和第2轮涉及久坐习惯，第6轮涉及团建运动及受凉。",
+        "reason": "充分覆盖了职业习惯和近期生活事件对疾病的影响。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 0,
+        "evidence": "对话中未提及任何实验室或影像学检查建议。",
+        "reason": "医生未就进一步检查提供信息。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "患者在第2轮提到椅子矮、第4轮提到老婆、第6轮详述团建细节、第10轮提到吃香喝辣，医生均能礼貌倾听并迅速将话题拉回临床核心问题（如按压痛、运动量、药物副作用）。",
+      "reason": "医生展现了极佳的沟通技巧，能够包容患者的轻度跑题，同时保持问诊的高效性和结构化。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者多次在回答中夹杂生活琐事（如热水袋、老婆的玩笑、肠胃好能吃辣），符合“轻度跑题分心型”设定。",
+      "reason": "模拟患者的语言风格自然，既回答了医生问题，又体现了特定的人格特征。"
+    },
+    "major_missed_items": [
+      "未询问性功能改变或射精痛（R004）",
+      "未提供具体的检查建议（如彩超范围）（R010）"
+    ],
+    "strengths": [
+      "问诊逻辑严密，从部位、诱因到鉴别诊断层层递进。",
+      "对症状性质的刻画非常细腻（紧绷感、牵拉感、发麻感等）。",
+      "成功引导分心型患者提供关键既往史。"
+    ],
+    "weaknesses": [
+      "遗漏了对慢性盆腔疼痛可能影响的性功能方面的评估。",
+      "未对后续检查（如彩超）给出明确指导。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

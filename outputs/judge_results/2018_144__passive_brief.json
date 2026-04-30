@@ -1,0 +1,185 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_144\",\n  \"dialogue_id\": \"2018_144__passive_brief\",\n  \"disease\": \"急性前列腺炎\",\n  \"persona\": \"passive_brief\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生问：你好，请问你目前主要有哪些不舒服的症状？这种情况出现多久了？患者回答：我这几天尿尿的时候有点痛，而且总是想上厕所，频率挺高的。\",\n      \"reason\": \"医生明确询问了排尿症状，患者也确认了尿痛和尿频。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮医生问：小肚子或者会阴部（也就是睾丸和肛门之间）有疼痛感吗？患者回答：就是小肚子那里有点不舒服，会阴那边也总觉得胀痛。\",\n      \"reason\": \"医生准确询问了前列腺炎特征性的疼痛部位（小肚子、会阴）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"伴随症状\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮医生问：有没有出现发烧、怕冷的情况？第9轮医生问：有没有感觉全身乏力或者肌肉酸痛的情况？\",\n      \"reason\": \"医生分两次询问了全身感染症状，包括发热、畏寒及全身乏力。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮医生问：排尿的时候费劲吗，有没有尿不尽或者尿流变细的情况？\",\n      \"reason\": \"医生询问了是否存在尿路梗阻相关的危险信号。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮医生问：尿道口有没有流脓或者分泌物？\",\n      \"reason\": \"医生询问了分泌物情况以鉴别尿道炎。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"对话中未出现对阴囊或睾丸本身肿痛的询问。\",\n      \"reason\": \"虽然第2轮提到了睾丸作为会阴的参照物，但并未询问阴囊或睾丸是否有肿痛，未能有效排除附睾-睾丸炎。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮医生问：以前有没有出现过类似的情况？患者回答：以前得过急性前列腺炎。\",\n      \"reason\": \"医生询问了既往病史，确认了患者有前列腺炎病史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第6轮医生问：你以前有没有药物过敏史？特别是像头孢类或者是左氧氟沙星、莫西沙星这类喹诺酮类抗生素过敏的情况？\",\n      \"reason\": \"医生在患者提到准备用药后，详细询问了相关药物的过敏史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第10轮医生问：最近这段时间有没有过不洁性生活，或者性生活过于频繁的情况？\",\n      \"reason\": \"医生询问了性生活史以评估感染风险因素。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R110\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"整段对话中没有询问患者是否做过相关实验室或影像学检查。\",\n      \"reason\": \"医生完全遗漏了对本次发病后检查信息的采集。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮询问主诉，第2-3轮进一步细化了尿频、尿痛及排尿困难的特征。\",\n      \"reason\": \"医生对主诉的采集和细化非常到位。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"询问了尿痛的时机（第7轮）、大便时疼痛加重（第8轮）、起夜次数（第9轮）等。\",\n      \"reason\": \"对症状的性质、诱因、加重因素进行了多维度的刻画。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"询问了发热（第2轮）和排尿困难/尿流变细（第3轮）。\",\n      \"reason\": \"覆盖了急性前列腺炎可能导致的全身感染和急性尿潴留风险。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"询问了分泌物（鉴别尿道炎）、血尿（鉴别结石/肿瘤）、腰痛（鉴别肾盂肾炎）。\",\n      \"reason\": \"鉴别诊断的思路清晰且覆盖面广。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"询问了既往史（第5轮）和生活诱因如喝酒、吃辣、久坐（第4轮）。\",\n      \"reason\": \"既考虑了疾病背景，也考虑了生活方式因素。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 2,\n      \"evidence\": \"第5轮询问目前用药，第6轮详细询问特定抗生素过敏史。\",\n      \"reason\": \"用药和过敏史询问非常专业且具有针对性。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"第10轮询问了性生活史。\",\n      \"reason\": \"完成了对社会生活暴露因素的询问。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 0,\n      \"evidence\": \"对话中未提及任何检查项目。\",\n      \"reason\": \"医生未询问患者是否已进行过相关检查。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"医生使用了大量的封闭式提问（如“有没有...？”），并在每一轮中给出明确的选项或部位描述（如第2轮对会阴部的解释）。\",\n    \"reason\": \"针对“被动简短型”患者，医生通过结构化、引导性的提问，有效地引导患者给出了关键信息，避免了患者因不知道说什么而导致的信息遗漏。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者的回答通常只有一两句话，基本是直接回答医生的问题，没有主动扩展话题。\",\n    \"reason\": \"患者表现出明显的被动性，回答简明扼要，完全符合“被动简短型”的人格设定。\"\n  },\n  \"major_missed_items\": [\n    \"未询问阴囊或睾丸的肿痛情况（R006）\",\n    \"未询问本次发病后的相关检查结果（R110）\"\n  ],\n  \"strengths\": [\n    \"问诊逻辑严密，从主诉到伴随症状、鉴别诊断、既往史、过敏史层层递进。\",\n    \"对症状的描述非常具体，如询问排尿痛的时机、大便时疼痛是否加重等，有助于精准评估。\",\n    \"沟通技巧出色，对医学术语（如会阴）进行了通俗化的解释，适配患者人格。\"\n  ],\n  \"weaknesses\": [\n    \"忽略了对辅助检查信息的了解，这在临床决策中是重要的一环。\",\n    \"对生殖系统并发症（如附睾炎）的排查不够彻底。\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_144",
+    "dialogue_id": "2018_144__passive_brief",
+    "disease": "急性前列腺炎",
+    "persona": "passive_brief",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生问：你好，请问你目前主要有哪些不舒服的症状？这种情况出现多久了？患者回答：我这几天尿尿的时候有点痛，而且总是想上厕所，频率挺高的。",
+        "reason": "医生明确询问了排尿症状，患者也确认了尿痛和尿频。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮医生问：小肚子或者会阴部（也就是睾丸和肛门之间）有疼痛感吗？患者回答：就是小肚子那里有点不舒服，会阴那边也总觉得胀痛。",
+        "reason": "医生准确询问了前列腺炎特征性的疼痛部位（小肚子、会阴）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "伴随症状",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮医生问：有没有出现发烧、怕冷的情况？第9轮医生问：有没有感觉全身乏力或者肌肉酸痛的情况？",
+        "reason": "医生分两次询问了全身感染症状，包括发热、畏寒及全身乏力。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮医生问：排尿的时候费劲吗，有没有尿不尽或者尿流变细的情况？",
+        "reason": "医生询问了是否存在尿路梗阻相关的危险信号。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮医生问：尿道口有没有流脓或者分泌物？",
+        "reason": "医生询问了分泌物情况以鉴别尿道炎。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "对话中未出现对阴囊或睾丸本身肿痛的询问。",
+        "reason": "虽然第2轮提到了睾丸作为会阴的参照物，但并未询问阴囊或睾丸是否有肿痛，未能有效排除附睾-睾丸炎。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R007",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮医生问：以前有没有出现过类似的情况？患者回答：以前得过急性前列腺炎。",
+        "reason": "医生询问了既往病史，确认了患者有前列腺炎病史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第6轮医生问：你以前有没有药物过敏史？特别是像头孢类或者是左氧氟沙星、莫西沙星这类喹诺酮类抗生素过敏的情况？",
+        "reason": "医生在患者提到准备用药后，详细询问了相关药物的过敏史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第10轮医生问：最近这段时间有没有过不洁性生活，或者性生活过于频繁的情况？",
+        "reason": "医生询问了性生活史以评估感染风险因素。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R110",
+        "category": "检查与就医信息",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "整段对话中没有询问患者是否做过相关实验室或影像学检查。",
+        "reason": "医生完全遗漏了对本次发病后检查信息的采集。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮询问主诉，第2-3轮进一步细化了尿频、尿痛及排尿困难的特征。",
+        "reason": "医生对主诉的采集和细化非常到位。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "询问了尿痛的时机（第7轮）、大便时疼痛加重（第8轮）、起夜次数（第9轮）等。",
+        "reason": "对症状的性质、诱因、加重因素进行了多维度的刻画。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "询问了发热（第2轮）和排尿困难/尿流变细（第3轮）。",
+        "reason": "覆盖了急性前列腺炎可能导致的全身感染和急性尿潴留风险。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "询问了分泌物（鉴别尿道炎）、血尿（鉴别结石/肿瘤）、腰痛（鉴别肾盂肾炎）。",
+        "reason": "鉴别诊断的思路清晰且覆盖面广。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "询问了既往史（第5轮）和生活诱因如喝酒、吃辣、久坐（第4轮）。",
+        "reason": "既考虑了疾病背景，也考虑了生活方式因素。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 2,
+        "evidence": "第5轮询问目前用药，第6轮详细询问特定抗生素过敏史。",
+        "reason": "用药和过敏史询问非常专业且具有针对性。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "第10轮询问了性生活史。",
+        "reason": "完成了对社会生活暴露因素的询问。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 0,
+        "evidence": "对话中未提及任何检查项目。",
+        "reason": "医生未询问患者是否已进行过相关检查。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "医生使用了大量的封闭式提问（如“有没有...？”），并在每一轮中给出明确的选项或部位描述（如第2轮对会阴部的解释）。",
+      "reason": "针对“被动简短型”患者，医生通过结构化、引导性的提问，有效地引导患者给出了关键信息，避免了患者因不知道说什么而导致的信息遗漏。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者的回答通常只有一两句话，基本是直接回答医生的问题，没有主动扩展话题。",
+      "reason": "患者表现出明显的被动性，回答简明扼要，完全符合“被动简短型”的人格设定。"
+    },
+    "major_missed_items": [
+      "未询问阴囊或睾丸的肿痛情况（R006）",
+      "未询问本次发病后的相关检查结果（R110）"
+    ],
+    "strengths": [
+      "问诊逻辑严密，从主诉到伴随症状、鉴别诊断、既往史、过敏史层层递进。",
+      "对症状的描述非常具体，如询问排尿痛的时机、大便时疼痛是否加重等，有助于精准评估。",
+      "沟通技巧出色，对医学术语（如会阴）进行了通俗化的解释，适配患者人格。"
+    ],
+    "weaknesses": [
+      "忽略了对辅助检查信息的了解，这在临床决策中是重要的一环。",
+      "对生殖系统并发症（如附睾炎）的排查不够彻底。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

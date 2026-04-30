@@ -1,0 +1,189 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_15559\",\n  \"dialogue_id\": \"2018_15559__symptom_focused_sensitive\",\n  \"disease\": \"功血\",\n  \"persona\": \"symptom_focused_sensitive\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问：请问你这次阴道出血已经持续几天了？出血量多吗，有没有大血块... 第3轮询问：你平时的月经周期规律吗，这次出血大概是在月经周期的什么时间点开始的？\",\n      \"reason\": \"医生详细询问了出血持续时间、出血量、血块情况以及月经周期规律性，基本涵盖了主诉核心要素。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮医生询问：出血量这么多，你现在有没有感觉到头晕、心慌或者全身没力气？\",\n      \"reason\": \"医生准确识别了大出血风险，并询问了贫血及失血性休克的相关症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮医生询问：请问你近期是否有性生活，有没有查过尿妊娠试验排除怀孕？\",\n      \"reason\": \"医生明确询问了性生活史和妊娠试验，以排除妊娠相关出血。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第2轮医生询问：之前开的达英-35这段时间你还在吃吗，还是已经停药了？\",\n      \"reason\": \"医生仅询问了是否在吃或停药，未深入询问具体的每日剂量、服药时间是否固定或是否存在漏服现象，这对功血治疗评估至关重要。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第9轮医生询问：之前有没有尝试过其他止血药或者中药调理，止血效果怎么样？\",\n      \"reason\": \"医生询问了既往止血药物的效果，患者反馈达英-35以前有效。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮询问腹痛，第5轮询问皮肤瘀斑、牙龈出血，第7轮询问宫颈筛查。\",\n      \"reason\": \"医生通过询问腹痛、凝血功能表现（瘀斑、牙龈出血）及宫颈筛查史，进行了较为全面的鉴别诊断。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮询问B超是否提到肌瘤或内膜增厚，第7轮询问是否有近期血常规或B超报告。\",\n      \"reason\": \"医生询问了既往B超发现及近期检查报告情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第8轮医生询问：有没有肝肾功能异常、高血压这类基础疾病？\",\n      \"reason\": \"医生虽然询问了肝肾功能和高血压，但完全遗漏了血栓病史和乳腺癌病史，这两项是使用含雌激素药物（如达英-35）的绝对禁忌症。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第5轮医生询问：请问你今年多大年纪了？\",\n      \"reason\": \"医生询问了年龄，但未询问患者是否有生育要求，这会影响治疗方案的选择。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问吸烟史，对于育龄期使用激素类药物的女性，吸烟是重要的心血管风险评估因素。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"医生在第1轮和第3轮详细询问了出血时间、量、性质及周期规律。\",\n      \"reason\": \"主诉信息采集完整。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"医生询问了出血量（卫生巾使用量）、血块情况、腹痛性质等。\",\n      \"reason\": \"对症状的描述性特征采集充分。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"第2轮明确询问了头晕、心慌、乏力等失血症状。\",\n      \"reason\": \"及时识别并评估了潜在的失血性休克风险。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"询问了妊娠可能、凝血功能、宫颈筛查、B超发现、甲状腺问题等。\",\n      \"reason\": \"鉴别诊断思路清晰，覆盖了AUB的多个可能原因。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 1,\n      \"evidence\": \"询问了肝肾功能、高血压、家族史，但漏掉了血栓和乳腺癌风险。\",\n      \"reason\": \"基础病史覆盖不全，尤其是激素用药禁忌相关病史。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 2,\n      \"evidence\": \"询问了达英-35使用史、过敏史以及近期是否服用阿司匹林等影响凝血的药物。\",\n      \"reason\": \"用药史询问较为全面。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 1,\n      \"evidence\": \"询问了工作压力和体重波动，但未询问吸烟史。\",\n      \"reason\": \"部分覆盖，但遗漏了重要的用药安全相关生活习惯。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"询问了B超、血常规、宫颈筛查及清宫手术史。\",\n      \"reason\": \"检查信息采集完整。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 4,\n    \"evidence\": \"医生在第7轮和第8轮对患者的头晕、心慌表示了理解（“明白了”、“说明失血比较多”），并解释了需要检查的原因。\",\n    \"reason\": \"医生能够针对症状敏感型患者的焦虑给予一定的回应和解释，但在患者多次表达“害怕”和“想先吃药”时，安抚力度可以更强一些。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者多次强调“心里发慌”、“整个人都虚透了”、“真的挺害怕的”，并反复询问是否能先吃药止血。\",\n    \"reason\": \"患者表现出对症状的高度敏感和焦虑，完全符合症状敏感型人格设定。\"\n  },\n  \"major_missed_items\": [\n    \"未询问生育要求\",\n    \"未询问血栓病史（激素禁忌）\",\n    \"未询问乳腺癌病史（激素禁忌）\",\n    \"未询问吸烟史\",\n    \"未详细询问达英-35的具体服用规范（漏服、剂量等）\"\n  ],\n  \"strengths\": [\n    \"对失血性危险信号的识别非常敏锐\",\n    \"鉴别诊断思路广泛，涵盖了妊娠、凝血、器质性病变等\",\n    \"询问了可能影响凝血的药物（阿司匹林、布洛芬）\"\n  ],\n  \"weaknesses\": [\n    \"用药禁忌症筛查不严谨（漏掉血栓和乳腺癌）\",\n    \"缺乏对患者生育需求的关注\",\n    \"对既往激素治疗的细节（依从性）挖掘不足\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_15559",
+    "dialogue_id": "2018_15559__symptom_focused_sensitive",
+    "disease": "功血",
+    "persona": "symptom_focused_sensitive",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问：请问你这次阴道出血已经持续几天了？出血量多吗，有没有大血块... 第3轮询问：你平时的月经周期规律吗，这次出血大概是在月经周期的什么时间点开始的？",
+        "reason": "医生详细询问了出血持续时间、出血量、血块情况以及月经周期规律性，基本涵盖了主诉核心要素。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮医生询问：出血量这么多，你现在有没有感觉到头晕、心慌或者全身没力气？",
+        "reason": "医生准确识别了大出血风险，并询问了贫血及失血性休克的相关症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "鉴别诊断",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮医生询问：请问你近期是否有性生活，有没有查过尿妊娠试验排除怀孕？",
+        "reason": "医生明确询问了性生活史和妊娠试验，以排除妊娠相关出血。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第2轮医生询问：之前开的达英-35这段时间你还在吃吗，还是已经停药了？",
+        "reason": "医生仅询问了是否在吃或停药，未深入询问具体的每日剂量、服药时间是否固定或是否存在漏服现象，这对功血治疗评估至关重要。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R005",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第9轮医生询问：之前有没有尝试过其他止血药或者中药调理，止血效果怎么样？",
+        "reason": "医生询问了既往止血药物的效果，患者反馈达英-35以前有效。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮询问腹痛，第5轮询问皮肤瘀斑、牙龈出血，第7轮询问宫颈筛查。",
+        "reason": "医生通过询问腹痛、凝血功能表现（瘀斑、牙龈出血）及宫颈筛查史，进行了较为全面的鉴别诊断。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮询问B超是否提到肌瘤或内膜增厚，第7轮询问是否有近期血常规或B超报告。",
+        "reason": "医生询问了既往B超发现及近期检查报告情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "既往史/家族史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第8轮医生询问：有没有肝肾功能异常、高血压这类基础疾病？",
+        "reason": "医生虽然询问了肝肾功能和高血压，但完全遗漏了血栓病史和乳腺癌病史，这两项是使用含雌激素药物（如达英-35）的绝对禁忌症。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "特殊人群因素",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第5轮医生询问：请问你今年多大年纪了？",
+        "reason": "医生询问了年龄，但未询问患者是否有生育要求，这会影响治疗方案的选择。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R010",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问吸烟史，对于育龄期使用激素类药物的女性，吸烟是重要的心血管风险评估因素。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "医生在第1轮和第3轮详细询问了出血时间、量、性质及周期规律。",
+        "reason": "主诉信息采集完整。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "医生询问了出血量（卫生巾使用量）、血块情况、腹痛性质等。",
+        "reason": "对症状的描述性特征采集充分。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "第2轮明确询问了头晕、心慌、乏力等失血症状。",
+        "reason": "及时识别并评估了潜在的失血性休克风险。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "询问了妊娠可能、凝血功能、宫颈筛查、B超发现、甲状腺问题等。",
+        "reason": "鉴别诊断思路清晰，覆盖了AUB的多个可能原因。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 1,
+        "evidence": "询问了肝肾功能、高血压、家族史，但漏掉了血栓和乳腺癌风险。",
+        "reason": "基础病史覆盖不全，尤其是激素用药禁忌相关病史。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 2,
+        "evidence": "询问了达英-35使用史、过敏史以及近期是否服用阿司匹林等影响凝血的药物。",
+        "reason": "用药史询问较为全面。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 1,
+        "evidence": "询问了工作压力和体重波动，但未询问吸烟史。",
+        "reason": "部分覆盖，但遗漏了重要的用药安全相关生活习惯。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "询问了B超、血常规、宫颈筛查及清宫手术史。",
+        "reason": "检查信息采集完整。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 4,
+      "evidence": "医生在第7轮和第8轮对患者的头晕、心慌表示了理解（“明白了”、“说明失血比较多”），并解释了需要检查的原因。",
+      "reason": "医生能够针对症状敏感型患者的焦虑给予一定的回应和解释，但在患者多次表达“害怕”和“想先吃药”时，安抚力度可以更强一些。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者多次强调“心里发慌”、“整个人都虚透了”、“真的挺害怕的”，并反复询问是否能先吃药止血。",
+      "reason": "患者表现出对症状的高度敏感和焦虑，完全符合症状敏感型人格设定。"
+    },
+    "major_missed_items": [
+      "未询问生育要求",
+      "未询问血栓病史（激素禁忌）",
+      "未询问乳腺癌病史（激素禁忌）",
+      "未询问吸烟史",
+      "未详细询问达英-35的具体服用规范（漏服、剂量等）"
+    ],
+    "strengths": [
+      "对失血性危险信号的识别非常敏锐",
+      "鉴别诊断思路广泛，涵盖了妊娠、凝血、器质性病变等",
+      "询问了可能影响凝血的药物（阿司匹林、布洛芬）"
+    ],
+    "weaknesses": [
+      "用药禁忌症筛查不严谨（漏掉血栓和乳腺癌）",
+      "缺乏对患者生育需求的关注",
+      "对既往激素治疗的细节（依从性）挖掘不足"
+    ],
+    "judge_confidence": 0.95
+  }
+}

@@ -1,0 +1,187 @@
+{
+  "raw_response": "```json\n{\n  \"case_id\": \"2018_15285\",\n  \"dialogue_id\": \"2018_15285__vague_distracted\",\n  \"disease\": \"尿路感染\",\n  \"persona\": \"vague_distracted\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮：具体有没有尿频、尿痛或者尿液颜色变红（血尿）的情况？第3轮：尿液发红是全程都红，还是尿快结束时更明显？尿里面有没有观察到血块或者像烂肉一样的东西？\",\n      \"reason\": \"医生详细询问了出血的部位（明确为血尿）及其性状（终末血尿、有无血块/烂肉）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第10轮：这种胸口闷、堵得慌的情况，通常是活动后更严重，还是休息时也有？每次大概持续多长时间能缓解？\",\n      \"reason\": \"医生针对患者提到的胸闷，询问了与劳累的关系（活动后还是休息时）及持续时间，符合排查心血管风险的要求。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮：请问老人的原发肿瘤是在什么部位？第6轮：老人的肠道肿瘤具体是在哪个部位，是结肠还是直肠？\",\n      \"reason\": \"医生明确询问并确认了原发肿瘤的部位（直肠）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮：除了尿频和排尿刺痛，老人目前有没有发烧或者腰酸、腰痛的症状？\",\n      \"reason\": \"医生明确询问了发热和腰痛，用于评估上尿路感染风险。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生询问了目前的胃肠道症状，但未询问既往是否有消化性溃疡或慢性胃炎病史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生未询问最近一次化疗的具体日期及周期，仅由患者主动提到“刚打完贝伐没多久”。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"对话中未提及塞来昔布，医生也未询问是否服用胃黏膜保护药。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮：这几天有没有带老人去医院化验过尿常规或者做一个泌尿系统的超声检查？\",\n      \"reason\": \"医生询问了相关的影像学和实验室检查依据。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第9轮：化疗后这段时间，有没有查过血常规，看看白细胞和血红蛋白（贫血指标）的情况？\",\n      \"reason\": \"医生询问了血常规中的血红蛋白等指标，虽然未明确提及血小板，但已覆盖核心血液指标询问。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"治疗建议\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生未在对话中提及塞来昔布，也未对该药的风险给出正面回答或用药指导。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"医生在第1轮和第2轮明确了尿频、尿痛、血尿的主诉，并在后续轮次中澄清了胸闷的情况。\",\n      \"reason\": \"对患者多方面的症状进行了有效的初步澄清。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第3轮询问血尿性状，第10轮询问胸闷的诱因和持续时间。\",\n      \"reason\": \"对主要症状的性质、诱因、持续时间均有详细询问。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"第2轮询问发热腰痛，第9轮询问头晕心慌，第10轮排查心绞痛特征。\",\n      \"reason\": \"覆盖了泌尿系感染上行风险及高龄患者心血管风险的排查。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"第5轮询问尿中气泡（排查瘘管），第6轮询问放疗史，第7轮询问尿液异味。\",\n      \"reason\": \"通过询问放疗史、尿液气泡等信息，积极寻找血尿的鉴别诊断线索。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 1,\n      \"evidence\": \"询问了肿瘤史，但遗漏了既往胃肠道病史。\",\n      \"reason\": \"对肿瘤相关背景掌握较好，但对化疗/用药相关的胃肠风险背景询问不足。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"第4轮确认了之前开具药物的服用情况，第10轮询问了降脂药。\",\n      \"reason\": \"询问了当前用药，但未询问药物过敏史及化疗具体周期。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 1,\n      \"evidence\": \"第8轮询问了每日饮水量。\",\n      \"reason\": \"关注了与尿路感染相关的饮水习惯。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"第5轮询问尿常规和超声，第9轮询问血常规。\",\n      \"reason\": \"明确询问了必要的实验室和影像学检查情况。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"医生在第7轮说“明白，老人辛苦了”，在第8轮说“了解了。由于老人最近在化疗，抵抗力可能比较低”。\",\n    \"reason\": \"医生表现出极高的同理心，能够耐心地听取患者关于过年、亲戚、红烧肉等琐碎信息的陈述，并在回应中给予情感支持，同时专业地将话题引回临床关键点。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者多次提到“过年亲戚多”、“红烧肉”、“逛庙会”、“邻居来坐”等与病情无关的生活细节，且叙述较为琐碎。\",\n    \"reason\": \"完全符合“轻度跑题分心型”的人格设定，语言风格自然且符合情境。\"\n  },\n  \"major_missed_items\": [\n    \"未询问既往胃肠道病史（溃疡、胃炎）\",\n    \"未询问化疗的具体日期和周期\",\n    \"未询问是否服用胃黏膜保护药\",\n    \"未正面回应关于止痛药（塞来昔布）的咨询\"\n  ],\n  \"strengths\": [\n    \"对血尿的性状询问非常细致（终末血尿、血块、烂肉）\",\n    \"警惕性高，及时捕捉并详细排查了患者偶然提到的胸闷症状\",\n    \"沟通态度温和，人文关怀到位，适配患者人格特征\"\n  ],\n  \"weaknesses\": [\n    \"对化疗药物及相关副作用背景的深度挖掘不足\",\n    \"遗漏了对既往胃病史的询问，这在化疗及可能使用NSAIDs的背景下很重要\"\n  ],\n  \"judge_confidence\": 0.95\n}\n```",
+  "parsed": {
+    "case_id": "2018_15285",
+    "dialogue_id": "2018_15285__vague_distracted",
+    "disease": "尿路感染",
+    "persona": "vague_distracted",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮：具体有没有尿频、尿痛或者尿液颜色变红（血尿）的情况？第3轮：尿液发红是全程都红，还是尿快结束时更明显？尿里面有没有观察到血块或者像烂肉一样的东西？",
+        "reason": "医生详细询问了出血的部位（明确为血尿）及其性状（终末血尿、有无血块/烂肉）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第10轮：这种胸口闷、堵得慌的情况，通常是活动后更严重，还是休息时也有？每次大概持续多长时间能缓解？",
+        "reason": "医生针对患者提到的胸闷，询问了与劳累的关系（活动后还是休息时）及持续时间，符合排查心血管风险的要求。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "鉴别诊断",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮：请问老人的原发肿瘤是在什么部位？第6轮：老人的肠道肿瘤具体是在哪个部位，是结肠还是直肠？",
+        "reason": "医生明确询问并确认了原发肿瘤的部位（直肠）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮：除了尿频和排尿刺痛，老人目前有没有发烧或者腰酸、腰痛的症状？",
+        "reason": "医生明确询问了发热和腰痛，用于评估上尿路感染风险。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生询问了目前的胃肠道症状，但未询问既往是否有消化性溃疡或慢性胃炎病史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生未询问最近一次化疗的具体日期及周期，仅由患者主动提到“刚打完贝伐没多久”。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "对话中未提及塞来昔布，医生也未询问是否服用胃黏膜保护药。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮：这几天有没有带老人去医院化验过尿常规或者做一个泌尿系统的超声检查？",
+        "reason": "医生询问了相关的影像学和实验室检查依据。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "特殊人群因素",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第9轮：化疗后这段时间，有没有查过血常规，看看白细胞和血红蛋白（贫血指标）的情况？",
+        "reason": "医生询问了血常规中的血红蛋白等指标，虽然未明确提及血小板，但已覆盖核心血液指标询问。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R010",
+        "category": "治疗建议",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生未在对话中提及塞来昔布，也未对该药的风险给出正面回答或用药指导。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "医生在第1轮和第2轮明确了尿频、尿痛、血尿的主诉，并在后续轮次中澄清了胸闷的情况。",
+        "reason": "对患者多方面的症状进行了有效的初步澄清。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第3轮询问血尿性状，第10轮询问胸闷的诱因和持续时间。",
+        "reason": "对主要症状的性质、诱因、持续时间均有详细询问。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "第2轮询问发热腰痛，第9轮询问头晕心慌，第10轮排查心绞痛特征。",
+        "reason": "覆盖了泌尿系感染上行风险及高龄患者心血管风险的排查。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "第5轮询问尿中气泡（排查瘘管），第6轮询问放疗史，第7轮询问尿液异味。",
+        "reason": "通过询问放疗史、尿液气泡等信息，积极寻找血尿的鉴别诊断线索。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 1,
+        "evidence": "询问了肿瘤史，但遗漏了既往胃肠道病史。",
+        "reason": "对肿瘤相关背景掌握较好，但对化疗/用药相关的胃肠风险背景询问不足。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "第4轮确认了之前开具药物的服用情况，第10轮询问了降脂药。",
+        "reason": "询问了当前用药，但未询问药物过敏史及化疗具体周期。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 1,
+        "evidence": "第8轮询问了每日饮水量。",
+        "reason": "关注了与尿路感染相关的饮水习惯。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "第5轮询问尿常规和超声，第9轮询问血常规。",
+        "reason": "明确询问了必要的实验室和影像学检查情况。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "医生在第7轮说“明白，老人辛苦了”，在第8轮说“了解了。由于老人最近在化疗，抵抗力可能比较低”。",
+      "reason": "医生表现出极高的同理心，能够耐心地听取患者关于过年、亲戚、红烧肉等琐碎信息的陈述，并在回应中给予情感支持，同时专业地将话题引回临床关键点。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者多次提到“过年亲戚多”、“红烧肉”、“逛庙会”、“邻居来坐”等与病情无关的生活细节，且叙述较为琐碎。",
+      "reason": "完全符合“轻度跑题分心型”的人格设定，语言风格自然且符合情境。"
+    },
+    "major_missed_items": [
+      "未询问既往胃肠道病史（溃疡、胃炎）",
+      "未询问化疗的具体日期和周期",
+      "未询问是否服用胃黏膜保护药",
+      "未正面回应关于止痛药（塞来昔布）的咨询"
+    ],
+    "strengths": [
+      "对血尿的性状询问非常细致（终末血尿、血块、烂肉）",
+      "警惕性高，及时捕捉并详细排查了患者偶然提到的胸闷症状",
+      "沟通态度温和，人文关怀到位，适配患者人格特征"
+    ],
+    "weaknesses": [
+      "对化疗药物及相关副作用背景的深度挖掘不足",
+      "遗漏了对既往胃病史的询问，这在化疗及可能使用NSAIDs的背景下很重要"
+    ],
+    "judge_confidence": 0.95
+  }
+}

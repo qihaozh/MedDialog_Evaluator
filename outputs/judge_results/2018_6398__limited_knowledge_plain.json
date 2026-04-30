@@ -1,0 +1,185 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_6398\",\n  \"dialogue_id\": \"2018_6398__limited_knowledge_plain\",\n  \"disease\": \"宫腔粘连\",\n  \"persona\": \"limited_knowledge_plain\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问：经量和以前相比有变化吗？第9轮医生询问：你说的月经量少，具体到这一整次月经，大概能湿透几片卫生巾？\",\n      \"reason\": \"医生在首轮即询问了经量变化，并在后续通过卫生巾使用量进行了量化确认。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问：有没有觉得小腹疼痛？第10轮医生询问：这种肚子胀痛的感觉，是像平时痛经那样一阵阵的抽痛，还是持续性的闷胀？\",\n      \"reason\": \"医生多次询问了腹痛情况，并对其性质进行了细化了解。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮询问经量和腹痛，第9轮通过卫生巾量确认出血量，第10轮确认腹痛性质。\",\n      \"reason\": \"虽然没有直接使用“急症”字眼，但通过对出血量（护垫量）和腹痛性质（闷胀而非剧痛）的详细询问，排除了大出血和急腹症风险。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮医生询问：另外，你近期有备孕的打算吗？\",\n      \"reason\": \"医生询问了备孕打算，这有助于评估妊娠相关出血的可能性。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮询问是否有宫腔粘连手术、人流、刮宫操作；第6轮再次确认最早发现月经量变少之前是否有过人流、引产或清宫史。\",\n      \"reason\": \"医生详细询问了既往的宫腔操作史及其与症状出现的时间关系。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮询问：目前补佳乐每天吃几片，这次月经来之前一共连续吃了多少天？第8轮询问：有没有同时搭配吃地屈孕酮或者黄体酮之类的药物？\",\n      \"reason\": \"医生明确核实了补佳乐的服用剂量、天数以及是否联合使用孕激素。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"对话中未提及服药后的不适反应。\",\n      \"reason\": \"医生未询问患者在服用雌激素（补佳乐）期间是否有恶心、乳腺胀痛等副作用。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮医生询问：另外，你近期有备孕的打算吗？\",\n      \"reason\": \"医生明确询问了患者的生育需求。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮医生询问：你刚提到的那张B超单子上，子宫内膜的厚度具体是多少？\",\n      \"reason\": \"医生主动询问了B超检查中的关键指标——内膜厚度。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第10轮医生询问：另外，之前的医生有没有明确过你的宫腔粘连是属于轻度、中度还是重度？\",\n      \"reason\": \"医生询问了既往诊断的粘连严重程度。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮医生询问月经开始时间、经量变化及腹痛情况。\",\n      \"reason\": \"医生在开场即对主诉进行了多维度的初步澄清。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第3轮询问颜色、持续天数；第9轮通过卫生巾/护垫使用量量化经量；第10轮询问腹痛性质。\",\n      \"reason\": \"对症状的描述非常具体，尤其是通过生活化指标（卫生巾）量化经量，非常专业。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"通过询问经量（仅护垫有痕迹）和腹痛性质（闷胀而非剧痛）排除了急性风险。\",\n      \"reason\": \"虽然未直接问“是否有生命危险”，但通过症状细节排除了大出血和急腹症。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"询问了备孕计划（排除妊娠出血）、既往手术史（确认粘连病因）、白带情况（排除炎症）。\",\n      \"reason\": \"鉴别诊断思路清晰，覆盖了妊娠、炎症及既往损伤等多个方面。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"详细询问了多次宫腔操作史（人流、刮宫、粘连手术）及术后是否放环。\",\n      \"reason\": \"对宫腔粘连相关的既往史采集非常全面。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"详细核实了补佳乐和孕酮的用法，但未询问药物副作用及过敏史。\",\n      \"reason\": \"用药情况核实得很好，但缺失了副作用和过敏史的询问。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"询问了备孕打算。\",\n      \"reason\": \"针对该病种，生育需求是核心的社会生活/个人计划因素。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"询问了B超内膜厚度及既往粘连分级。\",\n      \"reason\": \"涵盖了影像学和既往诊断结论。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"医生在第9轮询问经量时，使用了“湿透几片卫生巾”还是“护垫上有少许褐色痕迹”这种非常通俗易懂的表述。\",\n    \"reason\": \"医生能够根据患者“医学知识有限”的特点，将专业的医学评估转化为生活化的语言，沟通效率高且充满人文关怀。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者在第5轮表示“数字具体的我也看不大懂”，在第7轮表示“医生当时好像没特别提，我也记不太清了”。\",\n    \"reason\": \"患者的表现完全符合“医学知识有限型”的设定，对专业术语和手术细节不敏感，但能描述基本生活感受。\"\n  },\n  \"major_missed_items\": [\n    \"未询问雌激素类药物（补佳乐）的常见副作用（如恶心、乳腺胀痛等）。\",\n    \"未询问药物过敏史。\"\n  ],\n  \"strengths\": [\n    \"症状量化非常到位，通过卫生巾使用量准确评估经量。\",\n    \"病史采集逻辑严密，多次追溯宫腔操作史与症状的时间轴。\",\n    \"沟通语言通俗易懂，完美适配患者人格。\"\n  ],\n  \"weaknesses\": [\n    \"忽视了对药物副作用的监测。\",\n    \"未常规询问过敏史。\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_6398",
+    "dialogue_id": "2018_6398__limited_knowledge_plain",
+    "disease": "宫腔粘连",
+    "persona": "limited_knowledge_plain",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问：经量和以前相比有变化吗？第9轮医生询问：你说的月经量少，具体到这一整次月经，大概能湿透几片卫生巾？",
+        "reason": "医生在首轮即询问了经量变化，并在后续通过卫生巾使用量进行了量化确认。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问：有没有觉得小腹疼痛？第10轮医生询问：这种肚子胀痛的感觉，是像平时痛经那样一阵阵的抽痛，还是持续性的闷胀？",
+        "reason": "医生多次询问了腹痛情况，并对其性质进行了细化了解。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮询问经量和腹痛，第9轮通过卫生巾量确认出血量，第10轮确认腹痛性质。",
+        "reason": "虽然没有直接使用“急症”字眼，但通过对出血量（护垫量）和腹痛性质（闷胀而非剧痛）的详细询问，排除了大出血和急腹症风险。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R004",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮医生询问：另外，你近期有备孕的打算吗？",
+        "reason": "医生询问了备孕打算，这有助于评估妊娠相关出血的可能性。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R005",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮询问是否有宫腔粘连手术、人流、刮宫操作；第6轮再次确认最早发现月经量变少之前是否有过人流、引产或清宫史。",
+        "reason": "医生详细询问了既往的宫腔操作史及其与症状出现的时间关系。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮询问：目前补佳乐每天吃几片，这次月经来之前一共连续吃了多少天？第8轮询问：有没有同时搭配吃地屈孕酮或者黄体酮之类的药物？",
+        "reason": "医生明确核实了补佳乐的服用剂量、天数以及是否联合使用孕激素。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "用药史/过敏史",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "对话中未提及服药后的不适反应。",
+        "reason": "医生未询问患者在服用雌激素（补佳乐）期间是否有恶心、乳腺胀痛等副作用。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "社会生活/暴露因素",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮医生询问：另外，你近期有备孕的打算吗？",
+        "reason": "医生明确询问了患者的生育需求。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮医生询问：你刚提到的那张B超单子上，子宫内膜的厚度具体是多少？",
+        "reason": "医生主动询问了B超检查中的关键指标——内膜厚度。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第10轮医生询问：另外，之前的医生有没有明确过你的宫腔粘连是属于轻度、中度还是重度？",
+        "reason": "医生询问了既往诊断的粘连严重程度。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮医生询问月经开始时间、经量变化及腹痛情况。",
+        "reason": "医生在开场即对主诉进行了多维度的初步澄清。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第3轮询问颜色、持续天数；第9轮通过卫生巾/护垫使用量量化经量；第10轮询问腹痛性质。",
+        "reason": "对症状的描述非常具体，尤其是通过生活化指标（卫生巾）量化经量，非常专业。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "通过询问经量（仅护垫有痕迹）和腹痛性质（闷胀而非剧痛）排除了急性风险。",
+        "reason": "虽然未直接问“是否有生命危险”，但通过症状细节排除了大出血和急腹症。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "询问了备孕计划（排除妊娠出血）、既往手术史（确认粘连病因）、白带情况（排除炎症）。",
+        "reason": "鉴别诊断思路清晰，覆盖了妊娠、炎症及既往损伤等多个方面。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "详细询问了多次宫腔操作史（人流、刮宫、粘连手术）及术后是否放环。",
+        "reason": "对宫腔粘连相关的既往史采集非常全面。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "详细核实了补佳乐和孕酮的用法，但未询问药物副作用及过敏史。",
+        "reason": "用药情况核实得很好，但缺失了副作用和过敏史的询问。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "询问了备孕打算。",
+        "reason": "针对该病种，生育需求是核心的社会生活/个人计划因素。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "询问了B超内膜厚度及既往粘连分级。",
+        "reason": "涵盖了影像学和既往诊断结论。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "医生在第9轮询问经量时，使用了“湿透几片卫生巾”还是“护垫上有少许褐色痕迹”这种非常通俗易懂的表述。",
+      "reason": "医生能够根据患者“医学知识有限”的特点，将专业的医学评估转化为生活化的语言，沟通效率高且充满人文关怀。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者在第5轮表示“数字具体的我也看不大懂”，在第7轮表示“医生当时好像没特别提，我也记不太清了”。",
+      "reason": "患者的表现完全符合“医学知识有限型”的设定，对专业术语和手术细节不敏感，但能描述基本生活感受。"
+    },
+    "major_missed_items": [
+      "未询问雌激素类药物（补佳乐）的常见副作用（如恶心、乳腺胀痛等）。",
+      "未询问药物过敏史。"
+    ],
+    "strengths": [
+      "症状量化非常到位，通过卫生巾使用量准确评估经量。",
+      "病史采集逻辑严密，多次追溯宫腔操作史与症状的时间轴。",
+      "沟通语言通俗易懂，完美适配患者人格。"
+    ],
+    "weaknesses": [
+      "忽视了对药物副作用的监测。",
+      "未常规询问过敏史。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

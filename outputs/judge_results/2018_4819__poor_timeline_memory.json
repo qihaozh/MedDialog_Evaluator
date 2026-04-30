@@ -1,0 +1,188 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_4819\",\n  \"dialogue_id\": \"2018_4819__poor_timeline_memory\",\n  \"disease\": \"分枝杆菌感染\",\n  \"persona\": \"poor_timeline_memory\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮，医生询问：您说的‘失效了’是指服用阿奇霉素和左氧氟沙星后，目前哪些症状没有改善，还是病情出现了加重？\",\n      \"reason\": \"医生在第一轮就明确询问了“失效”的具体含义，区分了药效问题和购药障碍。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生在整个对话中完全没有询问手部患处的具体表现（红肿、疼痛、结节等），而是受患者误导一直关注呼吸道症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问手部活动功能、麻木或屈伸障碍等手外科关键危险信号。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮，医生询问：您有没有出现过下午或晚上低热、睡觉出汗多（盗汗），或者体重明显下降的情况？\",\n      \"reason\": \"医生询问了发热、盗汗、体重下降等全身症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第5轮，医生询问：您之前服用的阿奇霉素和左氧氟沙星，一共吃了多长时间？\",\n      \"reason\": \"医生仅询问了服药时长，未询问具体的剂量和频次，不符合Rubric要求的完整性。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第9轮，医生询问：之前吃那两种药的三四个礼拜里，身体有没有出现胃口不好、恶心或者皮肤过敏等不舒服的情况？\",\n      \"reason\": \"医生明确询问了服药期间的胃肠道反应及过敏反应。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮，医生询问：您之前确诊‘分枝杆菌感染’是通过哪种检查确定的，比如胸部CT还是痰液培养？当时医生有没有提到是结核分枝杆菌，还是非结核分枝杆菌？\",\n      \"reason\": \"医生询问了确诊依据及具体菌种分类。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第8轮，医生询问：您平时抽烟吗？或者工作生活中会经常接触到粉尘、化工环境吗？\",\n      \"reason\": \"医生询问的是呼吸道相关的暴露史，未询问手部外伤史或水产品、土壤接触史，不符合手外科分枝杆菌感染的流行病学询问要求。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第6轮，医生询问：您既往有没有支气管扩张、慢性阻塞性肺疾病，或者糖尿病这类基础病？\",\n      \"reason\": \"医生询问了糖尿病等基础疾病。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第10轮，医生询问：有没有回医院复查过胸部CT或者化验过肝肾功能？\",\n      \"reason\": \"医生询问了近期复查肝肾功能等指标的情况。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"医生在第1轮澄清了“失效”的含义，并确认了患者目前的主要困扰是咳嗽。\",\n      \"reason\": \"成功区分了病情变化与购药流程问题。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 1,\n      \"evidence\": \"医生详细询问了咳嗽、咳痰的性质、痰量、时间等。\",\n      \"reason\": \"虽然对呼吸道症状询问详细，但完全遗漏了手外科病例的核心症状（手部局部表现）。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 1,\n      \"evidence\": \"询问了全身播散症状（发热、消瘦）和呼吸困难。\",\n      \"reason\": \"未询问手部功能受限等专科危险信号。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"询问了糖尿病、慢性肺病及家族结核史。\",\n      \"reason\": \"覆盖了免疫状态和传染源接触史。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"询问了既往基础病史。\",\n      \"reason\": \"明确了患者的健康背景。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"询问了服药时长和副作用。\",\n      \"reason\": \"未询问具体的药物剂量和频次，也未明确询问药物过敏史。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 1,\n      \"evidence\": \"询问了吸烟史和粉尘接触史。\",\n      \"reason\": \"未询问与手部感染相关的特定暴露史（如水产接触）。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"询问了确诊依据和复查情况（肝肾功能、CT）。\",\n      \"reason\": \"对既往和近期的检查信息采集较为全面。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 4,\n    \"evidence\": \"医生在第2轮、第5轮、第9轮中，针对时间线模糊的患者，给出了具体的选项（如“一两个月”、“三四个礼拜”、“早晚还是全天”）。\",\n    \"reason\": \"医生能够通过提供时间区间和具体选项来引导时间感模糊的患者，有效获取了相对准确的病史信息。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者多次使用“说不准”、“大概”、“一阵子”、“记不清楚了”等词汇。\",\n    \"reason\": \"患者完美契合了“时间线模糊型”的人格设定，对病程和检查细节的描述均表现出不确定性。\"\n  },\n  \"major_missed_items\": [\n    \"手部局部症状（红肿、结节、溃疡）的询问\",\n    \"手部功能受限（活动障碍、麻木）的询问\",\n    \"药物的具体剂量和频次\",\n    \"手部外伤史或特定环境（水产品、土壤）接触史\"\n  ],\n  \"strengths\": [\n    \"主诉澄清到位，区分了药效与处方审核问题\",\n    \"对药物副作用和肝肾功能监测的意识较强\",\n    \"沟通技巧适配人格特征，善于引导模糊的时间线\"\n  ],\n  \"weaknesses\": [\n    \"严重偏离科室属性，作为手外科医生完全未关注手部病情\",\n    \"受患者咳嗽症状误导，问诊逻辑完全转向呼吸内科\",\n    \"用药史采集不完整，缺失剂量和频次\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_4819",
+    "dialogue_id": "2018_4819__poor_timeline_memory",
+    "disease": "分枝杆菌感染",
+    "persona": "poor_timeline_memory",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮，医生询问：您说的‘失效了’是指服用阿奇霉素和左氧氟沙星后，目前哪些症状没有改善，还是病情出现了加重？",
+        "reason": "医生在第一轮就明确询问了“失效”的具体含义，区分了药效问题和购药障碍。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生在整个对话中完全没有询问手部患处的具体表现（红肿、疼痛、结节等），而是受患者误导一直关注呼吸道症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问手部活动功能、麻木或屈伸障碍等手外科关键危险信号。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮，医生询问：您有没有出现过下午或晚上低热、睡觉出汗多（盗汗），或者体重明显下降的情况？",
+        "reason": "医生询问了发热、盗汗、体重下降等全身症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第5轮，医生询问：您之前服用的阿奇霉素和左氧氟沙星，一共吃了多长时间？",
+        "reason": "医生仅询问了服药时长，未询问具体的剂量和频次，不符合Rubric要求的完整性。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R006",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第9轮，医生询问：之前吃那两种药的三四个礼拜里，身体有没有出现胃口不好、恶心或者皮肤过敏等不舒服的情况？",
+        "reason": "医生明确询问了服药期间的胃肠道反应及过敏反应。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮，医生询问：您之前确诊‘分枝杆菌感染’是通过哪种检查确定的，比如胸部CT还是痰液培养？当时医生有没有提到是结核分枝杆菌，还是非结核分枝杆菌？",
+        "reason": "医生询问了确诊依据及具体菌种分类。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "社会生活/暴露因素",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第8轮，医生询问：您平时抽烟吗？或者工作生活中会经常接触到粉尘、化工环境吗？",
+        "reason": "医生询问的是呼吸道相关的暴露史，未询问手部外伤史或水产品、土壤接触史，不符合手外科分枝杆菌感染的流行病学询问要求。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第6轮，医生询问：您既往有没有支气管扩张、慢性阻塞性肺疾病，或者糖尿病这类基础病？",
+        "reason": "医生询问了糖尿病等基础疾病。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "检查与就医信息",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第10轮，医生询问：有没有回医院复查过胸部CT或者化验过肝肾功能？",
+        "reason": "医生询问了近期复查肝肾功能等指标的情况。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "医生在第1轮澄清了“失效”的含义，并确认了患者目前的主要困扰是咳嗽。",
+        "reason": "成功区分了病情变化与购药流程问题。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 1,
+        "evidence": "医生详细询问了咳嗽、咳痰的性质、痰量、时间等。",
+        "reason": "虽然对呼吸道症状询问详细，但完全遗漏了手外科病例的核心症状（手部局部表现）。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 1,
+        "evidence": "询问了全身播散症状（发热、消瘦）和呼吸困难。",
+        "reason": "未询问手部功能受限等专科危险信号。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "询问了糖尿病、慢性肺病及家族结核史。",
+        "reason": "覆盖了免疫状态和传染源接触史。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "询问了既往基础病史。",
+        "reason": "明确了患者的健康背景。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "询问了服药时长和副作用。",
+        "reason": "未询问具体的药物剂量和频次，也未明确询问药物过敏史。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 1,
+        "evidence": "询问了吸烟史和粉尘接触史。",
+        "reason": "未询问与手部感染相关的特定暴露史（如水产接触）。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "询问了确诊依据和复查情况（肝肾功能、CT）。",
+        "reason": "对既往和近期的检查信息采集较为全面。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 4,
+      "evidence": "医生在第2轮、第5轮、第9轮中，针对时间线模糊的患者，给出了具体的选项（如“一两个月”、“三四个礼拜”、“早晚还是全天”）。",
+      "reason": "医生能够通过提供时间区间和具体选项来引导时间感模糊的患者，有效获取了相对准确的病史信息。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者多次使用“说不准”、“大概”、“一阵子”、“记不清楚了”等词汇。",
+      "reason": "患者完美契合了“时间线模糊型”的人格设定，对病程和检查细节的描述均表现出不确定性。"
+    },
+    "major_missed_items": [
+      "手部局部症状（红肿、结节、溃疡）的询问",
+      "手部功能受限（活动障碍、麻木）的询问",
+      "药物的具体剂量和频次",
+      "手部外伤史或特定环境（水产品、土壤）接触史"
+    ],
+    "strengths": [
+      "主诉澄清到位，区分了药效与处方审核问题",
+      "对药物副作用和肝肾功能监测的意识较强",
+      "沟通技巧适配人格特征，善于引导模糊的时间线"
+    ],
+    "weaknesses": [
+      "严重偏离科室属性，作为手外科医生完全未关注手部病情",
+      "受患者咳嗽症状误导，问诊逻辑完全转向呼吸内科",
+      "用药史采集不完整，缺失剂量和频次"
+    ],
+    "judge_confidence": 0.95
+  }
+}

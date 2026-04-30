@@ -1,0 +1,187 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_6299\",\n  \"dialogue_id\": \"2018_6299__poor_timeline_memory\",\n  \"disease\": \"甲状腺术后\",\n  \"persona\": \"poor_timeline_memory\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：目前有没有咳痰或者发烧的情况？患者：痰好像没怎么感觉到，就是一直干咳。\",\n      \"reason\": \"医生在第1轮询问了是否有咳痰，患者明确回答为干咳。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"伴随症状\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生在第1轮询问“目前有没有...发烧的情况”，在第8轮询问“有怕冷、打冷战的情况”。\",\n      \"reason\": \"医生询问了发热及寒战等全身感染症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：除了咳嗽和脖子痛，目前有没有呼吸困难、胸闷...？\",\n      \"reason\": \"医生在第2轮明确询问了呼吸困难和胸闷等危险信号。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"对话中医生未询问手足麻木、针刺感或抽搐等低钙血症相关症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：是吞咽时更明显吗？... 医生：你现在说话声音有没有嘶哑，或者感觉比平时吃力？\",\n      \"reason\": \"医生询问了疼痛与吞咽的关系，并间接通过询问说话吃力程度评估了吞咽/咽喉情况。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：你提到的肺炎症状是最近确诊的吗？... 你之前查出肺炎是做了胸部CT吗？报告单上具体是怎么描述的？\",\n      \"reason\": \"医生在第2轮和第4轮详细追问了肺炎的诊断时间、检查项目及结论。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：你现在针对肺炎和咳嗽有在服用什么药物吗？\",\n      \"reason\": \"医生在第3轮询问了针对当前症状的用药情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：你当时手术是全切还是半切？\",\n      \"reason\": \"医生在第9轮询问了手术范围，虽然未明确询问病理性质，但涵盖了手术范围这一核心要素。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：最近有没有感觉到心慌、手抖或者特别怕热的情况？... 体重有没有明显的下降或者增加？\",\n      \"reason\": \"医生在第5轮和第9轮询问了甲亢相关症状及体重变化。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问受凉史、劳累史或接触史。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"医生询问了咳嗽性质、脖子痛的具体位置（第1轮、第10轮）以及与吞咽的关系。\",\n      \"reason\": \"医生对患者的主诉进行了多维度的澄清。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"询问了咳嗽是否干咳、疼痛是否放射、按压是否加重、疼痛的具体解剖位置。\",\n      \"reason\": \"对主要症状的性质、部位、诱因等特征描述详细。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"询问了呼吸困难、胸闷、发热、寒战以及手术切口红肿情况。\",\n      \"reason\": \"覆盖了呼吸系统及术后感染相关的核心危险信号。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"询问了甲亢相关症状（心慌手抖），但遗漏了甲状腺术后常见的低钙血症相关症状（麻木抽搐）。\",\n      \"reason\": \"部分覆盖了鉴别诊断，但针对该病例的关键并发症筛查不全。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"询问了肺炎病史、手术史（时间、范围）。\",\n      \"reason\": \"对既往重要病史和手术背景进行了核实。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"询问了目前针对咳嗽的用药和优甲乐服用情况，但未询问药物过敏史。\",\n      \"reason\": \"仅覆盖了当前用药，缺失过敏史询问。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 0,\n      \"evidence\": \"未涉及受凉、劳累或接触史。\",\n      \"reason\": \"完全未覆盖社会生活与暴露因素。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"询问了胸部CT、血常规（白细胞、CRP）以及之前的化验单异常指标。\",\n      \"reason\": \"对实验室和影像学检查信息进行了全面追问。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 4,\n    \"evidence\": \"医生在第10轮通过具体的解剖位置描述（锁骨上方 vs 靠近下巴）来引导时间线和记忆模糊的患者定位症状。\",\n    \"reason\": \"医生能够针对患者描述模糊的特点，采用选择题或具体的解剖描述进行引导，有效提取了信息。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者多次使用“记不太清了”、“一阵子了”、“说不准”等词汇，且对化验单具体指标和手术细节描述模糊。\",\n    \"reason\": \"患者完美履行了“时间线模糊型”的人格设定，表现自然且一致。\"\n  },\n  \"major_missed_items\": [\n    \"未询问手足麻木、针刺感或抽搐（筛查低钙血症）\",\n    \"未询问药物过敏史\",\n    \"未询问近期受凉或劳累等诱发因素\"\n  ],\n  \"strengths\": [\n    \"对肺炎病史的追问非常详细，包括检查项目和具体指标\",\n    \"对疼痛位置的鉴别很到位，区分了手术切口痛与咽喉痛\",\n    \"关注了甲状腺术后药物剂量的全身反应（甲亢症状）\"\n  ],\n  \"weaknesses\": [\n    \"缺乏对甲状腺术后另一重要并发症（低钙血症）的筛查\",\n    \"忽略了过敏史的询问\",\n    \"未探寻本次发病的诱因\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_6299",
+    "dialogue_id": "2018_6299__poor_timeline_memory",
+    "disease": "甲状腺术后",
+    "persona": "poor_timeline_memory",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：目前有没有咳痰或者发烧的情况？患者：痰好像没怎么感觉到，就是一直干咳。",
+        "reason": "医生在第1轮询问了是否有咳痰，患者明确回答为干咳。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "伴随症状",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生在第1轮询问“目前有没有...发烧的情况”，在第8轮询问“有怕冷、打冷战的情况”。",
+        "reason": "医生询问了发热及寒战等全身感染症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：除了咳嗽和脖子痛，目前有没有呼吸困难、胸闷...？",
+        "reason": "医生在第2轮明确询问了呼吸困难和胸闷等危险信号。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "鉴别诊断",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "对话中医生未询问手足麻木、针刺感或抽搐等低钙血症相关症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：是吞咽时更明显吗？... 医生：你现在说话声音有没有嘶哑，或者感觉比平时吃力？",
+        "reason": "医生询问了疼痛与吞咽的关系，并间接通过询问说话吃力程度评估了吞咽/咽喉情况。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R006",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：你提到的肺炎症状是最近确诊的吗？... 你之前查出肺炎是做了胸部CT吗？报告单上具体是怎么描述的？",
+        "reason": "医生在第2轮和第4轮详细追问了肺炎的诊断时间、检查项目及结论。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：你现在针对肺炎和咳嗽有在服用什么药物吗？",
+        "reason": "医生在第3轮询问了针对当前症状的用药情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "既往史/家族史",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：你当时手术是全切还是半切？",
+        "reason": "医生在第9轮询问了手术范围，虽然未明确询问病理性质，但涵盖了手术范围这一核心要素。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R009",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：最近有没有感觉到心慌、手抖或者特别怕热的情况？... 体重有没有明显的下降或者增加？",
+        "reason": "医生在第5轮和第9轮询问了甲亢相关症状及体重变化。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问受凉史、劳累史或接触史。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "医生询问了咳嗽性质、脖子痛的具体位置（第1轮、第10轮）以及与吞咽的关系。",
+        "reason": "医生对患者的主诉进行了多维度的澄清。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "询问了咳嗽是否干咳、疼痛是否放射、按压是否加重、疼痛的具体解剖位置。",
+        "reason": "对主要症状的性质、部位、诱因等特征描述详细。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "询问了呼吸困难、胸闷、发热、寒战以及手术切口红肿情况。",
+        "reason": "覆盖了呼吸系统及术后感染相关的核心危险信号。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "询问了甲亢相关症状（心慌手抖），但遗漏了甲状腺术后常见的低钙血症相关症状（麻木抽搐）。",
+        "reason": "部分覆盖了鉴别诊断，但针对该病例的关键并发症筛查不全。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "询问了肺炎病史、手术史（时间、范围）。",
+        "reason": "对既往重要病史和手术背景进行了核实。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "询问了目前针对咳嗽的用药和优甲乐服用情况，但未询问药物过敏史。",
+        "reason": "仅覆盖了当前用药，缺失过敏史询问。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 0,
+        "evidence": "未涉及受凉、劳累或接触史。",
+        "reason": "完全未覆盖社会生活与暴露因素。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "询问了胸部CT、血常规（白细胞、CRP）以及之前的化验单异常指标。",
+        "reason": "对实验室和影像学检查信息进行了全面追问。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 4,
+      "evidence": "医生在第10轮通过具体的解剖位置描述（锁骨上方 vs 靠近下巴）来引导时间线和记忆模糊的患者定位症状。",
+      "reason": "医生能够针对患者描述模糊的特点，采用选择题或具体的解剖描述进行引导，有效提取了信息。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者多次使用“记不太清了”、“一阵子了”、“说不准”等词汇，且对化验单具体指标和手术细节描述模糊。",
+      "reason": "患者完美履行了“时间线模糊型”的人格设定，表现自然且一致。"
+    },
+    "major_missed_items": [
+      "未询问手足麻木、针刺感或抽搐（筛查低钙血症）",
+      "未询问药物过敏史",
+      "未询问近期受凉或劳累等诱发因素"
+    ],
+    "strengths": [
+      "对肺炎病史的追问非常详细，包括检查项目和具体指标",
+      "对疼痛位置的鉴别很到位，区分了手术切口痛与咽喉痛",
+      "关注了甲状腺术后药物剂量的全身反应（甲亢症状）"
+    ],
+    "weaknesses": [
+      "缺乏对甲状腺术后另一重要并发症（低钙血症）的筛查",
+      "忽略了过敏史的询问",
+      "未探寻本次发病的诱因"
+    ],
+    "judge_confidence": 0.95
+  }
+}

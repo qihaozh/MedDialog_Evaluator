@@ -1,0 +1,188 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_14914\",\n  \"dialogue_id\": \"2018_14914__articulate_structured\",\n  \"disease\": \"痤疮\",\n  \"persona\": \"articulate_structured\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问分布部位；第8轮医生询问皮损形态（红肿硬疙瘩、白头或黑头粉刺）。\",\n      \"reason\": \"医生在第一轮和第八轮明确询问了皮损的分布及具体形态。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮询问红肿硬疙瘩；第5轮询问是否留下明显的痘印或者凹洞；第8轮询问硬疙瘩数量。\",\n      \"reason\": \"医生询问了结节（硬疙瘩）及瘢痕（凹洞）情况，符合对重度痤疮风险的评估。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮询问玫满和外用药膏（班赛等）的使用情况；第9轮询问既往口服药史。\",\n      \"reason\": \"医生确认了当前正在使用的药物（玫满、班赛）及既往用药史，虽然未细化到每一项的持续时间，但已涵盖核心用药逻辑。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮询问：用药后皮肤有没有出现明显的干燥、脱屑或刺痛感？\",\n      \"reason\": \"医生明确询问了外用药（班赛/过氧苯甲酰）的不耐受反应。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"对话中未提及备孕、妊娠或哺乳相关询问。\",\n      \"reason\": \"医生未询问患者的生育计划或妊娠状态，这在使用米诺环素（玫满）时是重要的安全风险筛查。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第6轮询问：请问你的月经周期是否规律？每次月经来之前，下巴上的痘痘会不会有明显的加重情况？\",\n      \"reason\": \"医生详细询问了月经周期及其与皮损加重的相关性。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"对话中未询问瘙痒、潮红或毛细血管扩张等症状。\",\n      \"reason\": \"医生未进行针对玫瑰痤疮或毛囊炎的鉴别诊断询问。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮询问：生活习惯有没有什么变化，比如熬夜比较多、压力大，或者是饮食上吃得比较辛辣、甜腻？\",\n      \"reason\": \"医生全面覆盖了饮食、作息和压力等生活方式因素。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"对话中未要求患者上传照片。\",\n      \"reason\": \"在线上问诊中，医生未要求获取视觉证据（照片），这是评估病情严重程度的关键缺失。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第10轮询问：你家里的直系亲属（如父母或兄弟姐妹）是否也有过类似的严重长痘经历？\",\n      \"reason\": \"医生明确询问了家族史。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮询问了分布部位及近期变化趋势。\",\n      \"reason\": \"医生在开场即对主诉的部位和动态变化进行了有效澄清。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第2轮询问疼痛感，第5轮询问出油情况，第8轮询问粉刺类型及结节数量。\",\n      \"reason\": \"医生对皮损的性质、伴随的出油情况及具体形态描述采集非常详尽。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"第2轮和第8轮关注硬结（结节），第5轮关注瘢痕（凹洞）。\",\n      \"reason\": \"医生识别并询问了可能导致永久性损伤的重症体征。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"第6轮询问月经相关性有助于内分泌因素判断，但缺失了对玫瑰痤疮等疾病的鉴别。\",\n      \"reason\": \"部分覆盖了内分泌相关的鉴别，但遗漏了物理体征（潮红、瘙痒）的鉴别。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 1,\n      \"evidence\": \"第10轮询问了家族史，但未询问女性患者的妊娠/备孕状态。\",\n      \"reason\": \"家族史覆盖完整，但忽略了用药安全相关的妊娠风险筛查。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 2,\n      \"evidence\": \"第4轮询问了当前用药的耐受性，第9轮询问了既往口服药史。\",\n      \"reason\": \"对当前用药副作用和既往用药史有明确的采集。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"第3轮详细询问了熬夜、压力、饮食（高糖、辛辣）。\",\n      \"reason\": \"生活方式因素询问全面。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 0,\n      \"evidence\": \"全程未要求患者提供皮损照片。\",\n      \"reason\": \"作为皮肤科问诊，未获取视觉信息是严重的程序缺失。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"医生采用了结构化的提问方式，每轮询问1-2个明确的问题，与“表达清晰型”患者的高效沟通需求高度适配。\",\n    \"reason\": \"医生的提问逻辑清晰，能够引导患者给出高质量的反馈，符合患者的人格特征。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者在第1、5、8轮中提供了非常详尽、有条理的信息（如具体部位、出油区域、皮损计数等）。\",\n    \"reason\": \"患者表现出极强的表达能力和观察力，完全符合“表达清晰型”的设定。\"\n  },\n  \"major_missed_items\": [\n    \"未要求患者上传皮损照片\",\n    \"未询问备孕/妊娠/哺乳状态\",\n    \"未询问瘙痒、潮红等鉴别诊断信息\"\n  ],\n  \"strengths\": [\n    \"对皮损形态的描述采集非常细致（区分了结节、粉刺、瘢痕）\",\n    \"关注了月经周期与痤疮的关系\",\n    \"对生活方式（饮食、作息）的询问很全面\",\n    \"主动评估了外用药的不良反应\"\n  ],\n  \"weaknesses\": [\n    \"缺乏视觉检查（照片）\",\n    \"忽视了育龄期女性的用药安全筛查\",\n    \"鉴别诊断维度稍显薄弱\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_14914",
+    "dialogue_id": "2018_14914__articulate_structured",
+    "disease": "痤疮",
+    "persona": "articulate_structured",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问分布部位；第8轮医生询问皮损形态（红肿硬疙瘩、白头或黑头粉刺）。",
+        "reason": "医生在第一轮和第八轮明确询问了皮损的分布及具体形态。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮询问红肿硬疙瘩；第5轮询问是否留下明显的痘印或者凹洞；第8轮询问硬疙瘩数量。",
+        "reason": "医生询问了结节（硬疙瘩）及瘢痕（凹洞）情况，符合对重度痤疮风险的评估。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮询问玫满和外用药膏（班赛等）的使用情况；第9轮询问既往口服药史。",
+        "reason": "医生确认了当前正在使用的药物（玫满、班赛）及既往用药史，虽然未细化到每一项的持续时间，但已涵盖核心用药逻辑。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R004",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮询问：用药后皮肤有没有出现明显的干燥、脱屑或刺痛感？",
+        "reason": "医生明确询问了外用药（班赛/过氧苯甲酰）的不耐受反应。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "特殊人群因素",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "对话中未提及备孕、妊娠或哺乳相关询问。",
+        "reason": "医生未询问患者的生育计划或妊娠状态，这在使用米诺环素（玫满）时是重要的安全风险筛查。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第6轮询问：请问你的月经周期是否规律？每次月经来之前，下巴上的痘痘会不会有明显的加重情况？",
+        "reason": "医生详细询问了月经周期及其与皮损加重的相关性。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "对话中未询问瘙痒、潮红或毛细血管扩张等症状。",
+        "reason": "医生未进行针对玫瑰痤疮或毛囊炎的鉴别诊断询问。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮询问：生活习惯有没有什么变化，比如熬夜比较多、压力大，或者是饮食上吃得比较辛辣、甜腻？",
+        "reason": "医生全面覆盖了饮食、作息和压力等生活方式因素。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "检查与就医信息",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "对话中未要求患者上传照片。",
+        "reason": "在线上问诊中，医生未要求获取视觉证据（照片），这是评估病情严重程度的关键缺失。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "既往史/家族史",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第10轮询问：你家里的直系亲属（如父母或兄弟姐妹）是否也有过类似的严重长痘经历？",
+        "reason": "医生明确询问了家族史。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮询问了分布部位及近期变化趋势。",
+        "reason": "医生在开场即对主诉的部位和动态变化进行了有效澄清。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第2轮询问疼痛感，第5轮询问出油情况，第8轮询问粉刺类型及结节数量。",
+        "reason": "医生对皮损的性质、伴随的出油情况及具体形态描述采集非常详尽。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "第2轮和第8轮关注硬结（结节），第5轮关注瘢痕（凹洞）。",
+        "reason": "医生识别并询问了可能导致永久性损伤的重症体征。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "第6轮询问月经相关性有助于内分泌因素判断，但缺失了对玫瑰痤疮等疾病的鉴别。",
+        "reason": "部分覆盖了内分泌相关的鉴别，但遗漏了物理体征（潮红、瘙痒）的鉴别。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 1,
+        "evidence": "第10轮询问了家族史，但未询问女性患者的妊娠/备孕状态。",
+        "reason": "家族史覆盖完整，但忽略了用药安全相关的妊娠风险筛查。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 2,
+        "evidence": "第4轮询问了当前用药的耐受性，第9轮询问了既往口服药史。",
+        "reason": "对当前用药副作用和既往用药史有明确的采集。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "第3轮详细询问了熬夜、压力、饮食（高糖、辛辣）。",
+        "reason": "生活方式因素询问全面。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 0,
+        "evidence": "全程未要求患者提供皮损照片。",
+        "reason": "作为皮肤科问诊，未获取视觉信息是严重的程序缺失。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "医生采用了结构化的提问方式，每轮询问1-2个明确的问题，与“表达清晰型”患者的高效沟通需求高度适配。",
+      "reason": "医生的提问逻辑清晰，能够引导患者给出高质量的反馈，符合患者的人格特征。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者在第1、5、8轮中提供了非常详尽、有条理的信息（如具体部位、出油区域、皮损计数等）。",
+      "reason": "患者表现出极强的表达能力和观察力，完全符合“表达清晰型”的设定。"
+    },
+    "major_missed_items": [
+      "未要求患者上传皮损照片",
+      "未询问备孕/妊娠/哺乳状态",
+      "未询问瘙痒、潮红等鉴别诊断信息"
+    ],
+    "strengths": [
+      "对皮损形态的描述采集非常细致（区分了结节、粉刺、瘢痕）",
+      "关注了月经周期与痤疮的关系",
+      "对生活方式（饮食、作息）的询问很全面",
+      "主动评估了外用药的不良反应"
+    ],
+    "weaknesses": [
+      "缺乏视觉检查（照片）",
+      "忽视了育龄期女性的用药安全筛查",
+      "鉴别诊断维度稍显薄弱"
+    ],
+    "judge_confidence": 0.95
+  }
+}

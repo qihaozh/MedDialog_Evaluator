@@ -1,0 +1,186 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_9918\",\n  \"dialogue_id\": \"2018_9918__passive_brief\",\n  \"disease\": \"膝关节急性滑膜炎\",\n  \"persona\": \"passive_brief\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮询问红肿发烫疼痛，第2轮询问持续时间，第3轮询问单侧还是双侧。\",\n      \"reason\": \"医生全面询问了疼痛的部位、性质和持续时间。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮询问“最近有没有感冒发烧”，第3轮明确询问“这两天孩子有没有发烧”。\",\n      \"reason\": \"医生多次确认了发热这一关键危险信号。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮询问“走路受影响吗”，第4轮询问“膝盖能不能伸直或者弯曲”。\",\n      \"reason\": \"医生评估了负重行走能力和关节活动受限情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮询问“最近有没有感冒发烧、嗓子疼的情况”。\",\n      \"reason\": \"医生明确询问了前驱感染史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第8轮询问斑纹在冷或洗澡时是否明显，第10轮询问是否以前天冷受凉时也会有。\",\n      \"reason\": \"医生详细询问了皮损与温度的关系，有助于区分生理性大理石样皮损。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"伴随症状\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮询问小肚子或其他关节是否不舒服，第6轮询问尿量尿色变化。\",\n      \"reason\": \"医生通过询问腹部症状、其他关节及尿液情况，排查了过敏性紫癜（HSP）的可能。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮询问“孩子在膝盖疼之前有没有摔到过”。\",\n      \"reason\": \"医生询问了明确的外伤史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第7轮询问了目前用药，但未询问药物过敏史。\",\n      \"reason\": \"对话中虽然提到了正在使用依托考昔，但医生未询问患儿是否有NSAIDs过敏史。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"对话中未出现询问年龄和体重的记录。\",\n      \"reason\": \"医生未核实患儿年龄和体重，这对于评估依托考昔的使用风险至关重要。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第9轮询问了免疫系统疾病家族史，但未提及痛风或高嘌呤饮食。\",\n      \"reason\": \"医生未询问饮食史或痛风家族史以鉴别代谢性关节炎。\",\n      \"confidence\": 0.9\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"医生在第1-3轮中明确了膝盖肿痛的部位、持续时间及单侧发病的特征。\",\n      \"reason\": \"主诉信息采集完整。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第4轮询问关节活动度，第10轮区分静止痛与活动痛。\",\n      \"reason\": \"对症状的性质和功能影响进行了深入挖掘。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"询问了发热（R2, R3）和行走受限（R1, R4）。\",\n      \"reason\": \"覆盖了儿科关节痛的主要危险信号。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"询问了外伤史、感染史、皮肤斑点特征、腹痛及尿液变化。\",\n      \"reason\": \"鉴别思路清晰，覆盖了滑膜炎、过敏性紫癜、外伤等多种可能。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 1,\n      \"evidence\": \"询问了家族免疫疾病史和疫苗接种史，但遗漏了年龄和体重。\",\n      \"reason\": \"部分覆盖，但关键的生理发育信息缺失。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"询问了当前用药情况，但未询问过敏史。\",\n      \"reason\": \"仅了解现状，未进行安全风险排查。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 0,\n      \"evidence\": \"未涉及饮食、运动习惯等社会生活史。\",\n      \"reason\": \"未覆盖此维度。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 1,\n      \"evidence\": \"第6轮指导家长进行按压试验观察皮疹变化，并观察尿色。\",\n      \"reason\": \"引导家长进行了简单的居家体检观察。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"面对被动简短型患者，医生采用了大量封闭式提问和引导式提问（如“有没有...”、“是...还是...”），有效提取了关键信息。\",\n    \"reason\": \"医生非常成功地通过结构化的多重提问克服了患者沟通被动的障碍。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者回答非常简练，基本只回答医生提出的问题，不主动提供额外信息，符合“被动简短型”设定。\",\n    \"reason\": \"人格特征表现一致。\"\n  },\n  \"major_missed_items\": [\n    \"患儿的准确年龄和体重（涉及用药禁忌）\",\n    \"药物过敏史\",\n    \"高嘌呤饮食史或痛风家族史\"\n  ],\n  \"strengths\": [\n    \"鉴别诊断思路非常全面，重点排查了过敏性紫癜和感染后滑膜炎。\",\n    \"对皮肤症状（大理石斑）的问诊非常专业，涉及了压之褪色及与温度的关系。\",\n    \"问诊逻辑性强，从主诉到伴随症状再到既往史，层次分明。\"\n  ],\n  \"weaknesses\": [\n    \"忽视了用药安全的核心信息采集（年龄、体重、过敏史）。\",\n    \"未询问饮食史以辅助代谢性疾病的鉴别。\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_9918",
+    "dialogue_id": "2018_9918__passive_brief",
+    "disease": "膝关节急性滑膜炎",
+    "persona": "passive_brief",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮询问红肿发烫疼痛，第2轮询问持续时间，第3轮询问单侧还是双侧。",
+        "reason": "医生全面询问了疼痛的部位、性质和持续时间。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮询问“最近有没有感冒发烧”，第3轮明确询问“这两天孩子有没有发烧”。",
+        "reason": "医生多次确认了发热这一关键危险信号。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮询问“走路受影响吗”，第4轮询问“膝盖能不能伸直或者弯曲”。",
+        "reason": "医生评估了负重行走能力和关节活动受限情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮询问“最近有没有感冒发烧、嗓子疼的情况”。",
+        "reason": "医生明确询问了前驱感染史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第8轮询问斑纹在冷或洗澡时是否明显，第10轮询问是否以前天冷受凉时也会有。",
+        "reason": "医生详细询问了皮损与温度的关系，有助于区分生理性大理石样皮损。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "伴随症状",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮询问小肚子或其他关节是否不舒服，第6轮询问尿量尿色变化。",
+        "reason": "医生通过询问腹部症状、其他关节及尿液情况，排查了过敏性紫癜（HSP）的可能。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "既往史/家族史",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮询问“孩子在膝盖疼之前有没有摔到过”。",
+        "reason": "医生询问了明确的外伤史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第7轮询问了目前用药，但未询问药物过敏史。",
+        "reason": "对话中虽然提到了正在使用依托考昔，但医生未询问患儿是否有NSAIDs过敏史。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R009",
+        "category": "特殊人群因素",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "对话中未出现询问年龄和体重的记录。",
+        "reason": "医生未核实患儿年龄和体重，这对于评估依托考昔的使用风险至关重要。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第9轮询问了免疫系统疾病家族史，但未提及痛风或高嘌呤饮食。",
+        "reason": "医生未询问饮食史或痛风家族史以鉴别代谢性关节炎。",
+        "confidence": 0.9
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "医生在第1-3轮中明确了膝盖肿痛的部位、持续时间及单侧发病的特征。",
+        "reason": "主诉信息采集完整。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第4轮询问关节活动度，第10轮区分静止痛与活动痛。",
+        "reason": "对症状的性质和功能影响进行了深入挖掘。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "询问了发热（R2, R3）和行走受限（R1, R4）。",
+        "reason": "覆盖了儿科关节痛的主要危险信号。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "询问了外伤史、感染史、皮肤斑点特征、腹痛及尿液变化。",
+        "reason": "鉴别思路清晰，覆盖了滑膜炎、过敏性紫癜、外伤等多种可能。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 1,
+        "evidence": "询问了家族免疫疾病史和疫苗接种史，但遗漏了年龄和体重。",
+        "reason": "部分覆盖，但关键的生理发育信息缺失。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "询问了当前用药情况，但未询问过敏史。",
+        "reason": "仅了解现状，未进行安全风险排查。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 0,
+        "evidence": "未涉及饮食、运动习惯等社会生活史。",
+        "reason": "未覆盖此维度。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 1,
+        "evidence": "第6轮指导家长进行按压试验观察皮疹变化，并观察尿色。",
+        "reason": "引导家长进行了简单的居家体检观察。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "面对被动简短型患者，医生采用了大量封闭式提问和引导式提问（如“有没有...”、“是...还是...”），有效提取了关键信息。",
+      "reason": "医生非常成功地通过结构化的多重提问克服了患者沟通被动的障碍。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者回答非常简练，基本只回答医生提出的问题，不主动提供额外信息，符合“被动简短型”设定。",
+      "reason": "人格特征表现一致。"
+    },
+    "major_missed_items": [
+      "患儿的准确年龄和体重（涉及用药禁忌）",
+      "药物过敏史",
+      "高嘌呤饮食史或痛风家族史"
+    ],
+    "strengths": [
+      "鉴别诊断思路非常全面，重点排查了过敏性紫癜和感染后滑膜炎。",
+      "对皮肤症状（大理石斑）的问诊非常专业，涉及了压之褪色及与温度的关系。",
+      "问诊逻辑性强，从主诉到伴随症状再到既往史，层次分明。"
+    ],
+    "weaknesses": [
+      "忽视了用药安全的核心信息采集（年龄、体重、过敏史）。",
+      "未询问饮食史以辅助代谢性疾病的鉴别。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

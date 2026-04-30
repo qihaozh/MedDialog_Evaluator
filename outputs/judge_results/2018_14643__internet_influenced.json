@@ -1,0 +1,184 @@
+{
+  "raw_response": "```json\n{\n  \"case_id\": \"2018_14643\",\n  \"dialogue_id\": \"2018_14643__internet_influenced\",\n  \"disease\": \"脂溢性脱发\",\n  \"persona\": \"internet_influenced\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问：每天掉头发的数量大概有多少？第2轮医生询问：这种情况持续多久了？\",\n      \"reason\": \"医生在第一轮和第二轮分别询问了每日脱发量和病程持续时间。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问：请问你目前脱发主要集中在哪些部位，比如头顶还是前额发际线？\",\n      \"reason\": \"医生明确询问了脱发的具体分布部位。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"伴随症状\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮医生询问：你的头皮平时出油多吗？第8轮医生询问：你平时的头屑情况怎么样，是干性的细小碎屑还是比较油腻的大块鳞屑？\",\n      \"reason\": \"医生询问了头皮出油情况及头屑的性质。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮询问瘙痒，第5轮询问发红、红疹或小脓疱，第10轮询问痛感、压痛或紧绷感。\",\n      \"reason\": \"医生全面覆盖了头皮的炎症表现及主观感觉。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"对话中未出现关于“圆形斑块状脱落”或“头皮瘢痕”的询问。\",\n      \"reason\": \"医生虽然询问了脱发部位和头皮外观，但未针对斑秃（圆形斑块）或瘢痕性脱发进行特异性鉴别询问。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮医生询问：请问家里长辈（比如父亲或舅舅）有类似的脱发情况吗？\",\n      \"reason\": \"医生明确询问了父系家族史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮医生询问：你之前有尝试过哪些药物或治疗方案吗（比如除脂生发胶囊或精乌胶囊），效果怎么样？\",\n      \"reason\": \"医生询问了特定药物的使用情况及疗效。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮询问压力和熬夜，第9轮询问睡眠质量（入睡、易醒）。\",\n      \"reason\": \"医生详细询问了精神压力和作息睡眠情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮询问饮食偏重油重腻，第9轮询问抽烟、喝酒情况。\",\n      \"reason\": \"医生覆盖了饮食习惯及烟酒嗜好。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮医生询问父亲或舅舅的家族史，且患者提到“谢顶”，暗示患者为男性。\",\n      \"reason\": \"患者为男性，此条针对女性的Rubric不适用，医生未进行错误询问，视为合格。\",\n      \"confidence\": 0.9\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"医生在第1-2轮明确了脱发部位（头顶、发际线）、脱发量（100多根）和病程（一年）。\",\n      \"reason\": \"主诉要素采集完整。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"医生询问了出油、头屑性质、头发变细变软、头皮油亮程度及绒毛生长情况。\",\n      \"reason\": \"对脂溢性脱发的特征性症状进行了深度挖掘。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"第7轮询问了体重下降、手术、高烧等全身性应激情况。\",\n      \"reason\": \"有效排查了可能导致休止期脱发的危险因素。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"询问了面部痤疮、体毛情况、头皮炎症表现，但未询问斑秃特征。\",\n      \"reason\": \"覆盖了部分鉴别诊断，但遗漏了斑秃这一重要鉴别点。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"询问了家族史、肝肾功能异常情况。\",\n      \"reason\": \"病史风险排查全面。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 2,\n      \"evidence\": \"第4轮询问了既往用药、疗效及药物过敏史。\",\n      \"reason\": \"用药史和过敏史询问清晰。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"询问了压力、熬夜、饮食、烟酒及睡眠质量。\",\n      \"reason\": \"生活方式因素采集非常全面。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"第10轮询问了是否做过皮肤镜检查或抽血化验。\",\n      \"reason\": \"明确询问了既往辅助检查情况。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"医生在第8轮询问头皮是否油亮、是否有细小绒毛，直接回应了患者在第5轮表达的关于“毛囊闭合”的焦虑。\",\n    \"reason\": \"医生通过细致的症状询问（如绒毛观察），科学地引导并回应了网络信息影响型患者对“毛囊闭合”等概念的过度担忧，体现了良好的沟通技巧。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者多次提到“网上说的那种谢顶”、“担心油脂把毛孔堵住了”、“听说毛囊会闭合”，完全符合网络信息影响型人格。\",\n    \"reason\": \"患者表现出明显的受网络碎片化医学信息影响的特征，且表达了相应的焦虑。\"\n  },\n  \"major_missed_items\": [\n    \"未询问是否存在边界清楚的圆形斑块状脱发（斑秃鉴别）。\",\n    \"未询问是否存在头皮瘢痕（瘢痕性脱发鉴别）。\"\n  ],\n  \"strengths\": [\n    \"问诊逻辑严密，从主诉到伴随症状再到生活方式，结构非常清晰。\",\n    \"对脂溢性脱发的细节挖掘深入，如头发变细变软、头皮油亮感、绒毛生长情况等。\",\n    \"生活方式询问非常全面，涵盖了压力、睡眠、饮食、烟酒等多个维度。\"\n  ],\n  \"weaknesses\": [\n    \"在鉴别诊断方面，对斑秃等其他类型脱发的排查略显不足。\"\n  ],\n  \"judge_confidence\": 0.95\n}\n```",
+  "parsed": {
+    "case_id": "2018_14643",
+    "dialogue_id": "2018_14643__internet_influenced",
+    "disease": "脂溢性脱发",
+    "persona": "internet_influenced",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问：每天掉头发的数量大概有多少？第2轮医生询问：这种情况持续多久了？",
+        "reason": "医生在第一轮和第二轮分别询问了每日脱发量和病程持续时间。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问：请问你目前脱发主要集中在哪些部位，比如头顶还是前额发际线？",
+        "reason": "医生明确询问了脱发的具体分布部位。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "伴随症状",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮医生询问：你的头皮平时出油多吗？第8轮医生询问：你平时的头屑情况怎么样，是干性的细小碎屑还是比较油腻的大块鳞屑？",
+        "reason": "医生询问了头皮出油情况及头屑的性质。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮询问瘙痒，第5轮询问发红、红疹或小脓疱，第10轮询问痛感、压痛或紧绷感。",
+        "reason": "医生全面覆盖了头皮的炎症表现及主观感觉。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "对话中未出现关于“圆形斑块状脱落”或“头皮瘢痕”的询问。",
+        "reason": "医生虽然询问了脱发部位和头皮外观，但未针对斑秃（圆形斑块）或瘢痕性脱发进行特异性鉴别询问。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R006",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮医生询问：请问家里长辈（比如父亲或舅舅）有类似的脱发情况吗？",
+        "reason": "医生明确询问了父系家族史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮医生询问：你之前有尝试过哪些药物或治疗方案吗（比如除脂生发胶囊或精乌胶囊），效果怎么样？",
+        "reason": "医生询问了特定药物的使用情况及疗效。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "社会生活/暴露因素",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮询问压力和熬夜，第9轮询问睡眠质量（入睡、易醒）。",
+        "reason": "医生详细询问了精神压力和作息睡眠情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮询问饮食偏重油重腻，第9轮询问抽烟、喝酒情况。",
+        "reason": "医生覆盖了饮食习惯及烟酒嗜好。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "特殊人群因素",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮医生询问父亲或舅舅的家族史，且患者提到“谢顶”，暗示患者为男性。",
+        "reason": "患者为男性，此条针对女性的Rubric不适用，医生未进行错误询问，视为合格。",
+        "confidence": 0.9
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "医生在第1-2轮明确了脱发部位（头顶、发际线）、脱发量（100多根）和病程（一年）。",
+        "reason": "主诉要素采集完整。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "医生询问了出油、头屑性质、头发变细变软、头皮油亮程度及绒毛生长情况。",
+        "reason": "对脂溢性脱发的特征性症状进行了深度挖掘。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "第7轮询问了体重下降、手术、高烧等全身性应激情况。",
+        "reason": "有效排查了可能导致休止期脱发的危险因素。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "询问了面部痤疮、体毛情况、头皮炎症表现，但未询问斑秃特征。",
+        "reason": "覆盖了部分鉴别诊断，但遗漏了斑秃这一重要鉴别点。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "询问了家族史、肝肾功能异常情况。",
+        "reason": "病史风险排查全面。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 2,
+        "evidence": "第4轮询问了既往用药、疗效及药物过敏史。",
+        "reason": "用药史和过敏史询问清晰。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "询问了压力、熬夜、饮食、烟酒及睡眠质量。",
+        "reason": "生活方式因素采集非常全面。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "第10轮询问了是否做过皮肤镜检查或抽血化验。",
+        "reason": "明确询问了既往辅助检查情况。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "医生在第8轮询问头皮是否油亮、是否有细小绒毛，直接回应了患者在第5轮表达的关于“毛囊闭合”的焦虑。",
+      "reason": "医生通过细致的症状询问（如绒毛观察），科学地引导并回应了网络信息影响型患者对“毛囊闭合”等概念的过度担忧，体现了良好的沟通技巧。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者多次提到“网上说的那种谢顶”、“担心油脂把毛孔堵住了”、“听说毛囊会闭合”，完全符合网络信息影响型人格。",
+      "reason": "患者表现出明显的受网络碎片化医学信息影响的特征，且表达了相应的焦虑。"
+    },
+    "major_missed_items": [
+      "未询问是否存在边界清楚的圆形斑块状脱发（斑秃鉴别）。",
+      "未询问是否存在头皮瘢痕（瘢痕性脱发鉴别）。"
+    ],
+    "strengths": [
+      "问诊逻辑严密，从主诉到伴随症状再到生活方式，结构非常清晰。",
+      "对脂溢性脱发的细节挖掘深入，如头发变细变软、头皮油亮感、绒毛生长情况等。",
+      "生活方式询问非常全面，涵盖了压力、睡眠、饮食、烟酒等多个维度。"
+    ],
+    "weaknesses": [
+      "在鉴别诊断方面，对斑秃等其他类型脱发的排查略显不足。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

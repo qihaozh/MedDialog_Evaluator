@@ -1,0 +1,186 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_3577\",\n  \"dialogue_id\": \"2018_3577__articulate_structured\",\n  \"disease\": \"癫痫；结节性硬化症\",\n  \"persona\": \"articulate_structured\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮 医生：请问最近孩子癫痫发作的情况怎么样？比如发作的频率是多少，每次发作大概是什么样子的？\",\n      \"reason\": \"医生明确询问了发作频率、形式和持续时间。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮 医生：孩子身上有没有发现一些特殊的皮肤表现，比如躯干或四肢上有白色的斑块，或者鼻翼两侧有红色的疹子？\",\n      \"reason\": \"医生详细询问了结节性硬化症典型的皮肤表现（脱色斑和血管纤维瘤）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"对话中未涉及癫痫持续状态或发作时意外伤害的询问。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"鉴别诊断/共患病\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮 医生：除了抽搐的表现，孩子目前的智力和运动发育情况怎么样？和同龄的小朋友比起来有明显的落后吗？\",\n      \"reason\": \"医生询问了智力和运动发育情况，符合对TSC共患病的排查。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第9轮 医生：孩子以前有没有做过心脏超声或者腹部B超？有没有发现过心脏里的肿物或者是肾脏的结节？\",\n      \"reason\": \"医生询问了心脏和肾脏的受累情况，涵盖了多系统评估。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第6轮 医生：除了孩子，家里其他亲属（比如父母双方或者兄弟姐妹）有没有类似的皮肤白斑、小疙瘩或者癫痫发作的情况？\",\n      \"reason\": \"医生明确询问了家族史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第3轮 医生：目前孩子服用的丙戊酸钠（德巴金）每天的具体剂量是多少？最近这段时间有没有出现过漏服或者药物剂量调整的情况？\",\n      \"reason\": \"医生询问了剂量和依从性，但完全遗漏了对药物副作用（如肝功、脱发、震颤等）的询问。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第9轮 医生：为了更全面评估结节性硬化症的情况，孩子以前有没有做过心脏超声或者腹部B超？\",\n      \"reason\": \"医生核实了影像学检查情况，并引导患者提及即将拿到的报告。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第7轮 医生：发作前有没有什么明显的诱发因素，比如感冒发热、情绪激动或者是睡眠不足？\",\n      \"reason\": \"医生详细询问了常见的癫痫诱发因素。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"患者为儿童，虽不涉及育龄期问题，但医生未就此维度进行任何说明或排除（Rubric要求若为育龄期则询问，此处未体现相关考量）。\",\n      \"confidence\": 0.8\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮医生询问了发作频率和形式，第2轮询问了意识状态。\",\n      \"reason\": \"对癫痫发作的核心特征进行了充分澄清。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第5轮询问皮肤表现，第8轮询问早期发作形式（点头、弯腰）。\",\n      \"reason\": \"不仅关注当前症状，还追溯了疾病演变过程及多系统表现。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 0,\n      \"evidence\": \"对话中未见相关询问。\",\n      \"reason\": \"未评估癫痫持续状态或外伤风险。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"第4轮询问发育情况，第8轮询问婴儿痉挛症相关表现（点头弯腰）。\",\n      \"reason\": \"有效识别了TSC常见的神经发育共患病及癫痫类型演变。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"第6轮询问了家族史。\",\n      \"reason\": \"对遗传性疾病的家族背景进行了调查。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"第3轮和第10轮询问了剂量、依从性和体重。\",\n      \"reason\": \"关注了剂量和依从性，但未询问过敏史及副作用。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"第7轮询问了诱发因素。\",\n      \"reason\": \"涵盖了生活方式对病情的影响。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"第9轮询问了心脏和腹部超声情况。\",\n      \"reason\": \"主动核实了关键的辅助检查信息。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"医生的问题逻辑清晰，分点明确（如第1轮、第5轮、第7轮），非常适合表达清晰、逻辑性强的患者。\",\n    \"reason\": \"医生的问诊节奏与患者的反馈高度匹配，信息交换效率高。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者对发作描述准确（左边手脚抽劲儿、持续一两分钟），对既往史和检查结果记忆清晰且表达有条理。\",\n    \"reason\": \"完全符合“表达清晰型”的人格设定。\"\n  },\n  \"major_missed_items\": [\n    \"未询问是否存在癫痫持续状态（发作超过5分钟）。\",\n    \"未询问丙戊酸钠的药物副作用（如肝功能、血小板、脱发等）。\",\n    \"未询问药物过敏史。\"\n  ],\n  \"strengths\": [\n    \"对结节性硬化症的多系统受累（皮肤、心脏、肾脏、智力）评估非常全面。\",\n    \"追溯了癫痫发作的历史演变（从婴儿痉挛到局灶性发作），有助于判断病情。\",\n    \"结合患儿体重核对药物剂量，体现了儿科用药的严谨性。\"\n  ],\n  \"weaknesses\": [\n    \"缺乏对急症风险的评估。\",\n    \"用药史询问不完整，缺失副作用评估，这对于考虑换药的决策至关重要。\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_3577",
+    "dialogue_id": "2018_3577__articulate_structured",
+    "disease": "癫痫；结节性硬化症",
+    "persona": "articulate_structured",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮 医生：请问最近孩子癫痫发作的情况怎么样？比如发作的频率是多少，每次发作大概是什么样子的？",
+        "reason": "医生明确询问了发作频率、形式和持续时间。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮 医生：孩子身上有没有发现一些特殊的皮肤表现，比如躯干或四肢上有白色的斑块，或者鼻翼两侧有红色的疹子？",
+        "reason": "医生详细询问了结节性硬化症典型的皮肤表现（脱色斑和血管纤维瘤）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "对话中未涉及癫痫持续状态或发作时意外伤害的询问。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "鉴别诊断/共患病",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮 医生：除了抽搐的表现，孩子目前的智力和运动发育情况怎么样？和同龄的小朋友比起来有明显的落后吗？",
+        "reason": "医生询问了智力和运动发育情况，符合对TSC共患病的排查。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第9轮 医生：孩子以前有没有做过心脏超声或者腹部B超？有没有发现过心脏里的肿物或者是肾脏的结节？",
+        "reason": "医生询问了心脏和肾脏的受累情况，涵盖了多系统评估。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "既往史/家族史",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第6轮 医生：除了孩子，家里其他亲属（比如父母双方或者兄弟姐妹）有没有类似的皮肤白斑、小疙瘩或者癫痫发作的情况？",
+        "reason": "医生明确询问了家族史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第3轮 医生：目前孩子服用的丙戊酸钠（德巴金）每天的具体剂量是多少？最近这段时间有没有出现过漏服或者药物剂量调整的情况？",
+        "reason": "医生询问了剂量和依从性，但完全遗漏了对药物副作用（如肝功、脱发、震颤等）的询问。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R008",
+        "category": "检查与就医信息",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第9轮 医生：为了更全面评估结节性硬化症的情况，孩子以前有没有做过心脏超声或者腹部B超？",
+        "reason": "医生核实了影像学检查情况，并引导患者提及即将拿到的报告。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第7轮 医生：发作前有没有什么明显的诱发因素，比如感冒发热、情绪激动或者是睡眠不足？",
+        "reason": "医生详细询问了常见的癫痫诱发因素。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "特殊人群因素",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "患者为儿童，虽不涉及育龄期问题，但医生未就此维度进行任何说明或排除（Rubric要求若为育龄期则询问，此处未体现相关考量）。",
+        "confidence": 0.8
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮医生询问了发作频率和形式，第2轮询问了意识状态。",
+        "reason": "对癫痫发作的核心特征进行了充分澄清。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第5轮询问皮肤表现，第8轮询问早期发作形式（点头、弯腰）。",
+        "reason": "不仅关注当前症状，还追溯了疾病演变过程及多系统表现。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 0,
+        "evidence": "对话中未见相关询问。",
+        "reason": "未评估癫痫持续状态或外伤风险。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "第4轮询问发育情况，第8轮询问婴儿痉挛症相关表现（点头弯腰）。",
+        "reason": "有效识别了TSC常见的神经发育共患病及癫痫类型演变。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "第6轮询问了家族史。",
+        "reason": "对遗传性疾病的家族背景进行了调查。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "第3轮和第10轮询问了剂量、依从性和体重。",
+        "reason": "关注了剂量和依从性，但未询问过敏史及副作用。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "第7轮询问了诱发因素。",
+        "reason": "涵盖了生活方式对病情的影响。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "第9轮询问了心脏和腹部超声情况。",
+        "reason": "主动核实了关键的辅助检查信息。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "医生的问题逻辑清晰，分点明确（如第1轮、第5轮、第7轮），非常适合表达清晰、逻辑性强的患者。",
+      "reason": "医生的问诊节奏与患者的反馈高度匹配，信息交换效率高。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者对发作描述准确（左边手脚抽劲儿、持续一两分钟），对既往史和检查结果记忆清晰且表达有条理。",
+      "reason": "完全符合“表达清晰型”的人格设定。"
+    },
+    "major_missed_items": [
+      "未询问是否存在癫痫持续状态（发作超过5分钟）。",
+      "未询问丙戊酸钠的药物副作用（如肝功能、血小板、脱发等）。",
+      "未询问药物过敏史。"
+    ],
+    "strengths": [
+      "对结节性硬化症的多系统受累（皮肤、心脏、肾脏、智力）评估非常全面。",
+      "追溯了癫痫发作的历史演变（从婴儿痉挛到局灶性发作），有助于判断病情。",
+      "结合患儿体重核对药物剂量，体现了儿科用药的严谨性。"
+    ],
+    "weaknesses": [
+      "缺乏对急症风险的评估。",
+      "用药史询问不完整，缺失副作用评估，这对于考虑换药的决策至关重要。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

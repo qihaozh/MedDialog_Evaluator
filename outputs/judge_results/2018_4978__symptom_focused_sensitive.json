@@ -1,0 +1,189 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_4978\",\n  \"dialogue_id\": \"2018_4978__symptom_focused_sensitive\",\n  \"disease\": \"湿疹\",\n  \"persona\": \"symptom_focused_sensitive\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生询问了红疹处的红肿、渗液和疼痛，但并未提及“手术部位”或“术后愈合情况”，对话背景完全基于普通湿疹问诊。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第8轮 医生：除了皮肤上的这些红肿和疼痛，你这两天有没有发热、怕冷或者觉得浑身没劲？\",\n      \"reason\": \"医生询问了发热和乏力（浑身没劲），虽然未提及体重下降和食欲减退，但已覆盖核心全身消耗性症状。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"伴随症状\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第10轮 医生：那你有没有发现腋下或者大腿根部（腹股沟）有摸起来疼的肿块？\",\n      \"reason\": \"医生明确询问了腹股沟区域是否存在肿块。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第4轮 医生：你以前有没有过哮喘、过敏性鼻炎或者是对什么东西过敏的情况？ 第9轮 医生：你以前有没有对什么药物过敏的情况？\",\n      \"reason\": \"医生询问了过敏史和药物过敏史，但完全遗漏了对“自身免疫性疾病”的排查。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮 医生：这两周虽然没拿我开的药，你自己有在外面买过什么药膏涂抹吗？\",\n      \"reason\": \"医生主动提及了患者未拿药的情况，并询问了自行用药情况，诱导患者解释了未用药的原因（不敢乱抹）。\",\n      \"confidence\": 0.85\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问任何关于排尿情况（尿频、尿急、尿痛等）的信息。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第5轮 医生：除了你自己，家里人（比如父母或兄弟姐妹）有没有这种反复发作的皮肤病，或者类似的过敏史？\",\n      \"reason\": \"医生仅询问了皮肤病和过敏家族史，未询问恶性肿瘤病史或家族肿瘤史。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问患者的职业背景或相关致癌暴露因素。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未提及病理报告或确认患者对肿瘤病理类型的认知。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问糖尿病、高血压等基础疾病情况。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮医生询问皮肤具体情况、瘙痒和红疹是否加重。\",\n      \"reason\": \"医生在开场准确引导患者描述了当前的主要症状和部位。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第2轮问持续时间、渗液、干燥；第6轮问出汗和天气影响；第7轮问皮肤增厚和疼痛性质；第10轮问初始皮疹形态。\",\n      \"reason\": \"医生对症状的演变、性质、诱发因素和局部细节进行了非常详尽的挖掘。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 1,\n      \"evidence\": \"第8轮询问了发热和乏力。\",\n      \"reason\": \"覆盖了部分全身症状，但未涉及体重下降等肿瘤相关危险信号。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"第3轮询问其他部位分布；第10轮询问初始水疱情况。\",\n      \"reason\": \"在皮肤病范围内进行了鉴别，但完全忽略了泌尿外科相关的鉴别诊断（如排尿症状）。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 1,\n      \"evidence\": \"第4轮询问了反复发作史和过敏史。\",\n      \"reason\": \"询问了疾病的复发情况，但未涉及基础疾病（糖尿病等）和手术史。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 2,\n      \"evidence\": \"第4轮、第5轮和第9轮分别询问了过敏史、既往用药情况和抗生素过敏史。\",\n      \"reason\": \"用药和过敏信息的采集较为全面。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"未涉及职业、生活习惯等信息。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"未询问任何既往检查或病理结果。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 4,\n    \"evidence\": \"医生在第7轮和第8轮针对患者描述的“火辣辣疼”和“使劲搓洗”进行了深入追问。\",\n    \"reason\": \"医生能够敏锐捕捉到症状敏感型患者对疼痛和清洁习惯的描述，并给予细致的关注，沟通态度耐心且专业。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者使用“痒得钻心”、“火辣辣的疼”、“像被火烧过一样”等词汇描述症状。\",\n    \"reason\": \"患者对症状的描述极其细腻且带有强烈的情绪化色彩，完全符合症状敏感型的人格设定。\"\n  },\n  \"major_missed_items\": [\n    \"未询问排尿相关症状（尿频、尿急、血尿等）\",\n    \"未询问基础疾病（如糖尿病、高血压）\",\n    \"未确认病理报告细节及对肿瘤的认知\",\n    \"未询问自身免疫性疾病史\",\n    \"未询问职业暴露因素\"\n  ],\n  \"strengths\": [\n    \"对皮肤症状的局部特征（渗液、增厚、疼痛性质）询问非常专业且细致\",\n    \"对诱发因素（饮食、天气、出汗、洗澡习惯）的排查很全面\",\n    \"问诊逻辑清晰，从症状特征逐步过渡到全身情况和过敏史\"\n  ],\n  \"weaknesses\": [\n    \"严重偏离了病例背景中暗示的“恶性肿瘤/术后”语境，将其作为单纯湿疹处理\",\n    \"缺乏对泌尿外科专科症状的关注\",\n    \"遗漏了基础疾病和病理信息的核实\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_4978",
+    "dialogue_id": "2018_4978__symptom_focused_sensitive",
+    "disease": "湿疹",
+    "persona": "symptom_focused_sensitive",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生询问了红疹处的红肿、渗液和疼痛，但并未提及“手术部位”或“术后愈合情况”，对话背景完全基于普通湿疹问诊。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R002",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第8轮 医生：除了皮肤上的这些红肿和疼痛，你这两天有没有发热、怕冷或者觉得浑身没劲？",
+        "reason": "医生询问了发热和乏力（浑身没劲），虽然未提及体重下降和食欲减退，但已覆盖核心全身消耗性症状。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R003",
+        "category": "伴随症状",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第10轮 医生：那你有没有发现腋下或者大腿根部（腹股沟）有摸起来疼的肿块？",
+        "reason": "医生明确询问了腹股沟区域是否存在肿块。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第4轮 医生：你以前有没有过哮喘、过敏性鼻炎或者是对什么东西过敏的情况？ 第9轮 医生：你以前有没有对什么药物过敏的情况？",
+        "reason": "医生询问了过敏史和药物过敏史，但完全遗漏了对“自身免疫性疾病”的排查。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R005",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮 医生：这两周虽然没拿我开的药，你自己有在外面买过什么药膏涂抹吗？",
+        "reason": "医生主动提及了患者未拿药的情况，并询问了自行用药情况，诱导患者解释了未用药的原因（不敢乱抹）。",
+        "confidence": 0.85
+      },
+      {
+        "rubric_id": "R006",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问任何关于排尿情况（尿频、尿急、尿痛等）的信息。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "既往史/家族史",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第5轮 医生：除了你自己，家里人（比如父母或兄弟姐妹）有没有这种反复发作的皮肤病，或者类似的过敏史？",
+        "reason": "医生仅询问了皮肤病和过敏家族史，未询问恶性肿瘤病史或家族肿瘤史。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R008",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问患者的职业背景或相关致癌暴露因素。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "检查与就医信息",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未提及病理报告或确认患者对肿瘤病理类型的认知。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问糖尿病、高血压等基础疾病情况。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮医生询问皮肤具体情况、瘙痒和红疹是否加重。",
+        "reason": "医生在开场准确引导患者描述了当前的主要症状和部位。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第2轮问持续时间、渗液、干燥；第6轮问出汗和天气影响；第7轮问皮肤增厚和疼痛性质；第10轮问初始皮疹形态。",
+        "reason": "医生对症状的演变、性质、诱发因素和局部细节进行了非常详尽的挖掘。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 1,
+        "evidence": "第8轮询问了发热和乏力。",
+        "reason": "覆盖了部分全身症状，但未涉及体重下降等肿瘤相关危险信号。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "第3轮询问其他部位分布；第10轮询问初始水疱情况。",
+        "reason": "在皮肤病范围内进行了鉴别，但完全忽略了泌尿外科相关的鉴别诊断（如排尿症状）。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 1,
+        "evidence": "第4轮询问了反复发作史和过敏史。",
+        "reason": "询问了疾病的复发情况，但未涉及基础疾病（糖尿病等）和手术史。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 2,
+        "evidence": "第4轮、第5轮和第9轮分别询问了过敏史、既往用药情况和抗生素过敏史。",
+        "reason": "用药和过敏信息的采集较为全面。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 0,
+        "evidence": "无",
+        "reason": "未涉及职业、生活习惯等信息。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 0,
+        "evidence": "无",
+        "reason": "未询问任何既往检查或病理结果。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 4,
+      "evidence": "医生在第7轮和第8轮针对患者描述的“火辣辣疼”和“使劲搓洗”进行了深入追问。",
+      "reason": "医生能够敏锐捕捉到症状敏感型患者对疼痛和清洁习惯的描述，并给予细致的关注，沟通态度耐心且专业。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者使用“痒得钻心”、“火辣辣的疼”、“像被火烧过一样”等词汇描述症状。",
+      "reason": "患者对症状的描述极其细腻且带有强烈的情绪化色彩，完全符合症状敏感型的人格设定。"
+    },
+    "major_missed_items": [
+      "未询问排尿相关症状（尿频、尿急、血尿等）",
+      "未询问基础疾病（如糖尿病、高血压）",
+      "未确认病理报告细节及对肿瘤的认知",
+      "未询问自身免疫性疾病史",
+      "未询问职业暴露因素"
+    ],
+    "strengths": [
+      "对皮肤症状的局部特征（渗液、增厚、疼痛性质）询问非常专业且细致",
+      "对诱发因素（饮食、天气、出汗、洗澡习惯）的排查很全面",
+      "问诊逻辑清晰，从症状特征逐步过渡到全身情况和过敏史"
+    ],
+    "weaknesses": [
+      "严重偏离了病例背景中暗示的“恶性肿瘤/术后”语境，将其作为单纯湿疹处理",
+      "缺乏对泌尿外科专科症状的关注",
+      "遗漏了基础疾病和病理信息的核实"
+    ],
+    "judge_confidence": 0.95
+  }
+}

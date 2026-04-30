@@ -1,0 +1,187 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_974\",\n  \"dialogue_id\": \"2018_974__articulate_structured\",\n  \"disease\": \"荨麻疹\",\n  \"persona\": \"articulate_structured\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问：请问目前皮肤上的皮疹具体是什么样子的？是高出皮肤表面的红疙瘩吗？主要分布在身体的哪些部位？\",\n      \"reason\": \"医生询问了皮疹的形态（红疙瘩、高出皮面）和分布部位，符合主诉澄清的基本要求。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮医生询问：这些红疙瘩从长出来到消退，通常会持续多久？是不到24小时就能完全消失，还是会连着好几天都不退？第7轮医生询问：这些红疙瘩消退之后，皮肤是完全恢复到原来的颜色吗？\",\n      \"reason\": \"医生明确询问了皮疹持续时间以及消退后是否留痕，这是诊断荨麻疹的关键特征。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生虽然询问了眼睑嘴唇肿胀，但完全遗漏了呼吸困难、胸闷、气促或头晕等危及生命的全身性过敏反应症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"伴随症状\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮医生询问：或者有没有伴随肚子疼、关节痛或者发烧？\",\n      \"reason\": \"医生询问了腹痛，涵盖了消化道症状的排查。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第3轮医生提到：除了这些红疙瘩和瘙痒...\",\n      \"reason\": \"医生虽然提到了瘙痒，但并未询问是否存在“疼痛或烧灼感”，这是鉴别荨麻疹与血管炎的重要依据。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮医生询问：或者有没有伴随肚子疼、关节痛或者发烧？\",\n      \"reason\": \"医生明确询问了关节痛，符合鉴别诊断要求。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮医生询问：有没有发现哪些情况会诱发或者加重这些疙瘩？比如吃了某些特定的食物、环境温度变化、出汗或者是感冒生病之后出现的？第8轮询问了装修、家具、宠物。\",\n      \"reason\": \"医生多维度地询问了可能的诱发因素，包括食物、环境、感染等。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮医生询问：你之前吃的扑尔敏或者后来开的开瑞坦，用药后症状能完全消退吗？一般药效停了之后多久会再次长出新疙瘩？\",\n      \"reason\": \"医生详细询问了既往用药的疗效及停药后的反应。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第10轮医生询问：在此期间你有没有去医院做过血常规或者过敏原的相关检查？\",\n      \"reason\": \"医生询问了相关的实验室检查情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮询问了感冒生病，第8轮询问了牙痛、嗓子痛。\",\n      \"reason\": \"医生询问了近期是否存在前驱感染症状。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1、2轮询问了皮疹形态、分布及持续时间。\",\n      \"reason\": \"医生对主诉的采集非常完整，涵盖了皮疹的性质和时空分布。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第2轮询问持续时间，第7轮询问消退后表现。\",\n      \"reason\": \"对荨麻疹典型特征（24小时内消退、不留痕迹）进行了针对性确认。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 1,\n      \"evidence\": \"第3轮询问了眼睑嘴唇肿胀（血管性水肿）。\",\n      \"reason\": \"虽然询问了局部水肿，但严重缺失了对呼吸道和循环系统受累的排查。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"第3轮询问关节痛、腹痛；第6轮询问皮肤划痕征；第7轮询问淤青。\",\n      \"reason\": \"医生通过询问关节、腹部症状以及皮肤划痕征，较好地进行了鉴别诊断。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"第9轮询问了家族过敏史。\",\n      \"reason\": \"询问了家族史，有助于评估过敏体质背景。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 2,\n      \"evidence\": \"第5轮详细询问了抗组胺药物的治疗反应。\",\n      \"reason\": \"对现有治疗方案的评估非常明确。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"第4、8、9轮询问了饮食、环境、压力、作息等。\",\n      \"reason\": \"生活方式和环境因素的排查非常全面。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"第10轮询问了血常规和过敏原检查。\",\n      \"reason\": \"明确询问了既往检查情况。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"医生采用了结构化的提问方式，每轮问题逻辑清晰，且在第10轮针对患者的疑问给出了检查建议的引导。\",\n    \"reason\": \"医生的问诊风格非常严谨、有条理，与“表达清晰型”患者的高效沟通需求高度适配。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者在每一轮回答中都提供了丰富且准确的信息，如第2轮描述反复过程，第7轮描述消退后的皮肤状况。\",\n    \"reason\": \"患者回答详尽、逻辑性强，完全符合“表达清晰型”的人格设定。\"\n  },\n  \"major_missed_items\": [\n    \"未询问是否伴有呼吸困难、胸闷等全身过敏反应症状（危险信号）\",\n    \"未询问皮疹按压是否褪色\",\n    \"未询问皮疹是否伴有疼痛或烧灼感\"\n  ],\n  \"strengths\": [\n    \"问诊逻辑性极强，结构严谨\",\n    \"对荨麻疹的典型特征（24小时消退、不留痕迹）把握准确\",\n    \"鉴别诊断意识强，排查了过敏性紫癜和血管炎的相关症状\",\n    \"对诱因和生活方式的排查非常细致\"\n  ],\n  \"weaknesses\": [\n    \"对危及生命的全身性过敏反应（过敏性休克/喉头水肿）缺乏警惕性询问\",\n    \"在皮疹感觉的鉴别上（痒感 vs 痛感）不够严谨\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_974",
+    "dialogue_id": "2018_974__articulate_structured",
+    "disease": "荨麻疹",
+    "persona": "articulate_structured",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问：请问目前皮肤上的皮疹具体是什么样子的？是高出皮肤表面的红疙瘩吗？主要分布在身体的哪些部位？",
+        "reason": "医生询问了皮疹的形态（红疙瘩、高出皮面）和分布部位，符合主诉澄清的基本要求。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮医生询问：这些红疙瘩从长出来到消退，通常会持续多久？是不到24小时就能完全消失，还是会连着好几天都不退？第7轮医生询问：这些红疙瘩消退之后，皮肤是完全恢复到原来的颜色吗？",
+        "reason": "医生明确询问了皮疹持续时间以及消退后是否留痕，这是诊断荨麻疹的关键特征。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生虽然询问了眼睑嘴唇肿胀，但完全遗漏了呼吸困难、胸闷、气促或头晕等危及生命的全身性过敏反应症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "伴随症状",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮医生询问：或者有没有伴随肚子疼、关节痛或者发烧？",
+        "reason": "医生询问了腹痛，涵盖了消化道症状的排查。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第3轮医生提到：除了这些红疙瘩和瘙痒...",
+        "reason": "医生虽然提到了瘙痒，但并未询问是否存在“疼痛或烧灼感”，这是鉴别荨麻疹与血管炎的重要依据。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R006",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮医生询问：或者有没有伴随肚子疼、关节痛或者发烧？",
+        "reason": "医生明确询问了关节痛，符合鉴别诊断要求。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "社会生活/暴露因素",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮医生询问：有没有发现哪些情况会诱发或者加重这些疙瘩？比如吃了某些特定的食物、环境温度变化、出汗或者是感冒生病之后出现的？第8轮询问了装修、家具、宠物。",
+        "reason": "医生多维度地询问了可能的诱发因素，包括食物、环境、感染等。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮医生询问：你之前吃的扑尔敏或者后来开的开瑞坦，用药后症状能完全消退吗？一般药效停了之后多久会再次长出新疙瘩？",
+        "reason": "医生详细询问了既往用药的疗效及停药后的反应。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "检查与就医信息",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第10轮医生询问：在此期间你有没有去医院做过血常规或者过敏原的相关检查？",
+        "reason": "医生询问了相关的实验室检查情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "特殊人群因素",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮询问了感冒生病，第8轮询问了牙痛、嗓子痛。",
+        "reason": "医生询问了近期是否存在前驱感染症状。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1、2轮询问了皮疹形态、分布及持续时间。",
+        "reason": "医生对主诉的采集非常完整，涵盖了皮疹的性质和时空分布。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第2轮询问持续时间，第7轮询问消退后表现。",
+        "reason": "对荨麻疹典型特征（24小时内消退、不留痕迹）进行了针对性确认。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 1,
+        "evidence": "第3轮询问了眼睑嘴唇肿胀（血管性水肿）。",
+        "reason": "虽然询问了局部水肿，但严重缺失了对呼吸道和循环系统受累的排查。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "第3轮询问关节痛、腹痛；第6轮询问皮肤划痕征；第7轮询问淤青。",
+        "reason": "医生通过询问关节、腹部症状以及皮肤划痕征，较好地进行了鉴别诊断。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "第9轮询问了家族过敏史。",
+        "reason": "询问了家族史，有助于评估过敏体质背景。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 2,
+        "evidence": "第5轮详细询问了抗组胺药物的治疗反应。",
+        "reason": "对现有治疗方案的评估非常明确。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "第4、8、9轮询问了饮食、环境、压力、作息等。",
+        "reason": "生活方式和环境因素的排查非常全面。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "第10轮询问了血常规和过敏原检查。",
+        "reason": "明确询问了既往检查情况。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "医生采用了结构化的提问方式，每轮问题逻辑清晰，且在第10轮针对患者的疑问给出了检查建议的引导。",
+      "reason": "医生的问诊风格非常严谨、有条理，与“表达清晰型”患者的高效沟通需求高度适配。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者在每一轮回答中都提供了丰富且准确的信息，如第2轮描述反复过程，第7轮描述消退后的皮肤状况。",
+      "reason": "患者回答详尽、逻辑性强，完全符合“表达清晰型”的人格设定。"
+    },
+    "major_missed_items": [
+      "未询问是否伴有呼吸困难、胸闷等全身过敏反应症状（危险信号）",
+      "未询问皮疹按压是否褪色",
+      "未询问皮疹是否伴有疼痛或烧灼感"
+    ],
+    "strengths": [
+      "问诊逻辑性极强，结构严谨",
+      "对荨麻疹的典型特征（24小时消退、不留痕迹）把握准确",
+      "鉴别诊断意识强，排查了过敏性紫癜和血管炎的相关症状",
+      "对诱因和生活方式的排查非常细致"
+    ],
+    "weaknesses": [
+      "对危及生命的全身性过敏反应（过敏性休克/喉头水肿）缺乏警惕性询问",
+      "在皮疹感觉的鉴别上（痒感 vs 痛感）不够严谨"
+    ],
+    "judge_confidence": 0.95
+  }
+}

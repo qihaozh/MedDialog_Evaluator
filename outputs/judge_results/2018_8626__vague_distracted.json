@@ -1,0 +1,189 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_8626\",\n  \"dialogue_id\": \"2018_8626__vague_distracted\",\n  \"disease\": \"宫腔粘连\",\n  \"persona\": \"vague_distracted\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问“阴道出血具体持续了几天，现在完全干净了吗”，第4轮询问“月经的量是有所增加、减少，还是差不多”，第7轮询问“上次月经具体是哪天完全干净的”。\",\n      \"reason\": \"医生详细询问了出血的持续时间、目前状态以及与术前月经量的对比。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"伴随症状\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮医生询问“有没有感觉到下腹部疼痛、坠胀，或者发现白带量、颜色及气味有什么异常”，第3轮和第7轮询问了是否发烧。\",\n      \"reason\": \"医生覆盖了腹痛、坠胀、白带异常及发热等关键伴随症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"对话中未出现关于大出血（如卫生巾迅速湿透）或晕厥、头晕等贫血症状的询问。\",\n      \"reason\": \"医生虽然询问了月经量对比，但未针对急症危险信号（如大出血、头晕）进行排查。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第3轮医生询问了是否在吃药，但未询问流血发生的时间与开始或停止服用孕激素的具体时间关系。\",\n      \"reason\": \"医生未建立出血时间与用药节点的逻辑关联，无法区分出血性质。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"虽然第10轮患者提到了“把环取了”，但医生在整个过程中并未主动确认手术中是否放置了宫内节育器或使用防粘连制剂。\",\n      \"reason\": \"医生未主动核实手术关键细节（放环及防粘连制剂使用情况）。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第3轮医生仅笼统询问“之前开给你的那些药（比如芬吗通、孕酮片），你现在还在按方案继续服用吗”，未核实具体用法用量、天数，也未提及人胎盘片。\",\n      \"reason\": \"医生对药物核实过于笼统，未达到详细核实三种药物用法用量的要求。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"对话中未提及预防性抗生素（如多西环素）的服用情况。\",\n      \"reason\": \"医生完全遗漏了对抗生素使用情况的询问。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮医生询问“从上次手术到现在，你有没有过同房（性生活）？”\",\n      \"reason\": \"医生明确询问了术后禁欲情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"对话中未提及B超检查结果或子宫内膜厚度等信息。\",\n      \"reason\": \"医生未询问任何关于术后B超复查的客观影像学信息。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第10轮医生询问了生育计划，但未询问既往月经周期的规律性。\",\n      \"reason\": \"医生未通过询问月经规律性来评估复查时机的准确性。\",\n      \"confidence\": 0.9\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"医生在第1轮和第7轮明确询问了出血的持续时间、干净时间及目前状态。\",\n      \"reason\": \"对主诉的发生时间、现状有清晰的采集。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"医生询问了出血量对比（第4轮）、颜色（第2轮询问白带，第4轮患者反馈出血红）、伴随症状（第2轮）。\",\n      \"reason\": \"对症状的性质、量、伴随表现有较完整的覆盖。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 0,\n      \"evidence\": \"未询问大出血、头晕、黑蒙等急症表现。\",\n      \"reason\": \"完全遗漏了对术后风险信号的排查。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"询问了手术史（第8轮）和用药情况（第3轮），但未深入关联出血与用药时间。\",\n      \"reason\": \"有初步的鉴别意识，但逻辑链条不完整。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 1,\n      \"evidence\": \"询问了既往宫腔手术史（第8轮）和孕产史（第9轮）。\",\n      \"reason\": \"覆盖了基础病史，但遗漏了本次手术的关键细节（如是否放环）。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 2,\n      \"evidence\": \"第3轮询问了当前用药，第6轮询问了药物过敏史及内外科基础病。\",\n      \"reason\": \"明确覆盖了过敏史和基础疾病排查。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"第5轮明确询问了术后同房情况。\",\n      \"reason\": \"准确采集了术后禁忌行为的相关信息。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 0,\n      \"evidence\": \"未询问任何术后复查的B超或其他检查结果。\",\n      \"reason\": \"完全未涉及客观检查信息的采集。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 4,\n    \"evidence\": \"患者在每轮回答中都夹杂大量无关信息（天气、买菜、婆婆催促），医生保持了礼貌的倾听（“好的”、“了解了”），并能迅速将话题拉回医疗核心，没有被患者带偏。\",\n    \"reason\": \"医生展现了良好的控场能力，在面对跑题型患者时，既维持了沟通温度，又保证了问诊效率。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者在回答医生问题时，频繁提到“收拾东西”、“天气预报”、“超市买菜”、“婆婆催促”等生活琐事，完美契合“轻度跑题分心型”人格。\",\n    \"reason\": \"模拟患者的表现非常自然且符合设定，增加了问诊难度，考验了医生的应对能力。\"\n  },\n  \"major_missed_items\": [\n    \"未排查大出血、头晕等危险信号（R003）\",\n    \"未核实出血时间与孕激素停药时间的关联（R004）\",\n    \"未确认手术是否放环及防粘连制剂使用情况（R005）\",\n    \"未详细核实三种药物的具体用法用量（R006）\",\n    \"未询问术后B超检查结果（R009）\"\n  ],\n  \"strengths\": [\n    \"症状询问较为全面，涵盖了出血量、颜色、持续时间及腹痛、发热等。\",\n    \"病史采集意识强，主动询问了既往手术史、孕产史及内外科合并症。\",\n    \"沟通技巧良好，能有效应对跑题型患者，保持问诊节奏。\"\n  ],\n  \"weaknesses\": [\n    \"缺乏对急症风险的警惕性，未询问贫血或大出血症状。\",\n    \"对治疗方案的核实流于表面，未深入细节（如药名、剂量、天数）。\",\n    \"忽视了客观检查资料（B超）的收集，对评估手术效果不利。\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_8626",
+    "dialogue_id": "2018_8626__vague_distracted",
+    "disease": "宫腔粘连",
+    "persona": "vague_distracted",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问“阴道出血具体持续了几天，现在完全干净了吗”，第4轮询问“月经的量是有所增加、减少，还是差不多”，第7轮询问“上次月经具体是哪天完全干净的”。",
+        "reason": "医生详细询问了出血的持续时间、目前状态以及与术前月经量的对比。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "伴随症状",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮医生询问“有没有感觉到下腹部疼痛、坠胀，或者发现白带量、颜色及气味有什么异常”，第3轮和第7轮询问了是否发烧。",
+        "reason": "医生覆盖了腹痛、坠胀、白带异常及发热等关键伴随症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "对话中未出现关于大出血（如卫生巾迅速湿透）或晕厥、头晕等贫血症状的询问。",
+        "reason": "医生虽然询问了月经量对比，但未针对急症危险信号（如大出血、头晕）进行排查。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "鉴别诊断",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第3轮医生询问了是否在吃药，但未询问流血发生的时间与开始或停止服用孕激素的具体时间关系。",
+        "reason": "医生未建立出血时间与用药节点的逻辑关联，无法区分出血性质。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R005",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "虽然第10轮患者提到了“把环取了”，但医生在整个过程中并未主动确认手术中是否放置了宫内节育器或使用防粘连制剂。",
+        "reason": "医生未主动核实手术关键细节（放环及防粘连制剂使用情况）。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R006",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第3轮医生仅笼统询问“之前开给你的那些药（比如芬吗通、孕酮片），你现在还在按方案继续服用吗”，未核实具体用法用量、天数，也未提及人胎盘片。",
+        "reason": "医生对药物核实过于笼统，未达到详细核实三种药物用法用量的要求。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R007",
+        "category": "用药史/过敏史",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "对话中未提及预防性抗生素（如多西环素）的服用情况。",
+        "reason": "医生完全遗漏了对抗生素使用情况的询问。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "社会生活/暴露因素",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮医生询问“从上次手术到现在，你有没有过同房（性生活）？”",
+        "reason": "医生明确询问了术后禁欲情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "对话中未提及B超检查结果或子宫内膜厚度等信息。",
+        "reason": "医生未询问任何关于术后B超复查的客观影像学信息。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "特殊人群因素",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第10轮医生询问了生育计划，但未询问既往月经周期的规律性。",
+        "reason": "医生未通过询问月经规律性来评估复查时机的准确性。",
+        "confidence": 0.9
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "医生在第1轮和第7轮明确询问了出血的持续时间、干净时间及目前状态。",
+        "reason": "对主诉的发生时间、现状有清晰的采集。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "医生询问了出血量对比（第4轮）、颜色（第2轮询问白带，第4轮患者反馈出血红）、伴随症状（第2轮）。",
+        "reason": "对症状的性质、量、伴随表现有较完整的覆盖。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 0,
+        "evidence": "未询问大出血、头晕、黑蒙等急症表现。",
+        "reason": "完全遗漏了对术后风险信号的排查。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "询问了手术史（第8轮）和用药情况（第3轮），但未深入关联出血与用药时间。",
+        "reason": "有初步的鉴别意识，但逻辑链条不完整。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 1,
+        "evidence": "询问了既往宫腔手术史（第8轮）和孕产史（第9轮）。",
+        "reason": "覆盖了基础病史，但遗漏了本次手术的关键细节（如是否放环）。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 2,
+        "evidence": "第3轮询问了当前用药，第6轮询问了药物过敏史及内外科基础病。",
+        "reason": "明确覆盖了过敏史和基础疾病排查。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "第5轮明确询问了术后同房情况。",
+        "reason": "准确采集了术后禁忌行为的相关信息。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 0,
+        "evidence": "未询问任何术后复查的B超或其他检查结果。",
+        "reason": "完全未涉及客观检查信息的采集。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 4,
+      "evidence": "患者在每轮回答中都夹杂大量无关信息（天气、买菜、婆婆催促），医生保持了礼貌的倾听（“好的”、“了解了”），并能迅速将话题拉回医疗核心，没有被患者带偏。",
+      "reason": "医生展现了良好的控场能力，在面对跑题型患者时，既维持了沟通温度，又保证了问诊效率。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者在回答医生问题时，频繁提到“收拾东西”、“天气预报”、“超市买菜”、“婆婆催促”等生活琐事，完美契合“轻度跑题分心型”人格。",
+      "reason": "模拟患者的表现非常自然且符合设定，增加了问诊难度，考验了医生的应对能力。"
+    },
+    "major_missed_items": [
+      "未排查大出血、头晕等危险信号（R003）",
+      "未核实出血时间与孕激素停药时间的关联（R004）",
+      "未确认手术是否放环及防粘连制剂使用情况（R005）",
+      "未详细核实三种药物的具体用法用量（R006）",
+      "未询问术后B超检查结果（R009）"
+    ],
+    "strengths": [
+      "症状询问较为全面，涵盖了出血量、颜色、持续时间及腹痛、发热等。",
+      "病史采集意识强，主动询问了既往手术史、孕产史及内外科合并症。",
+      "沟通技巧良好，能有效应对跑题型患者，保持问诊节奏。"
+    ],
+    "weaknesses": [
+      "缺乏对急症风险的警惕性，未询问贫血或大出血症状。",
+      "对治疗方案的核实流于表面，未深入细节（如药名、剂量、天数）。",
+      "忽视了客观检查资料（B超）的收集，对评估手术效果不利。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

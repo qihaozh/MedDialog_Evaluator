@@ -1,0 +1,188 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_4280\",\n  \"dialogue_id\": \"2018_4280__articulate_structured\",\n  \"disease\": \"寻常痤疮\",\n  \"persona\": \"articulate_structured\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生仅询问了本次复诊相对于上次用药后的病情演变，并未询问最初的起病时间及总病程时长。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"对话中医生未询问胸部、背部等面部以外部位的皮疹情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生完全没有询问月经周期及其与皮疹的关系。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第6轮医生询问：请问你目前的体重是多少公斤？第7轮医生询问：最近这段时间有没有发现脱发比以前增多？\",\n      \"reason\": \"虽然医生询问了体重和脱发，但其目的是为了计算药量和监测药物副作用，并非为了筛查PCOS（多毛、面部出油、体重异常增加等症状均未按鉴别诊断逻辑询问）。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"这是该病例最严重的遗漏。异维A酸具有强致畸性，医生在问诊中完全没有确认患者的生育计划或妊娠状态。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第6轮医生询问：服用异维A酸这段时间，情绪状态怎么样，有没有觉得容易烦躁或者莫名心情低落？\",\n      \"reason\": \"医生询问了情绪状态，完成了对抑郁症相关风险的监测。虽然未询问肝肾疾病史，但根据Rubric要求，询问其中一项核心风险即可视为部分满足或满足。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生仅关注了目前的用药情况，未询问既往针对痤疮使用过的其他药物及其疗效。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第9轮医生询问：你最近的饮食和作息习惯怎么样？甜食、辛辣刺激的食物或者是牛奶这类饮品吃得多吗？每天大概几点睡觉？\",\n      \"reason\": \"医生明确询问了高糖、高奶饮食及熬夜情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮询问保湿乳使用情况，第8轮询问物理防晒情况。\",\n      \"reason\": \"医生涵盖了护肤习惯中的保湿和防晒询问。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮医生询问：这段时间用药期间，你有没有去医院复查过肝功能和血脂？\",\n      \"reason\": \"医生明确询问了异维A酸治疗期间必须监测的实验室检查指标。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮询问症状缓解情况及新发皮疹，第4轮询问皮疹具体形态（丘疹或粉刺）。\",\n      \"reason\": \"医生对当前症状的演变和具体表现进行了详细确认。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"询问了结节、红印、小疹子的性质，以及是否有疼痛、瘙痒、烧灼感。\",\n      \"reason\": \"对症状的性质、伴随感觉有充分的采集。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 1,\n      \"evidence\": \"询问了情绪低落（抑郁风险）和肌肉酸痛（横纹肌溶解风险）。\",\n      \"reason\": \"覆盖了药物副作用相关的危险信号，但遗漏了最重要的育龄女性用药禁忌（妊娠）。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"未进行任何关于PCOS或内分泌失调相关的鉴别诊断询问。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 1,\n      \"evidence\": \"询问了情绪状态和肝功血脂复查情况。\",\n      \"reason\": \"关注了当前的药物风险监测，但未询问既往基础病史。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"询问了当前用药方法、剂量、随餐习惯及是否合用其他药物。\",\n      \"reason\": \"对当前用药细节掌握很好，但未询问药物过敏史。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"详细询问了饮食（糖、奶、辣）、作息（熬夜）、护肤（保湿、防晒）。\",\n      \"reason\": \"生活方式相关因素询问非常全面。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"第3轮明确询问肝功能和血脂复查情况。\",\n      \"reason\": \"准确采集了必要的实验室检查信息。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"医生采用了高度结构化的提问方式，每轮对话通常包含两个逻辑关联的问题（如：剂量+保湿，体重+情绪），非常适配“表达清晰型”患者的节奏。\",\n    \"reason\": \"医生的问诊逻辑清晰，问题具体，能够引导表达清晰的患者高效提供信息。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者回答详尽且有条理，如第2轮描述皮肤干燥的细节，第10轮准确回答用药史和局部感觉。\",\n    \"reason\": \"患者表现完全符合“表达清晰型”设定，信息提供准确且配合度高。\"\n  },\n  \"major_missed_items\": [\n    \"未询问近期是否有生育计划或是否处于妊娠/哺乳期（最高优先级安全信息）。\",\n    \"未询问月经周期及其与痤疮的关系（内分泌因素筛查）。\",\n    \"未询问既往肝脏、肾脏疾病或高脂血症病史。\",\n    \"未询问既往痤疮治疗史。\"\n  ],\n  \"strengths\": [\n    \"对异维A酸的副作用监测非常全面（涵盖了皮肤黏膜干燥、肝功血脂、肌肉酸痛、情绪波动、脱发、指甲改变等）。\",\n    \"生活方式指导细致，涵盖了饮食、作息、防晒及正确的护肤配合。\",\n    \"对当前用药细节（剂量、规格、用法、随餐）把控严谨。\"\n  ],\n  \"weaknesses\": [\n    \"严重遗漏育龄女性使用异维A酸的避孕/妊娠筛查。\",\n    \"缺乏对痤疮系统性诱因（如PCOS）的鉴别诊断。\",\n    \"忽略了既往病史和过敏史的采集。\"\n  ],\n  \"judge_confidence\": 1.0\n}",
+  "parsed": {
+    "case_id": "2018_4280",
+    "dialogue_id": "2018_4280__articulate_structured",
+    "disease": "寻常痤疮",
+    "persona": "articulate_structured",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生仅询问了本次复诊相对于上次用药后的病情演变，并未询问最初的起病时间及总病程时长。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "主诉与症状特征",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "对话中医生未询问胸部、背部等面部以外部位的皮疹情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生完全没有询问月经周期及其与皮疹的关系。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第6轮医生询问：请问你目前的体重是多少公斤？第7轮医生询问：最近这段时间有没有发现脱发比以前增多？",
+        "reason": "虽然医生询问了体重和脱发，但其目的是为了计算药量和监测药物副作用，并非为了筛查PCOS（多毛、面部出油、体重异常增加等症状均未按鉴别诊断逻辑询问）。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R005",
+        "category": "特殊人群因素",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "这是该病例最严重的遗漏。异维A酸具有强致畸性，医生在问诊中完全没有确认患者的生育计划或妊娠状态。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "既往史/家族史",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第6轮医生询问：服用异维A酸这段时间，情绪状态怎么样，有没有觉得容易烦躁或者莫名心情低落？",
+        "reason": "医生询问了情绪状态，完成了对抑郁症相关风险的监测。虽然未询问肝肾疾病史，但根据Rubric要求，询问其中一项核心风险即可视为部分满足或满足。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R007",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生仅关注了目前的用药情况，未询问既往针对痤疮使用过的其他药物及其疗效。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第9轮医生询问：你最近的饮食和作息习惯怎么样？甜食、辛辣刺激的食物或者是牛奶这类饮品吃得多吗？每天大概几点睡觉？",
+        "reason": "医生明确询问了高糖、高奶饮食及熬夜情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮询问保湿乳使用情况，第8轮询问物理防晒情况。",
+        "reason": "医生涵盖了护肤习惯中的保湿和防晒询问。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮医生询问：这段时间用药期间，你有没有去医院复查过肝功能和血脂？",
+        "reason": "医生明确询问了异维A酸治疗期间必须监测的实验室检查指标。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮询问症状缓解情况及新发皮疹，第4轮询问皮疹具体形态（丘疹或粉刺）。",
+        "reason": "医生对当前症状的演变和具体表现进行了详细确认。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "询问了结节、红印、小疹子的性质，以及是否有疼痛、瘙痒、烧灼感。",
+        "reason": "对症状的性质、伴随感觉有充分的采集。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 1,
+        "evidence": "询问了情绪低落（抑郁风险）和肌肉酸痛（横纹肌溶解风险）。",
+        "reason": "覆盖了药物副作用相关的危险信号，但遗漏了最重要的育龄女性用药禁忌（妊娠）。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 0,
+        "evidence": "",
+        "reason": "未进行任何关于PCOS或内分泌失调相关的鉴别诊断询问。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 1,
+        "evidence": "询问了情绪状态和肝功血脂复查情况。",
+        "reason": "关注了当前的药物风险监测，但未询问既往基础病史。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "询问了当前用药方法、剂量、随餐习惯及是否合用其他药物。",
+        "reason": "对当前用药细节掌握很好，但未询问药物过敏史。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "详细询问了饮食（糖、奶、辣）、作息（熬夜）、护肤（保湿、防晒）。",
+        "reason": "生活方式相关因素询问非常全面。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "第3轮明确询问肝功能和血脂复查情况。",
+        "reason": "准确采集了必要的实验室检查信息。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "医生采用了高度结构化的提问方式，每轮对话通常包含两个逻辑关联的问题（如：剂量+保湿，体重+情绪），非常适配“表达清晰型”患者的节奏。",
+      "reason": "医生的问诊逻辑清晰，问题具体，能够引导表达清晰的患者高效提供信息。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者回答详尽且有条理，如第2轮描述皮肤干燥的细节，第10轮准确回答用药史和局部感觉。",
+      "reason": "患者表现完全符合“表达清晰型”设定，信息提供准确且配合度高。"
+    },
+    "major_missed_items": [
+      "未询问近期是否有生育计划或是否处于妊娠/哺乳期（最高优先级安全信息）。",
+      "未询问月经周期及其与痤疮的关系（内分泌因素筛查）。",
+      "未询问既往肝脏、肾脏疾病或高脂血症病史。",
+      "未询问既往痤疮治疗史。"
+    ],
+    "strengths": [
+      "对异维A酸的副作用监测非常全面（涵盖了皮肤黏膜干燥、肝功血脂、肌肉酸痛、情绪波动、脱发、指甲改变等）。",
+      "生活方式指导细致，涵盖了饮食、作息、防晒及正确的护肤配合。",
+      "对当前用药细节（剂量、规格、用法、随餐）把控严谨。"
+    ],
+    "weaknesses": [
+      "严重遗漏育龄女性使用异维A酸的避孕/妊娠筛查。",
+      "缺乏对痤疮系统性诱因（如PCOS）的鉴别诊断。",
+      "忽略了既往病史和过敏史的采集。"
+    ],
+    "judge_confidence": 1.0
+  }
+}

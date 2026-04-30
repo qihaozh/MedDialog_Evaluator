@@ -1,0 +1,183 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_8038\",\n  \"dialogue_id\": \"2018_8038__internet_influenced\",\n  \"disease\": \"慢性肾脏病4期、肾病综合征；肿瘤相关性肾病，肝癌术后\",\n  \"persona\": \"internet_influenced\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问：比如有没有下肢水肿、尿量比平时减少...；患者回答：我腿确实有点肿，按下去有个小坑。\",\n      \"reason\": \"医生明确询问了水肿部位及表现，患者也给出了凹陷性水肿的描述。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"伴随症状\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问：尿量比平时减少；第2轮医生询问：解小便时尿里的泡沫有没有明显增多，且长时间不散？\",\n      \"reason\": \"医生对尿量和尿中泡沫这两个关键指标均进行了详细询问。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"对话中未出现关于胸闷、气促、夜间不能平卧等心衰症状的询问。\",\n      \"reason\": \"虽然医生在第7轮询问了“心慌”，但并未针对CKD 4期合并水肿患者极易发生的急性左心衰（如呼吸困难、平卧受限）进行排查。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问：或者恶心、没胃口的情况？\",\n      \"reason\": \"医生询问了常见的尿毒症消化道症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮医生询问：你最近在家监测过血压吗，数值大概在多少？\",\n      \"reason\": \"医生明确询问了血压监测数值。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮医生询问：有没有发烧、腹痛或者皮肤发黄的情况？第10轮询问：肚子胀、腰围变粗了？\",\n      \"reason\": \"医生询问了术后恢复情况及黄疸、腹水（肚子胀）等相关表现，虽然未细问病理类型，但对术后状态评估较全面。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮医生核实了复方α-酮酸、肾衰宁等药；第10轮医生询问：你现在每天服用的托拉塞米和降压药，具体的剂量是多少，一天分别吃几次？\",\n      \"reason\": \"医生对关键药物（利尿剂、降压药）的剂量和频次进行了详细核实。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第8轮医生询问：平时在家里有没有严格控制肉类、鱼类等蛋白质的摄入，每天盐吃得多吗？\",\n      \"reason\": \"医生详细询问了蛋白质和盐分的摄入情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮询问血白蛋白（Alb）；第8轮询问血红蛋白（Hb）；第9轮询问血钾、血钙、血磷。\",\n      \"reason\": \"医生全面覆盖了CKD 4期及肾病综合征需要关注的各项生化指标。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮询问切口恢复情况；第7轮询问有没有觉得特别没劲、心慌或者头晕。\",\n      \"reason\": \"医生评估了术后伤口及体力恢复（乏力感）情况。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮医生针对肌酐升高这一主诉，立即询问了伴随症状（水肿、尿量、消化道症状）。\",\n      \"reason\": \"主诉明确，且第一时间进行了症状扩展。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"医生询问了水肿的性质（第1轮）、尿泡沫的持续时间（第2轮）、乏力头晕的性质（第7轮）、体重增加的具体数值（第10轮）。\",\n      \"reason\": \"对症状的描述性特征询问非常细致。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 1,\n      \"evidence\": \"询问了恶心、没胃口（尿毒症症状），但未询问呼吸困难、端坐呼吸（急性心衰信号）。\",\n      \"reason\": \"覆盖了部分危险信号，但遗漏了该病例中极高风险的心衰评估。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"询问了血压（第2轮）、造影剂使用史及止痛药使用史（第6轮）、基础疾病史（第5轮）。\",\n      \"reason\": \"对肾功能恶化的诱因（药物、造影剂、原发病控制）进行了较好的鉴别。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"询问了手术前肌酐水平（第5轮）、肾脏病史时长（第9轮）、糖尿病心脏病史（第5轮）。\",\n      \"reason\": \"既往史和基线功能评估完整。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 2,\n      \"evidence\": \"第3轮、第7轮、第10轮多次核实药物清单、保肝药、草药及具体剂量。\",\n      \"reason\": \"用药史采集非常详尽，虽然未明确提“过敏”二字，但对当前用药风险把控到位。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"第8轮详细询问了低盐低蛋白饮食的执行情况。\",\n      \"reason\": \"饮食习惯询问明确。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"询问了尿蛋白加号、24小时尿蛋白定量（第3轮）、白蛋白（第4轮）、血红蛋白（第8轮）、电解质（第9轮）。\",\n      \"reason\": \"实验室检查信息采集全面。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"第2轮医生针对患者对“透析”的恐惧进行安抚；第7轮肯定了患者不乱吃止痛药的行为；第9轮纠正了患者因担心肾脏而过度节食的错误观念。\",\n    \"reason\": \"医生敏锐地捕捉到了患者受网络/病友信息影响产生的焦虑和行为偏差，并给出了针对性的解释、鼓励和纠正，沟通非常适配人格。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者多次提到“我上网查说”、“我听人说”、“我有病友说”，并表现出对指标的过度担忧和对饮食的极端控制。\",\n    \"reason\": \"完全符合“网络信息影响型”人格设定，对话自然且特征鲜明。\"\n  },\n  \"major_missed_items\": [\n    \"未询问是否存在胸闷、气促、夜间不能平卧等心力衰竭或严重容量超负荷的症状。\"\n  ],\n  \"strengths\": [\n    \"用药史采集非常细致，明确到了具体剂量和频次。\",\n    \"对CKD患者的饮食管理询问到位，并能及时发现患者过度节食的问题。\",\n    \"沟通技巧优秀，能有效应对患者的焦虑情绪并进行科普。\"\n  ],\n  \"weaknesses\": [\n    \"在评估CKD 4期合并肾病综合征患者时，缺乏对急性左心衰这一危急重症的排查。\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_8038",
+    "dialogue_id": "2018_8038__internet_influenced",
+    "disease": "慢性肾脏病4期、肾病综合征；肿瘤相关性肾病，肝癌术后",
+    "persona": "internet_influenced",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问：比如有没有下肢水肿、尿量比平时减少...；患者回答：我腿确实有点肿，按下去有个小坑。",
+        "reason": "医生明确询问了水肿部位及表现，患者也给出了凹陷性水肿的描述。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "伴随症状",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问：尿量比平时减少；第2轮医生询问：解小便时尿里的泡沫有没有明显增多，且长时间不散？",
+        "reason": "医生对尿量和尿中泡沫这两个关键指标均进行了详细询问。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "对话中未出现关于胸闷、气促、夜间不能平卧等心衰症状的询问。",
+        "reason": "虽然医生在第7轮询问了“心慌”，但并未针对CKD 4期合并水肿患者极易发生的急性左心衰（如呼吸困难、平卧受限）进行排查。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R004",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问：或者恶心、没胃口的情况？",
+        "reason": "医生询问了常见的尿毒症消化道症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮医生询问：你最近在家监测过血压吗，数值大概在多少？",
+        "reason": "医生明确询问了血压监测数值。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮医生询问：有没有发烧、腹痛或者皮肤发黄的情况？第10轮询问：肚子胀、腰围变粗了？",
+        "reason": "医生询问了术后恢复情况及黄疸、腹水（肚子胀）等相关表现，虽然未细问病理类型，但对术后状态评估较全面。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R007",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮医生核实了复方α-酮酸、肾衰宁等药；第10轮医生询问：你现在每天服用的托拉塞米和降压药，具体的剂量是多少，一天分别吃几次？",
+        "reason": "医生对关键药物（利尿剂、降压药）的剂量和频次进行了详细核实。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第8轮医生询问：平时在家里有没有严格控制肉类、鱼类等蛋白质的摄入，每天盐吃得多吗？",
+        "reason": "医生详细询问了蛋白质和盐分的摄入情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮询问血白蛋白（Alb）；第8轮询问血红蛋白（Hb）；第9轮询问血钾、血钙、血磷。",
+        "reason": "医生全面覆盖了CKD 4期及肾病综合征需要关注的各项生化指标。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "特殊人群因素",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮询问切口恢复情况；第7轮询问有没有觉得特别没劲、心慌或者头晕。",
+        "reason": "医生评估了术后伤口及体力恢复（乏力感）情况。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮医生针对肌酐升高这一主诉，立即询问了伴随症状（水肿、尿量、消化道症状）。",
+        "reason": "主诉明确，且第一时间进行了症状扩展。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "医生询问了水肿的性质（第1轮）、尿泡沫的持续时间（第2轮）、乏力头晕的性质（第7轮）、体重增加的具体数值（第10轮）。",
+        "reason": "对症状的描述性特征询问非常细致。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 1,
+        "evidence": "询问了恶心、没胃口（尿毒症症状），但未询问呼吸困难、端坐呼吸（急性心衰信号）。",
+        "reason": "覆盖了部分危险信号，但遗漏了该病例中极高风险的心衰评估。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "询问了血压（第2轮）、造影剂使用史及止痛药使用史（第6轮）、基础疾病史（第5轮）。",
+        "reason": "对肾功能恶化的诱因（药物、造影剂、原发病控制）进行了较好的鉴别。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "询问了手术前肌酐水平（第5轮）、肾脏病史时长（第9轮）、糖尿病心脏病史（第5轮）。",
+        "reason": "既往史和基线功能评估完整。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 2,
+        "evidence": "第3轮、第7轮、第10轮多次核实药物清单、保肝药、草药及具体剂量。",
+        "reason": "用药史采集非常详尽，虽然未明确提“过敏”二字，但对当前用药风险把控到位。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "第8轮详细询问了低盐低蛋白饮食的执行情况。",
+        "reason": "饮食习惯询问明确。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "询问了尿蛋白加号、24小时尿蛋白定量（第3轮）、白蛋白（第4轮）、血红蛋白（第8轮）、电解质（第9轮）。",
+        "reason": "实验室检查信息采集全面。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "第2轮医生针对患者对“透析”的恐惧进行安抚；第7轮肯定了患者不乱吃止痛药的行为；第9轮纠正了患者因担心肾脏而过度节食的错误观念。",
+      "reason": "医生敏锐地捕捉到了患者受网络/病友信息影响产生的焦虑和行为偏差，并给出了针对性的解释、鼓励和纠正，沟通非常适配人格。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者多次提到“我上网查说”、“我听人说”、“我有病友说”，并表现出对指标的过度担忧和对饮食的极端控制。",
+      "reason": "完全符合“网络信息影响型”人格设定，对话自然且特征鲜明。"
+    },
+    "major_missed_items": [
+      "未询问是否存在胸闷、气促、夜间不能平卧等心力衰竭或严重容量超负荷的症状。"
+    ],
+    "strengths": [
+      "用药史采集非常细致，明确到了具体剂量和频次。",
+      "对CKD患者的饮食管理询问到位，并能及时发现患者过度节食的问题。",
+      "沟通技巧优秀，能有效应对患者的焦虑情绪并进行科普。"
+    ],
+    "weaknesses": [
+      "在评估CKD 4期合并肾病综合征患者时，缺乏对急性左心衰这一危急重症的排查。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

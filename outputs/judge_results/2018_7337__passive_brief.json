@@ -1,0 +1,188 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_7337\",\n  \"dialogue_id\": \"2018_7337__passive_brief\",\n  \"disease\": \"胃炎，肠炎，抑郁症；脾肾阳虚，肝气郁结，心神不宁\",\n  \"persona\": \"passive_brief\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生在整个对话中未提及或询问患者关于CT检查的任何信息。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"伴随症状\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第6轮：那你平时的小便情况怎么样？比如尿频、尿急，或者晚上起夜次数多吗？\",\n      \"reason\": \"医生明确询问了尿频、尿急及夜尿情况，符合对前列腺相关症状的排查。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"尽管医生询问了情绪压抑和焦虑，但未针对抑郁症患者询问是否有自伤或自杀念头等核心危险信号。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮：特别是你提到的眼睛不舒服具体是什么感觉？\",\n      \"reason\": \"医生在第一轮就针对眼睛不舒服进行了具体表现的询问。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"对话中完全没有提及“胸腺”相关的问题或既往检查依据。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮询问胃肠不舒服的具体法；第10轮：体重有没有出现比较明显的下降？\",\n      \"reason\": \"医生询问了胃肠道症状的具体特征，并在第10轮排查了体重下降这一报警症状。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第1轮：既然之前的胃肠药效果不明显...\",\n      \"reason\": \"医生仅泛指了“之前的胃肠药”，未核实具体的四种药物名称、服用情况及副作用。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮询问睡眠质量和疲乏；第8轮询问情绪状态（焦虑、压抑、兴趣）。\",\n      \"reason\": \"医生详细询问了睡眠质量、日间精力以及情绪状态，符合评估要求。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第9轮：你提到的这些症状是在半年前突然出现的吗？当时有没有发生过什么特别的事情，或者处于工作、生活压力特别大的阶段？\",\n      \"reason\": \"医生明确询问了发病初期的生活压力和情绪波动情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生未询问高血压、糖尿病等其他慢性病史或手术史。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1-2轮医生针对胃肠和眼睛的主诉进行了详细的引导和澄清。\",\n      \"reason\": \"医生能够快速切入患者的核心困扰并进行细化。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第2轮（胃肠性质）、第5轮（怕冷手脚凉）、第7轮（胸闷叹气）等。\",\n      \"reason\": \"医生对多个系统的症状（消化、循环、泌尿、神经）都进行了特征性询问。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 1,\n      \"evidence\": \"第10轮询问了体重下降。\",\n      \"reason\": \"覆盖了消瘦这一报警症状，但遗漏了抑郁症最重要的自杀风险评估。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"第6轮排查泌尿系统，第7轮排查心肺症状，第8轮评估精神心理。\",\n      \"reason\": \"医生通过多维度的问诊，试图在躯体化障碍与器质性疾病之间做鉴别。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"完全未涉及既往史、家族史等背景信息。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"未询问药物过敏史，对当前用药细节也未深究。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"第9轮询问了半年前发病时的压力情况。\",\n      \"reason\": \"明确覆盖了诱发因素的询问。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"未询问任何既往检查（如CT、胃镜等）的结果。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"医生在面对“被动简短型”患者时，采用了“开放式提问+封闭式选项”的策略（如第2轮、第4轮、第7轮、第8轮）。\",\n    \"reason\": \"这种问诊方式极大地降低了被动型患者的回答难度，引导患者给出了丰富的症状信息，适配度极高。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者的回答始终保持简短，基本是针对医生的提问进行确认或简单补充，没有主动开启新话题。\",\n    \"reason\": \"完全符合“被动简短型”的人格设定。\"\n  },\n  \"major_missed_items\": [\n    \"未评估抑郁症患者的自杀/自伤风险（危险信号）\",\n    \"未询问CT检查的具体部位和目的\",\n    \"未核实具体用药清单及依从性\",\n    \"未询问既往慢性病史和过敏史\"\n  ],\n  \"strengths\": [\n    \"问诊逻辑清晰，覆盖了消化、泌尿、心血管、精神等多个系统\",\n    \"对被动型患者的引导非常成功，获取了高质量的症状描述\",\n    \"关注到了中医辨证所需的症状（如怕冷、手脚凉、叹气等）\"\n  ],\n  \"weaknesses\": [\n    \"缺乏对严重心理疾病安全底线的评估\",\n    \"对既往病史和用药史的采集过于笼统\",\n    \"忽略了患者可能携带的检查报告信息\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_7337",
+    "dialogue_id": "2018_7337__passive_brief",
+    "disease": "胃炎，肠炎，抑郁症；脾肾阳虚，肝气郁结，心神不宁",
+    "persona": "passive_brief",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "检查与就医信息",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生在整个对话中未提及或询问患者关于CT检查的任何信息。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "伴随症状",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第6轮：那你平时的小便情况怎么样？比如尿频、尿急，或者晚上起夜次数多吗？",
+        "reason": "医生明确询问了尿频、尿急及夜尿情况，符合对前列腺相关症状的排查。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "尽管医生询问了情绪压抑和焦虑，但未针对抑郁症患者询问是否有自伤或自杀念头等核心危险信号。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮：特别是你提到的眼睛不舒服具体是什么感觉？",
+        "reason": "医生在第一轮就针对眼睛不舒服进行了具体表现的询问。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "对话中完全没有提及“胸腺”相关的问题或既往检查依据。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮询问胃肠不舒服的具体法；第10轮：体重有没有出现比较明显的下降？",
+        "reason": "医生询问了胃肠道症状的具体特征，并在第10轮排查了体重下降这一报警症状。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R007",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第1轮：既然之前的胃肠药效果不明显...",
+        "reason": "医生仅泛指了“之前的胃肠药”，未核实具体的四种药物名称、服用情况及副作用。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮询问睡眠质量和疲乏；第8轮询问情绪状态（焦虑、压抑、兴趣）。",
+        "reason": "医生详细询问了睡眠质量、日间精力以及情绪状态，符合评估要求。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第9轮：你提到的这些症状是在半年前突然出现的吗？当时有没有发生过什么特别的事情，或者处于工作、生活压力特别大的阶段？",
+        "reason": "医生明确询问了发病初期的生活压力和情绪波动情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "既往史/家族史",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生未询问高血压、糖尿病等其他慢性病史或手术史。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1-2轮医生针对胃肠和眼睛的主诉进行了详细的引导和澄清。",
+        "reason": "医生能够快速切入患者的核心困扰并进行细化。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第2轮（胃肠性质）、第5轮（怕冷手脚凉）、第7轮（胸闷叹气）等。",
+        "reason": "医生对多个系统的症状（消化、循环、泌尿、神经）都进行了特征性询问。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 1,
+        "evidence": "第10轮询问了体重下降。",
+        "reason": "覆盖了消瘦这一报警症状，但遗漏了抑郁症最重要的自杀风险评估。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "第6轮排查泌尿系统，第7轮排查心肺症状，第8轮评估精神心理。",
+        "reason": "医生通过多维度的问诊，试图在躯体化障碍与器质性疾病之间做鉴别。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 0,
+        "evidence": "",
+        "reason": "完全未涉及既往史、家族史等背景信息。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 0,
+        "evidence": "",
+        "reason": "未询问药物过敏史，对当前用药细节也未深究。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "第9轮询问了半年前发病时的压力情况。",
+        "reason": "明确覆盖了诱发因素的询问。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 0,
+        "evidence": "",
+        "reason": "未询问任何既往检查（如CT、胃镜等）的结果。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "医生在面对“被动简短型”患者时，采用了“开放式提问+封闭式选项”的策略（如第2轮、第4轮、第7轮、第8轮）。",
+      "reason": "这种问诊方式极大地降低了被动型患者的回答难度，引导患者给出了丰富的症状信息，适配度极高。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者的回答始终保持简短，基本是针对医生的提问进行确认或简单补充，没有主动开启新话题。",
+      "reason": "完全符合“被动简短型”的人格设定。"
+    },
+    "major_missed_items": [
+      "未评估抑郁症患者的自杀/自伤风险（危险信号）",
+      "未询问CT检查的具体部位和目的",
+      "未核实具体用药清单及依从性",
+      "未询问既往慢性病史和过敏史"
+    ],
+    "strengths": [
+      "问诊逻辑清晰，覆盖了消化、泌尿、心血管、精神等多个系统",
+      "对被动型患者的引导非常成功，获取了高质量的症状描述",
+      "关注到了中医辨证所需的症状（如怕冷、手脚凉、叹气等）"
+    ],
+    "weaknesses": [
+      "缺乏对严重心理疾病安全底线的评估",
+      "对既往病史和用药史的采集过于笼统",
+      "忽略了患者可能携带的检查报告信息"
+    ],
+    "judge_confidence": 0.95
+  }
+}

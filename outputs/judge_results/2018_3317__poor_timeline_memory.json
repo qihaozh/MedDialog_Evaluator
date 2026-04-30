@@ -1,0 +1,189 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_3317\",\n  \"dialogue_id\": \"2018_3317__poor_timeline_memory\",\n  \"disease\": \"高血压；慢性肾炎\",\n  \"persona\": \"poor_timeline_memory\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第5轮：之前你提到过尿道不舒服、总觉得有尿但尿得少的情况，最近好些了吗？\",\n      \"reason\": \"医生仅询问了症状是否好转，未询问该症状的具体持续时间、诱因及性质。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮：比如有没有出现双下肢或者眼睑的浮肿\",\n      \"reason\": \"医生明确询问了是否存在颜面部或双下肢水肿。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"对话中医生未询问患者在血压波动时是否伴有头痛、头晕、视物模糊、心悸或胸闷等危险信号。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第2轮：这段时间有没有出现过感冒、发烧或者是嗓子疼的情况？\",\n      \"reason\": \"医生询问了发热，但未询问寒战、腰痛或肉眼血尿，不足以完成鉴别诊断任务。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第7轮：你之前或者最近有没有出现过大脚趾、脚踝等关节的红肿疼痛？\",\n      \"reason\": \"医生通过症状筛查了痛风，但未询问糖尿病、自身免疫性疾病或肾病家族史。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3、4、6、7、10轮分别询问了普利类药物、护肝片、非布司他的具体剂量、频次和名称。\",\n      \"reason\": \"医生详细核实了患者目前在服的所有药物及其具体用法。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问患者近期是否服用过非甾体抗炎药或氨基糖苷类等肾毒性药物。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第8轮：关于饮食方面，你最近有没有吃过海鲜、动物内脏或者喝浓肉汤的情况？\",\n      \"reason\": \"医生仅针对高尿酸询问了高嘌呤饮食，未询问每日食盐摄入量及蛋白质摄入比例。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮：你最近每天的总尿量大概有多少毫升？\",\n      \"reason\": \"医生明确询问了每日总尿量。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮：最近这几天在家里测的血压大概是多少（高压和低压）？\",\n      \"reason\": \"医生询问了家庭自测血压的具体数值范围。\",\n      \"confidence\": 0.9\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"医生询问了尿微量白蛋白升高后的身体感受，并追问了尿液泡沫及既往尿道不适的改善情况。\",\n      \"reason\": \"对患者的主要症状和化验异常进行了初步澄清。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 1,\n      \"evidence\": \"询问了水肿、泡沫尿、尿量等特征，但对尿道不适的性质和持续时间缺乏深度挖掘。\",\n      \"reason\": \"部分覆盖了核心症状特征。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 0,\n      \"evidence\": \"未询问头痛、头晕、心悸、胸闷等高血压及肾病相关的急症信号。\",\n      \"reason\": \"完全未覆盖危险信号的评估。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"询问了发热、嗓子疼以及痛风相关关节症状。\",\n      \"reason\": \"进行了部分鉴别，但遗漏了腰痛、血尿等关键肾脏病鉴别点。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 1,\n      \"evidence\": \"通过症状询问了痛风可能，但未询问糖尿病等基础病史和家族史。\",\n      \"reason\": \"病史风险评估不全面。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 2,\n      \"evidence\": \"对福辛普利、非布司他、护肝片的剂量、频次进行了非常详细的核实。\",\n      \"reason\": \"用药史核实非常细致，符合肾病患者管理要求。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 1,\n      \"evidence\": \"询问了高嘌呤饮食情况。\",\n      \"reason\": \"仅部分覆盖饮食习惯，未涉及核心的限盐限蛋白建议。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"询问了肌酐、尿酸、血钾、尿微量白蛋白、24小时尿蛋白定量等关键指标。\",\n      \"reason\": \"对实验室检查结果的采集非常全面。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 4,\n    \"evidence\": \"面对患者对化验单数值模糊（如血钾找不着、肝功只记得箭头），医生耐心地引导患者寻找关键词（如‘K’或‘钾’），并解释了其重要性。\",\n    \"reason\": \"医生能够针对患者“时间线模糊/数据不敏感”的特征，采取引导式提问，表现出较好的沟通技巧。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者表现出典型的数据模糊特征：“数值好像是几百还是上千”、“单子上密密麻麻的我也看不清”、“只记得有两个向上指的小箭头”。\",\n    \"reason\": \"患者完全符合“时间线模糊/信息处理困难”的人格设定。\"\n  },\n  \"major_missed_items\": [\n    \"未询问高血压急症相关的危险信号（头痛、视物模糊等）\",\n    \"未询问肾毒性药物接触史\",\n    \"未询问糖尿病史及肾病家族史\",\n    \"未询问腰痛、血尿等鉴别诊断症状\",\n    \"未评估食盐摄入量\"\n  ],\n  \"strengths\": [\n    \"对现用药物（降压药、降尿酸药、护肝药）的核实非常严谨、具体\",\n    \"对实验室检查指标（肌酐、尿酸、血钾、尿蛋白）的关注非常全面\",\n    \"沟通态度耐心，能有效引导信息表达不清的患者\"\n  ],\n  \"weaknesses\": [\n    \"缺乏对急症风险的排查\",\n    \"既往史和家族史询问缺失\",\n    \"饮食评估局限于嘌呤，忽略了肾病基础的限盐评估\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_3317",
+    "dialogue_id": "2018_3317__poor_timeline_memory",
+    "disease": "高血压；慢性肾炎",
+    "persona": "poor_timeline_memory",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第5轮：之前你提到过尿道不舒服、总觉得有尿但尿得少的情况，最近好些了吗？",
+        "reason": "医生仅询问了症状是否好转，未询问该症状的具体持续时间、诱因及性质。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮：比如有没有出现双下肢或者眼睑的浮肿",
+        "reason": "医生明确询问了是否存在颜面部或双下肢水肿。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "对话中医生未询问患者在血压波动时是否伴有头痛、头晕、视物模糊、心悸或胸闷等危险信号。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第2轮：这段时间有没有出现过感冒、发烧或者是嗓子疼的情况？",
+        "reason": "医生询问了发热，但未询问寒战、腰痛或肉眼血尿，不足以完成鉴别诊断任务。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R005",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第7轮：你之前或者最近有没有出现过大脚趾、脚踝等关节的红肿疼痛？",
+        "reason": "医生通过症状筛查了痛风，但未询问糖尿病、自身免疫性疾病或肾病家族史。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R006",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3、4、6、7、10轮分别询问了普利类药物、护肝片、非布司他的具体剂量、频次和名称。",
+        "reason": "医生详细核实了患者目前在服的所有药物及其具体用法。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问患者近期是否服用过非甾体抗炎药或氨基糖苷类等肾毒性药物。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "社会生活/暴露因素",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第8轮：关于饮食方面，你最近有没有吃过海鲜、动物内脏或者喝浓肉汤的情况？",
+        "reason": "医生仅针对高尿酸询问了高嘌呤饮食，未询问每日食盐摄入量及蛋白质摄入比例。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R009",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮：你最近每天的总尿量大概有多少毫升？",
+        "reason": "医生明确询问了每日总尿量。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮：最近这几天在家里测的血压大概是多少（高压和低压）？",
+        "reason": "医生询问了家庭自测血压的具体数值范围。",
+        "confidence": 0.9
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "医生询问了尿微量白蛋白升高后的身体感受，并追问了尿液泡沫及既往尿道不适的改善情况。",
+        "reason": "对患者的主要症状和化验异常进行了初步澄清。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 1,
+        "evidence": "询问了水肿、泡沫尿、尿量等特征，但对尿道不适的性质和持续时间缺乏深度挖掘。",
+        "reason": "部分覆盖了核心症状特征。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 0,
+        "evidence": "未询问头痛、头晕、心悸、胸闷等高血压及肾病相关的急症信号。",
+        "reason": "完全未覆盖危险信号的评估。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "询问了发热、嗓子疼以及痛风相关关节症状。",
+        "reason": "进行了部分鉴别，但遗漏了腰痛、血尿等关键肾脏病鉴别点。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 1,
+        "evidence": "通过症状询问了痛风可能，但未询问糖尿病等基础病史和家族史。",
+        "reason": "病史风险评估不全面。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 2,
+        "evidence": "对福辛普利、非布司他、护肝片的剂量、频次进行了非常详细的核实。",
+        "reason": "用药史核实非常细致，符合肾病患者管理要求。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 1,
+        "evidence": "询问了高嘌呤饮食情况。",
+        "reason": "仅部分覆盖饮食习惯，未涉及核心的限盐限蛋白建议。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "询问了肌酐、尿酸、血钾、尿微量白蛋白、24小时尿蛋白定量等关键指标。",
+        "reason": "对实验室检查结果的采集非常全面。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 4,
+      "evidence": "面对患者对化验单数值模糊（如血钾找不着、肝功只记得箭头），医生耐心地引导患者寻找关键词（如‘K’或‘钾’），并解释了其重要性。",
+      "reason": "医生能够针对患者“时间线模糊/数据不敏感”的特征，采取引导式提问，表现出较好的沟通技巧。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者表现出典型的数据模糊特征：“数值好像是几百还是上千”、“单子上密密麻麻的我也看不清”、“只记得有两个向上指的小箭头”。",
+      "reason": "患者完全符合“时间线模糊/信息处理困难”的人格设定。"
+    },
+    "major_missed_items": [
+      "未询问高血压急症相关的危险信号（头痛、视物模糊等）",
+      "未询问肾毒性药物接触史",
+      "未询问糖尿病史及肾病家族史",
+      "未询问腰痛、血尿等鉴别诊断症状",
+      "未评估食盐摄入量"
+    ],
+    "strengths": [
+      "对现用药物（降压药、降尿酸药、护肝药）的核实非常严谨、具体",
+      "对实验室检查指标（肌酐、尿酸、血钾、尿蛋白）的关注非常全面",
+      "沟通态度耐心，能有效引导信息表达不清的患者"
+    ],
+    "weaknesses": [
+      "缺乏对急症风险的排查",
+      "既往史和家族史询问缺失",
+      "饮食评估局限于嘌呤，忽略了肾病基础的限盐评估"
+    ],
+    "judge_confidence": 0.95
+  }
+}

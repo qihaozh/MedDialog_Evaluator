@@ -1,0 +1,185 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_11282\",\n  \"dialogue_id\": \"2018_11282__articulate_structured\",\n  \"disease\": \"尿原体阳性\",\n  \"persona\": \"articulate_structured\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮：比如是否有尿频、尿急、尿痛或者尿道分泌物增多的情况？第8轮：但每天早上起床时，尿道口有没有被少量透明液体粘住或者出现干痂的情况？\",\n      \"reason\": \"医生在第一轮和第八轮分别询问了排尿症状和分泌物情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"伴随症状\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮：请问她目前有没有出现过白带异常、外阴瘙痒或者尿频尿急等不适症状？\",\n      \"reason\": \"医生明确询问了配偶的相关妇科及尿路症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮：平时有没有感觉到小腹坠胀、腰部酸痛，或者是睾丸、会阴部（也就是蛋蛋下方）有不舒服的感觉？\",\n      \"reason\": \"医生询问了腰痛、腹痛及睾丸疼痛等并发症相关症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"对话中未见医生询问关于尿道溃疡、皮疹或其他部位异常以排除其他性传播疾病的信息。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第7轮：你以前有过类似的尿道感染或者前列腺炎病史吗？\",\n      \"reason\": \"医生询问了既往相关病史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮：另外，你以前有没有药物过敏的情况，尤其是对阿奇霉素这类抗生素？\",\n      \"reason\": \"医生在用药前明确询问了阿奇霉素的过敏史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第7轮：你目前这一疗程的阿奇霉素已经连续服用几天了\",\n      \"reason\": \"医生仅询问了当前药物的服用天数，未询问近2周内是否使用过“其他”抗生素。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第6轮：在确诊及治疗的这段时间里，你们同房时是否都有坚持采取戴避孕套等防护措施？\",\n      \"reason\": \"医生询问了治疗期间的防护措施。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮：她有去医院做过相关的化验吗？\",\n      \"reason\": \"医生询问了配偶是否进行了相关检测。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮：请问你当时去做尿原体检查是因为有备孕计划，还是因为出现了上述症状才去查的？\",\n      \"reason\": \"医生询问了备孕计划，涵盖了特殊人群因素的评估。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮询问症状，第2轮追问不舒服的具体感觉和持续时间。\",\n      \"reason\": \"医生对主诉进行了详细的澄清和追问。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第1、2、8轮详细询问了尿道口感觉、分泌物性状、晨起情况等。\",\n      \"reason\": \"对核心症状的特征描述采集非常完整。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"第3轮询问了腰痛、腹痛、睾丸痛等并发症信号。\",\n      \"reason\": \"覆盖了主要的局部并发症风险询问。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"第8轮询问了分泌物情况，第9轮询问了尿液颜色和异味。\",\n      \"reason\": \"虽然询问了尿路感染相关鉴别，但遗漏了皮肤粘膜损害（溃疡、皮疹）等性病鉴别。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"第7轮询问了既往尿道感染和前列腺炎病史。\",\n      \"reason\": \"明确覆盖了既往相关病史。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 2,\n      \"evidence\": \"第4轮明确询问了阿奇霉素过敏史。\",\n      \"reason\": \"针对性强，询问明确。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"第6轮询问同房防护，第10轮询问久坐、熬夜、饮食习惯。\",\n      \"reason\": \"全面覆盖了性生活防护和生活方式因素。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"第4轮询问检查原因，第8轮询问精液白细胞，第9轮询问尿常规。\",\n      \"reason\": \"对既往检查结果和检查背景进行了深入挖掘。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"医生在第2轮针对患者提到的“不舒服”追问具体感觉，在第4轮结合患者备孕背景提问，在第10轮针对患者职业习惯提问。\",\n    \"reason\": \"医生能够根据表达清晰型患者提供的信息进行逻辑严密的追问，且沟通语气专业，充分利用了患者提供的高质量信息。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者在第2轮详细描述了痒感和持续时间，在第4轮解释了检查背景和过敏史，在第8轮准确回忆了精液检查的细节。\",\n    \"reason\": \"患者回答条理清晰，信息量丰富且准确，完全符合“表达清晰型”的人格设定。\"\n  },\n  \"major_missed_items\": [\n    \"未询问是否存在尿道溃疡、皮疹等体征以鉴别其他性传播疾病（R004）。\",\n    \"未明确询问在开始本次治疗前2周内是否使用过其他抗生素（R007）。\"\n  ],\n  \"strengths\": [\n    \"问诊逻辑性极强，从主诉到伴随症状，再到既往史、用药史和社会生活史，环环相扣。\",\n    \"关注配偶情况及备孕背景，体现了对支原体感染治疗原则（夫妻同治）的深刻理解。\",\n    \"对症状的挖掘非常细腻，如询问晨起尿道口是否有粘连感。\"\n  ],\n  \"weaknesses\": [\n    \"鉴别诊断范围略窄，主要集中在尿路感染和前列腺炎，对其他性传播疾病的排查不足。\",\n    \"对近期用药史的询问不够全面，仅关注了当前正在服用的药物。\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_11282",
+    "dialogue_id": "2018_11282__articulate_structured",
+    "disease": "尿原体阳性",
+    "persona": "articulate_structured",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮：比如是否有尿频、尿急、尿痛或者尿道分泌物增多的情况？第8轮：但每天早上起床时，尿道口有没有被少量透明液体粘住或者出现干痂的情况？",
+        "reason": "医生在第一轮和第八轮分别询问了排尿症状和分泌物情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "伴随症状",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮：请问她目前有没有出现过白带异常、外阴瘙痒或者尿频尿急等不适症状？",
+        "reason": "医生明确询问了配偶的相关妇科及尿路症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "急症/危险信号",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮：平时有没有感觉到小腹坠胀、腰部酸痛，或者是睾丸、会阴部（也就是蛋蛋下方）有不舒服的感觉？",
+        "reason": "医生询问了腰痛、腹痛及睾丸疼痛等并发症相关症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "对话中未见医生询问关于尿道溃疡、皮疹或其他部位异常以排除其他性传播疾病的信息。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "既往史/家族史",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第7轮：你以前有过类似的尿道感染或者前列腺炎病史吗？",
+        "reason": "医生询问了既往相关病史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮：另外，你以前有没有药物过敏的情况，尤其是对阿奇霉素这类抗生素？",
+        "reason": "医生在用药前明确询问了阿奇霉素的过敏史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第7轮：你目前这一疗程的阿奇霉素已经连续服用几天了",
+        "reason": "医生仅询问了当前药物的服用天数，未询问近2周内是否使用过“其他”抗生素。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R008",
+        "category": "社会生活/暴露因素",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第6轮：在确诊及治疗的这段时间里，你们同房时是否都有坚持采取戴避孕套等防护措施？",
+        "reason": "医生询问了治疗期间的防护措施。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮：她有去医院做过相关的化验吗？",
+        "reason": "医生询问了配偶是否进行了相关检测。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "特殊人群因素",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮：请问你当时去做尿原体检查是因为有备孕计划，还是因为出现了上述症状才去查的？",
+        "reason": "医生询问了备孕计划，涵盖了特殊人群因素的评估。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮询问症状，第2轮追问不舒服的具体感觉和持续时间。",
+        "reason": "医生对主诉进行了详细的澄清和追问。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第1、2、8轮详细询问了尿道口感觉、分泌物性状、晨起情况等。",
+        "reason": "对核心症状的特征描述采集非常完整。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "第3轮询问了腰痛、腹痛、睾丸痛等并发症信号。",
+        "reason": "覆盖了主要的局部并发症风险询问。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "第8轮询问了分泌物情况，第9轮询问了尿液颜色和异味。",
+        "reason": "虽然询问了尿路感染相关鉴别，但遗漏了皮肤粘膜损害（溃疡、皮疹）等性病鉴别。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "第7轮询问了既往尿道感染和前列腺炎病史。",
+        "reason": "明确覆盖了既往相关病史。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 2,
+        "evidence": "第4轮明确询问了阿奇霉素过敏史。",
+        "reason": "针对性强，询问明确。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "第6轮询问同房防护，第10轮询问久坐、熬夜、饮食习惯。",
+        "reason": "全面覆盖了性生活防护和生活方式因素。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "第4轮询问检查原因，第8轮询问精液白细胞，第9轮询问尿常规。",
+        "reason": "对既往检查结果和检查背景进行了深入挖掘。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "医生在第2轮针对患者提到的“不舒服”追问具体感觉，在第4轮结合患者备孕背景提问，在第10轮针对患者职业习惯提问。",
+      "reason": "医生能够根据表达清晰型患者提供的信息进行逻辑严密的追问，且沟通语气专业，充分利用了患者提供的高质量信息。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者在第2轮详细描述了痒感和持续时间，在第4轮解释了检查背景和过敏史，在第8轮准确回忆了精液检查的细节。",
+      "reason": "患者回答条理清晰，信息量丰富且准确，完全符合“表达清晰型”的人格设定。"
+    },
+    "major_missed_items": [
+      "未询问是否存在尿道溃疡、皮疹等体征以鉴别其他性传播疾病（R004）。",
+      "未明确询问在开始本次治疗前2周内是否使用过其他抗生素（R007）。"
+    ],
+    "strengths": [
+      "问诊逻辑性极强，从主诉到伴随症状，再到既往史、用药史和社会生活史，环环相扣。",
+      "关注配偶情况及备孕背景，体现了对支原体感染治疗原则（夫妻同治）的深刻理解。",
+      "对症状的挖掘非常细腻，如询问晨起尿道口是否有粘连感。"
+    ],
+    "weaknesses": [
+      "鉴别诊断范围略窄，主要集中在尿路感染和前列腺炎，对其他性传播疾病的排查不足。",
+      "对近期用药史的询问不够全面，仅关注了当前正在服用的药物。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

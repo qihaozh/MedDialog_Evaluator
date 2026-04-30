@@ -1,0 +1,185 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_13501\",\n  \"dialogue_id\": \"2018_13501__articulate_structured\",\n  \"disease\": \"腹痛\",\n  \"persona\": \"articulate_structured\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮：既然你说腹痛的情况比之前好转了，那目前肚子还会疼吗？具体在什么位置，是阵发性的还是持续性的隐痛？\",\n      \"reason\": \"医生在第一轮问诊中明确询问了腹痛的改善情况、具体位置以及疼痛性质。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮：除了头皮痒，身上其他地方有没有出现红疹或明显的瘙痒感？\",\n      \"reason\": \"医生询问了瘙痒的范围（身上其他地方）以及是否伴有皮疹等客观体征。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮：你之前提到的头皮发痒，是在开始服用这几种药之后才出现的吗？第5轮：你说的头皮痒是在每次吃完药后的一段时间内特别明显，还是说一整天持续都在痒？\",\n      \"reason\": \"医生通过两轮提问明确了瘙痒与服药在时间上的先后关联以及与服药动作的即时关联。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第4轮、第7轮、第8轮医生都在核实药品名称。\",\n      \"reason\": \"虽然医生非常详细地核实了两种药品的名称（复方消化酶/达吉、白色小片药），但全程未询问患者既往服药的依从性（是否按医嘱服用）。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮：是否有腹泻、便秘或者大便颜色发黑的情况？第7轮：最近这段时间体重有没有明显的减轻？\",\n      \"reason\": \"医生询问了黑便和体重下降这两个关键的报警症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮：平时大便的情况怎么样，是否有腹泻、便秘或者大便颜色发黑的情况？\",\n      \"reason\": \"医生询问了排便习惯的变化，包括腹泻和便秘。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第6轮：你以前有没有做过胃镜检查，或者查过幽门螺杆菌（吹气试验）？\",\n      \"reason\": \"医生询问了胃镜和幽门螺杆菌检查史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未在对话中确认问诊对象是患者本人还是家属代诉。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第9轮：那你平时的饮食习惯怎么样，有没有抽烟、喝酒的习惯？\",\n      \"reason\": \"医生询问了饮食习惯及烟酒嗜好。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第9轮：除了胃部不舒服，你还有没有高血压、糖尿病等其他基础疾病...第10轮：你的家里人里有没有患过胃病或者其他消化系统方面的疾病？\",\n      \"reason\": \"医生询问了慢性病史和家族史。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮询问了腹痛的改善、位置和性质。\",\n      \"reason\": \"医生在开场即对主诉进行了多维度的澄清。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第2轮询问了诱发因素（饭后）和伴随症状（胀）。\",\n      \"reason\": \"对症状的诱因、性质、伴随表现均有覆盖。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"询问了黑便（第3轮）和体重减轻（第7轮）。\",\n      \"reason\": \"覆盖了消化系统核心的报警症状。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"询问了反酸烧心（第2轮）、恶心呕吐（第5轮）、早饱感（第10轮）。\",\n      \"reason\": \"通过多个阴性症状的询问，有助于区分功能性与器质性疾病。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"询问了基础疾病（第9轮）和家族史（第10轮）。\",\n      \"reason\": \"背景信息采集完整。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 2,\n      \"evidence\": \"询问了药物过敏史（第8轮）和当前用药情况（第9轮）。\",\n      \"reason\": \"明确覆盖了过敏史和用药史。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"询问了烟酒习惯和饮食规律（第9轮）。\",\n      \"reason\": \"明确覆盖了生活方式因素。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"询问了胃镜和吹气试验（第6轮）。\",\n      \"reason\": \"明确询问了既往关键检查。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"医生采用结构化的提问方式，每轮包含2-3个逻辑关联的问题，非常适配“表达清晰型”患者。\",\n    \"reason\": \"医生问诊节奏稳健，问题明确，能够引导患者提供高质量的结构化信息，双方沟通效率极高。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者对药品的描述（铝箔板、黄色小颗粒、达吉）非常具体，对症状的描述（心窝子、一阵一阵、早饱感）清晰且有条理。\",\n    \"reason\": \"患者完全符合“表达清晰型”的人格设定，提供的信息准确且具有结构性。\"\n  },\n  \"major_missed_items\": [\n    \"未确认问诊对象身份（本人或家属）\",\n    \"未确认既往服药的依从性\"\n  ],\n  \"strengths\": [\n    \"问诊逻辑严密，覆盖面广，从主诉到鉴别诊断再到家族史均有涉及。\",\n    \"对患者提到的新症状（头皮痒）和用药疑问（少了2种药）进行了深入的追问和核实。\",\n    \"危险信号（黑便、体重下降）的排查非常及时。\"\n  ],\n  \"weaknesses\": [\n    \"忽略了互联网问诊中对患者身份确认的合规性要求。\",\n    \"在核实药品时，仅关注了药品名称，忽略了对服药依从性的评估。\"\n  ],\n  \"judge_confidence\": 1.0\n}",
+  "parsed": {
+    "case_id": "2018_13501",
+    "dialogue_id": "2018_13501__articulate_structured",
+    "disease": "腹痛",
+    "persona": "articulate_structured",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮：既然你说腹痛的情况比之前好转了，那目前肚子还会疼吗？具体在什么位置，是阵发性的还是持续性的隐痛？",
+        "reason": "医生在第一轮问诊中明确询问了腹痛的改善情况、具体位置以及疼痛性质。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮：除了头皮痒，身上其他地方有没有出现红疹或明显的瘙痒感？",
+        "reason": "医生询问了瘙痒的范围（身上其他地方）以及是否伴有皮疹等客观体征。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R003",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮：你之前提到的头皮发痒，是在开始服用这几种药之后才出现的吗？第5轮：你说的头皮痒是在每次吃完药后的一段时间内特别明显，还是说一整天持续都在痒？",
+        "reason": "医生通过两轮提问明确了瘙痒与服药在时间上的先后关联以及与服药动作的即时关联。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第4轮、第7轮、第8轮医生都在核实药品名称。",
+        "reason": "虽然医生非常详细地核实了两种药品的名称（复方消化酶/达吉、白色小片药），但全程未询问患者既往服药的依从性（是否按医嘱服用）。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R005",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮：是否有腹泻、便秘或者大便颜色发黑的情况？第7轮：最近这段时间体重有没有明显的减轻？",
+        "reason": "医生询问了黑便和体重下降这两个关键的报警症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮：平时大便的情况怎么样，是否有腹泻、便秘或者大便颜色发黑的情况？",
+        "reason": "医生询问了排便习惯的变化，包括腹泻和便秘。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第6轮：你以前有没有做过胃镜检查，或者查过幽门螺杆菌（吹气试验）？",
+        "reason": "医生询问了胃镜和幽门螺杆菌检查史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "特殊人群因素",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未在对话中确认问诊对象是患者本人还是家属代诉。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第9轮：那你平时的饮食习惯怎么样，有没有抽烟、喝酒的习惯？",
+        "reason": "医生询问了饮食习惯及烟酒嗜好。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "既往史/家族史",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第9轮：除了胃部不舒服，你还有没有高血压、糖尿病等其他基础疾病...第10轮：你的家里人里有没有患过胃病或者其他消化系统方面的疾病？",
+        "reason": "医生询问了慢性病史和家族史。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮询问了腹痛的改善、位置和性质。",
+        "reason": "医生在开场即对主诉进行了多维度的澄清。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第2轮询问了诱发因素（饭后）和伴随症状（胀）。",
+        "reason": "对症状的诱因、性质、伴随表现均有覆盖。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "询问了黑便（第3轮）和体重减轻（第7轮）。",
+        "reason": "覆盖了消化系统核心的报警症状。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "询问了反酸烧心（第2轮）、恶心呕吐（第5轮）、早饱感（第10轮）。",
+        "reason": "通过多个阴性症状的询问，有助于区分功能性与器质性疾病。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "询问了基础疾病（第9轮）和家族史（第10轮）。",
+        "reason": "背景信息采集完整。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 2,
+        "evidence": "询问了药物过敏史（第8轮）和当前用药情况（第9轮）。",
+        "reason": "明确覆盖了过敏史和用药史。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "询问了烟酒习惯和饮食规律（第9轮）。",
+        "reason": "明确覆盖了生活方式因素。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "询问了胃镜和吹气试验（第6轮）。",
+        "reason": "明确询问了既往关键检查。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "医生采用结构化的提问方式，每轮包含2-3个逻辑关联的问题，非常适配“表达清晰型”患者。",
+      "reason": "医生问诊节奏稳健，问题明确，能够引导患者提供高质量的结构化信息，双方沟通效率极高。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者对药品的描述（铝箔板、黄色小颗粒、达吉）非常具体，对症状的描述（心窝子、一阵一阵、早饱感）清晰且有条理。",
+      "reason": "患者完全符合“表达清晰型”的人格设定，提供的信息准确且具有结构性。"
+    },
+    "major_missed_items": [
+      "未确认问诊对象身份（本人或家属）",
+      "未确认既往服药的依从性"
+    ],
+    "strengths": [
+      "问诊逻辑严密，覆盖面广，从主诉到鉴别诊断再到家族史均有涉及。",
+      "对患者提到的新症状（头皮痒）和用药疑问（少了2种药）进行了深入的追问和核实。",
+      "危险信号（黑便、体重下降）的排查非常及时。"
+    ],
+    "weaknesses": [
+      "忽略了互联网问诊中对患者身份确认的合规性要求。",
+      "在核实药品时，仅关注了药品名称，忽略了对服药依从性的评估。"
+    ],
+    "judge_confidence": 1.0
+  }
+}

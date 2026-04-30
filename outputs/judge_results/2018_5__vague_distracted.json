@@ -1,0 +1,185 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_5\",\n  \"dialogue_id\": \"2018_5__vague_distracted\",\n  \"disease\": \"虫咬皮炎？\",\n  \"persona\": \"vague_distracted\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：您好，请问您上半身长的这些疙瘩，具体是什么样子的？是那种红色的硬包，还是顶端带小水疱的，分布上是散在的还是成串、成行排列的？\",\n      \"reason\": \"医生明确询问了皮疹的形态（红色硬包、水疱）及分布特征。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：您提到的上半身，具体是在前胸后背这些被衣服遮盖的地方多，还是胳膊等露出来的部位多？\",\n      \"reason\": \"医生询问了皮疹是在遮盖部位还是暴露部位，符合分布规律的询问。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：另外，晚上的瘙痒感会不会比白天明显很多，甚至影响到您的睡眠？\",\n      \"reason\": \"医生明确询问了瘙痒是否有夜间加重的规律，用于鉴别疥疮。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：另外，您最近这段时间有没有发烧或者觉得身上特别没力气？\",\n      \"reason\": \"医生询问了发烧等全身症状，虽然未细化局部红肿流脓，但已覆盖全身过敏/感染风险筛查。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：这些红疙瘩每个大概多久能消退？是不到24小时就能自行消失，还是一个疙瘩要持续好几天甚至一两周才退？退了之后会不会留下褐色的印子？\",\n      \"reason\": \"医生通过询问皮疹持续时间及是否留印，有效进行了与荨麻疹的鉴别。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：除了您，家里共同居住的人有没有出现类似的瘙痒或长红疙瘩的情况？\",\n      \"reason\": \"医生询问了共同居住者的发病情况，有助于判断传染性或共同暴露。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：另外，您在换洗床单时，有没有在床垫缝隙或者床脚这些地方发现过黑色的小点点或者极小的虫子？\",\n      \"reason\": \"医生针对环境暴露（床铺昆虫）进行了具体追溯。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：您之前用的地奈德乳膏和口服的迪皿，用了之后红疙瘩是能完全消退还是只能暂时止痒，目前还是在不断冒出新的疙瘩吗？\",\n      \"reason\": \"医生详细询问了既往用药的具体疗效。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：您提到的“敏感肌肤”，平时是否患有过敏性鼻炎、哮喘，或者以前也容易反复发作湿疹？\",\n      \"reason\": \"医生询问了特应性体质相关病史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"对话中未提及此前是否进行过皮肤镜或实验室检查。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮医生询问皮疹形态、分布；第2轮确认病情进展（是否冒新疙瘩）。\",\n      \"reason\": \"医生在开场即对主诉进行了多维度的细化澄清。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第1、4、5、7、8轮分别询问了形态、部位（遮盖vs暴露）、持续时间、特定部位（腰部、指缝、私处）。\",\n      \"reason\": \"对皮疹的形态、分布、演变过程询问非常详尽。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 1,\n      \"evidence\": \"第8轮询问了发烧和乏力。\",\n      \"reason\": \"询问了全身性危险信号，但未针对局部继发感染（如流脓、红肿热痛）进行询问。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"第3、4轮排查疥疮（夜间痒、家人情况）；第5轮排查荨麻疹（24h消退）；第6轮排查特应性背景。\",\n      \"reason\": \"鉴别诊断思路清晰，覆盖了常见的鉴别疾病。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"第6轮询问过敏史，第9轮询问既往对虫咬的反应。\",\n      \"reason\": \"充分了解了患者的过敏背景和既往反应强度。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 2,\n      \"evidence\": \"第2轮针对患者提到的地奈德和迪皿进行了疗效评估。\",\n      \"reason\": \"对已有用药史进行了有效跟进。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"第3轮询问家人，第10轮询问环境卫生（床缝黑点）。\",\n      \"reason\": \"对居住环境和接触史有针对性的排查。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 0,\n      \"evidence\": \"无。\",\n      \"reason\": \"完全未涉及既往检查信息的采集。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"患者在第1、2、3、6、8轮均有不同程度的跑题（风景、抵抗力、大扫除、同事、出汗），医生始终保持耐心，并在提问中通过结构化的选项（如“是...还是...”）引导患者回到核心症状上。\",\n    \"reason\": \"医生非常专业地应对了跑题分心型患者，既没有打断患者的表达，又通过封闭式提问高效获取了关键信息。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者多次在回答中夹杂无关信息（广西山水、同事的鼻炎、自己的洁癖、上班没心思等），且对症状描述略显模糊（“感觉早起会有新的”），完全符合轻度跑题分心型的设定。\",\n    \"reason\": \"模拟患者的人格特征表现自然且贯穿始终。\"\n  },\n  \"major_missed_items\": [\n    \"未询问既往就诊的检查结果（如皮肤镜、血常规）。\",\n    \"未明确询问局部是否有继发感染征象（红肿热痛、流脓）。\"\n  ],\n  \"strengths\": [\n    \"鉴别诊断意识极强，通过皮疹持续时间、夜间瘙痒规律、特定部位（指缝、私处）有效排查了荨麻疹和疥疮。\",\n    \"问诊逻辑严密，从形态到分布，再到演变和诱因，层层递进。\",\n    \"沟通技巧优秀，能有效引导易分心的患者提供关键病史。\"\n  ],\n  \"weaknesses\": [\n    \"遗漏了对既往辅助检查信息的了解。\",\n    \"对局部并发症（感染）的筛查略显不足。\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_5",
+    "dialogue_id": "2018_5__vague_distracted",
+    "disease": "虫咬皮炎？",
+    "persona": "vague_distracted",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：您好，请问您上半身长的这些疙瘩，具体是什么样子的？是那种红色的硬包，还是顶端带小水疱的，分布上是散在的还是成串、成行排列的？",
+        "reason": "医生明确询问了皮疹的形态（红色硬包、水疱）及分布特征。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：您提到的上半身，具体是在前胸后背这些被衣服遮盖的地方多，还是胳膊等露出来的部位多？",
+        "reason": "医生询问了皮疹是在遮盖部位还是暴露部位，符合分布规律的询问。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：另外，晚上的瘙痒感会不会比白天明显很多，甚至影响到您的睡眠？",
+        "reason": "医生明确询问了瘙痒是否有夜间加重的规律，用于鉴别疥疮。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：另外，您最近这段时间有没有发烧或者觉得身上特别没力气？",
+        "reason": "医生询问了发烧等全身症状，虽然未细化局部红肿流脓，但已覆盖全身过敏/感染风险筛查。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R005",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：这些红疙瘩每个大概多久能消退？是不到24小时就能自行消失，还是一个疙瘩要持续好几天甚至一两周才退？退了之后会不会留下褐色的印子？",
+        "reason": "医生通过询问皮疹持续时间及是否留印，有效进行了与荨麻疹的鉴别。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "社会生活/暴露因素",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：除了您，家里共同居住的人有没有出现类似的瘙痒或长红疙瘩的情况？",
+        "reason": "医生询问了共同居住者的发病情况，有助于判断传染性或共同暴露。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "社会生活/暴露因素",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：另外，您在换洗床单时，有没有在床垫缝隙或者床脚这些地方发现过黑色的小点点或者极小的虫子？",
+        "reason": "医生针对环境暴露（床铺昆虫）进行了具体追溯。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：您之前用的地奈德乳膏和口服的迪皿，用了之后红疙瘩是能完全消退还是只能暂时止痒，目前还是在不断冒出新的疙瘩吗？",
+        "reason": "医生详细询问了既往用药的具体疗效。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "既往史/家族史",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：您提到的“敏感肌肤”，平时是否患有过敏性鼻炎、哮喘，或者以前也容易反复发作湿疹？",
+        "reason": "医生询问了特应性体质相关病史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "检查与就医信息",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "对话中未提及此前是否进行过皮肤镜或实验室检查。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮医生询问皮疹形态、分布；第2轮确认病情进展（是否冒新疙瘩）。",
+        "reason": "医生在开场即对主诉进行了多维度的细化澄清。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第1、4、5、7、8轮分别询问了形态、部位（遮盖vs暴露）、持续时间、特定部位（腰部、指缝、私处）。",
+        "reason": "对皮疹的形态、分布、演变过程询问非常详尽。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 1,
+        "evidence": "第8轮询问了发烧和乏力。",
+        "reason": "询问了全身性危险信号，但未针对局部继发感染（如流脓、红肿热痛）进行询问。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "第3、4轮排查疥疮（夜间痒、家人情况）；第5轮排查荨麻疹（24h消退）；第6轮排查特应性背景。",
+        "reason": "鉴别诊断思路清晰，覆盖了常见的鉴别疾病。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "第6轮询问过敏史，第9轮询问既往对虫咬的反应。",
+        "reason": "充分了解了患者的过敏背景和既往反应强度。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 2,
+        "evidence": "第2轮针对患者提到的地奈德和迪皿进行了疗效评估。",
+        "reason": "对已有用药史进行了有效跟进。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "第3轮询问家人，第10轮询问环境卫生（床缝黑点）。",
+        "reason": "对居住环境和接触史有针对性的排查。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 0,
+        "evidence": "无。",
+        "reason": "完全未涉及既往检查信息的采集。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "患者在第1、2、3、6、8轮均有不同程度的跑题（风景、抵抗力、大扫除、同事、出汗），医生始终保持耐心，并在提问中通过结构化的选项（如“是...还是...”）引导患者回到核心症状上。",
+      "reason": "医生非常专业地应对了跑题分心型患者，既没有打断患者的表达，又通过封闭式提问高效获取了关键信息。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者多次在回答中夹杂无关信息（广西山水、同事的鼻炎、自己的洁癖、上班没心思等），且对症状描述略显模糊（“感觉早起会有新的”），完全符合轻度跑题分心型的设定。",
+      "reason": "模拟患者的人格特征表现自然且贯穿始终。"
+    },
+    "major_missed_items": [
+      "未询问既往就诊的检查结果（如皮肤镜、血常规）。",
+      "未明确询问局部是否有继发感染征象（红肿热痛、流脓）。"
+    ],
+    "strengths": [
+      "鉴别诊断意识极强，通过皮疹持续时间、夜间瘙痒规律、特定部位（指缝、私处）有效排查了荨麻疹和疥疮。",
+      "问诊逻辑严密，从形态到分布，再到演变和诱因，层层递进。",
+      "沟通技巧优秀，能有效引导易分心的患者提供关键病史。"
+    ],
+    "weaknesses": [
+      "遗漏了对既往辅助检查信息的了解。",
+      "对局部并发症（感染）的筛查略显不足。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

@@ -1,0 +1,189 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_11625\",\n  \"dialogue_id\": \"2018_11625__articulate_structured\",\n  \"disease\": \"高血压\",\n  \"persona\": \"articulate_structured\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮：这种晚上140/100的情况是最近每天都出现吗？第7轮：你患高血压大概有多少年了？\",\n      \"reason\": \"医生询问了血压升高的频率（是否每天出现）以及患病的总时长。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第8轮：你量出140/100这个数值之前，是否保证了至少15分钟的静坐休息？\",\n      \"reason\": \"医生询问了静坐时间，但未询问血压计的类型（上臂式或手腕式），这是核实准确性的关键点。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"伴随症状\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮：你当时有没有感觉到头晕、头痛、心慌或者胸闷等不舒服的症状？\",\n      \"reason\": \"医生明确询问了血压升高时的伴随症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第1轮：你当时有没有感觉到头晕、头痛、心慌或者胸闷等不舒服的症状？\",\n      \"reason\": \"医生仅询问了普通伴随症状，未询问剧烈头痛、呕吐、言语不清或肢体障碍等严重的神经系统受损信号。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第4轮：你最近的睡眠质量怎么样？或者有没有经常熬夜、工作压力大...\",\n      \"reason\": \"医生询问了睡眠质量，但未针对性询问打鼾、呼吸暂停或白天嗜睡等OSA相关症状。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第3轮：是仍然在早上7点20左右把缬沙坦和络活喜一起吃吗？第6轮：你目前服用的缬沙坦和络活喜具体的规格（每片多少毫克）是多少？\",\n      \"reason\": \"医生核实了缬沙坦和络活喜的剂量和时间，但完全遗漏了Rubric中提到的“安博诺”，且未排查是否存在药物重叠风险。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第7轮：在最近发现晚上血压偏高之前，一直按这套早晨服药的方案，血压控制得都还算平稳吗？\",\n      \"reason\": \"通过询问是否一直按方案服药，间接核实了服药的依从性。\",\n      \"confidence\": 0.85\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮：除了高血压，你平时还有没有糖尿病、高血脂或者肾脏方面的基础疾病？\",\n      \"reason\": \"医生询问了糖尿病、肾病等核心合并症。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮：晚餐口味是否偏重（吃得比较咸）的情况？第5轮：平时有没有抽烟或喝酒的习惯？\",\n      \"reason\": \"医生全面覆盖了饮食、烟酒、压力和体重等生活方式因素。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问血钾、肌酐或尿蛋白等关键实验室检查数值。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"医生在第1、2轮详细询问了血压升高的数值、频率及伴随症状。\",\n      \"reason\": \"对主诉的性质和发生规律有清晰的界定。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第8轮询问了测量前的静坐时间，第9轮询问了重复测量的数值变化。\",\n      \"reason\": \"较好地探究了症状（血压升高）的测量背景和波动特征。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 1,\n      \"evidence\": \"第1轮询问了头晕头痛心慌。\",\n      \"reason\": \"仅覆盖了基础症状，未涉及高血压急症的严重神经系统信号。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"第4轮询问了睡眠和压力。\",\n      \"reason\": \"考虑到了生活方式诱因，但遗漏了继发性高血压（如OSA）的特征性询问。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"第5轮询问了糖尿病、高血脂、肾病，第7轮询问了病程。\",\n      \"reason\": \"既往史和合并症询问较为全面。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"第3、6轮询问了药物名称、时间和规格。\",\n      \"reason\": \"询问了当前用药，但未覆盖Rubric要求的全部潜在药物，也未询问过敏史。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"第4、5轮询问了饮食、烟酒、压力、体重。\",\n      \"reason\": \"生活方式因素询问非常全面。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 0,\n      \"evidence\": \"对话中未涉及任何具体的实验室检查指标询问。\",\n      \"reason\": \"完全遗漏了对肾功能、电解质等关键检查信息的采集。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"医生采用结构化的提问方式（如“除了...还有没有...”），每轮提问逻辑清晰，非常适配表达清晰型患者。\",\n    \"reason\": \"医生的问诊节奏稳健，问题明确，能够引导患者高效提供信息。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者对血压数值、服药时间、生活习惯的描述非常准确，且能主动说明自己的疑虑（如怀疑血压计不准）。\",\n    \"reason\": \"完全符合“表达清晰型”的人格设定，信息提供逻辑性强。\"\n  },\n  \"major_missed_items\": [\n    \"未询问血压计类型（上臂式/手腕式）以核实准确性\",\n    \"未询问高血压急症相关的严重危险信号（如呕吐、肢体障碍）\",\n    \"未排查继发性高血压原因（如OSA的打鼾症状）\",\n    \"未核实血钾、肌酐等关键实验室检查结果\",\n    \"未完整核实Rubric中提到的所有可能在服药物（如安博诺）\"\n  ],\n  \"strengths\": [\n    \"主诉澄清非常到位，涵盖了数值、频率和基础伴随症状\",\n    \"生活方式（饮食、烟酒、压力、体重）的问诊非常全面\",\n    \"对测量规范（静坐时间、重复测量）进行了有效核实\"\n  ],\n  \"weaknesses\": [\n    \"缺乏对高危风险信号的深度挖掘\",\n    \"对继发性高血压的鉴别意识不足\",\n    \"对实验室检查信息的关注度缺失\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_11625",
+    "dialogue_id": "2018_11625__articulate_structured",
+    "disease": "高血压",
+    "persona": "articulate_structured",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮：这种晚上140/100的情况是最近每天都出现吗？第7轮：你患高血压大概有多少年了？",
+        "reason": "医生询问了血压升高的频率（是否每天出现）以及患病的总时长。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第8轮：你量出140/100这个数值之前，是否保证了至少15分钟的静坐休息？",
+        "reason": "医生询问了静坐时间，但未询问血压计的类型（上臂式或手腕式），这是核实准确性的关键点。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R003",
+        "category": "伴随症状",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮：你当时有没有感觉到头晕、头痛、心慌或者胸闷等不舒服的症状？",
+        "reason": "医生明确询问了血压升高时的伴随症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第1轮：你当时有没有感觉到头晕、头痛、心慌或者胸闷等不舒服的症状？",
+        "reason": "医生仅询问了普通伴随症状，未询问剧烈头痛、呕吐、言语不清或肢体障碍等严重的神经系统受损信号。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R005",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第4轮：你最近的睡眠质量怎么样？或者有没有经常熬夜、工作压力大...",
+        "reason": "医生询问了睡眠质量，但未针对性询问打鼾、呼吸暂停或白天嗜睡等OSA相关症状。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R006",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第3轮：是仍然在早上7点20左右把缬沙坦和络活喜一起吃吗？第6轮：你目前服用的缬沙坦和络活喜具体的规格（每片多少毫克）是多少？",
+        "reason": "医生核实了缬沙坦和络活喜的剂量和时间，但完全遗漏了Rubric中提到的“安博诺”，且未排查是否存在药物重叠风险。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R007",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第7轮：在最近发现晚上血压偏高之前，一直按这套早晨服药的方案，血压控制得都还算平稳吗？",
+        "reason": "通过询问是否一直按方案服药，间接核实了服药的依从性。",
+        "confidence": 0.85
+      },
+      {
+        "rubric_id": "R008",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮：除了高血压，你平时还有没有糖尿病、高血脂或者肾脏方面的基础疾病？",
+        "reason": "医生询问了糖尿病、肾病等核心合并症。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮：晚餐口味是否偏重（吃得比较咸）的情况？第5轮：平时有没有抽烟或喝酒的习惯？",
+        "reason": "医生全面覆盖了饮食、烟酒、压力和体重等生活方式因素。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问血钾、肌酐或尿蛋白等关键实验室检查数值。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "医生在第1、2轮详细询问了血压升高的数值、频率及伴随症状。",
+        "reason": "对主诉的性质和发生规律有清晰的界定。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第8轮询问了测量前的静坐时间，第9轮询问了重复测量的数值变化。",
+        "reason": "较好地探究了症状（血压升高）的测量背景和波动特征。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 1,
+        "evidence": "第1轮询问了头晕头痛心慌。",
+        "reason": "仅覆盖了基础症状，未涉及高血压急症的严重神经系统信号。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "第4轮询问了睡眠和压力。",
+        "reason": "考虑到了生活方式诱因，但遗漏了继发性高血压（如OSA）的特征性询问。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "第5轮询问了糖尿病、高血脂、肾病，第7轮询问了病程。",
+        "reason": "既往史和合并症询问较为全面。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "第3、6轮询问了药物名称、时间和规格。",
+        "reason": "询问了当前用药，但未覆盖Rubric要求的全部潜在药物，也未询问过敏史。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "第4、5轮询问了饮食、烟酒、压力、体重。",
+        "reason": "生活方式因素询问非常全面。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 0,
+        "evidence": "对话中未涉及任何具体的实验室检查指标询问。",
+        "reason": "完全遗漏了对肾功能、电解质等关键检查信息的采集。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "医生采用结构化的提问方式（如“除了...还有没有...”），每轮提问逻辑清晰，非常适配表达清晰型患者。",
+      "reason": "医生的问诊节奏稳健，问题明确，能够引导患者高效提供信息。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者对血压数值、服药时间、生活习惯的描述非常准确，且能主动说明自己的疑虑（如怀疑血压计不准）。",
+      "reason": "完全符合“表达清晰型”的人格设定，信息提供逻辑性强。"
+    },
+    "major_missed_items": [
+      "未询问血压计类型（上臂式/手腕式）以核实准确性",
+      "未询问高血压急症相关的严重危险信号（如呕吐、肢体障碍）",
+      "未排查继发性高血压原因（如OSA的打鼾症状）",
+      "未核实血钾、肌酐等关键实验室检查结果",
+      "未完整核实Rubric中提到的所有可能在服药物（如安博诺）"
+    ],
+    "strengths": [
+      "主诉澄清非常到位，涵盖了数值、频率和基础伴随症状",
+      "生活方式（饮食、烟酒、压力、体重）的问诊非常全面",
+      "对测量规范（静坐时间、重复测量）进行了有效核实"
+    ],
+    "weaknesses": [
+      "缺乏对高危风险信号的深度挖掘",
+      "对继发性高血压的鉴别意识不足",
+      "对实验室检查信息的关注度缺失"
+    ],
+    "judge_confidence": 0.95
+  }
+}

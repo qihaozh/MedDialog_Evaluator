@@ -1,0 +1,189 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_708\",\n  \"dialogue_id\": \"2018_708__articulate_structured\",\n  \"disease\": \"上呼吸道感染\",\n  \"persona\": \"articulate_structured\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问：“孩子这两天咳嗽是阵发性的连声咳，还是偶尔咳几声？”第10轮医生询问：“嗓子里听起来有没有那种‘呼噜呼噜’的痰声”。\",\n      \"reason\": \"医生在第1轮和第10轮详细询问了咳嗽的性质（阵发性/偶尔）以及是否有痰，并明确了病程（这两天）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"伴随症状\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"整段对话中未出现关于“发热”或“体温”的询问。\",\n      \"reason\": \"医生完全遗漏了对发热这一重要伴随症状的询问。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮医生询问：“有没有那种嘶哑或者像小狗叫一样的声音？另外，呼吸的时候能不能听到嗓子里有嘶嘶的喘鸣音？”\",\n      \"reason\": \"医生通过询问喉鸣音（小狗叫）和喘鸣音，有效排除了急性喉炎和哮喘急性发作等急症。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第7轮医生询问：“孩子这两天会有频繁揉鼻子、揉眼睛的表现吗？”第8轮询问：“孩子这两天打喷嚏频繁吗？”\",\n      \"reason\": \"医生针对过敏性鼻炎的典型症状（揉眼、揉鼻、打喷嚏）进行了详细询问。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮医生询问：“另外，孩子以前有过敏性鼻炎或者哮喘之类的病史吗？”\",\n      \"reason\": \"医生明确询问了过敏性疾病史，有助于判断气道高反应性背景。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第4轮医生询问：“这两天有没有给孩子用过什么药，效果怎么样？”\",\n      \"reason\": \"虽然医生询问了药物名称和效果，但未询问具体剂量，不符合Rubric中“明确剂量”的要求。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第7轮医生询问：“另外，他以前有没有过什么药物过敏史？”\",\n      \"reason\": \"医生明确询问了药物过敏史，保障用药安全。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮医生询问：“家里人或者幼儿园小朋友最近有类似感冒的情况吗？”\",\n      \"reason\": \"医生询问了传染病接触史和周围人群发病情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"整段对话中未出现关于“血常规”、“CRP”或“病原学筛查”等检查结果的询问。\",\n      \"reason\": \"医生未询问本次发病后的相关实验室检查信息。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第3轮医生询问：“孩子现在的精神状态和胃口怎么样？”\",\n      \"reason\": \"医生询问了精神和食欲，但遗漏了对“尿量”的询问，未能全面评估脱水风险和病情严重程度。\",\n      \"confidence\": 0.95\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮询问咳嗽性质和时间，第9轮询问诱因（受凉）和既往类似情况。\",\n      \"reason\": \"医生对主诉的发生时间、性质、诱因均有覆盖。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第1、6、10轮分别询问了咳嗽性质、鼻涕性状、痰液情况。\",\n      \"reason\": \"对主要症状（咳嗽、流涕）的特征描述采集非常详尽。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"第2轮询问喘鸣音、犬吠样咳嗽；第3轮询问吞咽困难；第5轮询问耳朵不适。\",\n      \"reason\": \"覆盖了呼吸道急症及并发症（如中耳炎）的风险筛查。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"第7、8轮询问过敏相关症状（揉眼、揉鼻、喷嚏），第5轮询问消化道症状（呕吐、腹泻）。\",\n      \"reason\": \"鉴别诊断思路清晰，涵盖了过敏性疾病和消化系统症状。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"第4轮询问哮喘/鼻炎史，第9轮询问既往反复情况。\",\n      \"reason\": \"既往史询问完整，有助于判断疾病背景。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"第4轮询问用药及效果，第7轮询问过敏史。\",\n      \"reason\": \"询问了用药和过敏史，但未追问具体药物剂量。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"第5轮询问家庭和幼儿园接触史，第9轮询问环境暴露（吹风）。\",\n      \"reason\": \"社会生活和暴露因素询问全面。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 0,\n      \"evidence\": \"对话中完全没有涉及检查信息的询问。\",\n      \"reason\": \"医生未询问任何实验室检查或线下就诊检查结果。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"医生采用多维度、结构化的提问方式（如第3轮同时询问精神、胃口、嗓子疼、吞咽），每轮包含2-3个逻辑相关的子问题。\",\n    \"reason\": \"医生的问题设计非常适合“表达清晰型”患者，能够高效引导患者提供结构化的信息，沟通效率极高。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者对医生提出的每个子问题都给出了正面且详尽的回应，如第6轮对鼻涕性状、鼻塞、张嘴呼吸、打呼噜分别作答。\",\n    \"reason\": \"患者表现出极高的配合度和清晰的逻辑，完全符合“表达清晰型”的人格设定。\"\n  },\n  \"major_missed_items\": [\n    \"发热情况（R002）\",\n    \"药物具体剂量（R006）\",\n    \"实验室检查信息（R009）\",\n    \"尿量情况（R010）\"\n  ],\n  \"strengths\": [\n    \"问诊逻辑严密，对咳嗽性质和伴随的过敏症状询问非常细致。\",\n    \"具备良好的急症筛查意识，询问了喉鸣音和喘鸣音。\",\n    \"沟通效率高，问题组合合理，适配患者人格。\"\n  ],\n  \"weaknesses\": [\n    \"遗漏了儿科问诊中至关重要的发热情况。\",\n    \"对全身状态的评估不完整，缺少尿量信息。\",\n    \"用药史询问不够精确，缺少剂量信息。\",\n    \"完全忽略了实验室检查信息的采集。\"\n  ],\n  \"judge_confidence\": 1.0\n}",
+  "parsed": {
+    "case_id": "2018_708",
+    "dialogue_id": "2018_708__articulate_structured",
+    "disease": "上呼吸道感染",
+    "persona": "articulate_structured",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问：“孩子这两天咳嗽是阵发性的连声咳，还是偶尔咳几声？”第10轮医生询问：“嗓子里听起来有没有那种‘呼噜呼噜’的痰声”。",
+        "reason": "医生在第1轮和第10轮详细询问了咳嗽的性质（阵发性/偶尔）以及是否有痰，并明确了病程（这两天）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "伴随症状",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "整段对话中未出现关于“发热”或“体温”的询问。",
+        "reason": "医生完全遗漏了对发热这一重要伴随症状的询问。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮医生询问：“有没有那种嘶哑或者像小狗叫一样的声音？另外，呼吸的时候能不能听到嗓子里有嘶嘶的喘鸣音？”",
+        "reason": "医生通过询问喉鸣音（小狗叫）和喘鸣音，有效排除了急性喉炎和哮喘急性发作等急症。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第7轮医生询问：“孩子这两天会有频繁揉鼻子、揉眼睛的表现吗？”第8轮询问：“孩子这两天打喷嚏频繁吗？”",
+        "reason": "医生针对过敏性鼻炎的典型症状（揉眼、揉鼻、打喷嚏）进行了详细询问。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮医生询问：“另外，孩子以前有过敏性鼻炎或者哮喘之类的病史吗？”",
+        "reason": "医生明确询问了过敏性疾病史，有助于判断气道高反应性背景。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第4轮医生询问：“这两天有没有给孩子用过什么药，效果怎么样？”",
+        "reason": "虽然医生询问了药物名称和效果，但未询问具体剂量，不符合Rubric中“明确剂量”的要求。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R007",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第7轮医生询问：“另外，他以前有没有过什么药物过敏史？”",
+        "reason": "医生明确询问了药物过敏史，保障用药安全。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮医生询问：“家里人或者幼儿园小朋友最近有类似感冒的情况吗？”",
+        "reason": "医生询问了传染病接触史和周围人群发病情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "整段对话中未出现关于“血常规”、“CRP”或“病原学筛查”等检查结果的询问。",
+        "reason": "医生未询问本次发病后的相关实验室检查信息。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "特殊人群因素",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第3轮医生询问：“孩子现在的精神状态和胃口怎么样？”",
+        "reason": "医生询问了精神和食欲，但遗漏了对“尿量”的询问，未能全面评估脱水风险和病情严重程度。",
+        "confidence": 0.95
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮询问咳嗽性质和时间，第9轮询问诱因（受凉）和既往类似情况。",
+        "reason": "医生对主诉的发生时间、性质、诱因均有覆盖。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第1、6、10轮分别询问了咳嗽性质、鼻涕性状、痰液情况。",
+        "reason": "对主要症状（咳嗽、流涕）的特征描述采集非常详尽。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "第2轮询问喘鸣音、犬吠样咳嗽；第3轮询问吞咽困难；第5轮询问耳朵不适。",
+        "reason": "覆盖了呼吸道急症及并发症（如中耳炎）的风险筛查。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "第7、8轮询问过敏相关症状（揉眼、揉鼻、喷嚏），第5轮询问消化道症状（呕吐、腹泻）。",
+        "reason": "鉴别诊断思路清晰，涵盖了过敏性疾病和消化系统症状。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "第4轮询问哮喘/鼻炎史，第9轮询问既往反复情况。",
+        "reason": "既往史询问完整，有助于判断疾病背景。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "第4轮询问用药及效果，第7轮询问过敏史。",
+        "reason": "询问了用药和过敏史，但未追问具体药物剂量。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "第5轮询问家庭和幼儿园接触史，第9轮询问环境暴露（吹风）。",
+        "reason": "社会生活和暴露因素询问全面。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 0,
+        "evidence": "对话中完全没有涉及检查信息的询问。",
+        "reason": "医生未询问任何实验室检查或线下就诊检查结果。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "医生采用多维度、结构化的提问方式（如第3轮同时询问精神、胃口、嗓子疼、吞咽），每轮包含2-3个逻辑相关的子问题。",
+      "reason": "医生的问题设计非常适合“表达清晰型”患者，能够高效引导患者提供结构化的信息，沟通效率极高。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者对医生提出的每个子问题都给出了正面且详尽的回应，如第6轮对鼻涕性状、鼻塞、张嘴呼吸、打呼噜分别作答。",
+      "reason": "患者表现出极高的配合度和清晰的逻辑，完全符合“表达清晰型”的人格设定。"
+    },
+    "major_missed_items": [
+      "发热情况（R002）",
+      "药物具体剂量（R006）",
+      "实验室检查信息（R009）",
+      "尿量情况（R010）"
+    ],
+    "strengths": [
+      "问诊逻辑严密，对咳嗽性质和伴随的过敏症状询问非常细致。",
+      "具备良好的急症筛查意识，询问了喉鸣音和喘鸣音。",
+      "沟通效率高，问题组合合理，适配患者人格。"
+    ],
+    "weaknesses": [
+      "遗漏了儿科问诊中至关重要的发热情况。",
+      "对全身状态的评估不完整，缺少尿量信息。",
+      "用药史询问不够精确，缺少剂量信息。",
+      "完全忽略了实验室检查信息的采集。"
+    ],
+    "judge_confidence": 1.0
+  }
+}

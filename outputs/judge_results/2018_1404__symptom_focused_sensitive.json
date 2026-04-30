@@ -1,0 +1,189 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_1404\",\n  \"dialogue_id\": \"2018_1404__symptom_focused_sensitive\",\n  \"disease\": \"肋间神经痛\",\n  \"persona\": \"symptom_focused_sensitive\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问：疼痛的具体位置在哪里？疼起来的时候是什么感觉，比如是像针扎一样、像电击一样，还是火辣辣的疼？第2轮医生询问：这种疼痛出现多久了？\",\n      \"reason\": \"医生明确询问了起病时间、具体部位以及疼痛性质（电击、针刺、烧灼感）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"伴随症状\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮医生询问：在你感到疼痛的这个部位，皮肤表面有没有出现过成群的小水泡、红疹？\",\n      \"reason\": \"医生明确询问了皮疹和水疱情况，用于排除带状疱疹。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"对话中仅在第1轮提到喘气，第6轮提到发烧和全身没劲。\",\n      \"reason\": \"医生未询问胸闷、心悸、大汗淋漓等关键急症危险信号，也未明确询问是否放射至左肩部。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮医生询问：平时在转身、咳嗽或者是打喷嚏的时候，这种疼痛会不会明显加重？\",\n      \"reason\": \"医生明确询问了诱发或加重疼痛的动作（咳嗽、打喷嚏、转动身体）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第3轮询问了外伤，第6轮询问了脊柱疼痛僵硬，第10轮询问了高血压糖尿病。\",\n      \"reason\": \"医生虽然询问了外伤和脊柱症状，但未询问胸部手术史、脊柱结核或肿瘤病史。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第5轮医生询问：这段时间你为了缓解疼痛有没有自己买过什么药吃？\",\n      \"reason\": \"医生虽然询问了用药情况，但在患者列举了加巴喷丁、甲钴胺等药物后，未进一步追问具体的剂量、时长及止痛效果。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第9轮医生询问：有没有拍过胸片或者做过胸部的CT检查？\",\n      \"reason\": \"医生明确询问了胸部影像学检查情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第8轮医生询问：在这段疼痛开始之前，你有没有过感冒、咳嗽，或者患过肺炎、胸膜炎之类的疾病？\",\n      \"reason\": \"医生询问了受凉感冒及相关呼吸道感染史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"对话中患者在第3轮主动提到了皮肤敏感，但医生未主动询问。\",\n      \"reason\": \"医生未主动询问是否存在感觉减退、麻木或蚁行感等神经受累体征。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"整段对话未提及过敏史。\",\n      \"reason\": \"医生完全遗漏了对药物过敏史的询问。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"医生在第1、2轮明确了疼痛部位、性质和持续时间。\",\n      \"reason\": \"主诉信息采集完整。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"医生询问了疼痛的性质（电击样等）、放射路径（第7轮）以及加重因素（第4轮）。\",\n      \"reason\": \"对神经痛的特征描述采集非常详细。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 1,\n      \"evidence\": \"询问了呼吸影响和发热，但未涉及心血管相关的危险信号。\",\n      \"reason\": \"部分覆盖，但缺失了排除心源性胸痛的关键信号询问。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"通过询问皮疹排除带状疱疹，询问呼吸道病史排除胸膜炎，询问脊柱症状排除脊柱病变。\",\n      \"reason\": \"鉴别诊断思路清晰且覆盖面广。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 1,\n      \"evidence\": \"询问了外伤史和慢性病史（高血压、糖尿病）。\",\n      \"reason\": \"覆盖了部分风险因素，但遗漏了手术、结核、肿瘤等重要病史。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"询问了当前用药情况。\",\n      \"reason\": \"仅了解了用药种类，未深入了解剂量效果，且完全未问过敏史。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 1,\n      \"evidence\": \"询问了近期感染史。\",\n      \"reason\": \"未涉及劳累、压力等诱发因素。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"第9轮明确询问了影像学检查（胸片、CT）。\",\n      \"reason\": \"检查信息采集明确。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 4,\n    \"evidence\": \"医生针对患者对疼痛敏感的描述，详细询问了疼痛的各种诱发动作（转身、咳嗽、衣服摩擦感等）。\",\n    \"reason\": \"医生能够顺着患者对症状的细微描述进行深入追问，体现了对症状敏感型患者的适配，但在情感安抚上略显平淡。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者描述疼痛时使用了“钻心”、“过电”、“火烧火燎”、“不敢大声喘气”、“衣服蹭着都难受”等极其细腻且带有情绪色彩的词汇。\",\n    \"reason\": \"患者的表现高度符合症状敏感型人格，对身体感受的描述非常精细且伴有明显的焦虑感。\"\n  },\n  \"major_missed_items\": [\n    \"药物过敏史\",\n    \"心血管危险信号（胸闷、心悸、大汗）\",\n    \"既往手术史、结核史、肿瘤史\",\n    \"当前药物的具体剂量与疗效评估\",\n    \"神经系统感觉减退或麻木的询问\"\n  ],\n  \"strengths\": [\n    \"疼痛性质和诱发因素的问诊非常细致\",\n    \"鉴别诊断意识强，覆盖了带状疱疹、胸膜炎、脊柱病变等多个方向\",\n    \"对疼痛的解剖分布（沿肋间放射）确认清晰\"\n  ],\n  \"weaknesses\": [\n    \"严重遗漏用药安全相关的过敏史询问\",\n    \"对急症危险信号的排查不够全面\",\n    \"既往史采集存在盲区（手术、肿瘤等）\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_1404",
+    "dialogue_id": "2018_1404__symptom_focused_sensitive",
+    "disease": "肋间神经痛",
+    "persona": "symptom_focused_sensitive",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问：疼痛的具体位置在哪里？疼起来的时候是什么感觉，比如是像针扎一样、像电击一样，还是火辣辣的疼？第2轮医生询问：这种疼痛出现多久了？",
+        "reason": "医生明确询问了起病时间、具体部位以及疼痛性质（电击、针刺、烧灼感）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "伴随症状",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮医生询问：在你感到疼痛的这个部位，皮肤表面有没有出现过成群的小水泡、红疹？",
+        "reason": "医生明确询问了皮疹和水疱情况，用于排除带状疱疹。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "对话中仅在第1轮提到喘气，第6轮提到发烧和全身没劲。",
+        "reason": "医生未询问胸闷、心悸、大汗淋漓等关键急症危险信号，也未明确询问是否放射至左肩部。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R004",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮医生询问：平时在转身、咳嗽或者是打喷嚏的时候，这种疼痛会不会明显加重？",
+        "reason": "医生明确询问了诱发或加重疼痛的动作（咳嗽、打喷嚏、转动身体）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第3轮询问了外伤，第6轮询问了脊柱疼痛僵硬，第10轮询问了高血压糖尿病。",
+        "reason": "医生虽然询问了外伤和脊柱症状，但未询问胸部手术史、脊柱结核或肿瘤病史。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R006",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第5轮医生询问：这段时间你为了缓解疼痛有没有自己买过什么药吃？",
+        "reason": "医生虽然询问了用药情况，但在患者列举了加巴喷丁、甲钴胺等药物后，未进一步追问具体的剂量、时长及止痛效果。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R007",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第9轮医生询问：有没有拍过胸片或者做过胸部的CT检查？",
+        "reason": "医生明确询问了胸部影像学检查情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第8轮医生询问：在这段疼痛开始之前，你有没有过感冒、咳嗽，或者患过肺炎、胸膜炎之类的疾病？",
+        "reason": "医生询问了受凉感冒及相关呼吸道感染史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "对话中患者在第3轮主动提到了皮肤敏感，但医生未主动询问。",
+        "reason": "医生未主动询问是否存在感觉减退、麻木或蚁行感等神经受累体征。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R010",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "整段对话未提及过敏史。",
+        "reason": "医生完全遗漏了对药物过敏史的询问。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "医生在第1、2轮明确了疼痛部位、性质和持续时间。",
+        "reason": "主诉信息采集完整。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "医生询问了疼痛的性质（电击样等）、放射路径（第7轮）以及加重因素（第4轮）。",
+        "reason": "对神经痛的特征描述采集非常详细。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 1,
+        "evidence": "询问了呼吸影响和发热，但未涉及心血管相关的危险信号。",
+        "reason": "部分覆盖，但缺失了排除心源性胸痛的关键信号询问。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "通过询问皮疹排除带状疱疹，询问呼吸道病史排除胸膜炎，询问脊柱症状排除脊柱病变。",
+        "reason": "鉴别诊断思路清晰且覆盖面广。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 1,
+        "evidence": "询问了外伤史和慢性病史（高血压、糖尿病）。",
+        "reason": "覆盖了部分风险因素，但遗漏了手术、结核、肿瘤等重要病史。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "询问了当前用药情况。",
+        "reason": "仅了解了用药种类，未深入了解剂量效果，且完全未问过敏史。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 1,
+        "evidence": "询问了近期感染史。",
+        "reason": "未涉及劳累、压力等诱发因素。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "第9轮明确询问了影像学检查（胸片、CT）。",
+        "reason": "检查信息采集明确。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 4,
+      "evidence": "医生针对患者对疼痛敏感的描述，详细询问了疼痛的各种诱发动作（转身、咳嗽、衣服摩擦感等）。",
+      "reason": "医生能够顺着患者对症状的细微描述进行深入追问，体现了对症状敏感型患者的适配，但在情感安抚上略显平淡。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者描述疼痛时使用了“钻心”、“过电”、“火烧火燎”、“不敢大声喘气”、“衣服蹭着都难受”等极其细腻且带有情绪色彩的词汇。",
+      "reason": "患者的表现高度符合症状敏感型人格，对身体感受的描述非常精细且伴有明显的焦虑感。"
+    },
+    "major_missed_items": [
+      "药物过敏史",
+      "心血管危险信号（胸闷、心悸、大汗）",
+      "既往手术史、结核史、肿瘤史",
+      "当前药物的具体剂量与疗效评估",
+      "神经系统感觉减退或麻木的询问"
+    ],
+    "strengths": [
+      "疼痛性质和诱发因素的问诊非常细致",
+      "鉴别诊断意识强，覆盖了带状疱疹、胸膜炎、脊柱病变等多个方向",
+      "对疼痛的解剖分布（沿肋间放射）确认清晰"
+    ],
+    "weaknesses": [
+      "严重遗漏用药安全相关的过敏史询问",
+      "对急症危险信号的排查不够全面",
+      "既往史采集存在盲区（手术、肿瘤等）"
+    ],
+    "judge_confidence": 0.95
+  }
+}

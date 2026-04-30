@@ -1,0 +1,185 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_16162\",\n  \"dialogue_id\": \"2018_16162__limited_knowledge_plain\",\n  \"disease\": \"细菌性阴道炎\",\n  \"persona\": \"limited_knowledge_plain\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮：我想先了解一下你目前白带的情况，是否有明显的鱼腥味或者外阴瘙痒、灼痛感？第3轮：用药这几天白带异味和量有没有稍微好转一些？\",\n      \"reason\": \"医生在第1轮询问了分泌物的气味、瘙痒感，并在第3轮跟进了用药后的缓解情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮：另外，目前有怀孕或者备孕的计划吗？\",\n      \"reason\": \"医生明确询问了患者的妊娠及备孕状态。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第10轮：除了刚才说的白带问题，你平时会有下腹部坠胀或者隐隐作痛的感觉吗？\",\n      \"reason\": \"医生询问了下腹痛这一关键危险信号，用于排除盆腔炎等并发症。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第1轮：是否有明显的鱼腥味或者外阴瘙痒、灼痛感？\",\n      \"reason\": \"医生虽然询问了灼痛感，但未询问分泌物是否呈“豆腐渣样”或“凝乳状”，这是鉴别VVC的关键特征。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第8轮：你刚才提到这个病总是反反复复，请问最近一年里大概发作过几次？\",\n      \"reason\": \"医生明确询问了过去一年内的发作频率，有助于判断是否为复发性阴道炎。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第6轮：你对甲硝唑或者其他药物有过敏史吗？\",\n      \"reason\": \"医生明确询问了针对首选药物甲硝唑的过敏史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮：另外，你最近这段时间有没有性生活，或者平时有没有频繁冲洗阴道内部的习惯？\",\n      \"reason\": \"医生询问了阴道冲洗习惯，这是BV的重要诱因。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第9轮：这次发作，你去医院化验过白带吗？化验单上有没有提到“线索细胞”阳性，或者是清洁度、pH值的情况？\",\n      \"reason\": \"医生询问了近期的实验室检查结果及具体指标。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"伴随症状\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮：除了白带的情况，你最近排尿时有没有尿频、尿急或刺痛的感觉？\",\n      \"reason\": \"医生询问了尿路刺激症状以评估合并感染情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"对话中未提及饮酒史或提醒患者在使用甲硝唑期间禁酒。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮询问症状，第2轮询问持续时间，第3轮询问缓解情况。\",\n      \"reason\": \"医生对主诉的发生时间、性质及治疗反应进行了充分澄清。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第1轮询问颜色、气味、瘙痒、灼痛；第4轮询问与月经周期的关系。\",\n      \"reason\": \"对分泌物的特征及诱发/加重因素（月经）进行了详细询问。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"第10轮询问下腹部坠胀或隐痛。\",\n      \"reason\": \"询问了腹痛以排除盆腔炎等严重情况。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"第1轮询问了灼痛感，第5轮询问了尿路症状。\",\n      \"reason\": \"虽然询问了部分鉴别症状，但遗漏了对VVC具有高度鉴别意义的“豆腐渣样”性状描述。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"第6轮询问血糖及慢性病，第8轮询问复发频率。\",\n      \"reason\": \"覆盖了糖尿病等易感因素及复发史。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 2,\n      \"evidence\": \"第6轮询问过敏史，第7轮询问近期抗生素使用史。\",\n      \"reason\": \"全面询问了过敏史及可能影响菌群的近期用药史。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"第4轮询问性生活及冲洗习惯，第7轮询问避孕方式，第10轮询问伴侣症状。\",\n      \"reason\": \"社会生活史询问非常全面，涵盖了诱因、避孕及伴侣情况。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"第9轮询问白带常规及具体指标（线索细胞、pH）。\",\n      \"reason\": \"明确询问了实验室检查结果。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 4,\n    \"evidence\": \"医生在第9轮询问线索细胞时，虽然使用了专业术语，但结合了“化验单上有没有提到”这一语境，并在患者表示不懂后未强行要求。\",\n    \"reason\": \"医生整体问诊逻辑清晰，语言通俗，但在询问实验室指标时对医学知识有限型患者来说稍显专业，不过整体适配度良好。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者使用“腥臭味”、“灰白灰白”、“火辣辣”等生活化词汇，并直言“你说的那些细胞、酸碱度什么的，我也不太懂”。\",\n    \"reason\": \"患者表现完全符合医学知识有限型的设定，描述准确但非专业化。\"\n  },\n  \"major_missed_items\": [\n    \"未询问分泌物是否呈豆腐渣样（用于鉴别VVC）\",\n    \"未询问或提醒甲硝唑使用期间的禁酒要求（双硫仑样反应风险）\"\n  ],\n  \"strengths\": [\n    \"问诊结构非常完整，涵盖了从症状到诱因、从既往史到社会生活史的各个方面。\",\n    \"对复发频率的询问非常到位，这对于BV的治疗方案选择至关重要。\",\n    \"关注了伴侣症状和避孕方式，体现了妇科问诊的全面性。\"\n  ],\n  \"weaknesses\": [\n    \"鉴别诊断中缺失了对分泌物物理性状（豆腐渣样）的询问。\",\n    \"缺乏用药安全相关的禁酒提醒。\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_16162",
+    "dialogue_id": "2018_16162__limited_knowledge_plain",
+    "disease": "细菌性阴道炎",
+    "persona": "limited_knowledge_plain",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮：我想先了解一下你目前白带的情况，是否有明显的鱼腥味或者外阴瘙痒、灼痛感？第3轮：用药这几天白带异味和量有没有稍微好转一些？",
+        "reason": "医生在第1轮询问了分泌物的气味、瘙痒感，并在第3轮跟进了用药后的缓解情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "特殊人群因素",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮：另外，目前有怀孕或者备孕的计划吗？",
+        "reason": "医生明确询问了患者的妊娠及备孕状态。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第10轮：除了刚才说的白带问题，你平时会有下腹部坠胀或者隐隐作痛的感觉吗？",
+        "reason": "医生询问了下腹痛这一关键危险信号，用于排除盆腔炎等并发症。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第1轮：是否有明显的鱼腥味或者外阴瘙痒、灼痛感？",
+        "reason": "医生虽然询问了灼痛感，但未询问分泌物是否呈“豆腐渣样”或“凝乳状”，这是鉴别VVC的关键特征。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R005",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第8轮：你刚才提到这个病总是反反复复，请问最近一年里大概发作过几次？",
+        "reason": "医生明确询问了过去一年内的发作频率，有助于判断是否为复发性阴道炎。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第6轮：你对甲硝唑或者其他药物有过敏史吗？",
+        "reason": "医生明确询问了针对首选药物甲硝唑的过敏史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "社会生活/暴露因素",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮：另外，你最近这段时间有没有性生活，或者平时有没有频繁冲洗阴道内部的习惯？",
+        "reason": "医生询问了阴道冲洗习惯，这是BV的重要诱因。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第9轮：这次发作，你去医院化验过白带吗？化验单上有没有提到“线索细胞”阳性，或者是清洁度、pH值的情况？",
+        "reason": "医生询问了近期的实验室检查结果及具体指标。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "伴随症状",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮：除了白带的情况，你最近排尿时有没有尿频、尿急或刺痛的感觉？",
+        "reason": "医生询问了尿路刺激症状以评估合并感染情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "对话中未提及饮酒史或提醒患者在使用甲硝唑期间禁酒。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮询问症状，第2轮询问持续时间，第3轮询问缓解情况。",
+        "reason": "医生对主诉的发生时间、性质及治疗反应进行了充分澄清。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第1轮询问颜色、气味、瘙痒、灼痛；第4轮询问与月经周期的关系。",
+        "reason": "对分泌物的特征及诱发/加重因素（月经）进行了详细询问。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "第10轮询问下腹部坠胀或隐痛。",
+        "reason": "询问了腹痛以排除盆腔炎等严重情况。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "第1轮询问了灼痛感，第5轮询问了尿路症状。",
+        "reason": "虽然询问了部分鉴别症状，但遗漏了对VVC具有高度鉴别意义的“豆腐渣样”性状描述。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "第6轮询问血糖及慢性病，第8轮询问复发频率。",
+        "reason": "覆盖了糖尿病等易感因素及复发史。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 2,
+        "evidence": "第6轮询问过敏史，第7轮询问近期抗生素使用史。",
+        "reason": "全面询问了过敏史及可能影响菌群的近期用药史。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "第4轮询问性生活及冲洗习惯，第7轮询问避孕方式，第10轮询问伴侣症状。",
+        "reason": "社会生活史询问非常全面，涵盖了诱因、避孕及伴侣情况。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "第9轮询问白带常规及具体指标（线索细胞、pH）。",
+        "reason": "明确询问了实验室检查结果。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 4,
+      "evidence": "医生在第9轮询问线索细胞时，虽然使用了专业术语，但结合了“化验单上有没有提到”这一语境，并在患者表示不懂后未强行要求。",
+      "reason": "医生整体问诊逻辑清晰，语言通俗，但在询问实验室指标时对医学知识有限型患者来说稍显专业，不过整体适配度良好。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者使用“腥臭味”、“灰白灰白”、“火辣辣”等生活化词汇，并直言“你说的那些细胞、酸碱度什么的，我也不太懂”。",
+      "reason": "患者表现完全符合医学知识有限型的设定，描述准确但非专业化。"
+    },
+    "major_missed_items": [
+      "未询问分泌物是否呈豆腐渣样（用于鉴别VVC）",
+      "未询问或提醒甲硝唑使用期间的禁酒要求（双硫仑样反应风险）"
+    ],
+    "strengths": [
+      "问诊结构非常完整，涵盖了从症状到诱因、从既往史到社会生活史的各个方面。",
+      "对复发频率的询问非常到位，这对于BV的治疗方案选择至关重要。",
+      "关注了伴侣症状和避孕方式，体现了妇科问诊的全面性。"
+    ],
+    "weaknesses": [
+      "鉴别诊断中缺失了对分泌物物理性状（豆腐渣样）的询问。",
+      "缺乏用药安全相关的禁酒提醒。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

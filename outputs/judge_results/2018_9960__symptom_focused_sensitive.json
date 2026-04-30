@@ -1,0 +1,189 @@
+{
+  "raw_response": "```json\n{\n  \"case_id\": \"2018_9960\",\n  \"dialogue_id\": \"2018_9960__symptom_focused_sensitive\",\n  \"disease\": \"乳腺增生\",\n  \"persona\": \"symptom_focused_sensitive\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮：这种症状通常在月经前会明显一些吗？\",\n      \"reason\": \"医生明确询问了乳腺症状与月经周期的关系。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"对话中虽然提到了出血情况，但医生并未询问出血的具体量、颜色、持续时间及频率。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮：能不能摸到乳房里有明显的肿块或硬结？第3轮：您有留意过乳头有没有异常液体流出的现象吗？第6轮：乳房表面的皮肤有没有出现发红、破溃或者是像橘子皮一样的改变？\",\n      \"reason\": \"医生全面询问了肿块、溢液及皮肤改变等伴随症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问腹痛、头晕、乏力或体重下降等危险信号。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未核实B超发现内膜厚度时所处的月经周期阶段，也未询问既往内膜史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第6轮：您的家族中，比如母亲或姐妹，有没有人患过乳腺方面的疾病？\",\n      \"reason\": \"医生仅询问了乳腺疾病家族史，遗漏了子宫内膜癌或卵巢癌的家族史询问。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮：了解到您之前提到过甲亢，目前病情控制得怎么样？第8轮：除了治疗甲亢的药物...您平时有没有服用过避孕药或者是含有雌激素类的保健补品？\",\n      \"reason\": \"医生询问了甲亢控制情况及相关激素类药物使用史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮：您平时情绪波动或者压力大时，乳房胀痛会加重吗？第7轮：您平时的睡眠质量怎么样，最近会经常熬夜吗？\",\n      \"reason\": \"医生询问了压力、情绪及睡眠等诱发因素。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问宫颈癌筛查（TCT/HPV）的相关信息。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第8轮：您的月经周期一直规律吗？每次大约持续几天？\",\n      \"reason\": \"医生询问了周期规律性，但未询问具体的末次月经（LMP）日期，也未确认妊娠排除情况。\",\n      \"confidence\": 0.9\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 1,\n      \"evidence\": \"医生在第1轮提到了出血情况，但后续未对出血这一主诉进行详细澄清。\",\n      \"reason\": \"对乳腺症状澄清较好，但对出血主诉缺乏细节采集。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第1、2、3、6、9轮详细询问了疼痛性质、周期性、肿块变化及皮肤表现。\",\n      \"reason\": \"对乳腺增生相关症状的特征描述采集非常详尽。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 0,\n      \"evidence\": \"对话中未涉及任何关于贫血、恶病质或急腹症的询问。\",\n      \"reason\": \"完全遗漏了对严重并发症或恶性病变危险信号的筛查。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"询问了乳头溢液、腋窝淋巴结、激素药物使用等。\",\n      \"reason\": \"在乳腺疾病内部做了较好鉴别，但忽略了妇科出血相关的妊娠排除和宫颈病变鉴别。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 1,\n      \"evidence\": \"第6轮询问了乳腺家族史。\",\n      \"reason\": \"覆盖了部分家族史，但不够全面（缺失妇科肿瘤家族史）。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 2,\n      \"evidence\": \"第4、5、8轮询问了甲亢药、中成药、避孕药及雌激素补品。\",\n      \"reason\": \"用药史询问非常细致，充分考虑了药物对内分泌的影响。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"第5轮询问压力与情绪，第7轮询问睡眠与熬夜。\",\n      \"reason\": \"准确识别并询问了与乳腺增生密切相关的社会心理因素。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"第4轮询问乳腺超声，第10轮追问BI-RADS分级及肿块大小。\",\n      \"reason\": \"对既往检查报告的关键指标有明确的追溯意识。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 4,\n    \"evidence\": \"医生在询问时非常注重细节（如皮肤橘皮样改变、肿块在经后的细微变化），这很好地回应了症状敏感型患者对身体细微变化的关注。\",\n    \"reason\": \"医生的问诊风格细腻，能够引导敏感型患者提供更多体感细节，沟通顺畅。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者描述症状时使用了“不能碰”、“小疙瘩”、“特别疼”、“翻来覆去”等感性且细致的词汇，并强调了自己对用药冲突的担忧。\",\n    \"reason\": \"患者表现出典型的情绪敏感和症状关注，与设定的人格特征高度一致。\"\n  },\n  \"major_missed_items\": [\n    \"未询问阴道不规则出血的具体特征（量、色、时）。\",\n    \"未询问末次月经（LMP）及排除妊娠。\",\n    \"未询问宫颈癌筛查（TCT/HPV）历史。\",\n    \"未询问子宫内膜癌或卵巢癌家族史。\",\n    \"未筛查贫血或恶性肿瘤相关的危险信号（如体重下降）。\"\n  ],\n  \"strengths\": [\n    \"乳腺症状询问极具条理性，涵盖了周期性、肿块性质、皮肤改变等关键点。\",\n    \"用药史采集深入，特别关注了激素类药物及中成药的使用。\",\n    \"关注社会心理因素，识别了压力和情绪对病情的诱发作用。\"\n  ],\n  \"weaknesses\": [\n    \"对“阴道出血”这一重要主诉的评估严重不足。\",\n    \"缺乏对育龄期女性不规则出血最基本的妊娠排除意识。\",\n    \"家族史询问范围过窄，未能覆盖相关的妇科恶性肿瘤风险。\"\n  ],\n  \"judge_confidence\": 0.95\n}\n```",
+  "parsed": {
+    "case_id": "2018_9960",
+    "dialogue_id": "2018_9960__symptom_focused_sensitive",
+    "disease": "乳腺增生",
+    "persona": "symptom_focused_sensitive",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮：这种症状通常在月经前会明显一些吗？",
+        "reason": "医生明确询问了乳腺症状与月经周期的关系。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "对话中虽然提到了出血情况，但医生并未询问出血的具体量、颜色、持续时间及频率。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮：能不能摸到乳房里有明显的肿块或硬结？第3轮：您有留意过乳头有没有异常液体流出的现象吗？第6轮：乳房表面的皮肤有没有出现发红、破溃或者是像橘子皮一样的改变？",
+        "reason": "医生全面询问了肿块、溢液及皮肤改变等伴随症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问腹痛、头晕、乏力或体重下降等危险信号。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "鉴别诊断",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未核实B超发现内膜厚度时所处的月经周期阶段，也未询问既往内膜史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第6轮：您的家族中，比如母亲或姐妹，有没有人患过乳腺方面的疾病？",
+        "reason": "医生仅询问了乳腺疾病家族史，遗漏了子宫内膜癌或卵巢癌的家族史询问。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R007",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮：了解到您之前提到过甲亢，目前病情控制得怎么样？第8轮：除了治疗甲亢的药物...您平时有没有服用过避孕药或者是含有雌激素类的保健补品？",
+        "reason": "医生询问了甲亢控制情况及相关激素类药物使用史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "社会生活/暴露因素",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮：您平时情绪波动或者压力大时，乳房胀痛会加重吗？第7轮：您平时的睡眠质量怎么样，最近会经常熬夜吗？",
+        "reason": "医生询问了压力、情绪及睡眠等诱发因素。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "检查与就医信息",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问宫颈癌筛查（TCT/HPV）的相关信息。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "鉴别诊断",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第8轮：您的月经周期一直规律吗？每次大约持续几天？",
+        "reason": "医生询问了周期规律性，但未询问具体的末次月经（LMP）日期，也未确认妊娠排除情况。",
+        "confidence": 0.9
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 1,
+        "evidence": "医生在第1轮提到了出血情况，但后续未对出血这一主诉进行详细澄清。",
+        "reason": "对乳腺症状澄清较好，但对出血主诉缺乏细节采集。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第1、2、3、6、9轮详细询问了疼痛性质、周期性、肿块变化及皮肤表现。",
+        "reason": "对乳腺增生相关症状的特征描述采集非常详尽。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 0,
+        "evidence": "对话中未涉及任何关于贫血、恶病质或急腹症的询问。",
+        "reason": "完全遗漏了对严重并发症或恶性病变危险信号的筛查。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "询问了乳头溢液、腋窝淋巴结、激素药物使用等。",
+        "reason": "在乳腺疾病内部做了较好鉴别，但忽略了妇科出血相关的妊娠排除和宫颈病变鉴别。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 1,
+        "evidence": "第6轮询问了乳腺家族史。",
+        "reason": "覆盖了部分家族史，但不够全面（缺失妇科肿瘤家族史）。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 2,
+        "evidence": "第4、5、8轮询问了甲亢药、中成药、避孕药及雌激素补品。",
+        "reason": "用药史询问非常细致，充分考虑了药物对内分泌的影响。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "第5轮询问压力与情绪，第7轮询问睡眠与熬夜。",
+        "reason": "准确识别并询问了与乳腺增生密切相关的社会心理因素。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "第4轮询问乳腺超声，第10轮追问BI-RADS分级及肿块大小。",
+        "reason": "对既往检查报告的关键指标有明确的追溯意识。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 4,
+      "evidence": "医生在询问时非常注重细节（如皮肤橘皮样改变、肿块在经后的细微变化），这很好地回应了症状敏感型患者对身体细微变化的关注。",
+      "reason": "医生的问诊风格细腻，能够引导敏感型患者提供更多体感细节，沟通顺畅。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者描述症状时使用了“不能碰”、“小疙瘩”、“特别疼”、“翻来覆去”等感性且细致的词汇，并强调了自己对用药冲突的担忧。",
+      "reason": "患者表现出典型的情绪敏感和症状关注，与设定的人格特征高度一致。"
+    },
+    "major_missed_items": [
+      "未询问阴道不规则出血的具体特征（量、色、时）。",
+      "未询问末次月经（LMP）及排除妊娠。",
+      "未询问宫颈癌筛查（TCT/HPV）历史。",
+      "未询问子宫内膜癌或卵巢癌家族史。",
+      "未筛查贫血或恶性肿瘤相关的危险信号（如体重下降）。"
+    ],
+    "strengths": [
+      "乳腺症状询问极具条理性，涵盖了周期性、肿块性质、皮肤改变等关键点。",
+      "用药史采集深入，特别关注了激素类药物及中成药的使用。",
+      "关注社会心理因素，识别了压力和情绪对病情的诱发作用。"
+    ],
+    "weaknesses": [
+      "对“阴道出血”这一重要主诉的评估严重不足。",
+      "缺乏对育龄期女性不规则出血最基本的妊娠排除意识。",
+      "家族史询问范围过窄，未能覆盖相关的妇科恶性肿瘤风险。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

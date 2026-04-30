@@ -1,0 +1,187 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_15822\",\n  \"dialogue_id\": \"2018_15822__anxious_worried\",\n  \"disease\": \"气虚血瘀\",\n  \"persona\": \"anxious_worried\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮：医生：您好，结合您之前气虚血瘀的诊断，请问您目前最主要的不舒服是什么？比如是否有明显的乏力、心慌胸闷，或者身体某个部位的疼痛感？\",\n      \"reason\": \"医生明确询问了患者目前最主要的自觉症状（乏力、心慌、胸闷等），虽然未明确询问病程总时长，但对症状特征进行了初步界定。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生在整个对话中完全没有询问月经周期、经期天数及经量，作为妇科病例，这是严重的遗漏。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问经血颜色及是否有血块，未能通过妇科特征验证“血瘀”证。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮：医生：除了刚才说的这些，您平时活动后会不会觉得气不够用、特别容易出汗？第7轮：医生：您照镜子时，面色看起来是红润的，还是显得有些苍白或发暗？\",\n      \"reason\": \"医生询问了气短（气不够用）、自汗（容易出汗）及面色，涵盖了气虚的典型全身表现。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问非经期阴道出血、剧烈腹痛等妇科急症风险。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮：医生：除了胸闷，胸口有没有那种像针刺一样的疼痛，或者感觉痛感往肩膀、后背扩散的情况？\",\n      \"reason\": \"医生询问了疼痛是否为针刺样，这是辨别血瘀证（刺痛、固定）的关键特征。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第5轮：医生：您之前服用的黄芪颗粒和振源胶囊最近还在坚持吃吗？\",\n      \"reason\": \"医生仅询问了是否在坚持服药，未主动询问服药后的效果及是否有不良反应。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问备孕、怀孕或哺乳情况，对于妇科活血化瘀药物的使用存在安全隐患。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第6轮：医生：另外，最近有没有去医院做过心电图或者是抽血检查过血脂、心肌酶之类的？\",\n      \"reason\": \"医生询问了心内科相关检查，但完全遗漏了Rubric要求的妇科超声或血常规检查。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮：医生：...还是在休息或情绪波动时也会出现？第9轮：医生：...是更喜欢喝温热的水还是凉水？第10轮：医生：您平时有抽烟或饮酒的习惯吗？\",\n      \"reason\": \"医生询问了情绪波动、饮水喜好（饮食习惯）及烟酒嗜好。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮医生询问主要不舒服，第3轮询问发作持续时间。\",\n      \"reason\": \"医生清晰地识别并澄清了患者的主要症状及其发作特点。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第2轮问诱因，第3轮问疼痛性质，第8轮问昼夜规律。\",\n      \"reason\": \"医生对症状的诱因、性质、缓解方式及昼夜节律进行了详细询问。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 0,\n      \"evidence\": \"未询问妇科相关急症。\",\n      \"reason\": \"医生完全忽略了妇科领域的危险信号排查。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"第3轮询问刺痛及放射痛，第9轮询问水肿。\",\n      \"reason\": \"医生尝试通过疼痛性质和伴随症状进行鉴别，但方向偏向心内科，缺乏妇科鉴别。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"第5轮询问基础病史，第10轮询问家族史。\",\n      \"reason\": \"医生对既往病史和家族遗传风险进行了全面覆盖。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"第5轮询问了既往用药情况。\",\n      \"reason\": \"询问了用药史，但未询问药物过敏史。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"询问了情绪、烟酒、饮食习惯及睡眠。\",\n      \"reason\": \"社会生活史询问较为全面。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 1,\n      \"evidence\": \"第6轮询问了心电图和血化验。\",\n      \"reason\": \"询问了检查信息，但与妇科专科检查无关。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 2,\n    \"evidence\": \"患者多次表达“担心心脏病”、“心里不踏实”、“怕出意外”，医生仅在第8轮开头说了一句“明白您的担忧”，随后继续机械问诊。\",\n    \"reason\": \"医生未能有效应对焦虑担忧型患者的情绪诉求。面对患者对心脏病的极度恐惧，医生没有进行必要的解释或安慰，问诊过程显得较为冷漠，未能缓解患者的焦虑。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者在每一轮对话中都表现出对病情的过度担忧，如“担心心脏病”、“血管堵得很严重”、“会不会出意外”，完全符合焦虑担忧型人格。\",\n    \"reason\": \"模拟患者的人格特征极其鲜明且贯穿始终，语言风格高度一致。\"\n  },\n  \"major_missed_items\": [\n    \"未询问月经史（周期、经期、经量、经色、血块）\",\n    \"未询问妇科急症信号（非经期出血、剧烈腹痛）\",\n    \"未询问特殊生理时期（备孕、妊娠、哺乳）\",\n    \"未询问妇科专科检查（如妇科B超）\"\n  ],\n  \"strengths\": [\n    \"对气虚血瘀的全身症状（气短、自汗、面色、舌象、脉络）询问较为细致\",\n    \"病史采集完整，包含了基础病、家族史和生活习惯\"\n  ],\n  \"weaknesses\": [\n    \"严重偏离科室背景，作为妇科医生完全未触及妇科核心问诊内容\",\n    \"缺乏对焦虑患者的情绪支持\",\n    \"未询问药物过敏史及用药反馈\"\n  ],\n  \"judge_confidence\": 1.0\n}",
+  "parsed": {
+    "case_id": "2018_15822",
+    "dialogue_id": "2018_15822__anxious_worried",
+    "disease": "气虚血瘀",
+    "persona": "anxious_worried",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮：医生：您好，结合您之前气虚血瘀的诊断，请问您目前最主要的不舒服是什么？比如是否有明显的乏力、心慌胸闷，或者身体某个部位的疼痛感？",
+        "reason": "医生明确询问了患者目前最主要的自觉症状（乏力、心慌、胸闷等），虽然未明确询问病程总时长，但对症状特征进行了初步界定。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生在整个对话中完全没有询问月经周期、经期天数及经量，作为妇科病例，这是严重的遗漏。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问经血颜色及是否有血块，未能通过妇科特征验证“血瘀”证。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮：医生：除了刚才说的这些，您平时活动后会不会觉得气不够用、特别容易出汗？第7轮：医生：您照镜子时，面色看起来是红润的，还是显得有些苍白或发暗？",
+        "reason": "医生询问了气短（气不够用）、自汗（容易出汗）及面色，涵盖了气虚的典型全身表现。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问非经期阴道出血、剧烈腹痛等妇科急症风险。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮：医生：除了胸闷，胸口有没有那种像针刺一样的疼痛，或者感觉痛感往肩膀、后背扩散的情况？",
+        "reason": "医生询问了疼痛是否为针刺样，这是辨别血瘀证（刺痛、固定）的关键特征。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第5轮：医生：您之前服用的黄芪颗粒和振源胶囊最近还在坚持吃吗？",
+        "reason": "医生仅询问了是否在坚持服药，未主动询问服药后的效果及是否有不良反应。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R008",
+        "category": "特殊人群因素",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问备孕、怀孕或哺乳情况，对于妇科活血化瘀药物的使用存在安全隐患。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第6轮：医生：另外，最近有没有去医院做过心电图或者是抽血检查过血脂、心肌酶之类的？",
+        "reason": "医生询问了心内科相关检查，但完全遗漏了Rubric要求的妇科超声或血常规检查。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮：医生：...还是在休息或情绪波动时也会出现？第9轮：医生：...是更喜欢喝温热的水还是凉水？第10轮：医生：您平时有抽烟或饮酒的习惯吗？",
+        "reason": "医生询问了情绪波动、饮水喜好（饮食习惯）及烟酒嗜好。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮医生询问主要不舒服，第3轮询问发作持续时间。",
+        "reason": "医生清晰地识别并澄清了患者的主要症状及其发作特点。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第2轮问诱因，第3轮问疼痛性质，第8轮问昼夜规律。",
+        "reason": "医生对症状的诱因、性质、缓解方式及昼夜节律进行了详细询问。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 0,
+        "evidence": "未询问妇科相关急症。",
+        "reason": "医生完全忽略了妇科领域的危险信号排查。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "第3轮询问刺痛及放射痛，第9轮询问水肿。",
+        "reason": "医生尝试通过疼痛性质和伴随症状进行鉴别，但方向偏向心内科，缺乏妇科鉴别。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "第5轮询问基础病史，第10轮询问家族史。",
+        "reason": "医生对既往病史和家族遗传风险进行了全面覆盖。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "第5轮询问了既往用药情况。",
+        "reason": "询问了用药史，但未询问药物过敏史。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "询问了情绪、烟酒、饮食习惯及睡眠。",
+        "reason": "社会生活史询问较为全面。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 1,
+        "evidence": "第6轮询问了心电图和血化验。",
+        "reason": "询问了检查信息，但与妇科专科检查无关。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 2,
+      "evidence": "患者多次表达“担心心脏病”、“心里不踏实”、“怕出意外”，医生仅在第8轮开头说了一句“明白您的担忧”，随后继续机械问诊。",
+      "reason": "医生未能有效应对焦虑担忧型患者的情绪诉求。面对患者对心脏病的极度恐惧，医生没有进行必要的解释或安慰，问诊过程显得较为冷漠，未能缓解患者的焦虑。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者在每一轮对话中都表现出对病情的过度担忧，如“担心心脏病”、“血管堵得很严重”、“会不会出意外”，完全符合焦虑担忧型人格。",
+      "reason": "模拟患者的人格特征极其鲜明且贯穿始终，语言风格高度一致。"
+    },
+    "major_missed_items": [
+      "未询问月经史（周期、经期、经量、经色、血块）",
+      "未询问妇科急症信号（非经期出血、剧烈腹痛）",
+      "未询问特殊生理时期（备孕、妊娠、哺乳）",
+      "未询问妇科专科检查（如妇科B超）"
+    ],
+    "strengths": [
+      "对气虚血瘀的全身症状（气短、自汗、面色、舌象、脉络）询问较为细致",
+      "病史采集完整，包含了基础病、家族史和生活习惯"
+    ],
+    "weaknesses": [
+      "严重偏离科室背景，作为妇科医生完全未触及妇科核心问诊内容",
+      "缺乏对焦虑患者的情绪支持",
+      "未询问药物过敏史及用药反馈"
+    ],
+    "judge_confidence": 1.0
+  }
+}

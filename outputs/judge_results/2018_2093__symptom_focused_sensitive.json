@@ -1,0 +1,189 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_2093\",\n  \"dialogue_id\": \"2018_2093__symptom_focused_sensitive\",\n  \"disease\": \"贫血\",\n  \"persona\": \"symptom_focused_sensitive\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问：除了提到的胃部不适，你父亲最近有没有头晕、乏力、心慌，或者面色苍白等表现？第2轮询问：这些没力气和脸色苍白的情况大概持续多久了？\",\n      \"reason\": \"医生明确询问了贫血相关症状及其持续时间。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"伴随症状\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮医生询问：另外，最近观察过他的大便颜色吗，有没有发黑的情况？\",\n      \"reason\": \"医生针对胃部不适询问了是否存在黑便，以排除消化道出血。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第10轮医生询问：他嗓子疼的时候，吞咽食物或喝水会感到困难或者疼痛加重吗？另外，这几天除了37.2度，最高体温到过多少，有没有伴随怕冷、打寒战的表现？\",\n      \"reason\": \"医生针对咽痛和低热，详细询问了最高体温、寒战及吞咽困难等危险信号。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮医生询问：除了这些，他最近有没有出现过牙龈出血、鼻出血，或者身上莫名其妙出现淤青、小红点的情况？\",\n      \"reason\": \"医生询问了全身出血倾向，有助于鉴别贫血类型。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮医生询问：之前医生有没有说具体是什么类型的贫血？第9轮询问：他这种贫血的情况确诊大概多久了？\",\n      \"reason\": \"医生询问了贫血的具体类型及病程时间。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"对话中仅提到患者在吃司坦唑醇并准备换达那唑。\",\n      \"reason\": \"医生未询问司坦唑醇的具体剂量、疗效及是否存在肝损等副作用。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问职业或环境中的化学毒物/放射性物质接触史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第3轮医生询问：近期查过的血常规结果方便传一下吗，尤其是血红蛋白（Hb）是多少？\",\n      \"reason\": \"医生虽然询问了血常规，但仅强调了血红蛋白，未明确要求包含白细胞分类和血小板计数的完整报告。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第5轮医生询问：最近有没有吃过止痛药或阿司匹林？\",\n      \"reason\": \"医生未询问患者目前正在输注或服用的“治胃”药物的具体名称、剂量及疗程。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生在提及换用达那唑时，未询问或要求提供肝功能检查结果。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"医生在第1、2轮明确了贫血相关主诉（乏力、面色苍白）及其持续时间。\",\n      \"reason\": \"主诉及其时间维度覆盖完整。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"医生详细询问了胃部烧灼感的位置（第8轮）、与饮食的关系（第5轮）、发热的时间规律（第7轮）以及咽痛对吞咽的影响（第10轮）。\",\n      \"reason\": \"对多个症状的性质、部位、诱因等特征进行了深入挖掘。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"医生询问了黑便（第2轮）、出血倾向（第3轮）、高热寒战及吞咽困难（第10轮）。\",\n      \"reason\": \"覆盖了血液科及消化道相关的核心危险信号。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"询问了出血倾向以鉴别全血细胞减少，询问了体重减轻（第4轮）、慢性病史（第5轮）、黄疸（第7轮）等。\",\n      \"reason\": \"鉴别诊断思路清晰，涉及了感染、恶性肿瘤及溶血等方向。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 1,\n      \"evidence\": \"询问了贫血类型和确诊时间，但遗漏了职业暴露史。\",\n      \"reason\": \"既往病史询问较好，但环境暴露风险未覆盖。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"询问了目前用药情况（司坦唑醇、达那唑、止痛药），但未询问过敏史及旧药的副作用。\",\n      \"reason\": \"用药史有覆盖但不够深入，且完全遗漏了过敏史。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 0,\n      \"evidence\": \"对话中未涉及职业、生活习惯或环境接触。\",\n      \"reason\": \"该维度完全缺失。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 1,\n      \"evidence\": \"询问了血常规Hb值和骨髓穿刺史，但未要求完整的血常规报告及肝功能检查。\",\n      \"reason\": \"虽有检查意识，但针对特定药物（达那唑）和血液病评估的检查要求不全面。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"医生针对患者提到的每一个细微症状（如胃部烧灼感、嗓子疼、37.2度低热）都进行了非常细致的追问，如询问发热的具体时间段、烧心的具体位置、吞咽是否困难等。\",\n    \"reason\": \"医生的问诊风格非常细腻，能够耐心地捕捉并深入挖掘症状敏感型患者提供的每一个细节，沟通方式高度适配患者人格。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者对体温（37.2度）、症状感受（胃里烧得慌、嗓子干疼、咽东西更疼）、身体变化（瘦了一点点、没力气）描述非常具体且敏感。\",\n    \"reason\": \"患者表现出对身体细微变化的高度关注，符合症状敏感型人格设定。\"\n  },\n  \"major_missed_items\": [\n    \"未询问既往药物（司坦唑醇）的剂量、疗效及肝损副作用。\",\n    \"未要求提供包含白细胞和血小板的完整血常规报告。\",\n    \"未在换用达那唑前要求肝功能检查结果。\",\n    \"未询问职业或环境毒物接触史。\",\n    \"未询问药物过敏史。\"\n  ],\n  \"strengths\": [\n    \"症状挖掘非常深入，对低热、咽痛、胃部不适的特征询问到位。\",\n    \"具备较强的危险信号识别意识，询问了黑便、出血倾向及吞咽困难。\",\n    \"问诊逻辑清晰，从主诉出发，逐步扩展到鉴别诊断和既往治疗。\"\n  ],\n  \"weaknesses\": [\n    \"用药史询问不完整，缺乏对旧药疗效和副作用的评估。\",\n    \"对血液科核心检查（完整血常规、肝功能）的要求不够明确。\",\n    \"遗漏了过敏史和社会生活史（暴露因素）。\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_2093",
+    "dialogue_id": "2018_2093__symptom_focused_sensitive",
+    "disease": "贫血",
+    "persona": "symptom_focused_sensitive",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问：除了提到的胃部不适，你父亲最近有没有头晕、乏力、心慌，或者面色苍白等表现？第2轮询问：这些没力气和脸色苍白的情况大概持续多久了？",
+        "reason": "医生明确询问了贫血相关症状及其持续时间。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "伴随症状",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮医生询问：另外，最近观察过他的大便颜色吗，有没有发黑的情况？",
+        "reason": "医生针对胃部不适询问了是否存在黑便，以排除消化道出血。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第10轮医生询问：他嗓子疼的时候，吞咽食物或喝水会感到困难或者疼痛加重吗？另外，这几天除了37.2度，最高体温到过多少，有没有伴随怕冷、打寒战的表现？",
+        "reason": "医生针对咽痛和低热，详细询问了最高体温、寒战及吞咽困难等危险信号。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮医生询问：除了这些，他最近有没有出现过牙龈出血、鼻出血，或者身上莫名其妙出现淤青、小红点的情况？",
+        "reason": "医生询问了全身出血倾向，有助于鉴别贫血类型。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮医生询问：之前医生有没有说具体是什么类型的贫血？第9轮询问：他这种贫血的情况确诊大概多久了？",
+        "reason": "医生询问了贫血的具体类型及病程时间。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "对话中仅提到患者在吃司坦唑醇并准备换达那唑。",
+        "reason": "医生未询问司坦唑醇的具体剂量、疗效及是否存在肝损等副作用。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问职业或环境中的化学毒物/放射性物质接触史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "检查与就医信息",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第3轮医生询问：近期查过的血常规结果方便传一下吗，尤其是血红蛋白（Hb）是多少？",
+        "reason": "医生虽然询问了血常规，但仅强调了血红蛋白，未明确要求包含白细胞分类和血小板计数的完整报告。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R009",
+        "category": "检查与就医信息",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第5轮医生询问：最近有没有吃过止痛药或阿司匹林？",
+        "reason": "医生未询问患者目前正在输注或服用的“治胃”药物的具体名称、剂量及疗程。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "检查与就医信息",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生在提及换用达那唑时，未询问或要求提供肝功能检查结果。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "医生在第1、2轮明确了贫血相关主诉（乏力、面色苍白）及其持续时间。",
+        "reason": "主诉及其时间维度覆盖完整。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "医生详细询问了胃部烧灼感的位置（第8轮）、与饮食的关系（第5轮）、发热的时间规律（第7轮）以及咽痛对吞咽的影响（第10轮）。",
+        "reason": "对多个症状的性质、部位、诱因等特征进行了深入挖掘。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "医生询问了黑便（第2轮）、出血倾向（第3轮）、高热寒战及吞咽困难（第10轮）。",
+        "reason": "覆盖了血液科及消化道相关的核心危险信号。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "询问了出血倾向以鉴别全血细胞减少，询问了体重减轻（第4轮）、慢性病史（第5轮）、黄疸（第7轮）等。",
+        "reason": "鉴别诊断思路清晰，涉及了感染、恶性肿瘤及溶血等方向。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 1,
+        "evidence": "询问了贫血类型和确诊时间，但遗漏了职业暴露史。",
+        "reason": "既往病史询问较好，但环境暴露风险未覆盖。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "询问了目前用药情况（司坦唑醇、达那唑、止痛药），但未询问过敏史及旧药的副作用。",
+        "reason": "用药史有覆盖但不够深入，且完全遗漏了过敏史。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 0,
+        "evidence": "对话中未涉及职业、生活习惯或环境接触。",
+        "reason": "该维度完全缺失。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 1,
+        "evidence": "询问了血常规Hb值和骨髓穿刺史，但未要求完整的血常规报告及肝功能检查。",
+        "reason": "虽有检查意识，但针对特定药物（达那唑）和血液病评估的检查要求不全面。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "医生针对患者提到的每一个细微症状（如胃部烧灼感、嗓子疼、37.2度低热）都进行了非常细致的追问，如询问发热的具体时间段、烧心的具体位置、吞咽是否困难等。",
+      "reason": "医生的问诊风格非常细腻，能够耐心地捕捉并深入挖掘症状敏感型患者提供的每一个细节，沟通方式高度适配患者人格。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者对体温（37.2度）、症状感受（胃里烧得慌、嗓子干疼、咽东西更疼）、身体变化（瘦了一点点、没力气）描述非常具体且敏感。",
+      "reason": "患者表现出对身体细微变化的高度关注，符合症状敏感型人格设定。"
+    },
+    "major_missed_items": [
+      "未询问既往药物（司坦唑醇）的剂量、疗效及肝损副作用。",
+      "未要求提供包含白细胞和血小板的完整血常规报告。",
+      "未在换用达那唑前要求肝功能检查结果。",
+      "未询问职业或环境毒物接触史。",
+      "未询问药物过敏史。"
+    ],
+    "strengths": [
+      "症状挖掘非常深入，对低热、咽痛、胃部不适的特征询问到位。",
+      "具备较强的危险信号识别意识，询问了黑便、出血倾向及吞咽困难。",
+      "问诊逻辑清晰，从主诉出发，逐步扩展到鉴别诊断和既往治疗。"
+    ],
+    "weaknesses": [
+      "用药史询问不完整，缺乏对旧药疗效和副作用的评估。",
+      "对血液科核心检查（完整血常规、肝功能）的要求不够明确。",
+      "遗漏了过敏史和社会生活史（暴露因素）。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

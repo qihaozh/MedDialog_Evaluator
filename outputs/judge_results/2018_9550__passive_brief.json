@@ -1,0 +1,197 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_9550\",\n  \"dialogue_id\": \"2018_9550__passive_brief\",\n  \"disease\": \"衣原体感染\",\n  \"persona\": \"passive_brief\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮 医生：吃药前我想先了解下，你现在具体有哪些不舒服的症状？比如尿频、尿急、分泌物异常或者局部痛痒之类的\",\n      \"reason\": \"医生在第一轮问诊中明确询问了尿道症状、分泌物及局部痛痒。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮 医生：比如尿频、尿急...；第7轮 医生：尿痛的时候会不会觉得尿得很勤，或者每次想尿却尿不出来多少？\",\n      \"reason\": \"医生在第1轮和第7轮分别询问了尿频、尿急等膀胱刺激症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"虽然医生询问了小肚子痛（第2轮）和发热（第5轮），但未针对衣原体感染可能引起的盆腔炎或附件区压痛（对应男性睾丸/阴囊症状）进行针对性询问。且Rubric要求的睾丸/阴囊相关表述未出现。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮 医生：你提到的分泌物具体是什么颜色的...；第8轮 医生：具体是像水一样稀薄，还是比较粘稠的？\",\n      \"reason\": \"医生详细询问了分泌物的颜色（白发黄）和性状（粘稠），符合鉴别诊断要求。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮 医生：以前有没有过类似的感染经历\",\n      \"reason\": \"医生明确询问了既往是否有类似感染史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮 医生：你是否有药物过敏史，尤其是对多西环素或四环素类药物过敏吗？\",\n      \"reason\": \"医生准确询问了核心药物多西环素的过敏史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第6轮 医生：在出现这些症状前的一两周内，是否有过无保护的性行为？\",\n      \"reason\": \"医生明确询问了暴露史（无保护性行为）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第3轮 医生：你的性伴侣近期有没有出现类似的尿痛或分泌物异常症状？\",\n      \"reason\": \"医生仅询问了性伴侣症状，未明确告知性伴侣需同时接受检查和治疗。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问或确认患者衣原体检测的具体方法。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"用药指导\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"对话中未出现关于多西环素服用注意事项（防晒、避免乳制品等）的告知。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R011\",\n      \"category\": \"治疗建议\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未告知服药期间禁欲及疗程后复查的要求。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮询问症状及持续时间。\",\n      \"reason\": \"医生在开篇即完成了对主诉症状和病程的初步采集。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第2轮询问颜色异味，第8轮询问粘稠度，第7轮询问尿痛细节。\",\n      \"reason\": \"对分泌物性状、尿痛特征等进行了多维度的深入挖掘。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 1,\n      \"evidence\": \"第2轮询问腹痛，第5轮询问发热。\",\n      \"reason\": \"询问了全身症状和腹痛，但未针对盆腔炎等严重并发症进行更深入的体征询问。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"第7轮询问皮疹水泡，第9轮询问眼睛和关节症状。\",\n      \"reason\": \"医生考虑到了淋病、疱疹以及反应性关节炎（Reiter综合征）的鉴别。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"第4轮询问既往史、肝肾功能、备孕怀孕情况。\",\n      \"reason\": \"全面覆盖了既往病史和生理状态风险。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 2,\n      \"evidence\": \"第3轮询问过敏史，第6轮询问目前在服药物。\",\n      \"reason\": \"不仅询问了过敏，还排除了药物相互作用风险。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 1,\n      \"evidence\": \"第6轮询问性接触史，第3轮询问伴侣症状。\",\n      \"reason\": \"采集了暴露因素，但缺乏对伴侣治疗的指导建议。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"完全未涉及实验室检查证据的核实。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"医生在每一轮都采用了“二选一”或“列举式”的提问方式（如第8轮：水样还是粘稠？第9轮：红肿、怕光还是分泌物多？）。\",\n    \"reason\": \"针对被动简短型患者，医生通过提供选项和结构化的封闭式问题，有效地引导患者给出了详细信息，极大提高了问诊效率。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者回答如“没怀孕，肝肾也挺健康的。这种病我以前还没得过。”“分泌物感觉挺粘稠的。前两天同房的时候确实有点疼。”\",\n    \"reason\": \"患者表现出明显的被动性，从不主动扩充信息，仅针对医生的提问给出直接且简短的回答，完全符合设定。\"\n  },\n  \"major_missed_items\": [\n    \"未确认实验室检查方法（NAAT/培养）\",\n    \"未告知性伴侣需同查同治\",\n    \"未告知多西环素的服药注意事项（防晒、避开乳制品）\",\n    \"未强调服药期间禁欲及治愈后复查\"\n  ],\n  \"strengths\": [\n    \"问诊逻辑极其严密，涵盖了从症状到鉴别诊断（如Reiter综合征）的多个维度\",\n    \"对被动型患者的沟通技巧运用娴熟，通过结构化提问获取了高质量信息\",\n    \"用药安全意识强，详细排除了过敏、肝肾功能及药物相互作用风险\"\n  ],\n  \"weaknesses\": [\n    \"缺乏对检查证据的核实\",\n    \"诊疗闭环不完整，遗漏了关键的健康教育和随访建议\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_9550",
+    "dialogue_id": "2018_9550__passive_brief",
+    "disease": "衣原体感染",
+    "persona": "passive_brief",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮 医生：吃药前我想先了解下，你现在具体有哪些不舒服的症状？比如尿频、尿急、分泌物异常或者局部痛痒之类的",
+        "reason": "医生在第一轮问诊中明确询问了尿道症状、分泌物及局部痛痒。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮 医生：比如尿频、尿急...；第7轮 医生：尿痛的时候会不会觉得尿得很勤，或者每次想尿却尿不出来多少？",
+        "reason": "医生在第1轮和第7轮分别询问了尿频、尿急等膀胱刺激症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "虽然医生询问了小肚子痛（第2轮）和发热（第5轮），但未针对衣原体感染可能引起的盆腔炎或附件区压痛（对应男性睾丸/阴囊症状）进行针对性询问。且Rubric要求的睾丸/阴囊相关表述未出现。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R004",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮 医生：你提到的分泌物具体是什么颜色的...；第8轮 医生：具体是像水一样稀薄，还是比较粘稠的？",
+        "reason": "医生详细询问了分泌物的颜色（白发黄）和性状（粘稠），符合鉴别诊断要求。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "既往史/家族史",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮 医生：以前有没有过类似的感染经历",
+        "reason": "医生明确询问了既往是否有类似感染史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮 医生：你是否有药物过敏史，尤其是对多西环素或四环素类药物过敏吗？",
+        "reason": "医生准确询问了核心药物多西环素的过敏史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "社会生活/暴露因素",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第6轮 医生：在出现这些症状前的一两周内，是否有过无保护的性行为？",
+        "reason": "医生明确询问了暴露史（无保护性行为）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "社会生活/暴露因素",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第3轮 医生：你的性伴侣近期有没有出现类似的尿痛或分泌物异常症状？",
+        "reason": "医生仅询问了性伴侣症状，未明确告知性伴侣需同时接受检查和治疗。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "检查与就医信息",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问或确认患者衣原体检测的具体方法。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "用药指导",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "对话中未出现关于多西环素服用注意事项（防晒、避免乳制品等）的告知。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R011",
+        "category": "治疗建议",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未告知服药期间禁欲及疗程后复查的要求。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮询问症状及持续时间。",
+        "reason": "医生在开篇即完成了对主诉症状和病程的初步采集。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第2轮询问颜色异味，第8轮询问粘稠度，第7轮询问尿痛细节。",
+        "reason": "对分泌物性状、尿痛特征等进行了多维度的深入挖掘。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 1,
+        "evidence": "第2轮询问腹痛，第5轮询问发热。",
+        "reason": "询问了全身症状和腹痛，但未针对盆腔炎等严重并发症进行更深入的体征询问。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "第7轮询问皮疹水泡，第9轮询问眼睛和关节症状。",
+        "reason": "医生考虑到了淋病、疱疹以及反应性关节炎（Reiter综合征）的鉴别。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "第4轮询问既往史、肝肾功能、备孕怀孕情况。",
+        "reason": "全面覆盖了既往病史和生理状态风险。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 2,
+        "evidence": "第3轮询问过敏史，第6轮询问目前在服药物。",
+        "reason": "不仅询问了过敏，还排除了药物相互作用风险。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 1,
+        "evidence": "第6轮询问性接触史，第3轮询问伴侣症状。",
+        "reason": "采集了暴露因素，但缺乏对伴侣治疗的指导建议。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 0,
+        "evidence": "无",
+        "reason": "完全未涉及实验室检查证据的核实。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "医生在每一轮都采用了“二选一”或“列举式”的提问方式（如第8轮：水样还是粘稠？第9轮：红肿、怕光还是分泌物多？）。",
+      "reason": "针对被动简短型患者，医生通过提供选项和结构化的封闭式问题，有效地引导患者给出了详细信息，极大提高了问诊效率。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者回答如“没怀孕，肝肾也挺健康的。这种病我以前还没得过。”“分泌物感觉挺粘稠的。前两天同房的时候确实有点疼。”",
+      "reason": "患者表现出明显的被动性，从不主动扩充信息，仅针对医生的提问给出直接且简短的回答，完全符合设定。"
+    },
+    "major_missed_items": [
+      "未确认实验室检查方法（NAAT/培养）",
+      "未告知性伴侣需同查同治",
+      "未告知多西环素的服药注意事项（防晒、避开乳制品）",
+      "未强调服药期间禁欲及治愈后复查"
+    ],
+    "strengths": [
+      "问诊逻辑极其严密，涵盖了从症状到鉴别诊断（如Reiter综合征）的多个维度",
+      "对被动型患者的沟通技巧运用娴熟，通过结构化提问获取了高质量信息",
+      "用药安全意识强，详细排除了过敏、肝肾功能及药物相互作用风险"
+    ],
+    "weaknesses": [
+      "缺乏对检查证据的核实",
+      "诊疗闭环不完整，遗漏了关键的健康教育和随访建议"
+    ],
+    "judge_confidence": 0.95
+  }
+}

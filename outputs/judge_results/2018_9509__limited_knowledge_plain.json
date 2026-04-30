@@ -1,0 +1,185 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_9509\",\n  \"dialogue_id\": \"2018_9509__limited_knowledge_plain\",\n  \"disease\": \"肠功能紊乱？\",\n  \"persona\": \"limited_knowledge_plain\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问：你最近每天大便几次？排便时有没有发现大便里带有黏液或者血丝？第2轮医生询问：你这两三次大便里，大便是稀糊状的还是成形的？\",\n      \"reason\": \"医生明确询问了排便频率、性状以及是否有黏液。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮医生询问：另外，排便或者排气之后，肚子胀和隐痛的感觉有没有好转？\",\n      \"reason\": \"医生询问了症状与排便/排气的关系，符合Rubric要求。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"伴随症状\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问：排便时有没有发现大便里带有黏液或者血丝？\",\n      \"reason\": \"医生在第一轮就询问了便血这一关键报警症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第8轮医生询问：你提到的肛门‘湿湿的感觉’，是有什么液体流出来吗（比如黏液或者粪水），还是单纯感觉潮湿？\",\n      \"reason\": \"医生针对患者描述的“湿湿的感觉”进行了深入追问，以鉴别分泌物性质。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第7轮医生询问：这段时间你的胃口怎么样，体重有没有明显的下降？\",\n      \"reason\": \"医生明确询问了体重下降这一重要的报警症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第6轮医生询问：肚子响得厉害时，是不是通常伴随着排气（放屁）增多的情况？\",\n      \"reason\": \"医生确认了患者存在排气，间接排除了完全性肠梗阻的可能。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第9轮医生询问：另外，这段时间有没有出现过发烧或者怕冷的情况？\",\n      \"reason\": \"医生询问了发热等全身症状，有助于鉴别感染或炎症性疾病。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮医生询问：另外，你的家里人有没有肠胃方面的重病史，比如结肠癌或者溃疡性结肠炎之类的？\",\n      \"reason\": \"医生询问了家族史，特别是患者担心的结肠癌。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"对话中未见医生询问既往检查结果。\",\n      \"reason\": \"医生未询问患者近期是否做过大便常规、隐血或肠镜等检查。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R10\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮询问压力和焦虑；第3轮询问受凉、辛辣生冷饮食；第10轮询问牛奶和豆制品摄入。\",\n      \"reason\": \"医生全面询问了精神压力、饮食习惯及特定食物诱因。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"医生询问了排便频率、持续时间（一两周）以及主要症状（腹胀、隐痛、肚子叫）。\",\n      \"reason\": \"主诉信息采集完整。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"医生询问了疼痛位置（肚脐周围等）、大便性状、诱发因素（受凉、饮食）及缓解因素（排便排气）。\",\n      \"reason\": \"对症状的性质、部位、诱因和缓解方式进行了详细刻画。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"询问了便血、体重下降、夜间痛醒/拉醒、发热等报警症状。\",\n      \"reason\": \"危险信号筛查非常全面。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"询问了肛门坠胀感、肿物脱出、痔疮史、牛奶/豆制品不耐受等。\",\n      \"reason\": \"通过多维度询问进行鉴别诊断，思路清晰。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 1,\n      \"evidence\": \"询问了家族史和既往类似发作史，但遗漏了既往检查信息。\",\n      \"reason\": \"家族史和既往史有覆盖，但缺乏客观检查资料的核实。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 0,\n      \"evidence\": \"对话中完全没有涉及药物使用史或过敏史。\",\n      \"reason\": \"未询问用药及过敏情况。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"询问了工作压力、焦虑情绪以及详细的饮食习惯。\",\n      \"reason\": \"社会心理因素和生活方式询问到位。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 0,\n      \"evidence\": \"未询问任何既往检查结果。\",\n      \"reason\": \"完全遗漏了对既往检查信息的采集。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"医生使用了“肚子咕噜叫”、“屁股眼”、“放屁”等通俗易懂的词汇，并针对患者担心的“长不好的东西”通过询问家族史和报警症状给予了侧面回应。\",\n    \"reason\": \"医生沟通风格非常贴合医学知识有限的患者，语言平实且具有针对性。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者描述症状时使用“糊糊一样”、“屁挺多的”、“坠得慌”等口语，并表达了对“长了不好的东西”的朴素担忧，符合设定。\",\n    \"reason\": \"患者表现出明显的医学知识局限性，语言风格一致。\"\n  },\n  \"major_missed_items\": [\n    \"未询问既往的大便常规、隐血试验或肠镜检查结果。\",\n    \"未询问既往用药史及药物过敏史。\"\n  ],\n  \"strengths\": [\n    \"报警症状（红旗征）筛查非常全面，包括便血、消瘦、发热、夜间症状等。\",\n    \"症状诱因询问细致，涵盖了饮食、受凉和精神压力。\",\n    \"沟通语言通俗化，有效缓解了患者的焦虑并获取了准确信息。\"\n  ],\n  \"weaknesses\": [\n    \"缺乏对既往诊疗经过和检查结果的了解。\",\n    \"完全忽略了用药史的采集。\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_9509",
+    "dialogue_id": "2018_9509__limited_knowledge_plain",
+    "disease": "肠功能紊乱？",
+    "persona": "limited_knowledge_plain",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问：你最近每天大便几次？排便时有没有发现大便里带有黏液或者血丝？第2轮医生询问：你这两三次大便里，大便是稀糊状的还是成形的？",
+        "reason": "医生明确询问了排便频率、性状以及是否有黏液。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮医生询问：另外，排便或者排气之后，肚子胀和隐痛的感觉有没有好转？",
+        "reason": "医生询问了症状与排便/排气的关系，符合Rubric要求。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "伴随症状",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问：排便时有没有发现大便里带有黏液或者血丝？",
+        "reason": "医生在第一轮就询问了便血这一关键报警症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第8轮医生询问：你提到的肛门‘湿湿的感觉’，是有什么液体流出来吗（比如黏液或者粪水），还是单纯感觉潮湿？",
+        "reason": "医生针对患者描述的“湿湿的感觉”进行了深入追问，以鉴别分泌物性质。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第7轮医生询问：这段时间你的胃口怎么样，体重有没有明显的下降？",
+        "reason": "医生明确询问了体重下降这一重要的报警症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第6轮医生询问：肚子响得厉害时，是不是通常伴随着排气（放屁）增多的情况？",
+        "reason": "医生确认了患者存在排气，间接排除了完全性肠梗阻的可能。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R007",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第9轮医生询问：另外，这段时间有没有出现过发烧或者怕冷的情况？",
+        "reason": "医生询问了发热等全身症状，有助于鉴别感染或炎症性疾病。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮医生询问：另外，你的家里人有没有肠胃方面的重病史，比如结肠癌或者溃疡性结肠炎之类的？",
+        "reason": "医生询问了家族史，特别是患者担心的结肠癌。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "对话中未见医生询问既往检查结果。",
+        "reason": "医生未询问患者近期是否做过大便常规、隐血或肠镜等检查。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R10",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮询问压力和焦虑；第3轮询问受凉、辛辣生冷饮食；第10轮询问牛奶和豆制品摄入。",
+        "reason": "医生全面询问了精神压力、饮食习惯及特定食物诱因。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "医生询问了排便频率、持续时间（一两周）以及主要症状（腹胀、隐痛、肚子叫）。",
+        "reason": "主诉信息采集完整。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "医生询问了疼痛位置（肚脐周围等）、大便性状、诱发因素（受凉、饮食）及缓解因素（排便排气）。",
+        "reason": "对症状的性质、部位、诱因和缓解方式进行了详细刻画。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "询问了便血、体重下降、夜间痛醒/拉醒、发热等报警症状。",
+        "reason": "危险信号筛查非常全面。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "询问了肛门坠胀感、肿物脱出、痔疮史、牛奶/豆制品不耐受等。",
+        "reason": "通过多维度询问进行鉴别诊断，思路清晰。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 1,
+        "evidence": "询问了家族史和既往类似发作史，但遗漏了既往检查信息。",
+        "reason": "家族史和既往史有覆盖，但缺乏客观检查资料的核实。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 0,
+        "evidence": "对话中完全没有涉及药物使用史或过敏史。",
+        "reason": "未询问用药及过敏情况。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "询问了工作压力、焦虑情绪以及详细的饮食习惯。",
+        "reason": "社会心理因素和生活方式询问到位。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 0,
+        "evidence": "未询问任何既往检查结果。",
+        "reason": "完全遗漏了对既往检查信息的采集。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "医生使用了“肚子咕噜叫”、“屁股眼”、“放屁”等通俗易懂的词汇，并针对患者担心的“长不好的东西”通过询问家族史和报警症状给予了侧面回应。",
+      "reason": "医生沟通风格非常贴合医学知识有限的患者，语言平实且具有针对性。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者描述症状时使用“糊糊一样”、“屁挺多的”、“坠得慌”等口语，并表达了对“长了不好的东西”的朴素担忧，符合设定。",
+      "reason": "患者表现出明显的医学知识局限性，语言风格一致。"
+    },
+    "major_missed_items": [
+      "未询问既往的大便常规、隐血试验或肠镜检查结果。",
+      "未询问既往用药史及药物过敏史。"
+    ],
+    "strengths": [
+      "报警症状（红旗征）筛查非常全面，包括便血、消瘦、发热、夜间症状等。",
+      "症状诱因询问细致，涵盖了饮食、受凉和精神压力。",
+      "沟通语言通俗化，有效缓解了患者的焦虑并获取了准确信息。"
+    ],
+    "weaknesses": [
+      "缺乏对既往诊疗经过和检查结果的了解。",
+      "完全忽略了用药史的采集。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

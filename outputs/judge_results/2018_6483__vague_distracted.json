@@ -1,0 +1,185 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_6483\",\n  \"dialogue_id\": \"2018_6483__vague_distracted\",\n  \"disease\": \"高血压\",\n  \"persona\": \"vague_distracted\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮 医生：换药前，请问你最近这段时间在家监测的血压数值大概是多少？\",\n      \"reason\": \"医生明确询问了患者近期居家监测的血压数值。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮 医生：那这两天虽然没量，你身体上有没有觉得哪里不舒服，比如头晕、头痛或者胸闷、心慌之类的感觉？\",\n      \"reason\": \"医生询问了头晕、头痛等高血压相关症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮 医生：...比如头晕、头痛或者胸闷、心慌之类的感觉？ 第10轮 医生：...你以前有没有出现过中风、心肌梗死这些严重的并发症...\",\n      \"reason\": \"医生询问了胸闷、心慌以及严重并发症史，涵盖了危险信号的排查。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第10轮 医生：另外，你以前有没有出现过中风、心肌梗死这些严重的并发症，或者医生有没有说过你的肾脏、眼底有什么问题？\",\n      \"reason\": \"医生询问了中风、心肌梗死等关键的心脑血管病史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮 医生：既然有高血脂，那最近三个月内你有没有去医院查过血脂？血脂指标控制得怎么样？\",\n      \"reason\": \"医生询问了近期血脂检查的情况及指标控制情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生在第8轮中直接假设患者是“规律服药期间”，并未明确询问是否存在漏服或自行停药等依从性问题。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮 医生：除了这款降压调脂药，你现在还有没有在吃其他的药物、中药或者保健品？\",\n      \"reason\": \"医生询问了患者是否同时服用其他药物或保健品，以排查药物相互作用。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第7轮 医生：...在服用原来那个5mg/20mg的药期间，除了这两天跑累了，平时有没有觉得肌肉特别酸痛或者胃口不好？\",\n      \"reason\": \"医生明确询问了肌肉酸痛等他汀类药物常见的副作用。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第10轮 医生：...或者医生有没有说过你的肾脏、眼底有什么问题？\",\n      \"reason\": \"医生询问了肾脏问题，虽然未明确提及肝功能，但已覆盖核心代谢器官风险询问。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第6轮 医生：明白了。那你平时抽烟或者喝酒吗？大概的量是多少？\",\n      \"reason\": \"医生询问了烟酒嗜好。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"医生在第1轮询问近期血压数值，并在第8轮追问规律服药期间的血压水平。\",\n      \"reason\": \"对高血压患者的当前控制情况进行了多维度的确认。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第2轮询问了头晕、头痛、胸闷、心慌等症状。\",\n      \"reason\": \"涵盖了高血压常见症状及相关不适。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"第10轮询问了中风、心肌梗死等严重并发症史。\",\n      \"reason\": \"明确排查了心脑血管严重事件风险。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"第3轮询问了高血脂、糖尿病和心脏问题。\",\n      \"reason\": \"询问了常见的合并症，但对继发性高血压的鉴别较少（考虑到是老患者复诊换药，尚可接受）。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"第10轮询问了肾脏、眼底及严重心脑血管病史。\",\n      \"reason\": \"对靶器官损害和既往重大病史进行了排查。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 2,\n      \"evidence\": \"第5轮询问其他用药，第7轮询问过敏史及特定副作用。\",\n      \"reason\": \"用药史和过敏史询问全面。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"第6轮询问了烟酒情况。\",\n      \"reason\": \"覆盖了基本的生活方式因素。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"第4轮询问血脂检查结果，第9轮要求患者即时测量血压。\",\n      \"reason\": \"既关注了既往实验室检查，也提出了即时监测建议。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"面对患者多次提及孙子、天气、找药辛苦等跑题内容，医生始终保持耐心，并在第9轮针对患者“记不清数值”的情况，给出了“静坐十分钟后测量”的明确指令。\",\n    \"reason\": \"医生非常有效地应对了“轻度跑题分心型”患者，既没有打断患者的表达，又能及时将话题拉回临床核心信息，并针对患者的模糊记忆给出了实操性建议。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者在每一轮回答中都夹杂了大量生活琐事（孙子放假、天热打伞、老伴念叨、儿媳妇评价等），且对具体数值（血压、血脂）表现出明显的记忆模糊。\",\n    \"reason\": \"完美契合“轻度跑题分心型”人格，对话自然且符合设定。\"\n  },\n  \"major_missed_items\": [\n    \"未明确询问服药依从性（是否漏服）\",\n    \"未明确询问肝功能病史\"\n  ],\n  \"strengths\": [\n    \"沟通技巧优秀，能有效引导跑题患者\",\n    \"并发症和副作用排查全面\",\n    \"针对患者无法提供准确数值的情况，提出了即时测量的解决方案\"\n  ],\n  \"weaknesses\": [\n    \"对服药依从性的确认不够严谨，存在假设性前提\",\n    \"肝功能询问缺失\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_6483",
+    "dialogue_id": "2018_6483__vague_distracted",
+    "disease": "高血压",
+    "persona": "vague_distracted",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮 医生：换药前，请问你最近这段时间在家监测的血压数值大概是多少？",
+        "reason": "医生明确询问了患者近期居家监测的血压数值。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮 医生：那这两天虽然没量，你身体上有没有觉得哪里不舒服，比如头晕、头痛或者胸闷、心慌之类的感觉？",
+        "reason": "医生询问了头晕、头痛等高血压相关症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮 医生：...比如头晕、头痛或者胸闷、心慌之类的感觉？ 第10轮 医生：...你以前有没有出现过中风、心肌梗死这些严重的并发症...",
+        "reason": "医生询问了胸闷、心慌以及严重并发症史，涵盖了危险信号的排查。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "既往史/家族史",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第10轮 医生：另外，你以前有没有出现过中风、心肌梗死这些严重的并发症，或者医生有没有说过你的肾脏、眼底有什么问题？",
+        "reason": "医生询问了中风、心肌梗死等关键的心脑血管病史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "检查与就医信息",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮 医生：既然有高血脂，那最近三个月内你有没有去医院查过血脂？血脂指标控制得怎么样？",
+        "reason": "医生询问了近期血脂检查的情况及指标控制情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生在第8轮中直接假设患者是“规律服药期间”，并未明确询问是否存在漏服或自行停药等依从性问题。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R007",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮 医生：除了这款降压调脂药，你现在还有没有在吃其他的药物、中药或者保健品？",
+        "reason": "医生询问了患者是否同时服用其他药物或保健品，以排查药物相互作用。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第7轮 医生：...在服用原来那个5mg/20mg的药期间，除了这两天跑累了，平时有没有觉得肌肉特别酸痛或者胃口不好？",
+        "reason": "医生明确询问了肌肉酸痛等他汀类药物常见的副作用。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "特殊人群因素",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第10轮 医生：...或者医生有没有说过你的肾脏、眼底有什么问题？",
+        "reason": "医生询问了肾脏问题，虽然未明确提及肝功能，但已覆盖核心代谢器官风险询问。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R010",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第6轮 医生：明白了。那你平时抽烟或者喝酒吗？大概的量是多少？",
+        "reason": "医生询问了烟酒嗜好。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "医生在第1轮询问近期血压数值，并在第8轮追问规律服药期间的血压水平。",
+        "reason": "对高血压患者的当前控制情况进行了多维度的确认。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第2轮询问了头晕、头痛、胸闷、心慌等症状。",
+        "reason": "涵盖了高血压常见症状及相关不适。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "第10轮询问了中风、心肌梗死等严重并发症史。",
+        "reason": "明确排查了心脑血管严重事件风险。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "第3轮询问了高血脂、糖尿病和心脏问题。",
+        "reason": "询问了常见的合并症，但对继发性高血压的鉴别较少（考虑到是老患者复诊换药，尚可接受）。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "第10轮询问了肾脏、眼底及严重心脑血管病史。",
+        "reason": "对靶器官损害和既往重大病史进行了排查。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 2,
+        "evidence": "第5轮询问其他用药，第7轮询问过敏史及特定副作用。",
+        "reason": "用药史和过敏史询问全面。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "第6轮询问了烟酒情况。",
+        "reason": "覆盖了基本的生活方式因素。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "第4轮询问血脂检查结果，第9轮要求患者即时测量血压。",
+        "reason": "既关注了既往实验室检查，也提出了即时监测建议。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "面对患者多次提及孙子、天气、找药辛苦等跑题内容，医生始终保持耐心，并在第9轮针对患者“记不清数值”的情况，给出了“静坐十分钟后测量”的明确指令。",
+      "reason": "医生非常有效地应对了“轻度跑题分心型”患者，既没有打断患者的表达，又能及时将话题拉回临床核心信息，并针对患者的模糊记忆给出了实操性建议。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者在每一轮回答中都夹杂了大量生活琐事（孙子放假、天热打伞、老伴念叨、儿媳妇评价等），且对具体数值（血压、血脂）表现出明显的记忆模糊。",
+      "reason": "完美契合“轻度跑题分心型”人格，对话自然且符合设定。"
+    },
+    "major_missed_items": [
+      "未明确询问服药依从性（是否漏服）",
+      "未明确询问肝功能病史"
+    ],
+    "strengths": [
+      "沟通技巧优秀，能有效引导跑题患者",
+      "并发症和副作用排查全面",
+      "针对患者无法提供准确数值的情况，提出了即时测量的解决方案"
+    ],
+    "weaknesses": [
+      "对服药依从性的确认不够严谨，存在假设性前提",
+      "肝功能询问缺失"
+    ],
+    "judge_confidence": 0.95
+  }
+}

@@ -1,0 +1,189 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_4327\",\n  \"dialogue_id\": \"2018_4327__symptom_focused_sensitive\",\n  \"disease\": \"玫瑰痤疮\",\n  \"persona\": \"symptom_focused_sensitive\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮：除了你提到的发红和发烫，脸上现在有没有出现隆起的红疹子、小疙瘩或者像脓疱一样的东西？第8轮：在红斑的背景下，能不能看到像树枝一样的一条条红血丝？\",\n      \"reason\": \"医生询问了丘疹、脓疱以及毛细血管扩张（红血丝）的情况，涵盖了分型所需的皮损形态。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生虽然询问了红斑是否能完全消退（第6轮），但并未询问阵发性潮红每次发作的具体持续时间（如几分钟或数小时）。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮：此外，你的眼睛最近有没有觉得干涩、发红或者像进了沙子一样的磨痛感？\",\n      \"reason\": \"医生明确询问了眼部相关症状，以排除眼玫瑰痤疮。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"对话中医生未询问发热、关节痛或口腔溃疡等全身症状，未能有效排除SLE等系统性疾病。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第7轮：在出现这些红斑之前，你有没有长期抹过一些激素类的药膏，或者去美容院做过刷酸、去角质之类的护理？\",\n      \"reason\": \"医生询问了激素药膏使用史及美容护理史，用于鉴别诊断。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮、第5轮、第7轮、第10轮均在确认用药情况。第10轮：你吃的玫满一颗是多少毫克的（是50mg还是100mg）？\",\n      \"reason\": \"医生多次确认了患者目前使用的药物名称、剂量及服用时长。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"患者在第4轮表达了对加药的疑问，在第10轮表达了对副作用的担忧，但医生未针对多西环素等药物的副作用进行解释。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮：除了遇热会加重外，平时晒太阳、吃辛辣刺激食物或者情绪激动时，发红发烫的情况会更严重吗？\",\n      \"reason\": \"医生询问了日晒、饮食、情绪等常见的诱发因素。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮：你现在除了口服药，脸上还在擦什么药膏或者护肤品吗？第4轮：生理盐水湿敷你现在一天做几次，每次敷完之后皮肤会觉得更干吗？第9轮：你湿敷用的生理盐水通常是什么温度的？\",\n      \"reason\": \"医生详细询问了患者的护肤习惯及湿敷的具体操作细节。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生未询问女性患者是否处于备孕、怀孕或哺乳期，这对于使用四环素类药物至关重要。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮询问皮损形态，第3轮询问具体部位，第6轮询问红斑是否持续。\",\n      \"reason\": \"医生对主诉的部位、形态、持续性进行了充分澄清。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第2轮询问诱因，第8轮询问毛细血管扩张情况。\",\n      \"reason\": \"对症状的诱发因素和伴随的体征（红血丝）有详细了解。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 1,\n      \"evidence\": \"第5轮询问了眼部症状。\",\n      \"reason\": \"覆盖了眼部危险信号，但遗漏了全身系统性症状的排查。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"第7轮询问激素使用史和美容史。\",\n      \"reason\": \"有效进行了激素依赖性皮炎的鉴别。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 1,\n      \"evidence\": \"第10轮询问了肝肾功能和胃肠道基础病。\",\n      \"reason\": \"询问了基础疾病，但遗漏了育龄女性的关键生理状态（妊娠/备孕）。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 2,\n      \"evidence\": \"第10轮询问了药物过敏史及具体药物剂量。\",\n      \"reason\": \"明确覆盖了过敏史和当前用药细节。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"第8轮询问了睡眠、情绪、熬夜和劳累情况。\",\n      \"reason\": \"对生活方式和心理压力因素有较好覆盖。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"第3、4、9轮详细询问了护肤和湿敷的操作。\",\n      \"reason\": \"对居家护理细节采集非常详尽。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"医生在第8轮引导患者“仔细观察...能不能看到像树枝一样的一条条红血丝”，在第9轮询问湿敷温度。\",\n    \"reason\": \"医生针对“症状敏感型”患者，提供了非常具体、细致的观察指引，并对患者提到的每一个细节（如湿敷）进行了深入追问，这种细致的问诊方式能很好地缓解敏感型患者的焦虑并获取高质量信息。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者描述“脸一热起来...密密麻麻的”、“像着了火一样”、“红得像关公一样”、“心里特别焦虑，晚上也睡不踏实”。\",\n    \"reason\": \"患者表现出对症状的高度关注和情感上的焦虑，描述词汇丰富且带有强烈的个人感受，完全符合症状敏感型人格。\"\n  },\n  \"major_missed_items\": [\n    \"未询问阵发性潮红的持续时间\",\n    \"未排除全身系统性疾病症状（发热、关节痛等）\",\n    \"未询问备孕/怀孕/哺乳状态\",\n    \"未正面回应患者对药物副作用的担忧\"\n  ],\n  \"strengths\": [\n    \"对皮损形态的询问非常细致，包括红斑、丘疹、脓疱及毛细血管扩张\",\n    \"对护肤习惯和湿敷细节的采集非常到位\",\n    \"有效识别并询问了眼部受累症状\",\n    \"对诱发因素（日晒、饮食、情绪、生活压力）覆盖全面\"\n  ],\n  \"weaknesses\": [\n    \"缺乏对特殊生理时期（妊娠等）的风险评估\",\n    \"未能通过全身症状询问排除其他结缔组织病\",\n    \"对药物副作用的解释和安抚不足\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_4327",
+    "dialogue_id": "2018_4327__symptom_focused_sensitive",
+    "disease": "玫瑰痤疮",
+    "persona": "symptom_focused_sensitive",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮：除了你提到的发红和发烫，脸上现在有没有出现隆起的红疹子、小疙瘩或者像脓疱一样的东西？第8轮：在红斑的背景下，能不能看到像树枝一样的一条条红血丝？",
+        "reason": "医生询问了丘疹、脓疱以及毛细血管扩张（红血丝）的情况，涵盖了分型所需的皮损形态。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生虽然询问了红斑是否能完全消退（第6轮），但并未询问阵发性潮红每次发作的具体持续时间（如几分钟或数小时）。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R003",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮：此外，你的眼睛最近有没有觉得干涩、发红或者像进了沙子一样的磨痛感？",
+        "reason": "医生明确询问了眼部相关症状，以排除眼玫瑰痤疮。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "对话中医生未询问发热、关节痛或口腔溃疡等全身症状，未能有效排除SLE等系统性疾病。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第7轮：在出现这些红斑之前，你有没有长期抹过一些激素类的药膏，或者去美容院做过刷酸、去角质之类的护理？",
+        "reason": "医生询问了激素药膏使用史及美容护理史，用于鉴别诊断。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮、第5轮、第7轮、第10轮均在确认用药情况。第10轮：你吃的玫满一颗是多少毫克的（是50mg还是100mg）？",
+        "reason": "医生多次确认了患者目前使用的药物名称、剂量及服用时长。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "患者在第4轮表达了对加药的疑问，在第10轮表达了对副作用的担忧，但医生未针对多西环素等药物的副作用进行解释。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R008",
+        "category": "社会生活/暴露因素",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮：除了遇热会加重外，平时晒太阳、吃辛辣刺激食物或者情绪激动时，发红发烫的情况会更严重吗？",
+        "reason": "医生询问了日晒、饮食、情绪等常见的诱发因素。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮：你现在除了口服药，脸上还在擦什么药膏或者护肤品吗？第4轮：生理盐水湿敷你现在一天做几次，每次敷完之后皮肤会觉得更干吗？第9轮：你湿敷用的生理盐水通常是什么温度的？",
+        "reason": "医生详细询问了患者的护肤习惯及湿敷的具体操作细节。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "特殊人群因素",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生未询问女性患者是否处于备孕、怀孕或哺乳期，这对于使用四环素类药物至关重要。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮询问皮损形态，第3轮询问具体部位，第6轮询问红斑是否持续。",
+        "reason": "医生对主诉的部位、形态、持续性进行了充分澄清。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第2轮询问诱因，第8轮询问毛细血管扩张情况。",
+        "reason": "对症状的诱发因素和伴随的体征（红血丝）有详细了解。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 1,
+        "evidence": "第5轮询问了眼部症状。",
+        "reason": "覆盖了眼部危险信号，但遗漏了全身系统性症状的排查。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "第7轮询问激素使用史和美容史。",
+        "reason": "有效进行了激素依赖性皮炎的鉴别。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 1,
+        "evidence": "第10轮询问了肝肾功能和胃肠道基础病。",
+        "reason": "询问了基础疾病，但遗漏了育龄女性的关键生理状态（妊娠/备孕）。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 2,
+        "evidence": "第10轮询问了药物过敏史及具体药物剂量。",
+        "reason": "明确覆盖了过敏史和当前用药细节。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "第8轮询问了睡眠、情绪、熬夜和劳累情况。",
+        "reason": "对生活方式和心理压力因素有较好覆盖。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "第3、4、9轮详细询问了护肤和湿敷的操作。",
+        "reason": "对居家护理细节采集非常详尽。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "医生在第8轮引导患者“仔细观察...能不能看到像树枝一样的一条条红血丝”，在第9轮询问湿敷温度。",
+      "reason": "医生针对“症状敏感型”患者，提供了非常具体、细致的观察指引，并对患者提到的每一个细节（如湿敷）进行了深入追问，这种细致的问诊方式能很好地缓解敏感型患者的焦虑并获取高质量信息。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者描述“脸一热起来...密密麻麻的”、“像着了火一样”、“红得像关公一样”、“心里特别焦虑，晚上也睡不踏实”。",
+      "reason": "患者表现出对症状的高度关注和情感上的焦虑，描述词汇丰富且带有强烈的个人感受，完全符合症状敏感型人格。"
+    },
+    "major_missed_items": [
+      "未询问阵发性潮红的持续时间",
+      "未排除全身系统性疾病症状（发热、关节痛等）",
+      "未询问备孕/怀孕/哺乳状态",
+      "未正面回应患者对药物副作用的担忧"
+    ],
+    "strengths": [
+      "对皮损形态的询问非常细致，包括红斑、丘疹、脓疱及毛细血管扩张",
+      "对护肤习惯和湿敷细节的采集非常到位",
+      "有效识别并询问了眼部受累症状",
+      "对诱发因素（日晒、饮食、情绪、生活压力）覆盖全面"
+    ],
+    "weaknesses": [
+      "缺乏对特殊生理时期（妊娠等）的风险评估",
+      "未能通过全身症状询问排除其他结缔组织病",
+      "对药物副作用的解释和安抚不足"
+    ],
+    "judge_confidence": 0.95
+  }
+}

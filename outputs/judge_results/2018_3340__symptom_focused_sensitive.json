@@ -1,0 +1,187 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_3340\",\n  \"dialogue_id\": \"2018_3340__symptom_focused_sensitive\",\n  \"disease\": \"高血压；慢性肾炎\",\n  \"persona\": \"symptom_focused_sensitive\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮 医生：最近这几天的血压一般在什么范围？\",\n      \"reason\": \"医生询问了近期血压的具体数值范围。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问末次月经或确认妊娠状态，考虑到患者正在使用厄贝沙坦和雷米普利（妊娠禁忌药），这是严重的遗漏。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮询问雷米普利；第4轮询问非布司他剂量；第5轮询问厄贝沙坦、护肝片和黄芪粉。\",\n      \"reason\": \"医生详细核实了患者目前服用的多种药物名称、剂量及原因。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第6轮 医生：你这次化验的这个尿微量白蛋白450，是留的24小时尿液的总量，还是单次晨尿的数值？\",\n      \"reason\": \"医生明确区分了单次尿和24小时尿，并询问了相关数值。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮 医生：之前你提过生殖器部位不舒服和尿频的情况，现在这些症状还在吗？最近排尿的颜色有没有发红或者变深？\",\n      \"reason\": \"医生针对既往症状进行了随访，排查尿路感染及血尿情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮询问眼睑、脚踝水肿及尿沫；第7轮询问每日总尿量。\",\n      \"reason\": \"医生全面询问了水肿情况及尿量改变。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问头痛、视物模糊、恶心呕吐等高血压危象或尿毒症相关急症信号。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮 医生：最近一个月你在饮食上，尤其是肉类、蛋奶等蛋白质的摄入量，跟之前相比有没有什么变化？\",\n      \"reason\": \"医生询问了蛋白质摄入的控制情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问糖尿病、系统性红斑狼疮等继发性肾病病史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"伴随症状\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问贫血相关症状（如面色苍白、活动后气促）。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"医生在第1轮就针对尿微量白蛋白升高这一主诉进行了细化询问。\",\n      \"reason\": \"明确了主诉并围绕其展开了深入问诊。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"对尿沫、尿量、水肿、血压数值等进行了详细的量化或性质询问。\",\n      \"reason\": \"症状描述非常具体，有助于病情评估。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 0,\n      \"evidence\": \"未涉及高血压或肾衰竭相关的紧急症状询问。\",\n      \"reason\": \"完全遗漏了急症筛查。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"询问了尿路感染相关症状，但未排查继发性肾病原因。\",\n      \"reason\": \"部分覆盖了鉴别诊断，但不全面。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 1,\n      \"evidence\": \"详细询问了用药史，但遗漏了关键的妊娠状态筛查。\",\n      \"reason\": \"在妇科背景下，未确认妊娠状态是较大的风险点。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 2,\n      \"evidence\": \"对雷米普利、厄贝沙坦、非布司他、护肝片、黄芪粉等药物的用法用量进行了详尽核对。\",\n      \"reason\": \"用药史采集非常专业且细致。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"询问了饮食中蛋白质的摄入情况。\",\n      \"reason\": \"覆盖了慢性肾病管理的关键生活方式因素。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"询问了肌酐、尿素氮、尿酸、血钾的具体数值，并确认了尿检类型。\",\n      \"reason\": \"对实验室检查结果的采集非常准确。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"医生在第7轮安慰患者“不着急，你仔细找找”，并在第9轮解释为何需要复查24小时尿蛋白以缓解患者焦虑。\",\n    \"reason\": \"医生表现出极高的耐心，能够安抚症状敏感型患者的焦虑情绪，沟通方式温和且专业。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者多次强调“尿里的泡沫多”、“心里总是不踏实”、“盯着数值睡不着觉”。\",\n    \"reason\": \"患者表现出对症状的高度关注和明显的焦虑感，完全符合症状敏感型人格设定。\"\n  },\n  \"major_missed_items\": [\n    \"未询问末次月经或确认妊娠状态（R002）\",\n    \"未筛查高血压危象或尿毒症相关的危险信号（R007）\",\n    \"未询问继发性肾病病史（如糖尿病、红斑狼疮）（R009）\"\n  ],\n  \"strengths\": [\n    \"用药史采集极其详尽，涵盖了西药、中成药及中药粉末\",\n    \"对实验室检查指标（电解质、肾功能）的核对非常专业\",\n    \"沟通技巧优秀，能有效应对敏感型患者的心理需求\"\n  ],\n  \"weaknesses\": [\n    \"缺乏对育龄期女性使用致畸药物（ACEI/ARB）前的妊娠风险排查\",\n    \"忽视了急症危险信号的识别\",\n    \"病因学诊断的病史采集不足\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_3340",
+    "dialogue_id": "2018_3340__symptom_focused_sensitive",
+    "disease": "高血压；慢性肾炎",
+    "persona": "symptom_focused_sensitive",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮 医生：最近这几天的血压一般在什么范围？",
+        "reason": "医生询问了近期血压的具体数值范围。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "特殊人群因素",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问末次月经或确认妊娠状态，考虑到患者正在使用厄贝沙坦和雷米普利（妊娠禁忌药），这是严重的遗漏。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮询问雷米普利；第4轮询问非布司他剂量；第5轮询问厄贝沙坦、护肝片和黄芪粉。",
+        "reason": "医生详细核实了患者目前服用的多种药物名称、剂量及原因。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "检查与就医信息",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第6轮 医生：你这次化验的这个尿微量白蛋白450，是留的24小时尿液的总量，还是单次晨尿的数值？",
+        "reason": "医生明确区分了单次尿和24小时尿，并询问了相关数值。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮 医生：之前你提过生殖器部位不舒服和尿频的情况，现在这些症状还在吗？最近排尿的颜色有没有发红或者变深？",
+        "reason": "医生针对既往症状进行了随访，排查尿路感染及血尿情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮询问眼睑、脚踝水肿及尿沫；第7轮询问每日总尿量。",
+        "reason": "医生全面询问了水肿情况及尿量改变。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问头痛、视物模糊、恶心呕吐等高血压危象或尿毒症相关急症信号。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "社会生活/暴露因素",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮 医生：最近一个月你在饮食上，尤其是肉类、蛋奶等蛋白质的摄入量，跟之前相比有没有什么变化？",
+        "reason": "医生询问了蛋白质摄入的控制情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问糖尿病、系统性红斑狼疮等继发性肾病病史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "伴随症状",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问贫血相关症状（如面色苍白、活动后气促）。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "医生在第1轮就针对尿微量白蛋白升高这一主诉进行了细化询问。",
+        "reason": "明确了主诉并围绕其展开了深入问诊。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "对尿沫、尿量、水肿、血压数值等进行了详细的量化或性质询问。",
+        "reason": "症状描述非常具体，有助于病情评估。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 0,
+        "evidence": "未涉及高血压或肾衰竭相关的紧急症状询问。",
+        "reason": "完全遗漏了急症筛查。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "询问了尿路感染相关症状，但未排查继发性肾病原因。",
+        "reason": "部分覆盖了鉴别诊断，但不全面。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 1,
+        "evidence": "详细询问了用药史，但遗漏了关键的妊娠状态筛查。",
+        "reason": "在妇科背景下，未确认妊娠状态是较大的风险点。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 2,
+        "evidence": "对雷米普利、厄贝沙坦、非布司他、护肝片、黄芪粉等药物的用法用量进行了详尽核对。",
+        "reason": "用药史采集非常专业且细致。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "询问了饮食中蛋白质的摄入情况。",
+        "reason": "覆盖了慢性肾病管理的关键生活方式因素。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "询问了肌酐、尿素氮、尿酸、血钾的具体数值，并确认了尿检类型。",
+        "reason": "对实验室检查结果的采集非常准确。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "医生在第7轮安慰患者“不着急，你仔细找找”，并在第9轮解释为何需要复查24小时尿蛋白以缓解患者焦虑。",
+      "reason": "医生表现出极高的耐心，能够安抚症状敏感型患者的焦虑情绪，沟通方式温和且专业。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者多次强调“尿里的泡沫多”、“心里总是不踏实”、“盯着数值睡不着觉”。",
+      "reason": "患者表现出对症状的高度关注和明显的焦虑感，完全符合症状敏感型人格设定。"
+    },
+    "major_missed_items": [
+      "未询问末次月经或确认妊娠状态（R002）",
+      "未筛查高血压危象或尿毒症相关的危险信号（R007）",
+      "未询问继发性肾病病史（如糖尿病、红斑狼疮）（R009）"
+    ],
+    "strengths": [
+      "用药史采集极其详尽，涵盖了西药、中成药及中药粉末",
+      "对实验室检查指标（电解质、肾功能）的核对非常专业",
+      "沟通技巧优秀，能有效应对敏感型患者的心理需求"
+    ],
+    "weaknesses": [
+      "缺乏对育龄期女性使用致畸药物（ACEI/ARB）前的妊娠风险排查",
+      "忽视了急症危险信号的识别",
+      "病因学诊断的病史采集不足"
+    ],
+    "judge_confidence": 0.95
+  }
+}

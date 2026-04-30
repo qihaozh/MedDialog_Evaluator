@@ -1,0 +1,188 @@
+{
+  "raw_response": "```json\n{\n  \"case_id\": \"2018_3202\",\n  \"dialogue_id\": \"2018_3202__passive_brief\",\n  \"disease\": \"高血压；慢性肾炎\",\n  \"persona\": \"passive_brief\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮 医生：目前每天监测的血压，特别是低压（舒张压），现在能不能稳定在80以下？患者：现在低压还是在85到90左右。\",\n      \"reason\": \"医生询问了具体的血压数值（低压），并得到了患者的反馈。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"对话中完全没有提及“生殖器疼”及相关的尿路症状问诊。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮 医生：比如眼睑或下肢浮肿、尿液里泡沫增多，或者乏力的情况？\",\n      \"reason\": \"医生明确询问了眼睑和下肢浮肿这一关键危险信号。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮 医生：比如眼睑或下肢浮肿、尿液里泡沫增多...？\",\n      \"reason\": \"医生询问了尿液性状（泡沫增多）的情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生虽然询问了当前的尿酸值，但并未询问患者是否有糖尿病、痛风或自身免疫性疾病的既往病史。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮 医生：您具体吃的是哪种‘普利’类药物，每天的剂量是多少？第7轮 医生：您提到的‘硝苯地平速降小黄片’，是每天固定吃三次，还是只有血压高的时候才临时吃一次？\",\n      \"reason\": \"医生详细询问了普利类药物和硝苯地平的具体用法用量。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问患者是否服用过非甾体抗炎药或其他肾毒性药物。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问患者的饮食习惯（盐和蛋白质摄入量）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第10轮 医生：建议您近期还是去医院查一个‘24小时尿蛋白定量’。\",\n      \"reason\": \"医生只是建议去做该项检查，并未询问患者“最近一次”该项检查的具体数值。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮 医生：化验单上的肌酐、血钾和尿酸的具体数值分别是多少？第6轮 医生：您再帮我仔细看看化验单上‘钾’或者‘K’那一项...具体数值是多少？\",\n      \"reason\": \"医生多次追问血钾数值，这对于联用ACEI和ARB类药物的患者至关重要。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"医生在第1轮询问了尿微量白蛋白升高外的身体不适，并在后续轮次中针对“没力气”进行了深入追问。\",\n      \"reason\": \"对主诉及伴随症状有清晰的引导和确认。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"医生询问了泡沫尿、浮肿、乏力的具体表现，以及乏力是否伴随心慌气短（第10轮）。\",\n      \"reason\": \"对症状的性质、诱因和伴随表现进行了细致刻画。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"询问了浮肿（第1轮）、食欲减退/恶心/瘙痒（第4轮，评估尿毒症症状）、血钾（第6轮）。\",\n      \"reason\": \"覆盖了肾内科主要的危险信号和并发症预警。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"医生通过询问贫血（HGB）、肝功能（ALT/AST）来鉴别乏力的原因。\",\n      \"reason\": \"对乏力进行了鉴别，但对肾病本身的继发因素（如糖尿病、免疫系统疾病）缺乏鉴别问诊。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 0,\n      \"evidence\": \"对话中未涉及既往史、家族史的询问。\",\n      \"reason\": \"完全遗漏了既往病史的采集。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 2,\n      \"evidence\": \"详细询问了雷米普利、硝苯地平、护肝片、黄芪粉的用法用量，并询问了普利类药物的副作用（干咳）。\",\n      \"reason\": \"用药史询问非常详尽，虽然未提过敏史，但在用药细节上表现优秀。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 0,\n      \"evidence\": \"未提及饮食、运动、烟酒等生活方式问诊。\",\n      \"reason\": \"完全遗漏。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"询问了尿微量白蛋白、肌酐、尿酸、血钾、血红蛋白、转氨酶等关键指标。\",\n      \"reason\": \"对化验单信息的采集非常全面且具有针对性。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"医生在面对“被动简短型”患者时，采用了大量封闭式提问和具体的数值追问（如“具体数值是多少”、“有没有向上箭头”），有效引导了患者提供关键信息。\",\n    \"reason\": \"问诊策略极具针对性，成功克服了患者沟通被动的障碍。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者回答非常简短，多次表示“没注意看”、“不懂是哪个”，且仅在医生追问下才提供信息，完全符合“被动简短型”设定。\",\n    \"reason\": \"人格特质表现稳定且真实。\"\n  },\n  \"major_missed_items\": [\n    \"既往病史（糖尿病、痛风、自身免疫性疾病）\",\n    \"肾毒性药物（NSAIDs）使用史\",\n    \"饮食习惯（低盐低蛋白饮食情况）\",\n    \"24小时尿蛋白定量的历史数值\"\n  ],\n  \"strengths\": [\n    \"对化验单指标的采集非常细致，尤其是对血钾的关注体现了极高的临床安全性意识。\",\n    \"用药史问诊详尽，涵盖了剂量、频次及特定药物的副作用监测。\",\n    \"针对乏力症状进行了多维度的鉴别诊断（贫血、肝功、心肺功能）。\"\n  ],\n  \"weaknesses\": [\n    \"缺乏对既往史和家族史的系统回顾。\",\n    \"忽略了慢性肾病管理中至关重要的生活方式（饮食）评估。\",\n    \"未排查近期是否有肾毒性药物接触史。\"\n  ],\n  \"judge_confidence\": 0.95\n}\n```",
+  "parsed": {
+    "case_id": "2018_3202",
+    "dialogue_id": "2018_3202__passive_brief",
+    "disease": "高血压；慢性肾炎",
+    "persona": "passive_brief",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮 医生：目前每天监测的血压，特别是低压（舒张压），现在能不能稳定在80以下？患者：现在低压还是在85到90左右。",
+        "reason": "医生询问了具体的血压数值（低压），并得到了患者的反馈。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "对话中完全没有提及“生殖器疼”及相关的尿路症状问诊。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮 医生：比如眼睑或下肢浮肿、尿液里泡沫增多，或者乏力的情况？",
+        "reason": "医生明确询问了眼睑和下肢浮肿这一关键危险信号。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮 医生：比如眼睑或下肢浮肿、尿液里泡沫增多...？",
+        "reason": "医生询问了尿液性状（泡沫增多）的情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生虽然询问了当前的尿酸值，但并未询问患者是否有糖尿病、痛风或自身免疫性疾病的既往病史。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R006",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮 医生：您具体吃的是哪种‘普利’类药物，每天的剂量是多少？第7轮 医生：您提到的‘硝苯地平速降小黄片’，是每天固定吃三次，还是只有血压高的时候才临时吃一次？",
+        "reason": "医生详细询问了普利类药物和硝苯地平的具体用法用量。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问患者是否服用过非甾体抗炎药或其他肾毒性药物。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "社会生活/暴露因素",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问患者的饮食习惯（盐和蛋白质摄入量）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第10轮 医生：建议您近期还是去医院查一个‘24小时尿蛋白定量’。",
+        "reason": "医生只是建议去做该项检查，并未询问患者“最近一次”该项检查的具体数值。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R010",
+        "category": "检查与就医信息",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮 医生：化验单上的肌酐、血钾和尿酸的具体数值分别是多少？第6轮 医生：您再帮我仔细看看化验单上‘钾’或者‘K’那一项...具体数值是多少？",
+        "reason": "医生多次追问血钾数值，这对于联用ACEI和ARB类药物的患者至关重要。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "医生在第1轮询问了尿微量白蛋白升高外的身体不适，并在后续轮次中针对“没力气”进行了深入追问。",
+        "reason": "对主诉及伴随症状有清晰的引导和确认。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "医生询问了泡沫尿、浮肿、乏力的具体表现，以及乏力是否伴随心慌气短（第10轮）。",
+        "reason": "对症状的性质、诱因和伴随表现进行了细致刻画。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "询问了浮肿（第1轮）、食欲减退/恶心/瘙痒（第4轮，评估尿毒症症状）、血钾（第6轮）。",
+        "reason": "覆盖了肾内科主要的危险信号和并发症预警。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "医生通过询问贫血（HGB）、肝功能（ALT/AST）来鉴别乏力的原因。",
+        "reason": "对乏力进行了鉴别，但对肾病本身的继发因素（如糖尿病、免疫系统疾病）缺乏鉴别问诊。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 0,
+        "evidence": "对话中未涉及既往史、家族史的询问。",
+        "reason": "完全遗漏了既往病史的采集。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 2,
+        "evidence": "详细询问了雷米普利、硝苯地平、护肝片、黄芪粉的用法用量，并询问了普利类药物的副作用（干咳）。",
+        "reason": "用药史询问非常详尽，虽然未提过敏史，但在用药细节上表现优秀。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 0,
+        "evidence": "未提及饮食、运动、烟酒等生活方式问诊。",
+        "reason": "完全遗漏。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "询问了尿微量白蛋白、肌酐、尿酸、血钾、血红蛋白、转氨酶等关键指标。",
+        "reason": "对化验单信息的采集非常全面且具有针对性。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "医生在面对“被动简短型”患者时，采用了大量封闭式提问和具体的数值追问（如“具体数值是多少”、“有没有向上箭头”），有效引导了患者提供关键信息。",
+      "reason": "问诊策略极具针对性，成功克服了患者沟通被动的障碍。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者回答非常简短，多次表示“没注意看”、“不懂是哪个”，且仅在医生追问下才提供信息，完全符合“被动简短型”设定。",
+      "reason": "人格特质表现稳定且真实。"
+    },
+    "major_missed_items": [
+      "既往病史（糖尿病、痛风、自身免疫性疾病）",
+      "肾毒性药物（NSAIDs）使用史",
+      "饮食习惯（低盐低蛋白饮食情况）",
+      "24小时尿蛋白定量的历史数值"
+    ],
+    "strengths": [
+      "对化验单指标的采集非常细致，尤其是对血钾的关注体现了极高的临床安全性意识。",
+      "用药史问诊详尽，涵盖了剂量、频次及特定药物的副作用监测。",
+      "针对乏力症状进行了多维度的鉴别诊断（贫血、肝功、心肺功能）。"
+    ],
+    "weaknesses": [
+      "缺乏对既往史和家族史的系统回顾。",
+      "忽略了慢性肾病管理中至关重要的生活方式（饮食）评估。",
+      "未排查近期是否有肾毒性药物接触史。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

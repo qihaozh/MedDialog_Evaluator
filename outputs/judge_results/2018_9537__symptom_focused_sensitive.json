@@ -1,0 +1,188 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_9537\",\n  \"dialogue_id\": \"2018_9537__symptom_focused_sensitive\",\n  \"disease\": \"病情稳定\",\n  \"persona\": \"symptom_focused_sensitive\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮 医生：...最近这段时间你身体感觉怎么样，有没有出现像皮疹、脱发、关节痛或者发烧这类不舒服的情况？\",\n      \"reason\": \"医生在第一轮问诊中明确询问了皮疹、关节痛和发烧等SLE活动症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮 医生：除了掉发，你最近小便里的泡沫有没有增多，或者早起时眼睑、双脚有没有出现肿胀的情况？\",\n      \"reason\": \"医生询问了泡沫尿和水肿情况，以识别肾脏受累风险。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生虽然询问了“最近这段时间”的情况，但未明确询问病情处于临床稳定状态的具体时长（如是否满6个月）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第4轮 医生：既然身体目前还比较稳定，这段时间你还在坚持吃哪些药？具体的药名和剂量现在是如何服用的？\",\n      \"reason\": \"医生虽然询问了药物，但在患者表示记不全药名时，未进一步核实或追问是否包含致畸风险的特定药物（如霉酚酸酯等），未完成核实清单的任务。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第8轮 医生：...另外，你以前是否有过自然流产或者下肢血栓的病史？\",\n      \"reason\": \"医生明确询问了既往妊娠史（流产）及血栓史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮 医生询问脱发；第2轮 医生：...你最近口腔里有没有长溃疡，或者在户外晒过太阳后皮肤会感到发红、刺痛吗？\",\n      \"reason\": \"医生询问了脱发、口腔溃疡和光过敏等轻度活动体征。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"对话中完全没有涉及最近一次复查的实验室结果（补体、抗体、尿蛋白等）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第7轮 医生：...平时深呼吸或者咳嗽的时候，胸口会有刺痛感吗？第10轮 医生：...你最近有没有觉得心慌、胸闷，或者在稍重体力活动后感到气短？\",\n      \"reason\": \"医生通过询问胸痛、心慌、气短等症状排除了浆膜炎或心肺受累。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未提及叶酸补充或相关营养建议。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第2轮 医生询问户外晒太阳情况。\",\n      \"reason\": \"虽然询问了日光暴露，但未询问作息规律和情绪压力，未全面覆盖Rubric要求。\",\n      \"confidence\": 0.8\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮 医生：你好，既然准备复查，最近这段时间你身体感觉怎么样...\",\n      \"reason\": \"医生开场即明确了复查和备孕的背景，并对患者的整体感受进行了询问。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第8轮 医生：关于掉头发的情况，是局部成片脱落，还是整体均匀地变薄了？\",\n      \"reason\": \"医生对患者关心的脱发症状进行了详细的特征刻画。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"第3轮询问肾脏症状，第7、10轮询问心肺症状，第8轮询问血栓史。\",\n      \"reason\": \"医生系统地排除了肾脏、心肺受累及血栓等高风险情况。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"第7轮询问雷诺现象，第9轮询问干燥综合征症状（口干眼干），第10轮询问肌炎症状。\",\n      \"reason\": \"医生进行了广泛的系统回顾，涵盖了多个结缔组织病的鉴别诊断。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 1,\n      \"evidence\": \"第8轮询问了流产史。\",\n      \"reason\": \"询问了妊娠史，但遗漏了病情稳定的具体时长，这对备孕评估至关重要。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"第4轮询问了用药情况。\",\n      \"reason\": \"有询问意识，但在患者记不清时未采取进一步核实措施，且未询问过敏史。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 1,\n      \"evidence\": \"第2轮询问了日光暴露防护。\",\n      \"reason\": \"仅覆盖了日光防护，未涉及作息和压力评估。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"完全未询问实验室检查结果。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 4,\n    \"evidence\": \"第8轮针对患者反复提到的脱发问题进行了细致的形态询问（局部还是整体）。\",\n    \"reason\": \"医生能够捕捉到症状敏感型患者对“脱发”的焦虑，并进行了针对性的细节追问，体现了良好的沟通技巧。整体问诊非常系统，有助于缓解敏感型患者的疑虑。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者在第1轮、第2轮、第8轮多次强调脱发问题，并表达“不知道算不算脱发”、“比较烦心”、“掉得勤”等主观感受。\",\n    \"reason\": \"患者表现出对轻微症状（脱发）的高度关注和敏感，符合“症状敏感型”的人格设定。\"\n  },\n  \"major_missed_items\": [\n    \"病情稳定的具体时长（是否满6个月）\",\n    \"具体药物清单的核实（尤其是致畸药物）\",\n    \"实验室检查结果（补体、dsDNA、尿蛋白等）\",\n    \"叶酸补充情况\"\n  ],\n  \"strengths\": [\n    \"系统回顾非常全面，涵盖了SLE累及的多个器官系统（皮肤、关节、肾脏、心肺、神经、血液等）。\",\n    \"对鉴别诊断（如干燥综合征、雷诺现象、肌炎）的筛查很到位。\",\n    \"沟通语气专业且有耐心，对患者关注的症状有回应。\"\n  ],\n  \"weaknesses\": [\n    \"缺乏对客观实验室指标的采集，仅凭临床症状判断稳定性是不够的。\",\n    \"对备孕关键风险点（稳定时长、致畸药物核实）的把控不够严谨。\",\n    \"未询问过敏史。\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_9537",
+    "dialogue_id": "2018_9537__symptom_focused_sensitive",
+    "disease": "病情稳定",
+    "persona": "symptom_focused_sensitive",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮 医生：...最近这段时间你身体感觉怎么样，有没有出现像皮疹、脱发、关节痛或者发烧这类不舒服的情况？",
+        "reason": "医生在第一轮问诊中明确询问了皮疹、关节痛和发烧等SLE活动症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮 医生：除了掉发，你最近小便里的泡沫有没有增多，或者早起时眼睑、双脚有没有出现肿胀的情况？",
+        "reason": "医生询问了泡沫尿和水肿情况，以识别肾脏受累风险。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "特殊人群因素",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生虽然询问了“最近这段时间”的情况，但未明确询问病情处于临床稳定状态的具体时长（如是否满6个月）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第4轮 医生：既然身体目前还比较稳定，这段时间你还在坚持吃哪些药？具体的药名和剂量现在是如何服用的？",
+        "reason": "医生虽然询问了药物，但在患者表示记不全药名时，未进一步核实或追问是否包含致畸风险的特定药物（如霉酚酸酯等），未完成核实清单的任务。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R005",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第8轮 医生：...另外，你以前是否有过自然流产或者下肢血栓的病史？",
+        "reason": "医生明确询问了既往妊娠史（流产）及血栓史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮 医生询问脱发；第2轮 医生：...你最近口腔里有没有长溃疡，或者在户外晒过太阳后皮肤会感到发红、刺痛吗？",
+        "reason": "医生询问了脱发、口腔溃疡和光过敏等轻度活动体征。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "对话中完全没有涉及最近一次复查的实验室结果（补体、抗体、尿蛋白等）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第7轮 医生：...平时深呼吸或者咳嗽的时候，胸口会有刺痛感吗？第10轮 医生：...你最近有没有觉得心慌、胸闷，或者在稍重体力活动后感到气短？",
+        "reason": "医生通过询问胸痛、心慌、气短等症状排除了浆膜炎或心肺受累。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "用药史/过敏史",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未提及叶酸补充或相关营养建议。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第2轮 医生询问户外晒太阳情况。",
+        "reason": "虽然询问了日光暴露，但未询问作息规律和情绪压力，未全面覆盖Rubric要求。",
+        "confidence": 0.8
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮 医生：你好，既然准备复查，最近这段时间你身体感觉怎么样...",
+        "reason": "医生开场即明确了复查和备孕的背景，并对患者的整体感受进行了询问。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第8轮 医生：关于掉头发的情况，是局部成片脱落，还是整体均匀地变薄了？",
+        "reason": "医生对患者关心的脱发症状进行了详细的特征刻画。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "第3轮询问肾脏症状，第7、10轮询问心肺症状，第8轮询问血栓史。",
+        "reason": "医生系统地排除了肾脏、心肺受累及血栓等高风险情况。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "第7轮询问雷诺现象，第9轮询问干燥综合征症状（口干眼干），第10轮询问肌炎症状。",
+        "reason": "医生进行了广泛的系统回顾，涵盖了多个结缔组织病的鉴别诊断。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 1,
+        "evidence": "第8轮询问了流产史。",
+        "reason": "询问了妊娠史，但遗漏了病情稳定的具体时长，这对备孕评估至关重要。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "第4轮询问了用药情况。",
+        "reason": "有询问意识，但在患者记不清时未采取进一步核实措施，且未询问过敏史。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 1,
+        "evidence": "第2轮询问了日光暴露防护。",
+        "reason": "仅覆盖了日光防护，未涉及作息和压力评估。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 0,
+        "evidence": "无",
+        "reason": "完全未询问实验室检查结果。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 4,
+      "evidence": "第8轮针对患者反复提到的脱发问题进行了细致的形态询问（局部还是整体）。",
+      "reason": "医生能够捕捉到症状敏感型患者对“脱发”的焦虑，并进行了针对性的细节追问，体现了良好的沟通技巧。整体问诊非常系统，有助于缓解敏感型患者的疑虑。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者在第1轮、第2轮、第8轮多次强调脱发问题，并表达“不知道算不算脱发”、“比较烦心”、“掉得勤”等主观感受。",
+      "reason": "患者表现出对轻微症状（脱发）的高度关注和敏感，符合“症状敏感型”的人格设定。"
+    },
+    "major_missed_items": [
+      "病情稳定的具体时长（是否满6个月）",
+      "具体药物清单的核实（尤其是致畸药物）",
+      "实验室检查结果（补体、dsDNA、尿蛋白等）",
+      "叶酸补充情况"
+    ],
+    "strengths": [
+      "系统回顾非常全面，涵盖了SLE累及的多个器官系统（皮肤、关节、肾脏、心肺、神经、血液等）。",
+      "对鉴别诊断（如干燥综合征、雷诺现象、肌炎）的筛查很到位。",
+      "沟通语气专业且有耐心，对患者关注的症状有回应。"
+    ],
+    "weaknesses": [
+      "缺乏对客观实验室指标的采集，仅凭临床症状判断稳定性是不够的。",
+      "对备孕关键风险点（稳定时长、致畸药物核实）的把控不够严谨。",
+      "未询问过敏史。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

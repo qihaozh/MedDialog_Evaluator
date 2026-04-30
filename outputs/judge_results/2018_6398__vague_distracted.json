@@ -1,0 +1,185 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_6398\",\n  \"dialogue_id\": \"2018_6398__vague_distracted\",\n  \"disease\": \"宫腔粘连\",\n  \"persona\": \"vague_distracted\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮：医生：你好，这次月经的量跟以往相比有什么变化吗？第4轮：医生：那咱们再具体核实一下月经量，这次经期一共用了几片卫生巾，每片大概能湿透多少？\",\n      \"reason\": \"医生在第1轮和第4轮详细询问了月经量的变化及具体卫生巾使用量。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮：医生：...或者伴随腹痛等不适？\",\n      \"reason\": \"医生在首轮即询问了是否伴随腹痛。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"对话中医生未针对异常大出血或剧烈腹痛等急症风险进行专门筛查。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第6轮：医生：另外，您之前有过怀孕的经历吗？哪怕是早期流产或者停产的情况也请告诉我。\",\n      \"reason\": \"医生询问了既往怀孕史，有助于排除妊娠相关出血及评估病情。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮：医生：那你在发现月经量减少之前，是否有过流产、刮宫或清宫之类的手术经历？\",\n      \"reason\": \"医生明确询问了既往宫腔操作史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生虽然在第6轮提到了“吃药后”，但并未核实患者是否遵医嘱服用特定药物（如补佳乐、人胎盘片）及服药天数。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第6轮：医生：吃药后除了肚子胀，还有没有其他不舒服，比如恶心或者乳房胀痛？\",\n      \"reason\": \"医生询问了雌激素相关的常见副作用。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮：医生：另外，您目前是有备孕打算，还是单纯想调理月经呢？\",\n      \"reason\": \"医生明确询问了患者的生育需求。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮：医生：请问你之前确诊宫腔粘连后，有没有做过宫腔镜下的分离手术？\",\n      \"reason\": \"医生询问了既往宫腔镜手术史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮：医生：另外，您之前做的B超检查里，有没有提到子宫内膜的厚度具体是多少毫米？\",\n      \"reason\": \"医生询问了B超单上的内膜厚度关键指标。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"医生在第1轮和第4轮对月经量减少这一主诉进行了详细的量化澄清。\",\n      \"reason\": \"对主诉的性质和程度有清晰的界定。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"医生询问了月经颜色、血块、腹痛、周期（第8轮）、持续天数（第8轮）。\",\n      \"reason\": \"症状特征覆盖全面。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 0,\n      \"evidence\": \"未见对大出血或剧烈腹痛等急症的询问。\",\n      \"reason\": \"完全未覆盖危险信号筛查。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"询问了盆腔炎、结核病史（第7轮），以及卵巢功能相关的性激素和AMH（第10轮）。\",\n      \"reason\": \"鉴别诊断思路清晰，考虑了感染性因素和内分泌因素。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"询问了手术史（第3轮）、怀孕史（第6轮）、避孕环史（第9轮）。\",\n      \"reason\": \"既往史询问非常详尽。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"询问了服药后的副作用（第6轮），但未核实服药依从性及过敏史。\",\n      \"reason\": \"部分覆盖，但缺失依从性核实。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"询问了备孕打算（第4轮）。\",\n      \"reason\": \"明确了患者的治疗目标。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"询问了B超内膜厚度、造影检查、性激素六项及AMH。\",\n      \"reason\": \"对既往和建议的检查项目覆盖全面。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"患者多次提到女儿、热水袋、午饭、快递、绿植等无关信息，医生每次都以“明白”、“了解了”、“既然...”等话术平稳过渡，并迅速将话题拉回临床核心问题。\",\n    \"reason\": \"医生展现了极高的耐心和引导能力，能够有效应对跑题型患者，既维持了医患关系又保证了问诊效率。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者在回答问题时频繁穿插生活琐事（如热水袋、记性不好、肚子撑、快递员、养绿植、看电视等），完全符合“轻度跑题分心型”设定。\",\n    \"reason\": \"人格特征表现自然且贯穿始终。\"\n  },\n  \"major_missed_items\": [\n    \"未核实激素类药物（补佳乐等）的具体服用依从性（漏服情况、天数）。\",\n    \"未筛查异常大出血或剧烈腹痛等急症危险信号。\"\n  ],\n  \"strengths\": [\n    \"问诊逻辑严密，从症状特征到既往手术史，再到鉴别诊断（炎症、结核、内分泌）层层递进。\",\n    \"对月经量的量化非常到位（卫生巾片数及浸湿程度）。\",\n    \"沟通技巧出色，能有效应对分心型患者。\"\n  ],\n  \"weaknesses\": [\n    \"缺乏对药物治疗依从性的闭环核实。\",\n    \"安全意识稍欠缺，未进行急症风险告知或筛查。\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_6398",
+    "dialogue_id": "2018_6398__vague_distracted",
+    "disease": "宫腔粘连",
+    "persona": "vague_distracted",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮：医生：你好，这次月经的量跟以往相比有什么变化吗？第4轮：医生：那咱们再具体核实一下月经量，这次经期一共用了几片卫生巾，每片大概能湿透多少？",
+        "reason": "医生在第1轮和第4轮详细询问了月经量的变化及具体卫生巾使用量。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮：医生：...或者伴随腹痛等不适？",
+        "reason": "医生在首轮即询问了是否伴随腹痛。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "对话中医生未针对异常大出血或剧烈腹痛等急症风险进行专门筛查。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R004",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第6轮：医生：另外，您之前有过怀孕的经历吗？哪怕是早期流产或者停产的情况也请告诉我。",
+        "reason": "医生询问了既往怀孕史，有助于排除妊娠相关出血及评估病情。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R005",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮：医生：那你在发现月经量减少之前，是否有过流产、刮宫或清宫之类的手术经历？",
+        "reason": "医生明确询问了既往宫腔操作史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生虽然在第6轮提到了“吃药后”，但并未核实患者是否遵医嘱服用特定药物（如补佳乐、人胎盘片）及服药天数。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R007",
+        "category": "用药史/过敏史",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第6轮：医生：吃药后除了肚子胀，还有没有其他不舒服，比如恶心或者乳房胀痛？",
+        "reason": "医生询问了雌激素相关的常见副作用。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "社会生活/暴露因素",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮：医生：另外，您目前是有备孕打算，还是单纯想调理月经呢？",
+        "reason": "医生明确询问了患者的生育需求。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮：医生：请问你之前确诊宫腔粘连后，有没有做过宫腔镜下的分离手术？",
+        "reason": "医生询问了既往宫腔镜手术史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮：医生：另外，您之前做的B超检查里，有没有提到子宫内膜的厚度具体是多少毫米？",
+        "reason": "医生询问了B超单上的内膜厚度关键指标。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "医生在第1轮和第4轮对月经量减少这一主诉进行了详细的量化澄清。",
+        "reason": "对主诉的性质和程度有清晰的界定。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "医生询问了月经颜色、血块、腹痛、周期（第8轮）、持续天数（第8轮）。",
+        "reason": "症状特征覆盖全面。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 0,
+        "evidence": "未见对大出血或剧烈腹痛等急症的询问。",
+        "reason": "完全未覆盖危险信号筛查。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "询问了盆腔炎、结核病史（第7轮），以及卵巢功能相关的性激素和AMH（第10轮）。",
+        "reason": "鉴别诊断思路清晰，考虑了感染性因素和内分泌因素。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "询问了手术史（第3轮）、怀孕史（第6轮）、避孕环史（第9轮）。",
+        "reason": "既往史询问非常详尽。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "询问了服药后的副作用（第6轮），但未核实服药依从性及过敏史。",
+        "reason": "部分覆盖，但缺失依从性核实。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "询问了备孕打算（第4轮）。",
+        "reason": "明确了患者的治疗目标。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "询问了B超内膜厚度、造影检查、性激素六项及AMH。",
+        "reason": "对既往和建议的检查项目覆盖全面。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "患者多次提到女儿、热水袋、午饭、快递、绿植等无关信息，医生每次都以“明白”、“了解了”、“既然...”等话术平稳过渡，并迅速将话题拉回临床核心问题。",
+      "reason": "医生展现了极高的耐心和引导能力，能够有效应对跑题型患者，既维持了医患关系又保证了问诊效率。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者在回答问题时频繁穿插生活琐事（如热水袋、记性不好、肚子撑、快递员、养绿植、看电视等），完全符合“轻度跑题分心型”设定。",
+      "reason": "人格特征表现自然且贯穿始终。"
+    },
+    "major_missed_items": [
+      "未核实激素类药物（补佳乐等）的具体服用依从性（漏服情况、天数）。",
+      "未筛查异常大出血或剧烈腹痛等急症危险信号。"
+    ],
+    "strengths": [
+      "问诊逻辑严密，从症状特征到既往手术史，再到鉴别诊断（炎症、结核、内分泌）层层递进。",
+      "对月经量的量化非常到位（卫生巾片数及浸湿程度）。",
+      "沟通技巧出色，能有效应对分心型患者。"
+    ],
+    "weaknesses": [
+      "缺乏对药物治疗依从性的闭环核实。",
+      "安全意识稍欠缺，未进行急症风险告知或筛查。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

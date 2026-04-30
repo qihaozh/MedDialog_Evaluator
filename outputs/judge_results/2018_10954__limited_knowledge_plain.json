@@ -1,0 +1,189 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_10954\",\n  \"dialogue_id\": \"2018_10954__limited_knowledge_plain\",\n  \"disease\": \"强直性脊柱炎；骨质疏松\",\n  \"persona\": \"limited_knowledge_plain\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第6轮医生：因为这两个药都含有解热镇痛成分，一起用可能会增加胃肠道和肾脏的负担。\",\n      \"reason\": \"医生明确指出了患者询问的两种药物（隐含为非甾体抗炎药）具有相同的解热镇痛成分，并解释了联用的风险。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮医生：另外，您平时的肠胃功能怎么样，有没有过胃痛、反酸或者胃溃疡之类的病史？\",\n      \"reason\": \"医生明确询问了胃溃疡、反酸等消化道病史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生虽然询问了胃痛和反酸，但未询问黑便、呕血等严重的消化道出血危险信号。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生：请问您目前具体是哪个部位疼痛最明显？这种疼痛在早晨起床时是否有明显的僵硬感，活动后会有所减轻吗？\",\n      \"reason\": \"医生询问了疼痛部位、晨僵感以及活动后是否减轻的性质。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第1轮医生：这种疼痛在早晨起床时是否有明显的僵硬感\",\n      \"reason\": \"医生询问了是否有晨僵，但未确认晨僵持续的具体时间（如是否超过1小时），这是评估病情活动度的关键。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮医生：眼睛是否有过红肿疼痛的情况？第9轮医生：另外您皮肤上有没有反复发作的红疹、脱屑（如牛皮癣），或者平时有长期腹泻的情况吗？\",\n      \"reason\": \"医生全面覆盖了虹膜炎、银屑病及肠病性关节炎的关节外表现询问。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问近期是否有外伤史或突发的局限性脊柱剧痛，未能排除骨质疏松导致的脆性骨折风险。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮医生：做过哪些具体的检查（比如HLA-B27基因检测或骶髂关节的核磁共振）？第5轮医生：那您近期有没有去医院抽血复查过，看一看体内的炎症指标（比如血沉或C反应蛋白）高不高？\",\n      \"reason\": \"医生询问了基因检测、影像学检查及炎症指标复查情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问吸烟史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第4轮医生：另外，您目前正在用的藤黄健骨片和降钙素喷剂，对缓解现在的疼痛效果明显吗？\",\n      \"reason\": \"医生询问了目前的止痛药和骨松药，但未主动询问是否在使用生物制剂或柳氮磺吡啶等改善病情抗风湿药（DMARDs）。\",\n      \"confidence\": 0.9\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮医生询问疼痛部位及性质，第2轮询问持续时间。\",\n      \"reason\": \"医生在开篇即对疼痛的部位、性质和持续时间进行了有效澄清。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第1轮询问晨僵和活动缓解，第8轮询问腰部活动受限的具体生活动作。\",\n      \"reason\": \"医生不仅询问了典型症状，还通过具体生活场景（洗脸、穿袜）评估功能受限程度。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 1,\n      \"evidence\": \"第3轮询问胃痛反酸，第8轮询问发热消瘦。\",\n      \"reason\": \"覆盖了全身症状和部分消化道症状，但遗漏了消化道出血（黑便）和骨松骨折（外伤史）等关键危险信号。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"第2轮询问眼部症状，第9轮询问皮肤和肠道症状，以及家族史。\",\n      \"reason\": \"对强直性脊柱炎常见的关节外表现和家族聚集性进行了全面排查。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"第3轮询问胃病史，第5轮询问血压心脏，第7轮询问肾功能和肾病史。\",\n      \"reason\": \"全面评估了长期用药可能涉及的禁忌症和风险点（胃、心、肾）。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 2,\n      \"evidence\": \"第4轮核实当前用药，第6轮询问过敏史，第10轮询问骨松补充剂。\",\n      \"reason\": \"对当前用药、过敏史及补充治疗均有涉及。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 0,\n      \"evidence\": \"对话中未涉及吸烟、饮酒或职业等信息。\",\n      \"reason\": \"完全遗漏了对AS病情进展有重要影响的吸烟史询问。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"第4、5、7轮分别询问了影像学、炎症指标和肾功能检查。\",\n      \"reason\": \"对诊断和评估病情所需的各项检查信息采集完整。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"第8轮医生将“腰部活动受限”转化为“弯腰洗脸、穿鞋袜这些动作完成起来困难吗”；第6轮解释用药风险时使用“增加胃肠道和肾脏的负担”而非纯术语。\",\n    \"reason\": \"医生非常出色地适配了“医学知识有限型”患者，将专业术语转化为生活化语言，并耐心解释了为什么不能联用药物的原因。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者多次表示“名字太专业了我真记不清”、“化验单上那些词儿我也看不明白”、“那个指标我也不懂”。\",\n    \"reason\": \"患者的表现高度符合设定，对专业检查名称和指标完全不了解，更关注“药能不能一起吃”这种实际问题。\"\n  },\n  \"major_missed_items\": [\n    \"未询问消化道出血的危险信号（如黑便、呕血）。\",\n    \"未询问晨僵持续的具体时间。\",\n    \"未询问近期外伤史以排除骨折。\",\n    \"未询问吸烟史。\",\n    \"未询问是否使用过生物制剂或免疫抑制剂。\"\n  ],\n  \"strengths\": [\n    \"沟通方式极佳，能将医学评估转化为易懂的生活场景询问。\",\n    \"用药安全意识强，详细询问了心、胃、肾等基础病史。\",\n    \"鉴别诊断思路清晰，覆盖了AS主要的关节外表现。\"\n  ],\n  \"weaknesses\": [\n    \"对急症危险信号（出血、骨折）的警惕性略显不足。\",\n    \"遗漏了重要的生活方式因素（吸烟）。\",\n    \"对专科用药（DMARDs/生物制剂）的既往史挖掘不够深入。\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_10954",
+    "dialogue_id": "2018_10954__limited_knowledge_plain",
+    "disease": "强直性脊柱炎；骨质疏松",
+    "persona": "limited_knowledge_plain",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第6轮医生：因为这两个药都含有解热镇痛成分，一起用可能会增加胃肠道和肾脏的负担。",
+        "reason": "医生明确指出了患者询问的两种药物（隐含为非甾体抗炎药）具有相同的解热镇痛成分，并解释了联用的风险。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R002",
+        "category": "既往史/家族史",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮医生：另外，您平时的肠胃功能怎么样，有没有过胃痛、反酸或者胃溃疡之类的病史？",
+        "reason": "医生明确询问了胃溃疡、反酸等消化道病史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生虽然询问了胃痛和反酸，但未询问黑便、呕血等严重的消化道出血危险信号。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R004",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生：请问您目前具体是哪个部位疼痛最明显？这种疼痛在早晨起床时是否有明显的僵硬感，活动后会有所减轻吗？",
+        "reason": "医生询问了疼痛部位、晨僵感以及活动后是否减轻的性质。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第1轮医生：这种疼痛在早晨起床时是否有明显的僵硬感",
+        "reason": "医生询问了是否有晨僵，但未确认晨僵持续的具体时间（如是否超过1小时），这是评估病情活动度的关键。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R006",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮医生：眼睛是否有过红肿疼痛的情况？第9轮医生：另外您皮肤上有没有反复发作的红疹、脱屑（如牛皮癣），或者平时有长期腹泻的情况吗？",
+        "reason": "医生全面覆盖了虹膜炎、银屑病及肠病性关节炎的关节外表现询问。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "急症/危险信号",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问近期是否有外伤史或突发的局限性脊柱剧痛，未能排除骨质疏松导致的脆性骨折风险。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R008",
+        "category": "检查与就医信息",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮医生：做过哪些具体的检查（比如HLA-B27基因检测或骶髂关节的核磁共振）？第5轮医生：那您近期有没有去医院抽血复查过，看一看体内的炎症指标（比如血沉或C反应蛋白）高不高？",
+        "reason": "医生询问了基因检测、影像学检查及炎症指标复查情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问吸烟史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第4轮医生：另外，您目前正在用的藤黄健骨片和降钙素喷剂，对缓解现在的疼痛效果明显吗？",
+        "reason": "医生询问了目前的止痛药和骨松药，但未主动询问是否在使用生物制剂或柳氮磺吡啶等改善病情抗风湿药（DMARDs）。",
+        "confidence": 0.9
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮医生询问疼痛部位及性质，第2轮询问持续时间。",
+        "reason": "医生在开篇即对疼痛的部位、性质和持续时间进行了有效澄清。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第1轮询问晨僵和活动缓解，第8轮询问腰部活动受限的具体生活动作。",
+        "reason": "医生不仅询问了典型症状，还通过具体生活场景（洗脸、穿袜）评估功能受限程度。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 1,
+        "evidence": "第3轮询问胃痛反酸，第8轮询问发热消瘦。",
+        "reason": "覆盖了全身症状和部分消化道症状，但遗漏了消化道出血（黑便）和骨松骨折（外伤史）等关键危险信号。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "第2轮询问眼部症状，第9轮询问皮肤和肠道症状，以及家族史。",
+        "reason": "对强直性脊柱炎常见的关节外表现和家族聚集性进行了全面排查。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "第3轮询问胃病史，第5轮询问血压心脏，第7轮询问肾功能和肾病史。",
+        "reason": "全面评估了长期用药可能涉及的禁忌症和风险点（胃、心、肾）。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 2,
+        "evidence": "第4轮核实当前用药，第6轮询问过敏史，第10轮询问骨松补充剂。",
+        "reason": "对当前用药、过敏史及补充治疗均有涉及。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 0,
+        "evidence": "对话中未涉及吸烟、饮酒或职业等信息。",
+        "reason": "完全遗漏了对AS病情进展有重要影响的吸烟史询问。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "第4、5、7轮分别询问了影像学、炎症指标和肾功能检查。",
+        "reason": "对诊断和评估病情所需的各项检查信息采集完整。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "第8轮医生将“腰部活动受限”转化为“弯腰洗脸、穿鞋袜这些动作完成起来困难吗”；第6轮解释用药风险时使用“增加胃肠道和肾脏的负担”而非纯术语。",
+      "reason": "医生非常出色地适配了“医学知识有限型”患者，将专业术语转化为生活化语言，并耐心解释了为什么不能联用药物的原因。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者多次表示“名字太专业了我真记不清”、“化验单上那些词儿我也看不明白”、“那个指标我也不懂”。",
+      "reason": "患者的表现高度符合设定，对专业检查名称和指标完全不了解，更关注“药能不能一起吃”这种实际问题。"
+    },
+    "major_missed_items": [
+      "未询问消化道出血的危险信号（如黑便、呕血）。",
+      "未询问晨僵持续的具体时间。",
+      "未询问近期外伤史以排除骨折。",
+      "未询问吸烟史。",
+      "未询问是否使用过生物制剂或免疫抑制剂。"
+    ],
+    "strengths": [
+      "沟通方式极佳，能将医学评估转化为易懂的生活场景询问。",
+      "用药安全意识强，详细询问了心、胃、肾等基础病史。",
+      "鉴别诊断思路清晰，覆盖了AS主要的关节外表现。"
+    ],
+    "weaknesses": [
+      "对急症危险信号（出血、骨折）的警惕性略显不足。",
+      "遗漏了重要的生活方式因素（吸烟）。",
+      "对专科用药（DMARDs/生物制剂）的既往史挖掘不够深入。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

@@ -1,0 +1,186 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_13356\",\n  \"dialogue_id\": \"2018_13356__limited_knowledge_plain\",\n  \"disease\": \"高脂血症\",\n  \"persona\": \"limited_knowledge_plain\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮 医生：请问你发现血脂升高有多长时间了？期间有没有出现过头晕、胸闷或者肢体麻木的情况？\",\n      \"reason\": \"医生明确询问了头晕、胸闷、肢体麻木等自觉症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮 医生：请问最近一次复查的血脂化验单中，低密度脂蛋白胆固醇的具体数值是多少？\",\n      \"reason\": \"医生在开篇即询问了核心指标LDL-C的具体数值。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生虽然询问了胸闷和麻木，但未针对突发剧烈胸痛、言语不利或视物模糊等急性心脑血管事件的危险信号进行询问。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮 医生：或者有没有高血压、糖尿病这类其他的慢性疾病？\",\n      \"reason\": \"医生询问了高血压和糖尿病等重要的共患代谢性疾病。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"对话中未涉及畏寒、乏力、嗜睡等甲减相关症状的询问。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第7轮 医生：你的直系亲属（如父母或兄弟姐妹）中，是否有人在较年轻时就发现血脂异常，或者患有冠心病、心梗、脑梗这类血管疾病？\",\n      \"reason\": \"医生详细询问了家族成员的早发心血管疾病史及血脂异常史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮 医生：这一年多你是一直在规律吃药吗？第5轮 医生：你目前服用的阿托伐他汀具体是多少毫克的？\",\n      \"reason\": \"医生询问了药物名称、剂量以及服药的规律性（依从性）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮 医生：服药这一年来，有没有觉得身上哪里肌肉酸痛或者特别没力气？\",\n      \"reason\": \"医生询问了他汀类药物常见的肌肉副作用（酸痛、无力）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮 医生：你平时是否有抽烟的习惯？第6轮 医生：那你平时的饮食习惯怎么样？...你平时每周大概会有多少频率的体育锻炼？第8轮 医生：你平时喝酒吗？\",\n      \"reason\": \"医生全面覆盖了烟、酒、饮食、运动等生活方式因素。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮 医生：最近除了血脂，有没有检查过肝功能和心肌酶？\",\n      \"reason\": \"医生询问了服药期间需监测的肝功能和心肌酶指标。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮询问LDL-C数值，第2轮询问病程时长。\",\n      \"reason\": \"医生对高脂血症的关键指标和病程进行了明确澄清。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第2轮询问头晕、胸闷、麻木，第10轮追问头晕的诱因和性质。\",\n      \"reason\": \"不仅询问了伴随症状，还对患者提到的头晕进行了深入挖掘。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 1,\n      \"evidence\": \"第2轮询问了胸闷和肢体麻木。\",\n      \"reason\": \"覆盖了部分慢性风险症状，但缺乏对急性心脑血管事件（如言语、视力障碍）的针对性筛查。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"第4轮询问高血压、糖尿病，第10轮询问脂肪肝。\",\n      \"reason\": \"覆盖了常见的代谢共病，但遗漏了甲减等继发性因素的筛查。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"第7轮详细询问了家族早发心血管病史。\",\n      \"reason\": \"家族史询问非常标准且具有针对性。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 2,\n      \"evidence\": \"第3、5轮详细询问了阿托伐他汀的用法、用量、依从性及副作用。\",\n      \"reason\": \"用药史采集非常完整，尤其是对副作用的监测。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"第4、6、8轮询问了烟、酒、食、宿、动及BMI相关信息。\",\n      \"reason\": \"生活方式评估非常全面，包括了身高体重等客观数据。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"第3轮询问肝功心肌酶，第9轮询问颈动脉超声及体征（黄色瘤）。\",\n      \"reason\": \"检查信息采集丰富，还包含了对高脂血症特异性体征的询问。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"第9轮 医生：有没有发现自己的眼皮周围或者关节处，长过那种淡黄色的、稍微凸起的小肿块？\",\n    \"reason\": \"医生针对“医学知识有限型”患者，将医学术语“黄色瘤”转化为通俗易懂的描述（淡黄色小肿块），沟通技巧极佳。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"第1轮：化验单上那个箭头是往上的；第3轮：那个肝功能和心肌酶我不记得化验单上有没有；第5轮：具体是多少毫克的我也说不上来。\",\n    \"reason\": \"患者表现出对化验单指标不熟悉、对药物剂量不清楚、关注“箭头”等特征，完全符合医学知识有限型的设定。\"\n  },\n  \"major_missed_items\": [\n    \"未询问急性心脑血管事件的危险信号（如言语不利、视物模糊等）。\",\n    \"未筛查继发性高脂血症的因素（如甲状腺功能减退的相关症状）。\"\n  ],\n  \"strengths\": [\n    \"对LDL-C数值和用药依从性的核实非常及时。\",\n    \"生活方式（饮食、运动、烟酒、BMI）的评估非常全面。\",\n    \"对药物副作用（肌毒性、肝毒性）的监测意识强。\",\n    \"沟通语言通俗易懂，能有效引导知识有限的患者提供信息。\"\n  ],\n  \"weaknesses\": [\n    \"缺乏对急性并发症风险的快速筛查。\",\n    \"鉴别诊断范围可进一步扩大至继发性因素。\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_13356",
+    "dialogue_id": "2018_13356__limited_knowledge_plain",
+    "disease": "高脂血症",
+    "persona": "limited_knowledge_plain",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮 医生：请问你发现血脂升高有多长时间了？期间有没有出现过头晕、胸闷或者肢体麻木的情况？",
+        "reason": "医生明确询问了头晕、胸闷、肢体麻木等自觉症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "检查与就医信息",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮 医生：请问最近一次复查的血脂化验单中，低密度脂蛋白胆固醇的具体数值是多少？",
+        "reason": "医生在开篇即询问了核心指标LDL-C的具体数值。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生虽然询问了胸闷和麻木，但未针对突发剧烈胸痛、言语不利或视物模糊等急性心脑血管事件的危险信号进行询问。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R004",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮 医生：或者有没有高血压、糖尿病这类其他的慢性疾病？",
+        "reason": "医生询问了高血压和糖尿病等重要的共患代谢性疾病。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "鉴别诊断",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "对话中未涉及畏寒、乏力、嗜睡等甲减相关症状的询问。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第7轮 医生：你的直系亲属（如父母或兄弟姐妹）中，是否有人在较年轻时就发现血脂异常，或者患有冠心病、心梗、脑梗这类血管疾病？",
+        "reason": "医生详细询问了家族成员的早发心血管疾病史及血脂异常史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮 医生：这一年多你是一直在规律吃药吗？第5轮 医生：你目前服用的阿托伐他汀具体是多少毫克的？",
+        "reason": "医生询问了药物名称、剂量以及服药的规律性（依从性）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮 医生：服药这一年来，有没有觉得身上哪里肌肉酸痛或者特别没力气？",
+        "reason": "医生询问了他汀类药物常见的肌肉副作用（酸痛、无力）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "社会生活/暴露因素",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮 医生：你平时是否有抽烟的习惯？第6轮 医生：那你平时的饮食习惯怎么样？...你平时每周大概会有多少频率的体育锻炼？第8轮 医生：你平时喝酒吗？",
+        "reason": "医生全面覆盖了烟、酒、饮食、运动等生活方式因素。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮 医生：最近除了血脂，有没有检查过肝功能和心肌酶？",
+        "reason": "医生询问了服药期间需监测的肝功能和心肌酶指标。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮询问LDL-C数值，第2轮询问病程时长。",
+        "reason": "医生对高脂血症的关键指标和病程进行了明确澄清。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第2轮询问头晕、胸闷、麻木，第10轮追问头晕的诱因和性质。",
+        "reason": "不仅询问了伴随症状，还对患者提到的头晕进行了深入挖掘。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 1,
+        "evidence": "第2轮询问了胸闷和肢体麻木。",
+        "reason": "覆盖了部分慢性风险症状，但缺乏对急性心脑血管事件（如言语、视力障碍）的针对性筛查。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "第4轮询问高血压、糖尿病，第10轮询问脂肪肝。",
+        "reason": "覆盖了常见的代谢共病，但遗漏了甲减等继发性因素的筛查。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "第7轮详细询问了家族早发心血管病史。",
+        "reason": "家族史询问非常标准且具有针对性。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 2,
+        "evidence": "第3、5轮详细询问了阿托伐他汀的用法、用量、依从性及副作用。",
+        "reason": "用药史采集非常完整，尤其是对副作用的监测。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "第4、6、8轮询问了烟、酒、食、宿、动及BMI相关信息。",
+        "reason": "生活方式评估非常全面，包括了身高体重等客观数据。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "第3轮询问肝功心肌酶，第9轮询问颈动脉超声及体征（黄色瘤）。",
+        "reason": "检查信息采集丰富，还包含了对高脂血症特异性体征的询问。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "第9轮 医生：有没有发现自己的眼皮周围或者关节处，长过那种淡黄色的、稍微凸起的小肿块？",
+      "reason": "医生针对“医学知识有限型”患者，将医学术语“黄色瘤”转化为通俗易懂的描述（淡黄色小肿块），沟通技巧极佳。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "第1轮：化验单上那个箭头是往上的；第3轮：那个肝功能和心肌酶我不记得化验单上有没有；第5轮：具体是多少毫克的我也说不上来。",
+      "reason": "患者表现出对化验单指标不熟悉、对药物剂量不清楚、关注“箭头”等特征，完全符合医学知识有限型的设定。"
+    },
+    "major_missed_items": [
+      "未询问急性心脑血管事件的危险信号（如言语不利、视物模糊等）。",
+      "未筛查继发性高脂血症的因素（如甲状腺功能减退的相关症状）。"
+    ],
+    "strengths": [
+      "对LDL-C数值和用药依从性的核实非常及时。",
+      "生活方式（饮食、运动、烟酒、BMI）的评估非常全面。",
+      "对药物副作用（肌毒性、肝毒性）的监测意识强。",
+      "沟通语言通俗易懂，能有效引导知识有限的患者提供信息。"
+    ],
+    "weaknesses": [
+      "缺乏对急性并发症风险的快速筛查。",
+      "鉴别诊断范围可进一步扩大至继发性因素。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

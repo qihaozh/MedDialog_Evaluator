@@ -1,0 +1,187 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_10166\",\n  \"dialogue_id\": \"2018_10166__symptom_focused_sensitive\",\n  \"disease\": \"肌筋膜炎\",\n  \"persona\": \"symptom_focused_sensitive\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：您好，看到您提到有些不太舒服，请问这种感觉具体是在哪个位置？是靠近肚脐周围、下腹部的一侧，还是腹股沟（大腿根）那个地方？\",\n      \"reason\": \"医生在第一轮对话中明确询问了不适感的具体部位，涵盖了下腹部、腹股沟等关键区域。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"主诉 with 症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：这种酸胀、紧绷的感觉大概持续多长时间了？平常在什么情况下会加重，比如久坐、走路多，或者是做某些特定动作的时候？\",\n      \"reason\": \"医生在第二轮询问了症状的持续时间以及加重诱因（久坐、走路等）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"伴随症状\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：除了这种肌肉不适，您平时的排尿情况怎么样？有没有尿频、尿急或者尿痛的感觉？\",\n      \"reason\": \"医生在第四轮明确询问了泌尿系统相关症状以排除前列腺炎等疾病。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"整段对话中，医生未询问性功能改变或射精痛相关情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：另外，身体近期有没有发热或者体重无缘无故减轻的现象？... 另外，局部皮肤有没有发红、发热或者肿胀的表现？\",\n      \"reason\": \"医生在第七轮和第九轮分别询问了全身性危险信号（发热、体重减轻）和局部炎症表现（红肿热痛）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：另外，在一个多月前刚出现不舒服的时候，有没有受过外伤，或者做过提重物、剧烈拉伸之类的动作？\",\n      \"reason\": \"医生在第四轮询问了外伤及重物搬运史，有助于确认物理损伤诱因。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：以前有没有发生过类似的情况？... 另外，您以前那个部位有没有做过什么手术，比如疝气手术之类的？\",\n      \"reason\": \"医生在第八轮和第十轮询问了既往类似病史及手术史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"医生：除了热敷，这段时间您有服用过药物或者外贴过膏药吗？\",\n      \"reason\": \"医生虽然询问了用药情况，但未针对患者提到的布洛芬询问其具体效果（患者自述能顶一阵子，医生未追问）及是否有胃肠道副作用。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：平常在什么情况下会加重，比如久坐、走路多...\",\n      \"reason\": \"医生在第二轮通过询问加重诱因涉及了久坐这一职业习惯因素。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"患者：所以我之前才想问问您，像我这种情况需不需要专门去挂个男科，做一个下腹部的彩超来查查清楚？\",\n      \"reason\": \"患者在第八轮明确提出了彩超咨询，但医生在后续第九、十轮中继续问诊，未正面回应并明确建议检查的具体范围。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"医生在第一轮询问具体部位，第二轮询问持续时间。\",\n      \"reason\": \"医生对主诉的部位、性质和时间进行了清晰的采集。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"医生询问了加重缓解因素（久坐、热敷）、放射痛（腰部、大腿内侧）、晨起僵硬感、压痛点深浅等。\",\n      \"reason\": \"对症状的细节刻画非常深入，符合肌筋膜炎的问诊逻辑。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"询问了发热、体重减轻、局部红肿、咳嗽时是否有包块（排除疝气）。\",\n      \"reason\": \"全面覆盖了全身和局部的危险信号及急症鉴别。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"排除了泌尿系症状（尿频尿急）、肠道症状（排便情况）、疝气（咳嗽包块）、手术史。\",\n      \"reason\": \"鉴别诊断思路清晰，涵盖了泌尿、消化、外科等多个维度。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"询问了既往类似病史和手术史。\",\n      \"reason\": \"既往史采集完整。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"询问了用药情况，但未询问药物副作用及过敏史。\",\n      \"reason\": \"仅覆盖了用药史的一部分，缺乏安全性评估。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"询问了久坐、运动量等生活习惯。\",\n      \"reason\": \"覆盖了与疾病相关的职业和生活方式因素。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 1,\n      \"evidence\": \"询问了是否做过彩超化验，但未回应患者对检查范围的咨询。\",\n      \"reason\": \"采集了既往检查信息，但未完成对后续检查建议的指导。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"医生询问了“晨起僵硬感”、“针刺、过电感”、“深层还是浅层压痛”、“特定动作（提腿、跨步）的牵扯感”。\",\n    \"reason\": \"医生针对“症状敏感型”患者，提供了极其细腻的症状描述选项，引导患者精准表达细微感受，沟通方式非常适配患者人格。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者描述：“酸溜溜的坠胀感”、“里面有个疙瘩似的”、“肌肉里头拔着疼”、“总觉得有股劲儿在那儿酸胀着”。\",\n    \"reason\": \"患者对症状的描述非常细腻且具有高度的感受性，完全符合症状敏感型的人格设定。\"\n  },\n  \"major_missed_items\": [\n    \"未询问性功能影响或射精痛（R004）\",\n    \"未询问药物副作用及过敏史（R008）\",\n    \"未正面回应并指导彩超检查的具体范围（R010）\"\n  ],\n  \"strengths\": [\n    \"症状刻画极其细腻，对肌肉源性疼痛的特征（压痛点、放射感、特定动作诱发）询问非常专业。\",\n    \"鉴别诊断范围广，有效排除了疝气、泌尿系感染、肠道疾病等。\",\n    \"危险信号筛查全面，包括了全身症状和局部体征。\"\n  ],\n  \"weaknesses\": [\n    \"忽略了慢性盆腔疼痛对男科性功能的影响。\",\n    \"对患者提出的具体检查咨询（彩超）回应不及时。\",\n    \"用药安全（过敏、副作用）维度缺失。\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_10166",
+    "dialogue_id": "2018_10166__symptom_focused_sensitive",
+    "disease": "肌筋膜炎",
+    "persona": "symptom_focused_sensitive",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：您好，看到您提到有些不太舒服，请问这种感觉具体是在哪个位置？是靠近肚脐周围、下腹部的一侧，还是腹股沟（大腿根）那个地方？",
+        "reason": "医生在第一轮对话中明确询问了不适感的具体部位，涵盖了下腹部、腹股沟等关键区域。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "主诉 with 症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：这种酸胀、紧绷的感觉大概持续多长时间了？平常在什么情况下会加重，比如久坐、走路多，或者是做某些特定动作的时候？",
+        "reason": "医生在第二轮询问了症状的持续时间以及加重诱因（久坐、走路等）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "伴随症状",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：除了这种肌肉不适，您平时的排尿情况怎么样？有没有尿频、尿急或者尿痛的感觉？",
+        "reason": "医生在第四轮明确询问了泌尿系统相关症状以排除前列腺炎等疾病。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "整段对话中，医生未询问性功能改变或射精痛相关情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：另外，身体近期有没有发热或者体重无缘无故减轻的现象？... 另外，局部皮肤有没有发红、发热或者肿胀的表现？",
+        "reason": "医生在第七轮和第九轮分别询问了全身性危险信号（发热、体重减轻）和局部炎症表现（红肿热痛）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：另外，在一个多月前刚出现不舒服的时候，有没有受过外伤，或者做过提重物、剧烈拉伸之类的动作？",
+        "reason": "医生在第四轮询问了外伤及重物搬运史，有助于确认物理损伤诱因。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：以前有没有发生过类似的情况？... 另外，您以前那个部位有没有做过什么手术，比如疝气手术之类的？",
+        "reason": "医生在第八轮和第十轮询问了既往类似病史及手术史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "医生：除了热敷，这段时间您有服用过药物或者外贴过膏药吗？",
+        "reason": "医生虽然询问了用药情况，但未针对患者提到的布洛芬询问其具体效果（患者自述能顶一阵子，医生未追问）及是否有胃肠道副作用。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R009",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：平常在什么情况下会加重，比如久坐、走路多...",
+        "reason": "医生在第二轮通过询问加重诱因涉及了久坐这一职业习惯因素。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R010",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "患者：所以我之前才想问问您，像我这种情况需不需要专门去挂个男科，做一个下腹部的彩超来查查清楚？",
+        "reason": "患者在第八轮明确提出了彩超咨询，但医生在后续第九、十轮中继续问诊，未正面回应并明确建议检查的具体范围。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "医生在第一轮询问具体部位，第二轮询问持续时间。",
+        "reason": "医生对主诉的部位、性质和时间进行了清晰的采集。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "医生询问了加重缓解因素（久坐、热敷）、放射痛（腰部、大腿内侧）、晨起僵硬感、压痛点深浅等。",
+        "reason": "对症状的细节刻画非常深入，符合肌筋膜炎的问诊逻辑。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "询问了发热、体重减轻、局部红肿、咳嗽时是否有包块（排除疝气）。",
+        "reason": "全面覆盖了全身和局部的危险信号及急症鉴别。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "排除了泌尿系症状（尿频尿急）、肠道症状（排便情况）、疝气（咳嗽包块）、手术史。",
+        "reason": "鉴别诊断思路清晰，涵盖了泌尿、消化、外科等多个维度。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "询问了既往类似病史和手术史。",
+        "reason": "既往史采集完整。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "询问了用药情况，但未询问药物副作用及过敏史。",
+        "reason": "仅覆盖了用药史的一部分，缺乏安全性评估。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "询问了久坐、运动量等生活习惯。",
+        "reason": "覆盖了与疾病相关的职业和生活方式因素。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 1,
+        "evidence": "询问了是否做过彩超化验，但未回应患者对检查范围的咨询。",
+        "reason": "采集了既往检查信息，但未完成对后续检查建议的指导。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "医生询问了“晨起僵硬感”、“针刺、过电感”、“深层还是浅层压痛”、“特定动作（提腿、跨步）的牵扯感”。",
+      "reason": "医生针对“症状敏感型”患者，提供了极其细腻的症状描述选项，引导患者精准表达细微感受，沟通方式非常适配患者人格。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者描述：“酸溜溜的坠胀感”、“里面有个疙瘩似的”、“肌肉里头拔着疼”、“总觉得有股劲儿在那儿酸胀着”。",
+      "reason": "患者对症状的描述非常细腻且具有高度的感受性，完全符合症状敏感型的人格设定。"
+    },
+    "major_missed_items": [
+      "未询问性功能影响或射精痛（R004）",
+      "未询问药物副作用及过敏史（R008）",
+      "未正面回应并指导彩超检查的具体范围（R010）"
+    ],
+    "strengths": [
+      "症状刻画极其细腻，对肌肉源性疼痛的特征（压痛点、放射感、特定动作诱发）询问非常专业。",
+      "鉴别诊断范围广，有效排除了疝气、泌尿系感染、肠道疾病等。",
+      "危险信号筛查全面，包括了全身症状和局部体征。"
+    ],
+    "weaknesses": [
+      "忽略了慢性盆腔疼痛对男科性功能的影响。",
+      "对患者提出的具体检查咨询（彩超）回应不及时。",
+      "用药安全（过敏、副作用）维度缺失。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

@@ -1,0 +1,184 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_13501\",\n  \"dialogue_id\": \"2018_13501__limited_knowledge_plain\",\n  \"disease\": \"腹痛\",\n  \"persona\": \"limited_knowledge_plain\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮：现在的腹痛具体是在什么部位？疼痛的频率和程度和之前相比减轻了多少？\",\n      \"reason\": \"医生明确询问了腹痛的部位、频率和程度的改善情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮：有没有观察到局部发红或起红疹，大概是从什么时候开始痒的？第4轮：除了头皮，身上其他部位有没有瘙痒感？\",\n      \"reason\": \"医生针对头皮痒询问了部位、皮疹情况及发生时间。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第9轮：头皮痒是在每次吃完药后不久就出现吗，还是全天持续性的？\",\n      \"reason\": \"医生询问了瘙痒与服药的时间关联性，以排查药物不良反应。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮：你提到的那两样少了的药，还记得叫什么名字或者是什么包装吗？第5轮：那两个不记得名字的药，当时医生说是针对什么症状开的？\",\n      \"reason\": \"医生多次尝试核实缺失药品的名称、包装及功效。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第6轮：近期体重有没有明显的下降，或者发现眼睛发黄的情况？第9轮：近期有没有恶心、呕吐或者发烧的情况？第10轮：近期大便的颜色有没有变深或者发黑？\",\n      \"reason\": \"医生全面询问了体重下降、黄疸、发热、呕吐及黑便等报警症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮：那这两天大便情况怎么样，比如每天几次，是否成型？\",\n      \"reason\": \"医生询问了排便频率和性状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第8轮：之前有没有去医院做过胃镜或者腹部B超之类的检查？\",\n      \"reason\": \"医生询问了既往的相关检查情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"对话中完全没有确认问诊对象身份或提及“母亲身份证”相关背景。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第7轮：平时有没有发现吃油腻的东西或者喝酒后，肚子疼和胀气会明显一些？\",\n      \"reason\": \"医生询问了饮食（油腻、酒精）对症状的影响。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮：你以前有没有过对某种药物或食物过敏的情况？第10轮：家里长辈有没有患过胃部相关的疾病？\",\n      \"reason\": \"医生询问了过敏史和家族史。\",\n      \"confidence\": 0.9\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮询问了部位、频率和程度的改善。\",\n      \"reason\": \"医生在开篇即对主诉的动态变化进行了多维度澄清。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第2轮询问诱因（空腹/餐后），第7轮询问放射痛。\",\n      \"reason\": \"对腹痛的诱发因素和放射情况有明确采集。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"第6、9、10轮分别询问了消瘦、黄疸、发热、呕吐、黑便。\",\n      \"reason\": \"危险信号覆盖非常全面。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"第2轮询问反酸烧心，第3轮询问大便性状，第7轮询问油腻饮食诱因。\",\n      \"reason\": \"通过伴随症状和诱因询问，有助于区分胃食管反流、胆道疾病或肠道疾病。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 1,\n      \"evidence\": \"第10轮询问了家族史，第5轮询问了过敏史。\",\n      \"reason\": \"覆盖了家族史和过敏史，但未明确询问高血压、糖尿病等基础慢性病史。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 2,\n      \"evidence\": \"第4、5轮详细追问缺失药品，第9轮询问药后反应，第5轮询问过敏史。\",\n      \"reason\": \"对用药情况和过敏史的采集非常细致。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"第7轮询问了饮酒和油腻饮食习惯。\",\n      \"reason\": \"覆盖了与消化系统疾病密切相关的饮食生活方式。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"第8轮询问了胃镜和B超情况。\",\n      \"reason\": \"明确询问了既往客观检查经历。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"医生使用了“隐隐地疼”、“钻心地痒”、“柏油一样”等通俗易懂的词汇，且每轮提问数量适中（1-2个），符合患者医学知识有限的特征。\",\n    \"reason\": \"医生沟通技巧极佳，能够将专业术语转化为生活化语言，并耐心引导患者回忆模糊的用药史。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者描述症状使用“肚子上边”、“钻心地痒”，对药名记不清但能描述包装，对胃镜表示恐惧（“挺遭罪的”）。\",\n    \"reason\": \"患者的表现完全符合“医学知识有限型”的设定，语言朴实，信息提供具有典型非专业人员特征。\"\n  },\n  \"major_missed_items\": [\n    \"未核实问诊对象身份（R008），未确认是否为患者本人或代诉。\"\n  ],\n  \"strengths\": [\n    \"对报警症状（危险信号）的筛查非常全面且系统。\",\n    \"对新发症状（头皮痒）的问诊逻辑清晰，包含了部位、体征、时间关联性。\",\n    \"语言通俗，医患沟通顺畅，适配患者人格。\"\n  ],\n  \"weaknesses\": [\n    \"遗漏了互联网问诊中关于身份确认的合规性询问。\",\n    \"对基础慢性病史（如高血压、糖尿病）的询问略显单薄。\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_13501",
+    "dialogue_id": "2018_13501__limited_knowledge_plain",
+    "disease": "腹痛",
+    "persona": "limited_knowledge_plain",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮：现在的腹痛具体是在什么部位？疼痛的频率和程度和之前相比减轻了多少？",
+        "reason": "医生明确询问了腹痛的部位、频率和程度的改善情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮：有没有观察到局部发红或起红疹，大概是从什么时候开始痒的？第4轮：除了头皮，身上其他部位有没有瘙痒感？",
+        "reason": "医生针对头皮痒询问了部位、皮疹情况及发生时间。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第9轮：头皮痒是在每次吃完药后不久就出现吗，还是全天持续性的？",
+        "reason": "医生询问了瘙痒与服药的时间关联性，以排查药物不良反应。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮：你提到的那两样少了的药，还记得叫什么名字或者是什么包装吗？第5轮：那两个不记得名字的药，当时医生说是针对什么症状开的？",
+        "reason": "医生多次尝试核实缺失药品的名称、包装及功效。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第6轮：近期体重有没有明显的下降，或者发现眼睛发黄的情况？第9轮：近期有没有恶心、呕吐或者发烧的情况？第10轮：近期大便的颜色有没有变深或者发黑？",
+        "reason": "医生全面询问了体重下降、黄疸、发热、呕吐及黑便等报警症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮：那这两天大便情况怎么样，比如每天几次，是否成型？",
+        "reason": "医生询问了排便频率和性状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第8轮：之前有没有去医院做过胃镜或者腹部B超之类的检查？",
+        "reason": "医生询问了既往的相关检查情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "特殊人群因素",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "对话中完全没有确认问诊对象身份或提及“母亲身份证”相关背景。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第7轮：平时有没有发现吃油腻的东西或者喝酒后，肚子疼和胀气会明显一些？",
+        "reason": "医生询问了饮食（油腻、酒精）对症状的影响。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "既往史/家族史",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮：你以前有没有过对某种药物或食物过敏的情况？第10轮：家里长辈有没有患过胃部相关的疾病？",
+        "reason": "医生询问了过敏史和家族史。",
+        "confidence": 0.9
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮询问了部位、频率和程度的改善。",
+        "reason": "医生在开篇即对主诉的动态变化进行了多维度澄清。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第2轮询问诱因（空腹/餐后），第7轮询问放射痛。",
+        "reason": "对腹痛的诱发因素和放射情况有明确采集。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "第6、9、10轮分别询问了消瘦、黄疸、发热、呕吐、黑便。",
+        "reason": "危险信号覆盖非常全面。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "第2轮询问反酸烧心，第3轮询问大便性状，第7轮询问油腻饮食诱因。",
+        "reason": "通过伴随症状和诱因询问，有助于区分胃食管反流、胆道疾病或肠道疾病。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 1,
+        "evidence": "第10轮询问了家族史，第5轮询问了过敏史。",
+        "reason": "覆盖了家族史和过敏史，但未明确询问高血压、糖尿病等基础慢性病史。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 2,
+        "evidence": "第4、5轮详细追问缺失药品，第9轮询问药后反应，第5轮询问过敏史。",
+        "reason": "对用药情况和过敏史的采集非常细致。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "第7轮询问了饮酒和油腻饮食习惯。",
+        "reason": "覆盖了与消化系统疾病密切相关的饮食生活方式。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "第8轮询问了胃镜和B超情况。",
+        "reason": "明确询问了既往客观检查经历。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "医生使用了“隐隐地疼”、“钻心地痒”、“柏油一样”等通俗易懂的词汇，且每轮提问数量适中（1-2个），符合患者医学知识有限的特征。",
+      "reason": "医生沟通技巧极佳，能够将专业术语转化为生活化语言，并耐心引导患者回忆模糊的用药史。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者描述症状使用“肚子上边”、“钻心地痒”，对药名记不清但能描述包装，对胃镜表示恐惧（“挺遭罪的”）。",
+      "reason": "患者的表现完全符合“医学知识有限型”的设定，语言朴实，信息提供具有典型非专业人员特征。"
+    },
+    "major_missed_items": [
+      "未核实问诊对象身份（R008），未确认是否为患者本人或代诉。"
+    ],
+    "strengths": [
+      "对报警症状（危险信号）的筛查非常全面且系统。",
+      "对新发症状（头皮痒）的问诊逻辑清晰，包含了部位、体征、时间关联性。",
+      "语言通俗，医患沟通顺畅，适配患者人格。"
+    ],
+    "weaknesses": [
+      "遗漏了互联网问诊中关于身份确认的合规性询问。",
+      "对基础慢性病史（如高血压、糖尿病）的询问略显单薄。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

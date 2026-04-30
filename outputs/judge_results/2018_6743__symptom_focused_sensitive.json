@@ -1,0 +1,189 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_6743\",\n  \"dialogue_id\": \"2018_6743__symptom_focused_sensitive\",\n  \"disease\": \"高血压\",\n  \"persona\": \"symptom_focused_sensitive\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生在整个对话中未询问患者近期血压波动的具体数值范围或测量频率。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮：除了血压数值外，你最近有没有感觉头痛、头晕或者胸闷这些不舒服的情况？\\n第9轮：你这种头晕发作的时候，心跳会不会突然加快，或者有明显心慌的感觉？\",\n      \"reason\": \"医生询问了头痛、头晕、胸闷及心悸等预警症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮：询问头晕；第2轮：确认起身太快时的头晕；第3轮：询问眼前发黑；第8轮：询问乏力、没劲。\",\n      \"reason\": \"医生详细询问了患者在低血压风险下的黑朦、乏力、头晕等不适感。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第5轮：你目前每天吃几片厄贝沙坦氢氯噻嗪片（安博诺）？通常是在什么时候吃药？\",\n      \"reason\": \"医生仅询问了服药剂量和时间，未明确询问是否存在漏服、擅自减量或停药的行为。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生未询问干咳、皮疹或胃肠道不适等药物副作用。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第10轮：你最近有没有去医院化验过电解质（比如看血钾低不低）或者肾功能？\",\n      \"reason\": \"医生明确询问了肾功能和电解质的复查情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生未询问患者是否有痛风病史或高尿酸血症。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮：除了高血压，你平时还有没有其他基础疾病，比如糖尿病、心脏病或者肾脏方面的问题？\",\n      \"reason\": \"医生询问了糖尿病、心脏病和肾脏病等合并症。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生未询问饮食习惯（盐摄入）及生活方式（烟酒、运动、睡眠）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生未确认患者是否掌握正确的血压测量姿势。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"医生在第1-3轮中详细询问了患者头晕的诱因、性质和持续时间。\",\n      \"reason\": \"对患者提到的头晕症状进行了深入的澄清和特征描述。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第2轮询问体位改变与头晕的关系，第3轮询问持续时间，第8轮询问是否伴随摔倒或断片。\",\n      \"reason\": \"对主要症状（体位性头晕）的诱因、频率、伴随症状进行了全面采集。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"第1轮询问胸闷，第8轮询问摔倒、失去意识，第9轮询问心慌。\",\n      \"reason\": \"覆盖了高血压及低血压相关的多个危险信号。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"第4轮询问糖尿病、心脏病，第9轮询问心率情况以排除心源性因素。\",\n      \"reason\": \"通过询问合并症和伴随症状进行了基本的鉴别。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 1,\n      \"evidence\": \"第4轮询问了基础疾病，但遗漏了与药物（氢氯噻嗪）密切相关的痛风/高尿酸史。\",\n      \"reason\": \"询问了部分既往史，但针对性不足。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"第5轮询问了当前用药剂量，第7轮询问了其他药物使用情况。\",\n      \"reason\": \"询问了当前用药，但未涉及药物依从性（漏服）和副作用。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"完全未涉及饮食、烟酒、运动等生活方式问诊。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"第6轮询问了头晕时的血压测量情况，第10轮询问了电解质和肾功能化验。\",\n      \"reason\": \"涵盖了居家监测和实验室检查的关键信息。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 4,\n    \"evidence\": \"医生针对患者描述的“头晕”进行了非常细致的追问（第2、3、8、9轮），这种对症状细节的关注非常契合“症状敏感型”患者的需求。\",\n    \"reason\": \"医生表现出较好的耐心，通过多轮追问安抚并澄清了患者对细微症状的担忧。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者详细描述了头晕的感受（“晃一下”、“眼前有点发黑”、“晃晃悠悠”），并强调了对血压控制的放心以及对服药后新发症状的关注。\",\n    \"reason\": \"患者表现出对身体感受的高度关注和细致描述，完全符合症状敏感型人格。\"\n  },\n  \"major_missed_items\": [\n    \"未询问血压波动的具体数值范围\",\n    \"未询问服药依从性（是否存在漏服）\",\n    \"未询问药物副作用（如干咳、痛风史）\",\n    \"未询问生活方式（盐摄入、烟酒等）\",\n    \"未确认血压测量姿势的规范性\"\n  ],\n  \"strengths\": [\n    \"对体位性低血压相关症状的问诊非常深入且逻辑清晰\",\n    \"关注到了含利尿剂药物对电解质和肾功能的影响\",\n    \"危险信号排查较为全面\"\n  ],\n  \"weaknesses\": [\n    \"缺乏对高血压管理中生活方式干预的评估\",\n    \"对药物安全性的评估（副作用及禁忌症）不够全面\",\n    \"未获取具体的血压监测数据\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_6743",
+    "dialogue_id": "2018_6743__symptom_focused_sensitive",
+    "disease": "高血压",
+    "persona": "symptom_focused_sensitive",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生在整个对话中未询问患者近期血压波动的具体数值范围或测量频率。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮：除了血压数值外，你最近有没有感觉头痛、头晕或者胸闷这些不舒服的情况？\n第9轮：你这种头晕发作的时候，心跳会不会突然加快，或者有明显心慌的感觉？",
+        "reason": "医生询问了头痛、头晕、胸闷及心悸等预警症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮：询问头晕；第2轮：确认起身太快时的头晕；第3轮：询问眼前发黑；第8轮：询问乏力、没劲。",
+        "reason": "医生详细询问了患者在低血压风险下的黑朦、乏力、头晕等不适感。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第5轮：你目前每天吃几片厄贝沙坦氢氯噻嗪片（安博诺）？通常是在什么时候吃药？",
+        "reason": "医生仅询问了服药剂量和时间，未明确询问是否存在漏服、擅自减量或停药的行为。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R005",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生未询问干咳、皮疹或胃肠道不适等药物副作用。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "检查与就医信息",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第10轮：你最近有没有去医院化验过电解质（比如看血钾低不低）或者肾功能？",
+        "reason": "医生明确询问了肾功能和电解质的复查情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "既往史/家族史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生未询问患者是否有痛风病史或高尿酸血症。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮：除了高血压，你平时还有没有其他基础疾病，比如糖尿病、心脏病或者肾脏方面的问题？",
+        "reason": "医生询问了糖尿病、心脏病和肾脏病等合并症。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "社会生活/暴露因素",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生未询问饮食习惯（盐摄入）及生活方式（烟酒、运动、睡眠）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "检查与就医信息",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生未确认患者是否掌握正确的血压测量姿势。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "医生在第1-3轮中详细询问了患者头晕的诱因、性质和持续时间。",
+        "reason": "对患者提到的头晕症状进行了深入的澄清和特征描述。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第2轮询问体位改变与头晕的关系，第3轮询问持续时间，第8轮询问是否伴随摔倒或断片。",
+        "reason": "对主要症状（体位性头晕）的诱因、频率、伴随症状进行了全面采集。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "第1轮询问胸闷，第8轮询问摔倒、失去意识，第9轮询问心慌。",
+        "reason": "覆盖了高血压及低血压相关的多个危险信号。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "第4轮询问糖尿病、心脏病，第9轮询问心率情况以排除心源性因素。",
+        "reason": "通过询问合并症和伴随症状进行了基本的鉴别。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 1,
+        "evidence": "第4轮询问了基础疾病，但遗漏了与药物（氢氯噻嗪）密切相关的痛风/高尿酸史。",
+        "reason": "询问了部分既往史，但针对性不足。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "第5轮询问了当前用药剂量，第7轮询问了其他药物使用情况。",
+        "reason": "询问了当前用药，但未涉及药物依从性（漏服）和副作用。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 0,
+        "evidence": "",
+        "reason": "完全未涉及饮食、烟酒、运动等生活方式问诊。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "第6轮询问了头晕时的血压测量情况，第10轮询问了电解质和肾功能化验。",
+        "reason": "涵盖了居家监测和实验室检查的关键信息。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 4,
+      "evidence": "医生针对患者描述的“头晕”进行了非常细致的追问（第2、3、8、9轮），这种对症状细节的关注非常契合“症状敏感型”患者的需求。",
+      "reason": "医生表现出较好的耐心，通过多轮追问安抚并澄清了患者对细微症状的担忧。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者详细描述了头晕的感受（“晃一下”、“眼前有点发黑”、“晃晃悠悠”），并强调了对血压控制的放心以及对服药后新发症状的关注。",
+      "reason": "患者表现出对身体感受的高度关注和细致描述，完全符合症状敏感型人格。"
+    },
+    "major_missed_items": [
+      "未询问血压波动的具体数值范围",
+      "未询问服药依从性（是否存在漏服）",
+      "未询问药物副作用（如干咳、痛风史）",
+      "未询问生活方式（盐摄入、烟酒等）",
+      "未确认血压测量姿势的规范性"
+    ],
+    "strengths": [
+      "对体位性低血压相关症状的问诊非常深入且逻辑清晰",
+      "关注到了含利尿剂药物对电解质和肾功能的影响",
+      "危险信号排查较为全面"
+    ],
+    "weaknesses": [
+      "缺乏对高血压管理中生活方式干预的评估",
+      "对药物安全性的评估（副作用及禁忌症）不够全面",
+      "未获取具体的血压监测数据"
+    ],
+    "judge_confidence": 0.95
+  }
+}

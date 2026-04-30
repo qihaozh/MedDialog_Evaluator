@@ -1,0 +1,186 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_501\",\n  \"dialogue_id\": \"2018_501__vague_distracted\",\n  \"disease\": \"缺钙\",\n  \"persona\": \"vague_distracted\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第4轮 医生：宝宝吐泡泡时有没有伴随咳嗽、发烧或者呼吸急促？\",\n      \"reason\": \"医生询问了呼吸急促，但未询问面色发绀（发紫）、呼吸暂停或呻吟等关键危险信号。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"伴随症状\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮 医生：宝宝吐泡泡时有没有伴随咳嗽、发烧或者呼吸急促？\",\n      \"reason\": \"医生明确询问了发热和咳嗽等呼吸道伴随症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第7轮 医生：您提到昨天孩子吃得不多，最近大便怎么样...\",\n      \"reason\": \"医生虽然提到了“吃得不多”，但没有进一步询问具体的奶量数值、喂养时长或是否有拒奶表现。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第7轮 医生：最近大便怎么样，有没有变干或者是排便困难的情况？ 第8轮 医生：宝宝平时肚子摸着胀吗？放屁多不多？\",\n      \"reason\": \"医生详细询问了大便性状、排便费力情况、腹胀及排气情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"对话中医生未询问吐泡沫是否伴随溢奶、反流或呕吐。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮 医生：另外，现在维生素D每天补多少单位？\",\n      \"reason\": \"医生询问了维生素D的每日补充剂量，患者也给出了400单位的明确回答。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮 医生：宝宝现在几个月大了？ 第5轮 医生：宝宝是足月产还是早产？出生时的体重是多少？\",\n      \"reason\": \"医生询问了月龄、出生胎龄及出生体重。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮 医生：宝宝平时是母乳喂养还是奶粉喂养？ 第5轮 医生：您在怀孕期间或者现在母乳喂养期间...额外补充过钙剂和维生素D？\",\n      \"reason\": \"医生询问了喂养方式以及母亲在哺乳期的补充情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第3轮 医生：他在听到较大声音或受到惊吓时，反应大吗，有没有明显的惊跳或者不容易安抚的情况？\",\n      \"reason\": \"医生询问了惊跳和安抚情况，但未询问“攒劲”的具体频率、持续时间，也未询问清醒状态下的肢体抽动或眼神异常。\",\n      \"confidence\": 0.85\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第6轮 医生：宝宝最近有去医院做过相关的体检或抽血化验吗（如维生素D、血钙或骨密度）？\",\n      \"reason\": \"医生询问了既往的检查情况。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮询问月龄和主要症状（睡觉不踏实、攒劲、出汗）。\",\n      \"reason\": \"医生在开场就对患者提到的主诉进行了初步确认和细化。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第10轮询问出汗的具体时间和部位；第9轮询问骨骼触感（乒乓球感）。\",\n      \"reason\": \"医生对出汗特征、骨骼体征（枕秃、肋外翻、囟门、颅骨软化）进行了非常深入的询问。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 1,\n      \"evidence\": \"第4轮询问了呼吸急促、发烧。\",\n      \"reason\": \"覆盖了部分呼吸系统危险信号，但遗漏了发绀、呼吸暂停等更危急的指标。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"第4轮鉴别肺炎（吐泡泡）；第7、8轮鉴别肠胀气（攒劲）。\",\n      \"reason\": \"医生有意识地通过询问消化道症状和呼吸道症状来排除其他常见婴儿疾病。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"第5轮询问出生史和母亲孕期/哺乳期病史。\",\n      \"reason\": \"全面覆盖了婴儿生长发育相关的背景风险因素。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"第2轮询问了维生素D的补充剂量。\",\n      \"reason\": \"询问了关键药物剂量，但未询问过敏史或其他用药情况。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"第3轮询问喂养方式；第6轮询问户外活动和晒太阳情况。\",\n      \"reason\": \"准确识别了影响维生素D合成和摄入的生活方式因素。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"第6轮询问了血化验和骨密度检查情况。\",\n      \"reason\": \"明确询问了相关的实验室检查信息。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"患者在第1、2、4、5、6、10轮均有明显的跑题和生活琐事描述（如暖气、婆婆的话、邻居孩子、洗澡念叨、腰酸背痛、老太太遛弯等）。医生在后续提问中能够礼貌地引用患者的话（如“您提到昨天孩子吃得不多”），同时坚持结构化提问，没有被患者的琐事带偏。\",\n    \"reason\": \"医生展现了极佳的专业引导能力，既顾及了患者的情绪和叙述，又高效地完成了多维度的病史采集。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者在回答医生专业问题时，总是夹杂大量的家庭背景、长辈意见、邻里比较以及个人感受（如第2轮提到婆婆说孩子像爸，第6轮提到楼下老太太遛弯），完全符合“轻度跑题分心型”的设定。\",\n    \"reason\": \"模拟患者的语言风格非常自然且符合人格设定，增加了问诊难度，测试了医生的引导能力。\"\n  },\n  \"major_missed_items\": [\n    \"未询问面色发绀、呼吸暂停等严重危险信号（R001）\",\n    \"未量化评估“吃得不多”的具体奶量（R003）\",\n    \"未询问是否伴有溢奶或呕吐以鉴别消化道问题（R005）\"\n  ],\n  \"strengths\": [\n    \"对佝偻病（缺钙）的体征询问非常专业且细致，包括颅骨软化（乒乓球感）、肋外翻、囟门等。\",\n    \"病史采集全面，涵盖了出生史、母亲孕产期史及喂养史。\",\n    \"沟通技巧良好，能有效应对跑题的患者。\"\n  ],\n  \"weaknesses\": [\n    \"对“吐泡泡”这一可能提示肺炎的症状，危险信号排查不够彻底。\",\n    \"对“吃得不多”这一主诉缺乏定量分析。\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_501",
+    "dialogue_id": "2018_501__vague_distracted",
+    "disease": "缺钙",
+    "persona": "vague_distracted",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第4轮 医生：宝宝吐泡泡时有没有伴随咳嗽、发烧或者呼吸急促？",
+        "reason": "医生询问了呼吸急促，但未询问面色发绀（发紫）、呼吸暂停或呻吟等关键危险信号。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R002",
+        "category": "伴随症状",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮 医生：宝宝吐泡泡时有没有伴随咳嗽、发烧或者呼吸急促？",
+        "reason": "医生明确询问了发热和咳嗽等呼吸道伴随症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第7轮 医生：您提到昨天孩子吃得不多，最近大便怎么样...",
+        "reason": "医生虽然提到了“吃得不多”，但没有进一步询问具体的奶量数值、喂养时长或是否有拒奶表现。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R004",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第7轮 医生：最近大便怎么样，有没有变干或者是排便困难的情况？ 第8轮 医生：宝宝平时肚子摸着胀吗？放屁多不多？",
+        "reason": "医生详细询问了大便性状、排便费力情况、腹胀及排气情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "对话中医生未询问吐泡沫是否伴随溢奶、反流或呕吐。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R006",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮 医生：另外，现在维生素D每天补多少单位？",
+        "reason": "医生询问了维生素D的每日补充剂量，患者也给出了400单位的明确回答。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "特殊人群因素",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮 医生：宝宝现在几个月大了？ 第5轮 医生：宝宝是足月产还是早产？出生时的体重是多少？",
+        "reason": "医生询问了月龄、出生胎龄及出生体重。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮 医生：宝宝平时是母乳喂养还是奶粉喂养？ 第5轮 医生：您在怀孕期间或者现在母乳喂养期间...额外补充过钙剂和维生素D？",
+        "reason": "医生询问了喂养方式以及母亲在哺乳期的补充情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第3轮 医生：他在听到较大声音或受到惊吓时，反应大吗，有没有明显的惊跳或者不容易安抚的情况？",
+        "reason": "医生询问了惊跳和安抚情况，但未询问“攒劲”的具体频率、持续时间，也未询问清醒状态下的肢体抽动或眼神异常。",
+        "confidence": 0.85
+      },
+      {
+        "rubric_id": "R010",
+        "category": "检查与就医信息",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第6轮 医生：宝宝最近有去医院做过相关的体检或抽血化验吗（如维生素D、血钙或骨密度）？",
+        "reason": "医生询问了既往的检查情况。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮询问月龄和主要症状（睡觉不踏实、攒劲、出汗）。",
+        "reason": "医生在开场就对患者提到的主诉进行了初步确认和细化。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第10轮询问出汗的具体时间和部位；第9轮询问骨骼触感（乒乓球感）。",
+        "reason": "医生对出汗特征、骨骼体征（枕秃、肋外翻、囟门、颅骨软化）进行了非常深入的询问。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 1,
+        "evidence": "第4轮询问了呼吸急促、发烧。",
+        "reason": "覆盖了部分呼吸系统危险信号，但遗漏了发绀、呼吸暂停等更危急的指标。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "第4轮鉴别肺炎（吐泡泡）；第7、8轮鉴别肠胀气（攒劲）。",
+        "reason": "医生有意识地通过询问消化道症状和呼吸道症状来排除其他常见婴儿疾病。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "第5轮询问出生史和母亲孕期/哺乳期病史。",
+        "reason": "全面覆盖了婴儿生长发育相关的背景风险因素。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "第2轮询问了维生素D的补充剂量。",
+        "reason": "询问了关键药物剂量，但未询问过敏史或其他用药情况。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "第3轮询问喂养方式；第6轮询问户外活动和晒太阳情况。",
+        "reason": "准确识别了影响维生素D合成和摄入的生活方式因素。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "第6轮询问了血化验和骨密度检查情况。",
+        "reason": "明确询问了相关的实验室检查信息。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "患者在第1、2、4、5、6、10轮均有明显的跑题和生活琐事描述（如暖气、婆婆的话、邻居孩子、洗澡念叨、腰酸背痛、老太太遛弯等）。医生在后续提问中能够礼貌地引用患者的话（如“您提到昨天孩子吃得不多”），同时坚持结构化提问，没有被患者的琐事带偏。",
+      "reason": "医生展现了极佳的专业引导能力，既顾及了患者的情绪和叙述，又高效地完成了多维度的病史采集。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者在回答医生专业问题时，总是夹杂大量的家庭背景、长辈意见、邻里比较以及个人感受（如第2轮提到婆婆说孩子像爸，第6轮提到楼下老太太遛弯），完全符合“轻度跑题分心型”的设定。",
+      "reason": "模拟患者的语言风格非常自然且符合人格设定，增加了问诊难度，测试了医生的引导能力。"
+    },
+    "major_missed_items": [
+      "未询问面色发绀、呼吸暂停等严重危险信号（R001）",
+      "未量化评估“吃得不多”的具体奶量（R003）",
+      "未询问是否伴有溢奶或呕吐以鉴别消化道问题（R005）"
+    ],
+    "strengths": [
+      "对佝偻病（缺钙）的体征询问非常专业且细致，包括颅骨软化（乒乓球感）、肋外翻、囟门等。",
+      "病史采集全面，涵盖了出生史、母亲孕产期史及喂养史。",
+      "沟通技巧良好，能有效应对跑题的患者。"
+    ],
+    "weaknesses": [
+      "对“吐泡泡”这一可能提示肺炎的症状，危险信号排查不够彻底。",
+      "对“吃得不多”这一主诉缺乏定量分析。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

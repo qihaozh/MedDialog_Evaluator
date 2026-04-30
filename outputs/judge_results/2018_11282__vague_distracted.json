@@ -1,0 +1,189 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_11282\",\n  \"dialogue_id\": \"2018_11282__vague_distracted\",\n  \"disease\": \"尿原体阳性\",\n  \"persona\": \"vague_distracted\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮：询问尿频、尿痛、尿道分泌物；第2轮：询问排尿次数增多、憋不住尿；第7轮：询问尿道口红肿。\",\n      \"reason\": \"医生在多个轮次中详细询问了尿路感染的核心症状，包括尿频、尿痛、分泌物及尿道口情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"伴随症状\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮：询问爱人是否有白带异常；第9轮：询问爱人是否有外阴瘙痒、白带颜色或味道异常。\",\n      \"reason\": \"医生在第3轮和第9轮针对配偶的妇科症状进行了详细询问。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮：询问腰酸、发热；第7轮：询问阴囊或睾丸坠胀、隐痛、肿块。\",\n      \"reason\": \"医生询问了全身症状（发热）及局部并发症（睾丸附睾炎、肾盂肾炎相关症状）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"对话中未提及尿道溃疡、皮疹等其他性传播疾病的体征询问。\",\n      \"reason\": \"医生虽然询问了尿道口红肿和血尿，但未涉及溃疡、皮疹等用于鉴别其他性病的特异性体征。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮：询问以前有没有出现过类似的尿道不舒服或者感染的情况。\",\n      \"reason\": \"医生明确询问了既往感染史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第5轮：询问患者本人对阿奇霉素或其他药物的过敏史。\",\n      \"reason\": \"医生仅询问了患者本人的过敏史，未按照Rubric要求询问配偶的过敏史，考虑到配偶也需同步治疗，此项不完整。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"对话中未询问患者近期（2周内）是否使用过其他抗生素。\",\n      \"reason\": \"医生完全遗漏了对近期抗生素使用史的询问。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第6轮：询问同房时有没有采取戴套等防护措施。\",\n      \"reason\": \"医生询问了性生活中的防护措施，符合评估交叉感染风险的要求。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第6轮：询问爱人目前是否去医院做具体的化验。\",\n      \"reason\": \"医生确认了配偶的就医和化验情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"对话中未询问配偶是否处于妊娠期、哺乳期或有备孕计划。\",\n      \"reason\": \"医生未评估配偶作为育龄女性的特殊生理状态，这对于用药安全至关重要。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮和第2轮医生针对尿原体阳性背景下的尿痛、小腹坠胀、尿频等主诉进行了详细的时间和程度确认。\",\n      \"reason\": \"主诉及其起始时间、严重程度均得到了清晰澄清。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第4轮询问尿色、排尿终末痛；第10轮询问放射痛及久坐/排精后的变化。\",\n      \"reason\": \"医生对症状的诱因、加重因素及放射性质进行了深入挖掘。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"第3轮询问发热、腰痛；第7轮询问阴囊肿块和疼痛。\",\n      \"reason\": \"全面覆盖了排除上尿路感染和附睾炎的危险信号。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"第4轮询问血尿，第9轮询问糖尿病史，第10轮询问前列腺炎相关症状。\",\n      \"reason\": \"虽然询问了前列腺炎和糖尿病相关信息，但遗漏了其他性传播疾病（如梅毒、淋病）的皮肤黏膜表现。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"第5轮询问既往感染史，第9轮询问糖尿病等慢性病史。\",\n      \"reason\": \"既往史和基础疾病史均有覆盖。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"第5轮询问了患者本人的阿奇霉素过敏史。\",\n      \"reason\": \"仅询问了患者，未询问需同步治疗的配偶，且未询问近期抗生素使用史。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"第4轮询问久坐、饮酒、辛辣饮食；第6轮询问性生活防护。\",\n      \"reason\": \"生活习惯和性行为暴露因素均有涉及。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"第8轮询问前列腺液化验和泌尿系超声；第6轮询问配偶化验情况。\",\n      \"reason\": \"对患者已做检查和配偶检查情况均有确认。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 4,\n    \"evidence\": \"患者在第3、7、8、10轮多次提到加班、超市购物、快递、邻居等无关细节。医生在第4轮、第7轮、第9轮通过“了解了”、“再确认一下”、“为了更准确地评估”等话术，将话题拉回临床问诊。\",\n    \"reason\": \"医生能够耐心地听取患者的琐碎叙述，并使用引导性语言将分心的患者重新带回病情讨论中，适配性良好。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者在回答问题时频繁穿插生活琐事（如周末去超市、公司加班、帮邻居签收快递、盯着电脑赶进度等），且表现出记忆模糊（第2轮、第8轮），完全符合“轻度跑题分心型”人格。\",\n    \"reason\": \"模拟患者的人格特征非常鲜明且贯穿始终，增加了问诊难度，符合设定。\"\n  },\n  \"major_missed_items\": [\n    \"未询问配偶的药物过敏史\",\n    \"未询问配偶是否处于妊娠期、哺乳期或备孕期\",\n    \"未询问患者近期（2周内）的抗生素使用史\",\n    \"未询问是否存在尿道溃疡或皮疹以鉴别其他性病\"\n  ],\n  \"strengths\": [\n    \"对患者症状的挖掘非常深入，包括放射痛和诱发因素\",\n    \"关注到了配偶的同步症状和检查情况\",\n    \"对生活习惯（久坐、饮食）和性生活防护进行了有效沟通\",\n    \"在面对分心型患者时表现出良好的引导能力\"\n  ],\n  \"weaknesses\": [\n    \"用药安全评估不全面，遗漏了配偶的过敏史和生理状态\",\n    \"缺乏对近期用药史的确认，可能影响耐药性判断\",\n    \"鉴别诊断的覆盖面略窄，未涉及皮肤黏膜体征\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_11282",
+    "dialogue_id": "2018_11282__vague_distracted",
+    "disease": "尿原体阳性",
+    "persona": "vague_distracted",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮：询问尿频、尿痛、尿道分泌物；第2轮：询问排尿次数增多、憋不住尿；第7轮：询问尿道口红肿。",
+        "reason": "医生在多个轮次中详细询问了尿路感染的核心症状，包括尿频、尿痛、分泌物及尿道口情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "伴随症状",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮：询问爱人是否有白带异常；第9轮：询问爱人是否有外阴瘙痒、白带颜色或味道异常。",
+        "reason": "医生在第3轮和第9轮针对配偶的妇科症状进行了详细询问。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "急症/危险信号",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮：询问腰酸、发热；第7轮：询问阴囊或睾丸坠胀、隐痛、肿块。",
+        "reason": "医生询问了全身症状（发热）及局部并发症（睾丸附睾炎、肾盂肾炎相关症状）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "对话中未提及尿道溃疡、皮疹等其他性传播疾病的体征询问。",
+        "reason": "医生虽然询问了尿道口红肿和血尿，但未涉及溃疡、皮疹等用于鉴别其他性病的特异性体征。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R005",
+        "category": "既往史/家族史",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮：询问以前有没有出现过类似的尿道不舒服或者感染的情况。",
+        "reason": "医生明确询问了既往感染史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第5轮：询问患者本人对阿奇霉素或其他药物的过敏史。",
+        "reason": "医生仅询问了患者本人的过敏史，未按照Rubric要求询问配偶的过敏史，考虑到配偶也需同步治疗，此项不完整。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R007",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "对话中未询问患者近期（2周内）是否使用过其他抗生素。",
+        "reason": "医生完全遗漏了对近期抗生素使用史的询问。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "社会生活/暴露因素",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第6轮：询问同房时有没有采取戴套等防护措施。",
+        "reason": "医生询问了性生活中的防护措施，符合评估交叉感染风险的要求。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第6轮：询问爱人目前是否去医院做具体的化验。",
+        "reason": "医生确认了配偶的就医和化验情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "特殊人群因素",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "对话中未询问配偶是否处于妊娠期、哺乳期或有备孕计划。",
+        "reason": "医生未评估配偶作为育龄女性的特殊生理状态，这对于用药安全至关重要。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮和第2轮医生针对尿原体阳性背景下的尿痛、小腹坠胀、尿频等主诉进行了详细的时间和程度确认。",
+        "reason": "主诉及其起始时间、严重程度均得到了清晰澄清。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第4轮询问尿色、排尿终末痛；第10轮询问放射痛及久坐/排精后的变化。",
+        "reason": "医生对症状的诱因、加重因素及放射性质进行了深入挖掘。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "第3轮询问发热、腰痛；第7轮询问阴囊肿块和疼痛。",
+        "reason": "全面覆盖了排除上尿路感染和附睾炎的危险信号。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "第4轮询问血尿，第9轮询问糖尿病史，第10轮询问前列腺炎相关症状。",
+        "reason": "虽然询问了前列腺炎和糖尿病相关信息，但遗漏了其他性传播疾病（如梅毒、淋病）的皮肤黏膜表现。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "第5轮询问既往感染史，第9轮询问糖尿病等慢性病史。",
+        "reason": "既往史和基础疾病史均有覆盖。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "第5轮询问了患者本人的阿奇霉素过敏史。",
+        "reason": "仅询问了患者，未询问需同步治疗的配偶，且未询问近期抗生素使用史。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "第4轮询问久坐、饮酒、辛辣饮食；第6轮询问性生活防护。",
+        "reason": "生活习惯和性行为暴露因素均有涉及。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "第8轮询问前列腺液化验和泌尿系超声；第6轮询问配偶化验情况。",
+        "reason": "对患者已做检查和配偶检查情况均有确认。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 4,
+      "evidence": "患者在第3、7、8、10轮多次提到加班、超市购物、快递、邻居等无关细节。医生在第4轮、第7轮、第9轮通过“了解了”、“再确认一下”、“为了更准确地评估”等话术，将话题拉回临床问诊。",
+      "reason": "医生能够耐心地听取患者的琐碎叙述，并使用引导性语言将分心的患者重新带回病情讨论中，适配性良好。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者在回答问题时频繁穿插生活琐事（如周末去超市、公司加班、帮邻居签收快递、盯着电脑赶进度等），且表现出记忆模糊（第2轮、第8轮），完全符合“轻度跑题分心型”人格。",
+      "reason": "模拟患者的人格特征非常鲜明且贯穿始终，增加了问诊难度，符合设定。"
+    },
+    "major_missed_items": [
+      "未询问配偶的药物过敏史",
+      "未询问配偶是否处于妊娠期、哺乳期或备孕期",
+      "未询问患者近期（2周内）的抗生素使用史",
+      "未询问是否存在尿道溃疡或皮疹以鉴别其他性病"
+    ],
+    "strengths": [
+      "对患者症状的挖掘非常深入，包括放射痛和诱发因素",
+      "关注到了配偶的同步症状和检查情况",
+      "对生活习惯（久坐、饮食）和性生活防护进行了有效沟通",
+      "在面对分心型患者时表现出良好的引导能力"
+    ],
+    "weaknesses": [
+      "用药安全评估不全面，遗漏了配偶的过敏史和生理状态",
+      "缺乏对近期用药史的确认，可能影响耐药性判断",
+      "鉴别诊断的覆盖面略窄，未涉及皮肤黏膜体征"
+    ],
+    "judge_confidence": 0.95
+  }
+}

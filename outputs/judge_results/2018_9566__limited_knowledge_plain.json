@@ -1,0 +1,186 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_9566\",\n  \"dialogue_id\": \"2018_9566__limited_knowledge_plain\",\n  \"disease\": \"肠功能紊乱？\",\n  \"persona\": \"limited_knowledge_plain\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮 医生：里面有没有粘液或者带血的情况？\",\n      \"reason\": \"医生明确询问了是否存在便血或粘液血便。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮 医生：这几个月以来，你的体重有没有明显的减轻（比如下降了5斤以上）？\",\n      \"reason\": \"医生明确询问了体重减轻的情况，并给出了具体的量化参考。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"对话中未提及是否能正常排气（放屁）或是否伴有呕吐等肠梗阻典型症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮 医生：你每天大便次数大约几次？大便是什么性状的（比如稀水样还是糊状）\",\n      \"reason\": \"医生详细询问了排便频率和大便性状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮 医生：你提到的肛门“湿湿的感觉”，是感觉有粘液流出吗？在大便表面能不能看到明显的粘液（像鼻涕或痰一样的东西）？\",\n      \"reason\": \"医生针对患者主诉的“湿湿的感觉”进行了深入追问，明确了粘液情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮 医生：排完便后，这些不舒服的感觉会不会减轻一些？\",\n      \"reason\": \"医生询问了症状是否随排便缓解，这是诊断IBS的关键点。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问患者既往是否做过肠镜检查。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮 医生：家里直系亲属中有没有人患过大肠癌、炎症性肠病（如溃疡性结肠炎）这些疾病？\",\n      \"reason\": \"医生明确询问了相关的家族病史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮 医生：你平时如果吃凉的、辛辣的或者油腻的食物，腹胀和拉肚子的情况会不会明显加重？第5轮 医生：最近这段时间你的情绪和压力状态怎么样\",\n      \"reason\": \"医生询问了饮食诱因和情绪压力因素。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问患者既往的用药情况及疗效。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮和第2轮中，医生询问了排便次数、性状、持续时间以及排便前后的感觉。\",\n      \"reason\": \"医生对主诉的诱因、性质、时长进行了充分澄清。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第5轮询问粘液性状，第7轮询问腹胀位置，第10轮询问肛门脱出物及疼痛感。\",\n      \"reason\": \"对腹胀、肠鸣、肛门坠胀等症状的细节刻画非常到位。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 1,\n      \"evidence\": \"询问了便血（第1轮）、体重减轻（第4轮）、发烧（第6轮）。\",\n      \"reason\": \"覆盖了大部分报警症状，但遗漏了肠梗阻相关的排气排便停止及呕吐情况。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"询问了排便后缓解情况（第2轮）、夜间症状（第3、9轮）、痔疮/肛周疾病（第6轮）、手术史（第7轮）。\",\n      \"reason\": \"通过多种维度（功能性vs器质性、肛周疾病鉴别）进行了有效的鉴别问诊。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"第4轮询问家族史，第7轮询问手术史。\",\n      \"reason\": \"涵盖了家族史和既往手术史。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 0,\n      \"evidence\": \"对话中完全没有涉及用药史或过敏史。\",\n      \"reason\": \"完全遗漏了此项信息的采集。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"第3轮询问饮食习惯，第5轮询问情绪压力。\",\n      \"reason\": \"对饮食和心理社会因素均有覆盖。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 0,\n      \"evidence\": \"对话中未询问任何既往检查（如肠镜、化验等）。\",\n      \"reason\": \"完全遗漏了既往检查信息的采集。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"医生使用了“像鼻涕或痰一样的东西”、“小肉球”等通俗易懂的比喻，并对“炎症性肠病”做了简单解释。\",\n    \"reason\": \"医生非常成功地适配了医学知识有限型患者，语言平实，解释到位，有助于患者理解。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者描述症状时使用“咕噜叫”、“湿哒哒”、“屁股沉”等非医学词汇，并表达了对“大病”的焦虑。\",\n    \"reason\": \"患者的表现完全符合医学知识有限且伴有焦虑情绪的设定。\"\n  },\n  \"major_missed_items\": [\n    \"既往肠镜检查史\",\n    \"既往用药史（如适怡、得舒特等）\",\n    \"肠梗阻相关症状（排气情况、呕吐）\"\n  ],\n  \"strengths\": [\n    \"症状刻画非常细腻，尤其是对肛门坠胀和粘液情况的追问。\",\n    \"鉴别诊断思路清晰，涵盖了IBS诊断标准、夜间报警症状及肛周疾病。\",\n    \"沟通语言通俗化，非常适合医学知识有限的患者。\"\n  ],\n  \"weaknesses\": [\n    \"完全遗漏了既往诊疗经过（检查和用药）的询问。\",\n    \"对肠梗阻风险的排除不够全面（缺少排气和呕吐的询问）。\"\n  ],\n  \"judge_confidence\": 1.0\n}",
+  "parsed": {
+    "case_id": "2018_9566",
+    "dialogue_id": "2018_9566__limited_knowledge_plain",
+    "disease": "肠功能紊乱？",
+    "persona": "limited_knowledge_plain",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮 医生：里面有没有粘液或者带血的情况？",
+        "reason": "医生明确询问了是否存在便血或粘液血便。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮 医生：这几个月以来，你的体重有没有明显的减轻（比如下降了5斤以上）？",
+        "reason": "医生明确询问了体重减轻的情况，并给出了具体的量化参考。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "对话中未提及是否能正常排气（放屁）或是否伴有呕吐等肠梗阻典型症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮 医生：你每天大便次数大约几次？大便是什么性状的（比如稀水样还是糊状）",
+        "reason": "医生详细询问了排便频率和大便性状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮 医生：你提到的肛门“湿湿的感觉”，是感觉有粘液流出吗？在大便表面能不能看到明显的粘液（像鼻涕或痰一样的东西）？",
+        "reason": "医生针对患者主诉的“湿湿的感觉”进行了深入追问，明确了粘液情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮 医生：排完便后，这些不舒服的感觉会不会减轻一些？",
+        "reason": "医生询问了症状是否随排便缓解，这是诊断IBS的关键点。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问患者既往是否做过肠镜检查。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮 医生：家里直系亲属中有没有人患过大肠癌、炎症性肠病（如溃疡性结肠炎）这些疾病？",
+        "reason": "医生明确询问了相关的家族病史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮 医生：你平时如果吃凉的、辛辣的或者油腻的食物，腹胀和拉肚子的情况会不会明显加重？第5轮 医生：最近这段时间你的情绪和压力状态怎么样",
+        "reason": "医生询问了饮食诱因和情绪压力因素。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "用药史/过敏史",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问患者既往的用药情况及疗效。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮和第2轮中，医生询问了排便次数、性状、持续时间以及排便前后的感觉。",
+        "reason": "医生对主诉的诱因、性质、时长进行了充分澄清。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第5轮询问粘液性状，第7轮询问腹胀位置，第10轮询问肛门脱出物及疼痛感。",
+        "reason": "对腹胀、肠鸣、肛门坠胀等症状的细节刻画非常到位。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 1,
+        "evidence": "询问了便血（第1轮）、体重减轻（第4轮）、发烧（第6轮）。",
+        "reason": "覆盖了大部分报警症状，但遗漏了肠梗阻相关的排气排便停止及呕吐情况。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "询问了排便后缓解情况（第2轮）、夜间症状（第3、9轮）、痔疮/肛周疾病（第6轮）、手术史（第7轮）。",
+        "reason": "通过多种维度（功能性vs器质性、肛周疾病鉴别）进行了有效的鉴别问诊。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "第4轮询问家族史，第7轮询问手术史。",
+        "reason": "涵盖了家族史和既往手术史。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 0,
+        "evidence": "对话中完全没有涉及用药史或过敏史。",
+        "reason": "完全遗漏了此项信息的采集。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "第3轮询问饮食习惯，第5轮询问情绪压力。",
+        "reason": "对饮食和心理社会因素均有覆盖。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 0,
+        "evidence": "对话中未询问任何既往检查（如肠镜、化验等）。",
+        "reason": "完全遗漏了既往检查信息的采集。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "医生使用了“像鼻涕或痰一样的东西”、“小肉球”等通俗易懂的比喻，并对“炎症性肠病”做了简单解释。",
+      "reason": "医生非常成功地适配了医学知识有限型患者，语言平实，解释到位，有助于患者理解。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者描述症状时使用“咕噜叫”、“湿哒哒”、“屁股沉”等非医学词汇，并表达了对“大病”的焦虑。",
+      "reason": "患者的表现完全符合医学知识有限且伴有焦虑情绪的设定。"
+    },
+    "major_missed_items": [
+      "既往肠镜检查史",
+      "既往用药史（如适怡、得舒特等）",
+      "肠梗阻相关症状（排气情况、呕吐）"
+    ],
+    "strengths": [
+      "症状刻画非常细腻，尤其是对肛门坠胀和粘液情况的追问。",
+      "鉴别诊断思路清晰，涵盖了IBS诊断标准、夜间报警症状及肛周疾病。",
+      "沟通语言通俗化，非常适合医学知识有限的患者。"
+    ],
+    "weaknesses": [
+      "完全遗漏了既往诊疗经过（检查和用药）的询问。",
+      "对肠梗阻风险的排除不够全面（缺少排气和呕吐的询问）。"
+    ],
+    "judge_confidence": 1.0
+  }
+}

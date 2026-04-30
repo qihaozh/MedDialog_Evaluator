@@ -1,0 +1,188 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_4662\",\n  \"dialogue_id\": \"2018_4662__passive_brief\",\n  \"disease\": \"备孕；高同型半胱氨酸；多囊卵巢综合症\",\n  \"persona\": \"passive_brief\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：请问目前怀孕大概几周了？\",\n      \"reason\": \"医生在第一轮问诊中明确询问了患者的孕周。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"医生：近期有没有出现腹痛、阴道流血的情况\",\n      \"reason\": \"医生询问了腹痛和流血，但完全遗漏了Rubric中要求的“脚部伤口渗出”相关症状的询问。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"医生：近期有没有出现腹痛、阴道流血的情况\",\n      \"reason\": \"医生仅询问了常规腹痛，未针对异位妊娠风险询问是否存在“单侧剧烈腹痛”。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：你以前是否有过怀孕的经历？如果有的话，之前是否存在过自然流产或胚胎停育的情况？... 那之前一共发生过几次胎停的情况？\",\n      \"reason\": \"医生在第7轮和第8轮详细询问了既往怀孕史及胎停的次数。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"对话中完全没有涉及患者本人或家族的静脉血栓栓塞（VTE）病史询问。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：请问怀孕后你还在继续吃叶酸、甲钴胺或者维生素B6吗？另外，目前地屈孕酮这些保胎药物还在按医嘱服用吗？... 你现在还在服用二甲双胍或羟氯喹吗？... 目前是否还在补充骨化三醇或者钙片之类的药物？... 你目前有没有在打肝素（保胎针）或者服用像他达拉非这类改善血流的药物？... 你目前有没有服用阿司匹林？... 请问现在的每天服用的剂量是多少？\",\n      \"reason\": \"医生非常详尽地核实了患者正在服用的多种药物，并在第10轮询问了二甲双胍的具体剂量。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问患者是否存在药物过敏史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：最近有没有去医院做过B超检查？结果是否确认看到胎芽和胎心搏动了？... 最近复查的HCG翻倍情况和孕酮水平，医生当时是怎么评价的\",\n      \"reason\": \"医生询问了B超结果（胎芽胎心）以及HCG和孕酮的复查情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生完全没有提及脚部伤口的处理情况或询问发热等全身症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：请问怀孕后你还在继续吃叶酸... 最近一次抽血复查的同型半胱氨酸数值是多少？\",\n      \"reason\": \"医生询问了叶酸补充情况及同型半胱氨酸的复查数值。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"医生在第1轮询问了孕周，并结合既往病史（PCOS、高同型半胱氨酸）进行了背景确认。\",\n      \"reason\": \"主诉及基本背景信息采集清晰。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 1,\n      \"evidence\": \"医生询问了腹痛、流血、恶心、白带情况，但遗漏了Rubric中提到的脚部伤口症状。\",\n      \"reason\": \"对产科相关症状覆盖较好，但对合并的外科症状（脚部）完全缺失。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 1,\n      \"evidence\": \"询问了腹痛和流血。\",\n      \"reason\": \"覆盖了基础危险信号，但缺乏对异位妊娠（单侧痛）和全身感染（发热）的针对性筛查。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"询问了既往胎停史。\",\n      \"reason\": \"对复发性流产风险有评估，但未涉及血栓风险（VTE）的鉴别。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 1,\n      \"evidence\": \"确认了PCOS、高同型半胱氨酸、抗磷脂综合征等病史。\",\n      \"reason\": \"对既往复杂内科病史有较好的回顾，但缺失家族血栓史。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"询问了极长的一串药物清单，并询问了二甲双胍剂量。\",\n      \"reason\": \"用药核实非常全面，但完全没有询问过敏史，且大部分药物未确认剂量。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 1,\n      \"evidence\": \"询问了叶酸补充情况。\",\n      \"reason\": \"覆盖了关键的营养补充剂情况。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"询问了B超、HCG、孕酮、同型半胱氨酸、血常规、肝肾功能、甲功、血糖等。\",\n      \"reason\": \"对实验室和影像学检查的询问非常全面。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 4,\n    \"evidence\": \"医生针对被动型患者，采用了大量的封闭式提问和药物清单核对，有效引导了患者回答。\",\n    \"reason\": \"医生通过列举具体药物名称和检查项目，降低了被动型患者的表达难度。不足之处是部分轮次提问过多（如第6、9轮），可能让简短型患者感到压力。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者回答非常简短，基本是“在吃”、“没查过”、“不记得了”，完全符合被动简短型人格。\",\n    \"reason\": \"患者从未主动提供额外信息，仅针对医生的提问做最少限度的回应。\"\n  },\n  \"major_missed_items\": [\n    \"药物过敏史\",\n    \"脚部伤口及感染全身症状（发热）\",\n    \"单侧剧烈腹痛（异位妊娠筛查）\",\n    \"本人及家族血栓（VTE）病史\"\n  ],\n  \"strengths\": [\n    \"用药史核查极其详尽，覆盖了免疫、激素、代谢等多个维度的药物。\",\n    \"对既往不良妊娠史的追问比较到位。\",\n    \"检查项目覆盖全面，包括了甲功、血糖、凝血等多个相关指标。\"\n  ],\n  \"weaknesses\": [\n    \"完全遗漏了过敏史这一医疗安全底线。\",\n    \"未能识别并询问Rubric中要求的脚部外科合并症情况。\",\n    \"单轮提问包含的信息量过大，容易导致患者漏答。\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_4662",
+    "dialogue_id": "2018_4662__passive_brief",
+    "disease": "备孕；高同型半胱氨酸；多囊卵巢综合症",
+    "persona": "passive_brief",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：请问目前怀孕大概几周了？",
+        "reason": "医生在第一轮问诊中明确询问了患者的孕周。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "医生：近期有没有出现腹痛、阴道流血的情况",
+        "reason": "医生询问了腹痛和流血，但完全遗漏了Rubric中要求的“脚部伤口渗出”相关症状的询问。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "医生：近期有没有出现腹痛、阴道流血的情况",
+        "reason": "医生仅询问了常规腹痛，未针对异位妊娠风险询问是否存在“单侧剧烈腹痛”。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R004",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：你以前是否有过怀孕的经历？如果有的话，之前是否存在过自然流产或胚胎停育的情况？... 那之前一共发生过几次胎停的情况？",
+        "reason": "医生在第7轮和第8轮详细询问了既往怀孕史及胎停的次数。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "对话中完全没有涉及患者本人或家族的静脉血栓栓塞（VTE）病史询问。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：请问怀孕后你还在继续吃叶酸、甲钴胺或者维生素B6吗？另外，目前地屈孕酮这些保胎药物还在按医嘱服用吗？... 你现在还在服用二甲双胍或羟氯喹吗？... 目前是否还在补充骨化三醇或者钙片之类的药物？... 你目前有没有在打肝素（保胎针）或者服用像他达拉非这类改善血流的药物？... 你目前有没有服用阿司匹林？... 请问现在的每天服用的剂量是多少？",
+        "reason": "医生非常详尽地核实了患者正在服用的多种药物，并在第10轮询问了二甲双胍的具体剂量。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R007",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问患者是否存在药物过敏史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：最近有没有去医院做过B超检查？结果是否确认看到胎芽和胎心搏动了？... 最近复查的HCG翻倍情况和孕酮水平，医生当时是怎么评价的",
+        "reason": "医生询问了B超结果（胎芽胎心）以及HCG和孕酮的复查情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "检查与就医信息",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生完全没有提及脚部伤口的处理情况或询问发热等全身症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：请问怀孕后你还在继续吃叶酸... 最近一次抽血复查的同型半胱氨酸数值是多少？",
+        "reason": "医生询问了叶酸补充情况及同型半胱氨酸的复查数值。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "医生在第1轮询问了孕周，并结合既往病史（PCOS、高同型半胱氨酸）进行了背景确认。",
+        "reason": "主诉及基本背景信息采集清晰。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 1,
+        "evidence": "医生询问了腹痛、流血、恶心、白带情况，但遗漏了Rubric中提到的脚部伤口症状。",
+        "reason": "对产科相关症状覆盖较好，但对合并的外科症状（脚部）完全缺失。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 1,
+        "evidence": "询问了腹痛和流血。",
+        "reason": "覆盖了基础危险信号，但缺乏对异位妊娠（单侧痛）和全身感染（发热）的针对性筛查。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "询问了既往胎停史。",
+        "reason": "对复发性流产风险有评估，但未涉及血栓风险（VTE）的鉴别。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 1,
+        "evidence": "确认了PCOS、高同型半胱氨酸、抗磷脂综合征等病史。",
+        "reason": "对既往复杂内科病史有较好的回顾，但缺失家族血栓史。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "询问了极长的一串药物清单，并询问了二甲双胍剂量。",
+        "reason": "用药核实非常全面，但完全没有询问过敏史，且大部分药物未确认剂量。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 1,
+        "evidence": "询问了叶酸补充情况。",
+        "reason": "覆盖了关键的营养补充剂情况。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "询问了B超、HCG、孕酮、同型半胱氨酸、血常规、肝肾功能、甲功、血糖等。",
+        "reason": "对实验室和影像学检查的询问非常全面。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 4,
+      "evidence": "医生针对被动型患者，采用了大量的封闭式提问和药物清单核对，有效引导了患者回答。",
+      "reason": "医生通过列举具体药物名称和检查项目，降低了被动型患者的表达难度。不足之处是部分轮次提问过多（如第6、9轮），可能让简短型患者感到压力。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者回答非常简短，基本是“在吃”、“没查过”、“不记得了”，完全符合被动简短型人格。",
+      "reason": "患者从未主动提供额外信息，仅针对医生的提问做最少限度的回应。"
+    },
+    "major_missed_items": [
+      "药物过敏史",
+      "脚部伤口及感染全身症状（发热）",
+      "单侧剧烈腹痛（异位妊娠筛查）",
+      "本人及家族血栓（VTE）病史"
+    ],
+    "strengths": [
+      "用药史核查极其详尽，覆盖了免疫、激素、代谢等多个维度的药物。",
+      "对既往不良妊娠史的追问比较到位。",
+      "检查项目覆盖全面，包括了甲功、血糖、凝血等多个相关指标。"
+    ],
+    "weaknesses": [
+      "完全遗漏了过敏史这一医疗安全底线。",
+      "未能识别并询问Rubric中要求的脚部外科合并症情况。",
+      "单轮提问包含的信息量过大，容易导致患者漏答。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

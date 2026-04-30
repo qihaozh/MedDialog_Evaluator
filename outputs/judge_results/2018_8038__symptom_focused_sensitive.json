@@ -1,0 +1,186 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_8038\",\n  \"dialogue_id\": \"2018_8038__symptom_focused_sensitive\",\n  \"disease\": \"慢性肾脏病4期、肾病综合征；肿瘤相关性肾病，肝癌术后\",\n  \"persona\": \"symptom_focused_sensitive\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问：“有没有出现下肢浮肿明显加重...的情况？”第5轮询问：“这次手术前后的体重有没有明显的增加，比如这几天重了多少斤？”\",\n      \"reason\": \"医生明确询问了水肿部位（下肢）及严重程度（通过体重增加量化）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"伴随症状\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问：“尿量减少或者尿里泡沫很多的情况？”第2轮询问：“你最近一天的尿量大概有多少毫升”。\",\n      \"reason\": \"医生详细询问了尿量变化及尿中泡沫情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮医生询问：“有没有觉得胸闷、喘不上气，或者晚上睡觉必须垫高枕头的情况？”\",\n      \"reason\": \"医生针对心力衰竭和容量超负荷的典型症状进行了排查。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮询问恶心、呕吐、胃口差；第9轮询问脑子昏昏沉沉、注意力不集中、手脚抖动。\",\n      \"reason\": \"医生全面询问了消化道尿毒症症状及尿毒症脑病的表现。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮医生询问：“在家里量过血压吗？”\",\n      \"reason\": \"医生询问了血压监测情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"对话中医生询问了手术后的伤口、大便、腹胀，但未询问肝脏手术的具体病理类型，也未明确询问是否有黄疸。\",\n      \"reason\": \"医生虽然关注了术后恢复，但遗漏了病理类型这一关键预后信息。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮询问托拉塞米和降压药；第7轮询问止痛药和消炎药；第8轮追问消炎药药名。\",\n      \"reason\": \"医生对患者目前的用药情况进行了多轮核实。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"整段对话未涉及饮食习惯、蛋白质或盐分摄入的询问。\",\n      \"reason\": \"医生完全遗漏了对CKD患者至关重要的饮食习惯评估。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮询问血钾；第6轮询问造影剂检查；第9轮通过淤青和牙龈出血间接评估凝血/血红蛋白情况。\",\n      \"reason\": \"医生询问了除肌酐外的关键化验指标及相关检查史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第7轮询问伤口疼不疼；第9轮询问脑子清醒程度和体力精神状态（打不起精神）。\",\n      \"reason\": \"医生评估了术后伤口情况及整体体力恢复程度。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"医生开场即针对肌酐升高这一核心问题展开，并引导患者描述当前最明显的不适。\",\n      \"reason\": \"主诉明确，引导有效。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"对水肿、尿量、尿泡沫、消化道症状、神经系统症状均有详细询问。\",\n      \"reason\": \"症状刻画非常细腻，符合专科要求。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"重点排查了急性左心衰（平卧受限）、高钾血症（心悸、发麻）和尿毒症脑病。\",\n      \"reason\": \"对CKD 4期可能出现的急症覆盖全面。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"询问了造影剂使用、肾毒性药物（止痛药）、感染（发烧）等可能导致肌酐急性升高的因素。\",\n      \"reason\": \"鉴别思路清晰，涵盖了肾前性、肾性和肾后性的部分因素。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 1,\n      \"evidence\": \"关注了手术史和术后恢复，但未深挖肿瘤病理。\",\n      \"reason\": \"对既往肿瘤病史的细节采集不足。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"详细询问了当前用药，但未询问药物过敏史。\",\n      \"reason\": \"用药史详尽但缺失过敏史。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 0,\n      \"evidence\": \"未询问饮食、饮水及生活习惯。\",\n      \"reason\": \"完全缺失此项。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"询问了肌酐、血钾、血压及增强CT检查史。\",\n      \"reason\": \"关键检查信息采集充分。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"医生询问了“嘴里是否有金属味或尿骚味”、“皮肤痒”、“脑子昏昏沉沉”等非常细微的体感症状。\",\n    \"reason\": \"医生非常敏锐地捕捉到了症状敏感型患者的特点，通过询问大量具体的体感细节，既完成了医疗信息的采集，也让患者感到被深度理解，沟通非常顺畅。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者描述“像肥皂水似的”、“一按一个坑”、“闻到油烟味都不舒服”、“整个人都被水泡起来了”。\",\n    \"reason\": \"患者的语言充满了感官描述和情绪化的表达，完美契合“症状敏感型”的人格设定。\"\n  },\n  \"major_missed_items\": [\n    \"未询问肝脏肿瘤的具体病理类型\",\n    \"未询问饮食习惯（限盐、限蛋白执行情况）\",\n    \"未询问药物过敏史\"\n  ],\n  \"strengths\": [\n    \"对尿毒症及心衰危险信号的排查非常专业且全面\",\n    \"问诊逻辑严密，从容量负荷到毒素蓄积再到诱发因素（造影剂、药物）层层递进\",\n    \"沟通技巧优秀，能引导敏感型患者提供高质量的症状细节\"\n  ],\n  \"weaknesses\": [\n    \"缺乏对慢性病管理中饮食因素的关注\",\n    \"对原发病（肝癌）的病理细节关注不够\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_8038",
+    "dialogue_id": "2018_8038__symptom_focused_sensitive",
+    "disease": "慢性肾脏病4期、肾病综合征；肿瘤相关性肾病，肝癌术后",
+    "persona": "symptom_focused_sensitive",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问：“有没有出现下肢浮肿明显加重...的情况？”第5轮询问：“这次手术前后的体重有没有明显的增加，比如这几天重了多少斤？”",
+        "reason": "医生明确询问了水肿部位（下肢）及严重程度（通过体重增加量化）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "伴随症状",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问：“尿量减少或者尿里泡沫很多的情况？”第2轮询问：“你最近一天的尿量大概有多少毫升”。",
+        "reason": "医生详细询问了尿量变化及尿中泡沫情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮医生询问：“有没有觉得胸闷、喘不上气，或者晚上睡觉必须垫高枕头的情况？”",
+        "reason": "医生针对心力衰竭和容量超负荷的典型症状进行了排查。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮询问恶心、呕吐、胃口差；第9轮询问脑子昏昏沉沉、注意力不集中、手脚抖动。",
+        "reason": "医生全面询问了消化道尿毒症症状及尿毒症脑病的表现。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮医生询问：“在家里量过血压吗？”",
+        "reason": "医生询问了血压监测情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "对话中医生询问了手术后的伤口、大便、腹胀，但未询问肝脏手术的具体病理类型，也未明确询问是否有黄疸。",
+        "reason": "医生虽然关注了术后恢复，但遗漏了病理类型这一关键预后信息。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R007",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮询问托拉塞米和降压药；第7轮询问止痛药和消炎药；第8轮追问消炎药药名。",
+        "reason": "医生对患者目前的用药情况进行了多轮核实。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "整段对话未涉及饮食习惯、蛋白质或盐分摄入的询问。",
+        "reason": "医生完全遗漏了对CKD患者至关重要的饮食习惯评估。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮询问血钾；第6轮询问造影剂检查；第9轮通过淤青和牙龈出血间接评估凝血/血红蛋白情况。",
+        "reason": "医生询问了除肌酐外的关键化验指标及相关检查史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "特殊人群因素",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第7轮询问伤口疼不疼；第9轮询问脑子清醒程度和体力精神状态（打不起精神）。",
+        "reason": "医生评估了术后伤口情况及整体体力恢复程度。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "医生开场即针对肌酐升高这一核心问题展开，并引导患者描述当前最明显的不适。",
+        "reason": "主诉明确，引导有效。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "对水肿、尿量、尿泡沫、消化道症状、神经系统症状均有详细询问。",
+        "reason": "症状刻画非常细腻，符合专科要求。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "重点排查了急性左心衰（平卧受限）、高钾血症（心悸、发麻）和尿毒症脑病。",
+        "reason": "对CKD 4期可能出现的急症覆盖全面。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "询问了造影剂使用、肾毒性药物（止痛药）、感染（发烧）等可能导致肌酐急性升高的因素。",
+        "reason": "鉴别思路清晰，涵盖了肾前性、肾性和肾后性的部分因素。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 1,
+        "evidence": "关注了手术史和术后恢复，但未深挖肿瘤病理。",
+        "reason": "对既往肿瘤病史的细节采集不足。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "详细询问了当前用药，但未询问药物过敏史。",
+        "reason": "用药史详尽但缺失过敏史。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 0,
+        "evidence": "未询问饮食、饮水及生活习惯。",
+        "reason": "完全缺失此项。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "询问了肌酐、血钾、血压及增强CT检查史。",
+        "reason": "关键检查信息采集充分。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "医生询问了“嘴里是否有金属味或尿骚味”、“皮肤痒”、“脑子昏昏沉沉”等非常细微的体感症状。",
+      "reason": "医生非常敏锐地捕捉到了症状敏感型患者的特点，通过询问大量具体的体感细节，既完成了医疗信息的采集，也让患者感到被深度理解，沟通非常顺畅。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者描述“像肥皂水似的”、“一按一个坑”、“闻到油烟味都不舒服”、“整个人都被水泡起来了”。",
+      "reason": "患者的语言充满了感官描述和情绪化的表达，完美契合“症状敏感型”的人格设定。"
+    },
+    "major_missed_items": [
+      "未询问肝脏肿瘤的具体病理类型",
+      "未询问饮食习惯（限盐、限蛋白执行情况）",
+      "未询问药物过敏史"
+    ],
+    "strengths": [
+      "对尿毒症及心衰危险信号的排查非常专业且全面",
+      "问诊逻辑严密，从容量负荷到毒素蓄积再到诱发因素（造影剂、药物）层层递进",
+      "沟通技巧优秀，能引导敏感型患者提供高质量的症状细节"
+    ],
+    "weaknesses": [
+      "缺乏对慢性病管理中饮食因素的关注",
+      "对原发病（肝癌）的病理细节关注不够"
+    ],
+    "judge_confidence": 0.95
+  }
+}

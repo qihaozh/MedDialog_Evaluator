@@ -1,0 +1,187 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_16035\",\n  \"dialogue_id\": \"2018_16035__vague_distracted\",\n  \"disease\": \"前列腺炎\",\n  \"persona\": \"vague_distracted\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问：请问这种痛具体是在什么位置？比如是小腹、会阴部还是腰骶部？第7轮医生询问：您的睾丸、腹股沟（大腿根部）或者肛门周围有没有放射状的疼痛或坠胀感？\",\n      \"reason\": \"医生在第1轮和第7轮详细询问了疼痛的具体部位，涵盖了会阴、小腹、腰骶、睾丸等关键区域。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"伴随症状\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮询问排尿费力，第8轮询问尿不尽感，第10轮询问尿线变细、尿流没劲。\",\n      \"reason\": \"医生通过多轮提问全面覆盖了排尿梗阻和刺激症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第7轮医生询问：这半年里您有没有出现过发热、怕冷的情况？\",\n      \"reason\": \"医生明确询问了全身感染症状以排除急性发作。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮医生询问：早晨起床时尿道口有没有白色分泌物，也就是常说的“滴白”现象？\",\n      \"reason\": \"医生明确询问了滴白现象用于鉴别诊断。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮医生询问：您在近期性生活或者射精时，有没有觉得哪里不舒服或者疼痛感加重？\",\n      \"reason\": \"医生询问了射精痛等性功能相关症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮询问饮酒和辛辣饮食，第6轮询问久坐习惯。\",\n      \"reason\": \"医生详细询问了前列腺炎常见的生活诱因。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮医生询问：这半年里您是否做过前列腺B超或前列腺液的化验，结果还记得吗？\",\n      \"reason\": \"医生询问了既往的关键客观检查结果。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"症状追问\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮询问排尿灼痛，第7轮询问放射痛，第9轮和第10轮详细追问了白色漂浮物的性状和出现时间。\",\n      \"reason\": \"医生针对患者提到的尿液异常进行了多维度的追问，虽然未直接在同一句话中包含尿血，但在整体问诊中覆盖了相关鉴别点。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"纵观10轮对话，医生未提及“血尿”或询问尿液颜色是否发红。\",\n      \"reason\": \"医生完全遗漏了对肉眼血尿这一重要危险信号的询问。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"心理因素\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"对话中医生主要关注躯体症状，未对患者表达的“没精神”、“没心思”等情绪进行识别或疏导。\",\n      \"reason\": \"医生未能识别患者因病产生的焦虑情绪，也未给予任何心理支持或疏导。\",\n      \"confidence\": 0.9\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮明确了症状持续时间（半年多）和主要症状（疼痛、用药效果不佳）。\",\n      \"reason\": \"医生在开篇即对主诉的时间和核心矛盾进行了确认。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"对疼痛部位、性质、排尿症状（尿频、尿急、尿线细、尿不尽）以及尿中漂浮物进行了极细致的挖掘。\",\n      \"reason\": \"症状挖掘非常深入且具有结构性。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 1,\n      \"evidence\": \"询问了发热（第7轮），但遗漏了血尿（R009）。\",\n      \"reason\": \"覆盖了部分危险信号，但遗漏了泌尿系统关键的血尿指标。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"询问了滴白、性功能、血糖情况（排除糖尿病引起的尿频口渴）。\",\n      \"reason\": \"鉴别诊断思路清晰，尤其是针对患者口渴症状主动排查血糖问题，体现了较好的临床思维。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 1,\n      \"evidence\": \"询问了既往手术建议和检查史，但未询问药物过敏史。\",\n      \"reason\": \"既往史询问尚可，但遗漏了用药安全相关的过敏史。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 0,\n      \"evidence\": \"对话中完全没有涉及过敏史的询问。\",\n      \"reason\": \"完全未覆盖。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"详细询问了饮食（辛辣）、饮酒、久坐等生活习惯。\",\n      \"reason\": \"生活方式因素采集完整。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"第4轮明确询问了B超和前列腺液化验结果。\",\n      \"reason\": \"对既往关键检查有明确采集。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 4,\n    \"evidence\": \"医生在第6轮提到“比如下棋或者看报纸”，在第9轮针对患者提到的“药苦、口干”追问血糖情况。\",\n    \"reason\": \"医生能够顺着患者跑题的内容（如下棋、口苦）将其引回临床询问，并能敏锐捕捉患者随口提到的“口干”来做鉴别诊断，适配性较好。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者多次提到下棋、老伙计、孙子、卫生纸用得快、报纸看不进去等生活琐事，且描述症状时较为模糊（“下面那一块”）。\",\n    \"reason\": \"完美契合“轻度跑题分心型”人格，语言风格自然且符合老年患者特征。\"\n  },\n  \"major_missed_items\": [\n    \"肉眼血尿的询问\",\n    \"药物过敏史\",\n    \"心理焦虑的评估与疏导\"\n  ],\n  \"strengths\": [\n    \"症状追问非常细致，尤其是对尿液中“白色丝状物”的性状、出现时间、质地进行了多轮确认。\",\n    \"鉴别诊断意识强，能从患者抱怨的“口干”联想到血糖问题。\",\n    \"生活方式采集全面，涵盖了前列腺炎的主要诱因。\"\n  ],\n  \"weaknesses\": [\n    \"缺乏对血尿这一核心危险信号的排查。\",\n    \"完全忽略了用药安全相关的过敏史询问。\",\n    \"人文关怀不足，未能回应患者明显的焦虑和疲惫感。\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_16035",
+    "dialogue_id": "2018_16035__vague_distracted",
+    "disease": "前列腺炎",
+    "persona": "vague_distracted",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问：请问这种痛具体是在什么位置？比如是小腹、会阴部还是腰骶部？第7轮医生询问：您的睾丸、腹股沟（大腿根部）或者肛门周围有没有放射状的疼痛或坠胀感？",
+        "reason": "医生在第1轮和第7轮详细询问了疼痛的具体部位，涵盖了会阴、小腹、腰骶、睾丸等关键区域。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "伴随症状",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮询问排尿费力，第8轮询问尿不尽感，第10轮询问尿线变细、尿流没劲。",
+        "reason": "医生通过多轮提问全面覆盖了排尿梗阻和刺激症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第7轮医生询问：这半年里您有没有出现过发热、怕冷的情况？",
+        "reason": "医生明确询问了全身感染症状以排除急性发作。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮医生询问：早晨起床时尿道口有没有白色分泌物，也就是常说的“滴白”现象？",
+        "reason": "医生明确询问了滴白现象用于鉴别诊断。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮医生询问：您在近期性生活或者射精时，有没有觉得哪里不舒服或者疼痛感加重？",
+        "reason": "医生询问了射精痛等性功能相关症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "社会生活/暴露因素",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮询问饮酒和辛辣饮食，第6轮询问久坐习惯。",
+        "reason": "医生详细询问了前列腺炎常见的生活诱因。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "检查与就医信息",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮医生询问：这半年里您是否做过前列腺B超或前列腺液的化验，结果还记得吗？",
+        "reason": "医生询问了既往的关键客观检查结果。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "症状追问",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮询问排尿灼痛，第7轮询问放射痛，第9轮和第10轮详细追问了白色漂浮物的性状和出现时间。",
+        "reason": "医生针对患者提到的尿液异常进行了多维度的追问，虽然未直接在同一句话中包含尿血，但在整体问诊中覆盖了相关鉴别点。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R009",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "纵观10轮对话，医生未提及“血尿”或询问尿液颜色是否发红。",
+        "reason": "医生完全遗漏了对肉眼血尿这一重要危险信号的询问。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "心理因素",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "对话中医生主要关注躯体症状，未对患者表达的“没精神”、“没心思”等情绪进行识别或疏导。",
+        "reason": "医生未能识别患者因病产生的焦虑情绪，也未给予任何心理支持或疏导。",
+        "confidence": 0.9
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮明确了症状持续时间（半年多）和主要症状（疼痛、用药效果不佳）。",
+        "reason": "医生在开篇即对主诉的时间和核心矛盾进行了确认。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "对疼痛部位、性质、排尿症状（尿频、尿急、尿线细、尿不尽）以及尿中漂浮物进行了极细致的挖掘。",
+        "reason": "症状挖掘非常深入且具有结构性。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 1,
+        "evidence": "询问了发热（第7轮），但遗漏了血尿（R009）。",
+        "reason": "覆盖了部分危险信号，但遗漏了泌尿系统关键的血尿指标。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "询问了滴白、性功能、血糖情况（排除糖尿病引起的尿频口渴）。",
+        "reason": "鉴别诊断思路清晰，尤其是针对患者口渴症状主动排查血糖问题，体现了较好的临床思维。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 1,
+        "evidence": "询问了既往手术建议和检查史，但未询问药物过敏史。",
+        "reason": "既往史询问尚可，但遗漏了用药安全相关的过敏史。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 0,
+        "evidence": "对话中完全没有涉及过敏史的询问。",
+        "reason": "完全未覆盖。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "详细询问了饮食（辛辣）、饮酒、久坐等生活习惯。",
+        "reason": "生活方式因素采集完整。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "第4轮明确询问了B超和前列腺液化验结果。",
+        "reason": "对既往关键检查有明确采集。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 4,
+      "evidence": "医生在第6轮提到“比如下棋或者看报纸”，在第9轮针对患者提到的“药苦、口干”追问血糖情况。",
+      "reason": "医生能够顺着患者跑题的内容（如下棋、口苦）将其引回临床询问，并能敏锐捕捉患者随口提到的“口干”来做鉴别诊断，适配性较好。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者多次提到下棋、老伙计、孙子、卫生纸用得快、报纸看不进去等生活琐事，且描述症状时较为模糊（“下面那一块”）。",
+      "reason": "完美契合“轻度跑题分心型”人格，语言风格自然且符合老年患者特征。"
+    },
+    "major_missed_items": [
+      "肉眼血尿的询问",
+      "药物过敏史",
+      "心理焦虑的评估与疏导"
+    ],
+    "strengths": [
+      "症状追问非常细致，尤其是对尿液中“白色丝状物”的性状、出现时间、质地进行了多轮确认。",
+      "鉴别诊断意识强，能从患者抱怨的“口干”联想到血糖问题。",
+      "生活方式采集全面，涵盖了前列腺炎的主要诱因。"
+    ],
+    "weaknesses": [
+      "缺乏对血尿这一核心危险信号的排查。",
+      "完全忽略了用药安全相关的过敏史询问。",
+      "人文关怀不足，未能回应患者明显的焦虑和疲惫感。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

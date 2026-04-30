@@ -1,0 +1,187 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_955\",\n  \"dialogue_id\": \"2018_955__poor_timeline_memory\",\n  \"disease\": \"发热；胆囊炎？\",\n  \"persona\": \"poor_timeline_memory\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮：请问你目前的体温最高是多少度？第2轮：你这个发烧的情况持续多少天了？第6轮：你这几天发烧是有规律的吗？\",\n      \"reason\": \"医生询问了最高体温、持续时间以及热型规律。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮：有没有明显的右上腹疼痛？第5轮：按压右上腹（右侧肋骨下缘）时会有压痛感吗？第8轮：有没有觉得右侧后背或者右肩膀那里总是有种酸胀、沉重的感觉？\",\n      \"reason\": \"医生询问了腹痛部位、压痛以及放射痛，虽然未明确询问进食油腻后的关系，但核心特征已覆盖。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"伴随症状\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮：或者咳嗽、咳痰等不舒服？第10轮：你在深呼吸或者用力咳嗽的时候，胸部或者背部有没有出现刺痛感？\",\n      \"reason\": \"医生询问了咳嗽、咳痰及胸痛等呼吸道症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮：有没有觉得恶心或者反酸？第4轮：你观察一下自己的眼睛巩膜（白眼珠）或者皮肤，有没有比平时发黄的情况？\",\n      \"reason\": \"医生询问了消化道症状及黄疸体征。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第2轮：有没有觉得怕冷或者全身打寒战？\",\n      \"reason\": \"医生仅询问了寒战，未询问意识、呼吸频率、心慌或尿量减少等全身中毒及重症信号。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮：小便的颜色有没有变黄，或者上厕所的时候觉得尿频、尿痛？\",\n      \"reason\": \"医生询问了尿路刺激症状以排除泌尿系感染。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮：你以前体检有没有发现过胆囊结石、息肉，或者患有糖尿病等基础疾病？\",\n      \"reason\": \"医生询问了相关既往病史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"对话中完全没有询问药物过敏史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第10轮：你提到的‘血项偏高’是这次发烧以后去医院查的吗？\",\n      \"reason\": \"医生仅确认了血项检查的时间，未追问既往CT/B超的具体时间，也未解释病情动态变化。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第7轮：在发病前有没有过明显的淋雨、受凉\",\n      \"reason\": \"医生询问了受凉感冒史。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮询问最高体温，第2轮询问持续时间。\",\n      \"reason\": \"医生对发热这一主诉进行了多维度的澄清。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第1、5、8轮分别询问了腹痛部位、压痛及放射痛。\",\n      \"reason\": \"对疑似胆囊炎的疼痛特征进行了详细刻画。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 1,\n      \"evidence\": \"第2轮询问了寒战。\",\n      \"reason\": \"仅覆盖了寒战，缺乏对重要生命体征和全身中毒症状的评估。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"第3、4、7、9、10轮分别排查了泌尿、消化、呼吸系统及淋巴结、皮疹等。\",\n      \"reason\": \"鉴别诊断思路清晰，覆盖面广。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"第5轮询问了结石、息肉及糖尿病史。\",\n      \"reason\": \"明确询问了相关既往史。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"完全遗漏了过敏史询问。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 1,\n      \"evidence\": \"第7轮询问了受凉史。\",\n      \"reason\": \"询问了受凉，但未涉及饮食史。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 1,\n      \"evidence\": \"第10轮确认了血项检查的时间。\",\n      \"reason\": \"提及了检查结果，但未深入追问既往影像学检查的细节。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"医生在面对患者“记不清”的回答时，通过引导性问题（如第6轮询问下午或晚上是否升高，第5轮引导患者自己按压）来获取信息。\",\n    \"reason\": \"医生非常耐心地应对了时间线模糊型患者，通过具体的症状描述和动作引导（如按压、观察巩膜）来弥补患者记忆的不足。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者多次回答“没太记清楚”、“记不太清了”、“没仔细看”、“感觉和平时差不多吧”。\",\n    \"reason\": \"患者完美契合了“时间线模糊型”的人格设定，对发病时间、体温规律、体征观察均表现出不确定性。\"\n  },\n  \"major_missed_items\": [\n    \"药物过敏史\",\n    \"全身中毒症状（如呼吸急促、心慌、尿量减少等）\",\n    \"既往影像学检查的具体时间及动态变化解释\"\n  ],\n  \"strengths\": [\n    \"鉴别诊断非常全面，涵盖了呼吸、泌尿、消化等多个系统。\",\n    \"对疼痛的放射性（肩背部）和体征（压痛）进行了有效引导。\",\n    \"沟通技巧良好，能有效应对记忆模糊的患者。\"\n  ],\n  \"weaknesses\": [\n    \"严重遗漏药物过敏史，存在用药安全风险。\",\n    \"对重症风险信号（SIRS）的评估不足。\",\n    \"未深入挖掘既往检查的时效性。\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_955",
+    "dialogue_id": "2018_955__poor_timeline_memory",
+    "disease": "发热；胆囊炎？",
+    "persona": "poor_timeline_memory",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮：请问你目前的体温最高是多少度？第2轮：你这个发烧的情况持续多少天了？第6轮：你这几天发烧是有规律的吗？",
+        "reason": "医生询问了最高体温、持续时间以及热型规律。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮：有没有明显的右上腹疼痛？第5轮：按压右上腹（右侧肋骨下缘）时会有压痛感吗？第8轮：有没有觉得右侧后背或者右肩膀那里总是有种酸胀、沉重的感觉？",
+        "reason": "医生询问了腹痛部位、压痛以及放射痛，虽然未明确询问进食油腻后的关系，但核心特征已覆盖。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R003",
+        "category": "伴随症状",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮：或者咳嗽、咳痰等不舒服？第10轮：你在深呼吸或者用力咳嗽的时候，胸部或者背部有没有出现刺痛感？",
+        "reason": "医生询问了咳嗽、咳痰及胸痛等呼吸道症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮：有没有觉得恶心或者反酸？第4轮：你观察一下自己的眼睛巩膜（白眼珠）或者皮肤，有没有比平时发黄的情况？",
+        "reason": "医生询问了消化道症状及黄疸体征。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第2轮：有没有觉得怕冷或者全身打寒战？",
+        "reason": "医生仅询问了寒战，未询问意识、呼吸频率、心慌或尿量减少等全身中毒及重症信号。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R006",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮：小便的颜色有没有变黄，或者上厕所的时候觉得尿频、尿痛？",
+        "reason": "医生询问了尿路刺激症状以排除泌尿系感染。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮：你以前体检有没有发现过胆囊结石、息肉，或者患有糖尿病等基础疾病？",
+        "reason": "医生询问了相关既往病史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "对话中完全没有询问药物过敏史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第10轮：你提到的‘血项偏高’是这次发烧以后去医院查的吗？",
+        "reason": "医生仅确认了血项检查的时间，未追问既往CT/B超的具体时间，也未解释病情动态变化。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R010",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第7轮：在发病前有没有过明显的淋雨、受凉",
+        "reason": "医生询问了受凉感冒史。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮询问最高体温，第2轮询问持续时间。",
+        "reason": "医生对发热这一主诉进行了多维度的澄清。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第1、5、8轮分别询问了腹痛部位、压痛及放射痛。",
+        "reason": "对疑似胆囊炎的疼痛特征进行了详细刻画。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 1,
+        "evidence": "第2轮询问了寒战。",
+        "reason": "仅覆盖了寒战，缺乏对重要生命体征和全身中毒症状的评估。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "第3、4、7、9、10轮分别排查了泌尿、消化、呼吸系统及淋巴结、皮疹等。",
+        "reason": "鉴别诊断思路清晰，覆盖面广。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "第5轮询问了结石、息肉及糖尿病史。",
+        "reason": "明确询问了相关既往史。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 0,
+        "evidence": "无",
+        "reason": "完全遗漏了过敏史询问。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 1,
+        "evidence": "第7轮询问了受凉史。",
+        "reason": "询问了受凉，但未涉及饮食史。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 1,
+        "evidence": "第10轮确认了血项检查的时间。",
+        "reason": "提及了检查结果，但未深入追问既往影像学检查的细节。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "医生在面对患者“记不清”的回答时，通过引导性问题（如第6轮询问下午或晚上是否升高，第5轮引导患者自己按压）来获取信息。",
+      "reason": "医生非常耐心地应对了时间线模糊型患者，通过具体的症状描述和动作引导（如按压、观察巩膜）来弥补患者记忆的不足。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者多次回答“没太记清楚”、“记不太清了”、“没仔细看”、“感觉和平时差不多吧”。",
+      "reason": "患者完美契合了“时间线模糊型”的人格设定，对发病时间、体温规律、体征观察均表现出不确定性。"
+    },
+    "major_missed_items": [
+      "药物过敏史",
+      "全身中毒症状（如呼吸急促、心慌、尿量减少等）",
+      "既往影像学检查的具体时间及动态变化解释"
+    ],
+    "strengths": [
+      "鉴别诊断非常全面，涵盖了呼吸、泌尿、消化等多个系统。",
+      "对疼痛的放射性（肩背部）和体征（压痛）进行了有效引导。",
+      "沟通技巧良好，能有效应对记忆模糊的患者。"
+    ],
+    "weaknesses": [
+      "严重遗漏药物过敏史，存在用药安全风险。",
+      "对重症风险信号（SIRS）的评估不足。",
+      "未深入挖掘既往检查的时效性。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

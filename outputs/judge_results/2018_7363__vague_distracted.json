@@ -1,0 +1,183 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_7363\",\n  \"dialogue_id\": \"2018_7363__vague_distracted\",\n  \"disease\": \"慢性肾功能不全；高血压\",\n  \"persona\": \"vague_distracted\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮 医生：你好，最近这段时间你在家测的血压一般是多少？\",\n      \"reason\": \"医生在第一轮问诊中明确询问了患者居家监测的血压数值。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮 医生：另外，近期有没有觉得头晕、头痛或者是身体水肿的情况？\",\n      \"reason\": \"医生询问了头晕、头痛等高血压可能导致的急症或靶器官损害症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮 医生：你最近去医院复查过肾功能和尿常规吗？第6轮 医生：另外，你还记得最后一次复查时，肌酐大概是多少吗？\",\n      \"reason\": \"医生多次询问了肾功能复查情况及具体的肌酐数值。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮 医生：另外，你现在每天是怎么吃这个硝苯地平控释片的，一天吃几片？\",\n      \"reason\": \"医生明确核实了患者服用硝苯地平的具体频率和剂量。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮 医生：另外，每天的尿量正常吗，尿里泡沫多不多？第1轮 医生：或者是身体水肿的情况？\",\n      \"reason\": \"医生询问了尿量、尿液性状及水肿情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮 医生：除了硝苯地平控释片，你目前还在服用其他药物吗（比如护肾药或降压药）？\",\n      \"reason\": \"医生询问了患者是否在服用其他相关的降压或保肾药物。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第9轮 医生：你在感到劳累的时候，有没有胸闷、气短或者心慌的感觉？\",\n      \"reason\": \"医生询问了心功能不全相关的症状，以评估心血管并发症。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生虽然询问了水肿（R1）和皮肤瘙痒（R10），但未针对硝苯地平特有的副作用如牙龈增生、面部潮红进行询问。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第8轮 医生：你平时饮食上口味重不重，有没有特意控制盐的摄入？\",\n      \"reason\": \"医生明确询问了患者的控盐情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮 医生：我看你之前在2018年底做过手术，当时是因为什么问题做的手术？第2轮 医生：你最近去医院复查过肾功能和尿常规吗？\",\n      \"reason\": \"医生询问了既往手术原因及近期的复查情况，涵盖了对病情长期演变的核实。\",\n      \"confidence\": 0.9\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮医生询问血压数值，第2轮询问复查情况，针对患者续药的主诉进行了充分的背景了解。\",\n      \"reason\": \"医生在开药前对患者的病情控制现状进行了多维度的确认。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第1轮询问血压、水肿，第2轮询问尿量、泡沫，第10轮询问皮肤瘙痒和体重波动。\",\n      \"reason\": \"对慢性肾病和高血压相关的症状进行了细致的询问。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"第1轮询问头晕头痛，第9轮询问胸闷气短心慌。\",\n      \"reason\": \"覆盖了高血压急症及心功能不全的危险信号。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"第5轮询问糖尿病、心脏病，第9轮询问心功能相关症状。\",\n      \"reason\": \"通过询问合并症和并发症症状进行了有效的鉴别和风险评估。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"第4轮询问手术史，第5轮询问慢性病史，第7轮询问家族史。\",\n      \"reason\": \"病史采集全面，包括既往史、合并症和家族史。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 2,\n      \"evidence\": \"第3轮询问其他用药，第4轮核实剂量频率，第5轮询问过敏史。\",\n      \"reason\": \"用药情况核实清晰，过敏史询问明确。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"第6轮询问烟酒嗜好，第8轮询问饮食控盐。\",\n      \"reason\": \"涵盖了生活方式中对疾病有影响的关键因素。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"第2轮询问肾功能尿常规复查，第6轮询问具体肌酐数值。\",\n      \"reason\": \"对关键实验室指标进行了追问。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"患者多次提到带孙子、催促开药，医生在每一轮都先用“好的”、“明白”、“了解了”等词汇安抚或回应，然后坚持完成必要的医学询问。\",\n    \"reason\": \"医生非常成功地应对了“轻度跑题分心型”患者，既没有被患者带偏节奏，也没有忽视患者的情绪和诉求，展现了极高的专业性和耐心。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者在每一轮对话中都提到了带孙子的琐事（找玩具、弄吃的、闹着出去），并且几乎每一轮都在催促开药，表现出明显的分心和对开药的急切。\",\n    \"reason\": \"模拟患者完美契合了“轻度跑题分心型”的人格设定，对话自然且特征鲜明。\"\n  },\n  \"major_missed_items\": [\n    \"R008：未询问硝苯地平特有的副作用（如牙龈增生、面部潮红）。\"\n  ],\n  \"strengths\": [\n    \"问诊逻辑严密，覆盖了从症状、检查、用药到生活方式的全方位评估。\",\n    \"在面对分心型患者时，控场能力极强，确保了医疗安全信息的完整采集。\",\n    \"对慢性肾病患者的特异性指标（尿量、泡沫、肌酐、控盐）关注度高。\"\n  ],\n  \"weaknesses\": [\n    \"对药物副作用的询问不够具体，仅停留在一般性不适的层面。\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_7363",
+    "dialogue_id": "2018_7363__vague_distracted",
+    "disease": "慢性肾功能不全；高血压",
+    "persona": "vague_distracted",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮 医生：你好，最近这段时间你在家测的血压一般是多少？",
+        "reason": "医生在第一轮问诊中明确询问了患者居家监测的血压数值。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮 医生：另外，近期有没有觉得头晕、头痛或者是身体水肿的情况？",
+        "reason": "医生询问了头晕、头痛等高血压可能导致的急症或靶器官损害症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "检查与就医信息",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮 医生：你最近去医院复查过肾功能和尿常规吗？第6轮 医生：另外，你还记得最后一次复查时，肌酐大概是多少吗？",
+        "reason": "医生多次询问了肾功能复查情况及具体的肌酐数值。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮 医生：另外，你现在每天是怎么吃这个硝苯地平控释片的，一天吃几片？",
+        "reason": "医生明确核实了患者服用硝苯地平的具体频率和剂量。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮 医生：另外，每天的尿量正常吗，尿里泡沫多不多？第1轮 医生：或者是身体水肿的情况？",
+        "reason": "医生询问了尿量、尿液性状及水肿情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮 医生：除了硝苯地平控释片，你目前还在服用其他药物吗（比如护肾药或降压药）？",
+        "reason": "医生询问了患者是否在服用其他相关的降压或保肾药物。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第9轮 医生：你在感到劳累的时候，有没有胸闷、气短或者心慌的感觉？",
+        "reason": "医生询问了心功能不全相关的症状，以评估心血管并发症。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "用药史/过敏史",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生虽然询问了水肿（R1）和皮肤瘙痒（R10），但未针对硝苯地平特有的副作用如牙龈增生、面部潮红进行询问。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R009",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第8轮 医生：你平时饮食上口味重不重，有没有特意控制盐的摄入？",
+        "reason": "医生明确询问了患者的控盐情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮 医生：我看你之前在2018年底做过手术，当时是因为什么问题做的手术？第2轮 医生：你最近去医院复查过肾功能和尿常规吗？",
+        "reason": "医生询问了既往手术原因及近期的复查情况，涵盖了对病情长期演变的核实。",
+        "confidence": 0.9
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮医生询问血压数值，第2轮询问复查情况，针对患者续药的主诉进行了充分的背景了解。",
+        "reason": "医生在开药前对患者的病情控制现状进行了多维度的确认。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第1轮询问血压、水肿，第2轮询问尿量、泡沫，第10轮询问皮肤瘙痒和体重波动。",
+        "reason": "对慢性肾病和高血压相关的症状进行了细致的询问。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "第1轮询问头晕头痛，第9轮询问胸闷气短心慌。",
+        "reason": "覆盖了高血压急症及心功能不全的危险信号。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "第5轮询问糖尿病、心脏病，第9轮询问心功能相关症状。",
+        "reason": "通过询问合并症和并发症症状进行了有效的鉴别和风险评估。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "第4轮询问手术史，第5轮询问慢性病史，第7轮询问家族史。",
+        "reason": "病史采集全面，包括既往史、合并症和家族史。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 2,
+        "evidence": "第3轮询问其他用药，第4轮核实剂量频率，第5轮询问过敏史。",
+        "reason": "用药情况核实清晰，过敏史询问明确。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "第6轮询问烟酒嗜好，第8轮询问饮食控盐。",
+        "reason": "涵盖了生活方式中对疾病有影响的关键因素。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "第2轮询问肾功能尿常规复查，第6轮询问具体肌酐数值。",
+        "reason": "对关键实验室指标进行了追问。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "患者多次提到带孙子、催促开药，医生在每一轮都先用“好的”、“明白”、“了解了”等词汇安抚或回应，然后坚持完成必要的医学询问。",
+      "reason": "医生非常成功地应对了“轻度跑题分心型”患者，既没有被患者带偏节奏，也没有忽视患者的情绪和诉求，展现了极高的专业性和耐心。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者在每一轮对话中都提到了带孙子的琐事（找玩具、弄吃的、闹着出去），并且几乎每一轮都在催促开药，表现出明显的分心和对开药的急切。",
+      "reason": "模拟患者完美契合了“轻度跑题分心型”的人格设定，对话自然且特征鲜明。"
+    },
+    "major_missed_items": [
+      "R008：未询问硝苯地平特有的副作用（如牙龈增生、面部潮红）。"
+    ],
+    "strengths": [
+      "问诊逻辑严密，覆盖了从症状、检查、用药到生活方式的全方位评估。",
+      "在面对分心型患者时，控场能力极强，确保了医疗安全信息的完整采集。",
+      "对慢性肾病患者的特异性指标（尿量、泡沫、肌酐、控盐）关注度高。"
+    ],
+    "weaknesses": [
+      "对药物副作用的询问不够具体，仅停留在一般性不适的层面。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

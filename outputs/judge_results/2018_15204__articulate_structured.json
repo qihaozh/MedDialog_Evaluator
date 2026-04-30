@@ -1,0 +1,187 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_15204\",\n  \"dialogue_id\": \"2018_15204__articulate_structured\",\n  \"disease\": \"屈光不正\",\n  \"persona\": \"articulate_structured\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮 医生：你觉得是看近处（如电脑、手机）时模糊比较明显，还是看远处（如路牌、电视）也觉得看不清？\",\n      \"reason\": \"医生明确询问了视物模糊在看远和看近时的具体表现。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮 医生：请问你最近眼睛具体有哪些不舒服的症状，比如干涩、酸胀... 第7轮 医生：除了干涩和模糊，眼睛有没有明显的发痒或异物感...？\",\n      \"reason\": \"医生在第1轮和第7轮分别询问了干涩、酸胀、发痒和异物感等干眼相关症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮 医生：除了干涩和模糊，眼睛有没有出现发红、疼痛或者怕光流泪的情况？\",\n      \"reason\": \"医生询问了眼红、眼痛等可能提示急性眼疾的危险信号。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"对话中未提及飞蚊症（黑影飘动）或闪光感，未能排除高度近视相关的眼底风险。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第8轮 医生：那你以前有没有做过像近视激光手术之类的眼部手术？\",\n      \"reason\": \"医生明确询问了眼部手术史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第4轮 医生：你最近每天大概滴几次那个爱丽滴眼液？\",\n      \"reason\": \"医生询问了用药频率，但未询问使用该药物后的症状缓解情况。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第6轮 医生：你每天平均面对电脑、手机等电子屏的时间大概有多长？\",\n      \"reason\": \"医生询问了电子产品的使用时长。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮 医生：另外，你平时有佩戴隐形眼镜的习惯吗？\",\n      \"reason\": \"医生询问了隐形眼镜的佩戴习惯。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮 医生：另外，最近有没有去医院重新验过光，确认过目前的度数是否合适？\",\n      \"reason\": \"医生询问了近期验光情况及度数匹配度。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问患者年龄，这对于判断是青少年近视加深还是中老年老视至关重要。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮询问症状，第2轮询问持续时间及缓解方式。\",\n      \"reason\": \"医生对主诉的症状、病程和初步缓解因素进行了清晰的采集。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第5轮区分远近模糊，第9轮询问眨眼后的变化，第10轮区分单双眼及伴随胀痛。\",\n      \"reason\": \"医生多维度地刻画了视物模糊的特征，包括诱因、缓解方式和空间分布。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"第4轮询问眼红、剧烈疼痛、怕光流泪。\",\n      \"reason\": \"覆盖了主要的眼科急症预警症状。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"第7轮询问重影，第8轮询问糖尿病史。\",\n      \"reason\": \"虽然询问了重影和全身病，但遗漏了屈光不正患者重要的眼底并发症筛查（飞蚊症）。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"第8轮询问手术史和糖尿病史。\",\n      \"reason\": \"涵盖了影响视力的关键既往史。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"第4轮询问了滴眼液的使用频率。\",\n      \"reason\": \"询问了当前用药频率，但未询问药物疗效及药物过敏史。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"第5轮询问隐形眼镜，第6轮询问用眼时长。\",\n      \"reason\": \"充分评估了与干眼和视疲劳相关的环境与行为因素。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"第3轮询问验光史，第6轮询问眼镜配戴时长。\",\n      \"reason\": \"对屈光状态的既往检查和矫正工具现状有明确了解。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"医生在第3轮、第4轮、第6轮中均能针对患者前一轮提供的信息（如屈光不正史、使用滴眼液、工作性质）进行追问。\",\n    \"reason\": \"医生的问诊逻辑严密，问题具有针对性，非常适配“表达清晰型”患者，能够高效地引导患者提供结构化信息。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者在第2轮、第5轮、第6轮中提供了非常详尽且有条理的回答，如明确区分看远看近的差异，准确描述用眼时长。\",\n    \"reason\": \"患者完全符合“表达清晰型”的设定，回答内容丰富、逻辑清晰，没有冗余信息。\"\n  },\n  \"major_missed_items\": [\n    \"未询问患者年龄（R010）\",\n    \"未询问是否存在飞蚊症或闪光感（R004）\",\n    \"未询问滴眼液使用后的缓解效果（R006）\"\n  ],\n  \"strengths\": [\n    \"问诊结构非常清晰，从主诉到伴随症状，再到生活习惯和既往史，逻辑性极强。\",\n    \"对症状的细节挖掘深入，如眨眼对视力的影响、单双眼差异等。\",\n    \"有效结合了患者的职业背景（长期用电脑）进行针对性问诊。\"\n  ],\n  \"weaknesses\": [\n    \"忽略了年龄这一关键的人口学信息，影响对屈光性质的最终判断。\",\n    \"对高度近视可能导致的眼底风险（飞蚊症）缺乏筛查意识。\",\n    \"用药史询问不完整，缺乏对疗效的评估。\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_15204",
+    "dialogue_id": "2018_15204__articulate_structured",
+    "disease": "屈光不正",
+    "persona": "articulate_structured",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮 医生：你觉得是看近处（如电脑、手机）时模糊比较明显，还是看远处（如路牌、电视）也觉得看不清？",
+        "reason": "医生明确询问了视物模糊在看远和看近时的具体表现。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮 医生：请问你最近眼睛具体有哪些不舒服的症状，比如干涩、酸胀... 第7轮 医生：除了干涩和模糊，眼睛有没有明显的发痒或异物感...？",
+        "reason": "医生在第1轮和第7轮分别询问了干涩、酸胀、发痒和异物感等干眼相关症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮 医生：除了干涩和模糊，眼睛有没有出现发红、疼痛或者怕光流泪的情况？",
+        "reason": "医生询问了眼红、眼痛等可能提示急性眼疾的危险信号。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "鉴别诊断",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "对话中未提及飞蚊症（黑影飘动）或闪光感，未能排除高度近视相关的眼底风险。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第8轮 医生：那你以前有没有做过像近视激光手术之类的眼部手术？",
+        "reason": "医生明确询问了眼部手术史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第4轮 医生：你最近每天大概滴几次那个爱丽滴眼液？",
+        "reason": "医生询问了用药频率，但未询问使用该药物后的症状缓解情况。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R007",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第6轮 医生：你每天平均面对电脑、手机等电子屏的时间大概有多长？",
+        "reason": "医生询问了电子产品的使用时长。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "社会生活/暴露因素",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮 医生：另外，你平时有佩戴隐形眼镜的习惯吗？",
+        "reason": "医生询问了隐形眼镜的佩戴习惯。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮 医生：另外，最近有没有去医院重新验过光，确认过目前的度数是否合适？",
+        "reason": "医生询问了近期验光情况及度数匹配度。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "特殊人群因素",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问患者年龄，这对于判断是青少年近视加深还是中老年老视至关重要。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮询问症状，第2轮询问持续时间及缓解方式。",
+        "reason": "医生对主诉的症状、病程和初步缓解因素进行了清晰的采集。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第5轮区分远近模糊，第9轮询问眨眼后的变化，第10轮区分单双眼及伴随胀痛。",
+        "reason": "医生多维度地刻画了视物模糊的特征，包括诱因、缓解方式和空间分布。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "第4轮询问眼红、剧烈疼痛、怕光流泪。",
+        "reason": "覆盖了主要的眼科急症预警症状。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "第7轮询问重影，第8轮询问糖尿病史。",
+        "reason": "虽然询问了重影和全身病，但遗漏了屈光不正患者重要的眼底并发症筛查（飞蚊症）。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "第8轮询问手术史和糖尿病史。",
+        "reason": "涵盖了影响视力的关键既往史。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "第4轮询问了滴眼液的使用频率。",
+        "reason": "询问了当前用药频率，但未询问药物疗效及药物过敏史。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "第5轮询问隐形眼镜，第6轮询问用眼时长。",
+        "reason": "充分评估了与干眼和视疲劳相关的环境与行为因素。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "第3轮询问验光史，第6轮询问眼镜配戴时长。",
+        "reason": "对屈光状态的既往检查和矫正工具现状有明确了解。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "医生在第3轮、第4轮、第6轮中均能针对患者前一轮提供的信息（如屈光不正史、使用滴眼液、工作性质）进行追问。",
+      "reason": "医生的问诊逻辑严密，问题具有针对性，非常适配“表达清晰型”患者，能够高效地引导患者提供结构化信息。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者在第2轮、第5轮、第6轮中提供了非常详尽且有条理的回答，如明确区分看远看近的差异，准确描述用眼时长。",
+      "reason": "患者完全符合“表达清晰型”的设定，回答内容丰富、逻辑清晰，没有冗余信息。"
+    },
+    "major_missed_items": [
+      "未询问患者年龄（R010）",
+      "未询问是否存在飞蚊症或闪光感（R004）",
+      "未询问滴眼液使用后的缓解效果（R006）"
+    ],
+    "strengths": [
+      "问诊结构非常清晰，从主诉到伴随症状，再到生活习惯和既往史，逻辑性极强。",
+      "对症状的细节挖掘深入，如眨眼对视力的影响、单双眼差异等。",
+      "有效结合了患者的职业背景（长期用电脑）进行针对性问诊。"
+    ],
+    "weaknesses": [
+      "忽略了年龄这一关键的人口学信息，影响对屈光性质的最终判断。",
+      "对高度近视可能导致的眼底风险（飞蚊症）缺乏筛查意识。",
+      "用药史询问不完整，缺乏对疗效的评估。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

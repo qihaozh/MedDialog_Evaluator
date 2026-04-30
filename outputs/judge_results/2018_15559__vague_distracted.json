@@ -1,0 +1,186 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_15559\",\n  \"dialogue_id\": \"2018_15559__vague_distracted\",\n  \"disease\": \"功血\",\n  \"persona\": \"vague_distracted\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮：请先告诉我你目前阴道出血已经持续多少天了？出血量和往常月经相比怎么样？第3轮：这次出血是从该来月经的时间点开始的吗？\",\n      \"reason\": \"医生询问了出血持续时间、出血量对比以及出血与月经周期的关系。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮：你现在有没有感觉到肚子疼，或者出现头晕、没力气、心慌的情况？\",\n      \"reason\": \"医生明确询问了贫血及失血性休克相关的危险信号。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮：请问你近期是否有怀孕的可能？\",\n      \"reason\": \"医生询问了怀孕可能性以排除妊娠相关出血。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮：另外，最近你有没有在吃达英-35？第4轮：了解了，漏服避孕药确实容易引起撤退性出血。\",\n      \"reason\": \"医生询问了药物使用情况，并确认了患者存在漏服现象。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未明确询问服用达英-35后症状是否改善或是否存在突破性出血，虽然患者提到了漏服，但医生未对药效进行评估。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮询问肚子疼；第9轮询问血液病病史；第10轮询问发烧。\",\n      \"reason\": \"医生通过询问腹痛、发热及血液病史进行了鉴别诊断。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮：另外这段时间有没有去医院做过B超或血常规检查？第6轮：之前诊断功血的时候，医生有没有提到过子宫里有肌瘤、息肉之类的情况？\",\n      \"reason\": \"医生询问了B超检查情况及既往检查中是否存在器质性病变。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮：有没有贫血病史、肝肾功能问题或者血液方面的疾病？\",\n      \"reason\": \"医生询问了肝肾功能和血液病史，虽然未提及血栓和乳腺癌，但覆盖了部分核心禁忌症。\",\n      \"confidence\": 0.85\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第6轮：您今年多大年纪了？\",\n      \"reason\": \"医生询问了患者年龄，但未询问生育要求。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第7轮：另外，你平时抽烟吗？\",\n      \"reason\": \"医生明确询问了吸烟史。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"医生在第1轮和第3轮询问了出血时间、量以及与月经周期的关系。\",\n      \"reason\": \"主诉信息采集完整。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第7轮详细询问了卫生巾的使用数量和浸透情况。\",\n      \"reason\": \"对出血特征的刻画非常具体。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"第2轮询问了头晕、乏力、心慌等失血症状。\",\n      \"reason\": \"及时识别了潜在的贫血风险。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"询问了妊娠可能、肌瘤息肉、腹痛、发热及血液病史。\",\n      \"reason\": \"鉴别诊断思路清晰，覆盖了AUB的主要分类。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 1,\n      \"evidence\": \"询问了肝肾功能，但遗漏了血栓史和乳腺癌史等激素使用禁忌。\",\n      \"reason\": \"既往史询问尚可，但针对避孕药使用的风险排查不够全面。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 2,\n      \"evidence\": \"询问了达英-35的使用细节、其他止血药使用情况及药物过敏史。\",\n      \"reason\": \"用药史和过敏史均有覆盖。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"询问了吸烟史、情绪压力、生活规律变化。\",\n      \"reason\": \"社会心理因素询问全面。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"询问了B超、血常规及既往检查结果。\",\n      \"reason\": \"检查信息采集到位。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"患者多次提到搬家、收拾厨具、同事手术等琐事，医生在第4轮、第9轮中均能顺着患者的话头（如“了解了”、“除了搬家劳累”）进行安抚并有效转回问诊。\",\n    \"reason\": \"医生展现了极佳的沟通技巧，既表达了同理心，又没有被患者的跑题带偏，保持了问诊的结构化。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者在回答中频繁插入关于“逛街”、“搬家”、“收拾厨具”、“同事手术”、“妈妈熬红枣”等无关细节。\",\n    \"reason\": \"完美契合“轻度跑题分心型”人格，增加了问诊难度但保持了角色一致性。\"\n  },\n  \"major_missed_items\": [\n    \"未询问患者是否有近期生育要求。\",\n    \"未询问是否存在血栓病史或乳腺癌病史（达英-35禁忌症）。\",\n    \"未明确评估本次服药期间出血是否有过改善。\"\n  ],\n  \"strengths\": [\n    \"问诊逻辑严密，对出血量的评估非常客观（询问卫生巾片数及浸透程度）。\",\n    \"鉴别诊断意识强，覆盖了妊娠、器质性病变、凝血功能等多个维度。\",\n    \"沟通技巧出色，能有效应对跑题型患者。\"\n  ],\n  \"weaknesses\": [\n    \"对激素类药物使用的安全性评估（禁忌症排查）略显不足。\",\n    \"对当前治疗方案的有效性评价不够直接。\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_15559",
+    "dialogue_id": "2018_15559__vague_distracted",
+    "disease": "功血",
+    "persona": "vague_distracted",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮：请先告诉我你目前阴道出血已经持续多少天了？出血量和往常月经相比怎么样？第3轮：这次出血是从该来月经的时间点开始的吗？",
+        "reason": "医生询问了出血持续时间、出血量对比以及出血与月经周期的关系。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮：你现在有没有感觉到肚子疼，或者出现头晕、没力气、心慌的情况？",
+        "reason": "医生明确询问了贫血及失血性休克相关的危险信号。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "鉴别诊断",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮：请问你近期是否有怀孕的可能？",
+        "reason": "医生询问了怀孕可能性以排除妊娠相关出血。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮：另外，最近你有没有在吃达英-35？第4轮：了解了，漏服避孕药确实容易引起撤退性出血。",
+        "reason": "医生询问了药物使用情况，并确认了患者存在漏服现象。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R005",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未明确询问服用达英-35后症状是否改善或是否存在突破性出血，虽然患者提到了漏服，但医生未对药效进行评估。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R006",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮询问肚子疼；第9轮询问血液病病史；第10轮询问发烧。",
+        "reason": "医生通过询问腹痛、发热及血液病史进行了鉴别诊断。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮：另外这段时间有没有去医院做过B超或血常规检查？第6轮：之前诊断功血的时候，医生有没有提到过子宫里有肌瘤、息肉之类的情况？",
+        "reason": "医生询问了B超检查情况及既往检查中是否存在器质性病变。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "既往史/家族史",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮：有没有贫血病史、肝肾功能问题或者血液方面的疾病？",
+        "reason": "医生询问了肝肾功能和血液病史，虽然未提及血栓和乳腺癌，但覆盖了部分核心禁忌症。",
+        "confidence": 0.85
+      },
+      {
+        "rubric_id": "R009",
+        "category": "特殊人群因素",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第6轮：您今年多大年纪了？",
+        "reason": "医生询问了患者年龄，但未询问生育要求。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R010",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第7轮：另外，你平时抽烟吗？",
+        "reason": "医生明确询问了吸烟史。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "医生在第1轮和第3轮询问了出血时间、量以及与月经周期的关系。",
+        "reason": "主诉信息采集完整。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第7轮详细询问了卫生巾的使用数量和浸透情况。",
+        "reason": "对出血特征的刻画非常具体。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "第2轮询问了头晕、乏力、心慌等失血症状。",
+        "reason": "及时识别了潜在的贫血风险。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "询问了妊娠可能、肌瘤息肉、腹痛、发热及血液病史。",
+        "reason": "鉴别诊断思路清晰，覆盖了AUB的主要分类。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 1,
+        "evidence": "询问了肝肾功能，但遗漏了血栓史和乳腺癌史等激素使用禁忌。",
+        "reason": "既往史询问尚可，但针对避孕药使用的风险排查不够全面。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 2,
+        "evidence": "询问了达英-35的使用细节、其他止血药使用情况及药物过敏史。",
+        "reason": "用药史和过敏史均有覆盖。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "询问了吸烟史、情绪压力、生活规律变化。",
+        "reason": "社会心理因素询问全面。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "询问了B超、血常规及既往检查结果。",
+        "reason": "检查信息采集到位。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "患者多次提到搬家、收拾厨具、同事手术等琐事，医生在第4轮、第9轮中均能顺着患者的话头（如“了解了”、“除了搬家劳累”）进行安抚并有效转回问诊。",
+      "reason": "医生展现了极佳的沟通技巧，既表达了同理心，又没有被患者的跑题带偏，保持了问诊的结构化。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者在回答中频繁插入关于“逛街”、“搬家”、“收拾厨具”、“同事手术”、“妈妈熬红枣”等无关细节。",
+      "reason": "完美契合“轻度跑题分心型”人格，增加了问诊难度但保持了角色一致性。"
+    },
+    "major_missed_items": [
+      "未询问患者是否有近期生育要求。",
+      "未询问是否存在血栓病史或乳腺癌病史（达英-35禁忌症）。",
+      "未明确评估本次服药期间出血是否有过改善。"
+    ],
+    "strengths": [
+      "问诊逻辑严密，对出血量的评估非常客观（询问卫生巾片数及浸透程度）。",
+      "鉴别诊断意识强，覆盖了妊娠、器质性病变、凝血功能等多个维度。",
+      "沟通技巧出色，能有效应对跑题型患者。"
+    ],
+    "weaknesses": [
+      "对激素类药物使用的安全性评估（禁忌症排查）略显不足。",
+      "对当前治疗方案的有效性评价不够直接。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

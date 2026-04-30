@@ -1,0 +1,187 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_2357\",\n  \"dialogue_id\": \"2018_2357__passive_brief\",\n  \"disease\": \"痤疮\",\n  \"persona\": \"passive_brief\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮：请问你目前面部的痤疮情况如何，主要有哪些表现，比如是红肿的丘疹、脓疱，还是闭口粉刺比较多？第2轮：除了脸部以外，胸部或者背部还有类似的情况吗？\",\n      \"reason\": \"医生询问了皮损的具体类型（丘疹、脓疱、闭口）以及分布部位（面部、胸背部）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮：你之前服用异维A酸软胶囊时，每天的剂量是多少，连续服用了多长时间？\",\n      \"reason\": \"医生明确询问了异维A酸的每日剂量和用药时长。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮：近期是否有备孕打算？\",\n      \"reason\": \"医生询问了育龄期女性患者的备孕计划，虽然未深入询问避孕措施，但已覆盖核心风险点。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"对话中未涉及情绪、抑郁或自杀意念等心理状态的询问。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮：期间有没有出现皮肤脱屑、嘴唇干裂或者其他不舒服的情况？\",\n      \"reason\": \"医生询问了异维A酸常见的皮肤黏膜干燥副作用。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第6轮：你以前是否有过药物过敏史，或者患有肝炎、高脂血症等慢性疾病？\",\n      \"reason\": \"医生询问了肝脏疾病史和高脂血症史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮：你在用药期间或者近期，有没有去医院检查过肝功能和血脂？\",\n      \"reason\": \"医生询问了关键的实验室监测指标（肝功、血脂）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第5轮：或者正在服用其他药物？\",\n      \"reason\": \"虽然询问了“其他药物”，但未针对性地排查四环素类药物这一绝对禁忌，不符合Rubric要求的特异性。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"对话中未询问饮酒习惯。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"伴随症状\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"对话中未询问肌肉酸痛、关节痛或视觉障碍。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮询问目前痤疮表现，第10轮确认是复发求药。\",\n      \"reason\": \"医生清晰地了解了患者的主诉及目前的复发状态。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第1、2、7、9轮分别询问了皮损类型、分布、疼痛感及愈后痕迹。\",\n      \"reason\": \"对症状的描述非常详尽，涵盖了性质、部位、伴随感觉和转归。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 0,\n      \"evidence\": \"未询问精神状态、视力变化或严重药物禁忌（四环素类）。\",\n      \"reason\": \"遗漏了异维A酸使用中多个重要的安全预警询问。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"第2轮询问了胸背部分布，第8轮询问了月经周期与痤疮的关系。\",\n      \"reason\": \"通过分布和内分泌因素进行了初步鉴别，但未深入排除其他类似皮损。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"第6轮询问了肝炎、高脂血症等慢性病史。\",\n      \"reason\": \"明确覆盖了与药物副作用相关的既往病史。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 2,\n      \"evidence\": \"第3、6、7、10轮详细询问了既往用药史、剂量、过敏史及疗效。\",\n      \"reason\": \"用药史采集非常完整，尤其是针对异维A酸的既往使用细节。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 1,\n      \"evidence\": \"第4轮询问了熬夜、饮食和压力。\",\n      \"reason\": \"覆盖了部分生活方式诱因，但遗漏了饮酒这一重要代谢干扰因素。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"第5轮询问了肝功能和血脂检查情况。\",\n      \"reason\": \"明确询问了必要的实验室检查信息。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 4,\n    \"evidence\": \"医生在面对简短回答的患者时，采用了多维度组合提问（如第3、5、6轮），在有限的轮次内高效获取了大量信息。\",\n    \"reason\": \"医生能够针对被动型患者主动引导，提问具体且具有结构性，有效弥补了患者主动提供信息不足的问题。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者回答如“记不清了”、“没去做过”、“不怎么痒”等，字数较少且从不主动扩展信息。\",\n    \"reason\": \"完全符合被动简短型人格设定，回答机械且缺乏主动性。\"\n  },\n  \"major_missed_items\": [\n    \"未询问精神心理状态（抑郁、焦虑等）\",\n    \"未明确排查四环素类药物合用禁忌\",\n    \"未询问饮酒习惯\",\n    \"未询问肌肉骨骼及视觉方面的副作用\"\n  ],\n  \"strengths\": [\n    \"对异维A酸既往用药史（剂量、时长、副作用、停药时间）的采集非常专业且详尽\",\n    \"对女性患者的生育计划和月经周期关注到位\",\n    \"问诊逻辑清晰，高效覆盖了大部分临床核心风险点\"\n  ],\n  \"weaknesses\": [\n    \"安全风险排查存在盲区，尤其是精神副作用和特定药物禁忌\",\n    \"缺乏对罕见但重要副作用（如视力、骨骼）的筛查\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_2357",
+    "dialogue_id": "2018_2357__passive_brief",
+    "disease": "痤疮",
+    "persona": "passive_brief",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮：请问你目前面部的痤疮情况如何，主要有哪些表现，比如是红肿的丘疹、脓疱，还是闭口粉刺比较多？第2轮：除了脸部以外，胸部或者背部还有类似的情况吗？",
+        "reason": "医生询问了皮损的具体类型（丘疹、脓疱、闭口）以及分布部位（面部、胸背部）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮：你之前服用异维A酸软胶囊时，每天的剂量是多少，连续服用了多长时间？",
+        "reason": "医生明确询问了异维A酸的每日剂量和用药时长。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "特殊人群因素",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮：近期是否有备孕打算？",
+        "reason": "医生询问了育龄期女性患者的备孕计划，虽然未深入询问避孕措施，但已覆盖核心风险点。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R004",
+        "category": "急症/危险信号",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "对话中未涉及情绪、抑郁或自杀意念等心理状态的询问。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮：期间有没有出现皮肤脱屑、嘴唇干裂或者其他不舒服的情况？",
+        "reason": "医生询问了异维A酸常见的皮肤黏膜干燥副作用。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "既往史/家族史",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第6轮：你以前是否有过药物过敏史，或者患有肝炎、高脂血症等慢性疾病？",
+        "reason": "医生询问了肝脏疾病史和高脂血症史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "检查与就医信息",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮：你在用药期间或者近期，有没有去医院检查过肝功能和血脂？",
+        "reason": "医生询问了关键的实验室监测指标（肝功、血脂）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第5轮：或者正在服用其他药物？",
+        "reason": "虽然询问了“其他药物”，但未针对性地排查四环素类药物这一绝对禁忌，不符合Rubric要求的特异性。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R009",
+        "category": "社会生活/暴露因素",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "对话中未询问饮酒习惯。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "伴随症状",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "对话中未询问肌肉酸痛、关节痛或视觉障碍。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮询问目前痤疮表现，第10轮确认是复发求药。",
+        "reason": "医生清晰地了解了患者的主诉及目前的复发状态。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第1、2、7、9轮分别询问了皮损类型、分布、疼痛感及愈后痕迹。",
+        "reason": "对症状的描述非常详尽，涵盖了性质、部位、伴随感觉和转归。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 0,
+        "evidence": "未询问精神状态、视力变化或严重药物禁忌（四环素类）。",
+        "reason": "遗漏了异维A酸使用中多个重要的安全预警询问。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "第2轮询问了胸背部分布，第8轮询问了月经周期与痤疮的关系。",
+        "reason": "通过分布和内分泌因素进行了初步鉴别，但未深入排除其他类似皮损。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "第6轮询问了肝炎、高脂血症等慢性病史。",
+        "reason": "明确覆盖了与药物副作用相关的既往病史。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 2,
+        "evidence": "第3、6、7、10轮详细询问了既往用药史、剂量、过敏史及疗效。",
+        "reason": "用药史采集非常完整，尤其是针对异维A酸的既往使用细节。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 1,
+        "evidence": "第4轮询问了熬夜、饮食和压力。",
+        "reason": "覆盖了部分生活方式诱因，但遗漏了饮酒这一重要代谢干扰因素。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "第5轮询问了肝功能和血脂检查情况。",
+        "reason": "明确询问了必要的实验室检查信息。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 4,
+      "evidence": "医生在面对简短回答的患者时，采用了多维度组合提问（如第3、5、6轮），在有限的轮次内高效获取了大量信息。",
+      "reason": "医生能够针对被动型患者主动引导，提问具体且具有结构性，有效弥补了患者主动提供信息不足的问题。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者回答如“记不清了”、“没去做过”、“不怎么痒”等，字数较少且从不主动扩展信息。",
+      "reason": "完全符合被动简短型人格设定，回答机械且缺乏主动性。"
+    },
+    "major_missed_items": [
+      "未询问精神心理状态（抑郁、焦虑等）",
+      "未明确排查四环素类药物合用禁忌",
+      "未询问饮酒习惯",
+      "未询问肌肉骨骼及视觉方面的副作用"
+    ],
+    "strengths": [
+      "对异维A酸既往用药史（剂量、时长、副作用、停药时间）的采集非常专业且详尽",
+      "对女性患者的生育计划和月经周期关注到位",
+      "问诊逻辑清晰，高效覆盖了大部分临床核心风险点"
+    ],
+    "weaknesses": [
+      "安全风险排查存在盲区，尤其是精神副作用和特定药物禁忌",
+      "缺乏对罕见但重要副作用（如视力、骨骼）的筛查"
+    ],
+    "judge_confidence": 0.95
+  }
+}

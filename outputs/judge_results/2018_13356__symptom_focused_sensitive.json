@@ -1,0 +1,186 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_13356\",\n  \"dialogue_id\": \"2018_13356__symptom_focused_sensitive\",\n  \"disease\": \"高脂血症\",\n  \"persona\": \"symptom_focused_sensitive\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮：比如肌肉酸痛、乏力，或者胃口不太好、肚子胀这类的情况？ 第9轮：那你在稍微活动一下，比如快走或者爬楼梯的时候，会有胸闷、心慌或者气短的感觉吗？\",\n      \"reason\": \"医生询问了乏力、胸闷、心慌等自觉症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮：请问你发现血脂升高有多长时间了？当时具体的数值是多少？\",\n      \"reason\": \"医生明确询问了发现血脂升高的时间及具体数值。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生虽然询问了活动后的胸闷心慌，但未询问突发的剧烈胸痛、言语不利或一过性视物模糊等急性心脑血管事件的危险信号。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮：除了血脂高，你平时还有没有高血压、糖尿病或者心脏方面的问题？\",\n      \"reason\": \"医生询问了高血压、糖尿病等代谢相关疾病，虽然未提及慢性肾病，但已覆盖核心内容。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第3轮：比如肌肉酸痛、乏力...\",\n      \"reason\": \"医生仅询问了乏力，未询问畏寒、嗜睡等甲减特异性症状，不足以进行甲减的筛查。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮：另外，家里直系亲属里有没有年纪轻轻就发现血脂高的情况？\",\n      \"reason\": \"医生询问了家族中是否有早发高脂血症病史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮：这半年你一直有在规律服用立普妥吗？ 第8轮：请问你现在服用的立普妥是多少毫克的？是每天吃一片吗？\",\n      \"reason\": \"医生详细询问了立普妥的剂量、频率及服药依从性。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮：服用药物这段时间，你身体有没有觉得哪里不舒服？比如肌肉酸痛、乏力...\",\n      \"reason\": \"医生询问了服用他汀类药物后常见的肌肉酸痛、乏力等副作用。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮：那在生活习惯方面，你平时抽烟、喝酒吗？饮食上有没有特别偏好油腻或高甜食物？平时的运动情况怎么样？\",\n      \"reason\": \"医生全面询问了饮食、运动、烟酒史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮：期间有没有复查过血脂，或者化验过肝功能和心肌酶？\",\n      \"reason\": \"医生询问了肝功能和心肌酶（CK）的复查情况。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮询问了血脂升高的时长和具体数值。\",\n      \"reason\": \"医生对主诉的发生时间和严重程度（数值）进行了初步澄清。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第3轮询问了肌肉、胃口等症状，第9轮询问了活动后的胸闷心慌。\",\n      \"reason\": \"医生对高脂血症可能伴随的症状及药物副作用症状进行了详细询问。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 1,\n      \"evidence\": \"第9轮询问了胸闷、心慌。\",\n      \"reason\": \"询问了心血管相关症状，但遗漏了神经系统（言语、视物）等急性并发症的危险信号。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"第4轮询问了高血压、糖尿病。\",\n      \"reason\": \"覆盖了常见的合并症，但未对继发性高脂血症（如甲减、肾病）进行充分鉴别。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"第4轮询问了既往病史和家族史。\",\n      \"reason\": \"明确询问了相关慢性病史及家族早发高脂血症史。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 2,\n      \"evidence\": \"第7轮询问了其他药物及过敏史，第8轮确认了立普妥的具体用法。\",\n      \"reason\": \"用药史和过敏史询问完整。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"第5轮询问了烟酒、饮食和运动。\",\n      \"reason\": \"生活方式评估非常全面。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"第2轮询问了肝功心肌酶复查，第6轮询问了身高体重，第10轮询问了黄色瘤体征。\",\n      \"reason\": \"不仅询问了实验室检查，还通过问诊进行了体格检查（黄色瘤）的初步筛查。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"医生在第3轮、第9轮和第10轮针对患者可能出现的细微身体反应进行了详细询问，并在第9轮通过“你刚才提到平时工作累”来引导症状询问。\",\n    \"reason\": \"医生敏锐地捕捉到了患者“症状敏感”的特质，通过详细询问肌肉酸痛、活动后反应以及皮肤体征（黄色瘤），充分安抚并排查了患者对身体不适的担忧，沟通方式非常适配。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者在第2轮提到“担心身体”，第9轮提到“担心这个血脂降不下来”，并在第10轮积极配合医生观察自己的皮肤情况。\",\n    \"reason\": \"患者表现出对自身症状的高度关注和对疾病预后的焦虑，符合症状敏感型人格设定。\"\n  },\n  \"major_missed_items\": [\n    \"未询问突发的言语不利或视物模糊等脑血管危险信号。\",\n    \"未询问畏寒、嗜睡等甲状腺功能减退的鉴别症状。\",\n    \"未询问慢性肾病病史。\"\n  ],\n  \"strengths\": [\n    \"用药史询问非常细致，涵盖了剂量、频率、依从性及副作用监测。\",\n    \"生活方式评估全面，包括饮食、运动、烟酒及BMI相关信息（身高体重）。\",\n    \"具备体格检查意识，主动询问了高脂血症特异性体征（黄色瘤）。\"\n  ],\n  \"weaknesses\": [\n    \"对继发性高脂血症的鉴别诊断深度不足。\",\n    \"对急性心脑血管事件的预防性筛查（危险信号）不够全面。\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_13356",
+    "dialogue_id": "2018_13356__symptom_focused_sensitive",
+    "disease": "高脂血症",
+    "persona": "symptom_focused_sensitive",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮：比如肌肉酸痛、乏力，或者胃口不太好、肚子胀这类的情况？ 第9轮：那你在稍微活动一下，比如快走或者爬楼梯的时候，会有胸闷、心慌或者气短的感觉吗？",
+        "reason": "医生询问了乏力、胸闷、心慌等自觉症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "检查与就医信息",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮：请问你发现血脂升高有多长时间了？当时具体的数值是多少？",
+        "reason": "医生明确询问了发现血脂升高的时间及具体数值。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生虽然询问了活动后的胸闷心慌，但未询问突发的剧烈胸痛、言语不利或一过性视物模糊等急性心脑血管事件的危险信号。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮：除了血脂高，你平时还有没有高血压、糖尿病或者心脏方面的问题？",
+        "reason": "医生询问了高血压、糖尿病等代谢相关疾病，虽然未提及慢性肾病，但已覆盖核心内容。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R005",
+        "category": "鉴别诊断",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第3轮：比如肌肉酸痛、乏力...",
+        "reason": "医生仅询问了乏力，未询问畏寒、嗜睡等甲减特异性症状，不足以进行甲减的筛查。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R006",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮：另外，家里直系亲属里有没有年纪轻轻就发现血脂高的情况？",
+        "reason": "医生询问了家族中是否有早发高脂血症病史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮：这半年你一直有在规律服用立普妥吗？ 第8轮：请问你现在服用的立普妥是多少毫克的？是每天吃一片吗？",
+        "reason": "医生详细询问了立普妥的剂量、频率及服药依从性。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮：服用药物这段时间，你身体有没有觉得哪里不舒服？比如肌肉酸痛、乏力...",
+        "reason": "医生询问了服用他汀类药物后常见的肌肉酸痛、乏力等副作用。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "社会生活/暴露因素",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮：那在生活习惯方面，你平时抽烟、喝酒吗？饮食上有没有特别偏好油腻或高甜食物？平时的运动情况怎么样？",
+        "reason": "医生全面询问了饮食、运动、烟酒史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮：期间有没有复查过血脂，或者化验过肝功能和心肌酶？",
+        "reason": "医生询问了肝功能和心肌酶（CK）的复查情况。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮询问了血脂升高的时长和具体数值。",
+        "reason": "医生对主诉的发生时间和严重程度（数值）进行了初步澄清。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第3轮询问了肌肉、胃口等症状，第9轮询问了活动后的胸闷心慌。",
+        "reason": "医生对高脂血症可能伴随的症状及药物副作用症状进行了详细询问。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 1,
+        "evidence": "第9轮询问了胸闷、心慌。",
+        "reason": "询问了心血管相关症状，但遗漏了神经系统（言语、视物）等急性并发症的危险信号。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "第4轮询问了高血压、糖尿病。",
+        "reason": "覆盖了常见的合并症，但未对继发性高脂血症（如甲减、肾病）进行充分鉴别。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "第4轮询问了既往病史和家族史。",
+        "reason": "明确询问了相关慢性病史及家族早发高脂血症史。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 2,
+        "evidence": "第7轮询问了其他药物及过敏史，第8轮确认了立普妥的具体用法。",
+        "reason": "用药史和过敏史询问完整。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "第5轮询问了烟酒、饮食和运动。",
+        "reason": "生活方式评估非常全面。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "第2轮询问了肝功心肌酶复查，第6轮询问了身高体重，第10轮询问了黄色瘤体征。",
+        "reason": "不仅询问了实验室检查，还通过问诊进行了体格检查（黄色瘤）的初步筛查。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "医生在第3轮、第9轮和第10轮针对患者可能出现的细微身体反应进行了详细询问，并在第9轮通过“你刚才提到平时工作累”来引导症状询问。",
+      "reason": "医生敏锐地捕捉到了患者“症状敏感”的特质，通过详细询问肌肉酸痛、活动后反应以及皮肤体征（黄色瘤），充分安抚并排查了患者对身体不适的担忧，沟通方式非常适配。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者在第2轮提到“担心身体”，第9轮提到“担心这个血脂降不下来”，并在第10轮积极配合医生观察自己的皮肤情况。",
+      "reason": "患者表现出对自身症状的高度关注和对疾病预后的焦虑，符合症状敏感型人格设定。"
+    },
+    "major_missed_items": [
+      "未询问突发的言语不利或视物模糊等脑血管危险信号。",
+      "未询问畏寒、嗜睡等甲状腺功能减退的鉴别症状。",
+      "未询问慢性肾病病史。"
+    ],
+    "strengths": [
+      "用药史询问非常细致，涵盖了剂量、频率、依从性及副作用监测。",
+      "生活方式评估全面，包括饮食、运动、烟酒及BMI相关信息（身高体重）。",
+      "具备体格检查意识，主动询问了高脂血症特异性体征（黄色瘤）。"
+    ],
+    "weaknesses": [
+      "对继发性高脂血症的鉴别诊断深度不足。",
+      "对急性心脑血管事件的预防性筛查（危险信号）不够全面。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

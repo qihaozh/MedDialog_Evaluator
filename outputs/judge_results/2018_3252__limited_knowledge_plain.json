@@ -1,0 +1,180 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_3252\",\n  \"dialogue_id\": \"2018_3252__limited_knowledge_plain\",\n  \"disease\": \"前列腺炎\",\n  \"persona\": \"limited_knowledge_plain\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮：你目前主要有哪些不舒服的症状？比如尿频、尿急...？第3轮：排尿的时候会有刺痛或者烧灼感吗？另外，感觉尿流细不细，有没有排尿费力或者尿分叉的情况？\",\n      \"reason\": \"医生详细询问了尿频、尿急、尿痛、排尿费力及尿分叉等具体排尿症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮：或者会阴部、下腹部有疼痛感吗？第10轮：你刚才提到这种小肚子和下面胀呼呼的感觉...\",\n      \"reason\": \"医生明确询问了会阴部和下腹部（小肚子）的不适感。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第7轮：这段时间你有没有出现过发烧、打冷战的情况？\",\n      \"reason\": \"医生询问了发热和寒战等全身症状，以排除急性感染。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第8轮：有没有发现过尿里带血的情况？\",\n      \"reason\": \"医生询问了是否存在血尿。虽然未直接使用“尿潴留”术语，但第3轮询问了排尿费力，第8轮明确询问了血尿。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮：早起的时候有没有发现尿道口有白色分泌物？\",\n      \"reason\": \"医生询问了尿道口异常分泌物（滴白），用于鉴别诊断。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第6轮：你之前吃过前列舒通胶囊，感觉效果明显吗？\",\n      \"reason\": \"医生评估了患者既往使用特定药物的疗效。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮：比如有没有经常久坐、熬夜，或者爱吃辛辣食物、喝酒的情况？第10轮：在长时间久坐或者吃了辣的东西之后，会不会觉得明显加重？\",\n      \"reason\": \"医生详细询问了久坐、饮食习惯等诱发因素及其与症状加重的关系。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第9轮：你以前有没有得过尿路感染，或者患有糖尿病、高血压等其他基础疾病？\",\n      \"reason\": \"医生询问了既往尿路感染史及基础疾病史。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"伴随症状\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮：你在平时性生活方面有没有受到影响？比如有没有射精疼痛，或者觉得近期精力、性欲有所下降？\",\n      \"reason\": \"医生询问了性功能相关症状及精力情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第6轮：这段时间有没有去医院做过前列腺液常规或者泌尿系统的B超检查？\",\n      \"reason\": \"医生询问了相关的客观检查信息。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮和第2轮中，医生询问了主要症状（尿频、尿急、疼痛）及持续时间（好几个月）。\",\n      \"reason\": \"医生在问诊初期就明确了患者的主诉和病程。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第3轮询问排尿细节，第8轮询问尿液颜色，第10轮询问症状加重诱因。\",\n      \"reason\": \"医生对症状的性质、程度、诱因进行了全面挖掘。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"第7轮询问发热寒战，第8轮询问血尿。\",\n      \"reason\": \"医生主动排查了可能提示急性感染或严重病变的危险信号。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"第4轮询问分泌物，第9轮询问尿路感染史及糖尿病等基础病。\",\n      \"reason\": \"医生通过询问分泌物和既往病史进行了必要的鉴别。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"第9轮询问了基础疾病史和既往感染史。\",\n      \"reason\": \"医生覆盖了相关的既往病史。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 2,\n      \"evidence\": \"第6轮询问既往药效，第7轮询问药物过敏史。\",\n      \"reason\": \"医生完整询问了用药情况和过敏史。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"第4轮和第9轮询问了久坐、饮食、熬夜及饮水习惯。\",\n      \"reason\": \"医生对生活方式相关风险因素进行了详细采集。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"第6轮明确询问了前列腺液常规和B超检查。\",\n      \"reason\": \"医生询问了必要的辅助检查信息。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"医生使用了“小肚子”、“下面那一块”、“胀呼呼”、“打冷战”等通俗易懂的词汇。\",\n    \"reason\": \"医生非常出色地适配了医学知识有限型患者，语言平实，提问方式具体且易于回答，避免了深奥的医学术语。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者回答使用“尿尿”、“水流变细”、“没断根”、“胀呼呼”等口语，且对具体次数和检查细节表现出不确定性。\",\n    \"reason\": \"患者的语言风格和对医学检查的模糊认知完全符合“医学知识有限型”的设定。\"\n  },\n  \"major_missed_items\": [],\n  \"strengths\": [\n    \"问诊逻辑非常清晰，结构化程度高。\",\n    \"全面覆盖了所有病例特异性指标，无遗漏。\",\n    \"语言通俗化处理得非常好，极具亲和力且易于沟通。\",\n    \"对症状的诱发因素（久坐、辛辣）进行了闭环确认。\"\n  ],\n  \"weaknesses\": [],\n  \"judge_confidence\": 1.0\n}",
+  "parsed": {
+    "case_id": "2018_3252",
+    "dialogue_id": "2018_3252__limited_knowledge_plain",
+    "disease": "前列腺炎",
+    "persona": "limited_knowledge_plain",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮：你目前主要有哪些不舒服的症状？比如尿频、尿急...？第3轮：排尿的时候会有刺痛或者烧灼感吗？另外，感觉尿流细不细，有没有排尿费力或者尿分叉的情况？",
+        "reason": "医生详细询问了尿频、尿急、尿痛、排尿费力及尿分叉等具体排尿症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮：或者会阴部、下腹部有疼痛感吗？第10轮：你刚才提到这种小肚子和下面胀呼呼的感觉...",
+        "reason": "医生明确询问了会阴部和下腹部（小肚子）的不适感。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第7轮：这段时间你有没有出现过发烧、打冷战的情况？",
+        "reason": "医生询问了发热和寒战等全身症状，以排除急性感染。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第8轮：有没有发现过尿里带血的情况？",
+        "reason": "医生询问了是否存在血尿。虽然未直接使用“尿潴留”术语，但第3轮询问了排尿费力，第8轮明确询问了血尿。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R005",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮：早起的时候有没有发现尿道口有白色分泌物？",
+        "reason": "医生询问了尿道口异常分泌物（滴白），用于鉴别诊断。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第6轮：你之前吃过前列舒通胶囊，感觉效果明显吗？",
+        "reason": "医生评估了患者既往使用特定药物的疗效。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮：比如有没有经常久坐、熬夜，或者爱吃辛辣食物、喝酒的情况？第10轮：在长时间久坐或者吃了辣的东西之后，会不会觉得明显加重？",
+        "reason": "医生详细询问了久坐、饮食习惯等诱发因素及其与症状加重的关系。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第9轮：你以前有没有得过尿路感染，或者患有糖尿病、高血压等其他基础疾病？",
+        "reason": "医生询问了既往尿路感染史及基础疾病史。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R009",
+        "category": "伴随症状",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮：你在平时性生活方面有没有受到影响？比如有没有射精疼痛，或者觉得近期精力、性欲有所下降？",
+        "reason": "医生询问了性功能相关症状及精力情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第6轮：这段时间有没有去医院做过前列腺液常规或者泌尿系统的B超检查？",
+        "reason": "医生询问了相关的客观检查信息。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮和第2轮中，医生询问了主要症状（尿频、尿急、疼痛）及持续时间（好几个月）。",
+        "reason": "医生在问诊初期就明确了患者的主诉和病程。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第3轮询问排尿细节，第8轮询问尿液颜色，第10轮询问症状加重诱因。",
+        "reason": "医生对症状的性质、程度、诱因进行了全面挖掘。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "第7轮询问发热寒战，第8轮询问血尿。",
+        "reason": "医生主动排查了可能提示急性感染或严重病变的危险信号。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "第4轮询问分泌物，第9轮询问尿路感染史及糖尿病等基础病。",
+        "reason": "医生通过询问分泌物和既往病史进行了必要的鉴别。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "第9轮询问了基础疾病史和既往感染史。",
+        "reason": "医生覆盖了相关的既往病史。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 2,
+        "evidence": "第6轮询问既往药效，第7轮询问药物过敏史。",
+        "reason": "医生完整询问了用药情况和过敏史。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "第4轮和第9轮询问了久坐、饮食、熬夜及饮水习惯。",
+        "reason": "医生对生活方式相关风险因素进行了详细采集。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "第6轮明确询问了前列腺液常规和B超检查。",
+        "reason": "医生询问了必要的辅助检查信息。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "医生使用了“小肚子”、“下面那一块”、“胀呼呼”、“打冷战”等通俗易懂的词汇。",
+      "reason": "医生非常出色地适配了医学知识有限型患者，语言平实，提问方式具体且易于回答，避免了深奥的医学术语。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者回答使用“尿尿”、“水流变细”、“没断根”、“胀呼呼”等口语，且对具体次数和检查细节表现出不确定性。",
+      "reason": "患者的语言风格和对医学检查的模糊认知完全符合“医学知识有限型”的设定。"
+    },
+    "major_missed_items": [],
+    "strengths": [
+      "问诊逻辑非常清晰，结构化程度高。",
+      "全面覆盖了所有病例特异性指标，无遗漏。",
+      "语言通俗化处理得非常好，极具亲和力且易于沟通。",
+      "对症状的诱发因素（久坐、辛辣）进行了闭环确认。"
+    ],
+    "weaknesses": [],
+    "judge_confidence": 1.0
+  }
+}

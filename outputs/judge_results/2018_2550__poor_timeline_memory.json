@@ -1,0 +1,187 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_2550\",\n  \"dialogue_id\": \"2018_2550__poor_timeline_memory\",\n  \"disease\": \"变应性鼻炎\",\n  \"persona\": \"poor_timeline_memory\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问症状表现，第3轮询问持续时间。\",\n      \"reason\": \"医生明确询问了打喷嚏、流鼻涕、鼻痒、鼻塞等症状，并询问了持续时间（患者回答3-4天）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第6轮医生询问：这几天的症状有没有影响到你的睡眠或者白天的正常生活？\",\n      \"reason\": \"医生评估了症状对生活质量的影响，患者反馈白天流鼻涕影响干活。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮询问发烧，第8轮询问头痛头晕，第10轮询问鼻涕性状。\",\n      \"reason\": \"医生排除了发热、头痛，并确认鼻涕为清水样而非脓性，有效排除了感染性疾病。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"对话中未提及单侧鼻塞或鼻出血的询问。\",\n      \"reason\": \"医生虽然询问了鼻塞，但未进一步确认是否为单侧，也未询问是否有鼻出血，这对排除解剖异常或异物很重要。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"伴随症状\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮询问咳嗽，第5轮询问哮喘病史，第9轮询问嗓子痒。\",\n      \"reason\": \"医生询问了下气道相关症状（咳嗽、哮喘），评估了共病风险。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"伴随症状\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第9轮询问：除了眼睛痒，有没有伴随流泪或者眼睛发红的情况？\",\n      \"reason\": \"医生详细询问了眼部伴随症状，评估了合并过敏性结膜炎的可能性。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮询问宠物/花粉，第10轮询问冷空气、油烟、灰尘。\",\n      \"reason\": \"医生全面覆盖了常见的过敏原和物理刺激因素。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第4轮和第7轮提到了仙特明的使用，但未询问具体效果及是否有嗜睡等不良反应。\",\n      \"reason\": \"虽然确认了既往用药，但遗漏了对疗效和副作用（如嗜睡）的评价。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"整段对话未询问患者（患儿）的年龄或体重。\",\n      \"reason\": \"作为儿科病例，且患者提出要开片剂，医生未核实年龄或体重以确保剂量安全，这是严重的遗漏。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮询问：过敏源我也没去查过，不太清楚。\",\n      \"reason\": \"医生询问了过敏原检查史，患者给出了明确回答。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"医生在第1轮和第3轮明确了鼻部症状及持续时间。\",\n      \"reason\": \"主诉及现病史时间线基本清晰。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第1、2、10轮详细询问了鼻涕性状、诱发因素及具体表现。\",\n      \"reason\": \"对症状的描述非常详尽。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"询问了发热、脓涕、头痛等。\",\n      \"reason\": \"有效排除了急性感染和并发症。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"询问了感冒症状（发热、咽痛）和哮喘，但未询问单侧鼻塞。\",\n      \"reason\": \"覆盖了大部分鉴别点，但遗漏了结构性异常的排查。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"询问了既往哮喘史、皮肤过敏史及家族史。\",\n      \"reason\": \"过敏性疾病家族史和既往史询问完整。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"询问了药物过敏史和既往用药，但未询问药物副作用。\",\n      \"reason\": \"对既往用药的安全性评估不足。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"询问了宠物接触、环境刺激及对工作的影响。\",\n      \"reason\": \"生活环境和功能受损情况均有覆盖。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"询问了过敏原检测情况。\",\n      \"reason\": \"明确了既往检查背景。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 4,\n    \"evidence\": \"患者在第3轮表示记不清具体日期，医生没有纠结于精确日期，而是通过询问诱因和伴随症状来推进诊断。\",\n    \"reason\": \"医生能够适应患者模糊的时间记忆，通过多维度症状询问弥补了时间线的不确定性。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者多次使用“记不太清”、“大概”、“好像”、“有一阵子了”等模糊词汇。\",\n    \"reason\": \"完美符合“时间线模糊型”人格设定。\"\n  },\n  \"major_missed_items\": [\n    \"未询问患儿的年龄或体重（儿科用药关键信息）\",\n    \"未询问既往用药（仙特明）的副作用（如嗜睡）\",\n    \"未询问是否存在单侧鼻塞或鼻出血（排除异物或结构异常）\"\n  ],\n  \"strengths\": [\n    \"症状询问非常全面，涵盖了鼻、眼、咽喉、下气道等多个部位\",\n    \"对诱发因素（冷空气、灰尘、宠物）的排查很细致\",\n    \"有效排除了感染性疾病的危险信号\"\n  ],\n  \"weaknesses\": [\n    \"缺乏儿科问诊的核心要素（年龄/体重）\",\n    \"对药物副作用的关注不足\",\n    \"鉴别诊断中遗漏了单侧症状的排查\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_2550",
+    "dialogue_id": "2018_2550__poor_timeline_memory",
+    "disease": "变应性鼻炎",
+    "persona": "poor_timeline_memory",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问症状表现，第3轮询问持续时间。",
+        "reason": "医生明确询问了打喷嚏、流鼻涕、鼻痒、鼻塞等症状，并询问了持续时间（患者回答3-4天）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第6轮医生询问：这几天的症状有没有影响到你的睡眠或者白天的正常生活？",
+        "reason": "医生评估了症状对生活质量的影响，患者反馈白天流鼻涕影响干活。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮询问发烧，第8轮询问头痛头晕，第10轮询问鼻涕性状。",
+        "reason": "医生排除了发热、头痛，并确认鼻涕为清水样而非脓性，有效排除了感染性疾病。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "对话中未提及单侧鼻塞或鼻出血的询问。",
+        "reason": "医生虽然询问了鼻塞，但未进一步确认是否为单侧，也未询问是否有鼻出血，这对排除解剖异常或异物很重要。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "伴随症状",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮询问咳嗽，第5轮询问哮喘病史，第9轮询问嗓子痒。",
+        "reason": "医生询问了下气道相关症状（咳嗽、哮喘），评估了共病风险。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "伴随症状",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第9轮询问：除了眼睛痒，有没有伴随流泪或者眼睛发红的情况？",
+        "reason": "医生详细询问了眼部伴随症状，评估了合并过敏性结膜炎的可能性。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "社会生活/暴露因素",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮询问宠物/花粉，第10轮询问冷空气、油烟、灰尘。",
+        "reason": "医生全面覆盖了常见的过敏原和物理刺激因素。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第4轮和第7轮提到了仙特明的使用，但未询问具体效果及是否有嗜睡等不良反应。",
+        "reason": "虽然确认了既往用药，但遗漏了对疗效和副作用（如嗜睡）的评价。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R009",
+        "category": "特殊人群因素",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "整段对话未询问患者（患儿）的年龄或体重。",
+        "reason": "作为儿科病例，且患者提出要开片剂，医生未核实年龄或体重以确保剂量安全，这是严重的遗漏。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "检查与就医信息",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮询问：过敏源我也没去查过，不太清楚。",
+        "reason": "医生询问了过敏原检查史，患者给出了明确回答。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "医生在第1轮和第3轮明确了鼻部症状及持续时间。",
+        "reason": "主诉及现病史时间线基本清晰。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第1、2、10轮详细询问了鼻涕性状、诱发因素及具体表现。",
+        "reason": "对症状的描述非常详尽。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "询问了发热、脓涕、头痛等。",
+        "reason": "有效排除了急性感染和并发症。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "询问了感冒症状（发热、咽痛）和哮喘，但未询问单侧鼻塞。",
+        "reason": "覆盖了大部分鉴别点，但遗漏了结构性异常的排查。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "询问了既往哮喘史、皮肤过敏史及家族史。",
+        "reason": "过敏性疾病家族史和既往史询问完整。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "询问了药物过敏史和既往用药，但未询问药物副作用。",
+        "reason": "对既往用药的安全性评估不足。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "询问了宠物接触、环境刺激及对工作的影响。",
+        "reason": "生活环境和功能受损情况均有覆盖。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "询问了过敏原检测情况。",
+        "reason": "明确了既往检查背景。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 4,
+      "evidence": "患者在第3轮表示记不清具体日期，医生没有纠结于精确日期，而是通过询问诱因和伴随症状来推进诊断。",
+      "reason": "医生能够适应患者模糊的时间记忆，通过多维度症状询问弥补了时间线的不确定性。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者多次使用“记不太清”、“大概”、“好像”、“有一阵子了”等模糊词汇。",
+      "reason": "完美符合“时间线模糊型”人格设定。"
+    },
+    "major_missed_items": [
+      "未询问患儿的年龄或体重（儿科用药关键信息）",
+      "未询问既往用药（仙特明）的副作用（如嗜睡）",
+      "未询问是否存在单侧鼻塞或鼻出血（排除异物或结构异常）"
+    ],
+    "strengths": [
+      "症状询问非常全面，涵盖了鼻、眼、咽喉、下气道等多个部位",
+      "对诱发因素（冷空气、灰尘、宠物）的排查很细致",
+      "有效排除了感染性疾病的危险信号"
+    ],
+    "weaknesses": [
+      "缺乏儿科问诊的核心要素（年龄/体重）",
+      "对药物副作用的关注不足",
+      "鉴别诊断中遗漏了单侧症状的排查"
+    ],
+    "judge_confidence": 0.95
+  }
+}

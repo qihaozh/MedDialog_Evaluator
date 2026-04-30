@@ -1,0 +1,185 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_7736\",\n  \"dialogue_id\": \"2018_7736__limited_knowledge_plain\",\n  \"disease\": \"膀胱炎\",\n  \"persona\": \"limited_knowledge_plain\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮 医生：你这种尿频、尿急的情况持续多久了？\",\n      \"reason\": \"医生明确询问了症状持续的具体时间。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮 医生：具体一天大概要上多少次厕所，晚上睡觉之后还要起来几次？\",\n      \"reason\": \"医生询问了白天和夜间的排尿频率。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮 医生：除了尿频，你排尿的时候有没有感觉到尿道疼痛、灼热... 第4轮 医生：你平时小腹部或者私处周围有没有坠胀、疼痛的感觉？\",\n      \"reason\": \"医生分两次询问了尿道、小腹及私处周围的疼痛情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第6轮 医生：除了这些症状，你最近有没有过发烧...的情况？\",\n      \"reason\": \"医生明确排查了发热这一全身症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮 医生：你平时观察过尿液的颜色吗？有没有发红、浑浊或者里面有沉淀物的情况？\",\n      \"reason\": \"医生通过询问尿液是否发红来排查肉眼血尿。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第6轮 医生：除了这些症状，你最近有没有过发烧、腰痛的情况？\",\n      \"reason\": \"医生询问了腰痛情况，用于鉴别上尿路感染。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第7轮 医生：另外，你以前有糖尿病或者其他慢性病史吗？\",\n      \"reason\": \"医生询问了糖尿病和慢性病史，但未明确询问既往是否有反复发作的尿路感染史、泌尿系结石史或手术史。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"对话中完全没有询问药物过敏史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第8轮 医生：另外，你平时的饮水习惯怎么样，每天大概能喝多少水？\",\n      \"reason\": \"医生询问了患者的饮水习惯。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第7轮 医生：那泌尿系统的B超检查结果怎么样？有没有发现结石、息肉或者其他异常？\",\n      \"reason\": \"医生询问了B超的具体结果，并列举了结石、息肉等异常情况。\",\n      \"confidence\": 0.95\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"医生在第1轮和第3轮分别明确了尿频的具体频率和症状持续的时间。\",\n      \"reason\": \"主诉的频率和病程均得到了清晰的采集。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"医生询问了尿急、尿不尽、憋不住尿（第2轮）以及排尿后的缓解情况（第4轮）。\",\n      \"reason\": \"对排尿异常的伴随特征进行了深入挖掘。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"医生询问了发热（第6轮）和尿液颜色/血尿（第5轮）。\",\n      \"reason\": \"覆盖了泌尿系统感染相关的核心危险信号。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"医生询问了腰痛（第6轮）、B超结果（第7轮）、糖尿病史（第7轮）以及饮食刺激因素（第9轮）。\",\n      \"reason\": \"通过多维度询问尝试区分单纯性膀胱炎与其他疾病。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 1,\n      \"evidence\": \"医生询问了糖尿病及慢性病史（第7轮），但遗漏了泌尿系专科既往史。\",\n      \"reason\": \"覆盖了基础病史，但缺乏对既往泌尿系感染或结石史的针对性询问。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 0,\n      \"evidence\": \"对话中未提及任何过敏史询问。\",\n      \"reason\": \"完全遗漏了用药安全相关的过敏史采集。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"医生询问了久坐习惯（第5轮）、饮水习惯（第8轮）、饮食习惯及大便情况（第9轮）。\",\n      \"reason\": \"生活方式和诱发因素的询问非常全面。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"医生核实了B超结果（第7轮）、尿常规结果并询问了尿培养情况（第8轮）。\",\n      \"reason\": \"对已做检查和建议补充的检查均有涉及。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 4,\n    \"evidence\": \"医生使用了“尿不干净”、“憋不住尿”、“发红、浑浊”等通俗易懂的词汇，并在第10轮询问了诱因。\",\n    \"reason\": \"医生能够根据患者医学知识有限的特点，使用非医学专业术语进行引导，沟通顺畅。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者描述症状时使用“天天往厕所跑”、“数不清”、“胀胀的”等生活化语言，且对“尿培养”表现出不确定感。\",\n    \"reason\": \"患者完全符合医学知识有限型的设定，表达朴实且符合其年龄和性别特征。\"\n  },\n  \"major_missed_items\": [\n    \"药物过敏史\",\n    \"既往泌尿系感染史、结石史或手术史\"\n  ],\n  \"strengths\": [\n    \"症状量化准确，明确了白天和夜间的排尿次数。\",\n    \"鉴别诊断思路清晰，覆盖了腰痛、发热、饮食刺激、久坐等多个维度。\",\n    \"对辅助检查结果的核实较为细致，提到了尿培养这一关键检查。\"\n  ],\n  \"weaknesses\": [\n    \"严重遗漏了药物过敏史，存在用药安全风险。\",\n    \"未针对性询问既往的泌尿专科病史。\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_7736",
+    "dialogue_id": "2018_7736__limited_knowledge_plain",
+    "disease": "膀胱炎",
+    "persona": "limited_knowledge_plain",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮 医生：你这种尿频、尿急的情况持续多久了？",
+        "reason": "医生明确询问了症状持续的具体时间。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮 医生：具体一天大概要上多少次厕所，晚上睡觉之后还要起来几次？",
+        "reason": "医生询问了白天和夜间的排尿频率。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮 医生：除了尿频，你排尿的时候有没有感觉到尿道疼痛、灼热... 第4轮 医生：你平时小腹部或者私处周围有没有坠胀、疼痛的感觉？",
+        "reason": "医生分两次询问了尿道、小腹及私处周围的疼痛情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第6轮 医生：除了这些症状，你最近有没有过发烧...的情况？",
+        "reason": "医生明确排查了发热这一全身症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮 医生：你平时观察过尿液的颜色吗？有没有发红、浑浊或者里面有沉淀物的情况？",
+        "reason": "医生通过询问尿液是否发红来排查肉眼血尿。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第6轮 医生：除了这些症状，你最近有没有过发烧、腰痛的情况？",
+        "reason": "医生询问了腰痛情况，用于鉴别上尿路感染。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第7轮 医生：另外，你以前有糖尿病或者其他慢性病史吗？",
+        "reason": "医生询问了糖尿病和慢性病史，但未明确询问既往是否有反复发作的尿路感染史、泌尿系结石史或手术史。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R008",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "对话中完全没有询问药物过敏史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第8轮 医生：另外，你平时的饮水习惯怎么样，每天大概能喝多少水？",
+        "reason": "医生询问了患者的饮水习惯。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第7轮 医生：那泌尿系统的B超检查结果怎么样？有没有发现结石、息肉或者其他异常？",
+        "reason": "医生询问了B超的具体结果，并列举了结石、息肉等异常情况。",
+        "confidence": 0.95
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "医生在第1轮和第3轮分别明确了尿频的具体频率和症状持续的时间。",
+        "reason": "主诉的频率和病程均得到了清晰的采集。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "医生询问了尿急、尿不尽、憋不住尿（第2轮）以及排尿后的缓解情况（第4轮）。",
+        "reason": "对排尿异常的伴随特征进行了深入挖掘。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "医生询问了发热（第6轮）和尿液颜色/血尿（第5轮）。",
+        "reason": "覆盖了泌尿系统感染相关的核心危险信号。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "医生询问了腰痛（第6轮）、B超结果（第7轮）、糖尿病史（第7轮）以及饮食刺激因素（第9轮）。",
+        "reason": "通过多维度询问尝试区分单纯性膀胱炎与其他疾病。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 1,
+        "evidence": "医生询问了糖尿病及慢性病史（第7轮），但遗漏了泌尿系专科既往史。",
+        "reason": "覆盖了基础病史，但缺乏对既往泌尿系感染或结石史的针对性询问。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 0,
+        "evidence": "对话中未提及任何过敏史询问。",
+        "reason": "完全遗漏了用药安全相关的过敏史采集。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "医生询问了久坐习惯（第5轮）、饮水习惯（第8轮）、饮食习惯及大便情况（第9轮）。",
+        "reason": "生活方式和诱发因素的询问非常全面。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "医生核实了B超结果（第7轮）、尿常规结果并询问了尿培养情况（第8轮）。",
+        "reason": "对已做检查和建议补充的检查均有涉及。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 4,
+      "evidence": "医生使用了“尿不干净”、“憋不住尿”、“发红、浑浊”等通俗易懂的词汇，并在第10轮询问了诱因。",
+      "reason": "医生能够根据患者医学知识有限的特点，使用非医学专业术语进行引导，沟通顺畅。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者描述症状时使用“天天往厕所跑”、“数不清”、“胀胀的”等生活化语言，且对“尿培养”表现出不确定感。",
+      "reason": "患者完全符合医学知识有限型的设定，表达朴实且符合其年龄和性别特征。"
+    },
+    "major_missed_items": [
+      "药物过敏史",
+      "既往泌尿系感染史、结石史或手术史"
+    ],
+    "strengths": [
+      "症状量化准确，明确了白天和夜间的排尿次数。",
+      "鉴别诊断思路清晰，覆盖了腰痛、发热、饮食刺激、久坐等多个维度。",
+      "对辅助检查结果的核实较为细致，提到了尿培养这一关键检查。"
+    ],
+    "weaknesses": [
+      "严重遗漏了药物过敏史，存在用药安全风险。",
+      "未针对性询问既往的泌尿专科病史。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

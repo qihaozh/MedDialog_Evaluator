@@ -1,0 +1,186 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_10478\",\n  \"dialogue_id\": \"2018_10478__articulate_structured\",\n  \"disease\": \"痤疮\",\n  \"persona\": \"articulate_structured\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮 医生：您好，请问您具体购买的是哪几种药？另外，您现在是否在母乳喂养宝宝？\",\n      \"reason\": \"医生在第一轮问诊中明确询问了患者是否处于哺乳期。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮 医生：您好，请问您具体购买的是哪几种药？\",\n      \"reason\": \"医生在第一轮问诊中明确询问了患者购买的药物具体名称。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生虽然询问了便血情况，但未询问大便性状改变（如变细）、粘液便或近期体重下降等红色信号。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮 医生：...另外，为了用药安全，请问您是否有药物过敏史？\",\n      \"reason\": \"医生在第四轮问诊中明确询问了药物过敏史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问脱出的诱因（如行走、咳嗽时是否脱出）及频率，仅由患者自述排便后脱出。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮 医生：...有没有出现过破溃流脓或是有分泌物的情况？第7轮 医生：...另外，这两天您有没有发烧或者感觉全身乏力？\",\n      \"reason\": \"医生询问了疼痛性质（通过排除法询问破溃流脓）以及是否伴有发热。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮 医生：您最近的大便情况如何，是否存在干结、排便费力或者便中带血的现象？\",\n      \"reason\": \"医生明确询问了大便干稀度及排便费力情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问此前是否有医生给出过具体的诊断分期或手术建议。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮 医生：...这些疙瘩现在是有明显的红肿、疼痛或冒脓头，还是以闭口粉刺为主？第8轮 医生：您脸上这种红肿、疼痛明显的痘痘目前大概有多少个？\",\n      \"reason\": \"医生详细询问了痤疮的红肿脓疱情况、分布范围及数量。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第8轮 医生：...此外，坐月子期间在饮食上是否比较油腻，或者有没有为了“下奶”吃很多温补的汤水？\",\n      \"reason\": \"医生询问了患者近期的饮食习惯。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"医生在第1轮和第2轮分别针对患者提到的用药咨询和皮肤症状进行了初步澄清。\",\n      \"reason\": \"医生能够快速识别患者的两个主要问题（痤疮用药和肛门不适）并展开询问。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第2、3、4、6、7、8、10轮均在询问症状细节，包括部位、性质、持续时间、数量、颜色等。\",\n      \"reason\": \"医生对痤疮和肛门肿物的症状描述采集非常详尽。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 1,\n      \"evidence\": \"第7轮询问了发烧，第5轮询问了便血。\",\n      \"reason\": \"覆盖了部分危险信号，但遗漏了肠道肿瘤相关的红色信号（如大便变细、体重下降）。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"第6轮询问肿物深浅，第7轮区分脱出物与疼痛疙瘩，第10轮询问颜色。\",\n      \"reason\": \"医生通过多个维度尝试区分血栓性外痔、肛周脓肿及内痔脱出。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"第1轮询问哺乳，第9轮询问症状与怀孕/产后的时间关系。\",\n      \"reason\": \"充分考虑了患者产后哺乳这一特殊生理时期的风险。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 2,\n      \"evidence\": \"第1轮询问具体药物，第4轮询问过敏史。\",\n      \"reason\": \"明确覆盖了用药现状和过敏史。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"第8轮询问月子餐饮食，第3轮提到开车久坐（患者自述后医生在后续问诊中予以关注）。\",\n      \"reason\": \"对饮食习惯进行了针对性询问。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 0,\n      \"evidence\": \"对话中未涉及任何既往检查或医院就诊结论的询问。\",\n      \"reason\": \"完全未覆盖检查与就医信息维度。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"医生的问题逻辑性强，分点明确（如第2轮、第4轮、第5轮均采用“另外”、“此外”连接多个问题）。\",\n    \"reason\": \"医生的问诊风格非常结构化，与“表达清晰型”患者的高效率沟通需求高度适配。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者回答问题时条理清晰，如第1轮列举四种药物，第3轮分部位说明时间，第7轮明确区分肉球和疙瘩。\",\n    \"reason\": \"患者完全符合“表达清晰型”的设定，信息提供准确且有条理。\"\n  },\n  \"major_missed_items\": [\n    \"未询问大便性状改变（变细）或粘液便等肠道危险信号。\",\n    \"未询问既往就医诊断分期或手术建议。\",\n    \"未深入询问痔疮脱出的具体诱因（如咳嗽、行走）。\"\n  ],\n  \"strengths\": [\n    \"对特殊人群（哺乳期）的用药安全意识极强。\",\n    \"对肛门处两个不同症状（脱出物与疼痛疙瘩）的鉴别诊断思路清晰。\",\n    \"问诊语言专业且结构化，效率高。\"\n  ],\n  \"weaknesses\": [\n    \"对肠道恶性病变的排查（红色信号）不足。\",\n    \"忽略了对既往诊疗经过的了解。\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_10478",
+    "dialogue_id": "2018_10478__articulate_structured",
+    "disease": "痤疮",
+    "persona": "articulate_structured",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "特殊人群因素",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮 医生：您好，请问您具体购买的是哪几种药？另外，您现在是否在母乳喂养宝宝？",
+        "reason": "医生在第一轮问诊中明确询问了患者是否处于哺乳期。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮 医生：您好，请问您具体购买的是哪几种药？",
+        "reason": "医生在第一轮问诊中明确询问了患者购买的药物具体名称。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生虽然询问了便血情况，但未询问大便性状改变（如变细）、粘液便或近期体重下降等红色信号。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮 医生：...另外，为了用药安全，请问您是否有药物过敏史？",
+        "reason": "医生在第四轮问诊中明确询问了药物过敏史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问脱出的诱因（如行走、咳嗽时是否脱出）及频率，仅由患者自述排便后脱出。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R006",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮 医生：...有没有出现过破溃流脓或是有分泌物的情况？第7轮 医生：...另外，这两天您有没有发烧或者感觉全身乏力？",
+        "reason": "医生询问了疼痛性质（通过排除法询问破溃流脓）以及是否伴有发热。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮 医生：您最近的大便情况如何，是否存在干结、排便费力或者便中带血的现象？",
+        "reason": "医生明确询问了大便干稀度及排便费力情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问此前是否有医生给出过具体的诊断分期或手术建议。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "主诉与症状特征",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮 医生：...这些疙瘩现在是有明显的红肿、疼痛或冒脓头，还是以闭口粉刺为主？第8轮 医生：您脸上这种红肿、疼痛明显的痘痘目前大概有多少个？",
+        "reason": "医生详细询问了痤疮的红肿脓疱情况、分布范围及数量。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第8轮 医生：...此外，坐月子期间在饮食上是否比较油腻，或者有没有为了“下奶”吃很多温补的汤水？",
+        "reason": "医生询问了患者近期的饮食习惯。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "医生在第1轮和第2轮分别针对患者提到的用药咨询和皮肤症状进行了初步澄清。",
+        "reason": "医生能够快速识别患者的两个主要问题（痤疮用药和肛门不适）并展开询问。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第2、3、4、6、7、8、10轮均在询问症状细节，包括部位、性质、持续时间、数量、颜色等。",
+        "reason": "医生对痤疮和肛门肿物的症状描述采集非常详尽。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 1,
+        "evidence": "第7轮询问了发烧，第5轮询问了便血。",
+        "reason": "覆盖了部分危险信号，但遗漏了肠道肿瘤相关的红色信号（如大便变细、体重下降）。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "第6轮询问肿物深浅，第7轮区分脱出物与疼痛疙瘩，第10轮询问颜色。",
+        "reason": "医生通过多个维度尝试区分血栓性外痔、肛周脓肿及内痔脱出。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "第1轮询问哺乳，第9轮询问症状与怀孕/产后的时间关系。",
+        "reason": "充分考虑了患者产后哺乳这一特殊生理时期的风险。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 2,
+        "evidence": "第1轮询问具体药物，第4轮询问过敏史。",
+        "reason": "明确覆盖了用药现状和过敏史。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "第8轮询问月子餐饮食，第3轮提到开车久坐（患者自述后医生在后续问诊中予以关注）。",
+        "reason": "对饮食习惯进行了针对性询问。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 0,
+        "evidence": "对话中未涉及任何既往检查或医院就诊结论的询问。",
+        "reason": "完全未覆盖检查与就医信息维度。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "医生的问题逻辑性强，分点明确（如第2轮、第4轮、第5轮均采用“另外”、“此外”连接多个问题）。",
+      "reason": "医生的问诊风格非常结构化，与“表达清晰型”患者的高效率沟通需求高度适配。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者回答问题时条理清晰，如第1轮列举四种药物，第3轮分部位说明时间，第7轮明确区分肉球和疙瘩。",
+      "reason": "患者完全符合“表达清晰型”的设定，信息提供准确且有条理。"
+    },
+    "major_missed_items": [
+      "未询问大便性状改变（变细）或粘液便等肠道危险信号。",
+      "未询问既往就医诊断分期或手术建议。",
+      "未深入询问痔疮脱出的具体诱因（如咳嗽、行走）。"
+    ],
+    "strengths": [
+      "对特殊人群（哺乳期）的用药安全意识极强。",
+      "对肛门处两个不同症状（脱出物与疼痛疙瘩）的鉴别诊断思路清晰。",
+      "问诊语言专业且结构化，效率高。"
+    ],
+    "weaknesses": [
+      "对肠道恶性病变的排查（红色信号）不足。",
+      "忽略了对既往诊疗经过的了解。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

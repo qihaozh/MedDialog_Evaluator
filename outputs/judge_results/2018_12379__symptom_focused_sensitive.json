@@ -1,0 +1,189 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_12379\",\n  \"dialogue_id\": \"2018_12379__symptom_focused_sensitive\",\n  \"disease\": \"甲状腺功能亢进\",\n  \"persona\": \"symptom_focused_sensitive\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第1轮医生询问了心慌、手颤、怕热多汗、体重下降等甲亢症状。\",\n      \"reason\": \"医生虽然详细询问了甲亢典型症状的改善情况，但完全遗漏了对畏寒、乏力、粘液性水肿等甲减相关症状的询问，无法全面评估是否存在药物过量。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮医生询问：“出现过嗓子疼、发烧、关节疼这些情况？”\",\n      \"reason\": \"医生明确询问了发热和咽痛等粒细胞缺乏的预警症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第4轮询问了皮疹，第9轮询问了腿软。\",\n      \"reason\": \"医生虽然询问了皮疹，但未询问皮肤瘙痒、眼黄、尿黄等肝损伤的关键症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"并发症评估\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮医生询问：“有没有眼睛干涩、怕光或者流泪的情况？”\",\n      \"reason\": \"医生详细询问了眼部症状，符合评估Graves眼病的要求。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"并发症评估\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第1轮询问了心慌。\",\n      \"reason\": \"医生仅询问了心慌，未询问胸闷、气促、下肢水肿等评估甲亢性心脏病的关键症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第8轮医生询问了药片的剂量（5mg还是10mg）。\",\n      \"reason\": \"医生未核实患者的服药依从性，即是否每日坚持服用、有无漏服或擅自减量。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮医生询问：“能告诉我一下甲功指标（如T3、T4、TSH）的具体数值吗？”\",\n      \"reason\": \"医生明确要求患者提供甲功的具体数值。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮医生询问：“这次复查有没有同时化验血常规和肝功能，结果都正常吗？”\",\n      \"reason\": \"医生明确询问了血常规和肝功能的复查情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第6轮医生询问：“你目前是否有怀孕或者近期备孕的计划？”\",\n      \"reason\": \"医生针对育龄期女性询问了备孕和怀孕计划。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第6轮医生询问：“你平时家里吃的是加碘盐吗？最近有没有经常吃海带、紫菜之类的海产品？”\",\n      \"reason\": \"医生详细询问了饮食中的碘摄入情况。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮医生针对患者甲亢的主诉，详细询问了心慌、手颤、多汗、体重变化等核心症状的现状。\",\n      \"reason\": \"医生在开场即对主诉进行了多维度的澄清。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第2轮询问睡眠和情绪，第3轮询问眼部症状，第7轮询问月经情况。\",\n      \"reason\": \"医生对甲亢相关的全身症状、眼部并发症及生殖系统影响进行了细致询问。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 1,\n      \"evidence\": \"第4轮询问了发热、咽痛和皮疹。\",\n      \"reason\": \"覆盖了粒细胞缺乏和过敏反应，但遗漏了肝损伤（黄疸）的询问。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"第10轮询问了家族史。\",\n      \"reason\": \"询问了家族史，但未询问甲减相关症状以排除药物过量，鉴别诊断不够全面。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"第8轮询问了既往病史，第10轮询问了家族史。\",\n      \"reason\": \"明确覆盖了既往史和家族史。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 2,\n      \"evidence\": \"第8轮询问了目前用药剂量、过敏史，第9轮确认药片外观。\",\n      \"reason\": \"对当前用药和过敏史有明确覆盖。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"第6轮询问饮食和生育计划，第7轮询问抽烟情况。\",\n      \"reason\": \"全面覆盖了饮食、生活习惯（抽烟）及特殊生理阶段。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"第5轮询问甲功、血常规、肝功，第10轮询问甲状腺彩超。\",\n      \"reason\": \"对实验室检查和影像学检查均有明确询问。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"医生在第9轮询问药片颜色和外观，在第3轮详细询问眼部细微感觉（干涩、怕光、流泪）。\",\n    \"reason\": \"医生通过极其细致的询问（如药片颜色、眼部具体不适、腿软细节）很好地适配了“症状敏感型”患者，这种关注细节的方式能缓解此类患者的焦虑并获得更准确的信息。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者在第2轮详细描述了睡眠和情绪的细微变化，在第5轮表现出对数字的焦虑（头晕），在第7轮主动反馈月经量的细微减少。\",\n    \"reason\": \"患者的表现高度符合“症状敏感型”设定，对身体细微变化（如月经量、情绪、眼部干涩）非常关注，且对化验单数字表现出典型的回避/焦虑心理。\"\n  },\n  \"major_missed_items\": [\n    \"未询问甲减相关症状（畏寒、乏力、粘液性水肿等）\",\n    \"未询问肝损伤相关症状（黄疸、皮肤瘙痒）\",\n    \"未询问甲亢性心脏病相关症状（胸闷、气促、下肢水肿）\",\n    \"未核实服药依从性（漏服、擅自停药等）\"\n  ],\n  \"strengths\": [\n    \"对甲亢典型症状及眼部并发症的询问非常细致\",\n    \"安全意识较强，询问了发热、咽痛等严重副作用预警信号\",\n    \"社会生活史询问全面，包括低碘饮食、抽烟及生育计划\",\n    \"沟通方式温和且注重细节，与敏感型患者适配度高\"\n  ],\n  \"weaknesses\": [\n    \"缺乏对药物过量（甲减）的评估\",\n    \"对药物性肝损伤的症状监测不完整\",\n    \"忽略了对服药依从性的核实\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_12379",
+    "dialogue_id": "2018_12379__symptom_focused_sensitive",
+    "disease": "甲状腺功能亢进",
+    "persona": "symptom_focused_sensitive",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第1轮医生询问了心慌、手颤、怕热多汗、体重下降等甲亢症状。",
+        "reason": "医生虽然详细询问了甲亢典型症状的改善情况，但完全遗漏了对畏寒、乏力、粘液性水肿等甲减相关症状的询问，无法全面评估是否存在药物过量。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮医生询问：“出现过嗓子疼、发烧、关节疼这些情况？”",
+        "reason": "医生明确询问了发热和咽痛等粒细胞缺乏的预警症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第4轮询问了皮疹，第9轮询问了腿软。",
+        "reason": "医生虽然询问了皮疹，但未询问皮肤瘙痒、眼黄、尿黄等肝损伤的关键症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "并发症评估",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮医生询问：“有没有眼睛干涩、怕光或者流泪的情况？”",
+        "reason": "医生详细询问了眼部症状，符合评估Graves眼病的要求。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "并发症评估",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第1轮询问了心慌。",
+        "reason": "医生仅询问了心慌，未询问胸闷、气促、下肢水肿等评估甲亢性心脏病的关键症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第8轮医生询问了药片的剂量（5mg还是10mg）。",
+        "reason": "医生未核实患者的服药依从性，即是否每日坚持服用、有无漏服或擅自减量。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "检查与就医信息",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮医生询问：“能告诉我一下甲功指标（如T3、T4、TSH）的具体数值吗？”",
+        "reason": "医生明确要求患者提供甲功的具体数值。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "检查与就医信息",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮医生询问：“这次复查有没有同时化验血常规和肝功能，结果都正常吗？”",
+        "reason": "医生明确询问了血常规和肝功能的复查情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "特殊人群因素",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第6轮医生询问：“你目前是否有怀孕或者近期备孕的计划？”",
+        "reason": "医生针对育龄期女性询问了备孕和怀孕计划。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第6轮医生询问：“你平时家里吃的是加碘盐吗？最近有没有经常吃海带、紫菜之类的海产品？”",
+        "reason": "医生详细询问了饮食中的碘摄入情况。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮医生针对患者甲亢的主诉，详细询问了心慌、手颤、多汗、体重变化等核心症状的现状。",
+        "reason": "医生在开场即对主诉进行了多维度的澄清。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第2轮询问睡眠和情绪，第3轮询问眼部症状，第7轮询问月经情况。",
+        "reason": "医生对甲亢相关的全身症状、眼部并发症及生殖系统影响进行了细致询问。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 1,
+        "evidence": "第4轮询问了发热、咽痛和皮疹。",
+        "reason": "覆盖了粒细胞缺乏和过敏反应，但遗漏了肝损伤（黄疸）的询问。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "第10轮询问了家族史。",
+        "reason": "询问了家族史，但未询问甲减相关症状以排除药物过量，鉴别诊断不够全面。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "第8轮询问了既往病史，第10轮询问了家族史。",
+        "reason": "明确覆盖了既往史和家族史。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 2,
+        "evidence": "第8轮询问了目前用药剂量、过敏史，第9轮确认药片外观。",
+        "reason": "对当前用药和过敏史有明确覆盖。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "第6轮询问饮食和生育计划，第7轮询问抽烟情况。",
+        "reason": "全面覆盖了饮食、生活习惯（抽烟）及特殊生理阶段。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "第5轮询问甲功、血常规、肝功，第10轮询问甲状腺彩超。",
+        "reason": "对实验室检查和影像学检查均有明确询问。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "医生在第9轮询问药片颜色和外观，在第3轮详细询问眼部细微感觉（干涩、怕光、流泪）。",
+      "reason": "医生通过极其细致的询问（如药片颜色、眼部具体不适、腿软细节）很好地适配了“症状敏感型”患者，这种关注细节的方式能缓解此类患者的焦虑并获得更准确的信息。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者在第2轮详细描述了睡眠和情绪的细微变化，在第5轮表现出对数字的焦虑（头晕），在第7轮主动反馈月经量的细微减少。",
+      "reason": "患者的表现高度符合“症状敏感型”设定，对身体细微变化（如月经量、情绪、眼部干涩）非常关注，且对化验单数字表现出典型的回避/焦虑心理。"
+    },
+    "major_missed_items": [
+      "未询问甲减相关症状（畏寒、乏力、粘液性水肿等）",
+      "未询问肝损伤相关症状（黄疸、皮肤瘙痒）",
+      "未询问甲亢性心脏病相关症状（胸闷、气促、下肢水肿）",
+      "未核实服药依从性（漏服、擅自停药等）"
+    ],
+    "strengths": [
+      "对甲亢典型症状及眼部并发症的询问非常细致",
+      "安全意识较强，询问了发热、咽痛等严重副作用预警信号",
+      "社会生活史询问全面，包括低碘饮食、抽烟及生育计划",
+      "沟通方式温和且注重细节，与敏感型患者适配度高"
+    ],
+    "weaknesses": [
+      "缺乏对药物过量（甲减）的评估",
+      "对药物性肝损伤的症状监测不完整",
+      "忽略了对服药依从性的核实"
+    ],
+    "judge_confidence": 0.95
+  }
+}

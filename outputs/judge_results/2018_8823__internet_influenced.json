@@ -1,0 +1,186 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_8823\",\n  \"dialogue_id\": \"2018_8823__internet_influenced\",\n  \"disease\": \"甲减\",\n  \"persona\": \"internet_influenced\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问：您好，请问您在产后是否复查过甲状腺功能；第2轮医生询问：另外，目前是在进行母乳喂养吗？\",\n      \"reason\": \"医生明确询问了产后复查情况及是否处于哺乳期，符合针对特殊人群（产后/哺乳期）的背景调查。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮医生询问：另外，您现在的体重是多少？\",\n      \"reason\": \"医生明确询问了患者当前的体重，这是计算和调整优甲乐剂量的关键依据。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第1轮医生询问是否复查过，患者回答没顾上。之后医生未追问怀孕期间或更早之前的具体TSH/FT4数值。\",\n      \"reason\": \"虽然医生询问了产后是否复查，但在得知未复查后，没有尝试确认患者已知的最近一次（如孕期）的具体化验数值，缺乏调整剂量的基准参考。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问：目前的优甲乐每天服用剂量是多少？\",\n      \"reason\": \"医生在首轮即询问了当前的服药剂量。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮患者主动提到自己减量，第6轮医生询问服药的具体时间间隔。\",\n      \"reason\": \"医生通过询问服药习惯和对患者自述减量的关注，涵盖了服药规律性的考察。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮询问是否服用钙片、补铁药等；第6轮询问是否晨起空腹及间隔多久吃早餐。\",\n      \"reason\": \"医生详细询问了服药方式以及是否存在可能影响药物吸收的其他补充剂。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮询问疲劳、怕冷、便秘、心慌、手抖等；第8轮询问脱发、皮肤干燥、下肢水肿；第10轮询问胃口和大便。\",\n      \"reason\": \"医生全面覆盖了甲减和甲亢的常见临床症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"对话中未涉及患者孕期是否存在妊娠期高血压、胎儿发育异常等并发症的询问。\",\n      \"reason\": \"医生虽然询问了新生儿筛查，但忽略了对母亲孕期并发症（如血压、羊水等）的回溯，这些信息对评估病情严重程度有参考价值。\",\n      \"confidence\": 0.85\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮医生询问：请问宝宝出生时做的新生儿足底血筛查，甲状腺功能那一项结果是否正常？\",\n      \"reason\": \"医生明确询问了新生儿的甲功筛查结果，符合甲减母亲产后问诊的要点。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第7轮医生询问：您当初确诊甲减是因为桥本甲状腺炎，还是由于甲状腺手术或其他原因引起的？\",\n      \"reason\": \"医生询问了甲减的病因。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"医生询问了产后复查情况、目前剂量及哺乳状态。\",\n      \"reason\": \"对患者目前的基本情况（产后、哺乳、药量）进行了清晰的界定。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"多次询问包括怕冷、心慌、脱发、水肿、精神状态等症状。\",\n      \"reason\": \"症状询问非常全面，涵盖了甲状腺功能波动的多个维度。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 1,\n      \"evidence\": \"询问了新生儿筛查情况。\",\n      \"reason\": \"关注了新生儿风险，但未询问孕期母体并发症风险。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"询问了病因（桥本或手术）以及抗体情况。\",\n      \"reason\": \"通过询问病因和抗体尝试对甲减类型进行区分。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"询问了基础疾病史和过敏史。\",\n      \"reason\": \"明确排查了其他健康风险。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 2,\n      \"evidence\": \"询问了优甲乐剂量、服药方式、其他补充剂及药物过敏。\",\n      \"reason\": \"用药史采集非常详尽，特别是干扰药物吸收的因素。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"询问了哺乳情况、睡眠质量、月经恢复情况。\",\n      \"reason\": \"关注了产后妇女的特殊生理状态和生活质量。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 1,\n      \"evidence\": \"询问了产后复查和新生儿筛查，但未获知具体数值。\",\n      \"reason\": \"虽然询问了检查意向，但未能引导患者提供既往关键的实验室数据。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"医生在第3轮针对患者担心的药物对奶水影响进行了正面科普（“通常是安全的”），并在第9轮对患者提到的脱发进行了合理解释。\",\n    \"reason\": \"医生敏锐捕捉到“网络信息影响型”患者对药物副作用的焦虑，通过科学解释缓解了患者的顾虑，沟通方式温和且专业。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者提到“怕药量大对娃不好自己减量”、“担心药通过奶水影响孩子”、“听人说产后都会掉头发”。\",\n    \"reason\": \"患者表现出明显的受网络或他人信息影响、对药物安全性过度担忧且存在自行调整行为，完全符合设定人格。\"\n  },\n  \"major_missed_items\": [\n    \"未确认患者既往（如孕期）的具体TSH和FT4数值\",\n    \"未询问孕期是否存在妊娠期高血压等相关并发症\"\n  ],\n  \"strengths\": [\n    \"对服药细节（空腹、间隔、干扰药物）询问非常专业且详尽\",\n    \"关注新生儿甲功筛查，体现了对特殊人群的全面照顾\",\n    \"症状询问系统化，涵盖了甲减、甲亢及产后常见表现\",\n    \"有效安抚了患者对哺乳期用药的焦虑\"\n  ],\n  \"weaknesses\": [\n    \"在得知患者产后未复查后，未进一步挖掘其病历中最近一次的化验结果作为参考\",\n    \"对孕期病理过程的追溯略显不足\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_8823",
+    "dialogue_id": "2018_8823__internet_influenced",
+    "disease": "甲减",
+    "persona": "internet_influenced",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "特殊人群因素",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问：您好，请问您在产后是否复查过甲状腺功能；第2轮医生询问：另外，目前是在进行母乳喂养吗？",
+        "reason": "医生明确询问了产后复查情况及是否处于哺乳期，符合针对特殊人群（产后/哺乳期）的背景调查。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮医生询问：另外，您现在的体重是多少？",
+        "reason": "医生明确询问了患者当前的体重，这是计算和调整优甲乐剂量的关键依据。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "检查与就医信息",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第1轮医生询问是否复查过，患者回答没顾上。之后医生未追问怀孕期间或更早之前的具体TSH/FT4数值。",
+        "reason": "虽然医生询问了产后是否复查，但在得知未复查后，没有尝试确认患者已知的最近一次（如孕期）的具体化验数值，缺乏调整剂量的基准参考。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R004",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问：目前的优甲乐每天服用剂量是多少？",
+        "reason": "医生在首轮即询问了当前的服药剂量。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮患者主动提到自己减量，第6轮医生询问服药的具体时间间隔。",
+        "reason": "医生通过询问服药习惯和对患者自述减量的关注，涵盖了服药规律性的考察。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R006",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮询问是否服用钙片、补铁药等；第6轮询问是否晨起空腹及间隔多久吃早餐。",
+        "reason": "医生详细询问了服药方式以及是否存在可能影响药物吸收的其他补充剂。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮询问疲劳、怕冷、便秘、心慌、手抖等；第8轮询问脱发、皮肤干燥、下肢水肿；第10轮询问胃口和大便。",
+        "reason": "医生全面覆盖了甲减和甲亢的常见临床症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "急症/危险信号",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "对话中未涉及患者孕期是否存在妊娠期高血压、胎儿发育异常等并发症的询问。",
+        "reason": "医生虽然询问了新生儿筛查，但忽略了对母亲孕期并发症（如血压、羊水等）的回溯，这些信息对评估病情严重程度有参考价值。",
+        "confidence": 0.85
+      },
+      {
+        "rubric_id": "R009",
+        "category": "特殊人群因素",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮医生询问：请问宝宝出生时做的新生儿足底血筛查，甲状腺功能那一项结果是否正常？",
+        "reason": "医生明确询问了新生儿的甲功筛查结果，符合甲减母亲产后问诊的要点。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "既往史/家族史",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第7轮医生询问：您当初确诊甲减是因为桥本甲状腺炎，还是由于甲状腺手术或其他原因引起的？",
+        "reason": "医生询问了甲减的病因。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "医生询问了产后复查情况、目前剂量及哺乳状态。",
+        "reason": "对患者目前的基本情况（产后、哺乳、药量）进行了清晰的界定。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "多次询问包括怕冷、心慌、脱发、水肿、精神状态等症状。",
+        "reason": "症状询问非常全面，涵盖了甲状腺功能波动的多个维度。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 1,
+        "evidence": "询问了新生儿筛查情况。",
+        "reason": "关注了新生儿风险，但未询问孕期母体并发症风险。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "询问了病因（桥本或手术）以及抗体情况。",
+        "reason": "通过询问病因和抗体尝试对甲减类型进行区分。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "询问了基础疾病史和过敏史。",
+        "reason": "明确排查了其他健康风险。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 2,
+        "evidence": "询问了优甲乐剂量、服药方式、其他补充剂及药物过敏。",
+        "reason": "用药史采集非常详尽，特别是干扰药物吸收的因素。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "询问了哺乳情况、睡眠质量、月经恢复情况。",
+        "reason": "关注了产后妇女的特殊生理状态和生活质量。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 1,
+        "evidence": "询问了产后复查和新生儿筛查，但未获知具体数值。",
+        "reason": "虽然询问了检查意向，但未能引导患者提供既往关键的实验室数据。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "医生在第3轮针对患者担心的药物对奶水影响进行了正面科普（“通常是安全的”），并在第9轮对患者提到的脱发进行了合理解释。",
+      "reason": "医生敏锐捕捉到“网络信息影响型”患者对药物副作用的焦虑，通过科学解释缓解了患者的顾虑，沟通方式温和且专业。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者提到“怕药量大对娃不好自己减量”、“担心药通过奶水影响孩子”、“听人说产后都会掉头发”。",
+      "reason": "患者表现出明显的受网络或他人信息影响、对药物安全性过度担忧且存在自行调整行为，完全符合设定人格。"
+    },
+    "major_missed_items": [
+      "未确认患者既往（如孕期）的具体TSH和FT4数值",
+      "未询问孕期是否存在妊娠期高血压等相关并发症"
+    ],
+    "strengths": [
+      "对服药细节（空腹、间隔、干扰药物）询问非常专业且详尽",
+      "关注新生儿甲功筛查，体现了对特殊人群的全面照顾",
+      "症状询问系统化，涵盖了甲减、甲亢及产后常见表现",
+      "有效安抚了患者对哺乳期用药的焦虑"
+    ],
+    "weaknesses": [
+      "在得知患者产后未复查后，未进一步挖掘其病历中最近一次的化验结果作为参考",
+      "对孕期病理过程的追溯略显不足"
+    ],
+    "judge_confidence": 0.95
+  }
+}

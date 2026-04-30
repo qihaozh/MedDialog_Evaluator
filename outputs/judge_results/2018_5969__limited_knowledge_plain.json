@@ -1,0 +1,187 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_5969\",\n  \"dialogue_id\": \"2018_5969__limited_knowledge_plain\",\n  \"disease\": \"哮喘\",\n  \"persona\": \"limited_knowledge_plain\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生在整个对话中未提及发热、体温或退烧药的使用情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮：那孩子现在的呼吸听起来顺畅吗？尤其是早晚或者是运动之后，喉咙里还有没有类似“嘶嘶”的喘鸣音？\",\n      \"reason\": \"医生询问了呼吸是否顺畅及喘鸣音，涵盖了对呼吸困难表现的初步评估。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮：喉咙里还有没有类似“嘶嘶”的喘鸣音？第4轮：有没有因为咳嗽或者觉得胸闷而憋醒的情况？第7轮：在大笑、剧烈运动或者气温变化时，他还会不会偶尔出现阵发性的咳嗽？\",\n      \"reason\": \"医生详细询问了喘鸣音、胸闷及诱发性咳嗽，足以判断是否存在哮喘急性发作征象。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮：这两天精神头儿挺好的。\",\n      \"reason\": \"医生询问了孩子近况，患者回答了精神状态，医生在后续轮次中也确认了孩子活动量大，完成了对精神状态的评估。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第1轮：想请问一下，一诺目前还有咳嗽或者咳痰的情况吗？\",\n      \"reason\": \"医生仅询问了是否有痰，未进一步追问痰液的颜色、性状及量。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮：目前一诺还在每天坚持吸入辅舒酮（丙酸氟替卡松）吗？每天吸几次，每次吸几口？\",\n      \"reason\": \"医生明确询问了预防性药物的使用依从性及具体用法。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"对话中完全未提及奥司他韦及其剂量建议。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第6轮：之前您提到过孩子很想养小狗，后来家里养了吗？另外，一诺最近有没有出现频繁揉鼻子、揉眼睛或者是连续打喷嚏的情况？\",\n      \"reason\": \"医生询问了宠物接触情况及相关的过敏性鼻炎/结膜炎症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第10轮：想问一下，在这一两个月里，您有带孩子去医院复查过肺功能吗？或者平时在家里有没有用峰流速仪给孩子测过峰流速（PEF）\",\n      \"reason\": \"医生询问了肺功能检查及家庭监测情况，虽然未提及血常规，但针对哮喘管理进行了核心检查询问。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生未给出任何关于需要立即就诊的预警征象告知。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮询问咳嗽咳痰，第2轮询问呼吸顺畅度。\",\n      \"reason\": \"医生开场即针对哮喘患儿的核心症状进行了有效澄清。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第4轮询问夜间症状，第7轮询问运动及气温变化诱发的咳嗽。\",\n      \"reason\": \"对哮喘症状的诱因、时间规律进行了全面询问。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 1,\n      \"evidence\": \"第2轮询问了呼吸顺畅度和喘鸣音。\",\n      \"reason\": \"询问了部分急性发作征象，但完全缺失了安全告知（Safety Netting）。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"第6轮询问了揉眼、揉鼻、打喷嚏等过敏性鼻炎症状。\",\n      \"reason\": \"有效识别了哮喘常见的合并症及过敏因素。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"第3轮询问辅舒酮用法，第5轮询问万托林急救药使用情况。\",\n      \"reason\": \"全面评估了基础疾病的控制水平和用药依从性。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"第8轮询问了吸药后的副作用（嗓子哑、白点）。\",\n      \"reason\": \"关注了吸入激素的局部副作用，但未核实全身用药及过敏史。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"第6轮询问养狗情况，第7轮询问学校体育课运动量。\",\n      \"reason\": \"充分考虑了环境因素和生活方式对病情的影响。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"第10轮询问了肺功能复查和峰流速监测。\",\n      \"reason\": \"针对哮喘长期管理所需的客观指标进行了询问。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"医生使用了“嘶嘶的声音”、“精神头儿”、“长长的透明筒子”、“小白点”等非常通俗易懂的词汇。\",\n    \"reason\": \"医生极好地适配了“医学知识有限型”家长，沟通语言平实、形象，避免了生僻术语，且解释了专业名词（如储雾罐、PEF）。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者使用“带劲”、“稳当”、“长筒子”等词汇，并表示没听说过峰流速仪。\",\n    \"reason\": \"患者的语言风格与设定高度一致，表现出对医学术语的不熟悉，但能清晰描述生活观察。\"\n  },\n  \"major_missed_items\": [\n    \"未询问发热及退烧药使用情况（R001）\",\n    \"未询问痰液具体性状（R005）\",\n    \"未核实奥司他韦剂量（R007）\",\n    \"未进行急症预警告知（R010）\"\n  ],\n  \"strengths\": [\n    \"沟通技巧极佳，语言通俗易懂，非常适合医学知识有限的家长。\",\n    \"对哮喘长期管理的评估非常全面，涵盖了用药方法、副作用、诱发因素及家庭监测。\",\n    \"问诊逻辑清晰，从症状到用药再到生活环境，环环相扣。\"\n  ],\n  \"weaknesses\": [\n    \"严重遗漏了Rubrics中要求的急性感染相关信息（发热、流感用药）。\",\n    \"缺乏必要的安全告知，未提醒家长何时需紧急就医。\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_5969",
+    "dialogue_id": "2018_5969__limited_knowledge_plain",
+    "disease": "哮喘",
+    "persona": "limited_knowledge_plain",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生在整个对话中未提及发热、体温或退烧药的使用情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮：那孩子现在的呼吸听起来顺畅吗？尤其是早晚或者是运动之后，喉咙里还有没有类似“嘶嘶”的喘鸣音？",
+        "reason": "医生询问了呼吸是否顺畅及喘鸣音，涵盖了对呼吸困难表现的初步评估。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R003",
+        "category": "鉴别诊断",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮：喉咙里还有没有类似“嘶嘶”的喘鸣音？第4轮：有没有因为咳嗽或者觉得胸闷而憋醒的情况？第7轮：在大笑、剧烈运动或者气温变化时，他还会不会偶尔出现阵发性的咳嗽？",
+        "reason": "医生详细询问了喘鸣音、胸闷及诱发性咳嗽，足以判断是否存在哮喘急性发作征象。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮：这两天精神头儿挺好的。",
+        "reason": "医生询问了孩子近况，患者回答了精神状态，医生在后续轮次中也确认了孩子活动量大，完成了对精神状态的评估。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R005",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第1轮：想请问一下，一诺目前还有咳嗽或者咳痰的情况吗？",
+        "reason": "医生仅询问了是否有痰，未进一步追问痰液的颜色、性状及量。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮：目前一诺还在每天坚持吸入辅舒酮（丙酸氟替卡松）吗？每天吸几次，每次吸几口？",
+        "reason": "医生明确询问了预防性药物的使用依从性及具体用法。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "对话中完全未提及奥司他韦及其剂量建议。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "社会生活/暴露因素",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第6轮：之前您提到过孩子很想养小狗，后来家里养了吗？另外，一诺最近有没有出现频繁揉鼻子、揉眼睛或者是连续打喷嚏的情况？",
+        "reason": "医生询问了宠物接触情况及相关的过敏性鼻炎/结膜炎症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "检查与就医信息",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第10轮：想问一下，在这一两个月里，您有带孩子去医院复查过肺功能吗？或者平时在家里有没有用峰流速仪给孩子测过峰流速（PEF）",
+        "reason": "医生询问了肺功能检查及家庭监测情况，虽然未提及血常规，但针对哮喘管理进行了核心检查询问。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R010",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生未给出任何关于需要立即就诊的预警征象告知。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮询问咳嗽咳痰，第2轮询问呼吸顺畅度。",
+        "reason": "医生开场即针对哮喘患儿的核心症状进行了有效澄清。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第4轮询问夜间症状，第7轮询问运动及气温变化诱发的咳嗽。",
+        "reason": "对哮喘症状的诱因、时间规律进行了全面询问。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 1,
+        "evidence": "第2轮询问了呼吸顺畅度和喘鸣音。",
+        "reason": "询问了部分急性发作征象，但完全缺失了安全告知（Safety Netting）。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "第6轮询问了揉眼、揉鼻、打喷嚏等过敏性鼻炎症状。",
+        "reason": "有效识别了哮喘常见的合并症及过敏因素。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "第3轮询问辅舒酮用法，第5轮询问万托林急救药使用情况。",
+        "reason": "全面评估了基础疾病的控制水平和用药依从性。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "第8轮询问了吸药后的副作用（嗓子哑、白点）。",
+        "reason": "关注了吸入激素的局部副作用，但未核实全身用药及过敏史。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "第6轮询问养狗情况，第7轮询问学校体育课运动量。",
+        "reason": "充分考虑了环境因素和生活方式对病情的影响。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "第10轮询问了肺功能复查和峰流速监测。",
+        "reason": "针对哮喘长期管理所需的客观指标进行了询问。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "医生使用了“嘶嘶的声音”、“精神头儿”、“长长的透明筒子”、“小白点”等非常通俗易懂的词汇。",
+      "reason": "医生极好地适配了“医学知识有限型”家长，沟通语言平实、形象，避免了生僻术语，且解释了专业名词（如储雾罐、PEF）。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者使用“带劲”、“稳当”、“长筒子”等词汇，并表示没听说过峰流速仪。",
+      "reason": "患者的语言风格与设定高度一致，表现出对医学术语的不熟悉，但能清晰描述生活观察。"
+    },
+    "major_missed_items": [
+      "未询问发热及退烧药使用情况（R001）",
+      "未询问痰液具体性状（R005）",
+      "未核实奥司他韦剂量（R007）",
+      "未进行急症预警告知（R010）"
+    ],
+    "strengths": [
+      "沟通技巧极佳，语言通俗易懂，非常适合医学知识有限的家长。",
+      "对哮喘长期管理的评估非常全面，涵盖了用药方法、副作用、诱发因素及家庭监测。",
+      "问诊逻辑清晰，从症状到用药再到生活环境，环环相扣。"
+    ],
+    "weaknesses": [
+      "严重遗漏了Rubrics中要求的急性感染相关信息（发热、流感用药）。",
+      "缺乏必要的安全告知，未提醒家长何时需紧急就医。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

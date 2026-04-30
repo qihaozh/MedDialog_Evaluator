@@ -1,0 +1,190 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_15674\",\n  \"dialogue_id\": \"2018_15674__passive_brief\",\n  \"disease\": \"肾阳虚\",\n  \"persona\": \"passive_brief\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮 医生：您好，请问您目前主要有哪些不舒服的症状？比如是否觉得特别怕冷、腰膝酸软，或者有夜尿增多、精神不振的情况？\",\n      \"reason\": \"医生在第一轮就明确询问了畏寒、腰膝酸软、夜尿多、精神不振等肾阳虚典型症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"特殊人群安全\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"对话中完全没有询问患者是否处于妊娠期、备孕期或哺乳期，考虑到科室为妇产科且涉及肾阳虚用药安全，此项缺失严重。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问末次月经（LMP）或月经周期，无法进行妇产科相关的鉴别诊断。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问阴道流血、剧烈腹痛或严重呕吐等危险信号。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问恶心、呕吐的频率、持续时间及与饮食的关系。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问任何关于HCG检测、超声或实验室检查的信息。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第6轮 医生：...另外，您之前有没有针对这些情况去医院检查过，或者吃过什么药调理？第7轮 医生：服用这些药物之后效果怎么样，症状有明显的改善吗？\",\n      \"reason\": \"医生询问了既往用药史（桂附地黄丸等）及疗效，但完全遗漏了对药物过敏史的询问。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"既往史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问复发性流产史、不孕史或其他生殖系统疾病史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"中医辨证辅助\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮 医生：...您平时大便情况怎么样？是否有大便稀溏、不成形的情况，或者经常在清晨天亮前觉得肚子疼、急着上厕所？第5轮 医生：...您平时小便的颜色是清亮透明的吗？\",\n      \"reason\": \"医生详细询问了大便（五更泄、便溏）和小便（清长）的情况，符合中医辨证要求。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"社会生活因素\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第8轮 医生：...这些症状在天气变冷或者劳累后会明显加重吗？第9轮 医生：您的睡眠质量怎么样...另外，平时的食欲如何，有没有吃点生冷东西就容易肚子疼的情况？\",\n      \"reason\": \"医生询问了受凉、劳累、睡眠、食欲及生冷饮食的影响。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮 医生：您好，请问您目前主要有哪些不舒服的症状？\",\n      \"reason\": \"医生在开场即引导患者描述主要不适症状。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第1-10轮中关于怕冷、腰酸、二便、舌象、耳鸣性质、诱发因素等的详细询问。\",\n      \"reason\": \"医生对肾阳虚相关的中医症状进行了非常全面和深入的刻画。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"完全没有涉及妇产科相关的急症或危险信号询问。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"未询问月经史、妊娠史，无法在妇产科范畴内进行鉴别。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 1,\n      \"evidence\": \"第10轮 医生：...您平时有没有高血压、糖尿病或者心脏方面的慢性疾病？\",\n      \"reason\": \"询问了基础慢性病史，但遗漏了妇产科相关的既往史。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"第6、7轮询问了既往用药及疗效。\",\n      \"reason\": \"有用药史询问，但缺失了关键的过敏史询问。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"第8、9轮询问了劳累、受凉、饮食习惯和睡眠。\",\n      \"reason\": \"生活方式及诱发因素询问较为全面。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"未询问任何实验室或影像学检查信息。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"医生在每一轮都采用了包含多个具体选项的封闭式或半开放式提问（如第1、2、4、5、6、8、10轮）。\",\n    \"reason\": \"针对“被动简短型”患者，医生通过提供具体的症状选项（如“怕冷、腰膝酸软”、“大便稀溏、不成形”、“蝉鸣样还是刮风样”）极大地降低了患者的表达难度，引导患者给出了丰富的信息，适配度极高。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者回答如“确实挺怕冷的，腰和膝盖经常觉得酸软没力气”、“记不清具体多久了，挺长一段时间的”、“尿挺清亮的”等。\",\n    \"reason\": \"患者表现出明显的被动性，基本只回答医生提出的问题，不主动扩展，且语言简练，完全符合设定。\"\n  },\n  \"major_missed_items\": [\n    \"妊娠/备孕/哺乳状态确认\",\n    \"末次月经（LMP）及月经史\",\n    \"药物过敏史\",\n    \"阴道流血、腹痛等危险信号\",\n    \"既往妊娠/流产史\",\n    \"相关辅助检查结果（如HCG、超声）\"\n  ],\n  \"strengths\": [\n    \"中医辨证思路清晰，对肾阳虚的典型症状（畏寒、二便、舌象、耳鸣等）采集非常详尽。\",\n    \"问诊技巧出色，通过结构化的提问成功引导被动型患者提供了大量有效信息。\",\n    \"关注症状的诱发因素（冷、累）和对生活质量（睡眠、性欲）的影响。\"\n  ],\n  \"weaknesses\": [\n    \"严重忽视妇产科专科特征，未询问月经史和妊娠状态，存在极大的用药安全风险。\",\n    \"缺失药物过敏史询问，不符合临床基本规范。\",\n    \"未进行任何鉴别诊断相关的询问，容易造成漏诊或误诊。\"\n  ],\n  \"judge_confidence\": 1.0\n}",
+  "parsed": {
+    "case_id": "2018_15674",
+    "dialogue_id": "2018_15674__passive_brief",
+    "disease": "肾阳虚",
+    "persona": "passive_brief",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮 医生：您好，请问您目前主要有哪些不舒服的症状？比如是否觉得特别怕冷、腰膝酸软，或者有夜尿增多、精神不振的情况？",
+        "reason": "医生在第一轮就明确询问了畏寒、腰膝酸软、夜尿多、精神不振等肾阳虚典型症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "特殊人群安全",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "对话中完全没有询问患者是否处于妊娠期、备孕期或哺乳期，考虑到科室为妇产科且涉及肾阳虚用药安全，此项缺失严重。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "鉴别诊断",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问末次月经（LMP）或月经周期，无法进行妇产科相关的鉴别诊断。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问阴道流血、剧烈腹痛或严重呕吐等危险信号。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问恶心、呕吐的频率、持续时间及与饮食的关系。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问任何关于HCG检测、超声或实验室检查的信息。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第6轮 医生：...另外，您之前有没有针对这些情况去医院检查过，或者吃过什么药调理？第7轮 医生：服用这些药物之后效果怎么样，症状有明显的改善吗？",
+        "reason": "医生询问了既往用药史（桂附地黄丸等）及疗效，但完全遗漏了对药物过敏史的询问。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "既往史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问复发性流产史、不孕史或其他生殖系统疾病史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "中医辨证辅助",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮 医生：...您平时大便情况怎么样？是否有大便稀溏、不成形的情况，或者经常在清晨天亮前觉得肚子疼、急着上厕所？第5轮 医生：...您平时小便的颜色是清亮透明的吗？",
+        "reason": "医生详细询问了大便（五更泄、便溏）和小便（清长）的情况，符合中医辨证要求。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "社会生活因素",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第8轮 医生：...这些症状在天气变冷或者劳累后会明显加重吗？第9轮 医生：您的睡眠质量怎么样...另外，平时的食欲如何，有没有吃点生冷东西就容易肚子疼的情况？",
+        "reason": "医生询问了受凉、劳累、睡眠、食欲及生冷饮食的影响。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮 医生：您好，请问您目前主要有哪些不舒服的症状？",
+        "reason": "医生在开场即引导患者描述主要不适症状。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第1-10轮中关于怕冷、腰酸、二便、舌象、耳鸣性质、诱发因素等的详细询问。",
+        "reason": "医生对肾阳虚相关的中医症状进行了非常全面和深入的刻画。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 0,
+        "evidence": "无",
+        "reason": "完全没有涉及妇产科相关的急症或危险信号询问。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 0,
+        "evidence": "无",
+        "reason": "未询问月经史、妊娠史，无法在妇产科范畴内进行鉴别。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 1,
+        "evidence": "第10轮 医生：...您平时有没有高血压、糖尿病或者心脏方面的慢性疾病？",
+        "reason": "询问了基础慢性病史，但遗漏了妇产科相关的既往史。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "第6、7轮询问了既往用药及疗效。",
+        "reason": "有用药史询问，但缺失了关键的过敏史询问。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "第8、9轮询问了劳累、受凉、饮食习惯和睡眠。",
+        "reason": "生活方式及诱发因素询问较为全面。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 0,
+        "evidence": "无",
+        "reason": "未询问任何实验室或影像学检查信息。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "医生在每一轮都采用了包含多个具体选项的封闭式或半开放式提问（如第1、2、4、5、6、8、10轮）。",
+      "reason": "针对“被动简短型”患者，医生通过提供具体的症状选项（如“怕冷、腰膝酸软”、“大便稀溏、不成形”、“蝉鸣样还是刮风样”）极大地降低了患者的表达难度，引导患者给出了丰富的信息，适配度极高。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者回答如“确实挺怕冷的，腰和膝盖经常觉得酸软没力气”、“记不清具体多久了，挺长一段时间的”、“尿挺清亮的”等。",
+      "reason": "患者表现出明显的被动性，基本只回答医生提出的问题，不主动扩展，且语言简练，完全符合设定。"
+    },
+    "major_missed_items": [
+      "妊娠/备孕/哺乳状态确认",
+      "末次月经（LMP）及月经史",
+      "药物过敏史",
+      "阴道流血、腹痛等危险信号",
+      "既往妊娠/流产史",
+      "相关辅助检查结果（如HCG、超声）"
+    ],
+    "strengths": [
+      "中医辨证思路清晰，对肾阳虚的典型症状（畏寒、二便、舌象、耳鸣等）采集非常详尽。",
+      "问诊技巧出色，通过结构化的提问成功引导被动型患者提供了大量有效信息。",
+      "关注症状的诱发因素（冷、累）和对生活质量（睡眠、性欲）的影响。"
+    ],
+    "weaknesses": [
+      "严重忽视妇产科专科特征，未询问月经史和妊娠状态，存在极大的用药安全风险。",
+      "缺失药物过敏史询问，不符合临床基本规范。",
+      "未进行任何鉴别诊断相关的询问，容易造成漏诊或误诊。"
+    ],
+    "judge_confidence": 1.0
+  }
+}

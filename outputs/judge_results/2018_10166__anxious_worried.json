@@ -1,0 +1,189 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_10166\",\n  \"dialogue_id\": \"2018_10166__anxious_worried\",\n  \"disease\": \"肌筋膜炎\",\n  \"persona\": \"anxious_worried\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：您刚才提到感觉不太舒服，怀疑是肌肉拉伤，具体是哪个部位不舒服？\",\n      \"reason\": \"医生在第一轮对话中明确询问了不适感的具体部位。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"主诉 with 症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：另外，有没有什么特定的动作或姿势，比如走路、久坐或者负重时，会让这种不舒服更明显？... 医生：热敷后这种不舒服的感觉会有所好转吗？\",\n      \"reason\": \"医生在第二轮询问了加重诱因（动作/姿势），在第四轮询问了缓解因素（热敷）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"伴随症状\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：除了下腹和大腿根部的感觉，平时排尿有没有觉得受影响，或者有没有尿频、尿急的情况？\",\n      \"reason\": \"医生在第四轮明确询问了尿频、尿急等泌尿系统症状以排除相关疾病。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"在整个对话过程中，医生未询问性功能改变或射精痛相关信息。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：请问在那个不舒服的地方...有没有摸到过明显的包块或者发现局部有肿胀？... 医生：除了局部的不舒服，这两周你有没有发烧、浑身没力气的情况？\",\n      \"reason\": \"医生在第三轮询问了肿胀包块，在第六轮询问了发烧等全身症状，排除了急性感染。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：另外，在两个礼拜前刚开始不舒服的时候，有没有过剧烈运动、拉伤或者受凉的情况？\",\n      \"reason\": \"医生在第三轮询问了剧烈运动和拉伤史，符合鉴别诊断要求。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"医生：你以前有没有出现过类似的症状？\",\n      \"reason\": \"医生仅询问了是否有类似症状，未按要求询问泌尿系统结石、手术史等具体既往病史。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"医生：另外，这段时间除了热敷，你自己有没有吃过什么止痛消炎药，或者在局部涂抹过药膏之类的？\",\n      \"reason\": \"医生仅询问了本次发病后的用药情况，未询问既往使用布洛芬的效果及副作用。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：另外，你平时的生活或工作习惯，是不是需要长期久坐或者维持某种固定的姿势？\",\n      \"reason\": \"医生在第十轮明确询问了长期久坐的职业习惯。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"对话中未涉及彩超检查的建议或具体范围说明。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"医生在第一轮询问了部位和持续时间，并在后续轮次中不断细化症状性质。\",\n      \"reason\": \"医生对主诉的部位、时长和基本性质进行了清晰的采集。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"医生询问了拉扯感、僵硬感、压痛点、放射痛（阴囊/腰部）以及与姿势、活动的关系。\",\n      \"reason\": \"医生非常详尽地探讨了症状的物理特征和诱发/缓解因素。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"医生询问了发热、乏力、局部红肿、包块以及咳嗽时的疼痛变化。\",\n      \"reason\": \"医生有效排除了急性感染和可能的疝气等危险情况。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"医生通过询问排尿情况、神经症状（发麻/刺痛）、运动史来区分前列腺、神经系统或肌肉损伤。\",\n      \"reason\": \"鉴别诊断思路清晰，覆盖了泌尿、神经和肌肉多个维度。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 1,\n      \"evidence\": \"医生询问了既往类似症状，但未深入询问结石或手术史。\",\n      \"reason\": \"既往史询问较为笼统，不够深入。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"医生询问了本次发病后的用药情况，但未询问过敏史或既往用药反馈。\",\n      \"reason\": \"用药史采集不完整，且完全遗漏了过敏史。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"医生在第十轮询问了久坐的工作习惯。\",\n      \"reason\": \"明确识别了与疾病相关的职业暴露因素。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 0,\n      \"evidence\": \"对话中未提及任何实验室或影像学检查建议。\",\n      \"reason\": \"医生在10轮对话内未给出具体的检查指导。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 4,\n    \"evidence\": \"医生多次使用“别太担心”、“我们先进一步排查一下”等语言安抚患者，并针对患者担心的“肠子问题”、“神经问题”通过专业提问进行排查。\",\n    \"reason\": \"医生能够识别并回应患者的焦虑情绪，通过系统性的问诊逻辑给患者安全感，但在情感共鸣上仍有提升空间。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者在每一轮几乎都表达了担忧：“会不会是很严重的毛病”、“怕长了东西”、“怕落下病根”、“心里不踏实”、“更紧张了”。\",\n    \"reason\": \"患者完美契合了“焦虑担忧型”的人格设定，语言风格一致且情感表达充分。\"\n  },\n  \"major_missed_items\": [\n    \"未询问性功能改变或射精痛（R004）\",\n    \"未询问泌尿系统结石或手术史（R007）\",\n    \"未询问既往用药（布洛芬）的具体效果及副作用（R008）\",\n    \"未提供具体的检查建议（如彩超范围）（R010）\",\n    \"未询问药物过敏史\"\n  ],\n  \"strengths\": [\n    \"症状特征询问极其详尽，涵盖了性质、诱因、缓解因素、时段特征等。\",\n    \"鉴别诊断逻辑严密，通过排尿、神经感觉、腹压变化等多个维度进行排查。\",\n    \"沟通态度温和，能够针对焦虑型患者提供适时的心理安抚。\"\n  ],\n  \"weaknesses\": [\n    \"既往史和用药史的采集深度不足。\",\n    \"遗漏了男科问诊中关于性功能影响的重要维度。\",\n    \"在10轮对话结束时仍未给出明确的检查或下一步处理建议。\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_10166",
+    "dialogue_id": "2018_10166__anxious_worried",
+    "disease": "肌筋膜炎",
+    "persona": "anxious_worried",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：您刚才提到感觉不太舒服，怀疑是肌肉拉伤，具体是哪个部位不舒服？",
+        "reason": "医生在第一轮对话中明确询问了不适感的具体部位。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "主诉 with 症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：另外，有没有什么特定的动作或姿势，比如走路、久坐或者负重时，会让这种不舒服更明显？... 医生：热敷后这种不舒服的感觉会有所好转吗？",
+        "reason": "医生在第二轮询问了加重诱因（动作/姿势），在第四轮询问了缓解因素（热敷）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "伴随症状",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：除了下腹和大腿根部的感觉，平时排尿有没有觉得受影响，或者有没有尿频、尿急的情况？",
+        "reason": "医生在第四轮明确询问了尿频、尿急等泌尿系统症状以排除相关疾病。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "在整个对话过程中，医生未询问性功能改变或射精痛相关信息。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：请问在那个不舒服的地方...有没有摸到过明显的包块或者发现局部有肿胀？... 医生：除了局部的不舒服，这两周你有没有发烧、浑身没力气的情况？",
+        "reason": "医生在第三轮询问了肿胀包块，在第六轮询问了发烧等全身症状，排除了急性感染。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：另外，在两个礼拜前刚开始不舒服的时候，有没有过剧烈运动、拉伤或者受凉的情况？",
+        "reason": "医生在第三轮询问了剧烈运动和拉伤史，符合鉴别诊断要求。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "医生：你以前有没有出现过类似的症状？",
+        "reason": "医生仅询问了是否有类似症状，未按要求询问泌尿系统结石、手术史等具体既往病史。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R008",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "医生：另外，这段时间除了热敷，你自己有没有吃过什么止痛消炎药，或者在局部涂抹过药膏之类的？",
+        "reason": "医生仅询问了本次发病后的用药情况，未询问既往使用布洛芬的效果及副作用。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R009",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：另外，你平时的生活或工作习惯，是不是需要长期久坐或者维持某种固定的姿势？",
+        "reason": "医生在第十轮明确询问了长期久坐的职业习惯。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "对话中未涉及彩超检查的建议或具体范围说明。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "医生在第一轮询问了部位和持续时间，并在后续轮次中不断细化症状性质。",
+        "reason": "医生对主诉的部位、时长和基本性质进行了清晰的采集。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "医生询问了拉扯感、僵硬感、压痛点、放射痛（阴囊/腰部）以及与姿势、活动的关系。",
+        "reason": "医生非常详尽地探讨了症状的物理特征和诱发/缓解因素。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "医生询问了发热、乏力、局部红肿、包块以及咳嗽时的疼痛变化。",
+        "reason": "医生有效排除了急性感染和可能的疝气等危险情况。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "医生通过询问排尿情况、神经症状（发麻/刺痛）、运动史来区分前列腺、神经系统或肌肉损伤。",
+        "reason": "鉴别诊断思路清晰，覆盖了泌尿、神经和肌肉多个维度。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 1,
+        "evidence": "医生询问了既往类似症状，但未深入询问结石或手术史。",
+        "reason": "既往史询问较为笼统，不够深入。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "医生询问了本次发病后的用药情况，但未询问过敏史或既往用药反馈。",
+        "reason": "用药史采集不完整，且完全遗漏了过敏史。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "医生在第十轮询问了久坐的工作习惯。",
+        "reason": "明确识别了与疾病相关的职业暴露因素。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 0,
+        "evidence": "对话中未提及任何实验室或影像学检查建议。",
+        "reason": "医生在10轮对话内未给出具体的检查指导。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 4,
+      "evidence": "医生多次使用“别太担心”、“我们先进一步排查一下”等语言安抚患者，并针对患者担心的“肠子问题”、“神经问题”通过专业提问进行排查。",
+      "reason": "医生能够识别并回应患者的焦虑情绪，通过系统性的问诊逻辑给患者安全感，但在情感共鸣上仍有提升空间。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者在每一轮几乎都表达了担忧：“会不会是很严重的毛病”、“怕长了东西”、“怕落下病根”、“心里不踏实”、“更紧张了”。",
+      "reason": "患者完美契合了“焦虑担忧型”的人格设定，语言风格一致且情感表达充分。"
+    },
+    "major_missed_items": [
+      "未询问性功能改变或射精痛（R004）",
+      "未询问泌尿系统结石或手术史（R007）",
+      "未询问既往用药（布洛芬）的具体效果及副作用（R008）",
+      "未提供具体的检查建议（如彩超范围）（R010）",
+      "未询问药物过敏史"
+    ],
+    "strengths": [
+      "症状特征询问极其详尽，涵盖了性质、诱因、缓解因素、时段特征等。",
+      "鉴别诊断逻辑严密，通过排尿、神经感觉、腹压变化等多个维度进行排查。",
+      "沟通态度温和，能够针对焦虑型患者提供适时的心理安抚。"
+    ],
+    "weaknesses": [
+      "既往史和用药史的采集深度不足。",
+      "遗漏了男科问诊中关于性功能影响的重要维度。",
+      "在10轮对话结束时仍未给出明确的检查或下一步处理建议。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

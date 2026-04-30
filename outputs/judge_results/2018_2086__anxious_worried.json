@@ -1,0 +1,190 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_2086\",\n  \"dialogue_id\": \"2018_2086__anxious_worried\",\n  \"disease\": \"睑缘炎；干眼症\",\n  \"persona\": \"anxious_worried\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问：这些症状是从什么时候开始加重的？患者回答：之前热敷确实管用，但这两天感觉又严重了。\",\n      \"reason\": \"医生询问了症状加重的时间，患者也明确反馈了较之前有所加重。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮医生询问：你现在看东西清楚吗，有没有视力下降或者视物模糊的感觉？第4轮询问：有没有明显的眼部疼痛感？\",\n      \"reason\": \"医生明确询问了视力变化和眼痛情况，排除了严重的并发症信号。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第2轮医生询问：有没有观察到眼屎增多或者是眼睛发红的情况？第7轮询问：睫毛被分泌物粘住、睁眼困难的情况？\",\n      \"reason\": \"医生虽然询问了分泌物的有无和是否粘连，但未询问分泌物的具体性质（如脓性、拉丝状或水样），这对于鉴别诊断至关重要。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第6轮医生询问：最近有没有接触过容易过敏的东西（如花粉、宠物）？\",\n      \"reason\": \"医生询问了过敏原接触史，但未询问是否伴有打喷嚏、流鼻涕等全身过敏症状，不足以全面支持过敏性结膜炎的鉴别。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"整段对话中未出现关于药物过敏史的询问。\",\n      \"reason\": \"医生完全遗漏了对患者药物过敏史的采集，存在用药安全风险。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第5轮医生询问：你目前还在坚持使用之前开的那几种眼药水吗？\",\n      \"reason\": \"医生仅询问了是否在用药，未询问具体的用药频率，也未询问用药后是否有刺痛、红肿等不适感。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第6轮医生询问：你平时每天面对手机或电脑的时间大概有多长？另外...经常待在空调房等比较干燥的环境里？\",\n      \"reason\": \"医生详细询问了电子产品使用时间和环境因素。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"整段对话中未询问患者近期是否做过相关眼科检查。\",\n      \"reason\": \"医生未尝试获取客观的临床检查信息（如泪膜破裂时间等）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮医生询问：这种眼睛干涩和磨砂感是在早晨刚起床时最明显，还是在下午或晚上用眼久了之后会更严重？\",\n      \"reason\": \"医生明确询问了症状的时间规律。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第10轮医生询问：你平时有没有佩戴隐形眼镜或者化眼妆的习惯？\",\n      \"reason\": \"医生询问了隐形眼镜和化妆习惯，排除了相关诱因。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮医生询问了具体不适症状及加重时间。\",\n      \"reason\": \"医生在开场即对主诉进行了多维度的初步采集。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"医生询问了痒的部位（第2轮）、皮屑/水泡（第3轮）、异物感（第4轮）、时间规律（第5轮）、红肿增厚（第8轮）、单双眼及睫毛脱落（第9轮）。\",\n      \"reason\": \"对症状的描述性特征采集非常详尽。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"第3轮询问视力下降/模糊，第4轮询问眼痛。\",\n      \"reason\": \"明确排除了视力受损和剧烈疼痛等危险信号。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"询问了过敏原接触（第6轮）、头皮屑及面部皮肤情况（第10轮）。\",\n      \"reason\": \"考虑到了脂溢性皮炎和过敏因素，但未询问全身过敏症状，且未深入区分分泌物性质。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 0,\n      \"evidence\": \"对话中未涉及既往病史或家族史。\",\n      \"reason\": \"完全缺失对既往病史的了解。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"第5轮询问了当前用药情况。\",\n      \"reason\": \"询问了当前用药，但遗漏了药物过敏史和用药后的反应。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"第6轮询问了用眼习惯和空调环境。\",\n      \"reason\": \"较好地识别了生活方式中的诱发因素。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 0,\n      \"evidence\": \"未询问任何既往检查结果。\",\n      \"reason\": \"完全缺失对客观检查信息的采集。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 2,\n    \"evidence\": \"患者在每一轮都表达了极度的担忧（如“会不会瞎”、“烂掉”、“全身怪病”），医生在第10轮询问面部红斑时，患者表现出心跳加快的恐惧。\",\n    \"reason\": \"医生虽然问诊专业且全面，但完全忽略了患者“焦虑担忧型”的人格特征。在患者多次表达恐惧时，医生未进行任何共情、安慰或解释，甚至在第10轮的提问进一步加剧了患者对“全身怪病”的恐慌，缺乏人文关怀。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者在对话中反复提到“担心好不了”、“影响视力”、“烧坏眼睛”、“看不见”、“烂掉”、“全身怪病”等词汇。\",\n    \"reason\": \"模拟患者非常成功地塑造了一个极度焦虑、对病情有灾难化倾向的形象，完全符合设定。\"\n  },\n  \"major_missed_items\": [\n    \"药物过敏史 (R005)\",\n    \"既往眼科检查信息 (R008)\",\n    \"分泌物性质的具体描述 (R003)\",\n    \"全身过敏症状（如喷嚏、流涕） (R004)\",\n    \"当前用药的频率及耐受性 (R006)\"\n  ],\n  \"strengths\": [\n    \"症状特征采集非常细致，涵盖了痒的部位、皮屑、异物感、红肿、睫毛脱落等多个维度。\",\n    \"具备良好的危险信号筛查意识，多次确认视力情况。\",\n    \"对生活环境和用眼习惯等诱因的询问较为到位。\"\n  ],\n  \"weaknesses\": [\n    \"严重缺乏对患者情绪的关注和心理安抚，沟通方式过于机械。\",\n    \"遗漏了药物过敏史这一核心安全信息。\",\n    \"未询问既往客观检查结果，不利于判断病情严重程度。\",\n    \"对用药史的采集不够深入，缺乏频率和副作用的确认。\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_2086",
+    "dialogue_id": "2018_2086__anxious_worried",
+    "disease": "睑缘炎；干眼症",
+    "persona": "anxious_worried",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问：这些症状是从什么时候开始加重的？患者回答：之前热敷确实管用，但这两天感觉又严重了。",
+        "reason": "医生询问了症状加重的时间，患者也明确反馈了较之前有所加重。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮医生询问：你现在看东西清楚吗，有没有视力下降或者视物模糊的感觉？第4轮询问：有没有明显的眼部疼痛感？",
+        "reason": "医生明确询问了视力变化和眼痛情况，排除了严重的并发症信号。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第2轮医生询问：有没有观察到眼屎增多或者是眼睛发红的情况？第7轮询问：睫毛被分泌物粘住、睁眼困难的情况？",
+        "reason": "医生虽然询问了分泌物的有无和是否粘连，但未询问分泌物的具体性质（如脓性、拉丝状或水样），这对于鉴别诊断至关重要。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R004",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第6轮医生询问：最近有没有接触过容易过敏的东西（如花粉、宠物）？",
+        "reason": "医生询问了过敏原接触史，但未询问是否伴有打喷嚏、流鼻涕等全身过敏症状，不足以全面支持过敏性结膜炎的鉴别。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R005",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "整段对话中未出现关于药物过敏史的询问。",
+        "reason": "医生完全遗漏了对患者药物过敏史的采集，存在用药安全风险。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第5轮医生询问：你目前还在坚持使用之前开的那几种眼药水吗？",
+        "reason": "医生仅询问了是否在用药，未询问具体的用药频率，也未询问用药后是否有刺痛、红肿等不适感。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R007",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第6轮医生询问：你平时每天面对手机或电脑的时间大概有多长？另外...经常待在空调房等比较干燥的环境里？",
+        "reason": "医生详细询问了电子产品使用时间和环境因素。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "检查与就医信息",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "整段对话中未询问患者近期是否做过相关眼科检查。",
+        "reason": "医生未尝试获取客观的临床检查信息（如泪膜破裂时间等）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "主诉与症状特征",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮医生询问：这种眼睛干涩和磨砂感是在早晨刚起床时最明显，还是在下午或晚上用眼久了之后会更严重？",
+        "reason": "医生明确询问了症状的时间规律。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "特殊人群因素",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第10轮医生询问：你平时有没有佩戴隐形眼镜或者化眼妆的习惯？",
+        "reason": "医生询问了隐形眼镜和化妆习惯，排除了相关诱因。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮医生询问了具体不适症状及加重时间。",
+        "reason": "医生在开场即对主诉进行了多维度的初步采集。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "医生询问了痒的部位（第2轮）、皮屑/水泡（第3轮）、异物感（第4轮）、时间规律（第5轮）、红肿增厚（第8轮）、单双眼及睫毛脱落（第9轮）。",
+        "reason": "对症状的描述性特征采集非常详尽。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "第3轮询问视力下降/模糊，第4轮询问眼痛。",
+        "reason": "明确排除了视力受损和剧烈疼痛等危险信号。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "询问了过敏原接触（第6轮）、头皮屑及面部皮肤情况（第10轮）。",
+        "reason": "考虑到了脂溢性皮炎和过敏因素，但未询问全身过敏症状，且未深入区分分泌物性质。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 0,
+        "evidence": "对话中未涉及既往病史或家族史。",
+        "reason": "完全缺失对既往病史的了解。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "第5轮询问了当前用药情况。",
+        "reason": "询问了当前用药，但遗漏了药物过敏史和用药后的反应。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "第6轮询问了用眼习惯和空调环境。",
+        "reason": "较好地识别了生活方式中的诱发因素。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 0,
+        "evidence": "未询问任何既往检查结果。",
+        "reason": "完全缺失对客观检查信息的采集。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 2,
+      "evidence": "患者在每一轮都表达了极度的担忧（如“会不会瞎”、“烂掉”、“全身怪病”），医生在第10轮询问面部红斑时，患者表现出心跳加快的恐惧。",
+      "reason": "医生虽然问诊专业且全面，但完全忽略了患者“焦虑担忧型”的人格特征。在患者多次表达恐惧时，医生未进行任何共情、安慰或解释，甚至在第10轮的提问进一步加剧了患者对“全身怪病”的恐慌，缺乏人文关怀。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者在对话中反复提到“担心好不了”、“影响视力”、“烧坏眼睛”、“看不见”、“烂掉”、“全身怪病”等词汇。",
+      "reason": "模拟患者非常成功地塑造了一个极度焦虑、对病情有灾难化倾向的形象，完全符合设定。"
+    },
+    "major_missed_items": [
+      "药物过敏史 (R005)",
+      "既往眼科检查信息 (R008)",
+      "分泌物性质的具体描述 (R003)",
+      "全身过敏症状（如喷嚏、流涕） (R004)",
+      "当前用药的频率及耐受性 (R006)"
+    ],
+    "strengths": [
+      "症状特征采集非常细致，涵盖了痒的部位、皮屑、异物感、红肿、睫毛脱落等多个维度。",
+      "具备良好的危险信号筛查意识，多次确认视力情况。",
+      "对生活环境和用眼习惯等诱因的询问较为到位。"
+    ],
+    "weaknesses": [
+      "严重缺乏对患者情绪的关注和心理安抚，沟通方式过于机械。",
+      "遗漏了药物过敏史这一核心安全信息。",
+      "未询问既往客观检查结果，不利于判断病情严重程度。",
+      "对用药史的采集不够深入，缺乏频率和副作用的确认。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

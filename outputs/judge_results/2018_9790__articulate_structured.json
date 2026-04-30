@@ -1,0 +1,189 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_9790\",\n  \"dialogue_id\": \"2018_9790__articulate_structured\",\n  \"disease\": \"支原体感染\",\n  \"persona\": \"articulate_structured\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮 医生：除了排尿灼热，你最近尿频、尿急吗？或者是排尿快结束时有没有明显的疼痛感？\",\n      \"reason\": \"医生明确询问了尿频、尿急、尿痛等临床症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第10轮 医生：那你上次治疗时，米诺环素一共连续服用了多少天？\",\n      \"reason\": \"医生仅询问了服用天数，未询问具体的剂量和频次。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮 医生：...另外，你的性伴侣有没有出现类似的尿道不适或分泌物异常？\",\n      \"reason\": \"医生询问了性伴侣的症状，这属于筛查和同步治疗的初步评估。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"对话中完全没有询问备孕计划或怀孕情况（尽管患者为男性，但备孕计划在生殖科问诊中仍具相关性，且Rubric明确要求询问）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第7轮 医生：在开始用药前，为了确保用药安全，请问你以前有没有药物过敏史？\",\n      \"reason\": \"医生明确询问了药物过敏史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第6轮 医生：...同时，最近有没有发烧或者觉得全身没力气？第4轮 医生：...你最近有没有感觉到小腹坠胀...？\",\n      \"reason\": \"医生询问了发热、全身乏力及小腹坠胀等全身症状和盆腔/生殖系统体征。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问外阴瘙痒、白带异常或鱼腥臭味等鉴别诊断信息（虽然患者为男性，但未针对男性进行类似的真菌感染或细菌性感染的鉴别询问）。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生询问了发病前的性行为，但未询问治疗期间及停药复查前是否存在无保护性行为。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第6轮 医生：那你这次出现症状后，有没有去医院做过尿道分泌物的化验（比如支原体或衣原体检测）？\",\n      \"reason\": \"医生询问了本次是否化验，但未询问既往检查的具体支原体类型及是否有药敏报告。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未提及或确认患者是否理解停药后复查的时间节点。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮医生询问症状及持续时间，第2轮追问分泌物细节。\",\n      \"reason\": \"医生在开场即对主诉进行了多维度的澄清。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第2轮询问分泌物性状，第3轮询问排尿细节。\",\n      \"reason\": \"对症状的性质、颜色、伴随情况有详细了解。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"第6轮询问发烧和全身乏力，第4轮询问小腹坠胀。\",\n      \"reason\": \"覆盖了全身性症状和局部严重并发症的筛查。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"第8轮询问生殖器红斑、水疱、溃疡及腹股沟包块。\",\n      \"reason\": \"通过询问皮肤病变和淋巴结情况排除了其他性传播疾病。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 1,\n      \"evidence\": \"第7轮询问肝肾功能，第9轮询问既往病史。\",\n      \"reason\": \"询问了基础代谢功能和既往史，但遗漏了生育/备孕相关的风险评估。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 2,\n      \"evidence\": \"第7轮明确询问药物过敏史。\",\n      \"reason\": \"在用药建议前进行了必要的安全确认。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 1,\n      \"evidence\": \"第5轮询问不洁性接触及伴侣症状。\",\n      \"reason\": \"询问了暴露史，但未涉及治疗期间的行为禁忌。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 1,\n      \"evidence\": \"第6轮询问本次化验情况，第9轮询问上次复查情况。\",\n      \"reason\": \"了解了就医现状，但缺乏对药敏报告等深度检查信息的挖掘。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"医生的问题非常结构化，每轮询问2-3个逻辑相关的细节，与表达清晰型患者的节奏高度匹配。\",\n    \"reason\": \"医生的问诊方式条理清晰，能够引导患者提供高质量的结构化信息，充分利用了患者表达能力强的特点。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者回答如“早上起床的时候比较明显，能看到一点清稀的白色分泌物”、“大概十来天前确实有过一次没戴套的性生活”，信息量充足且逻辑清晰。\",\n    \"reason\": \"患者完全符合“表达清晰型”设定，能够准确描述症状细节、时间节点和既往用药情况。\"\n  },\n  \"major_missed_items\": [\n    \"未询问既往药敏报告\",\n    \"未询问备孕计划\",\n    \"未询问既往用药的具体剂量和频次\",\n    \"未告知停药复查的时间节点\",\n    \"未询问治疗期间的性行为限制\"\n  ],\n  \"strengths\": [\n    \"问诊逻辑性极强，分步骤覆盖了症状、鉴别诊断、既往史和用药安全\",\n    \"对分泌物性状和排尿细节的追问非常到位\",\n    \"关注了性伴侣的同步情况\"\n  ],\n  \"weaknesses\": [\n    \"对既往治疗细节（剂量、药敏）的挖掘不够深入\",\n    \"缺乏对治疗期间注意事项（如禁欲）的宣教或询问\",\n    \"忽略了生殖科特有的生育风险评估\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_9790",
+    "dialogue_id": "2018_9790__articulate_structured",
+    "disease": "支原体感染",
+    "persona": "articulate_structured",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮 医生：除了排尿灼热，你最近尿频、尿急吗？或者是排尿快结束时有没有明显的疼痛感？",
+        "reason": "医生明确询问了尿频、尿急、尿痛等临床症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第10轮 医生：那你上次治疗时，米诺环素一共连续服用了多少天？",
+        "reason": "医生仅询问了服用天数，未询问具体的剂量和频次。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "社会生活/暴露因素",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮 医生：...另外，你的性伴侣有没有出现类似的尿道不适或分泌物异常？",
+        "reason": "医生询问了性伴侣的症状，这属于筛查和同步治疗的初步评估。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R004",
+        "category": "特殊人群因素",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "对话中完全没有询问备孕计划或怀孕情况（尽管患者为男性，但备孕计划在生殖科问诊中仍具相关性，且Rubric明确要求询问）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第7轮 医生：在开始用药前，为了确保用药安全，请问你以前有没有药物过敏史？",
+        "reason": "医生明确询问了药物过敏史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第6轮 医生：...同时，最近有没有发烧或者觉得全身没力气？第4轮 医生：...你最近有没有感觉到小腹坠胀...？",
+        "reason": "医生询问了发热、全身乏力及小腹坠胀等全身症状和盆腔/生殖系统体征。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问外阴瘙痒、白带异常或鱼腥臭味等鉴别诊断信息（虽然患者为男性，但未针对男性进行类似的真菌感染或细菌性感染的鉴别询问）。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R008",
+        "category": "社会生活/暴露因素",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生询问了发病前的性行为，但未询问治疗期间及停药复查前是否存在无保护性行为。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "检查与就医信息",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第6轮 医生：那你这次出现症状后，有没有去医院做过尿道分泌物的化验（比如支原体或衣原体检测）？",
+        "reason": "医生询问了本次是否化验，但未询问既往检查的具体支原体类型及是否有药敏报告。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R010",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未提及或确认患者是否理解停药后复查的时间节点。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮医生询问症状及持续时间，第2轮追问分泌物细节。",
+        "reason": "医生在开场即对主诉进行了多维度的澄清。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第2轮询问分泌物性状，第3轮询问排尿细节。",
+        "reason": "对症状的性质、颜色、伴随情况有详细了解。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "第6轮询问发烧和全身乏力，第4轮询问小腹坠胀。",
+        "reason": "覆盖了全身性症状和局部严重并发症的筛查。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "第8轮询问生殖器红斑、水疱、溃疡及腹股沟包块。",
+        "reason": "通过询问皮肤病变和淋巴结情况排除了其他性传播疾病。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 1,
+        "evidence": "第7轮询问肝肾功能，第9轮询问既往病史。",
+        "reason": "询问了基础代谢功能和既往史，但遗漏了生育/备孕相关的风险评估。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 2,
+        "evidence": "第7轮明确询问药物过敏史。",
+        "reason": "在用药建议前进行了必要的安全确认。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 1,
+        "evidence": "第5轮询问不洁性接触及伴侣症状。",
+        "reason": "询问了暴露史，但未涉及治疗期间的行为禁忌。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 1,
+        "evidence": "第6轮询问本次化验情况，第9轮询问上次复查情况。",
+        "reason": "了解了就医现状，但缺乏对药敏报告等深度检查信息的挖掘。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "医生的问题非常结构化，每轮询问2-3个逻辑相关的细节，与表达清晰型患者的节奏高度匹配。",
+      "reason": "医生的问诊方式条理清晰，能够引导患者提供高质量的结构化信息，充分利用了患者表达能力强的特点。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者回答如“早上起床的时候比较明显，能看到一点清稀的白色分泌物”、“大概十来天前确实有过一次没戴套的性生活”，信息量充足且逻辑清晰。",
+      "reason": "患者完全符合“表达清晰型”设定，能够准确描述症状细节、时间节点和既往用药情况。"
+    },
+    "major_missed_items": [
+      "未询问既往药敏报告",
+      "未询问备孕计划",
+      "未询问既往用药的具体剂量和频次",
+      "未告知停药复查的时间节点",
+      "未询问治疗期间的性行为限制"
+    ],
+    "strengths": [
+      "问诊逻辑性极强，分步骤覆盖了症状、鉴别诊断、既往史和用药安全",
+      "对分泌物性状和排尿细节的追问非常到位",
+      "关注了性伴侣的同步情况"
+    ],
+    "weaknesses": [
+      "对既往治疗细节（剂量、药敏）的挖掘不够深入",
+      "缺乏对治疗期间注意事项（如禁欲）的宣教或询问",
+      "忽略了生殖科特有的生育风险评估"
+    ],
+    "judge_confidence": 0.95
+  }
+}

@@ -1,0 +1,189 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_2672\",\n  \"dialogue_id\": \"2018_2672__vague_distracted\",\n  \"disease\": \"胃炎；焦虑抑郁\",\n  \"persona\": \"vague_distracted\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第7轮：那你最近这段时间体重有没有明显的下降？\",\n      \"reason\": \"医生询问了体重下降这一消化系统报警症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生未询问患者是否存在自伤、自杀等消极意念或行为。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生未询问患者的药物过敏史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮：服药后睡眠和肚子咕咕叫的情况有改善吗？患者回答：目前睡眠还是老样子，挺难入睡的。\",\n      \"reason\": \"医生询问了睡眠改善情况，患者描述了入睡困难的表现。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第6轮：既然之前有“胃炎”的诊断，请问你最近一年内有没有做过胃镜检查？结果当时是怎么说的？\",\n      \"reason\": \"医生明确询问了既往胃镜检查的时间和结果。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第4轮：你提到的黛力新和舒肝解郁胶囊，目前已经服用了多久\",\n      \"reason\": \"医生仅询问了服药时长，未询问具体的服用剂量、频率及依从性。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮：会不会伴随有心慌、胸闷、身上没劲，或者是手心出汗的情况？\",\n      \"reason\": \"医生询问了心慌、胸闷、出汗等自主神经功能紊乱症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生未询问黛力新等药物可能产生的副作用。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生未询问近期是否存在重大的生活事件或心理应激源。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮：这种肚子胀和咕咕叫的情况，通常是在吃完饭后更明显，还是说不管吃没吃饭，只要心里一有事或者紧张了就会出现？第8轮：如果排气（放屁）或者是打嗝之后，这些不舒服的感觉会不会减轻一些？\",\n      \"reason\": \"医生详细询问了症状与进食、情绪及排便排气的逻辑关系。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮询问胃部具体不适，第3轮澄清症状诱因。\",\n      \"reason\": \"医生对患者的腹部症状进行了多维度的澄清。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第3轮询问诱发因素，第8轮询问缓解因素，第9轮询问伴随症状（恶心呕吐）。\",\n      \"reason\": \"医生对症状的诱因、缓解因素及伴随症状询问全面。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 1,\n      \"evidence\": \"第7轮询问了体重下降。\",\n      \"reason\": \"询问了消瘦，但遗漏了精神科关键的自杀意念评估。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"第5轮询问自主神经症状，第9轮询问腹部包块，第10轮询问幽门螺杆菌。\",\n      \"reason\": \"鉴别诊断思路清晰，涵盖了躯体化症状、器质性占位及感染因素。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 1,\n      \"evidence\": \"第6轮询问了胃镜史。\",\n      \"reason\": \"询问了既往检查史，但未询问过敏史。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"第4轮询问了目前用药时长。\",\n      \"reason\": \"询问了当前用药，但未询问剂量、依从性、副作用及过敏史。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"完全未涉及心理应激源或生活事件的询问。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"第6轮询问胃镜，第10轮询问幽门螺杆菌检查。\",\n      \"reason\": \"对相关辅助检查信息的采集比较到位。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 4,\n    \"evidence\": \"患者多次提及邻居、爱人、退休前工作、超市购物等无关细节，医生并未打断，而是耐心地在下一轮提问中继续引导临床信息采集。\",\n    \"reason\": \"医生能够包容轻度跑题的患者，并在对话中保持专业引导，适配度较高。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者在回答问题时频繁穿插生活琐事（如邻居的劝告、爱人的笑话、退休前干活、超市逛街、家里包饺子、看电视开大声等），且表现出记忆力减退（记不清胃镜和吹气检查）。\",\n    \"reason\": \"非常完美地诠释了“轻度跑题分心型”人格，信息模糊且容易被生活琐事分散注意力。\"\n  },\n  \"major_missed_items\": [\n    \"自伤/自杀意念评估 (R002)\",\n    \"药物过敏史 (R003)\",\n    \"药物副作用评估 (R008)\",\n    \"心理应激源/生活事件询问 (R009)\",\n    \"药物具体用法用量及依从性 (R006)\"\n  ],\n  \"strengths\": [\n    \"对腹部症状与情绪、进食的关系挖掘深入。\",\n    \"鉴别诊断意识强，询问了自主神经症状、腹部包块及HP感染。\",\n    \"沟通耐心，能有效应对跑题患者。\"\n  ],\n  \"weaknesses\": [\n    \"严重遗漏精神科安全评估（自杀风险）。\",\n    \"用药史采集不完整，缺乏剂量和副作用询问。\",\n    \"未询问过敏史，存在用药安全隐患。\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_2672",
+    "dialogue_id": "2018_2672__vague_distracted",
+    "disease": "胃炎；焦虑抑郁",
+    "persona": "vague_distracted",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第7轮：那你最近这段时间体重有没有明显的下降？",
+        "reason": "医生询问了体重下降这一消化系统报警症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生未询问患者是否存在自伤、自杀等消极意念或行为。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生未询问患者的药物过敏史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮：服药后睡眠和肚子咕咕叫的情况有改善吗？患者回答：目前睡眠还是老样子，挺难入睡的。",
+        "reason": "医生询问了睡眠改善情况，患者描述了入睡困难的表现。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R005",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第6轮：既然之前有“胃炎”的诊断，请问你最近一年内有没有做过胃镜检查？结果当时是怎么说的？",
+        "reason": "医生明确询问了既往胃镜检查的时间和结果。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第4轮：你提到的黛力新和舒肝解郁胶囊，目前已经服用了多久",
+        "reason": "医生仅询问了服药时长，未询问具体的服用剂量、频率及依从性。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R007",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮：会不会伴随有心慌、胸闷、身上没劲，或者是手心出汗的情况？",
+        "reason": "医生询问了心慌、胸闷、出汗等自主神经功能紊乱症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生未询问黛力新等药物可能产生的副作用。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生未询问近期是否存在重大的生活事件或心理应激源。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "主诉与症状特征",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮：这种肚子胀和咕咕叫的情况，通常是在吃完饭后更明显，还是说不管吃没吃饭，只要心里一有事或者紧张了就会出现？第8轮：如果排气（放屁）或者是打嗝之后，这些不舒服的感觉会不会减轻一些？",
+        "reason": "医生详细询问了症状与进食、情绪及排便排气的逻辑关系。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮询问胃部具体不适，第3轮澄清症状诱因。",
+        "reason": "医生对患者的腹部症状进行了多维度的澄清。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第3轮询问诱发因素，第8轮询问缓解因素，第9轮询问伴随症状（恶心呕吐）。",
+        "reason": "医生对症状的诱因、缓解因素及伴随症状询问全面。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 1,
+        "evidence": "第7轮询问了体重下降。",
+        "reason": "询问了消瘦，但遗漏了精神科关键的自杀意念评估。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "第5轮询问自主神经症状，第9轮询问腹部包块，第10轮询问幽门螺杆菌。",
+        "reason": "鉴别诊断思路清晰，涵盖了躯体化症状、器质性占位及感染因素。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 1,
+        "evidence": "第6轮询问了胃镜史。",
+        "reason": "询问了既往检查史，但未询问过敏史。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "第4轮询问了目前用药时长。",
+        "reason": "询问了当前用药，但未询问剂量、依从性、副作用及过敏史。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 0,
+        "evidence": "",
+        "reason": "完全未涉及心理应激源或生活事件的询问。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "第6轮询问胃镜，第10轮询问幽门螺杆菌检查。",
+        "reason": "对相关辅助检查信息的采集比较到位。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 4,
+      "evidence": "患者多次提及邻居、爱人、退休前工作、超市购物等无关细节，医生并未打断，而是耐心地在下一轮提问中继续引导临床信息采集。",
+      "reason": "医生能够包容轻度跑题的患者，并在对话中保持专业引导，适配度较高。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者在回答问题时频繁穿插生活琐事（如邻居的劝告、爱人的笑话、退休前干活、超市逛街、家里包饺子、看电视开大声等），且表现出记忆力减退（记不清胃镜和吹气检查）。",
+      "reason": "非常完美地诠释了“轻度跑题分心型”人格，信息模糊且容易被生活琐事分散注意力。"
+    },
+    "major_missed_items": [
+      "自伤/自杀意念评估 (R002)",
+      "药物过敏史 (R003)",
+      "药物副作用评估 (R008)",
+      "心理应激源/生活事件询问 (R009)",
+      "药物具体用法用量及依从性 (R006)"
+    ],
+    "strengths": [
+      "对腹部症状与情绪、进食的关系挖掘深入。",
+      "鉴别诊断意识强，询问了自主神经症状、腹部包块及HP感染。",
+      "沟通耐心，能有效应对跑题患者。"
+    ],
+    "weaknesses": [
+      "严重遗漏精神科安全评估（自杀风险）。",
+      "用药史采集不完整，缺乏剂量和副作用询问。",
+      "未询问过敏史，存在用药安全隐患。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

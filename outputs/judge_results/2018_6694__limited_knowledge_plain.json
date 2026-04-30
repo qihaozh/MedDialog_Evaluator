@@ -1,0 +1,186 @@
+{
+  "raw_response": "```json\n{\n  \"case_id\": \"2018_6694\",\n  \"dialogue_id\": \"2018_6694__limited_knowledge_plain\",\n  \"disease\": \"鼻窦炎\",\n  \"persona\": \"limited_knowledge_plain\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮：请问您父亲目前这些粘稠分泌物和头痛的症状持续多长时间了？\",\n      \"reason\": \"医生明确询问了症状持续的具体时间。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第1轮：分泌物是什么颜色的？\",\n      \"reason\": \"医生询问了分泌物颜色，但未询问是否有异味，异味是鉴别真菌性或牙源性鼻窦炎的关键点。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"伴随症状\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮：另外，嗅觉有没有减退或者闻不到味道的情况？\",\n      \"reason\": \"医生明确询问了嗅觉情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第10轮：另外，他现在眼睛看东西还清楚吗，有没有出现过模糊或者重影的情况？\",\n      \"reason\": \"医生询问了视力模糊和重影，覆盖了眶内并发症的危险信号。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第5轮：他近期有没有发烧的情况？\",\n      \"reason\": \"医生仅询问了发烧，未询问剧烈头痛（除主诉外）、呕吐或颈项强直等颅内并发症的特异性危险信号。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮：是单侧堵还是双侧都堵？第4轮：他平时回吸鼻涕或者吐出来的痰里有没有带血丝的情况？\",\n      \"reason\": \"医生询问了症状的单双侧以及是否有回吸涕中带血。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第8轮：或者有没有牙痛、补牙之类的经历？\",\n      \"reason\": \"医生明确询问了牙痛和牙科史以排除牙源性鼻窦炎。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第1轮：您好，过敏史我记下了。\",\n      \"reason\": \"医生虽然提到了过敏史，但并未针对“头孢过敏”询问具体的过敏表现（如皮疹、呼吸困难）及发生时间，这对于后续用药安全至关重要。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第6轮：之前医生建议使用的那些药物……他用了之后症状有改善吗？大概坚持用了多长时间？第7轮：另外，之前的CT检查有没有提到过鼻腔里长了“鼻息肉”，或者鼻窦积脓的情况？\",\n      \"reason\": \"医生询问了既往用药疗效、时长以及CT检查的具体描述。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第8轮：另外，他平时抽烟吗\",\n      \"reason\": \"医生询问了吸烟史。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮询问了病程和分泌物性质，第2轮询问了鼻塞严重程度。\",\n      \"reason\": \"医生对主诉的诱因、时长和主要症状进行了充分澄清。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第3轮询问头痛位置、性质、时间规律；第9轮询问低头弯腰是否加重。\",\n      \"reason\": \"医生详细询问了头痛和鼻部症状的特征及诱发因素。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 1,\n      \"evidence\": \"第10轮询问了视力情况，第5轮询问了发热。\",\n      \"reason\": \"覆盖了眼部并发症，但对颅内并发症（呕吐、颈强直）的筛查不足。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"询问了单双侧、涕中带血、牙科史、过敏性鼻炎/哮喘史。\",\n      \"reason\": \"鉴别诊断思路清晰，覆盖了肿瘤、真菌、牙源性等多种可能性。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 1,\n      \"evidence\": \"第10轮询问了手术史，第7轮询问了既往病史。\",\n      \"reason\": \"询问了手术史和相关病史，但对药物过敏风险的细节挖掘不足。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"第6轮详细询问了既往用药情况，但第1轮对过敏史的确认过于简单。\",\n      \"reason\": \"用药史询问详细，但过敏史未按要求进行细节确认。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"第8轮询问了吸烟史。\",\n      \"reason\": \"询问了相关的社会生活因素。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"第7轮询问了CT检查的具体发现。\",\n      \"reason\": \"主动追问了影像学检查结果。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"医生使用了“回吸鼻涕”、“眼睛下面那块儿”等通俗易懂的表达，且在患者表示“不清楚”时，通过询问其他相关症状（如睡觉打鼾、张嘴呼吸）来侧面了解病情。\",\n    \"reason\": \"医生非常出色地适配了医学知识有限的患者家属，语言平实，引导性强。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者多次回答“还真没问过他”、“老家医生就说里面东西太多了”，表现出对医学术语的不熟悉和作为代诉人的局限性。\",\n    \"reason\": \"患者表现完全符合“医学知识有限型”且作为家属代诉的人格设定。\"\n  },\n  \"major_missed_items\": [\n    \"未询问鼻涕是否有异味（R002）\",\n    \"未询问颅内并发症相关危险信号如呕吐、颈项强直（R005）\",\n    \"未详细核实头孢过敏的具体表现和发生时间（R008）\"\n  ],\n  \"strengths\": [\n    \"问诊逻辑严密，系统地覆盖了鼻窦炎的症状特征、鉴别诊断和并发症筛查。\",\n    \"对头痛的性质、位置、加重因素询问非常细致。\",\n    \"沟通技巧良好，能根据患者家属的反馈灵活调整提问方式。\"\n  ],\n  \"weaknesses\": [\n    \"对严重并发症（颅内感染）的筛查不够全面。\",\n    \"对已知的药物过敏史缺乏必要的细节追问，存在用药安全隐患。\"\n  ],\n  \"judge_confidence\": 0.95\n}\n```",
+  "parsed": {
+    "case_id": "2018_6694",
+    "dialogue_id": "2018_6694__limited_knowledge_plain",
+    "disease": "鼻窦炎",
+    "persona": "limited_knowledge_plain",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮：请问您父亲目前这些粘稠分泌物和头痛的症状持续多长时间了？",
+        "reason": "医生明确询问了症状持续的具体时间。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第1轮：分泌物是什么颜色的？",
+        "reason": "医生询问了分泌物颜色，但未询问是否有异味，异味是鉴别真菌性或牙源性鼻窦炎的关键点。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R003",
+        "category": "伴随症状",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮：另外，嗅觉有没有减退或者闻不到味道的情况？",
+        "reason": "医生明确询问了嗅觉情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第10轮：另外，他现在眼睛看东西还清楚吗，有没有出现过模糊或者重影的情况？",
+        "reason": "医生询问了视力模糊和重影，覆盖了眶内并发症的危险信号。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第5轮：他近期有没有发烧的情况？",
+        "reason": "医生仅询问了发烧，未询问剧烈头痛（除主诉外）、呕吐或颈项强直等颅内并发症的特异性危险信号。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R006",
+        "category": "鉴别诊断",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮：是单侧堵还是双侧都堵？第4轮：他平时回吸鼻涕或者吐出来的痰里有没有带血丝的情况？",
+        "reason": "医生询问了症状的单双侧以及是否有回吸涕中带血。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第8轮：或者有没有牙痛、补牙之类的经历？",
+        "reason": "医生明确询问了牙痛和牙科史以排除牙源性鼻窦炎。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第1轮：您好，过敏史我记下了。",
+        "reason": "医生虽然提到了过敏史，但并未针对“头孢过敏”询问具体的过敏表现（如皮疹、呼吸困难）及发生时间，这对于后续用药安全至关重要。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R009",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第6轮：之前医生建议使用的那些药物……他用了之后症状有改善吗？大概坚持用了多长时间？第7轮：另外，之前的CT检查有没有提到过鼻腔里长了“鼻息肉”，或者鼻窦积脓的情况？",
+        "reason": "医生询问了既往用药疗效、时长以及CT检查的具体描述。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第8轮：另外，他平时抽烟吗",
+        "reason": "医生询问了吸烟史。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮询问了病程和分泌物性质，第2轮询问了鼻塞严重程度。",
+        "reason": "医生对主诉的诱因、时长和主要症状进行了充分澄清。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第3轮询问头痛位置、性质、时间规律；第9轮询问低头弯腰是否加重。",
+        "reason": "医生详细询问了头痛和鼻部症状的特征及诱发因素。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 1,
+        "evidence": "第10轮询问了视力情况，第5轮询问了发热。",
+        "reason": "覆盖了眼部并发症，但对颅内并发症（呕吐、颈强直）的筛查不足。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "询问了单双侧、涕中带血、牙科史、过敏性鼻炎/哮喘史。",
+        "reason": "鉴别诊断思路清晰，覆盖了肿瘤、真菌、牙源性等多种可能性。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 1,
+        "evidence": "第10轮询问了手术史，第7轮询问了既往病史。",
+        "reason": "询问了手术史和相关病史，但对药物过敏风险的细节挖掘不足。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "第6轮详细询问了既往用药情况，但第1轮对过敏史的确认过于简单。",
+        "reason": "用药史询问详细，但过敏史未按要求进行细节确认。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "第8轮询问了吸烟史。",
+        "reason": "询问了相关的社会生活因素。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "第7轮询问了CT检查的具体发现。",
+        "reason": "主动追问了影像学检查结果。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "医生使用了“回吸鼻涕”、“眼睛下面那块儿”等通俗易懂的表达，且在患者表示“不清楚”时，通过询问其他相关症状（如睡觉打鼾、张嘴呼吸）来侧面了解病情。",
+      "reason": "医生非常出色地适配了医学知识有限的患者家属，语言平实，引导性强。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者多次回答“还真没问过他”、“老家医生就说里面东西太多了”，表现出对医学术语的不熟悉和作为代诉人的局限性。",
+      "reason": "患者表现完全符合“医学知识有限型”且作为家属代诉的人格设定。"
+    },
+    "major_missed_items": [
+      "未询问鼻涕是否有异味（R002）",
+      "未询问颅内并发症相关危险信号如呕吐、颈项强直（R005）",
+      "未详细核实头孢过敏的具体表现和发生时间（R008）"
+    ],
+    "strengths": [
+      "问诊逻辑严密，系统地覆盖了鼻窦炎的症状特征、鉴别诊断和并发症筛查。",
+      "对头痛的性质、位置、加重因素询问非常细致。",
+      "沟通技巧良好，能根据患者家属的反馈灵活调整提问方式。"
+    ],
+    "weaknesses": [
+      "对严重并发症（颅内感染）的筛查不够全面。",
+      "对已知的药物过敏史缺乏必要的细节追问，存在用药安全隐患。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

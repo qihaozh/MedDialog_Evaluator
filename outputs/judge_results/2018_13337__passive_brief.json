@@ -1,0 +1,186 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_13337\",\n  \"dialogue_id\": \"2018_13337__passive_brief\",\n  \"disease\": \"疳积\",\n  \"persona\": \"passive_brief\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮：比如食欲怎么样... 第2轮：平时孩子肚子胀吗\",\n      \"reason\": \"医生询问了食欲情况和腹胀症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮：最近体重有没有明显减轻？\",\n      \"reason\": \"医生明确询问了体重变化情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮：大便是否正常\",\n      \"reason\": \"医生询问了大便情况，患者回答大便比较干。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第6轮：近期有没有带他去查过肝功能或者做过腹部B超？\",\n      \"reason\": \"医生针对肝硬化病史询问了近期肝功能检查情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第6轮：系统记录中提到的肝硬化、肝坏死病史以及正在服用的恩替卡韦，是孩子本人的情况吗？\",\n      \"reason\": \"医生虽然确认了正在服用恩替卡韦，但未询问服药的依从性及具体剂量。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"对话中完全未提及头孢类药物过敏史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第9轮：平时有没有发现他牙龈容易出血，或者经常流鼻血的情况？\",\n      \"reason\": \"医生询问了出血倾向，但未询问精神萎靡、嗜睡或皮肤弹性等重症表现。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮：孩子平时在饮食上有什么偏好吗，比如特别爱吃肉、零食或者冷饮？\",\n      \"reason\": \"医生详细询问了患儿的饮食偏好。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第7轮：眼睛白眼球部分发黄吗？... 肚子... 像有积水那样... 第8轮：尿液颜色深吗，有没有像浓茶那样？\",\n      \"reason\": \"医生系统地询问了黄疸（眼黄、尿黄）和腹水症状，以鉴别肝病进展。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第6轮：近期有没有带他去查过肝功能或者做过腹部B超？\",\n      \"reason\": \"医生询问了除胆汁酸外的其他检查（肝功、B超）。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮询问食欲、大便、体重，第2轮询问持续时间。\",\n      \"reason\": \"医生在开场即对主诉进行了多维度的澄清。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第2轮询问腹胀、睡眠、手足心热；第3轮询问面色、舌苔、口臭。\",\n      \"reason\": \"对中医疳积的典型症状（面黄、苔厚、口臭、烦躁等）采集非常全面。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 1,\n      \"evidence\": \"第7轮询问腹水，第8轮询问浮肿，第9轮询问出血倾向。\",\n      \"reason\": \"覆盖了肝病相关的危险信号，但对营养不良相关的精神状态关注不足。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"第7、8轮针对肝硬化背景询问了黄疸、腹水、尿色等鉴别性症状。\",\n      \"reason\": \"鉴别诊断意识强，能结合既往史进行针对性问诊。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"第6轮核实肝硬化病史，第10轮询问母亲乙肝病史及体征（蜘蛛痣、肝掌）。\",\n      \"reason\": \"对既往史和家族史的核实非常到位。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"第5轮询问过往用药，第6轮核实恩替卡韦。\",\n      \"reason\": \"询问了当前和既往用药，但完全遗漏了病历中记录的头孢过敏史。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"第5轮询问饮食偏好（肉、零食、冷饮）。\",\n      \"reason\": \"饮食习惯问诊明确。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"第6轮询问肝功和B超，并得到了患者关于总胆汁酸高的反馈。\",\n      \"reason\": \"检查信息采集明确。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"医生在每一轮都采用了“多选一”或“举例式”的提问方式（如：比如食欲怎么样... 比如特别爱吃肉... 像浓茶那样）。\",\n    \"reason\": \"面对被动简短型患者，医生通过提供具体的选项和生动的描述引导患者回答，极大地提高了信息采集效率。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者回答始终简短，基本不主动扩充信息，仅针对医生的提问给出直接反馈。\",\n    \"reason\": \"完全符合被动简短型的人格设定。\"\n  },\n  \"major_missed_items\": [\n    \"未核实头孢类药物过敏史\",\n    \"未询问恩替卡韦的具体剂量和服药依从性\",\n    \"未询问患儿的精神状态（如萎靡、嗜睡）\"\n  ],\n  \"strengths\": [\n    \"中医辨证症状采集非常细致（面色、舌苔、口臭、手足心热等）\",\n    \"对肝硬化背景下的并发症风险（黄疸、腹水、出血倾向）有极强的筛查意识\",\n    \"提问方式非常适合被动型患者，沟通效率高\"\n  ],\n  \"weaknesses\": [\n    \"遗漏了重要的过敏史核实\",\n    \"对长期抗病毒治疗的规范性（剂量、依从性）缺乏核实\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_13337",
+    "dialogue_id": "2018_13337__passive_brief",
+    "disease": "疳积",
+    "persona": "passive_brief",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮：比如食欲怎么样... 第2轮：平时孩子肚子胀吗",
+        "reason": "医生询问了食欲情况和腹胀症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮：最近体重有没有明显减轻？",
+        "reason": "医生明确询问了体重变化情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮：大便是否正常",
+        "reason": "医生询问了大便情况，患者回答大便比较干。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "既往史/家族史",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第6轮：近期有没有带他去查过肝功能或者做过腹部B超？",
+        "reason": "医生针对肝硬化病史询问了近期肝功能检查情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第6轮：系统记录中提到的肝硬化、肝坏死病史以及正在服用的恩替卡韦，是孩子本人的情况吗？",
+        "reason": "医生虽然确认了正在服用恩替卡韦，但未询问服药的依从性及具体剂量。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R006",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "对话中完全未提及头孢类药物过敏史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第9轮：平时有没有发现他牙龈容易出血，或者经常流鼻血的情况？",
+        "reason": "医生询问了出血倾向，但未询问精神萎靡、嗜睡或皮肤弹性等重症表现。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R008",
+        "category": "社会生活/暴露因素",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮：孩子平时在饮食上有什么偏好吗，比如特别爱吃肉、零食或者冷饮？",
+        "reason": "医生详细询问了患儿的饮食偏好。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "鉴别诊断",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第7轮：眼睛白眼球部分发黄吗？... 肚子... 像有积水那样... 第8轮：尿液颜色深吗，有没有像浓茶那样？",
+        "reason": "医生系统地询问了黄疸（眼黄、尿黄）和腹水症状，以鉴别肝病进展。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第6轮：近期有没有带他去查过肝功能或者做过腹部B超？",
+        "reason": "医生询问了除胆汁酸外的其他检查（肝功、B超）。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮询问食欲、大便、体重，第2轮询问持续时间。",
+        "reason": "医生在开场即对主诉进行了多维度的澄清。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第2轮询问腹胀、睡眠、手足心热；第3轮询问面色、舌苔、口臭。",
+        "reason": "对中医疳积的典型症状（面黄、苔厚、口臭、烦躁等）采集非常全面。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 1,
+        "evidence": "第7轮询问腹水，第8轮询问浮肿，第9轮询问出血倾向。",
+        "reason": "覆盖了肝病相关的危险信号，但对营养不良相关的精神状态关注不足。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "第7、8轮针对肝硬化背景询问了黄疸、腹水、尿色等鉴别性症状。",
+        "reason": "鉴别诊断意识强，能结合既往史进行针对性问诊。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "第6轮核实肝硬化病史，第10轮询问母亲乙肝病史及体征（蜘蛛痣、肝掌）。",
+        "reason": "对既往史和家族史的核实非常到位。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "第5轮询问过往用药，第6轮核实恩替卡韦。",
+        "reason": "询问了当前和既往用药，但完全遗漏了病历中记录的头孢过敏史。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "第5轮询问饮食偏好（肉、零食、冷饮）。",
+        "reason": "饮食习惯问诊明确。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "第6轮询问肝功和B超，并得到了患者关于总胆汁酸高的反馈。",
+        "reason": "检查信息采集明确。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "医生在每一轮都采用了“多选一”或“举例式”的提问方式（如：比如食欲怎么样... 比如特别爱吃肉... 像浓茶那样）。",
+      "reason": "面对被动简短型患者，医生通过提供具体的选项和生动的描述引导患者回答，极大地提高了信息采集效率。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者回答始终简短，基本不主动扩充信息，仅针对医生的提问给出直接反馈。",
+      "reason": "完全符合被动简短型的人格设定。"
+    },
+    "major_missed_items": [
+      "未核实头孢类药物过敏史",
+      "未询问恩替卡韦的具体剂量和服药依从性",
+      "未询问患儿的精神状态（如萎靡、嗜睡）"
+    ],
+    "strengths": [
+      "中医辨证症状采集非常细致（面色、舌苔、口臭、手足心热等）",
+      "对肝硬化背景下的并发症风险（黄疸、腹水、出血倾向）有极强的筛查意识",
+      "提问方式非常适合被动型患者，沟通效率高"
+    ],
+    "weaknesses": [
+      "遗漏了重要的过敏史核实",
+      "对长期抗病毒治疗的规范性（剂量、依从性）缺乏核实"
+    ],
+    "judge_confidence": 0.95
+  }
+}

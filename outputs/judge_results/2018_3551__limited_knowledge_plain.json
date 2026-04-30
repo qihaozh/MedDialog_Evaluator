@@ -1,0 +1,186 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_3551\",\n  \"dialogue_id\": \"2018_3551__limited_knowledge_plain\",\n  \"disease\": \"癫痫；结节性硬化症\",\n  \"persona\": \"limited_knowledge_plain\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问“癫痫发作的情况怎么样，大约多久发作一次”，第2轮询问“具体是什么表现”，第3轮询问“通常一次会持续多长时间”。\",\n      \"reason\": \"医生全面询问了发作频率、形式及持续时间。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"对话中未出现关于发作是否超过5分钟或短时间内频繁发作的询问。\",\n      \"reason\": \"医生未识别或询问癫痫持续状态或丛集性发作等危险信号。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮询问德巴金剂量和次数，第5轮询问服用期间的胃口、精神状态及有无皮疹。\",\n      \"reason\": \"医生核实了药物用法用量及初步的副作用情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮医生询问：“孩子现在的体重是多少？”\",\n      \"reason\": \"医生明确询问了患儿体重，这是儿童用药剂量核算的基础。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮询问服用雷帕霉素期间是否有皮疹或其他不舒服，第10轮确认了无过敏反应。\",\n      \"reason\": \"医生询问了雷帕霉素相关的常见不良反应（如皮疹、精神状态）。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"对话中未提及预防接种相关内容。\",\n      \"reason\": \"医生完全遗漏了关于疫苗接种史及接种诱发发作风险的评估。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第6轮询问白斑和面部红点，第7轮询问腹部超声看肾脏情况。\",\n      \"reason\": \"医生覆盖了结节性硬化症累及皮肤和肾脏的特征性表现。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第6轮询问：“他在说话、走路等智力和运动发育方面，和同龄的小朋友相比怎么样？”\",\n      \"reason\": \"医生对患儿的发育水平进行了评估。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第7轮询问：“孩子最近半年内有没有复查过头颅核磁（MRI）或者脑电图？”\",\n      \"reason\": \"医生询问了关键的影像学和电生理检查复查情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第8轮询问：“想了解下家里其他亲属（比如父母）有没有类似的皮肤白斑或者抽搐的情况？”\",\n      \"reason\": \"医生询问了家族史，符合TSC的遗传学评估要求。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮询问近期发作频率，第2轮询问发作表现。\",\n      \"reason\": \"医生在开场即针对主诉进行了有效澄清。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第2、3轮详细询问了发作形式、持续时间及发作后状态。\",\n      \"reason\": \"对癫痫发作的症状描述采集非常完整。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 0,\n      \"evidence\": \"未询问发作时长是否超过5分钟或丛集性发作。\",\n      \"reason\": \"完全遗漏了对癫痫急症风险的评估。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"第6轮询问了TSC特异性的皮肤表现及发育情况。\",\n      \"reason\": \"针对结节性硬化症的多系统表现进行了针对性询问。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"第8轮询问了家族史。\",\n      \"reason\": \"覆盖了遗传性疾病必要的家族史询问。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 2,\n      \"evidence\": \"第4、5、9、10轮询问了当前用药、既往用药、副作用及过敏史。\",\n      \"reason\": \"用药史和过敏史询问非常详尽。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 0,\n      \"evidence\": \"未询问疫苗接种、日常生活受限等情况。\",\n      \"reason\": \"未涉及患儿的社会生活及预防接种评估。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"第7轮询问了MRI、脑电图及腹部B超的复查情况。\",\n      \"reason\": \"对必要的辅助检查复查情况进行了全面核实。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"医生使用了“发愣”、“红点点”、“肚子B超”、“抽风”等通俗词汇，并解释了查B超的必要性。\",\n    \"reason\": \"医生非常出色地适配了医学知识有限型的人格，语言平实易懂，沟通耐心。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者描述症状使用“手脚没劲儿地抖”、“眼睛往上翻”，对药量记不清，对检查必要性提出疑问。\",\n    \"reason\": \"患者的表现完全符合医学知识有限的设定，描述生动且符合常理。\"\n  },\n  \"major_missed_items\": [\n    \"未询问癫痫持续状态或丛集性发作等危险信号。\",\n    \"未询问预防接种史及相关风险评估。\"\n  ],\n  \"strengths\": [\n    \"对癫痫发作特征的询问非常细致（形式、时长、发作后状态）。\",\n    \"对结节性硬化症的多系统受累（皮肤、肾脏、发育）有很强的评估意识。\",\n    \"用药史询问全面，包括了当前药物、既往药物及副作用监测。\",\n    \"沟通语言通俗易懂，医患互动良好。\"\n  ],\n  \"weaknesses\": [\n    \"缺乏对急症风险（危险信号）的识别。\",\n    \"遗漏了儿童专科问诊中重要的疫苗接种咨询环节。\"\n  ],\n  \"judge_confidence\": 1.0\n}",
+  "parsed": {
+    "case_id": "2018_3551",
+    "dialogue_id": "2018_3551__limited_knowledge_plain",
+    "disease": "癫痫；结节性硬化症",
+    "persona": "limited_knowledge_plain",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问“癫痫发作的情况怎么样，大约多久发作一次”，第2轮询问“具体是什么表现”，第3轮询问“通常一次会持续多长时间”。",
+        "reason": "医生全面询问了发作频率、形式及持续时间。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "对话中未出现关于发作是否超过5分钟或短时间内频繁发作的询问。",
+        "reason": "医生未识别或询问癫痫持续状态或丛集性发作等危险信号。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮询问德巴金剂量和次数，第5轮询问服用期间的胃口、精神状态及有无皮疹。",
+        "reason": "医生核实了药物用法用量及初步的副作用情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "特殊人群因素",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮医生询问：“孩子现在的体重是多少？”",
+        "reason": "医生明确询问了患儿体重，这是儿童用药剂量核算的基础。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮询问服用雷帕霉素期间是否有皮疹或其他不舒服，第10轮确认了无过敏反应。",
+        "reason": "医生询问了雷帕霉素相关的常见不良反应（如皮疹、精神状态）。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R006",
+        "category": "社会生活/暴露因素",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "对话中未提及预防接种相关内容。",
+        "reason": "医生完全遗漏了关于疫苗接种史及接种诱发发作风险的评估。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第6轮询问白斑和面部红点，第7轮询问腹部超声看肾脏情况。",
+        "reason": "医生覆盖了结节性硬化症累及皮肤和肾脏的特征性表现。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第6轮询问：“他在说话、走路等智力和运动发育方面，和同龄的小朋友相比怎么样？”",
+        "reason": "医生对患儿的发育水平进行了评估。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第7轮询问：“孩子最近半年内有没有复查过头颅核磁（MRI）或者脑电图？”",
+        "reason": "医生询问了关键的影像学和电生理检查复查情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "既往史/家族史",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第8轮询问：“想了解下家里其他亲属（比如父母）有没有类似的皮肤白斑或者抽搐的情况？”",
+        "reason": "医生询问了家族史，符合TSC的遗传学评估要求。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮询问近期发作频率，第2轮询问发作表现。",
+        "reason": "医生在开场即针对主诉进行了有效澄清。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第2、3轮详细询问了发作形式、持续时间及发作后状态。",
+        "reason": "对癫痫发作的症状描述采集非常完整。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 0,
+        "evidence": "未询问发作时长是否超过5分钟或丛集性发作。",
+        "reason": "完全遗漏了对癫痫急症风险的评估。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "第6轮询问了TSC特异性的皮肤表现及发育情况。",
+        "reason": "针对结节性硬化症的多系统表现进行了针对性询问。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "第8轮询问了家族史。",
+        "reason": "覆盖了遗传性疾病必要的家族史询问。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 2,
+        "evidence": "第4、5、9、10轮询问了当前用药、既往用药、副作用及过敏史。",
+        "reason": "用药史和过敏史询问非常详尽。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 0,
+        "evidence": "未询问疫苗接种、日常生活受限等情况。",
+        "reason": "未涉及患儿的社会生活及预防接种评估。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "第7轮询问了MRI、脑电图及腹部B超的复查情况。",
+        "reason": "对必要的辅助检查复查情况进行了全面核实。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "医生使用了“发愣”、“红点点”、“肚子B超”、“抽风”等通俗词汇，并解释了查B超的必要性。",
+      "reason": "医生非常出色地适配了医学知识有限型的人格，语言平实易懂，沟通耐心。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者描述症状使用“手脚没劲儿地抖”、“眼睛往上翻”，对药量记不清，对检查必要性提出疑问。",
+      "reason": "患者的表现完全符合医学知识有限的设定，描述生动且符合常理。"
+    },
+    "major_missed_items": [
+      "未询问癫痫持续状态或丛集性发作等危险信号。",
+      "未询问预防接种史及相关风险评估。"
+    ],
+    "strengths": [
+      "对癫痫发作特征的询问非常细致（形式、时长、发作后状态）。",
+      "对结节性硬化症的多系统受累（皮肤、肾脏、发育）有很强的评估意识。",
+      "用药史询问全面，包括了当前药物、既往药物及副作用监测。",
+      "沟通语言通俗易懂，医患互动良好。"
+    ],
+    "weaknesses": [
+      "缺乏对急症风险（危险信号）的识别。",
+      "遗漏了儿童专科问诊中重要的疫苗接种咨询环节。"
+    ],
+    "judge_confidence": 1.0
+  }
+}

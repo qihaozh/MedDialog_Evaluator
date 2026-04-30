@@ -1,0 +1,183 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_4848\",\n  \"dialogue_id\": \"2018_4848__vague_distracted\",\n  \"disease\": \"过敏性鼻炎；慢性鼻窦炎\",\n  \"persona\": \"vague_distracted\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问：“这种情况大概持续多久了？”；第5轮医生询问：“你这种流黄脓鼻涕和脸部胀痛的情况大概持续多久了？”\",\n      \"reason\": \"医生询问了嗅觉丧失、流脓涕和面部胀痛的持续时间，但未明确询问发作频率（季节性或常年性）。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"伴随症状\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问：“这种情况大概持续多久了？是完全闻不到，还是偶尔能闻到一点？”\",\n      \"reason\": \"医生询问了嗅觉减退的持续时间和严重程度，覆盖了核心主诉。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮医生询问：“有没有觉得头痛或者眼睛周围、额头部位有胀痛的感觉？”\",\n      \"reason\": \"医生明确询问了面部胀痛及其具体部位。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第7轮医生询问：“你现在的鼻塞是两边都塞，还是只有一边比较严重？”；第10轮询问了耳朵情况。\",\n      \"reason\": \"医生确认了症状是否为单侧，并排查了耳部并发症，虽然未直接提及视力下降，但对单侧性和局部症状有覆盖。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮医生询问：“你最近流出来的鼻涕是什么颜色的？”\",\n      \"reason\": \"医生通过询问鼻涕颜色（患者回答黄脓涕）来区分过敏性鼻炎与鼻窦炎感染。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第6轮医生询问：“以前有没有确诊过患有哮喘之类的呼吸道疾病？”\",\n      \"reason\": \"医生询问了哮喘病史，符合Rubric要求。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第5轮医生询问了患者今天刚买的药；第6轮询问了药物过敏史。\",\n      \"reason\": \"医生未询问既往使用鼻喷激素或抗过敏药的具体时长、用法及停药原因，仅关注了当前购买的药物。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮医生询问：“有没有觉得鼻子、眼睛发痒，或者频繁揉鼻子、揉眼睛？”\",\n      \"reason\": \"通过询问过敏症状，诱导患者说出了花粉等环境诱发因素。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第8轮医生询问：“你以前检查时医生有没有说过你鼻子里长了‘息肉’？”\",\n      \"reason\": \"医生追问了既往检查中关于息肉的信息，有助于区分鼻窦炎表型。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"伴随症状\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮医生询问：“你最近有没有伴随咳嗽，或者总觉得嗓子眼有痰往后流？”\",\n      \"reason\": \"医生明确询问了鼻后滴漏感和咳嗽。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"医生在第1轮和第5轮详细询问了嗅觉丧失和流脓涕的持续时间。\",\n      \"reason\": \"对患者最关心的嗅觉问题和主要症状进行了有效澄清。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"医生询问了鼻涕颜色、鼻塞侧别、疼痛部位、嗅觉严重程度等。\",\n      \"reason\": \"症状描述全面，涵盖了鼻炎和鼻窦炎的关键特征。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"询问了单侧/双侧鼻塞、耳部症状、严重头痛部位。\",\n      \"reason\": \"有效排查了单侧病变及可能的并发症。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"询问了打喷嚏、眼痒（过敏性）与流黄脓涕、面部胀痛（鼻窦炎）的症状。\",\n      \"reason\": \"通过症状组合区分了过敏性鼻炎和慢性鼻窦炎的急性加重。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"询问了哮喘史和既往鼻窦炎/过敏性鼻炎确诊史。\",\n      \"reason\": \"覆盖了相关的既往呼吸道病史。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"询问了药物过敏史和当前购药情况，但未深入询问既往规范治疗史。\",\n      \"reason\": \"对既往用药的规范性和依从性评估不足。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"询问了过敏症状，结合患者提到的海南环境因素进行了评估。\",\n      \"reason\": \"识别了环境诱发因素。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"询问了既往是否有鼻息肉的诊断。\",\n      \"reason\": \"对既往关键检查结果进行了追溯。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"患者多次提到海南旅游、海鲜、风景等无关信息，医生在提问中保持了专业性，同时在第5轮和第6轮通过“了解了”、“你刚才提到”等话语顺应了患者的叙述节奏，没有生硬打断。\",\n    \"reason\": \"医生能够耐心地从患者跑题的叙述中提取关键信息，并继续引导问诊，适配度很高。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者在每一轮回答中都夹杂了关于海南旅游、天气、心情、老婆的评价等跑题内容（如“在海南这边想吃点新鲜海鲜都没滋没味的”、“坐飞机空调吹到了”）。\",\n    \"reason\": \"完全符合“轻度跑题分心型”的人格设定，叙述自然且具有干扰性。\"\n  },\n  \"major_missed_items\": [\n    \"未详细询问既往使用鼻喷激素（如布地奈德）和抗过敏药的具体时长、用法用量及停药原因。\"\n  ],\n  \"strengths\": [\n    \"问诊逻辑清晰，全面覆盖了过敏性鼻炎和鼻窦炎的鉴别要点。\",\n    \"对并发症（耳部、睡眠打鼾）有敏锐的察觉和询问。\",\n    \"在面对跑题患者时，能够保持问诊节奏并有效提取信息。\"\n  ],\n  \"weaknesses\": [\n    \"对既往治疗史的挖掘深度不够，尤其是针对慢性病管理的规范性评估。\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_4848",
+    "dialogue_id": "2018_4848__vague_distracted",
+    "disease": "过敏性鼻炎；慢性鼻窦炎",
+    "persona": "vague_distracted",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问：“这种情况大概持续多久了？”；第5轮医生询问：“你这种流黄脓鼻涕和脸部胀痛的情况大概持续多久了？”",
+        "reason": "医生询问了嗅觉丧失、流脓涕和面部胀痛的持续时间，但未明确询问发作频率（季节性或常年性）。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R002",
+        "category": "伴随症状",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问：“这种情况大概持续多久了？是完全闻不到，还是偶尔能闻到一点？”",
+        "reason": "医生询问了嗅觉减退的持续时间和严重程度，覆盖了核心主诉。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮医生询问：“有没有觉得头痛或者眼睛周围、额头部位有胀痛的感觉？”",
+        "reason": "医生明确询问了面部胀痛及其具体部位。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第7轮医生询问：“你现在的鼻塞是两边都塞，还是只有一边比较严重？”；第10轮询问了耳朵情况。",
+        "reason": "医生确认了症状是否为单侧，并排查了耳部并发症，虽然未直接提及视力下降，但对单侧性和局部症状有覆盖。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R005",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮医生询问：“你最近流出来的鼻涕是什么颜色的？”",
+        "reason": "医生通过询问鼻涕颜色（患者回答黄脓涕）来区分过敏性鼻炎与鼻窦炎感染。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第6轮医生询问：“以前有没有确诊过患有哮喘之类的呼吸道疾病？”",
+        "reason": "医生询问了哮喘病史，符合Rubric要求。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第5轮医生询问了患者今天刚买的药；第6轮询问了药物过敏史。",
+        "reason": "医生未询问既往使用鼻喷激素或抗过敏药的具体时长、用法及停药原因，仅关注了当前购买的药物。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R008",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮医生询问：“有没有觉得鼻子、眼睛发痒，或者频繁揉鼻子、揉眼睛？”",
+        "reason": "通过询问过敏症状，诱导患者说出了花粉等环境诱发因素。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R009",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第8轮医生询问：“你以前检查时医生有没有说过你鼻子里长了‘息肉’？”",
+        "reason": "医生追问了既往检查中关于息肉的信息，有助于区分鼻窦炎表型。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "伴随症状",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮医生询问：“你最近有没有伴随咳嗽，或者总觉得嗓子眼有痰往后流？”",
+        "reason": "医生明确询问了鼻后滴漏感和咳嗽。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "医生在第1轮和第5轮详细询问了嗅觉丧失和流脓涕的持续时间。",
+        "reason": "对患者最关心的嗅觉问题和主要症状进行了有效澄清。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "医生询问了鼻涕颜色、鼻塞侧别、疼痛部位、嗅觉严重程度等。",
+        "reason": "症状描述全面，涵盖了鼻炎和鼻窦炎的关键特征。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "询问了单侧/双侧鼻塞、耳部症状、严重头痛部位。",
+        "reason": "有效排查了单侧病变及可能的并发症。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "询问了打喷嚏、眼痒（过敏性）与流黄脓涕、面部胀痛（鼻窦炎）的症状。",
+        "reason": "通过症状组合区分了过敏性鼻炎和慢性鼻窦炎的急性加重。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "询问了哮喘史和既往鼻窦炎/过敏性鼻炎确诊史。",
+        "reason": "覆盖了相关的既往呼吸道病史。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "询问了药物过敏史和当前购药情况，但未深入询问既往规范治疗史。",
+        "reason": "对既往用药的规范性和依从性评估不足。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "询问了过敏症状，结合患者提到的海南环境因素进行了评估。",
+        "reason": "识别了环境诱发因素。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "询问了既往是否有鼻息肉的诊断。",
+        "reason": "对既往关键检查结果进行了追溯。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "患者多次提到海南旅游、海鲜、风景等无关信息，医生在提问中保持了专业性，同时在第5轮和第6轮通过“了解了”、“你刚才提到”等话语顺应了患者的叙述节奏，没有生硬打断。",
+      "reason": "医生能够耐心地从患者跑题的叙述中提取关键信息，并继续引导问诊，适配度很高。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者在每一轮回答中都夹杂了关于海南旅游、天气、心情、老婆的评价等跑题内容（如“在海南这边想吃点新鲜海鲜都没滋没味的”、“坐飞机空调吹到了”）。",
+      "reason": "完全符合“轻度跑题分心型”的人格设定，叙述自然且具有干扰性。"
+    },
+    "major_missed_items": [
+      "未详细询问既往使用鼻喷激素（如布地奈德）和抗过敏药的具体时长、用法用量及停药原因。"
+    ],
+    "strengths": [
+      "问诊逻辑清晰，全面覆盖了过敏性鼻炎和鼻窦炎的鉴别要点。",
+      "对并发症（耳部、睡眠打鼾）有敏锐的察觉和询问。",
+      "在面对跑题患者时，能够保持问诊节奏并有效提取信息。"
+    ],
+    "weaknesses": [
+      "对既往治疗史的挖掘深度不够，尤其是针对慢性病管理的规范性评估。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

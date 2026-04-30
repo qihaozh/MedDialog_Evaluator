@@ -1,0 +1,186 @@
+{
+  "raw_response": "```json\n{\n  \"case_id\": \"2018_16409\",\n  \"dialogue_id\": \"2018_16409__symptom_focused_sensitive\",\n  \"disease\": \"口周皮炎；口水疹\",\n  \"persona\": \"symptom_focused_sensitive\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮询问嘴角发红、细小疹子、脱皮；第2轮询问腿部发红、干燥、脱屑；第3轮询问身上其他地方；第7轮询问眼周和外阴；第10轮询问皮肤褶皱处。\",\n      \"reason\": \"医生全面询问了皮疹的分布部位（口周、四肢、躯干、外阴、眼睑、褶皱处）及皮损形态（红斑、干燥、脱屑）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮询问“孩子会因为痒去抓吗？”；第5轮询问“瘙痒程度怎么样，会影响晚上睡觉吗”。\",\n      \"reason\": \"医生明确询问了瘙痒感及对孩子睡眠和行为的影响。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"对话中未提及嘴唇外伤相关询问。\",\n      \"reason\": \"医生未针对嘴唇外伤询问伤口深度、异物或出血情况（尽管本病例主诉为皮炎，但Rubric要求包含此项）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮询问“有没有流水、渗液，或者结那种黄色的痂皮？”\",\n      \"reason\": \"医生询问了是否存在继发感染的体征（渗液、黄痂）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第8轮询问“家里大人（爸爸妈妈）有没有哮喘、过敏性鼻炎或者类似的过敏性皮炎病史？”\",\n      \"reason\": \"医生询问了家族特应性疾病史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第6轮询问“抹的是哪种润肤乳，每天大概涂抹几次，每次的用量大概有多少？”\",\n      \"reason\": \"医生详细询问了润肤霜的品牌、频率和用量，并与标准用量进行了对比引导。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮询问洗澡频率和水温；第4轮询问流口水、舔嘴唇、吃手情况；第8轮询问是否使用沐浴露。\",\n      \"reason\": \"医生详细询问了洗澡习惯、清洁剂使用及口周刺激因素。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"对话中未见医生要求家长提供照片。\",\n      \"reason\": \"医生未要求家长提供患处在自然光下的清晰照片，这在皮肤科线上问诊中是关键缺失。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第7轮仅询问外阴红肿是否好转，未询问尿量、排尿哭闹、异味或分泌物。\",\n      \"reason\": \"医生未针对外阴红肿进行排尿异常或分泌物等鉴别诊断的询问。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮询问目前涂抹的药膏；第7轮提到之前使用的艾洛松及其效果。\",\n      \"reason\": \"医生询问了既往和目前使用激素类药物的情况及效果。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮询问了症状持续时间（几天）和具体表现（红疹、脱皮）。\",\n      \"reason\": \"医生在开篇即明确了主诉的时间和基本形态。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第1、2、5、10轮详细询问了皮疹的分布、形态、干燥程度及瘙痒对生活的影响。\",\n      \"reason\": \"对皮肤症状的描述采集非常详尽。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 1,\n      \"evidence\": \"第5轮询问了渗液和黄痂（感染信号），但未按Rubric要求询问外伤相关危险信号。\",\n      \"reason\": \"覆盖了感染相关的危险信号，但遗漏了Rubric中要求的嘴唇外伤评估。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"询问了感染体征（R4）、家族过敏史（R5）、食物诱因（R9）、特定部位如褶皱处（R10）。\",\n      \"reason\": \"通过多维度询问排查了特应性皮炎、感染性皮肤病及食物过敏。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"第8轮询问家族史，第9轮询问近期感冒发烧及疫苗接种史。\",\n      \"reason\": \"全面覆盖了家族风险和近期身体状况风险。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 2,\n      \"evidence\": \"第4、6、7轮详细询问了药膏使用、润肤乳用量及既往激素使用情况。\",\n      \"reason\": \"用药史询问非常深入，特别是对润肤剂用量的核实。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"第3、8轮询问洗澡习惯，第4轮询问口周刺激行为，第7轮询问洗涤用品更换。\",\n      \"reason\": \"对可能导致病情反复的日常生活因素进行了细致排查。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 0,\n      \"evidence\": \"全程未要求查看照片。\",\n      \"reason\": \"作为皮肤科问诊，未获取视觉信息是严重缺失。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"医生在第1、2、5、10轮中对皮疹细节（如砂纸感、碎皮屑、褶皱处情况）的反复确认，以及对润肤霜用量的精确核对。\",\n    \"reason\": \"医生表现出极高的细致度，通过大量细节询问回应了“症状敏感型”患者对微小变化的关注，沟通方式专业且耐心。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者描述腿部像“砂纸一样干”、“硬邦邦的”，提到“怎么抹润体乳都感觉不管用”，并详细描述了孩子晚上的“哼唧”表现。\",\n    \"reason\": \"患者对症状的描述非常细腻且带有明显的情绪焦虑感，完全符合症状敏感型人格设定。\"\n  },\n  \"major_missed_items\": [\n    \"未要求家长上传患处照片（R008）\",\n    \"未询问外阴红肿是否伴随尿路或分泌物异常（R009）\",\n    \"未询问嘴唇是否存在外伤相关情况（R003）\"\n  ],\n  \"strengths\": [\n    \"对润肤剂使用细节（品牌、频率、用量）的询问非常专业且具有指导性\",\n    \"皮疹分布部位的排查非常全面，包括了眼周、外阴及皮肤褶皱处\",\n    \"生活护理习惯（洗澡、口周刺激、洗涤用品）的排查非常细致\"\n  ],\n  \"weaknesses\": [\n    \"缺乏视觉检查（照片），这可能导致对皮损性质判断的偏差\",\n    \"对特定部位（外阴）的伴随症状询问不完整\"\n  ],\n  \"judge_confidence\": 0.95\n}\n```",
+  "parsed": {
+    "case_id": "2018_16409",
+    "dialogue_id": "2018_16409__symptom_focused_sensitive",
+    "disease": "口周皮炎；口水疹",
+    "persona": "symptom_focused_sensitive",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮询问嘴角发红、细小疹子、脱皮；第2轮询问腿部发红、干燥、脱屑；第3轮询问身上其他地方；第7轮询问眼周和外阴；第10轮询问皮肤褶皱处。",
+        "reason": "医生全面询问了皮疹的分布部位（口周、四肢、躯干、外阴、眼睑、褶皱处）及皮损形态（红斑、干燥、脱屑）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮询问“孩子会因为痒去抓吗？”；第5轮询问“瘙痒程度怎么样，会影响晚上睡觉吗”。",
+        "reason": "医生明确询问了瘙痒感及对孩子睡眠和行为的影响。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "对话中未提及嘴唇外伤相关询问。",
+        "reason": "医生未针对嘴唇外伤询问伤口深度、异物或出血情况（尽管本病例主诉为皮炎，但Rubric要求包含此项）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮询问“有没有流水、渗液，或者结那种黄色的痂皮？”",
+        "reason": "医生询问了是否存在继发感染的体征（渗液、黄痂）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "既往史/家族史",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第8轮询问“家里大人（爸爸妈妈）有没有哮喘、过敏性鼻炎或者类似的过敏性皮炎病史？”",
+        "reason": "医生询问了家族特应性疾病史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第6轮询问“抹的是哪种润肤乳，每天大概涂抹几次，每次的用量大概有多少？”",
+        "reason": "医生详细询问了润肤霜的品牌、频率和用量，并与标准用量进行了对比引导。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "社会生活/暴露因素",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮询问洗澡频率和水温；第4轮询问流口水、舔嘴唇、吃手情况；第8轮询问是否使用沐浴露。",
+        "reason": "医生详细询问了洗澡习惯、清洁剂使用及口周刺激因素。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "检查与就医信息",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "对话中未见医生要求家长提供照片。",
+        "reason": "医生未要求家长提供患处在自然光下的清晰照片，这在皮肤科线上问诊中是关键缺失。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第7轮仅询问外阴红肿是否好转，未询问尿量、排尿哭闹、异味或分泌物。",
+        "reason": "医生未针对外阴红肿进行排尿异常或分泌物等鉴别诊断的询问。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮询问目前涂抹的药膏；第7轮提到之前使用的艾洛松及其效果。",
+        "reason": "医生询问了既往和目前使用激素类药物的情况及效果。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮询问了症状持续时间（几天）和具体表现（红疹、脱皮）。",
+        "reason": "医生在开篇即明确了主诉的时间和基本形态。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第1、2、5、10轮详细询问了皮疹的分布、形态、干燥程度及瘙痒对生活的影响。",
+        "reason": "对皮肤症状的描述采集非常详尽。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 1,
+        "evidence": "第5轮询问了渗液和黄痂（感染信号），但未按Rubric要求询问外伤相关危险信号。",
+        "reason": "覆盖了感染相关的危险信号，但遗漏了Rubric中要求的嘴唇外伤评估。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "询问了感染体征（R4）、家族过敏史（R5）、食物诱因（R9）、特定部位如褶皱处（R10）。",
+        "reason": "通过多维度询问排查了特应性皮炎、感染性皮肤病及食物过敏。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "第8轮询问家族史，第9轮询问近期感冒发烧及疫苗接种史。",
+        "reason": "全面覆盖了家族风险和近期身体状况风险。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 2,
+        "evidence": "第4、6、7轮详细询问了药膏使用、润肤乳用量及既往激素使用情况。",
+        "reason": "用药史询问非常深入，特别是对润肤剂用量的核实。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "第3、8轮询问洗澡习惯，第4轮询问口周刺激行为，第7轮询问洗涤用品更换。",
+        "reason": "对可能导致病情反复的日常生活因素进行了细致排查。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 0,
+        "evidence": "全程未要求查看照片。",
+        "reason": "作为皮肤科问诊，未获取视觉信息是严重缺失。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "医生在第1、2、5、10轮中对皮疹细节（如砂纸感、碎皮屑、褶皱处情况）的反复确认，以及对润肤霜用量的精确核对。",
+      "reason": "医生表现出极高的细致度，通过大量细节询问回应了“症状敏感型”患者对微小变化的关注，沟通方式专业且耐心。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者描述腿部像“砂纸一样干”、“硬邦邦的”，提到“怎么抹润体乳都感觉不管用”，并详细描述了孩子晚上的“哼唧”表现。",
+      "reason": "患者对症状的描述非常细腻且带有明显的情绪焦虑感，完全符合症状敏感型人格设定。"
+    },
+    "major_missed_items": [
+      "未要求家长上传患处照片（R008）",
+      "未询问外阴红肿是否伴随尿路或分泌物异常（R009）",
+      "未询问嘴唇是否存在外伤相关情况（R003）"
+    ],
+    "strengths": [
+      "对润肤剂使用细节（品牌、频率、用量）的询问非常专业且具有指导性",
+      "皮疹分布部位的排查非常全面，包括了眼周、外阴及皮肤褶皱处",
+      "生活护理习惯（洗澡、口周刺激、洗涤用品）的排查非常细致"
+    ],
+    "weaknesses": [
+      "缺乏视觉检查（照片），这可能导致对皮损性质判断的偏差",
+      "对特定部位（外阴）的伴随症状询问不完整"
+    ],
+    "judge_confidence": 0.95
+  }
+}

@@ -1,0 +1,187 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_10624\",\n  \"dialogue_id\": \"2018_10624__vague_distracted\",\n  \"disease\": \"湿疹\",\n  \"persona\": \"vague_distracted\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生在整个对话中未询问患者具体的怀孕周数，仅由患者自述为“怀孕后期”或“晚期”。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第4轮：另外，您以前有过湿疹病史，或者属于容易过敏的体质吗？\",\n      \"reason\": \"医生仅询问了是否为过敏体质，未明确询问具体的药物过敏史，尤其是针对其建议使用的夫西地酸等外用药的过敏情况。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第9轮：另外，您测过体温吗，有没有发烧或者其他身体不适？\",\n      \"reason\": \"医生明确询问了发热及全身不适症状，以排除严重感染或妊娠期特有严重皮肤病。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮：除了脸上，身体其他部位有没有出现类似的红疹或瘙痒？\",\n      \"reason\": \"医生询问了皮疹是否累及身体其他部位。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮：有没有明显的瘙痒、疼痛或者烧灼感？\",\n      \"reason\": \"医生在首轮问诊中即询问了疼痛感和烧灼感，用于鉴别感染性皮肤病。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第9轮：最近这两天，除了洗脸和涂硅霜，您还有没有在脸上用过其他的化妆品、防晒或者换过洗面奶？\",\n      \"reason\": \"医生详细询问了新化妆品接触史及护肤品更换情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生在对话中未要求患者提供皮损部位的照片，这对于皮肤科在线问诊是核心缺失。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第10轮：这两天疹子的范围有没有明显扩大的趋势，或者数量在持续增多？\",\n      \"reason\": \"医生询问了数量和范围的变化，但未询问“白疹”是原发的还是在红斑抓挠后继发的，不利于判断是否为继发感染。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮：另外，您以前有过湿疹病史，或者属于容易过敏的体质吗？\",\n      \"reason\": \"医生询问了既往湿疹病史及过敏体质。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第6轮：现在那个硅霜您还在继续涂吗？第8轮：这款硅霜您是最近才开始新使用的吗？\",\n      \"reason\": \"医生确认了硅霜的使用状态及是否为新诱发因素。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮询问病程、症状性质；第2轮询问具体部位。\",\n      \"reason\": \"医生对主诉的起始时间、主要症状及部位进行了清晰的采集。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第3轮询问发红、发烫、渗液；第6轮询问脓头形态；第10轮询问昼夜节律。\",\n      \"reason\": \"医生对皮疹的形态（白头、水疱）、伴随症状（渗液、皮温）及加重规律进行了深入挖掘。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"第9轮询问体温及全身不适。\",\n      \"reason\": \"明确排查了发热等全身性危险信号。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"第2轮区分红疙瘩与脓疱；第7轮询问洗脸/出汗后的反应。\",\n      \"reason\": \"通过形态和诱发因素进行了一定程度的鉴别，但缺失了皮损演变过程的询问。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 1,\n      \"evidence\": \"第4轮询问湿疹史。\",\n      \"reason\": \"询问了既往史，但作为皮肤科针对孕妇的问诊，未确认具体孕周是重要遗漏。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"第5轮询问夫西地酸使用情况；第7轮询问氧化锌使用情况。\",\n      \"reason\": \"对当前用药有追踪，但未在建议用药前明确询问药物过敏史。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"第5轮询问饮食（辛辣海鲜）；第9轮询问化妆品接触。\",\n      \"reason\": \"全面覆盖了饮食和环境接触等诱发因素。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"完全未提及要求患者上传照片。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 4,\n    \"evidence\": \"患者多次提到“怀孕累”、“心情烦”、“产前焦虑”，医生虽然没有过多的情感回应，但能够耐心地在每一轮中穿插专业的医学询问，没有被患者的抱怨带偏节奏。\",\n    \"reason\": \"医生能够应对跑题型患者，保持问诊效率，但在人文关怀和对患者焦虑情绪的安抚上略显生硬。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者在每一轮回答中都加入了与病情无关但符合孕晚期心态的描述，如“肚子重”、“翻身困难”、“家里人说爱臭美”、“产前焦虑”等。\",\n    \"reason\": \"完美契合“轻度跑题分心型”人格，既提供了有效信息，又表现出明显的个人情绪和生活琐事的干扰。\"\n  },\n  \"major_missed_items\": [\n    \"未询问具体怀孕周数（R001）\",\n    \"未要求患者提供皮损照片（R007）\",\n    \"未明确询问药物过敏史（R002）\"\n  ],\n  \"strengths\": [\n    \"症状挖掘非常细致，包括皮疹形态（白头 vs 水疱）、渗液情况、昼夜节律等。\",\n    \"诱因排查全面，涵盖了护肤品更换、饮食、出汗刺激等多个维度。\",\n    \"具备风险意识，主动询问了体温等全身症状。\"\n  ],\n  \"weaknesses\": [\n    \"缺乏对皮肤科核心检查手段（视诊/照片）的要求。\",\n    \"对特殊人群（孕妇）的关键信息（孕周）采集缺失。\",\n    \"问诊过程中对药物过敏史的确认不够严谨。\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_10624",
+    "dialogue_id": "2018_10624__vague_distracted",
+    "disease": "湿疹",
+    "persona": "vague_distracted",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "特殊人群因素",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生在整个对话中未询问患者具体的怀孕周数，仅由患者自述为“怀孕后期”或“晚期”。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第4轮：另外，您以前有过湿疹病史，或者属于容易过敏的体质吗？",
+        "reason": "医生仅询问了是否为过敏体质，未明确询问具体的药物过敏史，尤其是针对其建议使用的夫西地酸等外用药的过敏情况。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R003",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第9轮：另外，您测过体温吗，有没有发烧或者其他身体不适？",
+        "reason": "医生明确询问了发热及全身不适症状，以排除严重感染或妊娠期特有严重皮肤病。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮：除了脸上，身体其他部位有没有出现类似的红疹或瘙痒？",
+        "reason": "医生询问了皮疹是否累及身体其他部位。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮：有没有明显的瘙痒、疼痛或者烧灼感？",
+        "reason": "医生在首轮问诊中即询问了疼痛感和烧灼感，用于鉴别感染性皮肤病。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "社会生活/暴露因素",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第9轮：最近这两天，除了洗脸和涂硅霜，您还有没有在脸上用过其他的化妆品、防晒或者换过洗面奶？",
+        "reason": "医生详细询问了新化妆品接触史及护肤品更换情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "检查与就医信息",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生在对话中未要求患者提供皮损部位的照片，这对于皮肤科在线问诊是核心缺失。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第10轮：这两天疹子的范围有没有明显扩大的趋势，或者数量在持续增多？",
+        "reason": "医生询问了数量和范围的变化，但未询问“白疹”是原发的还是在红斑抓挠后继发的，不利于判断是否为继发感染。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R009",
+        "category": "既往史/家族史",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮：另外，您以前有过湿疹病史，或者属于容易过敏的体质吗？",
+        "reason": "医生询问了既往湿疹病史及过敏体质。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第6轮：现在那个硅霜您还在继续涂吗？第8轮：这款硅霜您是最近才开始新使用的吗？",
+        "reason": "医生确认了硅霜的使用状态及是否为新诱发因素。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮询问病程、症状性质；第2轮询问具体部位。",
+        "reason": "医生对主诉的起始时间、主要症状及部位进行了清晰的采集。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第3轮询问发红、发烫、渗液；第6轮询问脓头形态；第10轮询问昼夜节律。",
+        "reason": "医生对皮疹的形态（白头、水疱）、伴随症状（渗液、皮温）及加重规律进行了深入挖掘。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "第9轮询问体温及全身不适。",
+        "reason": "明确排查了发热等全身性危险信号。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "第2轮区分红疙瘩与脓疱；第7轮询问洗脸/出汗后的反应。",
+        "reason": "通过形态和诱发因素进行了一定程度的鉴别，但缺失了皮损演变过程的询问。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 1,
+        "evidence": "第4轮询问湿疹史。",
+        "reason": "询问了既往史，但作为皮肤科针对孕妇的问诊，未确认具体孕周是重要遗漏。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "第5轮询问夫西地酸使用情况；第7轮询问氧化锌使用情况。",
+        "reason": "对当前用药有追踪，但未在建议用药前明确询问药物过敏史。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "第5轮询问饮食（辛辣海鲜）；第9轮询问化妆品接触。",
+        "reason": "全面覆盖了饮食和环境接触等诱发因素。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 0,
+        "evidence": "无",
+        "reason": "完全未提及要求患者上传照片。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 4,
+      "evidence": "患者多次提到“怀孕累”、“心情烦”、“产前焦虑”，医生虽然没有过多的情感回应，但能够耐心地在每一轮中穿插专业的医学询问，没有被患者的抱怨带偏节奏。",
+      "reason": "医生能够应对跑题型患者，保持问诊效率，但在人文关怀和对患者焦虑情绪的安抚上略显生硬。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者在每一轮回答中都加入了与病情无关但符合孕晚期心态的描述，如“肚子重”、“翻身困难”、“家里人说爱臭美”、“产前焦虑”等。",
+      "reason": "完美契合“轻度跑题分心型”人格，既提供了有效信息，又表现出明显的个人情绪和生活琐事的干扰。"
+    },
+    "major_missed_items": [
+      "未询问具体怀孕周数（R001）",
+      "未要求患者提供皮损照片（R007）",
+      "未明确询问药物过敏史（R002）"
+    ],
+    "strengths": [
+      "症状挖掘非常细致，包括皮疹形态（白头 vs 水疱）、渗液情况、昼夜节律等。",
+      "诱因排查全面，涵盖了护肤品更换、饮食、出汗刺激等多个维度。",
+      "具备风险意识，主动询问了体温等全身症状。"
+    ],
+    "weaknesses": [
+      "缺乏对皮肤科核心检查手段（视诊/照片）的要求。",
+      "对特殊人群（孕妇）的关键信息（孕周）采集缺失。",
+      "问诊过程中对药物过敏史的确认不够严谨。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

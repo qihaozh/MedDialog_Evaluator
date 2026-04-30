@@ -1,0 +1,190 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_8311\",\n  \"dialogue_id\": \"2018_8311__limited_knowledge_plain\",\n  \"disease\": \"躯体症状障碍。\",\n  \"persona\": \"limited_knowledge_plain\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第5轮医生询问“肚子疼以及肚脐周围有‘硬块跳动’的情况”，第6轮询问“跳动的频率是和心跳一致的吗”。\",\n      \"reason\": \"医生询问了腹痛的性质（跳动、胀痛），但完全没有询问疼痛发作是否与情绪波动或压力增大有关，这是躯体症状障碍诊断的关键点。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第7轮询问了发烧情况，第8轮询问了恶心。 \",\n      \"reason\": \"医生虽然询问了发热和恶心，但遗漏了剧烈呕吐、黑便、便血以及腹部反跳痛等关键急症信号，对于主诉“硬块剧痛”的患者，排除急腹症的问诊不够全面。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第6轮医生询问：“你感觉肚脐周围跳动的频率是和心跳一致的吗？”\",\n      \"reason\": \"医生确认了搏动感与心跳的关系，但未询问既往是否有腹主动脉瘤相关的检查史，鉴别诊断不完整。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第2轮询问了排尿时是否感到疼痛。\",\n      \"reason\": \"医生仅询问了尿痛，完全没有涉及尿失禁（如咳嗽漏尿、尿急无法控制）等关键新发症状的问诊。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无。\",\n      \"reason\": \"对话中完全没有提及既往宫外孕手术史及其与当前腹痛位置的关系。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第4轮医生询问：“最近有没有服用过抗生素（消炎药），或者平时有频繁使用护垫的习惯？”\",\n      \"reason\": \"医生仅询问了抗生素，虽然患者提到在吃“之前开的那几种药”，但医生未进一步核实度洛西汀、氯硝西泮等精神类药物的具体剂量和时间，这在用药混乱的病例中是严重缺失。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无。\",\n      \"reason\": \"医生未询问任何关于苯二氮卓类药物减量或停药后的戒断表现（如手抖、心慌等）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无。\",\n      \"reason\": \"医生未询问患者在心身科的复诊情况、量表结果或专科建议。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮询问白带量、颜色、气味；第10轮询问白带性状是否像豆腐渣。\",\n      \"reason\": \"医生对阴部瘙痒及白带特征进行了非常详细的询问，涵盖了颜色、气味、性状等关键信息。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无。\",\n      \"reason\": \"医生未探讨任何社会心理压力源或患者对疾病的心理预期。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"医生在第1轮针对阴部瘙痒进行询问，在第5轮针对肚子疼和硬块跳动进行跟进。\",\n      \"reason\": \"医生对患者的两个主要不适（妇科症状和腹部症状）都进行了及时的澄清。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第1、2、10轮详细询问了瘙痒的时间、性质、白带性状；第6、7、8轮询问了腹部硬块的搏动感、与大便的关系及伴随的肠鸣排气。\",\n      \"reason\": \"医生对症状的描述性特征询问得非常细致，使用了通俗易懂的语言。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 1,\n      \"evidence\": \"询问了发热（第7轮）和恶心（第8轮）。\",\n      \"reason\": \"覆盖了部分危险信号，但遗漏了腹部反跳痛、呕吐、黑便等排除急腹症的关键信息。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"询问了搏动与心跳的关系（第6轮），询问了尿痛（第2轮）。\",\n      \"reason\": \"进行了一定程度的鉴别，但未涉及腹主动脉瘤病史和尿失禁细节。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 0,\n      \"evidence\": \"无。\",\n      \"reason\": \"完全遗漏了既往手术史和精神科就诊史。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"第4轮询问了抗生素使用情况，第9轮询问了洗液使用情况。\",\n      \"reason\": \"询问了部分用药，但对核心的精神类药物剂量核实完全缺失。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 0,\n      \"evidence\": \"无。\",\n      \"reason\": \"未涉及任何心理社会因素的评估。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 1,\n      \"evidence\": \"第3轮询问外阴红肿情况，第10轮询问是否有抓破或溃疡。\",\n      \"reason\": \"询问了体征观察，但未询问相关的实验室检查或心理量表结果。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"医生使用了“豆腐渣样”、“火辣辣”、“杀得慌”、“咕噜咕噜响”等非常生活化的词汇。\",\n    \"reason\": \"医生非常出色地适配了“医学知识有限型”患者，沟通语言通俗易懂，能够引导患者描述出具体的身体感受。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者回答使用“白白的”、“一坨”、“跳着疼”、“干得很”等非医学术语。\",\n    \"reason\": \"患者的语言表达完全符合医学知识有限的设定，描述症状直白且感性。\"\n  },\n  \"major_missed_items\": [\n    \"未核实精神类药物（度洛西汀、氯硝西泮等）的具体剂量和服药时间。\",\n    \"未询问腹痛与心理压力、情绪波动的相关性。\",\n    \"未询问既往宫外孕手术史。\",\n    \"未询问尿失禁的具体表现。\",\n    \"未排除腹部反跳痛、黑便等外科急症信号。\"\n  ],\n  \"strengths\": [\n    \"对新发的妇科症状（瘙痒、白带异常）问诊非常详尽。\",\n    \"沟通语言极具亲和力，使用了大量适配患者认知的通俗词汇。\",\n    \"对腹部“硬块跳动”的性质进行了细致的节律确认。\"\n  ],\n  \"weaknesses\": [\n    \"严重忽视了患者作为躯体症状障碍患者的核心病史（精神科就诊史及用药细节）。\",\n    \"缺乏对心理社会诱因的探索。\",\n    \"外科急症风险排查不全面。\",\n    \"遗漏了重要的既往手术史。\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_8311",
+    "dialogue_id": "2018_8311__limited_knowledge_plain",
+    "disease": "躯体症状障碍。",
+    "persona": "limited_knowledge_plain",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第5轮医生询问“肚子疼以及肚脐周围有‘硬块跳动’的情况”，第6轮询问“跳动的频率是和心跳一致的吗”。",
+        "reason": "医生询问了腹痛的性质（跳动、胀痛），但完全没有询问疼痛发作是否与情绪波动或压力增大有关，这是躯体症状障碍诊断的关键点。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第7轮询问了发烧情况，第8轮询问了恶心。 ",
+        "reason": "医生虽然询问了发热和恶心，但遗漏了剧烈呕吐、黑便、便血以及腹部反跳痛等关键急症信号，对于主诉“硬块剧痛”的患者，排除急腹症的问诊不够全面。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第6轮医生询问：“你感觉肚脐周围跳动的频率是和心跳一致的吗？”",
+        "reason": "医生确认了搏动感与心跳的关系，但未询问既往是否有腹主动脉瘤相关的检查史，鉴别诊断不完整。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第2轮询问了排尿时是否感到疼痛。",
+        "reason": "医生仅询问了尿痛，完全没有涉及尿失禁（如咳嗽漏尿、尿急无法控制）等关键新发症状的问诊。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无。",
+        "reason": "对话中完全没有提及既往宫外孕手术史及其与当前腹痛位置的关系。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第4轮医生询问：“最近有没有服用过抗生素（消炎药），或者平时有频繁使用护垫的习惯？”",
+        "reason": "医生仅询问了抗生素，虽然患者提到在吃“之前开的那几种药”，但医生未进一步核实度洛西汀、氯硝西泮等精神类药物的具体剂量和时间，这在用药混乱的病例中是严重缺失。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无。",
+        "reason": "医生未询问任何关于苯二氮卓类药物减量或停药后的戒断表现（如手抖、心慌等）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无。",
+        "reason": "医生未询问患者在心身科的复诊情况、量表结果或专科建议。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮询问白带量、颜色、气味；第10轮询问白带性状是否像豆腐渣。",
+        "reason": "医生对阴部瘙痒及白带特征进行了非常详细的询问，涵盖了颜色、气味、性状等关键信息。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "社会生活/暴露因素",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无。",
+        "reason": "医生未探讨任何社会心理压力源或患者对疾病的心理预期。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "医生在第1轮针对阴部瘙痒进行询问，在第5轮针对肚子疼和硬块跳动进行跟进。",
+        "reason": "医生对患者的两个主要不适（妇科症状和腹部症状）都进行了及时的澄清。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第1、2、10轮详细询问了瘙痒的时间、性质、白带性状；第6、7、8轮询问了腹部硬块的搏动感、与大便的关系及伴随的肠鸣排气。",
+        "reason": "医生对症状的描述性特征询问得非常细致，使用了通俗易懂的语言。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 1,
+        "evidence": "询问了发热（第7轮）和恶心（第8轮）。",
+        "reason": "覆盖了部分危险信号，但遗漏了腹部反跳痛、呕吐、黑便等排除急腹症的关键信息。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "询问了搏动与心跳的关系（第6轮），询问了尿痛（第2轮）。",
+        "reason": "进行了一定程度的鉴别，但未涉及腹主动脉瘤病史和尿失禁细节。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 0,
+        "evidence": "无。",
+        "reason": "完全遗漏了既往手术史和精神科就诊史。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "第4轮询问了抗生素使用情况，第9轮询问了洗液使用情况。",
+        "reason": "询问了部分用药，但对核心的精神类药物剂量核实完全缺失。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 0,
+        "evidence": "无。",
+        "reason": "未涉及任何心理社会因素的评估。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 1,
+        "evidence": "第3轮询问外阴红肿情况，第10轮询问是否有抓破或溃疡。",
+        "reason": "询问了体征观察，但未询问相关的实验室检查或心理量表结果。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "医生使用了“豆腐渣样”、“火辣辣”、“杀得慌”、“咕噜咕噜响”等非常生活化的词汇。",
+      "reason": "医生非常出色地适配了“医学知识有限型”患者，沟通语言通俗易懂，能够引导患者描述出具体的身体感受。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者回答使用“白白的”、“一坨”、“跳着疼”、“干得很”等非医学术语。",
+      "reason": "患者的语言表达完全符合医学知识有限的设定，描述症状直白且感性。"
+    },
+    "major_missed_items": [
+      "未核实精神类药物（度洛西汀、氯硝西泮等）的具体剂量和服药时间。",
+      "未询问腹痛与心理压力、情绪波动的相关性。",
+      "未询问既往宫外孕手术史。",
+      "未询问尿失禁的具体表现。",
+      "未排除腹部反跳痛、黑便等外科急症信号。"
+    ],
+    "strengths": [
+      "对新发的妇科症状（瘙痒、白带异常）问诊非常详尽。",
+      "沟通语言极具亲和力，使用了大量适配患者认知的通俗词汇。",
+      "对腹部“硬块跳动”的性质进行了细致的节律确认。"
+    ],
+    "weaknesses": [
+      "严重忽视了患者作为躯体症状障碍患者的核心病史（精神科就诊史及用药细节）。",
+      "缺乏对心理社会诱因的探索。",
+      "外科急症风险排查不全面。",
+      "遗漏了重要的既往手术史。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

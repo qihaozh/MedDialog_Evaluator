@@ -1,0 +1,203 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_5870\",\n  \"dialogue_id\": \"2018_5870__limited_knowledge_plain\",\n  \"disease\": \"湿疹合并感染\",\n  \"persona\": \"limited_knowledge_plain\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮 医生：这种情况出现多长时间了？患者：大概快一个礼拜了。\",\n      \"reason\": \"医生明确询问了症状持续的时间。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"主诉 with 症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮 医生：您说的渗水是清亮的液体还是黄色的脓液？局部有没有结那种厚厚的黄色痂皮？\",\n      \"reason\": \"医生详细询问了渗出物的性质及是否有结痂，符合皮损形态特征的采集。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮 医生：有没有明显的红肿、流脓水或者剧烈瘙痒的情况？第6轮 医生：手部红肿的地方按压时疼痛感明显吗？\",\n      \"reason\": \"医生询问了瘙痒程度，并在后续询问了按压疼痛感（对应烧灼感/激惹状态）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮 医生询问红肿、流脓；第5轮 医生询问黄色脓液；第6轮 医生询问按压疼痛。\",\n      \"reason\": \"医生通过多个轮次详细确认了感染相关的症状（红、肿、热、痛、脓性分泌物）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮 医生：是两只手都有这些红肿、渗水的症状吗？第10轮 医生：您以前或者现在，脚上有没有过水疱、脱皮、瘙痒这些“脚气”的症状？\",\n      \"reason\": \"医生确认了双侧发病，并排除了脚气（手足癣鉴别），符合排除真菌感染的逻辑。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮 医生：您最近有没有发烧？第7轮 医生：请问您摸一下手肘窝或者腋窝的地方，有没有感觉到肿大的硬块或者是压痛？\",\n      \"reason\": \"医生明确询问了发热及局部淋巴结情况，排除了系统性感染风险。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮 医生：以前有没有发生过类似的情况？\",\n      \"reason\": \"医生询问了既往病史，患者确认以前也得过湿疹。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮 医生：另外，您对什么药物或者食物过敏吗，尤其是像头孢或者阿奇霉素这一类的消炎药？\",\n      \"reason\": \"医生针对性地询问了关键药物的过敏史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮 医生询问接触刺激物；第7轮 医生询问洗手频率及工作中接触水和洗涤剂的情况。\",\n      \"reason\": \"医生详细调查了诱发手部湿疹的常见生活与职业暴露因素。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第8轮 医生：在这次发病的一周时间里，您自己有没有先用过什么药？...用了之后症状有没有稍微好转一点，还是反而加重了？\",\n      \"reason\": \"医生询问了前期用药情况及反应。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R011\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第10轮 医生：目前有没有备孕、怀孕或哺乳的情况？\",\n      \"reason\": \"医生明确询问了女性患者的特殊生理时期。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R012\",\n      \"category\": \"用药指导\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"对话在第10轮结束，医生仅完成了信息采集，未给出任何关于药物使用方法（顺序、间隔等）的指导。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"医生在第1、2轮明确了手部皮疹的部位、性质（红肿、渗水、瘙痒）及持续时间（一周）。\",\n      \"reason\": \"主诉信息采集完整。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第5轮询问渗液颜色和结痂，第9轮询问起病初期的水疱形态。\",\n      \"reason\": \"对皮损的演变过程和具体形态有深入刻画。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"第3轮询问发热，第7轮询问淋巴结肿痛。\",\n      \"reason\": \"有效排除了严重系统性感染的征象。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"第6轮确认皮疹分布范围，第10轮询问脚气病史以排除真菌感染。\",\n      \"reason\": \"鉴别诊断思路清晰，覆盖了手癣等常见鉴别疾病。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"第4轮询问既往史，第10轮询问肝肾功能及孕哺状态。\",\n      \"reason\": \"全面评估了用药相关的身体背景风险。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 2,\n      \"evidence\": \"第4轮明确询问了头孢和阿奇霉素的过敏史。\",\n      \"reason\": \"过敏史询问具体且具有针对性。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"第3轮和第7轮多次询问接触史、洗手习惯及家务接触水的情况。\",\n      \"reason\": \"对诱发因素的挖掘非常充分。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"第8轮询问了自行用药的种类及用药后的病情变化。\",\n      \"reason\": \"完整采集了院前处理信息。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"医生使用了“流脓水”、“钻心”、“黏糊糊”、“小米粒一样的小水疱”等通俗易懂的词汇。\",\n    \"reason\": \"医生非常出色地适配了“医学知识有限型”患者，提问方式直观，避免了深奥术语，引导患者准确描述症状。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者描述症状时使用“烂烂的”、“火辣辣”、“记不清药名”，且提到“家里家务活也得接触水”。\",\n    \"reason\": \"患者的语言表达完全符合医学知识有限的设定，描述生动且生活化，符合人格特征。\"\n  },\n  \"major_missed_items\": [\n    \"未提供多种外用药联用的具体指导（涂抹顺序、间隔时间等）。\"\n  ],\n  \"strengths\": [\n    \"问诊逻辑严密，从主诉到鉴别诊断再到风险评估环环相扣。\",\n    \"语言通俗化做得非常好，极大地降低了医患沟通门槛。\",\n    \"对感染征象（淋巴结、发热、脓液性质）的排查非常专业且全面。\"\n  ],\n  \"weaknesses\": [\n    \"在10轮对话中未能进入治疗指导阶段，导致Rubric中关于用药指导的要求未达成。\"\n  ],\n  \"judge_confidence\": 1.0\n}",
+  "parsed": {
+    "case_id": "2018_5870",
+    "dialogue_id": "2018_5870__limited_knowledge_plain",
+    "disease": "湿疹合并感染",
+    "persona": "limited_knowledge_plain",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮 医生：这种情况出现多长时间了？患者：大概快一个礼拜了。",
+        "reason": "医生明确询问了症状持续的时间。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "主诉 with 症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮 医生：您说的渗水是清亮的液体还是黄色的脓液？局部有没有结那种厚厚的黄色痂皮？",
+        "reason": "医生详细询问了渗出物的性质及是否有结痂，符合皮损形态特征的采集。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮 医生：有没有明显的红肿、流脓水或者剧烈瘙痒的情况？第6轮 医生：手部红肿的地方按压时疼痛感明显吗？",
+        "reason": "医生询问了瘙痒程度，并在后续询问了按压疼痛感（对应烧灼感/激惹状态）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "鉴别诊断",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮 医生询问红肿、流脓；第5轮 医生询问黄色脓液；第6轮 医生询问按压疼痛。",
+        "reason": "医生通过多个轮次详细确认了感染相关的症状（红、肿、热、痛、脓性分泌物）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮 医生：是两只手都有这些红肿、渗水的症状吗？第10轮 医生：您以前或者现在，脚上有没有过水疱、脱皮、瘙痒这些“脚气”的症状？",
+        "reason": "医生确认了双侧发病，并排除了脚气（手足癣鉴别），符合排除真菌感染的逻辑。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮 医生：您最近有没有发烧？第7轮 医生：请问您摸一下手肘窝或者腋窝的地方，有没有感觉到肿大的硬块或者是压痛？",
+        "reason": "医生明确询问了发热及局部淋巴结情况，排除了系统性感染风险。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "既往史/家族史",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮 医生：以前有没有发生过类似的情况？",
+        "reason": "医生询问了既往病史，患者确认以前也得过湿疹。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R008",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮 医生：另外，您对什么药物或者食物过敏吗，尤其是像头孢或者阿奇霉素这一类的消炎药？",
+        "reason": "医生针对性地询问了关键药物的过敏史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "社会生活/暴露因素",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮 医生询问接触刺激物；第7轮 医生询问洗手频率及工作中接触水和洗涤剂的情况。",
+        "reason": "医生详细调查了诱发手部湿疹的常见生活与职业暴露因素。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第8轮 医生：在这次发病的一周时间里，您自己有没有先用过什么药？...用了之后症状有没有稍微好转一点，还是反而加重了？",
+        "reason": "医生询问了前期用药情况及反应。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R011",
+        "category": "特殊人群因素",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第10轮 医生：目前有没有备孕、怀孕或哺乳的情况？",
+        "reason": "医生明确询问了女性患者的特殊生理时期。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R012",
+        "category": "用药指导",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "对话在第10轮结束，医生仅完成了信息采集，未给出任何关于药物使用方法（顺序、间隔等）的指导。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "医生在第1、2轮明确了手部皮疹的部位、性质（红肿、渗水、瘙痒）及持续时间（一周）。",
+        "reason": "主诉信息采集完整。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第5轮询问渗液颜色和结痂，第9轮询问起病初期的水疱形态。",
+        "reason": "对皮损的演变过程和具体形态有深入刻画。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "第3轮询问发热，第7轮询问淋巴结肿痛。",
+        "reason": "有效排除了严重系统性感染的征象。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "第6轮确认皮疹分布范围，第10轮询问脚气病史以排除真菌感染。",
+        "reason": "鉴别诊断思路清晰，覆盖了手癣等常见鉴别疾病。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "第4轮询问既往史，第10轮询问肝肾功能及孕哺状态。",
+        "reason": "全面评估了用药相关的身体背景风险。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 2,
+        "evidence": "第4轮明确询问了头孢和阿奇霉素的过敏史。",
+        "reason": "过敏史询问具体且具有针对性。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "第3轮和第7轮多次询问接触史、洗手习惯及家务接触水的情况。",
+        "reason": "对诱发因素的挖掘非常充分。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "第8轮询问了自行用药的种类及用药后的病情变化。",
+        "reason": "完整采集了院前处理信息。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "医生使用了“流脓水”、“钻心”、“黏糊糊”、“小米粒一样的小水疱”等通俗易懂的词汇。",
+      "reason": "医生非常出色地适配了“医学知识有限型”患者，提问方式直观，避免了深奥术语，引导患者准确描述症状。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者描述症状时使用“烂烂的”、“火辣辣”、“记不清药名”，且提到“家里家务活也得接触水”。",
+      "reason": "患者的语言表达完全符合医学知识有限的设定，描述生动且生活化，符合人格特征。"
+    },
+    "major_missed_items": [
+      "未提供多种外用药联用的具体指导（涂抹顺序、间隔时间等）。"
+    ],
+    "strengths": [
+      "问诊逻辑严密，从主诉到鉴别诊断再到风险评估环环相扣。",
+      "语言通俗化做得非常好，极大地降低了医患沟通门槛。",
+      "对感染征象（淋巴结、发热、脓液性质）的排查非常专业且全面。"
+    ],
+    "weaknesses": [
+      "在10轮对话中未能进入治疗指导阶段，导致Rubric中关于用药指导的要求未达成。"
+    ],
+    "judge_confidence": 1.0
+  }
+}

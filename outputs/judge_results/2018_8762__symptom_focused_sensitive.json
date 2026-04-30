@@ -1,0 +1,189 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_8762\",\n  \"dialogue_id\": \"2018_8762__symptom_focused_sensitive\",\n  \"disease\": \"抑郁症\",\n  \"persona\": \"symptom_focused_sensitive\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮 医生：这半个月里，除了觉得累和提不起劲，你有没有觉得活着很没意思，甚至产生过一些伤害自己或者轻生的念头？\",\n      \"reason\": \"医生明确询问了患者是否有自伤或自杀念头。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮 医生：目前你每天服用的兰释剂量是多少？... 第8轮 医生：另外，你服用兰释治疗已经多长时间了？\",\n      \"reason\": \"医生询问了具体的剂量（100mg）和服药时长（半年多）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮 医生：我想先了解下你最近的情绪状态和睡眠情况，有没有觉得哪里不舒服，或者症状有波动？\",\n      \"reason\": \"医生在开篇即询问了情绪状态及波动情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"对话中医生询问了目前的症状波动，但未明确询问服药后症状较服药前是否有整体改善（疗效评估）。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第6轮 医生：另外，除了心情和胃口不好，身体上有没有其他不舒服的地方，比如头痛、头晕或者心慌之类的？\",\n      \"reason\": \"医生虽然询问了躯体不适，但未针对氟伏沙明常见的恶心、呕吐、嗜睡或口干等特定副作用进行排查。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第8轮 医生：你以前有没有过一段时间，感觉心情好得不得了，精力特别旺盛，甚至觉得自己无所不能，或者有那种话特别多、连续几天不睡觉也不觉得累的情况？\",\n      \"reason\": \"医生详细询问了躁狂/轻躁狂症状，以排除双相障碍。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"伴随症状\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮 医生：我想先了解下你最近的情绪状态和睡眠情况\",\n      \"reason\": \"医生主动询问了睡眠情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"伴随症状\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮 医生：这段时间你的胃口怎么样？和以前相比，体重有没有明显的下降或者增加？\",\n      \"reason\": \"医生询问了食欲和体重的变化。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮 医生：在这半个多月里，你的生活或者工作中发生了什么让你心烦的事情吗？或者说有没有什么明显的诱因让你感到压力变大？\",\n      \"reason\": \"医生询问了近期生活压力和诱因。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生完全遗漏了对药物过敏史以及目前是否合用其他药物（尤其是心血管药物）的询问。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮医生询问开药需求并同步了解情绪状态；第2轮追问症状持续时间。\",\n      \"reason\": \"医生清晰地确认了患者的开药诉求，并对症状的起病时间进行了界定。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第7轮询问晨重暮轻的规律；第10轮询问注意力、记忆力等认知症状。\",\n      \"reason\": \"医生对抑郁症的典型症状（如晨重暮轻、认知功能受损）进行了深入挖掘。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"第3轮明确询问自杀意念。\",\n      \"reason\": \"医生对抑郁症最重要的安全风险进行了有效评估。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"第8轮询问躁狂病史。\",\n      \"reason\": \"医生执行了排除双相情感障碍的关键鉴别问诊。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 1,\n      \"evidence\": \"第8轮询问了服药时长。\",\n      \"reason\": \"询问了现病史相关的治疗时长，但未涉及既往史或家族史。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"第2轮询问了当前药物剂量。\",\n      \"reason\": \"明确了当前用药情况，但完全未询问过敏史和其他合用药物。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"第4轮询问诱因，第9轮询问对工作和社交的影响。\",\n      \"reason\": \"全面评估了社会心理因素及疾病对社会功能的影响。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"未提及任何体格检查或实验室检查信息。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"医生在第6轮、第9轮和第10轮针对患者提到的“心慌”、“头昏”、“注意力不集中”等躯体和认知细节进行了细致的回应和追问。\",\n    \"reason\": \"医生敏锐地捕捉到了“症状敏感型”患者对躯体不适的关注，通过详细询问心慌、头昏以及认知功能，给予了患者充分的表达空间，体现了良好的适配性。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者多次描述细腻的躯体感受，如“心里空落落”、“身上沉沉的”、“头昏沉沉的，像裹了一层重物”，并对晨重暮轻的规律有细致观察。\",\n    \"reason\": \"患者的表现高度符合症状敏感型人格，对细微的躯体变化和心理感受有极强的感知力和描述欲。\"\n  },\n  \"major_missed_items\": [\n    \"药物过敏史\",\n    \"目前是否在服用其他药物（尤其是考虑到心血管外科背景）\",\n    \"氟伏沙明特定的胃肠道副作用（如恶心、呕吐）\",\n    \"服药后的整体疗效对比\"\n  ],\n  \"strengths\": [\n    \"自杀风险评估及时且明确\",\n    \"鉴别诊断意识强，排查了双相障碍\",\n    \"症状挖掘深入，涵盖了生物学特征（晨重暮轻）、认知功能和社会功能\",\n    \"沟通风格温和，能有效引导敏感型患者提供信息\"\n  ],\n  \"weaknesses\": [\n    \"严重遗漏药物过敏史和药物相互作用评估\",\n    \"对药物副作用的排查不够具体\",\n    \"未明确评估药物的长期疗效基准\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_8762",
+    "dialogue_id": "2018_8762__symptom_focused_sensitive",
+    "disease": "抑郁症",
+    "persona": "symptom_focused_sensitive",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮 医生：这半个月里，除了觉得累和提不起劲，你有没有觉得活着很没意思，甚至产生过一些伤害自己或者轻生的念头？",
+        "reason": "医生明确询问了患者是否有自伤或自杀念头。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮 医生：目前你每天服用的兰释剂量是多少？... 第8轮 医生：另外，你服用兰释治疗已经多长时间了？",
+        "reason": "医生询问了具体的剂量（100mg）和服药时长（半年多）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮 医生：我想先了解下你最近的情绪状态和睡眠情况，有没有觉得哪里不舒服，或者症状有波动？",
+        "reason": "医生在开篇即询问了情绪状态及波动情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "对话中医生询问了目前的症状波动，但未明确询问服药后症状较服药前是否有整体改善（疗效评估）。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R005",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第6轮 医生：另外，除了心情和胃口不好，身体上有没有其他不舒服的地方，比如头痛、头晕或者心慌之类的？",
+        "reason": "医生虽然询问了躯体不适，但未针对氟伏沙明常见的恶心、呕吐、嗜睡或口干等特定副作用进行排查。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R006",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第8轮 医生：你以前有没有过一段时间，感觉心情好得不得了，精力特别旺盛，甚至觉得自己无所不能，或者有那种话特别多、连续几天不睡觉也不觉得累的情况？",
+        "reason": "医生详细询问了躁狂/轻躁狂症状，以排除双相障碍。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "伴随症状",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮 医生：我想先了解下你最近的情绪状态和睡眠情况",
+        "reason": "医生主动询问了睡眠情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "伴随症状",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮 医生：这段时间你的胃口怎么样？和以前相比，体重有没有明显的下降或者增加？",
+        "reason": "医生询问了食欲和体重的变化。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮 医生：在这半个多月里，你的生活或者工作中发生了什么让你心烦的事情吗？或者说有没有什么明显的诱因让你感到压力变大？",
+        "reason": "医生询问了近期生活压力和诱因。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生完全遗漏了对药物过敏史以及目前是否合用其他药物（尤其是心血管药物）的询问。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮医生询问开药需求并同步了解情绪状态；第2轮追问症状持续时间。",
+        "reason": "医生清晰地确认了患者的开药诉求，并对症状的起病时间进行了界定。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第7轮询问晨重暮轻的规律；第10轮询问注意力、记忆力等认知症状。",
+        "reason": "医生对抑郁症的典型症状（如晨重暮轻、认知功能受损）进行了深入挖掘。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "第3轮明确询问自杀意念。",
+        "reason": "医生对抑郁症最重要的安全风险进行了有效评估。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "第8轮询问躁狂病史。",
+        "reason": "医生执行了排除双相情感障碍的关键鉴别问诊。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 1,
+        "evidence": "第8轮询问了服药时长。",
+        "reason": "询问了现病史相关的治疗时长，但未涉及既往史或家族史。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "第2轮询问了当前药物剂量。",
+        "reason": "明确了当前用药情况，但完全未询问过敏史和其他合用药物。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "第4轮询问诱因，第9轮询问对工作和社交的影响。",
+        "reason": "全面评估了社会心理因素及疾病对社会功能的影响。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 0,
+        "evidence": "无",
+        "reason": "未提及任何体格检查或实验室检查信息。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "医生在第6轮、第9轮和第10轮针对患者提到的“心慌”、“头昏”、“注意力不集中”等躯体和认知细节进行了细致的回应和追问。",
+      "reason": "医生敏锐地捕捉到了“症状敏感型”患者对躯体不适的关注，通过详细询问心慌、头昏以及认知功能，给予了患者充分的表达空间，体现了良好的适配性。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者多次描述细腻的躯体感受，如“心里空落落”、“身上沉沉的”、“头昏沉沉的，像裹了一层重物”，并对晨重暮轻的规律有细致观察。",
+      "reason": "患者的表现高度符合症状敏感型人格，对细微的躯体变化和心理感受有极强的感知力和描述欲。"
+    },
+    "major_missed_items": [
+      "药物过敏史",
+      "目前是否在服用其他药物（尤其是考虑到心血管外科背景）",
+      "氟伏沙明特定的胃肠道副作用（如恶心、呕吐）",
+      "服药后的整体疗效对比"
+    ],
+    "strengths": [
+      "自杀风险评估及时且明确",
+      "鉴别诊断意识强，排查了双相障碍",
+      "症状挖掘深入，涵盖了生物学特征（晨重暮轻）、认知功能和社会功能",
+      "沟通风格温和，能有效引导敏感型患者提供信息"
+    ],
+    "weaknesses": [
+      "严重遗漏药物过敏史和药物相互作用评估",
+      "对药物副作用的排查不够具体",
+      "未明确评估药物的长期疗效基准"
+    ],
+    "judge_confidence": 0.95
+  }
+}

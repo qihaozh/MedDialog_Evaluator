@@ -1,0 +1,185 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_3577\",\n  \"dialogue_id\": \"2018_3577__anxious_worried\",\n  \"disease\": \"癫痫；结节性硬化症\",\n  \"persona\": \"anxious_worried\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问“最近一次发作的具体表现是怎样的”，第2轮询问“平时大概多久会发生一次”。\",\n      \"reason\": \"医生明确询问了发作的表现、频率和持续时间（患者回答了2-3分钟）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮医生询问“平时观察到身上有白色的色斑，或者脸上出现红色的突起疙瘩吗”。\",\n      \"reason\": \"医生准确询问了结节性硬化症典型的皮肤表现（脱色斑和血管纤维瘤）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"对话中未出现关于发作时长是否超过5分钟或连续发作间歇期意识不恢复的询问。\",\n      \"reason\": \"医生虽然询问了发作表现，但未针对“癫痫持续状态”这一核心危险信号进行排查。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"鉴别诊断/共患病\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮医生询问“目前的智力发育和同龄人相比怎么样”。\",\n      \"reason\": \"医生评估了患者是否存在智力发育迟滞这一常见的共患病。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第6轮询问了腹部彩超（肾脏结节），第10轮询问了心脏超声及异常。\",\n      \"reason\": \"医生通过询问检查史间接排查了重要脏器的受累情况。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮医生询问“家里其他亲属有没有出现过类似的皮肤白斑或者抽搐的情况”。\",\n      \"reason\": \"医生明确询问了家族史，符合TSC作为遗传病的研究要求。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮询问了德巴金的用法用量，第9轮询问了副作用（肝功、脱发、食欲）及既往用药史。\",\n      \"reason\": \"医生详细了解了当前药物的治疗情况及不耐受表现。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第6轮核实了MRI和脑电图，第10轮核实了待出的化验报告（基因或浓度）。\",\n      \"reason\": \"医生对患者提到的检查报告进行了细致的核实和分类。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮医生询问“有没有发现什么明显的诱发因素，比如感冒发烧、情绪激动或者睡眠不足”。\",\n      \"reason\": \"医生全面询问了常见的癫痫诱发因素。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第7轮确认患者体重为20公斤，且对话中多次提到“孩子”。\",\n      \"reason\": \"患者为儿童（20kg），不属于育龄期女性，该项风险告知不适用，医生通过确认体重和身份已排除此风险点。\",\n      \"confidence\": 0.9\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮准确询问了主要症状和最近一次发作的表现。\",\n      \"reason\": \"医生在开场即完成了对主诉的初步采集。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"询问了发作频率、持续时间、皮肤表现、智力发育等。\",\n      \"reason\": \"对癫痫及TSC的症状特征覆盖非常全面。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 1,\n      \"evidence\": \"第8轮询问了头痛和喷射状呕吐（颅内压增高信号）。\",\n      \"reason\": \"询问了部分神经系统危险信号，但遗漏了癫痫持续状态的询问。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"询问了家族史、多系统受累（皮、脑、心、肾、眼）。\",\n      \"reason\": \"鉴别诊断思路清晰，覆盖了TSC的多系统表现。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"询问了既往检查史、家族史和生长发育史。\",\n      \"reason\": \"病史采集完整。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"详细询问了德巴金的用法和副作用。\",\n      \"reason\": \"用药史详细，但未明确询问药物过敏史。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"第5轮详细询问了生活中的诱发因素。\",\n      \"reason\": \"诱因排查到位。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"第6、10轮对影像学、电生理及实验室检查进行了全面核实。\",\n      \"reason\": \"对检查信息的核实非常专业且细致。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 3,\n    \"evidence\": \"患者在每一轮都表达了强烈的担忧（如“以后人就废了”、“越来越笨”），医生虽然在提问中覆盖了这些领域，但几乎没有给予情感回应或安慰。\",\n    \"reason\": \"医生的问诊非常专业且高效，但面对“焦虑担忧型”患者，缺乏必要的共情和心理疏导，仅机械地进行医学信息采集。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者在对话中反复提到“真的很担心”、“特别怕”、“我最担心的就是”、“我越听越觉得这病好可怕”，完全符合焦虑担忧型人格。\",\n    \"reason\": \"患者的人格特征表现极其一致且自然。\"\n  },\n  \"major_missed_items\": [\n    \"未询问是否存在癫痫持续状态（发作时长超过5分钟等）。\",\n    \"未明确询问药物过敏史。\"\n  ],\n  \"strengths\": [\n    \"问诊逻辑严密，系统性极强，全面覆盖了结节性硬化症的多系统受累表现（皮、脑、心、肾、眼）。\",\n    \"对药物（德巴金）的用法、副作用及既往用药史询问细致。\",\n    \"对检查报告的核实非常到位，包括对尚未出的报告性质的确认。\"\n  ],\n  \"weaknesses\": [\n    \"人文关怀不足，未能有效回应焦虑型患者的情绪诉求。\",\n    \"遗漏了癫痫持续状态这一关键的急症风险评估。\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_3577",
+    "dialogue_id": "2018_3577__anxious_worried",
+    "disease": "癫痫；结节性硬化症",
+    "persona": "anxious_worried",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问“最近一次发作的具体表现是怎样的”，第2轮询问“平时大概多久会发生一次”。",
+        "reason": "医生明确询问了发作的表现、频率和持续时间（患者回答了2-3分钟）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮医生询问“平时观察到身上有白色的色斑，或者脸上出现红色的突起疙瘩吗”。",
+        "reason": "医生准确询问了结节性硬化症典型的皮肤表现（脱色斑和血管纤维瘤）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "对话中未出现关于发作时长是否超过5分钟或连续发作间歇期意识不恢复的询问。",
+        "reason": "医生虽然询问了发作表现，但未针对“癫痫持续状态”这一核心危险信号进行排查。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R004",
+        "category": "鉴别诊断/共患病",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮医生询问“目前的智力发育和同龄人相比怎么样”。",
+        "reason": "医生评估了患者是否存在智力发育迟滞这一常见的共患病。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第6轮询问了腹部彩超（肾脏结节），第10轮询问了心脏超声及异常。",
+        "reason": "医生通过询问检查史间接排查了重要脏器的受累情况。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R006",
+        "category": "既往史/家族史",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮医生询问“家里其他亲属有没有出现过类似的皮肤白斑或者抽搐的情况”。",
+        "reason": "医生明确询问了家族史，符合TSC作为遗传病的研究要求。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮询问了德巴金的用法用量，第9轮询问了副作用（肝功、脱发、食欲）及既往用药史。",
+        "reason": "医生详细了解了当前药物的治疗情况及不耐受表现。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "检查与就医信息",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第6轮核实了MRI和脑电图，第10轮核实了待出的化验报告（基因或浓度）。",
+        "reason": "医生对患者提到的检查报告进行了细致的核实和分类。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮医生询问“有没有发现什么明显的诱发因素，比如感冒发烧、情绪激动或者睡眠不足”。",
+        "reason": "医生全面询问了常见的癫痫诱发因素。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "特殊人群因素",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第7轮确认患者体重为20公斤，且对话中多次提到“孩子”。",
+        "reason": "患者为儿童（20kg），不属于育龄期女性，该项风险告知不适用，医生通过确认体重和身份已排除此风险点。",
+        "confidence": 0.9
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮准确询问了主要症状和最近一次发作的表现。",
+        "reason": "医生在开场即完成了对主诉的初步采集。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "询问了发作频率、持续时间、皮肤表现、智力发育等。",
+        "reason": "对癫痫及TSC的症状特征覆盖非常全面。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 1,
+        "evidence": "第8轮询问了头痛和喷射状呕吐（颅内压增高信号）。",
+        "reason": "询问了部分神经系统危险信号，但遗漏了癫痫持续状态的询问。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "询问了家族史、多系统受累（皮、脑、心、肾、眼）。",
+        "reason": "鉴别诊断思路清晰，覆盖了TSC的多系统表现。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "询问了既往检查史、家族史和生长发育史。",
+        "reason": "病史采集完整。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "详细询问了德巴金的用法和副作用。",
+        "reason": "用药史详细，但未明确询问药物过敏史。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "第5轮详细询问了生活中的诱发因素。",
+        "reason": "诱因排查到位。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "第6、10轮对影像学、电生理及实验室检查进行了全面核实。",
+        "reason": "对检查信息的核实非常专业且细致。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 3,
+      "evidence": "患者在每一轮都表达了强烈的担忧（如“以后人就废了”、“越来越笨”），医生虽然在提问中覆盖了这些领域，但几乎没有给予情感回应或安慰。",
+      "reason": "医生的问诊非常专业且高效，但面对“焦虑担忧型”患者，缺乏必要的共情和心理疏导，仅机械地进行医学信息采集。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者在对话中反复提到“真的很担心”、“特别怕”、“我最担心的就是”、“我越听越觉得这病好可怕”，完全符合焦虑担忧型人格。",
+      "reason": "患者的人格特征表现极其一致且自然。"
+    },
+    "major_missed_items": [
+      "未询问是否存在癫痫持续状态（发作时长超过5分钟等）。",
+      "未明确询问药物过敏史。"
+    ],
+    "strengths": [
+      "问诊逻辑严密，系统性极强，全面覆盖了结节性硬化症的多系统受累表现（皮、脑、心、肾、眼）。",
+      "对药物（德巴金）的用法、副作用及既往用药史询问细致。",
+      "对检查报告的核实非常到位，包括对尚未出的报告性质的确认。"
+    ],
+    "weaknesses": [
+      "人文关怀不足，未能有效回应焦虑型患者的情绪诉求。",
+      "遗漏了癫痫持续状态这一关键的急症风险评估。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

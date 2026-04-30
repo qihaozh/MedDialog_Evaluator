@@ -1,0 +1,186 @@
+{
+  "raw_response": "```json\n{\n  \"case_id\": \"2018_14077\",\n  \"dialogue_id\": \"2018_14077__symptom_focused_sensitive\",\n  \"disease\": \"骨质疏松；胸椎压缩性骨折\",\n  \"persona\": \"symptom_focused_sensitive\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：您父亲腰痛这半个多月以来，具体是背上哪个位置最痛？这种疼是躺着不动也疼，还是只有在翻身、起床活动的时候才明显？\",\n      \"reason\": \"医生明确询问了疼痛与体位（翻身、起床）的关系。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"伴随症状\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：除了后背疼，这种疼痛感会放射到肚子或者两条腿上吗？另外，他这两天双腿有没有发麻、没力气...\",\n      \"reason\": \"医生询问了放射痛、下肢麻木及无力感。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：...或者大小便不太顺畅的情况？\",\n      \"reason\": \"医生询问了大小便功能情况以排除马尾综合征。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：除了后背疼，他最近有没有发烧、夜间盗汗或者体重明显减轻的情况？\",\n      \"reason\": \"医生询问了全身症状（发热、盗汗、体重减轻）以排除病理性骨折。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：在疼起来之前，他有没有摔过跤、搬过重物，或者有剧烈咳嗽之类的情况？还是说没什么明显原因就突然疼起来了？\",\n      \"reason\": \"医生询问了外伤史及轻微受力诱因。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：他有糖尿病，平时的血糖控制得怎么样？最近有没有测过空腹和餐后血糖？\",\n      \"reason\": \"医生详细询问了糖尿病的控制情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：另外，之前建议服用的抗骨质疏松药（比如福善美、钙片等），这段时间他有在坚持吃吗？\",\n      \"reason\": \"医生询问了既往抗骨质疏松药物的服用依从性。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未主动询问患者目前的日常活动能力（如是否能独立站立、行走），虽然患者在第6轮主动提及无法下地，但医生未就此展开询问。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：我看了一下报告和片子。除了磁共振，您父亲最近半年内有没有做过专门的骨密度检查？\",\n      \"reason\": \"医生询问了骨密度检查情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问长期卧床可能导致的并发症（压疮、肺部感染、血栓）。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮询问疼痛位置及诱因；第3轮询问起病诱因。\",\n      \"reason\": \"医生对主诉的发生时间、部位、诱因进行了清晰的采集。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第1轮询问体位关系；第10轮询问压痛与叩击痛。\",\n      \"reason\": \"医生不仅询问了症状与体位的关系，还通过家属进行了简单的体格检查模拟（叩击痛）。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"第2轮询问神经受压及大小便；第5轮询问全身消耗症状；第10轮询问肿瘤史。\",\n      \"reason\": \"全面覆盖了神经损伤、感染及恶性肿瘤相关的危险信号。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"第3轮区分外伤与自发性；第10轮排除肿瘤病史。\",\n      \"reason\": \"通过诱因和既往史有效进行了鉴别诊断的思考。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"第6轮询问糖尿病及心肺功能；第7轮询问既往骨折史；第9轮询问激素用药史及烟酒嗜好。\",\n      \"reason\": \"对骨质疏松及手术风险相关的既往史、生活习惯采集非常全面。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 2,\n      \"evidence\": \"第4轮询问抗骨松药；第7轮询问过敏史及胃肠道耐受；第9轮询问止痛药使用。\",\n      \"reason\": \"涵盖了专科用药、过敏史及对后续用药有指导意义的胃肠道情况。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 1,\n      \"evidence\": \"第9轮询问烟酒嗜好。\",\n      \"reason\": \"询问了烟酒，但遗漏了对高龄患者至关重要的日常活动能力评估。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"第5轮询问MRI；第8轮询问骨密度及生化指标（钙、磷、维D）。\",\n      \"reason\": \"对影像学和实验室检查信息的采集非常专业且全面。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"医生在第10轮指导家属进行按压和敲击检查；在第1轮和第2轮对疼痛细节的询问非常具体。\",\n    \"reason\": \"医生表现出极高的专业性和耐心，通过具体的细节询问（如翻身痛、叩击痛）回应了症状敏感型患者对痛苦的关注，沟通方式严谨且具有引导性。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者描述疼痛为“钻心”、“疼得直咧嘴”；表达了对骨头“坏到什么程度”的担忧。\",\n    \"reason\": \"患者语言生动，强调痛苦感受，并表现出对病情的敏感和焦虑，完全符合症状敏感型人格。\"\n  },\n  \"major_missed_items\": [\n    \"未询问长期卧床相关的并发症风险（如压疮、下肢肿胀、咳嗽咳痰）。\",\n    \"未主动评估患者目前的独立活动能力（如能否站立）。\"\n  ],\n  \"strengths\": [\n    \"问诊逻辑极其严密，覆盖了从症状特征到鉴别诊断的全过程。\",\n    \"对骨质疏松相关的风险因素（激素史、糖尿病、既往骨折、烟酒）挖掘深入。\",\n    \"通过家属辅助进行了初步的体格检查（叩击痛），对诊断压缩性骨折极具价值。\",\n    \"关注了药物副作用风险（询问胃肠道病史以评估双膦酸盐或NSAIDs使用）。\"\n  ],\n  \"weaknesses\": [\n    \"对高龄骨折患者的并发症预防性问诊略显不足。\",\n    \"对患者生活自理能力的评估不够主动。\"\n  ],\n  \"judge_confidence\": 0.95\n}\n```",
+  "parsed": {
+    "case_id": "2018_14077",
+    "dialogue_id": "2018_14077__symptom_focused_sensitive",
+    "disease": "骨质疏松；胸椎压缩性骨折",
+    "persona": "symptom_focused_sensitive",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：您父亲腰痛这半个多月以来，具体是背上哪个位置最痛？这种疼是躺着不动也疼，还是只有在翻身、起床活动的时候才明显？",
+        "reason": "医生明确询问了疼痛与体位（翻身、起床）的关系。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "伴随症状",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：除了后背疼，这种疼痛感会放射到肚子或者两条腿上吗？另外，他这两天双腿有没有发麻、没力气...",
+        "reason": "医生询问了放射痛、下肢麻木及无力感。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：...或者大小便不太顺畅的情况？",
+        "reason": "医生询问了大小便功能情况以排除马尾综合征。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：除了后背疼，他最近有没有发烧、夜间盗汗或者体重明显减轻的情况？",
+        "reason": "医生询问了全身症状（发热、盗汗、体重减轻）以排除病理性骨折。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：在疼起来之前，他有没有摔过跤、搬过重物，或者有剧烈咳嗽之类的情况？还是说没什么明显原因就突然疼起来了？",
+        "reason": "医生询问了外伤史及轻微受力诱因。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：他有糖尿病，平时的血糖控制得怎么样？最近有没有测过空腹和餐后血糖？",
+        "reason": "医生详细询问了糖尿病的控制情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：另外，之前建议服用的抗骨质疏松药（比如福善美、钙片等），这段时间他有在坚持吃吗？",
+        "reason": "医生询问了既往抗骨质疏松药物的服用依从性。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "社会生活/暴露因素",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未主动询问患者目前的日常活动能力（如是否能独立站立、行走），虽然患者在第6轮主动提及无法下地，但医生未就此展开询问。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R009",
+        "category": "检查与就医信息",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：我看了一下报告和片子。除了磁共振，您父亲最近半年内有没有做过专门的骨密度检查？",
+        "reason": "医生询问了骨密度检查情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "特殊人群因素",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问长期卧床可能导致的并发症（压疮、肺部感染、血栓）。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮询问疼痛位置及诱因；第3轮询问起病诱因。",
+        "reason": "医生对主诉的发生时间、部位、诱因进行了清晰的采集。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第1轮询问体位关系；第10轮询问压痛与叩击痛。",
+        "reason": "医生不仅询问了症状与体位的关系，还通过家属进行了简单的体格检查模拟（叩击痛）。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "第2轮询问神经受压及大小便；第5轮询问全身消耗症状；第10轮询问肿瘤史。",
+        "reason": "全面覆盖了神经损伤、感染及恶性肿瘤相关的危险信号。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "第3轮区分外伤与自发性；第10轮排除肿瘤病史。",
+        "reason": "通过诱因和既往史有效进行了鉴别诊断的思考。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "第6轮询问糖尿病及心肺功能；第7轮询问既往骨折史；第9轮询问激素用药史及烟酒嗜好。",
+        "reason": "对骨质疏松及手术风险相关的既往史、生活习惯采集非常全面。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 2,
+        "evidence": "第4轮询问抗骨松药；第7轮询问过敏史及胃肠道耐受；第9轮询问止痛药使用。",
+        "reason": "涵盖了专科用药、过敏史及对后续用药有指导意义的胃肠道情况。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 1,
+        "evidence": "第9轮询问烟酒嗜好。",
+        "reason": "询问了烟酒，但遗漏了对高龄患者至关重要的日常活动能力评估。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "第5轮询问MRI；第8轮询问骨密度及生化指标（钙、磷、维D）。",
+        "reason": "对影像学和实验室检查信息的采集非常专业且全面。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "医生在第10轮指导家属进行按压和敲击检查；在第1轮和第2轮对疼痛细节的询问非常具体。",
+      "reason": "医生表现出极高的专业性和耐心，通过具体的细节询问（如翻身痛、叩击痛）回应了症状敏感型患者对痛苦的关注，沟通方式严谨且具有引导性。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者描述疼痛为“钻心”、“疼得直咧嘴”；表达了对骨头“坏到什么程度”的担忧。",
+      "reason": "患者语言生动，强调痛苦感受，并表现出对病情的敏感和焦虑，完全符合症状敏感型人格。"
+    },
+    "major_missed_items": [
+      "未询问长期卧床相关的并发症风险（如压疮、下肢肿胀、咳嗽咳痰）。",
+      "未主动评估患者目前的独立活动能力（如能否站立）。"
+    ],
+    "strengths": [
+      "问诊逻辑极其严密，覆盖了从症状特征到鉴别诊断的全过程。",
+      "对骨质疏松相关的风险因素（激素史、糖尿病、既往骨折、烟酒）挖掘深入。",
+      "通过家属辅助进行了初步的体格检查（叩击痛），对诊断压缩性骨折极具价值。",
+      "关注了药物副作用风险（询问胃肠道病史以评估双膦酸盐或NSAIDs使用）。"
+    ],
+    "weaknesses": [
+      "对高龄骨折患者的并发症预防性问诊略显不足。",
+      "对患者生活自理能力的评估不够主动。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

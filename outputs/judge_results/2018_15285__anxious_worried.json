@@ -1,0 +1,187 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_15285\",\n  \"dialogue_id\": \"2018_15285__anxious_worried\",\n  \"disease\": \"尿路感染\",\n  \"persona\": \"anxious_worried\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮：是否有尿频、尿急、尿痛或者肉眼可见的血尿情况？第2轮：现在的血尿是排尿全程都有血，还是伴有明显的血块？\",\n      \"reason\": \"医生明确询问了血尿的情况及其性状（全程、血块）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"对话中医生未询问胸口发闷及相关心血管风险症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮：请问您母亲原发肿瘤是什么部位的？\",\n      \"reason\": \"医生询问了原发肿瘤部位，患者回答为胃部肿瘤。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮：请问您母亲除了尿痛，有没有发烧的情况？第4轮：除了尿痛，她有没有腰疼或者是下腹部坠胀的感觉？\",\n      \"reason\": \"医生明确询问了发热和腰痛，用于评估上行感染风险。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问既往胃肠道病史，这在使用西乐葆时具有重要风险评估意义。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮：这种血尿是从哪天开始出现的，是在用完化疗药之后吗？\",\n      \"reason\": \"医生询问了血尿与化疗药使用的时间关系。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问是否同时服用胃黏膜保护药。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第7轮：当地医生说“肿瘤侵犯”，是最近做了CT或核磁发现膀胱周围有病灶，还是没做检查、仅仅通过出血症状推测的？\",\n      \"reason\": \"医生详细核实了“肿瘤侵犯”这一结论的影像学依据。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮：有没有去化验过血常规，看看血小板的数量正不正常？\",\n      \"reason\": \"医生询问了血小板计数，以评估出血风险。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"治疗建议\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第1轮医生提到西乐葆有止痛抗炎作用，但第6轮患者明确表达对西乐葆副作用和出血风险的担忧后，医生未在后续轮次中正面回应其安全性及给出明确用药指导。\",\n      \"reason\": \"医生未充分回应患者对西乐葆副作用的担忧，也未给出具体的用药指导。\",\n      \"confidence\": 0.9\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮询问具体不舒服及血尿情况，第2轮细化血尿性状。\",\n      \"reason\": \"医生快速且准确地锁定了患者的主要症状。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"询问了血尿的全程性、血块、尿液浑浊度、气味、排尿顺畅度等。\",\n      \"reason\": \"对泌尿系统症状的描述性特征询问非常全面。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"询问了发热、腰痛、尿流中断（血块堵塞风险）。\",\n      \"reason\": \"覆盖了肾盂肾炎风险及急性尿潴留风险。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"询问原发肿瘤部位、既往尿路感染史、全身出血倾向（牙龈、皮肤）。\",\n      \"reason\": \"通过询问既往史和全身症状来区分感染、化疗副作用与肿瘤侵犯。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 1,\n      \"evidence\": \"询问了既往尿路感染史，但遗漏了胃肠道病史。\",\n      \"reason\": \"考虑到患者正在使用NSAIDs且有胃癌背景，胃肠道病史缺失是扣分项。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"询问了化疗药和当前止痛药、抗生素的使用情况，未询问过敏史。\",\n      \"reason\": \"对当前用药有了解，但未按常规询问药物过敏史。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"未涉及相关内容。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"询问了尿常规、B超、CT/核磁、血常规（血小板）。\",\n      \"reason\": \"对已做和未做的检查进行了详尽的核实。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 4,\n    \"evidence\": \"医生多次使用“您先别太焦虑”、“了解了”等话语，并针对患者担心的“肿瘤侵犯”解释了其他可能性（如严重感染）。\",\n    \"reason\": \"医生能够识别并安抚患者的焦虑情绪，通过逻辑分析缓解患者对“肿瘤侵犯”的恐惧。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者反复表达“心里特别慌”、“真的很害怕”、“特别担心”、“真怕……怎么办”，并对化疗效果和病情严重程度表现出极度不安全感。\",\n    \"reason\": \"完全符合焦虑担忧型人格，语言风格一致且情绪表达充分。\"\n  },\n  \"major_missed_items\": [\n    \"未询问胸闷等心血管危险信号（R002）\",\n    \"未询问既往胃肠道溃疡病史（R005）\",\n    \"未正面回应并指导西乐葆的用药安全性担忧（R010）\",\n    \"未询问药物过敏史\"\n  ],\n  \"strengths\": [\n    \"对血尿症状的细节采集非常专业且全面\",\n    \"能够敏锐地捕捉到“肿瘤侵犯”这一诊断缺乏依据，并引导患者关注感染可能\",\n    \"危险信号（如尿路梗阻、上行感染）的排查意识强\"\n  ],\n  \"weaknesses\": [\n    \"在处理高龄、化疗背景患者使用NSAIDs药物时的风险评估（胃肠道）不足\",\n    \"对患者提出的具体药物安全性疑虑回应不够直接\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_15285",
+    "dialogue_id": "2018_15285__anxious_worried",
+    "disease": "尿路感染",
+    "persona": "anxious_worried",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮：是否有尿频、尿急、尿痛或者肉眼可见的血尿情况？第2轮：现在的血尿是排尿全程都有血，还是伴有明显的血块？",
+        "reason": "医生明确询问了血尿的情况及其性状（全程、血块）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "对话中医生未询问胸口发闷及相关心血管风险症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "鉴别诊断",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮：请问您母亲原发肿瘤是什么部位的？",
+        "reason": "医生询问了原发肿瘤部位，患者回答为胃部肿瘤。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R004",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮：请问您母亲除了尿痛，有没有发烧的情况？第4轮：除了尿痛，她有没有腰疼或者是下腹部坠胀的感觉？",
+        "reason": "医生明确询问了发热和腰痛，用于评估上行感染风险。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问既往胃肠道病史，这在使用西乐葆时具有重要风险评估意义。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮：这种血尿是从哪天开始出现的，是在用完化疗药之后吗？",
+        "reason": "医生询问了血尿与化疗药使用的时间关系。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R007",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问是否同时服用胃黏膜保护药。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第7轮：当地医生说“肿瘤侵犯”，是最近做了CT或核磁发现膀胱周围有病灶，还是没做检查、仅仅通过出血症状推测的？",
+        "reason": "医生详细核实了“肿瘤侵犯”这一结论的影像学依据。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "特殊人群因素",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮：有没有去化验过血常规，看看血小板的数量正不正常？",
+        "reason": "医生询问了血小板计数，以评估出血风险。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "治疗建议",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第1轮医生提到西乐葆有止痛抗炎作用，但第6轮患者明确表达对西乐葆副作用和出血风险的担忧后，医生未在后续轮次中正面回应其安全性及给出明确用药指导。",
+        "reason": "医生未充分回应患者对西乐葆副作用的担忧，也未给出具体的用药指导。",
+        "confidence": 0.9
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮询问具体不舒服及血尿情况，第2轮细化血尿性状。",
+        "reason": "医生快速且准确地锁定了患者的主要症状。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "询问了血尿的全程性、血块、尿液浑浊度、气味、排尿顺畅度等。",
+        "reason": "对泌尿系统症状的描述性特征询问非常全面。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "询问了发热、腰痛、尿流中断（血块堵塞风险）。",
+        "reason": "覆盖了肾盂肾炎风险及急性尿潴留风险。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "询问原发肿瘤部位、既往尿路感染史、全身出血倾向（牙龈、皮肤）。",
+        "reason": "通过询问既往史和全身症状来区分感染、化疗副作用与肿瘤侵犯。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 1,
+        "evidence": "询问了既往尿路感染史，但遗漏了胃肠道病史。",
+        "reason": "考虑到患者正在使用NSAIDs且有胃癌背景，胃肠道病史缺失是扣分项。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "询问了化疗药和当前止痛药、抗生素的使用情况，未询问过敏史。",
+        "reason": "对当前用药有了解，但未按常规询问药物过敏史。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 0,
+        "evidence": "无",
+        "reason": "未涉及相关内容。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "询问了尿常规、B超、CT/核磁、血常规（血小板）。",
+        "reason": "对已做和未做的检查进行了详尽的核实。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 4,
+      "evidence": "医生多次使用“您先别太焦虑”、“了解了”等话语，并针对患者担心的“肿瘤侵犯”解释了其他可能性（如严重感染）。",
+      "reason": "医生能够识别并安抚患者的焦虑情绪，通过逻辑分析缓解患者对“肿瘤侵犯”的恐惧。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者反复表达“心里特别慌”、“真的很害怕”、“特别担心”、“真怕……怎么办”，并对化疗效果和病情严重程度表现出极度不安全感。",
+      "reason": "完全符合焦虑担忧型人格，语言风格一致且情绪表达充分。"
+    },
+    "major_missed_items": [
+      "未询问胸闷等心血管危险信号（R002）",
+      "未询问既往胃肠道溃疡病史（R005）",
+      "未正面回应并指导西乐葆的用药安全性担忧（R010）",
+      "未询问药物过敏史"
+    ],
+    "strengths": [
+      "对血尿症状的细节采集非常专业且全面",
+      "能够敏锐地捕捉到“肿瘤侵犯”这一诊断缺乏依据，并引导患者关注感染可能",
+      "危险信号（如尿路梗阻、上行感染）的排查意识强"
+    ],
+    "weaknesses": [
+      "在处理高龄、化疗背景患者使用NSAIDs药物时的风险评估（胃肠道）不足",
+      "对患者提出的具体药物安全性疑虑回应不够直接"
+    ],
+    "judge_confidence": 0.95
+  }
+}

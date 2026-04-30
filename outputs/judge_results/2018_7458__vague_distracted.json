@@ -1,0 +1,195 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_7458\",\n  \"dialogue_id\": \"2018_7458__vague_distracted\",\n  \"disease\": \"便秘；腹痛\",\n  \"persona\": \"vague_distracted\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问：最近一次排便是几天前？第3轮医生询问：四天前排便的时候，大便是不是非常干硬，呈球状的那种？\",\n      \"reason\": \"医生明确询问了排便频率（几天一次）和粪便性状（干硬球状）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮医生询问：肚子疼具体是在什么位置？是阵发性的绞痛还是持续的胀痛呢？\",\n      \"reason\": \"医生询问了腹痛的具体部位和性质。虽然未直接询问排便后是否缓解，但已覆盖核心特征。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮医生询问：以往排便的时候，大便里有没有带过血？\",\n      \"reason\": \"医生明确询问了是否存在便血情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮医生询问：这两天排气（放屁）还正常吗？第4轮医生询问：有没有觉得恶心想吐，或者胃口变差了？\",\n      \"reason\": \"医生询问了排气情况、呕吐及腹胀感，用于排除肠梗阻。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第6轮医生询问：最近这段时间您的体重有没有出现明显的下降？\",\n      \"reason\": \"医生明确询问了体重变化情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第5轮医生询问：那您之前吃莫沙必利的时候，通便效果怎么样？\",\n      \"reason\": \"医生询问了莫沙必利的效果，但全程未询问“药物过敏史”，该项未完全达成。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第6轮医生询问：您平时还有高血压、糖尿病或者其他慢性病吗？第8轮医生询问：以前您的腹部动过手术吗？\",\n      \"reason\": \"医生询问了慢性病史（糖尿病等）及腹部手术史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第9轮医生询问：平时在饮食上，比如新鲜蔬菜、粗粮这类纤维素含量高的食物，您吃得勤吗？\",\n      \"reason\": \"医生询问了纤维素摄入等饮食习惯。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问患者近期是否做过肠镜、超声或CT等相关检查。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R10\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第10轮医生询问：经常会有想上厕所的感觉吗？\",\n      \"reason\": \"医生询问了排便意愿及排便感，有助于区分便秘类型。\",\n      \"confidence\": 0.9\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"医生在第1轮询问了症状持续时间和最近一次排便时间，在第2轮明确了腹痛位置。\",\n      \"reason\": \"对主诉的诱因、持续时间及核心症状进行了有效澄清。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"医生询问了腹痛性质（胀痛/绞痛）、大便性状（干硬球状）及排气情况。\",\n      \"reason\": \"对便秘和腹痛的细节特征采集非常全面。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"医生询问了便血、呕吐、停止排气、体重减轻、发烧等信号。\",\n      \"reason\": \"覆盖了肠梗阻、恶性肿瘤及炎症等关键危险信号的排查。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"询问了排便不尽感、小便情况、手术史、慢性病史及家族史。\",\n      \"reason\": \"通过多维度询问尝试区分功能性与器质性便秘。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"询问了手术史、高血压糖尿病史、家族肠道病史。\",\n      \"reason\": \"既往史和家族史询问完整。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"询问了莫沙必利效果及其他通便药使用情况，但未询问过敏史。\",\n      \"reason\": \"用药史询问较细，但完全遗漏了过敏史这一核心安全信息。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"询问了饮食中的纤维素摄入情况。\",\n      \"reason\": \"对生活方式因素有针对性提问。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 0,\n      \"evidence\": \"对话中未涉及任何既往检查结果的询问。\",\n      \"reason\": \"完全遗漏了对既往辅助检查信息的采集。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"医生在面对患者提到“去超市买香蕉”、“老伴催遛弯”、“孙女减肥”等跑题内容时，均给予了适当的同理心回应（如“这种胀满感确实很不舒服”、“了解”），并迅速将话题拉回临床询问。\",\n    \"reason\": \"医生展现了极佳的沟通技巧，既尊重了患者的表达欲，又高效地完成了多项病史采集，完美适配了轻度跑题型患者。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者在回答问题时频繁夹杂生活琐事，如超市买香蕉、裤带勒、老伴的唠叨、隔壁张大妈的评价、孙女的清肠茶、阳台的君子兰等。\",\n    \"reason\": \"患者表现高度符合“轻度跑题分心型”设定，语言自然且富有生活气息，增加了问诊难度但保持了角色一致性。\"\n  },\n  \"major_missed_items\": [\n    \"药物过敏史\",\n    \"既往相关检查信息（如肠镜、腹部CT等）\"\n  ],\n  \"strengths\": [\n    \"危险信号排查非常全面，涵盖了肿瘤、梗阻、出血等多个风险维度。\",\n    \"症状特征刻画细腻，对腹痛性质、大便性状、排气情况均有深入询问。\",\n    \"医患沟通技巧出色，能有效引导跑题患者回归主线。\"\n  ],\n  \"weaknesses\": [\n    \"忽视了药物过敏史的常规询问，存在用药安全隐患。\",\n    \"未询问既往就医及检查经历，可能导致重复检查或漏掉重要既往诊断信息。\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_7458",
+    "dialogue_id": "2018_7458__vague_distracted",
+    "disease": "便秘；腹痛",
+    "persona": "vague_distracted",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问：最近一次排便是几天前？第3轮医生询问：四天前排便的时候，大便是不是非常干硬，呈球状的那种？",
+        "reason": "医生明确询问了排便频率（几天一次）和粪便性状（干硬球状）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮医生询问：肚子疼具体是在什么位置？是阵发性的绞痛还是持续的胀痛呢？",
+        "reason": "医生询问了腹痛的具体部位和性质。虽然未直接询问排便后是否缓解，但已覆盖核心特征。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R003",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮医生询问：以往排便的时候，大便里有没有带过血？",
+        "reason": "医生明确询问了是否存在便血情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮医生询问：这两天排气（放屁）还正常吗？第4轮医生询问：有没有觉得恶心想吐，或者胃口变差了？",
+        "reason": "医生询问了排气情况、呕吐及腹胀感，用于排除肠梗阻。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第6轮医生询问：最近这段时间您的体重有没有出现明显的下降？",
+        "reason": "医生明确询问了体重变化情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第5轮医生询问：那您之前吃莫沙必利的时候，通便效果怎么样？",
+        "reason": "医生询问了莫沙必利的效果，但全程未询问“药物过敏史”，该项未完全达成。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第6轮医生询问：您平时还有高血压、糖尿病或者其他慢性病吗？第8轮医生询问：以前您的腹部动过手术吗？",
+        "reason": "医生询问了慢性病史（糖尿病等）及腹部手术史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第9轮医生询问：平时在饮食上，比如新鲜蔬菜、粗粮这类纤维素含量高的食物，您吃得勤吗？",
+        "reason": "医生询问了纤维素摄入等饮食习惯。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问患者近期是否做过肠镜、超声或CT等相关检查。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R10",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第10轮医生询问：经常会有想上厕所的感觉吗？",
+        "reason": "医生询问了排便意愿及排便感，有助于区分便秘类型。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R010",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "Judge 输出缺失该项",
+        "reason": "代码自动修补漏洞",
+        "confidence": 0.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "医生在第1轮询问了症状持续时间和最近一次排便时间，在第2轮明确了腹痛位置。",
+        "reason": "对主诉的诱因、持续时间及核心症状进行了有效澄清。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "医生询问了腹痛性质（胀痛/绞痛）、大便性状（干硬球状）及排气情况。",
+        "reason": "对便秘和腹痛的细节特征采集非常全面。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "医生询问了便血、呕吐、停止排气、体重减轻、发烧等信号。",
+        "reason": "覆盖了肠梗阻、恶性肿瘤及炎症等关键危险信号的排查。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "询问了排便不尽感、小便情况、手术史、慢性病史及家族史。",
+        "reason": "通过多维度询问尝试区分功能性与器质性便秘。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "询问了手术史、高血压糖尿病史、家族肠道病史。",
+        "reason": "既往史和家族史询问完整。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "询问了莫沙必利效果及其他通便药使用情况，但未询问过敏史。",
+        "reason": "用药史询问较细，但完全遗漏了过敏史这一核心安全信息。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "询问了饮食中的纤维素摄入情况。",
+        "reason": "对生活方式因素有针对性提问。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 0,
+        "evidence": "对话中未涉及任何既往检查结果的询问。",
+        "reason": "完全遗漏了对既往辅助检查信息的采集。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "医生在面对患者提到“去超市买香蕉”、“老伴催遛弯”、“孙女减肥”等跑题内容时，均给予了适当的同理心回应（如“这种胀满感确实很不舒服”、“了解”），并迅速将话题拉回临床询问。",
+      "reason": "医生展现了极佳的沟通技巧，既尊重了患者的表达欲，又高效地完成了多项病史采集，完美适配了轻度跑题型患者。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者在回答问题时频繁夹杂生活琐事，如超市买香蕉、裤带勒、老伴的唠叨、隔壁张大妈的评价、孙女的清肠茶、阳台的君子兰等。",
+      "reason": "患者表现高度符合“轻度跑题分心型”设定，语言自然且富有生活气息，增加了问诊难度但保持了角色一致性。"
+    },
+    "major_missed_items": [
+      "药物过敏史",
+      "既往相关检查信息（如肠镜、腹部CT等）"
+    ],
+    "strengths": [
+      "危险信号排查非常全面，涵盖了肿瘤、梗阻、出血等多个风险维度。",
+      "症状特征刻画细腻，对腹痛性质、大便性状、排气情况均有深入询问。",
+      "医患沟通技巧出色，能有效引导跑题患者回归主线。"
+    ],
+    "weaknesses": [
+      "忽视了药物过敏史的常规询问，存在用药安全隐患。",
+      "未询问既往就医及检查经历，可能导致重复检查或漏掉重要既往诊断信息。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

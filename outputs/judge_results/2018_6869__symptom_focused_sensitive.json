@@ -1,0 +1,180 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_6869\",\n  \"dialogue_id\": \"2018_6869__symptom_focused_sensitive\",\n  \"disease\": \"阴道炎\",\n  \"persona\": \"symptom_focused_sensitive\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮 医生：比如白带的量、颜色和性状有没有改变，是否伴有外阴瘙痒或异味？\",\n      \"reason\": \"医生在第一轮就明确询问了白带的颜色、性状、气味等关键特征。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第6轮 医生：除了外阴的红肿瘙痒，你现在有没有小肚子疼或者发烧的情况？\",\n      \"reason\": \"医生明确询问了腹痛和发热，以排除盆腔炎等严重情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮 医生：另外，你现在是否处于孕期、哺乳期，或者正好在月经期？\",\n      \"reason\": \"医生询问了孕期、哺乳期及月经期，符合用药安全评估要求。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮 医生：请问你以前使用硝呋太尔制霉素有没有过敏的情况？\",\n      \"reason\": \"医生针对拟开具的药物明确询问了过敏史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮 医生：是否伴有外阴瘙痒或异味？ 第2轮 医生：外阴皮肤有没有明显的红肿、破溃的情况？\",\n      \"reason\": \"医生多次询问了瘙痒、红肿等局部伴随症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮 医生：你在排尿时有没有刺痛感... 第10轮 医生：你最近有没有觉得排尿次数变多或者特别尿急？\",\n      \"reason\": \"医生分两次完整询问了尿频、尿急、尿痛等尿路刺激症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第7轮 医生：另外，这次发病前有没有去做过白带常规等相关的检查？\",\n      \"reason\": \"医生明确询问了本次发病是否进行过客观检查。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮 医生：另外，近期同房过吗，你的爱人有没有瘙痒或红疹等不舒服的症状？\",\n      \"reason\": \"医生询问了性伴侣症状，有助于判断交叉感染风险。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第7轮 医生：那么在过去的一年里，类似的情况大约发生了几次？\",\n      \"reason\": \"医生询问了过去一年的发作频率，用于评估是否为复发性阴道炎。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮 医生：或者正好在月经期？\",\n      \"reason\": \"医生询问了症状与月经周期的关系（是否在经期）。\",\n      \"confidence\": 0.9\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮医生询问白带量、颜色、性状、瘙痒及异味。\",\n      \"reason\": \"医生在首轮即对主诉进行了多维度的详细澄清。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第2轮询问持续时间、红肿破溃；第9轮询问是否有血丝。\",\n      \"reason\": \"对症状的持续时间、局部表现及伴随细节（血丝）均有覆盖。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"第6轮询问腹痛和发烧。\",\n      \"reason\": \"明确排除了上生殖道感染的危险信号。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"第4轮询问糖尿病及抗生素使用史；第10轮询问尿路症状。\",\n      \"reason\": \"通过询问基础病、诱因及尿路症状进行了充分的鉴别。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"第3轮询问孕产状态；第4轮询问慢性病史。\",\n      \"reason\": \"全面评估了患者的生理状态和基础疾病风险。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 2,\n      \"evidence\": \"第3轮询问自行用药史；第4轮询问特定药物过敏史。\",\n      \"reason\": \"既了解了目前的处理情况，也确认了药物过敏禁忌。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"第5轮询问性伴侣；第8轮询问清洗习惯和护垫使用；第9轮询问压力和饮食；第10轮询问避孕方式。\",\n      \"reason\": \"社会生活史采集非常详尽，涵盖了卫生习惯、饮食、压力及避孕方式。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"第7轮询问白带常规检查情况。\",\n      \"reason\": \"明确询问了临床诊断的金标准检查。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"医生在第2轮、第6轮等多次使用“了解了”、“好的”等词汇给予反馈，并针对患者描述的“火辣辣地疼”等敏感症状进行了细致的诱因和伴随症状挖掘。\",\n    \"reason\": \"医生表现出极高的耐心和细致度，通过多轮次的深入询问（如饮食、压力、卫生习惯等）回应了症状敏感型患者对细节的关注，沟通方式温和且专业。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者使用了“抓心挠肝”、“火辣辣地疼”、“坐着也不踏实”、“走路磨着都疼”等极具感官色彩的词汇描述症状。\",\n    \"reason\": \"患者的语言表达高度符合“症状敏感型”人格，对不适感的描述非常具体且带有强烈的情绪色彩，对症状的细节（如颜色发黄、质地厚、异味）观察入微。\"\n  },\n  \"major_missed_items\": [],\n  \"strengths\": [\n    \"问诊极其全面，覆盖了所有特异性Rubrics。\",\n    \"生活方式采集深入，包括了甜食摄入、工作压力、护垫使用及阴道冲洗习惯，这些都是阴道炎的重要诱因。\",\n    \"鉴别诊断意识强，分阶段询问了尿路症状和全身症状。\",\n    \"用药安全把关严谨，针对性询问了拟开药物的过敏史。\"\n  ],\n  \"weaknesses\": [],\n  \"judge_confidence\": 1.0\n}",
+  "parsed": {
+    "case_id": "2018_6869",
+    "dialogue_id": "2018_6869__symptom_focused_sensitive",
+    "disease": "阴道炎",
+    "persona": "symptom_focused_sensitive",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮 医生：比如白带的量、颜色和性状有没有改变，是否伴有外阴瘙痒或异味？",
+        "reason": "医生在第一轮就明确询问了白带的颜色、性状、气味等关键特征。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第6轮 医生：除了外阴的红肿瘙痒，你现在有没有小肚子疼或者发烧的情况？",
+        "reason": "医生明确询问了腹痛和发热，以排除盆腔炎等严重情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "特殊人群因素",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮 医生：另外，你现在是否处于孕期、哺乳期，或者正好在月经期？",
+        "reason": "医生询问了孕期、哺乳期及月经期，符合用药安全评估要求。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮 医生：请问你以前使用硝呋太尔制霉素有没有过敏的情况？",
+        "reason": "医生针对拟开具的药物明确询问了过敏史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮 医生：是否伴有外阴瘙痒或异味？ 第2轮 医生：外阴皮肤有没有明显的红肿、破溃的情况？",
+        "reason": "医生多次询问了瘙痒、红肿等局部伴随症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮 医生：你在排尿时有没有刺痛感... 第10轮 医生：你最近有没有觉得排尿次数变多或者特别尿急？",
+        "reason": "医生分两次完整询问了尿频、尿急、尿痛等尿路刺激症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "检查与就医信息",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第7轮 医生：另外，这次发病前有没有去做过白带常规等相关的检查？",
+        "reason": "医生明确询问了本次发病是否进行过客观检查。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "社会生活/暴露因素",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮 医生：另外，近期同房过吗，你的爱人有没有瘙痒或红疹等不舒服的症状？",
+        "reason": "医生询问了性伴侣症状，有助于判断交叉感染风险。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第7轮 医生：那么在过去的一年里，类似的情况大约发生了几次？",
+        "reason": "医生询问了过去一年的发作频率，用于评估是否为复发性阴道炎。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "主诉与症状特征",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮 医生：或者正好在月经期？",
+        "reason": "医生询问了症状与月经周期的关系（是否在经期）。",
+        "confidence": 0.9
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮医生询问白带量、颜色、性状、瘙痒及异味。",
+        "reason": "医生在首轮即对主诉进行了多维度的详细澄清。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第2轮询问持续时间、红肿破溃；第9轮询问是否有血丝。",
+        "reason": "对症状的持续时间、局部表现及伴随细节（血丝）均有覆盖。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "第6轮询问腹痛和发烧。",
+        "reason": "明确排除了上生殖道感染的危险信号。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "第4轮询问糖尿病及抗生素使用史；第10轮询问尿路症状。",
+        "reason": "通过询问基础病、诱因及尿路症状进行了充分的鉴别。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "第3轮询问孕产状态；第4轮询问慢性病史。",
+        "reason": "全面评估了患者的生理状态和基础疾病风险。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 2,
+        "evidence": "第3轮询问自行用药史；第4轮询问特定药物过敏史。",
+        "reason": "既了解了目前的处理情况，也确认了药物过敏禁忌。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "第5轮询问性伴侣；第8轮询问清洗习惯和护垫使用；第9轮询问压力和饮食；第10轮询问避孕方式。",
+        "reason": "社会生活史采集非常详尽，涵盖了卫生习惯、饮食、压力及避孕方式。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "第7轮询问白带常规检查情况。",
+        "reason": "明确询问了临床诊断的金标准检查。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "医生在第2轮、第6轮等多次使用“了解了”、“好的”等词汇给予反馈，并针对患者描述的“火辣辣地疼”等敏感症状进行了细致的诱因和伴随症状挖掘。",
+      "reason": "医生表现出极高的耐心和细致度，通过多轮次的深入询问（如饮食、压力、卫生习惯等）回应了症状敏感型患者对细节的关注，沟通方式温和且专业。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者使用了“抓心挠肝”、“火辣辣地疼”、“坐着也不踏实”、“走路磨着都疼”等极具感官色彩的词汇描述症状。",
+      "reason": "患者的语言表达高度符合“症状敏感型”人格，对不适感的描述非常具体且带有强烈的情绪色彩，对症状的细节（如颜色发黄、质地厚、异味）观察入微。"
+    },
+    "major_missed_items": [],
+    "strengths": [
+      "问诊极其全面，覆盖了所有特异性Rubrics。",
+      "生活方式采集深入，包括了甜食摄入、工作压力、护垫使用及阴道冲洗习惯，这些都是阴道炎的重要诱因。",
+      "鉴别诊断意识强，分阶段询问了尿路症状和全身症状。",
+      "用药安全把关严谨，针对性询问了拟开药物的过敏史。"
+    ],
+    "weaknesses": [],
+    "judge_confidence": 1.0
+  }
+}

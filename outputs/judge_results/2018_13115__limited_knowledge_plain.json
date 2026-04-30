@@ -1,0 +1,185 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_13115\",\n  \"dialogue_id\": \"2018_13115__limited_knowledge_plain\",\n  \"disease\": \"消化不良\",\n  \"persona\": \"limited_knowledge_plain\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮：医生：你左腹部这种不舒服的感觉大概出现多久了？具体是隐隐的作痛、胀满感，还是有其他的异常感觉？\",\n      \"reason\": \"医生明确询问了不适感的性质（胀满感等）以及持续时间。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮：医生：除了饭后这种胀闷感，有没有反酸、打嗝或者恶心想吐的情况？第4轮：医生：除了肚子不舒服，你这两天有发烧的情况吗？\",\n      \"reason\": \"医生询问了恶心、呕吐、反酸、打嗝以及发热等全身及消化道伴随症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮：医生：另外今天拉稀的时候肚子疼吗，大便里有没有粘液或血？\",\n      \"reason\": \"医生明确询问了大便中是否有粘液或血，以排除严重肠道病变。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第10轮：医生：你最近这段时间体重有没有明显的减轻？\",\n      \"reason\": \"医生询问了体重减轻这一关键的报警症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"对话中未涉及腹部症状与情绪、压力或焦虑心理关系的询问。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮：医生：另外，你以前是否有过类似的肠胃不适或相关的病史？\",\n      \"reason\": \"医生询问了既往相关的肠胃病史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮：医生：你说的那个感冒药冲剂具体叫什么名字？第9轮：医生：另外，感冒这几天你有没有吃过像布洛芬或者阿司匹林之类的止痛退烧药？\",\n      \"reason\": \"医生多次追问感冒药具体名称，并特意排查了非甾体抗炎药（布洛芬、阿司匹林）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第7轮：医生：以前有没有对什么药物过敏的情况？\",\n      \"reason\": \"医生询问了药物过敏史。虽然未直接询问参苓白术颗粒的具体效果，但确认了过敏史并关注了该药的使用背景。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮：医生：在这几天出现肚子胀和拉稀之前，有没有吃过比较生冷、油腻或者平时不太常吃的食物？\",\n      \"reason\": \"医生询问了近期饮食改变情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生未询问近期是否进行过相关的辅助检查。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮询问了症状持续时间（三四天）和具体部位（左腹部）。\",\n      \"reason\": \"医生在第一轮就清晰地界定了主诉的时间和性质。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第1轮询问性质，第6轮询问缓解因素（排便排气后），第9轮询问硬邦邦的感觉是持续还是阵发。\",\n      \"reason\": \"医生对症状的诱因、性质、缓解因素进行了多维度的刻画。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"第2轮询问粘液血便，第4轮询问发热，第10轮询问体重减轻。\",\n      \"reason\": \"医生覆盖了消化系统主要的报警症状。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"第3轮排查饮食因素，第8轮排查感冒药诱发因素，第10轮排查手术史。\",\n      \"reason\": \"医生考虑了药物副作用和饮食诱因，但遗漏了心理因素这一重要鉴别点。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"第4轮询问既往肠胃病史，第10轮询问手术史。\",\n      \"reason\": \"医生询问了既往病史和手术史。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 2,\n      \"evidence\": \"第5、8、9轮反复确认用药情况，第7轮询问过敏史。\",\n      \"reason\": \"用药史采集非常详尽，特别是对可能引起胃肠症状的药物进行了针对性排查。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"第3轮询问了饮食习惯的改变。\",\n      \"reason\": \"明确询问了饮食这一核心生活方式因素。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 0,\n      \"evidence\": \"对话中完全没有提及检查信息。\",\n      \"reason\": \"医生未询问患者是否做过相关检查。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"医生使用了“拉稀”、“肚子疼”、“硬邦邦”等通俗词汇，并在患者记不清药名时，通过列举具体药物（布洛芬、阿司匹林）来引导患者。\",\n    \"reason\": \"医生非常成功地适应了“医学知识有限型”患者，沟通语言平实易懂，且在信息采集受阻时提供了有效的提示。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者描述症状使用“堵得慌”、“硬邦邦”，对药名记忆模糊（“记不太清了”），并询问诺氟沙星这种常识性药物的使用。\",\n    \"reason\": \"患者的表现完全符合医学知识有限的设定，语言自然，符合其人格特征。\"\n  },\n  \"major_missed_items\": [\n    \"未询问腹部症状是否与情绪波动或压力有关（鉴别功能性胃肠病）。\",\n    \"未询问近期是否进行过相关辅助检查（如血常规、便常规）。\"\n  ],\n  \"strengths\": [\n    \"对用药史的询问非常细致，特别是针对感冒药中可能含有的NSAIDs成分进行了重点排查。\",\n    \"危险信号（血便、消瘦、发热）采集全面。\",\n    \"语言通俗易懂，医患沟通顺畅，适配患者人格。\"\n  ],\n  \"weaknesses\": [\n    \"缺乏对心理应激因素的评估，这在精神心理科或消化内科的鉴别诊断中较为重要。\",\n    \"遗漏了对既往检查信息的了解。\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_13115",
+    "dialogue_id": "2018_13115__limited_knowledge_plain",
+    "disease": "消化不良",
+    "persona": "limited_knowledge_plain",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮：医生：你左腹部这种不舒服的感觉大概出现多久了？具体是隐隐的作痛、胀满感，还是有其他的异常感觉？",
+        "reason": "医生明确询问了不适感的性质（胀满感等）以及持续时间。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮：医生：除了饭后这种胀闷感，有没有反酸、打嗝或者恶心想吐的情况？第4轮：医生：除了肚子不舒服，你这两天有发烧的情况吗？",
+        "reason": "医生询问了恶心、呕吐、反酸、打嗝以及发热等全身及消化道伴随症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮：医生：另外今天拉稀的时候肚子疼吗，大便里有没有粘液或血？",
+        "reason": "医生明确询问了大便中是否有粘液或血，以排除严重肠道病变。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第10轮：医生：你最近这段时间体重有没有明显的减轻？",
+        "reason": "医生询问了体重减轻这一关键的报警症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "对话中未涉及腹部症状与情绪、压力或焦虑心理关系的询问。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "既往史/家族史",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮：医生：另外，你以前是否有过类似的肠胃不适或相关的病史？",
+        "reason": "医生询问了既往相关的肠胃病史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮：医生：你说的那个感冒药冲剂具体叫什么名字？第9轮：医生：另外，感冒这几天你有没有吃过像布洛芬或者阿司匹林之类的止痛退烧药？",
+        "reason": "医生多次追问感冒药具体名称，并特意排查了非甾体抗炎药（布洛芬、阿司匹林）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第7轮：医生：以前有没有对什么药物过敏的情况？",
+        "reason": "医生询问了药物过敏史。虽然未直接询问参苓白术颗粒的具体效果，但确认了过敏史并关注了该药的使用背景。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R009",
+        "category": "社会生活/暴露因素",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮：医生：在这几天出现肚子胀和拉稀之前，有没有吃过比较生冷、油腻或者平时不太常吃的食物？",
+        "reason": "医生询问了近期饮食改变情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "检查与就医信息",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生未询问近期是否进行过相关的辅助检查。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮询问了症状持续时间（三四天）和具体部位（左腹部）。",
+        "reason": "医生在第一轮就清晰地界定了主诉的时间和性质。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第1轮询问性质，第6轮询问缓解因素（排便排气后），第9轮询问硬邦邦的感觉是持续还是阵发。",
+        "reason": "医生对症状的诱因、性质、缓解因素进行了多维度的刻画。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "第2轮询问粘液血便，第4轮询问发热，第10轮询问体重减轻。",
+        "reason": "医生覆盖了消化系统主要的报警症状。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "第3轮排查饮食因素，第8轮排查感冒药诱发因素，第10轮排查手术史。",
+        "reason": "医生考虑了药物副作用和饮食诱因，但遗漏了心理因素这一重要鉴别点。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "第4轮询问既往肠胃病史，第10轮询问手术史。",
+        "reason": "医生询问了既往病史和手术史。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 2,
+        "evidence": "第5、8、9轮反复确认用药情况，第7轮询问过敏史。",
+        "reason": "用药史采集非常详尽，特别是对可能引起胃肠症状的药物进行了针对性排查。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "第3轮询问了饮食习惯的改变。",
+        "reason": "明确询问了饮食这一核心生活方式因素。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 0,
+        "evidence": "对话中完全没有提及检查信息。",
+        "reason": "医生未询问患者是否做过相关检查。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "医生使用了“拉稀”、“肚子疼”、“硬邦邦”等通俗词汇，并在患者记不清药名时，通过列举具体药物（布洛芬、阿司匹林）来引导患者。",
+      "reason": "医生非常成功地适应了“医学知识有限型”患者，沟通语言平实易懂，且在信息采集受阻时提供了有效的提示。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者描述症状使用“堵得慌”、“硬邦邦”，对药名记忆模糊（“记不太清了”），并询问诺氟沙星这种常识性药物的使用。",
+      "reason": "患者的表现完全符合医学知识有限的设定，语言自然，符合其人格特征。"
+    },
+    "major_missed_items": [
+      "未询问腹部症状是否与情绪波动或压力有关（鉴别功能性胃肠病）。",
+      "未询问近期是否进行过相关辅助检查（如血常规、便常规）。"
+    ],
+    "strengths": [
+      "对用药史的询问非常细致，特别是针对感冒药中可能含有的NSAIDs成分进行了重点排查。",
+      "危险信号（血便、消瘦、发热）采集全面。",
+      "语言通俗易懂，医患沟通顺畅，适配患者人格。"
+    ],
+    "weaknesses": [
+      "缺乏对心理应激因素的评估，这在精神心理科或消化内科的鉴别诊断中较为重要。",
+      "遗漏了对既往检查信息的了解。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

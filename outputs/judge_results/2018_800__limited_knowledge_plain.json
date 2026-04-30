@@ -1,0 +1,188 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_800\",\n  \"dialogue_id\": \"2018_800__limited_knowledge_plain\",\n  \"disease\": \"哮喘\",\n  \"persona\": \"limited_knowledge_plain\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮 医生：另外，孩子在安静睡觉时和活动、哭闹时，这种声音的大小会有变化吗？\",\n      \"reason\": \"医生询问了喘鸣音在活动、哭闹时的变化情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮 医生：另外，最近有没有出现过发烧或者吃东西呛咳的情况？第5轮 医生：在这一月前刚开始出现喘鸣声的时候，孩子有没有先出现过感冒、发烧、流鼻涕或者打喷嚏等情况？\",\n      \"reason\": \"医生在第2轮和第5轮分别询问了发热、流涕、打喷嚏等呼吸道感染症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"对话中未见医生询问呼吸困难、气促、口唇发绀或胸凹陷等缺氧表现。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮 医生：另外，最近有没有出现过发烧或者吃东西呛咳的情况？\",\n      \"reason\": \"医生询问了吃东西呛咳的情况，有助于排除异物吸入。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第6轮 医生：除了感冒这个诱因，孩子以前皮肤上容易长湿疹吗？...另外，家里直系亲属（如爸爸妈妈）有没有过敏性鼻炎、哮喘或者类似的过敏史？\",\n      \"reason\": \"医生询问了患儿湿疹史及父母的过敏史/哮喘史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生虽然询问了药物效果，但未核实具体的雾化操作方法（如面罩使用、时长、配比）及配合度。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"对话中未涉及居住环境中的二手烟、宠物、地毯等过敏原暴露情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第9轮 医生：另外，在这期间有没有给孩子拍过胸片（X光）或者做过其他影像学检查？\",\n      \"reason\": \"医生询问了影像学检查，但未询问肺功能检测（如潮气呼吸肺功能）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第7轮 医生：另外，孩子平时有比较频繁的溢奶或吐奶现象吗？第8轮 医生：另外，这一个月来孩子的体重增长是否正常？\",\n      \"reason\": \"医生询问了喂养情况（吐奶）及生长发育指标（体重增长）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第10轮 医生：另外，在给孩子雾化万托林（沙丁胺醇）之后，声音是能暂时彻底消失，还是说仅仅是减轻了一点？\",\n      \"reason\": \"医生明确询问了使用万托林后症状是否能短时间内明显减轻或消失。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮询问喘鸣音性质，第3轮询问持续时间，第4轮确认发病时间。\",\n      \"reason\": \"医生对主诉的发生时间、性质进行了详细的澄清。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第1轮询问吸气/呼气明显度，第10轮询问发作频率及药物反应。\",\n      \"reason\": \"医生详细询问了症状的诱因、昼夜规律、体位影响及对药物的反应。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 1,\n      \"evidence\": \"第2轮询问了发烧和呛咳。\",\n      \"reason\": \"仅询问了部分感染和异物相关的危险信号，未询问呼吸窘迫、发绀等急症表现。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"第2轮排查异物，第7轮排查胃食管反流，第8轮排查体位影响（先天性喉喘鸣鉴别）。\",\n      \"reason\": \"医生通过多个维度（异物、反流、体位、家族史）进行了鉴别诊断的询问。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"第6轮询问了个人湿疹史和家族过敏史。\",\n      \"reason\": \"明确覆盖了哮喘诊断相关的背景风险信息。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"第3、10轮询问了雾化药物效果，第6轮询问了食物过敏。\",\n      \"reason\": \"询问了用药效果和过敏史，但遗漏了关键的雾化操作规范性评估。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"完全未提及环境暴露因素。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"第9轮询问了听诊结果、影像学检查及过敏原检查。\",\n      \"reason\": \"对既往就医发现和检查项目有较全面的了解。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"医生使用了“呼呼声”、“顺溜”、“断根”等通俗词汇，并在提问时解释了目的（如“为了更好地判断孩子的情况”）。\",\n    \"reason\": \"医生非常成功地适配了医学知识有限的家长人格，语言平实易懂，沟通顺畅。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者回答使用“消停点儿”、“压不太住”、“壮实了点”等口语化表达，且对医学检查的描述符合其设定（如“查了过敏原和IGE什么的”）。\",\n    \"reason\": \"患者的人格特征表现非常一致，语言风格符合其医学知识有限的设定。\"\n  },\n  \"major_missed_items\": [\n    \"未询问呼吸困难、发绀等急症危险信号 (R003)\",\n    \"未核实雾化吸入的具体操作规范性 (R006)\",\n    \"未询问环境过敏原暴露史（如二手烟、宠物） (R007)\",\n    \"未询问肺功能检测情况 (R008)\"\n  ],\n  \"strengths\": [\n    \"对症状的诱因和缓解因素（尤其是万托林反应）询问非常到位\",\n    \"鉴别诊断思路清晰，覆盖了异物、反流、发育异常等多个方向\",\n    \"沟通语言通俗易懂，与患儿家长的人格适配度极高\"\n  ],\n  \"weaknesses\": [\n    \"忽视了对患儿当前是否存在呼吸窘迫等紧急情况的评估\",\n    \"在治疗效果不佳时，未首先排查用药操作的正确性\",\n    \"遗漏了环境控制这一哮喘管理的重要环节\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_800",
+    "dialogue_id": "2018_800__limited_knowledge_plain",
+    "disease": "哮喘",
+    "persona": "limited_knowledge_plain",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮 医生：另外，孩子在安静睡觉时和活动、哭闹时，这种声音的大小会有变化吗？",
+        "reason": "医生询问了喘鸣音在活动、哭闹时的变化情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮 医生：另外，最近有没有出现过发烧或者吃东西呛咳的情况？第5轮 医生：在这一月前刚开始出现喘鸣声的时候，孩子有没有先出现过感冒、发烧、流鼻涕或者打喷嚏等情况？",
+        "reason": "医生在第2轮和第5轮分别询问了发热、流涕、打喷嚏等呼吸道感染症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "对话中未见医生询问呼吸困难、气促、口唇发绀或胸凹陷等缺氧表现。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "鉴别诊断",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮 医生：另外，最近有没有出现过发烧或者吃东西呛咳的情况？",
+        "reason": "医生询问了吃东西呛咳的情况，有助于排除异物吸入。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "既往史/家族史",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第6轮 医生：除了感冒这个诱因，孩子以前皮肤上容易长湿疹吗？...另外，家里直系亲属（如爸爸妈妈）有没有过敏性鼻炎、哮喘或者类似的过敏史？",
+        "reason": "医生询问了患儿湿疹史及父母的过敏史/哮喘史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生虽然询问了药物效果，但未核实具体的雾化操作方法（如面罩使用、时长、配比）及配合度。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "社会生活/暴露因素",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "对话中未涉及居住环境中的二手烟、宠物、地毯等过敏原暴露情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第9轮 医生：另外，在这期间有没有给孩子拍过胸片（X光）或者做过其他影像学检查？",
+        "reason": "医生询问了影像学检查，但未询问肺功能检测（如潮气呼吸肺功能）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "特殊人群因素",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第7轮 医生：另外，孩子平时有比较频繁的溢奶或吐奶现象吗？第8轮 医生：另外，这一个月来孩子的体重增长是否正常？",
+        "reason": "医生询问了喂养情况（吐奶）及生长发育指标（体重增长）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第10轮 医生：另外，在给孩子雾化万托林（沙丁胺醇）之后，声音是能暂时彻底消失，还是说仅仅是减轻了一点？",
+        "reason": "医生明确询问了使用万托林后症状是否能短时间内明显减轻或消失。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮询问喘鸣音性质，第3轮询问持续时间，第4轮确认发病时间。",
+        "reason": "医生对主诉的发生时间、性质进行了详细的澄清。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第1轮询问吸气/呼气明显度，第10轮询问发作频率及药物反应。",
+        "reason": "医生详细询问了症状的诱因、昼夜规律、体位影响及对药物的反应。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 1,
+        "evidence": "第2轮询问了发烧和呛咳。",
+        "reason": "仅询问了部分感染和异物相关的危险信号，未询问呼吸窘迫、发绀等急症表现。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "第2轮排查异物，第7轮排查胃食管反流，第8轮排查体位影响（先天性喉喘鸣鉴别）。",
+        "reason": "医生通过多个维度（异物、反流、体位、家族史）进行了鉴别诊断的询问。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "第6轮询问了个人湿疹史和家族过敏史。",
+        "reason": "明确覆盖了哮喘诊断相关的背景风险信息。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "第3、10轮询问了雾化药物效果，第6轮询问了食物过敏。",
+        "reason": "询问了用药效果和过敏史，但遗漏了关键的雾化操作规范性评估。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 0,
+        "evidence": "无",
+        "reason": "完全未提及环境暴露因素。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "第9轮询问了听诊结果、影像学检查及过敏原检查。",
+        "reason": "对既往就医发现和检查项目有较全面的了解。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "医生使用了“呼呼声”、“顺溜”、“断根”等通俗词汇，并在提问时解释了目的（如“为了更好地判断孩子的情况”）。",
+      "reason": "医生非常成功地适配了医学知识有限的家长人格，语言平实易懂，沟通顺畅。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者回答使用“消停点儿”、“压不太住”、“壮实了点”等口语化表达，且对医学检查的描述符合其设定（如“查了过敏原和IGE什么的”）。",
+      "reason": "患者的人格特征表现非常一致，语言风格符合其医学知识有限的设定。"
+    },
+    "major_missed_items": [
+      "未询问呼吸困难、发绀等急症危险信号 (R003)",
+      "未核实雾化吸入的具体操作规范性 (R006)",
+      "未询问环境过敏原暴露史（如二手烟、宠物） (R007)",
+      "未询问肺功能检测情况 (R008)"
+    ],
+    "strengths": [
+      "对症状的诱因和缓解因素（尤其是万托林反应）询问非常到位",
+      "鉴别诊断思路清晰，覆盖了异物、反流、发育异常等多个方向",
+      "沟通语言通俗易懂，与患儿家长的人格适配度极高"
+    ],
+    "weaknesses": [
+      "忽视了对患儿当前是否存在呼吸窘迫等紧急情况的评估",
+      "在治疗效果不佳时，未首先排查用药操作的正确性",
+      "遗漏了环境控制这一哮喘管理的重要环节"
+    ],
+    "judge_confidence": 0.95
+  }
+}

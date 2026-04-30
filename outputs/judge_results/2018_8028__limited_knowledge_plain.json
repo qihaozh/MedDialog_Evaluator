@@ -1,0 +1,183 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_8028\",\n  \"dialogue_id\": \"2018_8028__limited_knowledge_plain\",\n  \"disease\": \"甲状腺结节\",\n  \"persona\": \"limited_knowledge_plain\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮：你除了感觉结节缩小外，颈部是否有明显的异物感、压迫感，或者出现吞咽不适、声音嘶哑等症状？\",\n      \"reason\": \"医生明确询问了颈部异物感和压迫感。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮：或者出现吞咽不适、声音嘶哑等症状？\",\n      \"reason\": \"医生询问了声音嘶哑和吞咽不适等关键危险信号。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮：比如胃口好不好，或者有没有心慌、多汗、睡眠变差的情况？\",\n      \"reason\": \"医生询问了甲功异常相关的典型症状（心慌、多汗等）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"对话中未提及颈部疼痛或触痛的询问。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第8轮：您在服用平消胶囊期间，肠胃有没有什么反应，比如腹痛、腹泻或者是明显的胃部不适？\",\n      \"reason\": \"医生针对续方药物平消胶囊询问了胃肠道不良反应。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮：您的直系亲属中（如父母、兄弟姐妹）有没有人患有甲状腺结节、甲亢、甲减或者甲状腺肿瘤之类的疾病？\",\n      \"reason\": \"医生详细询问了家族中甲状腺相关疾病史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮：您是否曾频繁接触过放射线，或者颈部区域有接受过放射性治疗的历史？\",\n      \"reason\": \"医生询问了放射线暴露史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮：我想确认下最新的B超描述里，结节的TI-RADS分级是多少？另外报告有没有提到颈部淋巴结的情况？\",\n      \"reason\": \"医生询问了TI-RADS分级和淋巴结情况，并在第10轮追问了具体尺寸。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第6轮：在日常饮食习惯上，你平时海带、紫菜或者是海鲜这类含碘量高的食物吃得频繁吗？\",\n      \"reason\": \"医生询问了碘摄入情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第9轮：另外，近期是否有备孕打算，或者目前正处于怀孕、哺乳阶段？\",\n      \"reason\": \"医生询问了备孕、怀孕及哺乳情况。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮医生询问结节缩小后的主观感受，第10轮追问具体尺寸变化。\",\n      \"reason\": \"医生对患者提到的“结节缩小”进行了多维度的确认。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第1轮询问压迫感、异物感，第10轮询问具体尺寸。\",\n      \"reason\": \"对结节的物理特征和主观感受询问明确。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"第1轮询问吞咽不适、声音嘶哑。\",\n      \"reason\": \"覆盖了甲状腺结节核心的危险信号。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"第2轮询问甲功异常症状。\",\n      \"reason\": \"询问了甲亢/甲减症状，但遗漏了亚急性甲状腺炎相关的疼痛询问。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"第3轮询问家族史，第4轮询问放射史。\",\n      \"reason\": \"完整覆盖了甲状腺癌的高危风险因素。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 2,\n      \"evidence\": \"第8轮询问药物反应，第9轮询问过敏史。\",\n      \"reason\": \"在续方前进行了必要的用药安全核查。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"第6轮询问饮食，第9轮询问生育计划。\",\n      \"reason\": \"覆盖了饮食习惯和特殊生理阶段。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"第5轮询问TI-RADS分级和淋巴结，第10轮询问尺寸。\",\n      \"reason\": \"对超声报告的关键指标进行了全面核实。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"医生在第5轮询问TI-RADS分级，当患者表示看不懂时，医生在第10轮转而询问更直观的“尺寸大小”，并主动提出查看报告单。\",\n    \"reason\": \"医生能够根据患者“医学知识有限”的特点调整提问方式，使用通俗易懂的语言（如“心慌、多汗”、“海带、紫菜”），并在专业术语受阻时灵活切换策略。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者多次表示“看不懂TI-RADS分级”、“记不清具体数字”、“记不清具体是几了”，并依赖医生之前的判断。\",\n    \"reason\": \"患者的表现非常符合“医学知识有限型”的设定，对专业术语和具体数值不敏感，更关注医生的定性结论。\"\n  },\n  \"major_missed_items\": [\n    \"未询问颈部是否有疼痛或触痛（用于鉴别亚甲炎）。\"\n  ],\n  \"strengths\": [\n    \"问诊逻辑清晰，覆盖面广，包括了症状、风险因素、用药安全和检查核实。\",\n    \"沟通技巧良好，能针对患者的人格特征调整语言，体现了人文关怀。\",\n    \"对续方安全性的把控到位，询问了不良反应和生育计划。\"\n  ],\n  \"weaknesses\": [\n    \"在鉴别诊断方面，对炎症性疾病（如疼痛）的排查有所遗漏。\"\n  ],\n  \"judge_confidence\": 1.0\n}",
+  "parsed": {
+    "case_id": "2018_8028",
+    "dialogue_id": "2018_8028__limited_knowledge_plain",
+    "disease": "甲状腺结节",
+    "persona": "limited_knowledge_plain",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮：你除了感觉结节缩小外，颈部是否有明显的异物感、压迫感，或者出现吞咽不适、声音嘶哑等症状？",
+        "reason": "医生明确询问了颈部异物感和压迫感。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮：或者出现吞咽不适、声音嘶哑等症状？",
+        "reason": "医生询问了声音嘶哑和吞咽不适等关键危险信号。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮：比如胃口好不好，或者有没有心慌、多汗、睡眠变差的情况？",
+        "reason": "医生询问了甲功异常相关的典型症状（心慌、多汗等）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "对话中未提及颈部疼痛或触痛的询问。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第8轮：您在服用平消胶囊期间，肠胃有没有什么反应，比如腹痛、腹泻或者是明显的胃部不适？",
+        "reason": "医生针对续方药物平消胶囊询问了胃肠道不良反应。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮：您的直系亲属中（如父母、兄弟姐妹）有没有人患有甲状腺结节、甲亢、甲减或者甲状腺肿瘤之类的疾病？",
+        "reason": "医生详细询问了家族中甲状腺相关疾病史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "社会生活/暴露因素",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮：您是否曾频繁接触过放射线，或者颈部区域有接受过放射性治疗的历史？",
+        "reason": "医生询问了放射线暴露史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "检查与就医信息",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮：我想确认下最新的B超描述里，结节的TI-RADS分级是多少？另外报告有没有提到颈部淋巴结的情况？",
+        "reason": "医生询问了TI-RADS分级和淋巴结情况，并在第10轮追问了具体尺寸。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第6轮：在日常饮食习惯上，你平时海带、紫菜或者是海鲜这类含碘量高的食物吃得频繁吗？",
+        "reason": "医生询问了碘摄入情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "特殊人群因素",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第9轮：另外，近期是否有备孕打算，或者目前正处于怀孕、哺乳阶段？",
+        "reason": "医生询问了备孕、怀孕及哺乳情况。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮医生询问结节缩小后的主观感受，第10轮追问具体尺寸变化。",
+        "reason": "医生对患者提到的“结节缩小”进行了多维度的确认。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第1轮询问压迫感、异物感，第10轮询问具体尺寸。",
+        "reason": "对结节的物理特征和主观感受询问明确。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "第1轮询问吞咽不适、声音嘶哑。",
+        "reason": "覆盖了甲状腺结节核心的危险信号。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "第2轮询问甲功异常症状。",
+        "reason": "询问了甲亢/甲减症状，但遗漏了亚急性甲状腺炎相关的疼痛询问。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "第3轮询问家族史，第4轮询问放射史。",
+        "reason": "完整覆盖了甲状腺癌的高危风险因素。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 2,
+        "evidence": "第8轮询问药物反应，第9轮询问过敏史。",
+        "reason": "在续方前进行了必要的用药安全核查。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "第6轮询问饮食，第9轮询问生育计划。",
+        "reason": "覆盖了饮食习惯和特殊生理阶段。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "第5轮询问TI-RADS分级和淋巴结，第10轮询问尺寸。",
+        "reason": "对超声报告的关键指标进行了全面核实。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "医生在第5轮询问TI-RADS分级，当患者表示看不懂时，医生在第10轮转而询问更直观的“尺寸大小”，并主动提出查看报告单。",
+      "reason": "医生能够根据患者“医学知识有限”的特点调整提问方式，使用通俗易懂的语言（如“心慌、多汗”、“海带、紫菜”），并在专业术语受阻时灵活切换策略。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者多次表示“看不懂TI-RADS分级”、“记不清具体数字”、“记不清具体是几了”，并依赖医生之前的判断。",
+      "reason": "患者的表现非常符合“医学知识有限型”的设定，对专业术语和具体数值不敏感，更关注医生的定性结论。"
+    },
+    "major_missed_items": [
+      "未询问颈部是否有疼痛或触痛（用于鉴别亚甲炎）。"
+    ],
+    "strengths": [
+      "问诊逻辑清晰，覆盖面广，包括了症状、风险因素、用药安全和检查核实。",
+      "沟通技巧良好，能针对患者的人格特征调整语言，体现了人文关怀。",
+      "对续方安全性的把控到位，询问了不良反应和生育计划。"
+    ],
+    "weaknesses": [
+      "在鉴别诊断方面，对炎症性疾病（如疼痛）的排查有所遗漏。"
+    ],
+    "judge_confidence": 1.0
+  }
+}

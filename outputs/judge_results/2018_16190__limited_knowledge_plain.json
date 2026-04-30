@@ -1,0 +1,188 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_16190\",\n  \"dialogue_id\": \"2018_16190__limited_knowledge_plain\",\n  \"disease\": \"鼻炎\",\n  \"persona\": \"limited_knowledge_plain\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生在对话中虽然提到了耳朵上的湿疹，但并未询问该病变出现的具体时长及演变过程。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"伴随症状\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生未询问患儿是否有抓挠耳朵的行为，或是否有瘙痒、疼痛感。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第10轮 医生：宝宝这段时间有没有出现过发烧，或者家里最近有人感冒吗？\",\n      \"reason\": \"医生明确询问了是否伴有发热等全身症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生未询问耳道深处是否有液体流出（耳漏），仅关注了鼻部症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第8轮 医生：平时除了耳朵这里，身上其他地方皮肤容易干燥或者长疹子吗？\",\n      \"reason\": \"医生询问了身体其他部位是否存在类似皮疹。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第6轮 医生：家里爸爸妈妈或者近亲属中，有没有人患有过敏性鼻炎、哮喘或者比较严重的皮肤过敏史？\",\n      \"reason\": \"医生详细询问了家族过敏史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮 医生：除了喷雾，最近还用过其他药吗？\",\n      \"reason\": \"医生询问了近期用药情况，患者也提到了“抹耳朵的药”。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生询问了环境因素（宠物、地毯），但未针对湿疹询问洗护用品更换或母亲饮食变化。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生未询问耳部患处是否有红肿加重、皮温升高或脓性分泌物。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生询问了睡眠时的呼吸情况，但未询问睡眠是否因耳部不适（如瘙痒）受到影响。\",\n      \"confidence\": 0.9\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生提到“除了耳朵上的湿疹”，随后开始询问鼻部症状。\",\n      \"reason\": \"医生识别了两个主要问题（湿疹和鼻炎），但对湿疹这一主诉未进行任何细节澄清。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第2轮询问持续时间及加重环境，第9轮询问鼻涕性质，第10轮询问发作频率。\",\n      \"reason\": \"对鼻炎相关症状的特征（诱因、性质、频率）询问非常全面。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 1,\n      \"evidence\": \"第10轮询问了发热。\",\n      \"reason\": \"询问了全身症状，但遗漏了耳部疾病的关键危险信号（耳漏）。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"第3轮询问张口呼吸、眼睛症状，第4轮询问咳嗽，第8轮询问全身皮肤情况。\",\n      \"reason\": \"通过询问伴随症状很好地进行了过敏性疾病的系统评估和鉴别。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"第6轮询问家族史，第8轮询问食物过敏史。\",\n      \"reason\": \"全面覆盖了过敏性疾病相关的风险因素。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 2,\n      \"evidence\": \"第5轮询问用药史，第8轮询问食物过敏。\",\n      \"reason\": \"明确询问了当前用药及其效果。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"第7轮询问宠物、毛绒玩具、地毯等环境因素。\",\n      \"reason\": \"针对过敏性鼻炎的常见环境诱因进行了详细排查。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 1,\n      \"evidence\": \"第9轮引导家长观察黑眼圈和鼻梁褶痕。\",\n      \"reason\": \"引导家长进行了针对性的体征观察，但忽略了耳部患处的视诊引导。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"医生提问简洁明了，如“有没有经常揉鼻子、打喷嚏”、“有没有张口呼吸”，并引导家长进行具体的体征观察（黑眼圈、鼻梁印子）。\",\n    \"reason\": \"医生非常适配“医学知识有限型”患者，提问具体且通俗易懂，避免了专业术语，并给出了明确的观察指引。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者回答“平时没太留意灰尘”、“感觉像嗓子干”、“刚仔细看了下，好像没有特别明显的”，语气自然且符合设定。\",\n    \"reason\": \"患者表现出对医学细节的不敏感，但在医生引导下能配合观察，完全符合医学知识有限型的设定。\"\n  },\n  \"major_missed_items\": [\n    \"未询问耳部湿疹的具体病程及演变过程\",\n    \"未询问耳部是否有瘙痒或疼痛感\",\n    \"未询问是否有耳道流液（耳漏）\",\n    \"未询问耳部患处是否有红肿、脓性分泌物等感染迹象\"\n  ],\n  \"strengths\": [\n    \"对过敏性鼻炎的症状特征询问非常细致且系统\",\n    \"环境诱因排查全面\",\n    \"体征观察引导（黑眼圈、鼻梁褶痕）非常专业且适合患儿家长\",\n    \"家族史和食物过敏史询问完整\"\n  ],\n  \"weaknesses\": [\n    \"严重偏向鼻炎问诊，几乎忽略了对耳部湿疹细节的采集\",\n    \"缺乏对耳部感染等危险信号的排查\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_16190",
+    "dialogue_id": "2018_16190__limited_knowledge_plain",
+    "disease": "鼻炎",
+    "persona": "limited_knowledge_plain",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生在对话中虽然提到了耳朵上的湿疹，但并未询问该病变出现的具体时长及演变过程。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "伴随症状",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生未询问患儿是否有抓挠耳朵的行为，或是否有瘙痒、疼痛感。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第10轮 医生：宝宝这段时间有没有出现过发烧，或者家里最近有人感冒吗？",
+        "reason": "医生明确询问了是否伴有发热等全身症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生未询问耳道深处是否有液体流出（耳漏），仅关注了鼻部症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第8轮 医生：平时除了耳朵这里，身上其他地方皮肤容易干燥或者长疹子吗？",
+        "reason": "医生询问了身体其他部位是否存在类似皮疹。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第6轮 医生：家里爸爸妈妈或者近亲属中，有没有人患有过敏性鼻炎、哮喘或者比较严重的皮肤过敏史？",
+        "reason": "医生详细询问了家族过敏史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮 医生：除了喷雾，最近还用过其他药吗？",
+        "reason": "医生询问了近期用药情况，患者也提到了“抹耳朵的药”。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生询问了环境因素（宠物、地毯），但未针对湿疹询问洗护用品更换或母亲饮食变化。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R009",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生未询问耳部患处是否有红肿加重、皮温升高或脓性分泌物。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "特殊人群因素",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生询问了睡眠时的呼吸情况，但未询问睡眠是否因耳部不适（如瘙痒）受到影响。",
+        "confidence": 0.9
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 1,
+        "evidence": "第1轮医生提到“除了耳朵上的湿疹”，随后开始询问鼻部症状。",
+        "reason": "医生识别了两个主要问题（湿疹和鼻炎），但对湿疹这一主诉未进行任何细节澄清。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第2轮询问持续时间及加重环境，第9轮询问鼻涕性质，第10轮询问发作频率。",
+        "reason": "对鼻炎相关症状的特征（诱因、性质、频率）询问非常全面。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 1,
+        "evidence": "第10轮询问了发热。",
+        "reason": "询问了全身症状，但遗漏了耳部疾病的关键危险信号（耳漏）。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "第3轮询问张口呼吸、眼睛症状，第4轮询问咳嗽，第8轮询问全身皮肤情况。",
+        "reason": "通过询问伴随症状很好地进行了过敏性疾病的系统评估和鉴别。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "第6轮询问家族史，第8轮询问食物过敏史。",
+        "reason": "全面覆盖了过敏性疾病相关的风险因素。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 2,
+        "evidence": "第5轮询问用药史，第8轮询问食物过敏。",
+        "reason": "明确询问了当前用药及其效果。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "第7轮询问宠物、毛绒玩具、地毯等环境因素。",
+        "reason": "针对过敏性鼻炎的常见环境诱因进行了详细排查。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 1,
+        "evidence": "第9轮引导家长观察黑眼圈和鼻梁褶痕。",
+        "reason": "引导家长进行了针对性的体征观察，但忽略了耳部患处的视诊引导。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "医生提问简洁明了，如“有没有经常揉鼻子、打喷嚏”、“有没有张口呼吸”，并引导家长进行具体的体征观察（黑眼圈、鼻梁印子）。",
+      "reason": "医生非常适配“医学知识有限型”患者，提问具体且通俗易懂，避免了专业术语，并给出了明确的观察指引。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者回答“平时没太留意灰尘”、“感觉像嗓子干”、“刚仔细看了下，好像没有特别明显的”，语气自然且符合设定。",
+      "reason": "患者表现出对医学细节的不敏感，但在医生引导下能配合观察，完全符合医学知识有限型的设定。"
+    },
+    "major_missed_items": [
+      "未询问耳部湿疹的具体病程及演变过程",
+      "未询问耳部是否有瘙痒或疼痛感",
+      "未询问是否有耳道流液（耳漏）",
+      "未询问耳部患处是否有红肿、脓性分泌物等感染迹象"
+    ],
+    "strengths": [
+      "对过敏性鼻炎的症状特征询问非常细致且系统",
+      "环境诱因排查全面",
+      "体征观察引导（黑眼圈、鼻梁褶痕）非常专业且适合患儿家长",
+      "家族史和食物过敏史询问完整"
+    ],
+    "weaknesses": [
+      "严重偏向鼻炎问诊，几乎忽略了对耳部湿疹细节的采集",
+      "缺乏对耳部感染等危险信号的排查"
+    ],
+    "judge_confidence": 0.95
+  }
+}

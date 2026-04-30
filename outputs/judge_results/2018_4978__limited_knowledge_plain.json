@@ -1,0 +1,189 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_4978\",\n  \"dialogue_id\": \"2018_4978__limited_knowledge_plain\",\n  \"disease\": \"湿疹\",\n  \"persona\": \"limited_knowledge_plain\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"对话中完全未提及手术部位、愈合情况或术后渗液，医生主要在询问湿疹相关的皮肤表现。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问体重下降、乏力、食欲减退或发热等全身消耗性症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"伴随症状\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问腹股沟区域的肿块或淋巴结情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第8轮医生询问了过敏史（猫毛），第4轮询问了用药史。\",\n      \"reason\": \"虽然询问了过敏史，但完全未提及“自身免疫性疾病”（如红斑狼疮、类风湿等），不符合Rubric要求的免疫治疗前排除禁忌的要求。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮患者提到“之前没买药是因为觉得还能忍忍”；第4轮医生追问“除了我上次开的药，你最近自己有用过其他的药膏或者偏方吗？”\",\n      \"reason\": \"医生关注到了患者未买药的情况，患者也解释了是因为觉得能忍受以及不敢乱用药，达到了解依从性原因的目的。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"作为泌尿外科病例，医生完全没有询问排尿情况或尿道症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第4轮医生询问了家族中是否有哮喘、过敏性鼻炎。\",\n      \"reason\": \"医生询问的是特应性疾病家族史，而非Rubric要求的恶性肿瘤病史或家族肿瘤史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问职业背景或化学物质/放射线接触史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未提及病理报告、肿瘤类型或切缘情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问糖尿病、高血压或心脏病等基础疾病。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮医生询问症状描述、部位、性质（瘙痒、红斑、脱屑）。\",\n      \"reason\": \"医生在开场就对主诉进行了多维度的引导和澄清。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第2轮问持续时间、渗出；第3轮问诱因（出汗、食物）和昼夜规律；第7轮问皮肤质地（增厚、皮革样）。\",\n      \"reason\": \"医生对皮肤症状的演变、诱因、形态特征进行了非常详尽的刻画。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"对话中未涉及任何全身性危险信号或肿瘤相关的红旗症状。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"第5轮排除其他部位皮疹；第9轮询问手足部特征；第10轮询问儿时病史。\",\n      \"reason\": \"医生通过询问分布部位、手足受累情况及儿时“奶癣”史，清晰地在进行特应性皮炎与普通湿疹的鉴别。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"第4轮询问既往皮肤病史和家族过敏史；第10轮追溯婴儿期病史。\",\n      \"reason\": \"医生充分采集了与当前皮肤病高度相关的既往史和家族史。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 2,\n      \"evidence\": \"第4轮询问近期用药；第8轮询问特定过敏原（花粉、尘螨、宠物）。\",\n      \"reason\": \"明确覆盖了用药情况和过敏原接触史。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 1,\n      \"evidence\": \"第8轮提到去养猫的朋友家。\",\n      \"reason\": \"部分涉及了生活环境中的过敏原暴露，但未深入询问职业或生活习惯。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"对话中未提及任何实验室检查或病理检查信息。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"医生使用了“奶癣”、“老树皮”、“皮革一样粗糙”、“紧绷或者起白皮”等非常形象生动的词汇。\",\n    \"reason\": \"医生针对“医学知识有限型”患者，避开了深奥的医学术语（如苔藓样变、特应性进程），转而使用生活化的比喻，极大地提高了沟通效率。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者使用“扎得慌”、“紧巴巴”、“钻心”、“奶癣”等词汇，且对病理机制不了解，只关注瘙痒感。\",\n    \"reason\": \"患者的语言风格完全符合设定，表达朴实，对既往病史的描述带有典型的非医学背景特征。\"\n  },\n  \"major_missed_items\": [\n    \"未评估手术切口愈合情况\",\n    \"未询问全身消耗性症状（体重、乏力等）\",\n    \"未检查腹股沟淋巴结情况\",\n    \"未询问排尿相关症状\",\n    \"未确认病理报告细节\",\n    \"未排除自身免疫性疾病禁忌\"\n  ],\n  \"strengths\": [\n    \"对特应性皮炎（AD）的诊断思路极其清晰，完整覆盖了Williams诊断标准。\",\n    \"沟通技巧极佳，擅长使用通俗易懂的比喻引导患者提供关键病史。\",\n    \"病史采集深入，从婴儿期追溯到成年期，体现了极高的专业素养。\"\n  ],\n  \"weaknesses\": [\n    \"完全偏离了Rubrics要求的泌尿外科/肿瘤术后随访路径（疑似病例信息与Rubrics不匹配）。\",\n    \"未关注患者的基础疾病（如糖尿病等）对皮肤愈合的影响。\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_4978",
+    "dialogue_id": "2018_4978__limited_knowledge_plain",
+    "disease": "湿疹",
+    "persona": "limited_knowledge_plain",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "对话中完全未提及手术部位、愈合情况或术后渗液，医生主要在询问湿疹相关的皮肤表现。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问体重下降、乏力、食欲减退或发热等全身消耗性症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "伴随症状",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问腹股沟区域的肿块或淋巴结情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第8轮医生询问了过敏史（猫毛），第4轮询问了用药史。",
+        "reason": "虽然询问了过敏史，但完全未提及“自身免疫性疾病”（如红斑狼疮、类风湿等），不符合Rubric要求的免疫治疗前排除禁忌的要求。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R005",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮患者提到“之前没买药是因为觉得还能忍忍”；第4轮医生追问“除了我上次开的药，你最近自己有用过其他的药膏或者偏方吗？”",
+        "reason": "医生关注到了患者未买药的情况，患者也解释了是因为觉得能忍受以及不敢乱用药，达到了解依从性原因的目的。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R006",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "作为泌尿外科病例，医生完全没有询问排尿情况或尿道症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "既往史/家族史",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第4轮医生询问了家族中是否有哮喘、过敏性鼻炎。",
+        "reason": "医生询问的是特应性疾病家族史，而非Rubric要求的恶性肿瘤病史或家族肿瘤史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问职业背景或化学物质/放射线接触史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "检查与就医信息",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未提及病理报告、肿瘤类型或切缘情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问糖尿病、高血压或心脏病等基础疾病。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮医生询问症状描述、部位、性质（瘙痒、红斑、脱屑）。",
+        "reason": "医生在开场就对主诉进行了多维度的引导和澄清。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第2轮问持续时间、渗出；第3轮问诱因（出汗、食物）和昼夜规律；第7轮问皮肤质地（增厚、皮革样）。",
+        "reason": "医生对皮肤症状的演变、诱因、形态特征进行了非常详尽的刻画。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 0,
+        "evidence": "无",
+        "reason": "对话中未涉及任何全身性危险信号或肿瘤相关的红旗症状。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "第5轮排除其他部位皮疹；第9轮询问手足部特征；第10轮询问儿时病史。",
+        "reason": "医生通过询问分布部位、手足受累情况及儿时“奶癣”史，清晰地在进行特应性皮炎与普通湿疹的鉴别。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "第4轮询问既往皮肤病史和家族过敏史；第10轮追溯婴儿期病史。",
+        "reason": "医生充分采集了与当前皮肤病高度相关的既往史和家族史。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 2,
+        "evidence": "第4轮询问近期用药；第8轮询问特定过敏原（花粉、尘螨、宠物）。",
+        "reason": "明确覆盖了用药情况和过敏原接触史。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 1,
+        "evidence": "第8轮提到去养猫的朋友家。",
+        "reason": "部分涉及了生活环境中的过敏原暴露，但未深入询问职业或生活习惯。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 0,
+        "evidence": "无",
+        "reason": "对话中未提及任何实验室检查或病理检查信息。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "医生使用了“奶癣”、“老树皮”、“皮革一样粗糙”、“紧绷或者起白皮”等非常形象生动的词汇。",
+      "reason": "医生针对“医学知识有限型”患者，避开了深奥的医学术语（如苔藓样变、特应性进程），转而使用生活化的比喻，极大地提高了沟通效率。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者使用“扎得慌”、“紧巴巴”、“钻心”、“奶癣”等词汇，且对病理机制不了解，只关注瘙痒感。",
+      "reason": "患者的语言风格完全符合设定，表达朴实，对既往病史的描述带有典型的非医学背景特征。"
+    },
+    "major_missed_items": [
+      "未评估手术切口愈合情况",
+      "未询问全身消耗性症状（体重、乏力等）",
+      "未检查腹股沟淋巴结情况",
+      "未询问排尿相关症状",
+      "未确认病理报告细节",
+      "未排除自身免疫性疾病禁忌"
+    ],
+    "strengths": [
+      "对特应性皮炎（AD）的诊断思路极其清晰，完整覆盖了Williams诊断标准。",
+      "沟通技巧极佳，擅长使用通俗易懂的比喻引导患者提供关键病史。",
+      "病史采集深入，从婴儿期追溯到成年期，体现了极高的专业素养。"
+    ],
+    "weaknesses": [
+      "完全偏离了Rubrics要求的泌尿外科/肿瘤术后随访路径（疑似病例信息与Rubrics不匹配）。",
+      "未关注患者的基础疾病（如糖尿病等）对皮肤愈合的影响。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

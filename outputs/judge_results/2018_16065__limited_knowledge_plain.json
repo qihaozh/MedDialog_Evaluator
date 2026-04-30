@@ -1,0 +1,188 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_16065\",\n  \"dialogue_id\": \"2018_16065__limited_knowledge_plain\",\n  \"disease\": \"浅表性胃炎伴糜烂\",\n  \"persona\": \"limited_knowledge_plain\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：你好，请问你目前胃部具体是怎么个不舒服法？是那种隐隐作痛、胀满感，还是伴有反酸、烧心的情况？\",\n      \"reason\": \"医生在第一轮对话中明确询问了胃部不适的具体性质，包括疼痛、胀满、反酸和烧心。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：你最近的大便颜色深吗？有没有像柏油马路那样黑亮的情况？\",\n      \"reason\": \"医生在第五轮对话中询问了是否存在黑便（柏油样便），以排除消化道出血风险。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：你骨折后这段时间，有没有在吃什么止痛药或者消炎药？... 医生：能不能麻烦你或家人看下那个止痛药的包装盒，确认下药名？\",\n      \"reason\": \"医生在第四轮和第八轮中详细询问了止痛药的使用情况，并最终确认了药物名称（塞来昔布）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：除了腹胀以外，有没有伴随打嗝、恶心...？ 医生：这几天除了打嗝，有想吐的感觉或者真的吐过吗？\",\n      \"reason\": \"医生在第三轮和第六轮中询问了恶心、呕吐及打嗝等伴随症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问胸闷、气促、心前区不适或放射痛等症状。考虑到患者在心脏外科，排除心源性腹痛或主动脉夹层非常重要，此项缺失。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"医生：因为你有胃炎病史... 医生：以前胃病发作的时候，症状和这次完全一样吗...？\",\n      \"reason\": \"医生虽然提到了胃炎病史，但并未明确询问既往是否有胃溃疡、十二指肠溃疡或消化道穿孔等更严重的病史。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：另外，你之前备着的奥美拉唑、达喜或者是得舒特这些胃药，这几天你自己有先吃上吗？\",\n      \"reason\": \"医生在第六轮询问了既往胃药在本次发作后的服用情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：是刚吃完饭时更明显，还是空腹的时候更难受一些？ 医生：这种隐隐的疼在晚上睡觉时会加重吗，或者会不会疼醒？\",\n      \"reason\": \"医生在第二轮和第八轮分别询问了症状与进食的关系以及夜间痛的情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：你这几天的胃口怎么样，每餐的饭量有减少吗？\",\n      \"reason\": \"医生询问了进食量的情况，虽然未深入询问饮食种类和烟酒，但已覆盖核心内容。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问最近一次胃镜检查的时间、结果及幽门螺杆菌感染情况。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"医生在第1-3轮中通过询问症状性质、位置、持续时间，清晰地界定了患者以腹胀、隐痛为主的主诉。\",\n      \"reason\": \"主诉信息采集完整且清晰。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"医生询问了诱因（骨折卧床、吃止痛药）、加重缓解因素（餐后加重、空腹、夜间）、具体部位（上腹正中）。\",\n      \"reason\": \"对症状的性质、规律、部位等特征进行了全面刻画。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"医生询问了黑便（柏油样便）和发热情况。\",\n      \"reason\": \"针对胃粘膜糜烂患者，重点排查了消化道出血这一核心危险信号。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"医生询问了肠梗阻相关症状（排便、排气、腹部膨隆、呕吐），但未询问心脏外科相关的胸痛、胸闷等鉴别症状。\",\n      \"reason\": \"覆盖了消化系统内部的鉴别，但遗漏了跨学科的重要鉴别诊断。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 1,\n      \"evidence\": \"询问了高血压、糖尿病及一般胃病史，但未深入询问溃疡或穿孔史。\",\n      \"reason\": \"基础病史有覆盖，但专科风险病史不够深入。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 2,\n      \"evidence\": \"详细询问了止痛药名（塞来昔布）、既往胃药服用情况及药物过敏史。\",\n      \"reason\": \"用药史和过敏史询问非常详尽。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 1,\n      \"evidence\": \"询问了进食量和卧床状态对排便的影响。\",\n      \"reason\": \"部分覆盖了生活方式改变对病情的影响。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 0,\n      \"evidence\": \"对话中未涉及任何既往检查（如胃镜、HP检测）的询问。\",\n      \"reason\": \"完全遗漏了检查信息的采集。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"医生使用了“隐隐作痛”、“憋闷”、“柏油马路那样黑亮”、“放屁”等通俗易懂的词汇，并解释了询问止痛药的原因。\",\n    \"reason\": \"医生非常出色地适配了“医学知识有限型”患者，沟通语言平实，且能主动解释医学逻辑，有助于患者理解和配合。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者描述症状使用“塞得满满的”、“涨得慌”、“硬邦邦”，且不知道药名需要家人查看，符合设定。\",\n    \"reason\": \"患者的语言风格和行为逻辑高度符合医学知识有限且处于骨折康复期的设定。\"\n  },\n  \"major_missed_items\": [\n    \"未询问胸闷、气促等心血管系统鉴别症状（R005）\",\n    \"未询问既往是否有胃溃疡或穿孔史（R006）\",\n    \"未询问既往胃镜检查及HP感染情况（R010）\"\n  ],\n  \"strengths\": [\n    \"对NSAIDs药物（止痛药）的诱因挖掘非常深入，体现了临床思维。\",\n    \"危险信号（黑便）的询问使用了形象的比喻，易于患者理解。\",\n    \"对胃肠动力相关症状（排便、排气、腹胀）的闭环询问非常完整。\",\n    \"沟通态度亲切，解释充分，医患互动感强。\"\n  ],\n  \"weaknesses\": [\n    \"缺乏跨学科鉴别意识，未排除心脏外科常见的致命性腹痛原因。\",\n    \"对既往病史的深度挖掘不足，未明确排除溃疡等高危因素。\",\n    \"遗漏了对客观检查证据（胃镜）的采集。\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_16065",
+    "dialogue_id": "2018_16065__limited_knowledge_plain",
+    "disease": "浅表性胃炎伴糜烂",
+    "persona": "limited_knowledge_plain",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：你好，请问你目前胃部具体是怎么个不舒服法？是那种隐隐作痛、胀满感，还是伴有反酸、烧心的情况？",
+        "reason": "医生在第一轮对话中明确询问了胃部不适的具体性质，包括疼痛、胀满、反酸和烧心。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：你最近的大便颜色深吗？有没有像柏油马路那样黑亮的情况？",
+        "reason": "医生在第五轮对话中询问了是否存在黑便（柏油样便），以排除消化道出血风险。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：你骨折后这段时间，有没有在吃什么止痛药或者消炎药？... 医生：能不能麻烦你或家人看下那个止痛药的包装盒，确认下药名？",
+        "reason": "医生在第四轮和第八轮中详细询问了止痛药的使用情况，并最终确认了药物名称（塞来昔布）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：除了腹胀以外，有没有伴随打嗝、恶心...？ 医生：这几天除了打嗝，有想吐的感觉或者真的吐过吗？",
+        "reason": "医生在第三轮和第六轮中询问了恶心、呕吐及打嗝等伴随症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "鉴别诊断",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问胸闷、气促、心前区不适或放射痛等症状。考虑到患者在心脏外科，排除心源性腹痛或主动脉夹层非常重要，此项缺失。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "医生：因为你有胃炎病史... 医生：以前胃病发作的时候，症状和这次完全一样吗...？",
+        "reason": "医生虽然提到了胃炎病史，但并未明确询问既往是否有胃溃疡、十二指肠溃疡或消化道穿孔等更严重的病史。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R007",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：另外，你之前备着的奥美拉唑、达喜或者是得舒特这些胃药，这几天你自己有先吃上吗？",
+        "reason": "医生在第六轮询问了既往胃药在本次发作后的服用情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：是刚吃完饭时更明显，还是空腹的时候更难受一些？ 医生：这种隐隐的疼在晚上睡觉时会加重吗，或者会不会疼醒？",
+        "reason": "医生在第二轮和第八轮分别询问了症状与进食的关系以及夜间痛的情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：你这几天的胃口怎么样，每餐的饭量有减少吗？",
+        "reason": "医生询问了进食量的情况，虽然未深入询问饮食种类和烟酒，但已覆盖核心内容。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R010",
+        "category": "检查与就医信息",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问最近一次胃镜检查的时间、结果及幽门螺杆菌感染情况。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "医生在第1-3轮中通过询问症状性质、位置、持续时间，清晰地界定了患者以腹胀、隐痛为主的主诉。",
+        "reason": "主诉信息采集完整且清晰。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "医生询问了诱因（骨折卧床、吃止痛药）、加重缓解因素（餐后加重、空腹、夜间）、具体部位（上腹正中）。",
+        "reason": "对症状的性质、规律、部位等特征进行了全面刻画。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "医生询问了黑便（柏油样便）和发热情况。",
+        "reason": "针对胃粘膜糜烂患者，重点排查了消化道出血这一核心危险信号。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "医生询问了肠梗阻相关症状（排便、排气、腹部膨隆、呕吐），但未询问心脏外科相关的胸痛、胸闷等鉴别症状。",
+        "reason": "覆盖了消化系统内部的鉴别，但遗漏了跨学科的重要鉴别诊断。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 1,
+        "evidence": "询问了高血压、糖尿病及一般胃病史，但未深入询问溃疡或穿孔史。",
+        "reason": "基础病史有覆盖，但专科风险病史不够深入。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 2,
+        "evidence": "详细询问了止痛药名（塞来昔布）、既往胃药服用情况及药物过敏史。",
+        "reason": "用药史和过敏史询问非常详尽。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 1,
+        "evidence": "询问了进食量和卧床状态对排便的影响。",
+        "reason": "部分覆盖了生活方式改变对病情的影响。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 0,
+        "evidence": "对话中未涉及任何既往检查（如胃镜、HP检测）的询问。",
+        "reason": "完全遗漏了检查信息的采集。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "医生使用了“隐隐作痛”、“憋闷”、“柏油马路那样黑亮”、“放屁”等通俗易懂的词汇，并解释了询问止痛药的原因。",
+      "reason": "医生非常出色地适配了“医学知识有限型”患者，沟通语言平实，且能主动解释医学逻辑，有助于患者理解和配合。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者描述症状使用“塞得满满的”、“涨得慌”、“硬邦邦”，且不知道药名需要家人查看，符合设定。",
+      "reason": "患者的语言风格和行为逻辑高度符合医学知识有限且处于骨折康复期的设定。"
+    },
+    "major_missed_items": [
+      "未询问胸闷、气促等心血管系统鉴别症状（R005）",
+      "未询问既往是否有胃溃疡或穿孔史（R006）",
+      "未询问既往胃镜检查及HP感染情况（R010）"
+    ],
+    "strengths": [
+      "对NSAIDs药物（止痛药）的诱因挖掘非常深入，体现了临床思维。",
+      "危险信号（黑便）的询问使用了形象的比喻，易于患者理解。",
+      "对胃肠动力相关症状（排便、排气、腹胀）的闭环询问非常完整。",
+      "沟通态度亲切，解释充分，医患互动感强。"
+    ],
+    "weaknesses": [
+      "缺乏跨学科鉴别意识，未排除心脏外科常见的致命性腹痛原因。",
+      "对既往病史的深度挖掘不足，未明确排除溃疡等高危因素。",
+      "遗漏了对客观检查证据（胃镜）的采集。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

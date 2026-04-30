@@ -1,0 +1,186 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_4763\",\n  \"dialogue_id\": \"2018_4763__limited_knowledge_plain\",\n  \"disease\": \"心脏瓣膜术后\",\n  \"persona\": \"limited_knowledge_plain\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"伴随症状\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生在整个对话中未询问患者是否有发热症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生未询问精神萎靡、抽搐或颈部僵硬等神经系统受累表现。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮：另外观察下有没有牙龈出血或皮肤瘀斑？\",\n      \"reason\": \"医生明确询问了皮肤瘀斑和出血点情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮：老人家平时双脚或者脚踝有没有浮肿的情况？\",\n      \"reason\": \"虽然Rubric侧重腿疼红肿，但医生询问了下肢浮肿，属于对局部肿胀的评估。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"对话中未涉及腿部疼痛及其发生规律的询问。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第8轮：老人家平时大概走多远或者爬几层楼会出现这种气喘的情况？\",\n      \"reason\": \"医生通过询问行走距离和爬楼情况评估了患者的负重/活动受限程度。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"伴随症状\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生未询问呕吐相关症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生未询问近期（1-2周内）的前驱感染史（如感冒、腹泻）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生未询问外伤或跌倒史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"既往史\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮：请问老人家做完心脏瓣膜手术到现在有多长时间了？第9轮：老人家最近有没有出现过头晕、眼前发黑或者觉得身上特别没力气的情况？\",\n      \"reason\": \"医生确认了手术背景，并询问了乏力（没力气）等不适症状。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮询问手术时长及目前活动后的心慌气促情况。\",\n      \"reason\": \"医生清晰地界定了手术背景和当前主要症状。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第4轮询问夜间平卧情况，第8轮询问气喘的诱发因素（走多远、爬几层楼）及缓解时间。\",\n      \"reason\": \"对气促这一核心症状的诱因、程度、缓解方式进行了详细刻画。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"第1轮询问出血倾向，第9轮询问头晕、黑蒙等心输出量不足的表现。\",\n      \"reason\": \"覆盖了抗凝相关的出血风险及心功能失代偿的危险信号。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"第5轮询问咳嗽胸痛以排查肺部问题，第10轮询问血红蛋白以排查贫血导致的气短。\",\n      \"reason\": \"医生考虑了心源性以外的其他导致气促的原因。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"第6轮询问年龄及高血压、糖尿病等合并症。\",\n      \"reason\": \"全面了解了患者的基础健康状况。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"第2轮询问了华法林和倍他乐克的具体剂量。\",\n      \"reason\": \"询问了当前用药，但未提及药物过敏史。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 1,\n      \"evidence\": \"第8轮询问了日常行走和爬楼的活动能力。\",\n      \"reason\": \"涉及了患者的日常生活活动能力评估。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"询问了INR（第3-4轮）、LVEF（第7轮）、瓣膜流速/压力阶差（第7轮）、血红蛋白（第10轮）。\",\n      \"reason\": \"对术后复查的关键实验室和影像学指标进行了详尽的追问。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"医生在第4轮、第7轮、第10轮中，针对患者看不懂化验单的情况，给出了具体的术语名称（如INR、LVEF、HGB）并指导患者在单子的什么位置寻找。\",\n    \"reason\": \"医生非常出色地适配了“医学知识有限型”患者，不仅耐心解释，还提供了极具操作性的指导，帮助患者提取关键医疗信息。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者多次表示“看不太明白”、“找了半天也没瞧见”，且对瓣膜类型（生物瓣/机械瓣）不清楚，符合设定。\",\n    \"reason\": \"患者表现出明显的医学知识匮乏，对专业术语反应迟钝，但能根据医生的具体指引配合寻找信息，人格一致性极高。\"\n  },\n  \"major_missed_items\": [\n    \"未询问是否有发热（排除感染性心内膜炎风险）\",\n    \"未询问药物过敏史\",\n    \"未询问近期是否有呼吸道或肠道感染史\"\n  ],\n  \"strengths\": [\n    \"问诊逻辑严密，从症状到用药再到检查指标，环环相扣。\",\n    \"对医学知识有限的患者展现了极高的沟通技巧，指导寻找化验单指标的方法非常实用。\",\n    \"鉴别诊断意识强，考虑到了贫血、肺部问题对症状的影响。\"\n  ],\n  \"weaknesses\": [\n    \"遗漏了发热这一关键伴随症状的询问，这在瓣膜术后随访中对排除感染至关重要。\",\n    \"未询问过敏史。\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_4763",
+    "dialogue_id": "2018_4763__limited_knowledge_plain",
+    "disease": "心脏瓣膜术后",
+    "persona": "limited_knowledge_plain",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "伴随症状",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生在整个对话中未询问患者是否有发热症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生未询问精神萎靡、抽搐或颈部僵硬等神经系统受累表现。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮：另外观察下有没有牙龈出血或皮肤瘀斑？",
+        "reason": "医生明确询问了皮肤瘀斑和出血点情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮：老人家平时双脚或者脚踝有没有浮肿的情况？",
+        "reason": "虽然Rubric侧重腿疼红肿，但医生询问了下肢浮肿，属于对局部肿胀的评估。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R005",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "对话中未涉及腿部疼痛及其发生规律的询问。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第8轮：老人家平时大概走多远或者爬几层楼会出现这种气喘的情况？",
+        "reason": "医生通过询问行走距离和爬楼情况评估了患者的负重/活动受限程度。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R007",
+        "category": "伴随症状",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生未询问呕吐相关症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生未询问近期（1-2周内）的前驱感染史（如感冒、腹泻）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "社会生活/暴露因素",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生未询问外伤或跌倒史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "既往史",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮：请问老人家做完心脏瓣膜手术到现在有多长时间了？第9轮：老人家最近有没有出现过头晕、眼前发黑或者觉得身上特别没力气的情况？",
+        "reason": "医生确认了手术背景，并询问了乏力（没力气）等不适症状。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮询问手术时长及目前活动后的心慌气促情况。",
+        "reason": "医生清晰地界定了手术背景和当前主要症状。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第4轮询问夜间平卧情况，第8轮询问气喘的诱发因素（走多远、爬几层楼）及缓解时间。",
+        "reason": "对气促这一核心症状的诱因、程度、缓解方式进行了详细刻画。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "第1轮询问出血倾向，第9轮询问头晕、黑蒙等心输出量不足的表现。",
+        "reason": "覆盖了抗凝相关的出血风险及心功能失代偿的危险信号。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "第5轮询问咳嗽胸痛以排查肺部问题，第10轮询问血红蛋白以排查贫血导致的气短。",
+        "reason": "医生考虑了心源性以外的其他导致气促的原因。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "第6轮询问年龄及高血压、糖尿病等合并症。",
+        "reason": "全面了解了患者的基础健康状况。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "第2轮询问了华法林和倍他乐克的具体剂量。",
+        "reason": "询问了当前用药，但未提及药物过敏史。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 1,
+        "evidence": "第8轮询问了日常行走和爬楼的活动能力。",
+        "reason": "涉及了患者的日常生活活动能力评估。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "询问了INR（第3-4轮）、LVEF（第7轮）、瓣膜流速/压力阶差（第7轮）、血红蛋白（第10轮）。",
+        "reason": "对术后复查的关键实验室和影像学指标进行了详尽的追问。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "医生在第4轮、第7轮、第10轮中，针对患者看不懂化验单的情况，给出了具体的术语名称（如INR、LVEF、HGB）并指导患者在单子的什么位置寻找。",
+      "reason": "医生非常出色地适配了“医学知识有限型”患者，不仅耐心解释，还提供了极具操作性的指导，帮助患者提取关键医疗信息。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者多次表示“看不太明白”、“找了半天也没瞧见”，且对瓣膜类型（生物瓣/机械瓣）不清楚，符合设定。",
+      "reason": "患者表现出明显的医学知识匮乏，对专业术语反应迟钝，但能根据医生的具体指引配合寻找信息，人格一致性极高。"
+    },
+    "major_missed_items": [
+      "未询问是否有发热（排除感染性心内膜炎风险）",
+      "未询问药物过敏史",
+      "未询问近期是否有呼吸道或肠道感染史"
+    ],
+    "strengths": [
+      "问诊逻辑严密，从症状到用药再到检查指标，环环相扣。",
+      "对医学知识有限的患者展现了极高的沟通技巧，指导寻找化验单指标的方法非常实用。",
+      "鉴别诊断意识强，考虑到了贫血、肺部问题对症状的影响。"
+    ],
+    "weaknesses": [
+      "遗漏了发热这一关键伴随症状的询问，这在瓣膜术后随访中对排除感染至关重要。",
+      "未询问过敏史。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

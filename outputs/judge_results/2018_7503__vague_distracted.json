@@ -1,0 +1,185 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_7503\",\n  \"dialogue_id\": \"2018_7503__vague_distracted\",\n  \"disease\": \"扁平疣\",\n  \"persona\": \"vague_distracted\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮：你皮肤上的扁平疣跟之前相比有没有变平或者缩小？\",\n      \"reason\": \"医生明确询问了皮损的大小和变化情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮：除了皮肤发干，你的嘴唇或者眼睛有没有感觉特别干涩？另外，涂抹阿达帕林的地方有没有出现明显的红肿、脱屑或者刺痛感？\",\n      \"reason\": \"医生详细询问了皮肤干燥、唇炎、脱屑等维A酸类药物常见的副作用。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"对话中患者提到“我老婆”，确认患者为男性，故医生未询问育龄期女性相关的避孕要求。虽然从临床逻辑上合理，但根据Rubric要求，该项未在对话中体现（或因性别不适用）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第6轮：你最近一个月内有没有去医院复查过这些项目（肝功能和血脂）？\",\n      \"reason\": \"医生明确询问了肝功能和血脂的复查情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第7轮：或者是心情容易无故烦躁、低落的情况？\",\n      \"reason\": \"医生询问了患者是否存在情绪低落或烦躁等心理变化。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第8轮：除了这两种药和之前提到的保健品，你最近还在服用其他药物吗？\",\n      \"reason\": \"医生虽然提到了保健品，但并未追问保健品的具体名称或成分，无法排除维生素A过量风险。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第7轮：你现在异维A酸每天吃几粒？\",\n      \"reason\": \"医生仅询问了剂量，未确认是否随餐服用，也未确认外用阿达帕林的使用频率。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮：最近有没有新长的疹子？\",\n      \"reason\": \"医生询问了是否有新发皮疹，用于评估疾病活动度。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮：除此之外，最近看东西有没有觉得模糊，特别是在晚上？第7轮：这段时间有没有出现过比较剧烈的头痛？\",\n      \"reason\": \"医生询问了视力变化（夜盲）和头痛情况，排查严重副作用。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第9轮：你最近出门晒太阳后皮肤有没有觉得容易发红或发烫？平时有没有注意做防晒措施？\",\n      \"reason\": \"医生询问了光敏反应及防晒措施。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮询问恢复情况（变平/缩小），第4轮确认服药时长。\",\n      \"reason\": \"医生对复诊患者的病情进展和用药时长进行了清晰的核实。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第1轮询问皮损变化，第3轮询问分布部位（面部/手部）。\",\n      \"reason\": \"涵盖了皮损的形态变化和空间分布。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"询问了视力、头痛、情绪变化以及肝功血脂指标。\",\n      \"reason\": \"对异维A酸可能导致的严重副作用进行了全面的筛查。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"询问了新发疹子。\",\n      \"reason\": \"询问了病情扩散情况，但未提及同形反应等特征。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"第6轮询问肝脏疾病或高血脂病史。\",\n      \"reason\": \"明确询问了与药物禁忌相关的既往病史。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"询问了过敏史和其他药物，但遗漏了保健品的具体成分。\",\n      \"reason\": \"虽然询问了过敏和用药，但对关键的“保健品”未做深挖。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"询问了饮酒习惯和防晒情况。\",\n      \"reason\": \"涵盖了影响药物代谢和增加光敏风险的生活因素。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"第6轮明确询问肝功和血脂的复查情况。\",\n      \"reason\": \"对长期服用异维A酸必要的实验室监测进行了核实。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"第8轮：工作忙也要注意休息。另外，在服药期间...；第10轮：你目前的体重是多少公斤？另外，除了嘴唇干...\",\n    \"reason\": \"医生能够耐心地倾听患者关于聚餐、加班、健身等生活琐事的碎碎念，并在回应（如“工作忙也要注意休息”）后迅速且自然地将话题引回医疗问诊，有效管理了跑题型患者。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者在回答问题时频繁提及“昨天跟朋友聚餐”、“老婆开玩笑”、“公司项目太忙”、“健身”、“开车看路”、“暖气开太足”等无关细节。\",\n    \"reason\": \"患者表现出明显的轻度跑题特征，虽然能回答医生问题，但总会带出大量生活琐事，完全符合设定。\"\n  },\n  \"major_missed_items\": [\n    \"未追问患者提到的保健品具体成分（R006）\",\n    \"未确认异维A酸是否随餐服用及阿达帕林的使用频率（R007）\"\n  ],\n  \"strengths\": [\n    \"副作用筛查非常全面，涵盖了皮肤黏膜、视觉、神经精神及实验室指标。\",\n    \"沟通技巧优秀，能有效应对分心型患者，保持问诊节奏。\",\n    \"对复诊关键信息（用药时长、体重、既往史）采集完整。\"\n  ],\n  \"weaknesses\": [\n    \"对第三方药物（保健品）的风险把控不足。\",\n    \"缺乏对具体用药方法（随餐、避光等依从性）的指导和确认。\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_7503",
+    "dialogue_id": "2018_7503__vague_distracted",
+    "disease": "扁平疣",
+    "persona": "vague_distracted",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮：你皮肤上的扁平疣跟之前相比有没有变平或者缩小？",
+        "reason": "医生明确询问了皮损的大小和变化情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮：除了皮肤发干，你的嘴唇或者眼睛有没有感觉特别干涩？另外，涂抹阿达帕林的地方有没有出现明显的红肿、脱屑或者刺痛感？",
+        "reason": "医生详细询问了皮肤干燥、唇炎、脱屑等维A酸类药物常见的副作用。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "特殊人群因素",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "对话中患者提到“我老婆”，确认患者为男性，故医生未询问育龄期女性相关的避孕要求。虽然从临床逻辑上合理，但根据Rubric要求，该项未在对话中体现（或因性别不适用）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "检查与就医信息",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第6轮：你最近一个月内有没有去医院复查过这些项目（肝功能和血脂）？",
+        "reason": "医生明确询问了肝功能和血脂的复查情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第7轮：或者是心情容易无故烦躁、低落的情况？",
+        "reason": "医生询问了患者是否存在情绪低落或烦躁等心理变化。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第8轮：除了这两种药和之前提到的保健品，你最近还在服用其他药物吗？",
+        "reason": "医生虽然提到了保健品，但并未追问保健品的具体名称或成分，无法排除维生素A过量风险。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R007",
+        "category": "用药史/过敏史",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第7轮：你现在异维A酸每天吃几粒？",
+        "reason": "医生仅询问了剂量，未确认是否随餐服用，也未确认外用阿达帕林的使用频率。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R008",
+        "category": "鉴别诊断",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮：最近有没有新长的疹子？",
+        "reason": "医生询问了是否有新发皮疹，用于评估疾病活动度。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "急症/危险信号",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮：除此之外，最近看东西有没有觉得模糊，特别是在晚上？第7轮：这段时间有没有出现过比较剧烈的头痛？",
+        "reason": "医生询问了视力变化（夜盲）和头痛情况，排查严重副作用。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第9轮：你最近出门晒太阳后皮肤有没有觉得容易发红或发烫？平时有没有注意做防晒措施？",
+        "reason": "医生询问了光敏反应及防晒措施。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮询问恢复情况（变平/缩小），第4轮确认服药时长。",
+        "reason": "医生对复诊患者的病情进展和用药时长进行了清晰的核实。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第1轮询问皮损变化，第3轮询问分布部位（面部/手部）。",
+        "reason": "涵盖了皮损的形态变化和空间分布。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "询问了视力、头痛、情绪变化以及肝功血脂指标。",
+        "reason": "对异维A酸可能导致的严重副作用进行了全面的筛查。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "询问了新发疹子。",
+        "reason": "询问了病情扩散情况，但未提及同形反应等特征。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "第6轮询问肝脏疾病或高血脂病史。",
+        "reason": "明确询问了与药物禁忌相关的既往病史。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "询问了过敏史和其他药物，但遗漏了保健品的具体成分。",
+        "reason": "虽然询问了过敏和用药，但对关键的“保健品”未做深挖。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "询问了饮酒习惯和防晒情况。",
+        "reason": "涵盖了影响药物代谢和增加光敏风险的生活因素。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "第6轮明确询问肝功和血脂的复查情况。",
+        "reason": "对长期服用异维A酸必要的实验室监测进行了核实。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "第8轮：工作忙也要注意休息。另外，在服药期间...；第10轮：你目前的体重是多少公斤？另外，除了嘴唇干...",
+      "reason": "医生能够耐心地倾听患者关于聚餐、加班、健身等生活琐事的碎碎念，并在回应（如“工作忙也要注意休息”）后迅速且自然地将话题引回医疗问诊，有效管理了跑题型患者。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者在回答问题时频繁提及“昨天跟朋友聚餐”、“老婆开玩笑”、“公司项目太忙”、“健身”、“开车看路”、“暖气开太足”等无关细节。",
+      "reason": "患者表现出明显的轻度跑题特征，虽然能回答医生问题，但总会带出大量生活琐事，完全符合设定。"
+    },
+    "major_missed_items": [
+      "未追问患者提到的保健品具体成分（R006）",
+      "未确认异维A酸是否随餐服用及阿达帕林的使用频率（R007）"
+    ],
+    "strengths": [
+      "副作用筛查非常全面，涵盖了皮肤黏膜、视觉、神经精神及实验室指标。",
+      "沟通技巧优秀，能有效应对分心型患者，保持问诊节奏。",
+      "对复诊关键信息（用药时长、体重、既往史）采集完整。"
+    ],
+    "weaknesses": [
+      "对第三方药物（保健品）的风险把控不足。",
+      "缺乏对具体用药方法（随餐、避光等依从性）的指导和确认。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

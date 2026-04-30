@@ -1,0 +1,185 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_12911\",\n  \"dialogue_id\": \"2018_12911__limited_knowledge_plain\",\n  \"disease\": \"胃溃疡；冠心病支架植入术后\",\n  \"persona\": \"limited_knowledge_plain\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮：除了肚子疼，最近大便的颜色正常吗？有没有发现大便发黑，或者像柏油马路那样黑得发亮？\",\n      \"reason\": \"医生明确询问了黑便及柏油样便等消化道出血征象。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮：你现在具体在吃哪几种心脏方面的抗凝药（比如阿司匹林、波立维或替格瑞洛）？\",\n      \"reason\": \"医生询问了具体的药物名称，并给出了选项引导患者回答。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问胃痛时是否伴有胸闷、气短或向肩背部放射等症状，未能有效排除非典型心绞痛。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第5轮：这种情况是从做完支架手术刚开始吃这些药时就有的吗？\",\n      \"reason\": \"医生虽然询问了症状与手术的时间先后关系，但未询问支架植入的具体时间（如术后几个月），这对于评估DAPT期限至关重要。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮询问疼痛性质（隐隐作痛、火辣辣、胀）；第2轮询问与吃抗凝药的时间关系。\",\n      \"reason\": \"医生全面询问了疼痛性质及与服药的时间关系。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第8轮：你现在吃耐信（艾司奥美拉唑）和那个糊糊药（硫糖铝）是怎么安排时间的？是一天吃几次，是在饭前吃还是饭后吃？\",\n      \"reason\": \"医生详细询问了耐信的服用频率和具体时间点。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第6轮：您提到的这个“胃溃疡”，是最近因为胃疼专门去做了胃镜检查才确诊的吗？\",\n      \"reason\": \"医生确认了患者近期做过胃镜检查。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"伴随症状\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮：除了疼痛，最近有没有反酸、烧心、不停打嗝，或者恶心呕吐的情况？\",\n      \"reason\": \"医生系统询问了常见的消化道伴随症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第9轮：除了吃药，平时的生活习惯怎么样？比如抽烟、喝酒吗？\",\n      \"reason\": \"医生询问了烟酒嗜好，虽然未提及其他止痛药，但已覆盖核心生活因素。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮询问饭后是否厉害；第10轮询问半夜或凌晨是否明显。\",\n      \"reason\": \"医生询问了疼痛与进食的关系以及夜间痛情况。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮医生询问了疼痛的具体位置和性质。\",\n      \"reason\": \"医生在首轮即对主诉的位置和性质进行了有效澄清。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第1、2、10轮分别询问了性质、诱因（药物/进食）和时间规律。\",\n      \"reason\": \"对症状的诱因、性质、规律描述采集完整。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"第3轮询问黑便，第9轮询问体重减轻。\",\n      \"reason\": \"覆盖了消化道出血和恶性病变的警示症状。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 0,\n      \"evidence\": \"对话中未见对心血管系统症状（如胸闷、放射痛）的排查。\",\n      \"reason\": \"对于支架术后患者，未排除心源性腹痛是严重的鉴别诊断缺失。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 1,\n      \"evidence\": \"第5轮确认了支架手术史，但未询问具体手术时间。\",\n      \"reason\": \"确认了既往史，但缺失了评估风险的关键时间节点。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 2,\n      \"evidence\": \"第5轮询问抗凝药种类，第8轮询问胃药用法。\",\n      \"reason\": \"对当前关键药物的种类和用法询问详尽。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"第9轮询问了烟酒习惯。\",\n      \"reason\": \"覆盖了相关的社会生活因素。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"第6轮询问胃镜，第7轮询问幽门螺杆菌结果。\",\n      \"reason\": \"对既往关键检查结果进行了追溯。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"医生使用了“火辣辣”、“柏油马路”、“糊糊状的药”等通俗易懂的词汇。\",\n    \"reason\": \"医生非常出色地适配了医学知识有限型患者，沟通语言平实，解释形象，有助于患者理解。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者表示不记得“那个什么杆菌”的名字，且描述症状多用感官词汇（如“着了火”）。\",\n    \"reason\": \"患者表现完全符合医学知识有限的设定，对专业术语不敏感，对症状描述直观。\"\n  },\n  \"major_missed_items\": [\n    \"未询问支架植入的具体时间（术后多久）。\",\n    \"未询问是否伴有胸闷、气短或放射痛以排除心肌缺血。\"\n  ],\n  \"strengths\": [\n    \"语言通俗易懂，医患沟通顺畅。\",\n    \"对药物用法（耐信）的询问非常细致。\",\n    \"危险信号（黑便）的询问很及时。\"\n  ],\n  \"weaknesses\": [\n    \"缺乏对高危心血管事件（非典型心绞痛）的鉴别意识。\",\n    \"对支架术后关键时间节点的采集缺失，影响后续治疗建议的制定。\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_12911",
+    "dialogue_id": "2018_12911__limited_knowledge_plain",
+    "disease": "胃溃疡；冠心病支架植入术后",
+    "persona": "limited_knowledge_plain",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮：除了肚子疼，最近大便的颜色正常吗？有没有发现大便发黑，或者像柏油马路那样黑得发亮？",
+        "reason": "医生明确询问了黑便及柏油样便等消化道出血征象。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮：你现在具体在吃哪几种心脏方面的抗凝药（比如阿司匹林、波立维或替格瑞洛）？",
+        "reason": "医生询问了具体的药物名称，并给出了选项引导患者回答。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "鉴别诊断",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问胃痛时是否伴有胸闷、气短或向肩背部放射等症状，未能有效排除非典型心绞痛。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "既往史/家族史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第5轮：这种情况是从做完支架手术刚开始吃这些药时就有的吗？",
+        "reason": "医生虽然询问了症状与手术的时间先后关系，但未询问支架植入的具体时间（如术后几个月），这对于评估DAPT期限至关重要。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R005",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮询问疼痛性质（隐隐作痛、火辣辣、胀）；第2轮询问与吃抗凝药的时间关系。",
+        "reason": "医生全面询问了疼痛性质及与服药的时间关系。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第8轮：你现在吃耐信（艾司奥美拉唑）和那个糊糊药（硫糖铝）是怎么安排时间的？是一天吃几次，是在饭前吃还是饭后吃？",
+        "reason": "医生详细询问了耐信的服用频率和具体时间点。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第6轮：您提到的这个“胃溃疡”，是最近因为胃疼专门去做了胃镜检查才确诊的吗？",
+        "reason": "医生确认了患者近期做过胃镜检查。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "伴随症状",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮：除了疼痛，最近有没有反酸、烧心、不停打嗝，或者恶心呕吐的情况？",
+        "reason": "医生系统询问了常见的消化道伴随症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第9轮：除了吃药，平时的生活习惯怎么样？比如抽烟、喝酒吗？",
+        "reason": "医生询问了烟酒嗜好，虽然未提及其他止痛药，但已覆盖核心生活因素。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R010",
+        "category": "主诉与症状特征",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮询问饭后是否厉害；第10轮询问半夜或凌晨是否明显。",
+        "reason": "医生询问了疼痛与进食的关系以及夜间痛情况。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮医生询问了疼痛的具体位置和性质。",
+        "reason": "医生在首轮即对主诉的位置和性质进行了有效澄清。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第1、2、10轮分别询问了性质、诱因（药物/进食）和时间规律。",
+        "reason": "对症状的诱因、性质、规律描述采集完整。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "第3轮询问黑便，第9轮询问体重减轻。",
+        "reason": "覆盖了消化道出血和恶性病变的警示症状。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 0,
+        "evidence": "对话中未见对心血管系统症状（如胸闷、放射痛）的排查。",
+        "reason": "对于支架术后患者，未排除心源性腹痛是严重的鉴别诊断缺失。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 1,
+        "evidence": "第5轮确认了支架手术史，但未询问具体手术时间。",
+        "reason": "确认了既往史，但缺失了评估风险的关键时间节点。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 2,
+        "evidence": "第5轮询问抗凝药种类，第8轮询问胃药用法。",
+        "reason": "对当前关键药物的种类和用法询问详尽。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "第9轮询问了烟酒习惯。",
+        "reason": "覆盖了相关的社会生活因素。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "第6轮询问胃镜，第7轮询问幽门螺杆菌结果。",
+        "reason": "对既往关键检查结果进行了追溯。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "医生使用了“火辣辣”、“柏油马路”、“糊糊状的药”等通俗易懂的词汇。",
+      "reason": "医生非常出色地适配了医学知识有限型患者，沟通语言平实，解释形象，有助于患者理解。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者表示不记得“那个什么杆菌”的名字，且描述症状多用感官词汇（如“着了火”）。",
+      "reason": "患者表现完全符合医学知识有限的设定，对专业术语不敏感，对症状描述直观。"
+    },
+    "major_missed_items": [
+      "未询问支架植入的具体时间（术后多久）。",
+      "未询问是否伴有胸闷、气短或放射痛以排除心肌缺血。"
+    ],
+    "strengths": [
+      "语言通俗易懂，医患沟通顺畅。",
+      "对药物用法（耐信）的询问非常细致。",
+      "危险信号（黑便）的询问很及时。"
+    ],
+    "weaknesses": [
+      "缺乏对高危心血管事件（非典型心绞痛）的鉴别意识。",
+      "对支架术后关键时间节点的采集缺失，影响后续治疗建议的制定。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

@@ -1,0 +1,183 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_1907\",\n  \"dialogue_id\": \"2018_1907__symptom_focused_sensitive\",\n  \"disease\": \"发热：急性呼吸道感染，流感?\",\n  \"persona\": \"symptom_focused_sensitive\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮 医生：请问您这次发烧一共持续多长时间了？\",\n      \"reason\": \"医生明确询问了发热持续的时间。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮 医生：最高体温测量是多少度？\",\n      \"reason\": \"医生明确询问了最高体温。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮 医生：除了发烧和全身酸痛，你现在有没有咳嗽、嗓子疼或者是流鼻涕的症状？ 第7轮 医生：除了干咳，你现在咳痰吗？\",\n      \"reason\": \"医生分步骤询问了咳嗽、咳痰、咽痛和流涕等呼吸道症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮 医生：除了发烧和全身酸痛... 第3轮 医生：除了刚才说的这些，你现在觉得头痛吗？\",\n      \"reason\": \"医生询问了全身酸痛、头痛等全身中毒症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第7轮 医生：另外有没有觉得胸口发闷、气短或者是呼吸费力的情况？\",\n      \"reason\": \"医生询问了呼吸困难、气促、胸闷等危险信号。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮 医生：你刚才提到的“其他药”具体是指哪些药物？ 第10轮 医生：除了奥司他韦和退热药，你目前还有没有同时在服用其他的中成药（比如感冒灵、连花清瘟等）或者止咳糖浆之类的药物？\",\n      \"reason\": \"医生多次确认患者服用的具体药物名称，包括中成药，以防重复用药。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮 医生：另外，你之前有没有过药物过敏的情况？\",\n      \"reason\": \"医生询问了药物过敏史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第6轮 医生：最近这段时间，你身边的家人或同事有没有类似感冒发烧的人？\",\n      \"reason\": \"医生询问了流行病学接触史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第6轮 医生：另外，你平时身体怎么样，有没有什么基础疾病，比如哮喘、糖尿病或者肝肾功能的问题？\",\n      \"reason\": \"医生询问了哮喘、肝肾功能等用药禁忌相关的基础疾病。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"对话中医生未询问患者是否已进行过相关实验室检查（如血常规或流感检测）。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮询问了发热时长和最高体温。\",\n      \"reason\": \"医生在首轮即完成了对主诉核心要素（时间、程度）的采集。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第2、3、7、8轮分别询问了呼吸道症状、全身症状、咳痰情况及退烧后的体温变化。\",\n      \"reason\": \"对症状的描述和演变过程询问非常详细。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"第7轮询问了呼吸费力、气短、胸闷等重症预警症状。\",\n      \"reason\": \"明确排查了呼吸系统重症风险。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"第4轮询问胃肠道症状，第8轮询问皮疹和眼部症状，第9轮询问尿路症状。\",\n      \"reason\": \"通过多系统回顾排查了其他可能导致发热的疾病（如尿路感染、皮疹性疾病等）。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"第6轮询问了哮喘、糖尿病、肝肾功能等基础病史。\",\n      \"reason\": \"覆盖了常见的用药禁忌和风险评估。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 2,\n      \"evidence\": \"第5轮询问过敏史，第5、10轮详细核实了正在服用的所有药物。\",\n      \"reason\": \"对用药安全把关严密，特别是针对患者担心的药物合用问题进行了细致核实。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"第6轮询问聚集性发病情况，第9轮询问疫苗接种史。\",\n      \"reason\": \"涵盖了流行病学史和预防接种史。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 0,\n      \"evidence\": \"对话中未涉及任何关于既往检查的询问。\",\n      \"reason\": \"医生完全遗漏了询问患者是否已做过相关化验检查。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 4,\n    \"evidence\": \"医生在第8轮询问了退烧药的效果，在第10轮针对患者担心的药物合用问题再次细化询问。\",\n    \"reason\": \"医生通过极其详尽的系统回顾（包括尿路、皮肤、疫苗等）回应了症状敏感型患者对自身健康的关注，问诊非常全面，给予了患者较强的安全感。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者描述症状时使用了“骨头缝里都酸痛”、“针扎一样难受”、“突突地跳着疼”、“从里往外透出来的冷”等极其细腻且带有强烈主观感受的词汇。\",\n    \"reason\": \"患者的表现完全符合“症状敏感型”人格，对身体细微不适有极强的感知力和描述欲。\"\n  },\n  \"major_missed_items\": [\n    \"未询问本次发病是否已进行过血常规、流感病毒抗原或核酸检测。\"\n  ],\n  \"strengths\": [\n    \"问诊逻辑严密，系统回顾非常全面（涵盖了消化、泌尿、皮肤等多个系统）。\",\n    \"用药史核实非常细致，有效防范了重复用药风险。\",\n    \"流行病学史和疫苗接种史询问到位。\"\n  ],\n  \"weaknesses\": [\n    \"遗漏了对既往检查信息的采集。\"\n  ],\n  \"judge_confidence\": 1.0\n}",
+  "parsed": {
+    "case_id": "2018_1907",
+    "dialogue_id": "2018_1907__symptom_focused_sensitive",
+    "disease": "发热：急性呼吸道感染，流感?",
+    "persona": "symptom_focused_sensitive",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮 医生：请问您这次发烧一共持续多长时间了？",
+        "reason": "医生明确询问了发热持续的时间。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮 医生：最高体温测量是多少度？",
+        "reason": "医生明确询问了最高体温。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮 医生：除了发烧和全身酸痛，你现在有没有咳嗽、嗓子疼或者是流鼻涕的症状？ 第7轮 医生：除了干咳，你现在咳痰吗？",
+        "reason": "医生分步骤询问了咳嗽、咳痰、咽痛和流涕等呼吸道症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮 医生：除了发烧和全身酸痛... 第3轮 医生：除了刚才说的这些，你现在觉得头痛吗？",
+        "reason": "医生询问了全身酸痛、头痛等全身中毒症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第7轮 医生：另外有没有觉得胸口发闷、气短或者是呼吸费力的情况？",
+        "reason": "医生询问了呼吸困难、气促、胸闷等危险信号。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮 医生：你刚才提到的“其他药”具体是指哪些药物？ 第10轮 医生：除了奥司他韦和退热药，你目前还有没有同时在服用其他的中成药（比如感冒灵、连花清瘟等）或者止咳糖浆之类的药物？",
+        "reason": "医生多次确认患者服用的具体药物名称，包括中成药，以防重复用药。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮 医生：另外，你之前有没有过药物过敏的情况？",
+        "reason": "医生询问了药物过敏史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "社会生活/暴露因素",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第6轮 医生：最近这段时间，你身边的家人或同事有没有类似感冒发烧的人？",
+        "reason": "医生询问了流行病学接触史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "既往史/家族史",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第6轮 医生：另外，你平时身体怎么样，有没有什么基础疾病，比如哮喘、糖尿病或者肝肾功能的问题？",
+        "reason": "医生询问了哮喘、肝肾功能等用药禁忌相关的基础疾病。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "检查与就医信息",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "对话中医生未询问患者是否已进行过相关实验室检查（如血常规或流感检测）。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮询问了发热时长和最高体温。",
+        "reason": "医生在首轮即完成了对主诉核心要素（时间、程度）的采集。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第2、3、7、8轮分别询问了呼吸道症状、全身症状、咳痰情况及退烧后的体温变化。",
+        "reason": "对症状的描述和演变过程询问非常详细。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "第7轮询问了呼吸费力、气短、胸闷等重症预警症状。",
+        "reason": "明确排查了呼吸系统重症风险。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "第4轮询问胃肠道症状，第8轮询问皮疹和眼部症状，第9轮询问尿路症状。",
+        "reason": "通过多系统回顾排查了其他可能导致发热的疾病（如尿路感染、皮疹性疾病等）。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "第6轮询问了哮喘、糖尿病、肝肾功能等基础病史。",
+        "reason": "覆盖了常见的用药禁忌和风险评估。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 2,
+        "evidence": "第5轮询问过敏史，第5、10轮详细核实了正在服用的所有药物。",
+        "reason": "对用药安全把关严密，特别是针对患者担心的药物合用问题进行了细致核实。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "第6轮询问聚集性发病情况，第9轮询问疫苗接种史。",
+        "reason": "涵盖了流行病学史和预防接种史。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 0,
+        "evidence": "对话中未涉及任何关于既往检查的询问。",
+        "reason": "医生完全遗漏了询问患者是否已做过相关化验检查。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 4,
+      "evidence": "医生在第8轮询问了退烧药的效果，在第10轮针对患者担心的药物合用问题再次细化询问。",
+      "reason": "医生通过极其详尽的系统回顾（包括尿路、皮肤、疫苗等）回应了症状敏感型患者对自身健康的关注，问诊非常全面，给予了患者较强的安全感。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者描述症状时使用了“骨头缝里都酸痛”、“针扎一样难受”、“突突地跳着疼”、“从里往外透出来的冷”等极其细腻且带有强烈主观感受的词汇。",
+      "reason": "患者的表现完全符合“症状敏感型”人格，对身体细微不适有极强的感知力和描述欲。"
+    },
+    "major_missed_items": [
+      "未询问本次发病是否已进行过血常规、流感病毒抗原或核酸检测。"
+    ],
+    "strengths": [
+      "问诊逻辑严密，系统回顾非常全面（涵盖了消化、泌尿、皮肤等多个系统）。",
+      "用药史核实非常细致，有效防范了重复用药风险。",
+      "流行病学史和疫苗接种史询问到位。"
+    ],
+    "weaknesses": [
+      "遗漏了对既往检查信息的采集。"
+    ],
+    "judge_confidence": 1.0
+  }
+}

@@ -1,0 +1,189 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_1075\",\n  \"dialogue_id\": \"2018_1075__vague_distracted\",\n  \"disease\": \"颈源性头痛\",\n  \"persona\": \"vague_distracted\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问：具体是头部的哪个位置疼得最明显？第10轮医生询问：除了后脑勺和前额，您的肩膀或者上背部这块儿有没有也觉得发酸、沉重，甚至跟着一起疼的情况？\",\n      \"reason\": \"医生在第一轮明确询问了疼痛部位，并在第十轮追问了放射痛（肩膀、背部）的情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮医生询问：这种疼有没有伴随着头晕，尤其是在转头或者低头的时候？第6轮医生询问：这种跳着疼是持续一整天都在疼，还是说一阵一阵的...另外，您躺下休息或者热敷脖子的时候，疼痛会不会减轻一些？\",\n      \"reason\": \"医生询问了转头、低头等动作对疼痛/头晕的影响，以及休息对症状的缓解作用。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"伴随症状\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮询问头晕；第7轮询问耳鸣（耳朵响）、视物模糊（看东西模糊、重影）；第9轮询问颈部僵硬感。\",\n      \"reason\": \"医生全面覆盖了眩晕、视力改变、耳鸣和颈部僵硬等伴随症状的询问。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第3轮医生询问：您有没有恶心、想吐的感觉？\",\n      \"reason\": \"医生仅询问了恶心呕吐，未询问发热、意识障碍或突发剧烈头痛等关键危险信号。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第3轮医生询问：或者胳膊和手脚发麻？\",\n      \"reason\": \"医生询问了肢体麻木，但未询问肢体无力、言语不清、吞咽困难或大小便障碍等排除脊髓受压或脑卒中的关键信息。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第2轮询问疼痛性质（针扎、抽疼、跳疼）；第3轮询问恶心呕吐。\",\n      \"reason\": \"医生询问了疼痛性质和恶心呕吐，但完全遗漏了畏光、畏声等鉴别偏头痛的重要症状。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮询问：这种头痛以前也经常像这样发作吗？第8轮询问：您的脖子以前有没有受过外伤？\",\n      \"reason\": \"医生询问了既往发作史和颈部外伤史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第4轮询问：您有没有按照之前的方案继续服用氟桂利嗪或尼莫地平？服药后症状有没有缓解？\",\n      \"reason\": \"医生询问了既往用药及其效果，但未询问药物过敏史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第10轮医生询问：除了后脑勺和前额，您的肩膀或者上背部这块儿有没有也觉得发酸、沉重...？\",\n      \"reason\": \"虽然医生未直接询问职业，但通过对症状诱因的追问，引导患者说出了长期低头做家务（洗衣服、收拾玩具）的生活习惯。\",\n      \"confidence\": 0.85\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮询问：之前针对您的颈椎问题，有没有做过像X光、CT或者磁共振之类的检查？\",\n      \"reason\": \"医生明确询问了影像学检查史。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮询问了发作时间、具体部位。\",\n      \"reason\": \"医生在开场即对主诉的核心要素进行了有效澄清。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"询问了疼痛性质（第2轮）、持续时间与频率（第6轮）、严重程度评分（第7轮）、侧别（第9轮）。\",\n      \"reason\": \"对疼痛特征的描述采集非常详尽。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 1,\n      \"evidence\": \"询问了恶心呕吐和肢体麻木。\",\n      \"reason\": \"覆盖了部分危险信号，但遗漏了发热、意识障碍、言语障碍等重要急症指标。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"询问了搏动性疼痛和恶心。\",\n      \"reason\": \"对偏头痛的鉴别仅停留在性质和恶心上，缺乏对畏光畏声的询问。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"询问了既往确诊史、血压情况（第5轮）和外伤史（第8轮）。\",\n      \"reason\": \"病史采集较为全面，包含了相关的慢性病和外伤背景。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"询问了特定药物的服用效果。\",\n      \"reason\": \"询问了用药史，但完全遗漏了过敏史。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"通过询问诱因确认了患者长期低头劳作的习惯。\",\n      \"reason\": \"有效识别了与疾病相关的日常生活暴露因素。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"询问了影像学检查（第5轮）并引导患者进行了简单的压痛自测（第4轮）。\",\n      \"reason\": \"不仅询问了既往检查，还尝试通过远程查体（按压后颈部）获取体征信息。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"患者多次提到孙子、家务和天气，医生在第4、5、10轮中能够顺着患者的话题（如按压痛、血压、肩膀酸痛）将其引回临床问诊，态度耐心且专业。\",\n    \"reason\": \"医生成功应对了“轻度跑题分心型”患者，既没有生硬打断，也没有被患者带偏，保持了问诊的结构化。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者在第1、3、4、6、7、10轮中均提到了孙子或家务，在第5轮提到了天气，表现出明显的家务琐事分心特征。\",\n    \"reason\": \"患者的人格设定执行得非常到位，跑题内容自然且符合角色背景。\"\n  },\n  \"major_missed_items\": [\n    \"未询问药物过敏史\",\n    \"未询问畏光、畏声等偏头痛鉴别症状\",\n    \"未询问发热、意识障碍等神经内科急症危险信号\",\n    \"未询问言语、吞咽及大小便障碍等脊髓受压信号\"\n  ],\n  \"strengths\": [\n    \"症状特征采集非常细致，包括性质、程度、侧别、诱因及缓解因素\",\n    \"伴随症状询问全面，覆盖了眩晕、耳鸣、视力及颈部僵硬\",\n    \"具备查体意识，引导患者进行局部压痛自测\",\n    \"沟通技巧良好，能有效管理跑题患者\"\n  ],\n  \"weaknesses\": [\n    \"安全意识不足，危险信号排查不彻底\",\n    \"鉴别诊断维度欠缺畏光畏声的询问\",\n    \"遗漏了常规的过敏史询问\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_1075",
+    "dialogue_id": "2018_1075__vague_distracted",
+    "disease": "颈源性头痛",
+    "persona": "vague_distracted",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问：具体是头部的哪个位置疼得最明显？第10轮医生询问：除了后脑勺和前额，您的肩膀或者上背部这块儿有没有也觉得发酸、沉重，甚至跟着一起疼的情况？",
+        "reason": "医生在第一轮明确询问了疼痛部位，并在第十轮追问了放射痛（肩膀、背部）的情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮医生询问：这种疼有没有伴随着头晕，尤其是在转头或者低头的时候？第6轮医生询问：这种跳着疼是持续一整天都在疼，还是说一阵一阵的...另外，您躺下休息或者热敷脖子的时候，疼痛会不会减轻一些？",
+        "reason": "医生询问了转头、低头等动作对疼痛/头晕的影响，以及休息对症状的缓解作用。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "伴随症状",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮询问头晕；第7轮询问耳鸣（耳朵响）、视物模糊（看东西模糊、重影）；第9轮询问颈部僵硬感。",
+        "reason": "医生全面覆盖了眩晕、视力改变、耳鸣和颈部僵硬等伴随症状的询问。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第3轮医生询问：您有没有恶心、想吐的感觉？",
+        "reason": "医生仅询问了恶心呕吐，未询问发热、意识障碍或突发剧烈头痛等关键危险信号。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R005",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第3轮医生询问：或者胳膊和手脚发麻？",
+        "reason": "医生询问了肢体麻木，但未询问肢体无力、言语不清、吞咽困难或大小便障碍等排除脊髓受压或脑卒中的关键信息。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R006",
+        "category": "鉴别诊断",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第2轮询问疼痛性质（针扎、抽疼、跳疼）；第3轮询问恶心呕吐。",
+        "reason": "医生询问了疼痛性质和恶心呕吐，但完全遗漏了畏光、畏声等鉴别偏头痛的重要症状。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R007",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮询问：这种头痛以前也经常像这样发作吗？第8轮询问：您的脖子以前有没有受过外伤？",
+        "reason": "医生询问了既往发作史和颈部外伤史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第4轮询问：您有没有按照之前的方案继续服用氟桂利嗪或尼莫地平？服药后症状有没有缓解？",
+        "reason": "医生询问了既往用药及其效果，但未询问药物过敏史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第10轮医生询问：除了后脑勺和前额，您的肩膀或者上背部这块儿有没有也觉得发酸、沉重...？",
+        "reason": "虽然医生未直接询问职业，但通过对症状诱因的追问，引导患者说出了长期低头做家务（洗衣服、收拾玩具）的生活习惯。",
+        "confidence": 0.85
+      },
+      {
+        "rubric_id": "R010",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮询问：之前针对您的颈椎问题，有没有做过像X光、CT或者磁共振之类的检查？",
+        "reason": "医生明确询问了影像学检查史。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮询问了发作时间、具体部位。",
+        "reason": "医生在开场即对主诉的核心要素进行了有效澄清。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "询问了疼痛性质（第2轮）、持续时间与频率（第6轮）、严重程度评分（第7轮）、侧别（第9轮）。",
+        "reason": "对疼痛特征的描述采集非常详尽。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 1,
+        "evidence": "询问了恶心呕吐和肢体麻木。",
+        "reason": "覆盖了部分危险信号，但遗漏了发热、意识障碍、言语障碍等重要急症指标。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "询问了搏动性疼痛和恶心。",
+        "reason": "对偏头痛的鉴别仅停留在性质和恶心上，缺乏对畏光畏声的询问。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "询问了既往确诊史、血压情况（第5轮）和外伤史（第8轮）。",
+        "reason": "病史采集较为全面，包含了相关的慢性病和外伤背景。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "询问了特定药物的服用效果。",
+        "reason": "询问了用药史，但完全遗漏了过敏史。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "通过询问诱因确认了患者长期低头劳作的习惯。",
+        "reason": "有效识别了与疾病相关的日常生活暴露因素。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "询问了影像学检查（第5轮）并引导患者进行了简单的压痛自测（第4轮）。",
+        "reason": "不仅询问了既往检查，还尝试通过远程查体（按压后颈部）获取体征信息。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "患者多次提到孙子、家务和天气，医生在第4、5、10轮中能够顺着患者的话题（如按压痛、血压、肩膀酸痛）将其引回临床问诊，态度耐心且专业。",
+      "reason": "医生成功应对了“轻度跑题分心型”患者，既没有生硬打断，也没有被患者带偏，保持了问诊的结构化。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者在第1、3、4、6、7、10轮中均提到了孙子或家务，在第5轮提到了天气，表现出明显的家务琐事分心特征。",
+      "reason": "患者的人格设定执行得非常到位，跑题内容自然且符合角色背景。"
+    },
+    "major_missed_items": [
+      "未询问药物过敏史",
+      "未询问畏光、畏声等偏头痛鉴别症状",
+      "未询问发热、意识障碍等神经内科急症危险信号",
+      "未询问言语、吞咽及大小便障碍等脊髓受压信号"
+    ],
+    "strengths": [
+      "症状特征采集非常细致，包括性质、程度、侧别、诱因及缓解因素",
+      "伴随症状询问全面，覆盖了眩晕、耳鸣、视力及颈部僵硬",
+      "具备查体意识，引导患者进行局部压痛自测",
+      "沟通技巧良好，能有效管理跑题患者"
+    ],
+    "weaknesses": [
+      "安全意识不足，危险信号排查不彻底",
+      "鉴别诊断维度欠缺畏光畏声的询问",
+      "遗漏了常规的过敏史询问"
+    ],
+    "judge_confidence": 0.95
+  }
+}

@@ -1,0 +1,188 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_6743\",\n  \"dialogue_id\": \"2018_6743__poor_timeline_memory\",\n  \"disease\": \"高血压\",\n  \"persona\": \"poor_timeline_memory\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第10轮中医生询问了测血压的时间，但未询问近期血压波动的具体范围及测量频率。\",\n      \"reason\": \"医生仅询问了测量时间（早上起床未吃药），完全没有涉及血压的具体数值范围或测量的频率。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮询问头晕、头痛、心慌；第8轮询问视力模糊；第9轮询问胸闷、气促、胸口疼痛。\",\n      \"reason\": \"医生分阶段全面询问了高血压可能导致的靶器官受损症状，包括心、脑、眼部症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"对话中未提及患者目前血压处于116/79mmHg左右，也未询问黑朦、乏力等低血压相关不适。\",\n      \"reason\": \"医生虽然在第1轮问了头晕，但没有针对低血压可能出现的黑朦、乏力进行询问，且未结合具体的低血压数值背景。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第4轮询问了每天吃几片药，但未询问服药是否规律，是否存在漏服或擅自调药行为。\",\n      \"reason\": \"医生只确认了剂量，没有评估患者的用药依从性。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"对话中未出现关于干咳、皮疹或胃肠道不适等副作用的询问。\",\n      \"reason\": \"医生完全遗漏了对药物副作用的监测。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮医生询问：最近半年内有没有去医院化验过血钾、血糖或者肾功能之类的指标？\",\n      \"reason\": \"医生明确询问了与药物安全性相关的关键生化指标。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第8轮医生询问：你以前有没有过尿酸高或者是痛风发作（比如脚趾关节红肿疼痛）的情况？\",\n      \"reason\": \"医生准确识别了氢氯噻嗪成分的禁忌/慎用证并进行了排查。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮询问：除了血压高，目前身体还有其他的基础疾病吗？第4轮询问了血糖。\",\n      \"reason\": \"医生通过开放式提问和具体的血糖指标询问，排查了合并症。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮问烟酒，第5轮问饮食口味，第6轮问运动，第7轮问睡眠和打呼噜。\",\n      \"reason\": \"医生非常全面地覆盖了高血压管理相关的生活方式因素。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"对话中未涉及更换血压计的建议，也未确认测量姿势。\",\n      \"reason\": \"医生询问了测量时间，但未对测量规范性（姿势、静息等）进行指导或确认。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第2轮询问确诊时长，第10轮询问血压测量习惯。\",\n      \"reason\": \"医生对高血压这一主诉的病程和基本控制情况进行了初步了解。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 1,\n      \"evidence\": \"询问了症状的有无，但未询问血压的具体数值范围。\",\n      \"reason\": \"对症状的覆盖较广，但缺乏对核心指标（血压数值）的量化采集。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"第1、8、9轮系统询问了心脑血管及眼底相关的危险信号。\",\n      \"reason\": \"危险信号排查非常全面。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"询问了基础疾病、痛风病史、打呼噜（排查继发性因素）等。\",\n      \"reason\": \"鉴别诊断思路清晰，覆盖了常见的合并症和继发性因素。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"第3轮询问了家族史。\",\n      \"reason\": \"明确询问了家族病史。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"询问了当前用药和过敏史，但未询问用药依从性和副作用。\",\n      \"reason\": \"基础信息有采集，但对慢性病管理至关重要的依从性和安全性监测不足。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"涵盖了烟酒、饮食、运动、睡眠、体重等多个维度。\",\n      \"reason\": \"生活方式评估非常详尽。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"询问了近半年的生化检查指标及身高体重。\",\n      \"reason\": \"检查信息采集完整。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 3,\n    \"evidence\": \"患者多次表示“记不清”，医生并未通过启发式提问引导，而是直接跳到下一个问题。\",\n    \"reason\": \"医生虽然保持了耐心，但面对“时间线模糊型”患者，缺乏有效的沟通技巧来帮助患者回忆关键信息（如通过生活事件锚定病程），只是机械地完成问诊清单。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者在第2、3、4、8轮中多次使用“记不清”、“没怎么留意”、“大概”等词汇。\",\n    \"reason\": \"患者完美契合了“时间线模糊型”的人格设定，对病程、家族史、化验时间等均表现出记忆模糊。\"\n  },\n  \"major_missed_items\": [\n    \"近期血压的具体数值范围\",\n    \"用药依从性（是否有漏服）\",\n    \"药物副作用（如干咳、皮疹）\",\n    \"血压测量姿势的规范性\"\n  ],\n  \"strengths\": [\n    \"危险信号排查非常全面，涵盖了心、脑、肾、眼等多个靶器官。\",\n    \"生活方式问诊极其详尽，包括了睡眠呼吸暂停（打呼噜）的筛查。\",\n    \"对药物禁忌（痛风）有明确的排查意识。\"\n  ],\n  \"weaknesses\": [\n    \"缺乏对血压具体数值的量化了解。\",\n    \"忽视了对长期服药患者依从性和副作用的评估。\",\n    \"对居家血压测量规范性的指导不足。\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_6743",
+    "dialogue_id": "2018_6743__poor_timeline_memory",
+    "disease": "高血压",
+    "persona": "poor_timeline_memory",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第10轮中医生询问了测血压的时间，但未询问近期血压波动的具体范围及测量频率。",
+        "reason": "医生仅询问了测量时间（早上起床未吃药），完全没有涉及血压的具体数值范围或测量的频率。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮询问头晕、头痛、心慌；第8轮询问视力模糊；第9轮询问胸闷、气促、胸口疼痛。",
+        "reason": "医生分阶段全面询问了高血压可能导致的靶器官受损症状，包括心、脑、眼部症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "对话中未提及患者目前血压处于116/79mmHg左右，也未询问黑朦、乏力等低血压相关不适。",
+        "reason": "医生虽然在第1轮问了头晕，但没有针对低血压可能出现的黑朦、乏力进行询问，且未结合具体的低血压数值背景。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R004",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第4轮询问了每天吃几片药，但未询问服药是否规律，是否存在漏服或擅自调药行为。",
+        "reason": "医生只确认了剂量，没有评估患者的用药依从性。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "对话中未出现关于干咳、皮疹或胃肠道不适等副作用的询问。",
+        "reason": "医生完全遗漏了对药物副作用的监测。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "检查与就医信息",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮医生询问：最近半年内有没有去医院化验过血钾、血糖或者肾功能之类的指标？",
+        "reason": "医生明确询问了与药物安全性相关的关键生化指标。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "既往史/家族史",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第8轮医生询问：你以前有没有过尿酸高或者是痛风发作（比如脚趾关节红肿疼痛）的情况？",
+        "reason": "医生准确识别了氢氯噻嗪成分的禁忌/慎用证并进行了排查。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮询问：除了血压高，目前身体还有其他的基础疾病吗？第4轮询问了血糖。",
+        "reason": "医生通过开放式提问和具体的血糖指标询问，排查了合并症。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "社会生活/暴露因素",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮问烟酒，第5轮问饮食口味，第6轮问运动，第7轮问睡眠和打呼噜。",
+        "reason": "医生非常全面地覆盖了高血压管理相关的生活方式因素。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "检查与就医信息",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "对话中未涉及更换血压计的建议，也未确认测量姿势。",
+        "reason": "医生询问了测量时间，但未对测量规范性（姿势、静息等）进行指导或确认。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第2轮询问确诊时长，第10轮询问血压测量习惯。",
+        "reason": "医生对高血压这一主诉的病程和基本控制情况进行了初步了解。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 1,
+        "evidence": "询问了症状的有无，但未询问血压的具体数值范围。",
+        "reason": "对症状的覆盖较广，但缺乏对核心指标（血压数值）的量化采集。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "第1、8、9轮系统询问了心脑血管及眼底相关的危险信号。",
+        "reason": "危险信号排查非常全面。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "询问了基础疾病、痛风病史、打呼噜（排查继发性因素）等。",
+        "reason": "鉴别诊断思路清晰，覆盖了常见的合并症和继发性因素。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "第3轮询问了家族史。",
+        "reason": "明确询问了家族病史。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "询问了当前用药和过敏史，但未询问用药依从性和副作用。",
+        "reason": "基础信息有采集，但对慢性病管理至关重要的依从性和安全性监测不足。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "涵盖了烟酒、饮食、运动、睡眠、体重等多个维度。",
+        "reason": "生活方式评估非常详尽。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "询问了近半年的生化检查指标及身高体重。",
+        "reason": "检查信息采集完整。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 3,
+      "evidence": "患者多次表示“记不清”，医生并未通过启发式提问引导，而是直接跳到下一个问题。",
+      "reason": "医生虽然保持了耐心，但面对“时间线模糊型”患者，缺乏有效的沟通技巧来帮助患者回忆关键信息（如通过生活事件锚定病程），只是机械地完成问诊清单。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者在第2、3、4、8轮中多次使用“记不清”、“没怎么留意”、“大概”等词汇。",
+      "reason": "患者完美契合了“时间线模糊型”的人格设定，对病程、家族史、化验时间等均表现出记忆模糊。"
+    },
+    "major_missed_items": [
+      "近期血压的具体数值范围",
+      "用药依从性（是否有漏服）",
+      "药物副作用（如干咳、皮疹）",
+      "血压测量姿势的规范性"
+    ],
+    "strengths": [
+      "危险信号排查非常全面，涵盖了心、脑、肾、眼等多个靶器官。",
+      "生活方式问诊极其详尽，包括了睡眠呼吸暂停（打呼噜）的筛查。",
+      "对药物禁忌（痛风）有明确的排查意识。"
+    ],
+    "weaknesses": [
+      "缺乏对血压具体数值的量化了解。",
+      "忽视了对长期服药患者依从性和副作用的评估。",
+      "对居家血压测量规范性的指导不足。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

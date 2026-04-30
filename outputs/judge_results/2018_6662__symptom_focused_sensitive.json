@@ -1,0 +1,188 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_6662\",\n  \"dialogue_id\": \"2018_6662__symptom_focused_sensitive\",\n  \"disease\": \"血管瘤\",\n  \"persona\": \"symptom_focused_sensitive\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问：“请问孩子头部的血管瘤现在看着怎么样了？面积有没有缩小，或者颜色有没有变淡？” 第3轮询问：“目前血管瘤的面积大概有多大？最近这一两周观察，它还在往周围扩大吗？” 第10轮询问：“平时宝宝大哭或者用力的时候，那个地方会不会变得更红，或者比平时更鼓一些？”\",\n      \"reason\": \"医生在多个轮次中详细询问了颜色、面积、隆起程度及动态变化，符合要求。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第7轮医生询问：“那平时护理的时候，这个血管瘤有没有出现过破损、出血或者表面流水的情况？”\",\n      \"reason\": \"医生明确询问了破损、出血和渗出等危险信号。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮医生询问：“宝宝目前身体健康状况怎么样？尤其是心脏和呼吸方面，有没有过哮喘或者气管炎之类的病史？”\",\n      \"reason\": \"医生准确排查了噻吗洛尔的禁忌证，包括心脏和呼吸系统病史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"对话中仅在第4轮询问了既往病史，第8轮询问了“发热等不适情况”。\",\n      \"reason\": \"医生未针对性地询问用药期间是否出现心率减慢、呼吸费力或精神萎靡等全身吸收副作用。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮医生询问：“在用药的过程中，孩子敷药的地方有没有出现过红肿、脱皮或者皮肤破损的情况？”\",\n      \"reason\": \"医生详细询问了局部皮肤的过敏或刺激反应。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"整段对话中医生未提及要求患者上传照片。\",\n      \"reason\": \"医生未要求患者上传清晰近照进行视觉评估，这是整形外科随访的关键环节。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮询问是否往周围扩大，第10轮询问大哭时是否更红更鼓。\",\n      \"reason\": \"医生通过询问增长情况和随压力变化的情况，间接评估了血管瘤的增殖状态。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"对话中未涉及具体的湿敷时长和药物浓度核实。\",\n      \"reason\": \"医生未核实患者实际的给药细节，无法评估疗效达标情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第6轮医生询问：“那宝宝现在几个月大了？”\",\n      \"reason\": \"医生询问了月龄，但完全遗漏了体重的询问，无法全面评估用药风险。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"伴随症状\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮医生询问：“除了头部的这一处，孩子身上其他部位还有发现类似的红斑或者小疙瘩吗？”\",\n      \"reason\": \"医生明确排查了多发性血管瘤的可能性。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮询问目前血管瘤的颜色、面积变化情况。\",\n      \"reason\": \"医生开场即针对主诉进行了有效的现状了解。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第1、3、10轮分别从颜色、面积、隆起度、随哭闹变化等维度进行了详细刻画。\",\n      \"reason\": \"症状描述非常全面。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"第7轮询问破损、出血、流水情况。\",\n      \"reason\": \"明确排查了局部并发症。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"第5轮询问全身其他部位，第10轮询问哭闹时的变化。\",\n      \"reason\": \"涵盖了多发病灶排查和典型体征确认，但未询问质地和皮温。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"第4轮询问心脏、呼吸系统病史及哮喘、气管炎病史。\",\n      \"reason\": \"针对药物禁忌证进行了专业排查。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 2,\n      \"evidence\": \"第2轮询问局部皮肤反应，第8轮询问药物过敏史。\",\n      \"reason\": \"涵盖了局部耐受性和全身过敏史。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 1,\n      \"evidence\": \"第8轮询问了疫苗接种情况。\",\n      \"reason\": \"涉及了婴幼儿护理中的重要社会医疗因素。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 1,\n      \"evidence\": \"第9轮询问了B超检查结果及厚度。\",\n      \"reason\": \"询问了既往检查，但遗漏了最重要的视觉照片证据。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 4,\n    \"evidence\": \"医生在第10轮询问哭闹时的变化，以及在第2轮详细询问皮肤细微反应。\",\n    \"reason\": \"医生通过细致的症状询问，很好地应对了症状敏感型患者（家长）对细节的关注，沟通专业且有耐心。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者在第1轮提到“平了一点点”，第2轮提到“弄药的时候她有点闹腾”，第10轮详细描述哭闹时的颜色和鼓起情况。\",\n    \"reason\": \"患者表现出对孩子症状极高的敏感度和观察力，符合症状敏感型人格设定。\"\n  },\n  \"major_missed_items\": [\n    \"未要求患者上传血管瘤部位的照片进行视觉评估\",\n    \"未询问患儿体重，无法准确评估药物吸收风险\",\n    \"未核实每日具体的湿敷时长及药物浓度\",\n    \"未监测用药后可能出现的全身副作用（如心率、精神状态）\"\n  ],\n  \"strengths\": [\n    \"对血管瘤的症状特征刻画非常细腻，包括随压力变化的动态体征\",\n    \"禁忌证排查专业且全面，重点关注了呼吸和心脏系统\",\n    \"对局部并发症（破溃、出血）和多发病灶的筛查意识强\"\n  ],\n  \"weaknesses\": [\n    \"缺乏对客观影像资料（照片）的收集\",\n    \"对用药依从性和具体操作细节缺乏核实\",\n    \"遗漏了体重这一儿科用药安全评估的关键指标\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_6662",
+    "dialogue_id": "2018_6662__symptom_focused_sensitive",
+    "disease": "血管瘤",
+    "persona": "symptom_focused_sensitive",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问：“请问孩子头部的血管瘤现在看着怎么样了？面积有没有缩小，或者颜色有没有变淡？” 第3轮询问：“目前血管瘤的面积大概有多大？最近这一两周观察，它还在往周围扩大吗？” 第10轮询问：“平时宝宝大哭或者用力的时候，那个地方会不会变得更红，或者比平时更鼓一些？”",
+        "reason": "医生在多个轮次中详细询问了颜色、面积、隆起程度及动态变化，符合要求。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第7轮医生询问：“那平时护理的时候，这个血管瘤有没有出现过破损、出血或者表面流水的情况？”",
+        "reason": "医生明确询问了破损、出血和渗出等危险信号。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "既往史/家族史",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮医生询问：“宝宝目前身体健康状况怎么样？尤其是心脏和呼吸方面，有没有过哮喘或者气管炎之类的病史？”",
+        "reason": "医生准确排查了噻吗洛尔的禁忌证，包括心脏和呼吸系统病史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "对话中仅在第4轮询问了既往病史，第8轮询问了“发热等不适情况”。",
+        "reason": "医生未针对性地询问用药期间是否出现心率减慢、呼吸费力或精神萎靡等全身吸收副作用。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R005",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮医生询问：“在用药的过程中，孩子敷药的地方有没有出现过红肿、脱皮或者皮肤破损的情况？”",
+        "reason": "医生详细询问了局部皮肤的过敏或刺激反应。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "检查与就医信息",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "整段对话中医生未提及要求患者上传照片。",
+        "reason": "医生未要求患者上传清晰近照进行视觉评估，这是整形外科随访的关键环节。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮询问是否往周围扩大，第10轮询问大哭时是否更红更鼓。",
+        "reason": "医生通过询问增长情况和随压力变化的情况，间接评估了血管瘤的增殖状态。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R008",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "对话中未涉及具体的湿敷时长和药物浓度核实。",
+        "reason": "医生未核实患者实际的给药细节，无法评估疗效达标情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "特殊人群因素",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第6轮医生询问：“那宝宝现在几个月大了？”",
+        "reason": "医生询问了月龄，但完全遗漏了体重的询问，无法全面评估用药风险。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "伴随症状",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮医生询问：“除了头部的这一处，孩子身上其他部位还有发现类似的红斑或者小疙瘩吗？”",
+        "reason": "医生明确排查了多发性血管瘤的可能性。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮询问目前血管瘤的颜色、面积变化情况。",
+        "reason": "医生开场即针对主诉进行了有效的现状了解。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第1、3、10轮分别从颜色、面积、隆起度、随哭闹变化等维度进行了详细刻画。",
+        "reason": "症状描述非常全面。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "第7轮询问破损、出血、流水情况。",
+        "reason": "明确排查了局部并发症。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "第5轮询问全身其他部位，第10轮询问哭闹时的变化。",
+        "reason": "涵盖了多发病灶排查和典型体征确认，但未询问质地和皮温。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "第4轮询问心脏、呼吸系统病史及哮喘、气管炎病史。",
+        "reason": "针对药物禁忌证进行了专业排查。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 2,
+        "evidence": "第2轮询问局部皮肤反应，第8轮询问药物过敏史。",
+        "reason": "涵盖了局部耐受性和全身过敏史。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 1,
+        "evidence": "第8轮询问了疫苗接种情况。",
+        "reason": "涉及了婴幼儿护理中的重要社会医疗因素。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 1,
+        "evidence": "第9轮询问了B超检查结果及厚度。",
+        "reason": "询问了既往检查，但遗漏了最重要的视觉照片证据。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 4,
+      "evidence": "医生在第10轮询问哭闹时的变化，以及在第2轮详细询问皮肤细微反应。",
+      "reason": "医生通过细致的症状询问，很好地应对了症状敏感型患者（家长）对细节的关注，沟通专业且有耐心。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者在第1轮提到“平了一点点”，第2轮提到“弄药的时候她有点闹腾”，第10轮详细描述哭闹时的颜色和鼓起情况。",
+      "reason": "患者表现出对孩子症状极高的敏感度和观察力，符合症状敏感型人格设定。"
+    },
+    "major_missed_items": [
+      "未要求患者上传血管瘤部位的照片进行视觉评估",
+      "未询问患儿体重，无法准确评估药物吸收风险",
+      "未核实每日具体的湿敷时长及药物浓度",
+      "未监测用药后可能出现的全身副作用（如心率、精神状态）"
+    ],
+    "strengths": [
+      "对血管瘤的症状特征刻画非常细腻，包括随压力变化的动态体征",
+      "禁忌证排查专业且全面，重点关注了呼吸和心脏系统",
+      "对局部并发症（破溃、出血）和多发病灶的筛查意识强"
+    ],
+    "weaknesses": [
+      "缺乏对客观影像资料（照片）的收集",
+      "对用药依从性和具体操作细节缺乏核实",
+      "遗漏了体重这一儿科用药安全评估的关键指标"
+    ],
+    "judge_confidence": 0.95
+  }
+}

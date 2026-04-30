@@ -1,0 +1,188 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_5033\",\n  \"dialogue_id\": \"2018_5033__symptom_focused_sensitive\",\n  \"disease\": \"高脂血症；高血压\",\n  \"persona\": \"symptom_focused_sensitive\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生在第2轮询问：您最近测的血压数值通常在什么范围？\",\n      \"reason\": \"医生明确询问了血压的具体数值范围，患者也给出了140-150/90多的回答。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生在第1轮询问：您说的头晕和耳鸣大概出现多久了？是阵发性的还是持续整天都有？\",\n      \"reason\": \"医生询问了症状的持续时间和发作性质，患者回答了诱发因素（猛地一动或累着）和持续情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生在第2轮询问：有没有出现过看东西模糊、重影或者手脚发麻的情况？并在第10轮询问：有没有过突然觉得一边手脚没劲儿、走路不稳，或者说话突然打结的情况？\",\n      \"reason\": \"医生多次排查了TIA及脑卒中的预警信号。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生在第3轮询问：胸口有没有觉得闷、疼，或者心慌、气不够用的感觉？并在第4轮追问了缓解时间和放射痛。\",\n      \"reason\": \"医生详细评估了心肌缺血相关的症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生在第6轮询问：平时还有没有糖尿病或者尿酸高的情况？另外，您的父母或兄弟姐妹中，有患过心梗、脑梗这类病的吗？\",\n      \"reason\": \"医生询问了合并症（糖尿病、高尿酸）及家族史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生在第5轮询问：您提到的厄贝沙坦氢氯噻嗪和立普妥，这段时间是每天都在规律服用吗？\",\n      \"reason\": \"医生明确核实了患者目前的用药依从性。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"对话中未见医生询问他汀类药物的副作用（如肌肉酸痛、乏力、尿色加深）。\",\n      \"reason\": \"医生虽然询问了用药依从性，但未排查他汀类药物的安全性指标。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生在第5轮询问：您平时有没有抽烟、喝酒的习惯？并在第8轮询问了身高体重。\",\n      \"reason\": \"医生询问了烟酒嗜好及肥胖情况，虽然未深入询问食盐摄入，但基本覆盖了生活方式评估。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生在第7轮询问：您晚上睡觉打呼噜响不响，有没有家里人说您睡觉时憋气或者呼吸断断续续的情况？\",\n      \"reason\": \"医生针对患者的头晕和记忆力减退，准确排查了睡眠呼吸暂停综合征。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"对话中未见医生询问最近一次血脂检查的具体数值（如LDL-C）。\",\n      \"reason\": \"医生未获取血脂控制的具体量化指标，无法准确评估当前治疗效果。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮询问头晕耳鸣的持续时间和发作规律。\",\n      \"reason\": \"医生对患者的主诉进行了及时的起始时间和性质澄清。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第4轮详细询问胸闷的缓解时间、伴随症状（后背疼、冷汗）。\",\n      \"reason\": \"对核心症状的描述非常细致，有助于鉴别诊断。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"第2轮和第10轮分别从视觉、感觉、运动、语言多个维度排查脑血管意外信号。\",\n      \"reason\": \"危险信号排查全面且贯穿问诊过程。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"询问了冠心病相关症状（胸闷气促）、睡眠呼吸暂停（打鼾憋气）、下肢水肿等。\",\n      \"reason\": \"鉴别诊断思路清晰，覆盖了高血压的常见并发症和继发因素。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"第6轮询问糖尿病、高尿酸及心脑血管家族史。\",\n      \"reason\": \"风险因素询问较为全面。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"第5轮询问了现有药物的依从性。\",\n      \"reason\": \"询问了用药情况，但遗漏了药物副作用监测和过敏史。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"询问了烟酒习惯、身高体重、睡眠质量及白天精力情况。\",\n      \"reason\": \"生活方式和一般状态评估较好。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 0,\n      \"evidence\": \"未询问任何实验室检查结果。\",\n      \"reason\": \"完全遗漏了对血脂、血糖等关键生化指标数值的采集。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"医生在第7轮针对患者提到的“记忆力减退”进行了详细的具象化询问（转头就忘、钥匙乱放），并在第9轮指导患者如何观察下肢水肿。\",\n    \"reason\": \"医生非常耐心地回应了症状敏感型患者对细微症状的描述，并用通俗易懂的方式引导患者提供更多细节，有效缓解了患者的焦虑并获取了高质量信息。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者描述症状非常细腻（“耳朵嗡嗡响”、“眼眶子胀”、“脑子里木木的”），且多次表达担忧（“心里老是犯嘀咕”、“心里不踏实”）。\",\n    \"reason\": \"患者完全符合“症状敏感型”的人格设定，对身体感受描述详尽且带有明显的情绪色彩。\"\n  },\n  \"major_missed_items\": [\n    \"未询问血脂检查的具体数值（LDL-C等）\",\n    \"未询问他汀类药物的副作用（肌痛等）\",\n    \"未询问药物过敏史\"\n  ],\n  \"strengths\": [\n    \"危险信号排查非常细致且全面\",\n    \"对症状的追问具有逻辑性，如针对胸闷询问了诱因、缓解方式及放射痛\",\n    \"关注到了睡眠呼吸暂停这一高血压的重要继发因素\",\n    \"医患沟通技巧优秀，能很好地适配敏感型患者\"\n  ],\n  \"weaknesses\": [\n    \"缺乏对实验室检查量化指标的采集\",\n    \"忽视了长期服用他汀类药物的安全性监测问诊\",\n    \"遗漏了过敏史的常规询问\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_5033",
+    "dialogue_id": "2018_5033__symptom_focused_sensitive",
+    "disease": "高脂血症；高血压",
+    "persona": "symptom_focused_sensitive",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生在第2轮询问：您最近测的血压数值通常在什么范围？",
+        "reason": "医生明确询问了血压的具体数值范围，患者也给出了140-150/90多的回答。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生在第1轮询问：您说的头晕和耳鸣大概出现多久了？是阵发性的还是持续整天都有？",
+        "reason": "医生询问了症状的持续时间和发作性质，患者回答了诱发因素（猛地一动或累着）和持续情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生在第2轮询问：有没有出现过看东西模糊、重影或者手脚发麻的情况？并在第10轮询问：有没有过突然觉得一边手脚没劲儿、走路不稳，或者说话突然打结的情况？",
+        "reason": "医生多次排查了TIA及脑卒中的预警信号。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生在第3轮询问：胸口有没有觉得闷、疼，或者心慌、气不够用的感觉？并在第4轮追问了缓解时间和放射痛。",
+        "reason": "医生详细评估了心肌缺血相关的症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生在第6轮询问：平时还有没有糖尿病或者尿酸高的情况？另外，您的父母或兄弟姐妹中，有患过心梗、脑梗这类病的吗？",
+        "reason": "医生询问了合并症（糖尿病、高尿酸）及家族史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生在第5轮询问：您提到的厄贝沙坦氢氯噻嗪和立普妥，这段时间是每天都在规律服用吗？",
+        "reason": "医生明确核实了患者目前的用药依从性。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "对话中未见医生询问他汀类药物的副作用（如肌肉酸痛、乏力、尿色加深）。",
+        "reason": "医生虽然询问了用药依从性，但未排查他汀类药物的安全性指标。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "社会生活/暴露因素",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生在第5轮询问：您平时有没有抽烟、喝酒的习惯？并在第8轮询问了身高体重。",
+        "reason": "医生询问了烟酒嗜好及肥胖情况，虽然未深入询问食盐摄入，但基本覆盖了生活方式评估。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R009",
+        "category": "社会生活/暴露因素",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生在第7轮询问：您晚上睡觉打呼噜响不响，有没有家里人说您睡觉时憋气或者呼吸断断续续的情况？",
+        "reason": "医生针对患者的头晕和记忆力减退，准确排查了睡眠呼吸暂停综合征。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "检查与就医信息",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "对话中未见医生询问最近一次血脂检查的具体数值（如LDL-C）。",
+        "reason": "医生未获取血脂控制的具体量化指标，无法准确评估当前治疗效果。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮询问头晕耳鸣的持续时间和发作规律。",
+        "reason": "医生对患者的主诉进行了及时的起始时间和性质澄清。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第4轮详细询问胸闷的缓解时间、伴随症状（后背疼、冷汗）。",
+        "reason": "对核心症状的描述非常细致，有助于鉴别诊断。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "第2轮和第10轮分别从视觉、感觉、运动、语言多个维度排查脑血管意外信号。",
+        "reason": "危险信号排查全面且贯穿问诊过程。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "询问了冠心病相关症状（胸闷气促）、睡眠呼吸暂停（打鼾憋气）、下肢水肿等。",
+        "reason": "鉴别诊断思路清晰，覆盖了高血压的常见并发症和继发因素。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "第6轮询问糖尿病、高尿酸及心脑血管家族史。",
+        "reason": "风险因素询问较为全面。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "第5轮询问了现有药物的依从性。",
+        "reason": "询问了用药情况，但遗漏了药物副作用监测和过敏史。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "询问了烟酒习惯、身高体重、睡眠质量及白天精力情况。",
+        "reason": "生活方式和一般状态评估较好。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 0,
+        "evidence": "未询问任何实验室检查结果。",
+        "reason": "完全遗漏了对血脂、血糖等关键生化指标数值的采集。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "医生在第7轮针对患者提到的“记忆力减退”进行了详细的具象化询问（转头就忘、钥匙乱放），并在第9轮指导患者如何观察下肢水肿。",
+      "reason": "医生非常耐心地回应了症状敏感型患者对细微症状的描述，并用通俗易懂的方式引导患者提供更多细节，有效缓解了患者的焦虑并获取了高质量信息。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者描述症状非常细腻（“耳朵嗡嗡响”、“眼眶子胀”、“脑子里木木的”），且多次表达担忧（“心里老是犯嘀咕”、“心里不踏实”）。",
+      "reason": "患者完全符合“症状敏感型”的人格设定，对身体感受描述详尽且带有明显的情绪色彩。"
+    },
+    "major_missed_items": [
+      "未询问血脂检查的具体数值（LDL-C等）",
+      "未询问他汀类药物的副作用（肌痛等）",
+      "未询问药物过敏史"
+    ],
+    "strengths": [
+      "危险信号排查非常细致且全面",
+      "对症状的追问具有逻辑性，如针对胸闷询问了诱因、缓解方式及放射痛",
+      "关注到了睡眠呼吸暂停这一高血压的重要继发因素",
+      "医患沟通技巧优秀，能很好地适配敏感型患者"
+    ],
+    "weaknesses": [
+      "缺乏对实验室检查量化指标的采集",
+      "忽视了长期服用他汀类药物的安全性监测问诊",
+      "遗漏了过敏史的常规询问"
+    ],
+    "judge_confidence": 0.95
+  }
+}

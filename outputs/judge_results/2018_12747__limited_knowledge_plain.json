@@ -1,0 +1,186 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_12747\",\n  \"dialogue_id\": \"2018_12747__limited_knowledge_plain\",\n  \"disease\": \"乳腺癌术后多处结节\",\n  \"persona\": \"limited_knowledge_plain\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮：具体是在哪些部位，大概是什么时候发现的？第2轮：从发现到现在，您感觉它们的大小有没有什么变化？\",\n      \"reason\": \"医生明确询问了结节的部位、发现时间以及大小的动态变化。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮：这些结节或者脖子上的硬块，摸上去会有明显的疼痛感吗？第10轮：最近有没有发现皮肤发红、发烫...\",\n      \"reason\": \"医生询问了疼痛感以及局部皮肤是否存在发烫（皮温升高）的情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"伴随症状\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮：您最近这段时间有没有出现...体重在短时间内明显减轻的情况？\",\n      \"reason\": \"医生询问了体重减轻这一关键的全身性伴随症状。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第10轮：最近有没有发现皮肤发红、发烫，或者是皮肤表面有溃烂、破皮的情况？\",\n      \"reason\": \"医生询问了皮肤破溃等局部进展的危险信号。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮：脖子这边好像也摸到了硬块。第9轮：您这两边的腋下有没有摸到过类似的硬块，或者复查B超的时候医生有没有提到过腋窝淋巴结的情况？\",\n      \"reason\": \"医生对颈部和腋窝等区域淋巴结情况进行了详细询问。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第3轮：您当时乳腺癌手术是在哪一年做的？术后到目前为止大约有多长时间了？\",\n      \"reason\": \"医生仅询问了手术时间，未询问原发乳腺癌的病理类型和分期。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第5轮：在那次手术之后，您有没有配合做过化疗、放疗，或者一直在服用什么抗肿瘤的内分泌药物...\",\n      \"reason\": \"医生确认了患者正在服用平消胶囊和康莱特，但未询问这些药物的使用效果及是否有不良反应。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"对话中完全没有涉及药物过敏史的询问。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第8轮：这次复查您是做的B超还是CT检查？报告单上对这些结节的描述，比如大小是多少，或者是分级（比如BI-RADS几类），您还有印象吗？\",\n      \"reason\": \"医生询问了近期影像学检查的类型及具体结果描述。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮：...或者一直在服用什么抗肿瘤的内分泌药物（比如他莫昔芬或来曲唑等）？\",\n      \"reason\": \"医生询问了是否正在进行内分泌治疗，虽然未问月经状态，但已覆盖核心治疗信息。\",\n      \"confidence\": 0.9\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"医生在第1、2轮明确了结节部位、发现时间和大小变化。\",\n      \"reason\": \"对主诉的部位、时间、动态演变均有覆盖。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第2轮询问疼痛，第7轮询问活动度（推不推得动）。\",\n      \"reason\": \"对结节的物理性质（质地、活动度、疼痛）进行了深入探究。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"第4轮询问体重减轻，第10轮询问皮肤破溃。\",\n      \"reason\": \"覆盖了全身性恶病质信号和局部晚期/复发信号。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"第6轮询问腰背部、腿部疼痛（排查骨转移），第9轮询问腋窝淋巴结。\",\n      \"reason\": \"通过询问远处疼痛和区域淋巴结，有效进行了转移灶的排查。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 1,\n      \"evidence\": \"第3轮询问了手术时间。\",\n      \"reason\": \"仅询问了手术时长，遗漏了病理分型和分期等关键风险评估信息。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"第5轮询问了术后用药情况。\",\n      \"reason\": \"询问了用药史，但完全遗漏了过敏史，且未评价现有药物疗效。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"未涉及生活习惯、家族史等信息。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"第8轮详细询问了B超检查结果及BI-RADS分级。\",\n      \"reason\": \"明确询问了客观检查证据。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"医生在第7轮用“推不推得动”来询问活动度，在第8轮解释了BI-RADS分级，在第10轮用“红、烫、烂”等通俗词汇。\",\n    \"reason\": \"医生非常出色地适配了医学知识有限型患者，将专业术语转化为生活化语言，沟通顺畅。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者表示“年份记不清”、“字母数字看不明白”、“听医生的”，符合设定。\",\n    \"reason\": \"患者表现出对医学术语的陌生感和对病史细节的模糊记忆，完全符合医学知识有限型的人格特征。\"\n  },\n  \"major_missed_items\": [\n    \"药物过敏史\",\n    \"原发肿瘤的病理类型及分期\",\n    \"现有药物（平消胶囊等）的治疗效果及副作用\"\n  ],\n  \"strengths\": [\n    \"问诊逻辑清晰，从局部结节特征到全身伴随症状再到远处转移排查，层次分明。\",\n    \"语言通俗易懂，能够引导医学知识匮乏的患者提供关键信息（如结节活动度）。\",\n    \"对体格检查（触诊感）的模拟询问非常到位。\"\n  ],\n  \"weaknesses\": [\n    \"忽视了用药安全的核心环节——过敏史询问。\",\n    \"对既往病史的挖掘深度不足，缺少病理这一判断预后的核心数据。\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_12747",
+    "dialogue_id": "2018_12747__limited_knowledge_plain",
+    "disease": "乳腺癌术后多处结节",
+    "persona": "limited_knowledge_plain",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮：具体是在哪些部位，大概是什么时候发现的？第2轮：从发现到现在，您感觉它们的大小有没有什么变化？",
+        "reason": "医生明确询问了结节的部位、发现时间以及大小的动态变化。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮：这些结节或者脖子上的硬块，摸上去会有明显的疼痛感吗？第10轮：最近有没有发现皮肤发红、发烫...",
+        "reason": "医生询问了疼痛感以及局部皮肤是否存在发烫（皮温升高）的情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "伴随症状",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮：您最近这段时间有没有出现...体重在短时间内明显减轻的情况？",
+        "reason": "医生询问了体重减轻这一关键的全身性伴随症状。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R004",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第10轮：最近有没有发现皮肤发红、发烫，或者是皮肤表面有溃烂、破皮的情况？",
+        "reason": "医生询问了皮肤破溃等局部进展的危险信号。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "鉴别诊断",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮：脖子这边好像也摸到了硬块。第9轮：您这两边的腋下有没有摸到过类似的硬块，或者复查B超的时候医生有没有提到过腋窝淋巴结的情况？",
+        "reason": "医生对颈部和腋窝等区域淋巴结情况进行了详细询问。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第3轮：您当时乳腺癌手术是在哪一年做的？术后到目前为止大约有多长时间了？",
+        "reason": "医生仅询问了手术时间，未询问原发乳腺癌的病理类型和分期。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第5轮：在那次手术之后，您有没有配合做过化疗、放疗，或者一直在服用什么抗肿瘤的内分泌药物...",
+        "reason": "医生确认了患者正在服用平消胶囊和康莱特，但未询问这些药物的使用效果及是否有不良反应。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R008",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "对话中完全没有涉及药物过敏史的询问。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "检查与就医信息",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第8轮：这次复查您是做的B超还是CT检查？报告单上对这些结节的描述，比如大小是多少，或者是分级（比如BI-RADS几类），您还有印象吗？",
+        "reason": "医生询问了近期影像学检查的类型及具体结果描述。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "特殊人群因素",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮：...或者一直在服用什么抗肿瘤的内分泌药物（比如他莫昔芬或来曲唑等）？",
+        "reason": "医生询问了是否正在进行内分泌治疗，虽然未问月经状态，但已覆盖核心治疗信息。",
+        "confidence": 0.9
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "医生在第1、2轮明确了结节部位、发现时间和大小变化。",
+        "reason": "对主诉的部位、时间、动态演变均有覆盖。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第2轮询问疼痛，第7轮询问活动度（推不推得动）。",
+        "reason": "对结节的物理性质（质地、活动度、疼痛）进行了深入探究。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "第4轮询问体重减轻，第10轮询问皮肤破溃。",
+        "reason": "覆盖了全身性恶病质信号和局部晚期/复发信号。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "第6轮询问腰背部、腿部疼痛（排查骨转移），第9轮询问腋窝淋巴结。",
+        "reason": "通过询问远处疼痛和区域淋巴结，有效进行了转移灶的排查。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 1,
+        "evidence": "第3轮询问了手术时间。",
+        "reason": "仅询问了手术时长，遗漏了病理分型和分期等关键风险评估信息。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "第5轮询问了术后用药情况。",
+        "reason": "询问了用药史，但完全遗漏了过敏史，且未评价现有药物疗效。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 0,
+        "evidence": "无",
+        "reason": "未涉及生活习惯、家族史等信息。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "第8轮详细询问了B超检查结果及BI-RADS分级。",
+        "reason": "明确询问了客观检查证据。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "医生在第7轮用“推不推得动”来询问活动度，在第8轮解释了BI-RADS分级，在第10轮用“红、烫、烂”等通俗词汇。",
+      "reason": "医生非常出色地适配了医学知识有限型患者，将专业术语转化为生活化语言，沟通顺畅。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者表示“年份记不清”、“字母数字看不明白”、“听医生的”，符合设定。",
+      "reason": "患者表现出对医学术语的陌生感和对病史细节的模糊记忆，完全符合医学知识有限型的人格特征。"
+    },
+    "major_missed_items": [
+      "药物过敏史",
+      "原发肿瘤的病理类型及分期",
+      "现有药物（平消胶囊等）的治疗效果及副作用"
+    ],
+    "strengths": [
+      "问诊逻辑清晰，从局部结节特征到全身伴随症状再到远处转移排查，层次分明。",
+      "语言通俗易懂，能够引导医学知识匮乏的患者提供关键信息（如结节活动度）。",
+      "对体格检查（触诊感）的模拟询问非常到位。"
+    ],
+    "weaknesses": [
+      "忽视了用药安全的核心环节——过敏史询问。",
+      "对既往病史的挖掘深度不足，缺少病理这一判断预后的核心数据。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

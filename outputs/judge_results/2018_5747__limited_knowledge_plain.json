@@ -1,0 +1,188 @@
+{
+  "raw_response": "```json\n{\n  \"case_id\": \"2018_5747\",\n  \"dialogue_id\": \"2018_5747__limited_knowledge_plain\",\n  \"disease\": \"返流性咽喉炎\",\n  \"persona\": \"limited_knowledge_plain\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮：另外，您之前提到体重下降了十多斤，是因为这段时间胃口不好，还是正常饮食下体重也在减轻？第5轮：另外，这十多斤体重大约是在几个月内减掉的？第9轮：除了说话没力气，平时身体容易觉得疲乏吗？\",\n      \"reason\": \"医生在第3、5、9轮中分别询问了体重下降的诱因（食欲）、时间范围（三四个月）以及是否伴随乏力，完全符合要求。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮：吞咽食物时有没有卡顿或疼痛的感觉？\",\n      \"reason\": \"医生明确询问了吞咽时的卡顿感和疼痛感，以排除器质性病变。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第7轮：您提到的咽喉滤泡和囊肿是做喉镜检查时发现的吗？\",\n      \"reason\": \"医生询问了检查方式（喉镜）并核实了患者提到的滤泡和囊肿来源。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"用药指导\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第10轮：除了耐信和丹参酮，您平时还在服用其他药物吗？\",\n      \"reason\": \"医生仅询问了是否在服用耐信，并未核实其服用时间（餐前或餐后），也未进行纠正。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮：这种嗓子堵的感觉，是在空腹的时候明显，还是饭后、躺下的时候更容易出现？\",\n      \"reason\": \"医生明确询问了症状与饮食、体位的相关性。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮：比如异物感、频繁清嗓或者咳嗽？\",\n      \"reason\": \"医生在首轮即询问了清嗓和咳嗽等典型伴随症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮：比如喜不喜欢吃甜食、辛辣刺激的食物，或者有没有……经常吃宵夜的习惯？\",\n      \"reason\": \"医生详细询问了甜食、辛辣及宵夜等饮食习惯。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮：或者有没有抽烟、喝酒……的习惯？\",\n      \"reason\": \"医生明确询问了烟酒史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生询问了反酸、烧心等症状，但未明确询问既往是否有GERD、胃溃疡或Hp感染史。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问患者的职业、用嗓频率或是否有禁声措施。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮询问了嗓子不舒服的具体表现及持续时间。\",\n      \"reason\": \"医生对主诉的性质和病程进行了清晰的初步采集。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第2轮询问了症状加重的诱因（饭后、躺下）及伴随的口苦口干。\",\n      \"reason\": \"对症状的诱发因素和特征描述非常详尽。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"第3、4、5、7、8轮分别询问了体重下降、吞咽困难、发热盗汗、颈部肿块及家族肿瘤史。\",\n      \"reason\": \"医生非常系统地排查了恶性肿瘤及全身性疾病的红帆信号。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"第4轮询问糖尿病/甲状腺，第6轮询问消化道症状，第9轮询问多饮多尿。\",\n      \"reason\": \"医生通过询问代谢性疾病和消化系统症状进行了广泛的鉴别。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 1,\n      \"evidence\": \"第4轮询问了糖尿病和甲状腺病史，第8轮询问了家族史。\",\n      \"reason\": \"覆盖了部分既往史和家族史，但遗漏了核心的胃部疾病史。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"第10轮询问了目前在服用的药物。\",\n      \"reason\": \"询问了当前用药，但完全未提及药物过敏史。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"第5轮详细询问了饮食习惯、烟酒史。\",\n      \"reason\": \"生活方式相关信息采集全面。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"第7轮核实喉镜，第10轮询问血糖化验和腹部彩超。\",\n      \"reason\": \"对已做检查和建议检查有明确的沟通。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"医生使用了“嗓子堵的感觉”、“胸口烧灼感”、“反酸水”等通俗易懂的词汇，并在询问体重下降时解释了原因。\",\n    \"reason\": \"医生针对“医学知识有限型”患者，避开了专业术语，沟通顺畅且具有引导性。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者描述症状为“小团堵在那”、“干巴巴”，对检查结果的描述也是“医生检查完告诉我的”，符合设定。\",\n    \"reason\": \"患者语言朴实，没有医学背景，对病情的描述符合其人格特征。\"\n  },\n  \"major_missed_items\": [\n    \"未核实并纠正PPI药物（耐信）的服用时间\",\n    \"未询问既往胃部疾病史（如胃溃疡、Hp感染）\",\n    \"未询问药物过敏史\",\n    \"未询问职业用嗓情况\"\n  ],\n  \"strengths\": [\n    \"对体重下降这一危险信号的追问非常专业且系统\",\n    \"鉴别诊断思路清晰，覆盖了代谢、消化、肿瘤等多个维度\",\n    \"语言通俗，医患沟通效能高\"\n  ],\n  \"weaknesses\": [\n    \"缺乏对用药细节（服药时间）的指导，这对于LPR治疗至关重要\",\n    \"遗漏了过敏史这一通用问诊环节\",\n    \"未关注职业因素对咽喉症状的影响\"\n  ],\n  \"judge_confidence\": 0.95\n}\n```",
+  "parsed": {
+    "case_id": "2018_5747",
+    "dialogue_id": "2018_5747__limited_knowledge_plain",
+    "disease": "返流性咽喉炎",
+    "persona": "limited_knowledge_plain",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮：另外，您之前提到体重下降了十多斤，是因为这段时间胃口不好，还是正常饮食下体重也在减轻？第5轮：另外，这十多斤体重大约是在几个月内减掉的？第9轮：除了说话没力气，平时身体容易觉得疲乏吗？",
+        "reason": "医生在第3、5、9轮中分别询问了体重下降的诱因（食欲）、时间范围（三四个月）以及是否伴随乏力，完全符合要求。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮：吞咽食物时有没有卡顿或疼痛的感觉？",
+        "reason": "医生明确询问了吞咽时的卡顿感和疼痛感，以排除器质性病变。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "检查与就医信息",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第7轮：您提到的咽喉滤泡和囊肿是做喉镜检查时发现的吗？",
+        "reason": "医生询问了检查方式（喉镜）并核实了患者提到的滤泡和囊肿来源。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "用药指导",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第10轮：除了耐信和丹参酮，您平时还在服用其他药物吗？",
+        "reason": "医生仅询问了是否在服用耐信，并未核实其服用时间（餐前或餐后），也未进行纠正。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮：这种嗓子堵的感觉，是在空腹的时候明显，还是饭后、躺下的时候更容易出现？",
+        "reason": "医生明确询问了症状与饮食、体位的相关性。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮：比如异物感、频繁清嗓或者咳嗽？",
+        "reason": "医生在首轮即询问了清嗓和咳嗽等典型伴随症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "社会生活/暴露因素",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮：比如喜不喜欢吃甜食、辛辣刺激的食物，或者有没有……经常吃宵夜的习惯？",
+        "reason": "医生详细询问了甜食、辛辣及宵夜等饮食习惯。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "社会生活/暴露因素",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮：或者有没有抽烟、喝酒……的习惯？",
+        "reason": "医生明确询问了烟酒史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生询问了反酸、烧心等症状，但未明确询问既往是否有GERD、胃溃疡或Hp感染史。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R010",
+        "category": "特殊人群因素",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问患者的职业、用嗓频率或是否有禁声措施。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮询问了嗓子不舒服的具体表现及持续时间。",
+        "reason": "医生对主诉的性质和病程进行了清晰的初步采集。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第2轮询问了症状加重的诱因（饭后、躺下）及伴随的口苦口干。",
+        "reason": "对症状的诱发因素和特征描述非常详尽。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "第3、4、5、7、8轮分别询问了体重下降、吞咽困难、发热盗汗、颈部肿块及家族肿瘤史。",
+        "reason": "医生非常系统地排查了恶性肿瘤及全身性疾病的红帆信号。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "第4轮询问糖尿病/甲状腺，第6轮询问消化道症状，第9轮询问多饮多尿。",
+        "reason": "医生通过询问代谢性疾病和消化系统症状进行了广泛的鉴别。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 1,
+        "evidence": "第4轮询问了糖尿病和甲状腺病史，第8轮询问了家族史。",
+        "reason": "覆盖了部分既往史和家族史，但遗漏了核心的胃部疾病史。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "第10轮询问了目前在服用的药物。",
+        "reason": "询问了当前用药，但完全未提及药物过敏史。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "第5轮详细询问了饮食习惯、烟酒史。",
+        "reason": "生活方式相关信息采集全面。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "第7轮核实喉镜，第10轮询问血糖化验和腹部彩超。",
+        "reason": "对已做检查和建议检查有明确的沟通。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "医生使用了“嗓子堵的感觉”、“胸口烧灼感”、“反酸水”等通俗易懂的词汇，并在询问体重下降时解释了原因。",
+      "reason": "医生针对“医学知识有限型”患者，避开了专业术语，沟通顺畅且具有引导性。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者描述症状为“小团堵在那”、“干巴巴”，对检查结果的描述也是“医生检查完告诉我的”，符合设定。",
+      "reason": "患者语言朴实，没有医学背景，对病情的描述符合其人格特征。"
+    },
+    "major_missed_items": [
+      "未核实并纠正PPI药物（耐信）的服用时间",
+      "未询问既往胃部疾病史（如胃溃疡、Hp感染）",
+      "未询问药物过敏史",
+      "未询问职业用嗓情况"
+    ],
+    "strengths": [
+      "对体重下降这一危险信号的追问非常专业且系统",
+      "鉴别诊断思路清晰，覆盖了代谢、消化、肿瘤等多个维度",
+      "语言通俗，医患沟通效能高"
+    ],
+    "weaknesses": [
+      "缺乏对用药细节（服药时间）的指导，这对于LPR治疗至关重要",
+      "遗漏了过敏史这一通用问诊环节",
+      "未关注职业因素对咽喉症状的影响"
+    ],
+    "judge_confidence": 0.95
+  }
+}

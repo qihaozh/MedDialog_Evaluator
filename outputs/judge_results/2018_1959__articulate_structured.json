@@ -1,0 +1,188 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_1959\",\n  \"dialogue_id\": \"2018_1959__articulate_structured\",\n  \"disease\": \"反流性食管病\",\n  \"persona\": \"articulate_structured\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第1轮 医生：除了饭后胀气，你平时有没有反酸、烧心，或者是觉得嗓子眼里有异物感、胸口后面疼的情况？\",\n      \"reason\": \"医生仅询问了是否存在反酸、烧心，但未询问这些症状发生的频率、持续时间以及与进食的具体关系。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"对话中完全没有涉及吞咽困难、吞咽疼痛或食物梗阻感等报警症状的询问。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮 医生：……另外，这段时间你的体重有没有什么明显的变化，比如下降得厉害？\",\n      \"reason\": \"医生明确询问了体重下降这一危险信号，虽然未询问黑便和呕血，但已覆盖该项核心要点之一。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"伴随症状\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮询问部位，第3轮询问早饱，第7轮询问缓解因素，第8轮询问频率和加重因素。\",\n      \"reason\": \"医生针对患者主诉的腹胀进行了非常详尽的特征评估，包括部位、早饱感、诱因及缓解方式。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮 医生：……或者是觉得嗓子眼里有异物感、胸口后面疼的情况？\",\n      \"reason\": \"医生询问了是否存在胸痛，虽然未深入追问与运动的关系，但已进行了初步筛查。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未提及或询问有关白癜风药物的情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮 医生：……另外，之前建议的胃镜检查你做了吗？\",\n      \"reason\": \"医生明确询问了既往胃镜检查的情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问浓茶、咖啡、睡前进食等具体饮食习惯，仅在第8轮提到了油腻饮食。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"伴随症状\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮 医生：……或者是觉得嗓子眼里有异物感……\",\n      \"reason\": \"医生询问了咽部异物感这一食管外表现。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第10轮 医生：……另外，你最近睡眠质量怎么样，平时压力大吗？\",\n      \"reason\": \"医生询问了睡眠质量，虽然未明确问是否因反流中断，但在整体问诊中关注了睡眠受损情况。\",\n      \"confidence\": 0.85\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"医生在第1轮和第2轮中明确区分了患者之前的反流症状与当前的腹胀主诉。\",\n      \"reason\": \"主诉定位准确，对新旧症状的演变有清晰把握。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第2、3、7、8轮对腹胀的性质、部位、诱因、缓解因素进行了全面采集。\",\n      \"reason\": \"对主要症状的描述非常详尽。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 1,\n      \"evidence\": \"第4轮询问了体重下降。\",\n      \"reason\": \"询问了体重，但遗漏了吞咽困难和消化道出血等重要信号。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"询问了胸痛、大便情况、早饱感。\",\n      \"reason\": \"进行了初步的鉴别，但对胸痛的性质及与运动关系未深究。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 1,\n      \"evidence\": \"第6轮询问了幽门螺杆菌和家族史。\",\n      \"reason\": \"覆盖了家族史和特定感染史，但未询问既往病史。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"第9轮详细询问了当前药物的用法用量。\",\n      \"reason\": \"对当前用药掌握清晰，但未询问药物过敏史。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 1,\n      \"evidence\": \"第10轮询问了压力和睡眠。\",\n      \"reason\": \"关注了心理和睡眠因素，但遗漏了饮食习惯等基础生活方式评估。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"第5轮询问胃镜，第6轮询问幽门螺杆菌检查。\",\n      \"reason\": \"对关键辅助检查的落实情况进行了确认。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"医生采用了结构化的提问方式（如“另外……”、“除了……还有……”），每轮包含2个逻辑相关的闭合式或半开放式问题。\",\n    \"reason\": \"这种高效、逻辑性强的问诊风格非常适配“表达清晰型”患者，能够快速引导患者提供高质量信息。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者对每个问题都给出了正面、详尽且逻辑清晰的回答，如第7轮详细描述了打嗝后的缓解感。\",\n    \"reason\": \"完全符合表达清晰型的人格设定，信息提供准确且配合度高。\"\n  },\n  \"major_missed_items\": [\n    \"未询问是否存在吞咽困难或食物梗阻感（报警症状）\",\n    \"未询问黑便或呕血情况（报警症状）\",\n    \"未询问药物过敏史\",\n    \"未详细询问饮食习惯（如咖啡、浓茶等诱因）\"\n  ],\n  \"strengths\": [\n    \"对腹胀症状的特征采集非常全面（部位、频率、诱因、缓解因素）\",\n    \"问诊逻辑清晰，结构化程度高\",\n    \"关注了患者的心理压力和睡眠质量\"\n  ],\n  \"weaknesses\": [\n    \"报警症状筛查不完整\",\n    \"缺乏对生活方式（饮食习惯）的基线评估\",\n    \"未询问过敏史\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_1959",
+    "dialogue_id": "2018_1959__articulate_structured",
+    "disease": "反流性食管病",
+    "persona": "articulate_structured",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第1轮 医生：除了饭后胀气，你平时有没有反酸、烧心，或者是觉得嗓子眼里有异物感、胸口后面疼的情况？",
+        "reason": "医生仅询问了是否存在反酸、烧心，但未询问这些症状发生的频率、持续时间以及与进食的具体关系。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R002",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "对话中完全没有涉及吞咽困难、吞咽疼痛或食物梗阻感等报警症状的询问。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮 医生：……另外，这段时间你的体重有没有什么明显的变化，比如下降得厉害？",
+        "reason": "医生明确询问了体重下降这一危险信号，虽然未询问黑便和呕血，但已覆盖该项核心要点之一。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R004",
+        "category": "伴随症状",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮询问部位，第3轮询问早饱，第7轮询问缓解因素，第8轮询问频率和加重因素。",
+        "reason": "医生针对患者主诉的腹胀进行了非常详尽的特征评估，包括部位、早饱感、诱因及缓解方式。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮 医生：……或者是觉得嗓子眼里有异物感、胸口后面疼的情况？",
+        "reason": "医生询问了是否存在胸痛，虽然未深入追问与运动的关系，但已进行了初步筛查。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R006",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未提及或询问有关白癜风药物的情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮 医生：……另外，之前建议的胃镜检查你做了吗？",
+        "reason": "医生明确询问了既往胃镜检查的情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问浓茶、咖啡、睡前进食等具体饮食习惯，仅在第8轮提到了油腻饮食。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R009",
+        "category": "伴随症状",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮 医生：……或者是觉得嗓子眼里有异物感……",
+        "reason": "医生询问了咽部异物感这一食管外表现。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "主诉与症状特征",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第10轮 医生：……另外，你最近睡眠质量怎么样，平时压力大吗？",
+        "reason": "医生询问了睡眠质量，虽然未明确问是否因反流中断，但在整体问诊中关注了睡眠受损情况。",
+        "confidence": 0.85
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "医生在第1轮和第2轮中明确区分了患者之前的反流症状与当前的腹胀主诉。",
+        "reason": "主诉定位准确，对新旧症状的演变有清晰把握。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第2、3、7、8轮对腹胀的性质、部位、诱因、缓解因素进行了全面采集。",
+        "reason": "对主要症状的描述非常详尽。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 1,
+        "evidence": "第4轮询问了体重下降。",
+        "reason": "询问了体重，但遗漏了吞咽困难和消化道出血等重要信号。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "询问了胸痛、大便情况、早饱感。",
+        "reason": "进行了初步的鉴别，但对胸痛的性质及与运动关系未深究。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 1,
+        "evidence": "第6轮询问了幽门螺杆菌和家族史。",
+        "reason": "覆盖了家族史和特定感染史，但未询问既往病史。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "第9轮详细询问了当前药物的用法用量。",
+        "reason": "对当前用药掌握清晰，但未询问药物过敏史。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 1,
+        "evidence": "第10轮询问了压力和睡眠。",
+        "reason": "关注了心理和睡眠因素，但遗漏了饮食习惯等基础生活方式评估。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "第5轮询问胃镜，第6轮询问幽门螺杆菌检查。",
+        "reason": "对关键辅助检查的落实情况进行了确认。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "医生采用了结构化的提问方式（如“另外……”、“除了……还有……”），每轮包含2个逻辑相关的闭合式或半开放式问题。",
+      "reason": "这种高效、逻辑性强的问诊风格非常适配“表达清晰型”患者，能够快速引导患者提供高质量信息。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者对每个问题都给出了正面、详尽且逻辑清晰的回答，如第7轮详细描述了打嗝后的缓解感。",
+      "reason": "完全符合表达清晰型的人格设定，信息提供准确且配合度高。"
+    },
+    "major_missed_items": [
+      "未询问是否存在吞咽困难或食物梗阻感（报警症状）",
+      "未询问黑便或呕血情况（报警症状）",
+      "未询问药物过敏史",
+      "未详细询问饮食习惯（如咖啡、浓茶等诱因）"
+    ],
+    "strengths": [
+      "对腹胀症状的特征采集非常全面（部位、频率、诱因、缓解因素）",
+      "问诊逻辑清晰，结构化程度高",
+      "关注了患者的心理压力和睡眠质量"
+    ],
+    "weaknesses": [
+      "报警症状筛查不完整",
+      "缺乏对生活方式（饮食习惯）的基线评估",
+      "未询问过敏史"
+    ],
+    "judge_confidence": 0.95
+  }
+}

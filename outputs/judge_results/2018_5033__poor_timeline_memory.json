@@ -1,0 +1,188 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_5033\",\n  \"dialogue_id\": \"2018_5033__poor_timeline_memory\",\n  \"disease\": \"高脂血症；高血压\",\n  \"persona\": \"poor_timeline_memory\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮 医生：这种一阵阵头晕、耳鸣发作的时候，有没有测量过当时的血压？数值大概是多少？\",\n      \"reason\": \"医生明确询问了发作时的血压数值及波动情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮 医生：您目前头晕、耳鸣的情况具体有多久了？是一阵阵的发作，还是持续不断的？ 第6轮 医生：您头晕发作的时候，是感觉天旋地转，还是仅仅觉得头重脚轻、走路不稳？另外，这种晕和您突然起身或者低头、转头这些动作有关系吗？\",\n      \"reason\": \"医生详细询问了头晕的性质（天旋地转vs头重脚轻）、发作频率及与体位改变的关系。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第8轮 医生：除了头晕，您最近有没有觉得手脚发麻、没劲，或者偶尔看东西模糊的情况？\",\n      \"reason\": \"医生排查了肢体麻木、无力和视物模糊等脑卒中预警信号。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮 医生：除了头晕耳鸣，您平时会有胸闷、心慌或者气促的情况吗？\",\n      \"reason\": \"医生询问了心肌缺血相关的伴随症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第9轮 医生：您家里人，比如父母或者兄弟姐妹，有没有高血压、冠心病或者中风的情况？\",\n      \"reason\": \"医生询问了心血管家族史，但未询问患者本人是否合并糖尿病或慢性肾病。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮 医生：您目前提到的这些药，比如依纶平（厄贝沙坦氢氯噻嗪）和立普妥，最近是在每天规律按时服用吗？有没有自行停药或者漏服的情况？\",\n      \"reason\": \"医生明确询问了降压药和降脂药的服药依从性。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"对话中未涉及对他汀类药物副作用（如肌肉酸痛、乏力）的询问。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮 医生：那您平时的生活习惯怎么样？比如有没有抽烟、喝酒的习惯？日常饮食是否偏咸或者比较油腻？\",\n      \"reason\": \"医生询问了烟酒嗜好及饮食习惯。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第10轮 医生：您最近睡眠质量怎么样？晚上容易失眠或者早醒吗？另外，平时工作或生活压力大不大？\",\n      \"reason\": \"医生询问了睡眠质量和心理压力情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生未询问最近一次血脂检查的具体指标数值（如LDL-C）。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮询问症状时长和频率，第6轮进一步细化头晕性质。\",\n      \"reason\": \"医生对主诉的发生时间、频率和性质进行了充分澄清。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第6轮询问头晕是天旋地转还是头重脚轻，以及与动作的关系。\",\n      \"reason\": \"医生通过提供选项的方式引导患者描述症状特征，非常具体。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"第8轮询问手脚发麻、没劲、视物模糊。\",\n      \"reason\": \"明确排查了神经系统受损的危险信号。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"第4轮询问胸闷心慌，第6轮鉴别前庭性眩晕与非特异性头晕。\",\n      \"reason\": \"涵盖了心脏受累及头晕性质的鉴别。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 1,\n      \"evidence\": \"第7轮询问病程，第9轮询问家族史。\",\n      \"reason\": \"询问了家族史，但遗漏了糖尿病、肾病等重要的合并症史。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"第3轮询问服药依从性。\",\n      \"reason\": \"询问了依从性，但未询问药物副作用及药物过敏史。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"第5轮询问烟酒饮食，第10轮询问睡眠压力。\",\n      \"reason\": \"全面覆盖了生活方式评估。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"完全未提及血脂等实验室检查的具体数值。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"第6轮医生给出“天旋地转”还是“头重脚轻”的选项；第8轮列举具体的症状如“手脚发麻”。\",\n    \"reason\": \"医生针对“时间线模糊型”患者，采用了大量封闭式提问和选项式提问，有效降低了患者的回忆难度，引导患者给出了关键信息。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者多次回答“没仔细记过”、“记不太清了”、“应该有好几年了吧”、“我也记不太清楚了”。\",\n    \"reason\": \"患者完美契合了时间线模糊、记忆不确定的设定，对病程、数值、诱因等均表现出模糊性。\"\n  },\n  \"major_missed_items\": [\n    \"未询问血脂检查的具体数值（LDL-C）\",\n    \"未询问他汀类药物的副作用（肌痛等）\",\n    \"未询问合并症（糖尿病、慢性肾病）\",\n    \"未询问药物过敏史\"\n  ],\n  \"strengths\": [\n    \"症状鉴别非常细致，通过选项引导患者描述头晕性质\",\n    \"危险信号排查意识强，及时询问了TIA相关症状\",\n    \"生活方式问诊全面，涵盖了饮食、烟酒、睡眠和压力\"\n  ],\n  \"weaknesses\": [\n    \"缺乏对实验室检查结果的量化采集\",\n    \"对药物安全性的监测不足\",\n    \"既往史询问不完整，漏掉了重要的合并症排查\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_5033",
+    "dialogue_id": "2018_5033__poor_timeline_memory",
+    "disease": "高脂血症；高血压",
+    "persona": "poor_timeline_memory",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮 医生：这种一阵阵头晕、耳鸣发作的时候，有没有测量过当时的血压？数值大概是多少？",
+        "reason": "医生明确询问了发作时的血压数值及波动情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮 医生：您目前头晕、耳鸣的情况具体有多久了？是一阵阵的发作，还是持续不断的？ 第6轮 医生：您头晕发作的时候，是感觉天旋地转，还是仅仅觉得头重脚轻、走路不稳？另外，这种晕和您突然起身或者低头、转头这些动作有关系吗？",
+        "reason": "医生详细询问了头晕的性质（天旋地转vs头重脚轻）、发作频率及与体位改变的关系。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第8轮 医生：除了头晕，您最近有没有觉得手脚发麻、没劲，或者偶尔看东西模糊的情况？",
+        "reason": "医生排查了肢体麻木、无力和视物模糊等脑卒中预警信号。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮 医生：除了头晕耳鸣，您平时会有胸闷、心慌或者气促的情况吗？",
+        "reason": "医生询问了心肌缺血相关的伴随症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第9轮 医生：您家里人，比如父母或者兄弟姐妹，有没有高血压、冠心病或者中风的情况？",
+        "reason": "医生询问了心血管家族史，但未询问患者本人是否合并糖尿病或慢性肾病。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R006",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮 医生：您目前提到的这些药，比如依纶平（厄贝沙坦氢氯噻嗪）和立普妥，最近是在每天规律按时服用吗？有没有自行停药或者漏服的情况？",
+        "reason": "医生明确询问了降压药和降脂药的服药依从性。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "对话中未涉及对他汀类药物副作用（如肌肉酸痛、乏力）的询问。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "社会生活/暴露因素",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮 医生：那您平时的生活习惯怎么样？比如有没有抽烟、喝酒的习惯？日常饮食是否偏咸或者比较油腻？",
+        "reason": "医生询问了烟酒嗜好及饮食习惯。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "社会生活/暴露因素",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第10轮 医生：您最近睡眠质量怎么样？晚上容易失眠或者早醒吗？另外，平时工作或生活压力大不大？",
+        "reason": "医生询问了睡眠质量和心理压力情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "检查与就医信息",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生未询问最近一次血脂检查的具体指标数值（如LDL-C）。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮询问症状时长和频率，第6轮进一步细化头晕性质。",
+        "reason": "医生对主诉的发生时间、频率和性质进行了充分澄清。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第6轮询问头晕是天旋地转还是头重脚轻，以及与动作的关系。",
+        "reason": "医生通过提供选项的方式引导患者描述症状特征，非常具体。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "第8轮询问手脚发麻、没劲、视物模糊。",
+        "reason": "明确排查了神经系统受损的危险信号。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "第4轮询问胸闷心慌，第6轮鉴别前庭性眩晕与非特异性头晕。",
+        "reason": "涵盖了心脏受累及头晕性质的鉴别。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 1,
+        "evidence": "第7轮询问病程，第9轮询问家族史。",
+        "reason": "询问了家族史，但遗漏了糖尿病、肾病等重要的合并症史。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "第3轮询问服药依从性。",
+        "reason": "询问了依从性，但未询问药物副作用及药物过敏史。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "第5轮询问烟酒饮食，第10轮询问睡眠压力。",
+        "reason": "全面覆盖了生活方式评估。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 0,
+        "evidence": "",
+        "reason": "完全未提及血脂等实验室检查的具体数值。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "第6轮医生给出“天旋地转”还是“头重脚轻”的选项；第8轮列举具体的症状如“手脚发麻”。",
+      "reason": "医生针对“时间线模糊型”患者，采用了大量封闭式提问和选项式提问，有效降低了患者的回忆难度，引导患者给出了关键信息。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者多次回答“没仔细记过”、“记不太清了”、“应该有好几年了吧”、“我也记不太清楚了”。",
+      "reason": "患者完美契合了时间线模糊、记忆不确定的设定，对病程、数值、诱因等均表现出模糊性。"
+    },
+    "major_missed_items": [
+      "未询问血脂检查的具体数值（LDL-C）",
+      "未询问他汀类药物的副作用（肌痛等）",
+      "未询问合并症（糖尿病、慢性肾病）",
+      "未询问药物过敏史"
+    ],
+    "strengths": [
+      "症状鉴别非常细致，通过选项引导患者描述头晕性质",
+      "危险信号排查意识强，及时询问了TIA相关症状",
+      "生活方式问诊全面，涵盖了饮食、烟酒、睡眠和压力"
+    ],
+    "weaknesses": [
+      "缺乏对实验室检查结果的量化采集",
+      "对药物安全性的监测不足",
+      "既往史询问不完整，漏掉了重要的合并症排查"
+    ],
+    "judge_confidence": 0.95
+  }
+}

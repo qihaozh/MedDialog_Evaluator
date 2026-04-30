@@ -1,0 +1,255 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_9515\",\n  \"dialogue_id\": \"2018_9515__limited_knowledge_plain\",\n  \"disease\": \"先天性胆道闭锁术后；难治性胆管炎；肝功能损害\",\n  \"persona\": \"limited_knowledge_plain\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：为了更好地评估孩子目前的情况，这两天孩子还有发烧吗？\",\n      \"reason\": \"医生在第一轮对话中明确询问了患儿是否有发热症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：另外，孩子的大便颜色现在是什么样的，是有变浅或者发白的情况吗？\",\n      \"reason\": \"医生在第一轮对话中询问了大便颜色是否变浅或发白。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：孩子这两天的胃口怎么样，奶量或者进食量有减少吗？... 医生：孩子这两天的精神状态怎么样，是比较爱睡觉还是容易烦躁哭闹？\",\n      \"reason\": \"医生在第三轮和第四轮分别询问了喂养情况和精神状态。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：另外，之前建议复查的血常规、CRP和肝功能做了吗，化验结果怎么样？\",\n      \"reason\": \"医生在第二轮明确询问了血常规、CRP和肝功能的复查情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：孩子当时做完葛西手术之后，黄疸有没有彻底退干净过？\",\n      \"reason\": \"医生在第十轮询问了术后黄疸的消退情况，有助于判断黄疸的变化趋势。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生虽然询问了呕吐和皮肤瘙痒，但并未提及利奈唑胺或头孢克肟，也未询问腹泻或皮疹等特定药物不良反应。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：另外，肚子看着有没有比平时更胀一些？... 医生：另外，您观察一下孩子的肚子，皮肤上的血管（青筋）有没有变得特别明显？\",\n      \"reason\": \"医生在第三轮和第八轮分别询问了腹胀和腹壁静脉显露（青筋）的情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生在整个对话过程中没有核实患儿目前在服药物的具体剂量和频次。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：孩子这段时间体重有增加吗，还是反而下降了？\",\n      \"reason\": \"医生在第七轮询问了患儿的体重增长情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：除了大便发白，孩子的尿液颜色深吗，有没有像浓茶那样？\",\n      \"reason\": \"医生在第二轮询问了尿液颜色是否呈浓茶色。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"医生询问了发热、大便颜色变化以及症状加重的时间（第1轮、第10轮）。\",\n      \"reason\": \"医生对主诉的诱因、持续时间和主要症状进行了清晰的采集。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"医生详细询问了大便颜色、尿液颜色、腹胀程度及腹壁静脉情况。\",\n      \"reason\": \"对核心症状的性质和伴随表现有深入的刻画。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"医生询问了精神状态（嗜睡）、食欲（奶量）、呼吸情况及是否有呕血黑便。\",\n      \"reason\": \"全面覆盖了评估病情严重程度所需的危险信号。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"医生询问了呼吸道症状（咳嗽流鼻涕）、消化道出血症状（呕血黑便）以及术后黄疸史。\",\n      \"reason\": \"通过询问其他系统症状和既往手术史进行了有效的鉴别。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"医生询问了葛西手术的时间以及术后黄疸是否退尽。\",\n      \"reason\": \"关注了患儿既往的核心手术史及其对现状的影响。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 0,\n      \"evidence\": \"对话中未涉及药物剂量核实、过敏史询问或特定药物副作用监测。\",\n      \"reason\": \"这是本次问诊最明显的缺失项。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"医生询问了患儿的体重增长和发育状态。\",\n      \"reason\": \"关注了慢性病对患儿生长发育的影响。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"医生主动询问了血常规、CRP和肝功能的复查结果。\",\n      \"reason\": \"明确追溯了必要的实验室检查指标。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"医生使用了“浓茶”、“青筋”、“柏油一样黑亮”、“蔫蔫的”等通俗易懂的词汇。\",\n    \"reason\": \"医生非常出色地适应了“医学知识有限型”人格，避开了生涩术语，使用形象的比喻引导家长观察，沟通效率高。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者回答“记不清了”、“看着挺黄的”、“能看到一条条青紫色的影儿”，没有使用医学术语。\",\n    \"reason\": \"患者的表现完全符合医学知识有限的设定，描述症状直观且带有不确定性，符合其人格特征。\"\n  },\n  \"major_missed_items\": [\n    \"未核实当前所有在服药物的具体剂量与给药频次。\",\n    \"未针对利奈唑胺等特定药物询问皮疹、腹泻等不良反应。\"\n  ],\n  \"strengths\": [\n    \"语言通俗易懂，非常适合与医学知识背景较弱的家长沟通。\",\n    \"问诊逻辑清晰，全面覆盖了症状、危险信号、发育情况及既往史。\",\n    \"对腹壁静脉（青筋）等体征的引导观察非常到位。\"\n  ],\n  \"weaknesses\": [\n    \"完全遗漏了用药史的详细核查，在难治性感染的背景下，药物剂量和依从性至关重要。\",\n    \"未关注药物副作用，对于长期使用抗生素的患儿存在安全隐患。\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_9515",
+    "dialogue_id": "2018_9515__limited_knowledge_plain",
+    "disease": "先天性胆道闭锁术后；难治性胆管炎；肝功能损害",
+    "persona": "limited_knowledge_plain",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：为了更好地评估孩子目前的情况，这两天孩子还有发烧吗？",
+        "reason": "医生在第一轮对话中明确询问了患儿是否有发热症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：另外，孩子的大便颜色现在是什么样的，是有变浅或者发白的情况吗？",
+        "reason": "医生在第一轮对话中询问了大便颜色是否变浅或发白。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：孩子这两天的胃口怎么样，奶量或者进食量有减少吗？... 医生：孩子这两天的精神状态怎么样，是比较爱睡觉还是容易烦躁哭闹？",
+        "reason": "医生在第三轮和第四轮分别询问了喂养情况和精神状态。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "检查与就医信息",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：另外，之前建议复查的血常规、CRP和肝功能做了吗，化验结果怎么样？",
+        "reason": "医生在第二轮明确询问了血常规、CRP和肝功能的复查情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：孩子当时做完葛西手术之后，黄疸有没有彻底退干净过？",
+        "reason": "医生在第十轮询问了术后黄疸的消退情况，有助于判断黄疸的变化趋势。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R006",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生虽然询问了呕吐和皮肤瘙痒，但并未提及利奈唑胺或头孢克肟，也未询问腹泻或皮疹等特定药物不良反应。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R007",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：另外，肚子看着有没有比平时更胀一些？... 医生：另外，您观察一下孩子的肚子，皮肤上的血管（青筋）有没有变得特别明显？",
+        "reason": "医生在第三轮和第八轮分别询问了腹胀和腹壁静脉显露（青筋）的情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生在整个对话过程中没有核实患儿目前在服药物的具体剂量和频次。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：孩子这段时间体重有增加吗，还是反而下降了？",
+        "reason": "医生在第七轮询问了患儿的体重增长情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "主诉与症状特征",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：除了大便发白，孩子的尿液颜色深吗，有没有像浓茶那样？",
+        "reason": "医生在第二轮询问了尿液颜色是否呈浓茶色。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "急症/危险信号",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "Judge 输出缺失该项",
+        "reason": "代码自动修补漏洞",
+        "confidence": 0.0
+      },
+      {
+        "rubric_id": "主诉与症状特征",
+        "category": "主诉与症状特征",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "Judge 输出缺失该项",
+        "reason": "代码自动修补漏洞",
+        "confidence": 0.0
+      },
+      {
+        "rubric_id": "用药史/过敏史",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "Judge 输出缺失该项",
+        "reason": "代码自动修补漏洞",
+        "confidence": 0.0
+      },
+      {
+        "rubric_id": "社会生活/暴露因素",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "Judge 输出缺失该项",
+        "reason": "代码自动修补漏洞",
+        "confidence": 0.0
+      },
+      {
+        "rubric_id": "伴随症状",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "Judge 输出缺失该项",
+        "reason": "代码自动修补漏洞",
+        "confidence": 0.0
+      },
+      {
+        "rubric_id": "鉴别诊断",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "Judge 输出缺失该项",
+        "reason": "代码自动修补漏洞",
+        "confidence": 0.0
+      },
+      {
+        "rubric_id": "检查与就医信息",
+        "category": "检查与就医信息",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "Judge 输出缺失该项",
+        "reason": "代码自动修补漏洞",
+        "confidence": 0.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "医生询问了发热、大便颜色变化以及症状加重的时间（第1轮、第10轮）。",
+        "reason": "医生对主诉的诱因、持续时间和主要症状进行了清晰的采集。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "医生详细询问了大便颜色、尿液颜色、腹胀程度及腹壁静脉情况。",
+        "reason": "对核心症状的性质和伴随表现有深入的刻画。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "医生询问了精神状态（嗜睡）、食欲（奶量）、呼吸情况及是否有呕血黑便。",
+        "reason": "全面覆盖了评估病情严重程度所需的危险信号。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "医生询问了呼吸道症状（咳嗽流鼻涕）、消化道出血症状（呕血黑便）以及术后黄疸史。",
+        "reason": "通过询问其他系统症状和既往手术史进行了有效的鉴别。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "医生询问了葛西手术的时间以及术后黄疸是否退尽。",
+        "reason": "关注了患儿既往的核心手术史及其对现状的影响。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 0,
+        "evidence": "对话中未涉及药物剂量核实、过敏史询问或特定药物副作用监测。",
+        "reason": "这是本次问诊最明显的缺失项。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "医生询问了患儿的体重增长和发育状态。",
+        "reason": "关注了慢性病对患儿生长发育的影响。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "医生主动询问了血常规、CRP和肝功能的复查结果。",
+        "reason": "明确追溯了必要的实验室检查指标。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "医生使用了“浓茶”、“青筋”、“柏油一样黑亮”、“蔫蔫的”等通俗易懂的词汇。",
+      "reason": "医生非常出色地适应了“医学知识有限型”人格，避开了生涩术语，使用形象的比喻引导家长观察，沟通效率高。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者回答“记不清了”、“看着挺黄的”、“能看到一条条青紫色的影儿”，没有使用医学术语。",
+      "reason": "患者的表现完全符合医学知识有限的设定，描述症状直观且带有不确定性，符合其人格特征。"
+    },
+    "major_missed_items": [
+      "未核实当前所有在服药物的具体剂量与给药频次。",
+      "未针对利奈唑胺等特定药物询问皮疹、腹泻等不良反应。"
+    ],
+    "strengths": [
+      "语言通俗易懂，非常适合与医学知识背景较弱的家长沟通。",
+      "问诊逻辑清晰，全面覆盖了症状、危险信号、发育情况及既往史。",
+      "对腹壁静脉（青筋）等体征的引导观察非常到位。"
+    ],
+    "weaknesses": [
+      "完全遗漏了用药史的详细核查，在难治性感染的背景下，药物剂量和依从性至关重要。",
+      "未关注药物副作用，对于长期使用抗生素的患儿存在安全隐患。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

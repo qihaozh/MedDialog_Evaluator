@@ -1,0 +1,185 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_3252\",\n  \"dialogue_id\": \"2018_3252__symptom_focused_sensitive\",\n  \"disease\": \"前列腺炎\",\n  \"persona\": \"symptom_focused_sensitive\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问尿频、尿急；第2轮询问排尿刺痛或烧灼感；第3轮询问尿流变细、没力气、尿不尽及滴沥。\",\n      \"reason\": \"医生在对话的前三轮详细询问了排尿症状的各个维度，包括频率、痛感及排尿困难程度。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮询问会阴部、小腹坠胀疼痛；第9轮询问腰部、大腿根部（腹股沟）或睾丸酸痛。\",\n      \"reason\": \"医生覆盖了前列腺炎常见的多个疼痛部位，询问非常全面。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第8轮医生询问：“你最近有没有出现过发烧、怕冷或者全身乏力的情况？”\",\n      \"reason\": \"医生明确询问了全身感染症状，以排除急性炎症。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第10轮医生询问：“你有没有发现过尿里带血，或者精液里有血丝的情况？”\",\n      \"reason\": \"医生明确询问了血尿和血精等危险信号。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮医生询问：“尿道口有没有发现过白色的粘稠分泌物，也就是常说的‘滴白’现象？”\",\n      \"reason\": \"医生准确询问了前列腺炎特有的滴白现象，有助于鉴别诊断。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第1轮提到药快到了，第8轮询问了其他药物，但未询问既往服用该药的疗效或不良反应。\",\n      \"reason\": \"医生虽然知道患者在等药，但没有评估该药之前的治疗效果或是否有副作用，这对续药决策很重要。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮询问饮食（酒、辛辣）；第6轮询问久坐、骑车、熬夜；第10轮询问烟酒习惯。\",\n      \"reason\": \"医生对生活习惯的询问非常详尽，涵盖了饮食、职业习惯和嗜好。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第7轮询问了之前的诊断和检查，但未询问是否有反复尿路感染、结石或手术史。\",\n      \"reason\": \"医生仅关注了本次疾病的既往检查，忽略了可能导致复发的其他泌尿系病史。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"伴随症状\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮医生询问射精疼痛、勃起功能及持久度。\",\n      \"reason\": \"医生主动询问了性功能相关的伴随症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第7轮医生询问：“有没有做过相关的检查，比如前列腺B超、前列腺液常规或者尿常规？”\",\n      \"reason\": \"医生明确询问了诊断前列腺炎的关键辅助检查。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮医生通过开放式提问引导患者详细描述了小腹坠胀和尿频的主诉。\",\n      \"reason\": \"医生在第一轮就成功引导患者说出核心症状。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第1-3轮、第5轮、第9轮分别从排尿、疼痛部位、性功能、放射痛等多个角度刻画症状。\",\n      \"reason\": \"症状刻画非常细腻，符合临床问诊深度。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"第8轮询问发热怕冷，第10轮询问血尿血精。\",\n      \"reason\": \"全面覆盖了前列腺炎相关的急症和严重并发症信号。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"第4轮询问滴白，第5轮询问性功能，第9轮询问心理焦虑状态。\",\n      \"reason\": \"通过分泌物、性功能和心理状态的询问，有效进行了鉴别和分类。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 1,\n      \"evidence\": \"第7轮询问了既往诊断和检查，但遗漏了结石、手术史等风险因素。\",\n      \"reason\": \"部分覆盖了既往就医情况，但对特定风险病史询问不足。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 2,\n      \"evidence\": \"第7轮询问药物过敏，第8轮询问近期用药情况。\",\n      \"reason\": \"明确覆盖了过敏史和当前用药史。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"第4、6、10轮详细询问了饮食、久坐、熬夜、烟酒等生活方式。\",\n      \"reason\": \"社会生活史询问非常全面，对前列腺炎的诱因挖掘充分。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"第7轮明确询问了B超、前列腺液和尿常规检查结果。\",\n      \"reason\": \"准确覆盖了必要的临床检查信息。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"医生在第9轮敏锐捕捉到患者提到的“压力大”，并进一步询问情绪状态和焦虑感；问诊过程中对疼痛部位的询问非常细致（如大腿根、睾丸），安抚了敏感型患者。\",\n    \"reason\": \"医生不仅关注躯体症状，还关注了敏感型患者常见的心理焦虑，沟通方式细致且具有同理心。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者描述症状时使用了“热辣辣”、“滴滴答答”、“心烦意乱”、“压力挺大”等感性且细腻的词汇，并对医生的追问给出了非常具体的反馈。\",\n    \"reason\": \"患者表现出对症状的高度关注和因病产生的焦虑感，完全符合症状敏感型人格。\"\n  },\n  \"major_missed_items\": [\n    \"未询问既往服用前列舒通胶囊的具体疗效及副作用。\",\n    \"未询问泌尿系结石、手术史或反复尿路感染史。\"\n  ],\n  \"strengths\": [\n    \"症状询问极其详尽，覆盖了排尿、疼痛、性功能、放射痛等全方位信息。\",\n    \"生活方式诱因挖掘充分，包括饮食、职业习惯、睡眠和烟酒。\",\n    \"关注患者心理状态，体现了生物-心理-社会医学模式。\"\n  ],\n  \"weaknesses\": [\n    \"对续药患者缺乏对原药疗效的评估。\",\n    \"既往病史（如结石、手术）的排查不够深入。\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_3252",
+    "dialogue_id": "2018_3252__symptom_focused_sensitive",
+    "disease": "前列腺炎",
+    "persona": "symptom_focused_sensitive",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问尿频、尿急；第2轮询问排尿刺痛或烧灼感；第3轮询问尿流变细、没力气、尿不尽及滴沥。",
+        "reason": "医生在对话的前三轮详细询问了排尿症状的各个维度，包括频率、痛感及排尿困难程度。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮询问会阴部、小腹坠胀疼痛；第9轮询问腰部、大腿根部（腹股沟）或睾丸酸痛。",
+        "reason": "医生覆盖了前列腺炎常见的多个疼痛部位，询问非常全面。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第8轮医生询问：“你最近有没有出现过发烧、怕冷或者全身乏力的情况？”",
+        "reason": "医生明确询问了全身感染症状，以排除急性炎症。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第10轮医生询问：“你有没有发现过尿里带血，或者精液里有血丝的情况？”",
+        "reason": "医生明确询问了血尿和血精等危险信号。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮医生询问：“尿道口有没有发现过白色的粘稠分泌物，也就是常说的‘滴白’现象？”",
+        "reason": "医生准确询问了前列腺炎特有的滴白现象，有助于鉴别诊断。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第1轮提到药快到了，第8轮询问了其他药物，但未询问既往服用该药的疗效或不良反应。",
+        "reason": "医生虽然知道患者在等药，但没有评估该药之前的治疗效果或是否有副作用，这对续药决策很重要。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R007",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮询问饮食（酒、辛辣）；第6轮询问久坐、骑车、熬夜；第10轮询问烟酒习惯。",
+        "reason": "医生对生活习惯的询问非常详尽，涵盖了饮食、职业习惯和嗜好。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第7轮询问了之前的诊断和检查，但未询问是否有反复尿路感染、结石或手术史。",
+        "reason": "医生仅关注了本次疾病的既往检查，忽略了可能导致复发的其他泌尿系病史。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R009",
+        "category": "伴随症状",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮医生询问射精疼痛、勃起功能及持久度。",
+        "reason": "医生主动询问了性功能相关的伴随症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第7轮医生询问：“有没有做过相关的检查，比如前列腺B超、前列腺液常规或者尿常规？”",
+        "reason": "医生明确询问了诊断前列腺炎的关键辅助检查。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮医生通过开放式提问引导患者详细描述了小腹坠胀和尿频的主诉。",
+        "reason": "医生在第一轮就成功引导患者说出核心症状。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第1-3轮、第5轮、第9轮分别从排尿、疼痛部位、性功能、放射痛等多个角度刻画症状。",
+        "reason": "症状刻画非常细腻，符合临床问诊深度。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "第8轮询问发热怕冷，第10轮询问血尿血精。",
+        "reason": "全面覆盖了前列腺炎相关的急症和严重并发症信号。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "第4轮询问滴白，第5轮询问性功能，第9轮询问心理焦虑状态。",
+        "reason": "通过分泌物、性功能和心理状态的询问，有效进行了鉴别和分类。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 1,
+        "evidence": "第7轮询问了既往诊断和检查，但遗漏了结石、手术史等风险因素。",
+        "reason": "部分覆盖了既往就医情况，但对特定风险病史询问不足。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 2,
+        "evidence": "第7轮询问药物过敏，第8轮询问近期用药情况。",
+        "reason": "明确覆盖了过敏史和当前用药史。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "第4、6、10轮详细询问了饮食、久坐、熬夜、烟酒等生活方式。",
+        "reason": "社会生活史询问非常全面，对前列腺炎的诱因挖掘充分。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "第7轮明确询问了B超、前列腺液和尿常规检查结果。",
+        "reason": "准确覆盖了必要的临床检查信息。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "医生在第9轮敏锐捕捉到患者提到的“压力大”，并进一步询问情绪状态和焦虑感；问诊过程中对疼痛部位的询问非常细致（如大腿根、睾丸），安抚了敏感型患者。",
+      "reason": "医生不仅关注躯体症状，还关注了敏感型患者常见的心理焦虑，沟通方式细致且具有同理心。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者描述症状时使用了“热辣辣”、“滴滴答答”、“心烦意乱”、“压力挺大”等感性且细腻的词汇，并对医生的追问给出了非常具体的反馈。",
+      "reason": "患者表现出对症状的高度关注和因病产生的焦虑感，完全符合症状敏感型人格。"
+    },
+    "major_missed_items": [
+      "未询问既往服用前列舒通胶囊的具体疗效及副作用。",
+      "未询问泌尿系结石、手术史或反复尿路感染史。"
+    ],
+    "strengths": [
+      "症状询问极其详尽，覆盖了排尿、疼痛、性功能、放射痛等全方位信息。",
+      "生活方式诱因挖掘充分，包括饮食、职业习惯、睡眠和烟酒。",
+      "关注患者心理状态，体现了生物-心理-社会医学模式。"
+    ],
+    "weaknesses": [
+      "对续药患者缺乏对原药疗效的评估。",
+      "既往病史（如结石、手术）的排查不够深入。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

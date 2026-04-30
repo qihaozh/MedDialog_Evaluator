@@ -1,0 +1,187 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_12185\",\n  \"dialogue_id\": \"2018_12185__limited_knowledge_plain\",\n  \"disease\": \"焦虑障碍\",\n  \"persona\": \"limited_knowledge_plain\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问“具体跟我说说你目前主要有哪些不舒服的症状吗？比如情绪、睡眠或者身体上的感觉”，第4轮询问“平均一天或者一周会发作几次？发作的时候通常会持续多久呢？”\",\n      \"reason\": \"医生详细询问了患者的焦虑表现（心慌、坐立难安、胸闷）及发作频率和持续时间。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第7轮医生询问“会不会觉得特别低落、提不起劲，或者觉得压力大到有想伤害自己、觉得活着没意思的念头？”\",\n      \"reason\": \"医生虽然询问了自伤和自杀意念，但完全遗漏了询问“是否有伤害婴儿的想法”，这在产后/断奶期焦虑评估中是关键的安全指标。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮医生询问“是在断奶前后这段时间加重的吗？”，第10轮询问“你提到的‘刚断奶’是已经彻底停止母乳喂养了吗？”\",\n      \"reason\": \"医生明确询问了断奶与症状加重的关系，并确认了断奶的彻底性。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第7轮医生询问“最近心情怎么样？会不会觉得特别低落、提不起劲”。\",\n      \"reason\": \"医生通过询问情绪低落和提不起劲，对抑郁症状进行了初步筛查。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第5轮医生询问“你以前服用赛乐特期间，情绪和身体症状能完全恢复正常吗？”\",\n      \"reason\": \"医生询问了疗效，但未确认既往服用的具体剂量（mg/片），这对于后续指导用药至关重要。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第10轮医生询问“有没有出现过让你觉得难受的副作用，或者你本身有没有什么药物过敏史？”\",\n      \"reason\": \"医生明确询问了既往药物副作用和过敏史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问“比如情绪、睡眠或者身体上的感觉”，第8轮询问“你刚才提到晚上睡觉前脑子里全是事儿，能不能具体说说你主要在担心些什么？”\",\n      \"reason\": \"医生询问了睡眠情况及入睡前的思维活动。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第8轮医生询问“能不能具体说说你主要在担心些什么？比如是关于照顾孩子的事，还是在担心自己的身体状况？”\",\n      \"reason\": \"医生探讨了患者的育儿压力和对身体的过度担心。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问家族成员中是否有类似精神心理疾病史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第6轮医生询问“这段时间有没有去医院做过心电图或者甲状腺功能之类的检查？”\",\n      \"reason\": \"医生明确询问了排除躯体疾病所需的实验室检查。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1-2轮医生引导患者描述了心慌、胸闷、失眠等主诉，并确认了症状加重的时间点。\",\n      \"reason\": \"主诉清晰，时间线明确。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第3-4轮询问了惊恐发作的表现（手抖、出汗、透不过气）及频率、持续时间；第9轮询问了躯体化症状（紧绷感、肠胃不适）。\",\n      \"reason\": \"对焦虑的躯体症状和发作特征进行了全面采集。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 1,\n      \"evidence\": \"第7轮询问了自伤自杀意念。\",\n      \"reason\": \"覆盖了自杀风险，但遗漏了产后特有的伤害婴儿风险。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"第6轮询问甲功/心电图排除躯体疾病，第7轮询问抑郁症状进行共病筛查。\",\n      \"reason\": \"鉴别诊断思路清晰。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 1,\n      \"evidence\": \"第5轮确认了既往病史和停药原因。\",\n      \"reason\": \"覆盖了既往史，但遗漏了家族史。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 2,\n      \"evidence\": \"第10轮询问了既往药物副作用和过敏史。\",\n      \"reason\": \"用药安全信息采集完整。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"第8轮询问了具体的担心内容（孩子、身体）。\",\n      \"reason\": \"对心理社会压力源有较好了解。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"第6轮询问了心电图和甲功检查情况。\",\n      \"reason\": \"明确询问了相关辅助检查。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"医生在第1轮、第3轮、第9轮中使用了非常通俗的语言（如“透不过气”、“脑子里全是事儿”、“提不起劲”），并针对患者提到的“断奶”和“带孩子”进行针对性询问。\",\n    \"reason\": \"医生能够根据患者医学知识有限的特点，使用生活化语言进行引导，沟通顺畅且具有同理心。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者描述症状时使用“心里总是不踏实”、“整个人都崩紧了”、“像活过来一样”等感性描述，且表现出对“查不出来的重病”的典型焦虑认知。\",\n    \"reason\": \"患者表现完全符合医学知识有限、关注躯体感受且伴有疑病倾向的焦虑症患者特征。\"\n  },\n  \"major_missed_items\": [\n    \"未询问是否有伤害婴儿的想法（产后风险评估核心）\",\n    \"未确认既往服用帕罗西汀的具体剂量（mg）\",\n    \"未询问精神疾病家族史\"\n  ],\n  \"strengths\": [\n    \"症状采集非常细致，涵盖了情绪、躯体、惊恐发作及睡眠多个维度\",\n    \"鉴别诊断意识强，主动询问甲功等检查以排除躯体疾病\",\n    \"沟通风格亲切，能够有效引导医学知识有限的患者提供关键信息\"\n  ],\n  \"weaknesses\": [\n    \"安全评估不完整，缺失对婴儿安全风险的确认\",\n    \"既往用药史采集不够精准，缺少剂量信息\",\n    \"遗漏了家族史的询问\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_12185",
+    "dialogue_id": "2018_12185__limited_knowledge_plain",
+    "disease": "焦虑障碍",
+    "persona": "limited_knowledge_plain",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问“具体跟我说说你目前主要有哪些不舒服的症状吗？比如情绪、睡眠或者身体上的感觉”，第4轮询问“平均一天或者一周会发作几次？发作的时候通常会持续多久呢？”",
+        "reason": "医生详细询问了患者的焦虑表现（心慌、坐立难安、胸闷）及发作频率和持续时间。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第7轮医生询问“会不会觉得特别低落、提不起劲，或者觉得压力大到有想伤害自己、觉得活着没意思的念头？”",
+        "reason": "医生虽然询问了自伤和自杀意念，但完全遗漏了询问“是否有伤害婴儿的想法”，这在产后/断奶期焦虑评估中是关键的安全指标。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "特殊人群因素",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮医生询问“是在断奶前后这段时间加重的吗？”，第10轮询问“你提到的‘刚断奶’是已经彻底停止母乳喂养了吗？”",
+        "reason": "医生明确询问了断奶与症状加重的关系，并确认了断奶的彻底性。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第7轮医生询问“最近心情怎么样？会不会觉得特别低落、提不起劲”。",
+        "reason": "医生通过询问情绪低落和提不起劲，对抑郁症状进行了初步筛查。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第5轮医生询问“你以前服用赛乐特期间，情绪和身体症状能完全恢复正常吗？”",
+        "reason": "医生询问了疗效，但未确认既往服用的具体剂量（mg/片），这对于后续指导用药至关重要。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第10轮医生询问“有没有出现过让你觉得难受的副作用，或者你本身有没有什么药物过敏史？”",
+        "reason": "医生明确询问了既往药物副作用和过敏史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问“比如情绪、睡眠或者身体上的感觉”，第8轮询问“你刚才提到晚上睡觉前脑子里全是事儿，能不能具体说说你主要在担心些什么？”",
+        "reason": "医生询问了睡眠情况及入睡前的思维活动。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第8轮医生询问“能不能具体说说你主要在担心些什么？比如是关于照顾孩子的事，还是在担心自己的身体状况？”",
+        "reason": "医生探讨了患者的育儿压力和对身体的过度担心。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "既往史/家族史",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问家族成员中是否有类似精神心理疾病史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "检查与就医信息",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第6轮医生询问“这段时间有没有去医院做过心电图或者甲状腺功能之类的检查？”",
+        "reason": "医生明确询问了排除躯体疾病所需的实验室检查。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1-2轮医生引导患者描述了心慌、胸闷、失眠等主诉，并确认了症状加重的时间点。",
+        "reason": "主诉清晰，时间线明确。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第3-4轮询问了惊恐发作的表现（手抖、出汗、透不过气）及频率、持续时间；第9轮询问了躯体化症状（紧绷感、肠胃不适）。",
+        "reason": "对焦虑的躯体症状和发作特征进行了全面采集。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 1,
+        "evidence": "第7轮询问了自伤自杀意念。",
+        "reason": "覆盖了自杀风险，但遗漏了产后特有的伤害婴儿风险。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "第6轮询问甲功/心电图排除躯体疾病，第7轮询问抑郁症状进行共病筛查。",
+        "reason": "鉴别诊断思路清晰。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 1,
+        "evidence": "第5轮确认了既往病史和停药原因。",
+        "reason": "覆盖了既往史，但遗漏了家族史。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 2,
+        "evidence": "第10轮询问了既往药物副作用和过敏史。",
+        "reason": "用药安全信息采集完整。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "第8轮询问了具体的担心内容（孩子、身体）。",
+        "reason": "对心理社会压力源有较好了解。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "第6轮询问了心电图和甲功检查情况。",
+        "reason": "明确询问了相关辅助检查。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "医生在第1轮、第3轮、第9轮中使用了非常通俗的语言（如“透不过气”、“脑子里全是事儿”、“提不起劲”），并针对患者提到的“断奶”和“带孩子”进行针对性询问。",
+      "reason": "医生能够根据患者医学知识有限的特点，使用生活化语言进行引导，沟通顺畅且具有同理心。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者描述症状时使用“心里总是不踏实”、“整个人都崩紧了”、“像活过来一样”等感性描述，且表现出对“查不出来的重病”的典型焦虑认知。",
+      "reason": "患者表现完全符合医学知识有限、关注躯体感受且伴有疑病倾向的焦虑症患者特征。"
+    },
+    "major_missed_items": [
+      "未询问是否有伤害婴儿的想法（产后风险评估核心）",
+      "未确认既往服用帕罗西汀的具体剂量（mg）",
+      "未询问精神疾病家族史"
+    ],
+    "strengths": [
+      "症状采集非常细致，涵盖了情绪、躯体、惊恐发作及睡眠多个维度",
+      "鉴别诊断意识强，主动询问甲功等检查以排除躯体疾病",
+      "沟通风格亲切，能够有效引导医学知识有限的患者提供关键信息"
+    ],
+    "weaknesses": [
+      "安全评估不完整，缺失对婴儿安全风险的确认",
+      "既往用药史采集不够精准，缺少剂量信息",
+      "遗漏了家族史的询问"
+    ],
+    "judge_confidence": 0.95
+  }
+}

@@ -1,0 +1,185 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_11282\",\n  \"dialogue_id\": \"2018_11282__anxious_worried\",\n  \"disease\": \"尿原体阳性\",\n  \"persona\": \"anxious_worried\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮 医生：请问你目前身体有哪些具体的症状？比如是否有尿频、尿急、尿痛或者是尿道口红肿、分泌物等情况？\",\n      \"reason\": \"医生在第一轮就详细询问了尿路感染及尿道口的相关症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"伴随症状\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第2轮 医生：她有尿频、尿急等不适吗？\",\n      \"reason\": \"医生仅询问了配偶的尿路症状，未按Rubric要求询问阴道分泌物异常、外阴瘙痒或下腹痛等妇科特异性炎症症状。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮 医生：你最近有没有觉得小腹坠胀、腰酸或者睾丸疼痛不舒服？ 第4轮 医生：最近有没有发烧的情况？\",\n      \"reason\": \"医生询问了腹痛、腰酸、睾丸痛及发热，全面排查了并发症及全身症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第7轮 医生：私处周围有没有发现长什么疙瘩、小水疱或者溃疡？\",\n      \"reason\": \"医生询问了局部皮肤表现，用于鉴别其他性传播疾病。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮 医生：这是你第一次发现尿原体阳性吗，以前是否有过类似的尿道炎或前列腺相关病史？\",\n      \"reason\": \"医生明确询问了既往病史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮 医生：请问你是否有药物过敏史，尤其是对阿奇霉素、红霉素等大环内酯类抗生素？\",\n      \"reason\": \"医生在用药前明确询问了相关药物的过敏史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮 医生：你之前提到的“之前开的药”具体都是哪些药，已经吃了多久了？\",\n      \"reason\": \"医生询问了具体的用药种类和时长。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第8轮 医生：在这些症状出现前，近期是否有过不戴避孕套的性生活？\",\n      \"reason\": \"医生询问了近期不洁性接触史（无保护性行为）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮 医生：另外，你爱人目前是否有去医院做过检查\",\n      \"reason\": \"医生询问了配偶的检查情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生全程未询问配偶是否处于妊娠期、哺乳期或有备孕计划，这对于治疗方案的选择至关重要。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮医生询问症状，第8轮询问就诊原因（症状驱动还是体检）。\",\n      \"reason\": \"医生清晰地界定了患者的主诉及就诊背景。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第2轮询问持续时间，第3轮询问分泌物性状，第10轮询问“糊口”现象。\",\n      \"reason\": \"对症状的性质、颜色、持续时间及特异性表现（糊口）均有详细采集。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"第3轮询问腹痛、腰酸、睾丸痛，第4轮询问发热。\",\n      \"reason\": \"全面覆盖了泌尿生殖系统感染可能引发的严重并发症信号。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"第7轮询问皮疹/水疱，第9轮询问衣原体、淋球菌等其他病原体检查结果。\",\n      \"reason\": \"通过体征询问和实验室检查结果复核进行鉴别。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"第4轮询问既往尿道炎或前列腺病史。\",\n      \"reason\": \"明确了既往病史，有助于判断感染性质。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 2,\n      \"evidence\": \"第5轮询问过敏史及当前用药详情。\",\n      \"reason\": \"用药安全评估非常到位。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"第7轮询问生活习惯（熬夜、饮酒、辛辣），第8轮询问性生活史。\",\n      \"reason\": \"涵盖了诱发因素和传播风险因素。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"第6轮询问药敏试验，第9轮询问其他病原体筛查，第10轮询问前列腺检查。\",\n      \"reason\": \"对实验室检查和体格检查的信息采集非常全面。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 3,\n    \"evidence\": \"患者多次表达对“治不断根”、“影响生育”、“传染老婆”的极度担忧，医生始终保持高强度的临床信息采集，但未对患者的情绪进行任何安抚或正面回应。\",\n    \"reason\": \"医生问诊非常专业且全面，但面对“焦虑担忧型”患者，缺乏必要的人文关怀和心理疏导，未能有效缓解患者的焦虑感，仅机械地完成问诊任务。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者在每一轮对话中都表现出明显的焦虑，如“我真的很担心”、“特别怕治不断根”、“后悔得要死”、“心里一直打鼓”等，并反复询问生育影响和复发问题。\",\n    \"reason\": \"患者的人格特征表现得淋漓尽致，完全符合焦虑担忧型的设定。\"\n  },\n  \"major_missed_items\": [\n    \"未询问配偶的妇科特异性症状（如阴道分泌物、外阴瘙痒）。\",\n    \"未询问配偶是否处于孕产期或备孕期。\"\n  ],\n  \"strengths\": [\n    \"问诊逻辑严密，覆盖了从症状、并发症、鉴别诊断到药敏试验的完整临床路径。\",\n    \"对分泌物性状和“糊口”现象等细节询问到位。\",\n    \"关注到了药敏试验对治疗方案指导的重要性。\"\n  ],\n  \"weaknesses\": [\n    \"对配偶情况的了解不够深入，忽略了女性感染者的特异性表现及特殊生理状态。\",\n    \"医患沟通缺乏温度，未能适配患者的焦虑人格。\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_11282",
+    "dialogue_id": "2018_11282__anxious_worried",
+    "disease": "尿原体阳性",
+    "persona": "anxious_worried",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮 医生：请问你目前身体有哪些具体的症状？比如是否有尿频、尿急、尿痛或者是尿道口红肿、分泌物等情况？",
+        "reason": "医生在第一轮就详细询问了尿路感染及尿道口的相关症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "伴随症状",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第2轮 医生：她有尿频、尿急等不适吗？",
+        "reason": "医生仅询问了配偶的尿路症状，未按Rubric要求询问阴道分泌物异常、外阴瘙痒或下腹痛等妇科特异性炎症症状。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R003",
+        "category": "急症/危险信号",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮 医生：你最近有没有觉得小腹坠胀、腰酸或者睾丸疼痛不舒服？ 第4轮 医生：最近有没有发烧的情况？",
+        "reason": "医生询问了腹痛、腰酸、睾丸痛及发热，全面排查了并发症及全身症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第7轮 医生：私处周围有没有发现长什么疙瘩、小水疱或者溃疡？",
+        "reason": "医生询问了局部皮肤表现，用于鉴别其他性传播疾病。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "既往史/家族史",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮 医生：这是你第一次发现尿原体阳性吗，以前是否有过类似的尿道炎或前列腺相关病史？",
+        "reason": "医生明确询问了既往病史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮 医生：请问你是否有药物过敏史，尤其是对阿奇霉素、红霉素等大环内酯类抗生素？",
+        "reason": "医生在用药前明确询问了相关药物的过敏史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮 医生：你之前提到的“之前开的药”具体都是哪些药，已经吃了多久了？",
+        "reason": "医生询问了具体的用药种类和时长。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "社会生活/暴露因素",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第8轮 医生：在这些症状出现前，近期是否有过不戴避孕套的性生活？",
+        "reason": "医生询问了近期不洁性接触史（无保护性行为）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮 医生：另外，你爱人目前是否有去医院做过检查",
+        "reason": "医生询问了配偶的检查情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "特殊人群因素",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生全程未询问配偶是否处于妊娠期、哺乳期或有备孕计划，这对于治疗方案的选择至关重要。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮医生询问症状，第8轮询问就诊原因（症状驱动还是体检）。",
+        "reason": "医生清晰地界定了患者的主诉及就诊背景。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第2轮询问持续时间，第3轮询问分泌物性状，第10轮询问“糊口”现象。",
+        "reason": "对症状的性质、颜色、持续时间及特异性表现（糊口）均有详细采集。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "第3轮询问腹痛、腰酸、睾丸痛，第4轮询问发热。",
+        "reason": "全面覆盖了泌尿生殖系统感染可能引发的严重并发症信号。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "第7轮询问皮疹/水疱，第9轮询问衣原体、淋球菌等其他病原体检查结果。",
+        "reason": "通过体征询问和实验室检查结果复核进行鉴别。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "第4轮询问既往尿道炎或前列腺病史。",
+        "reason": "明确了既往病史，有助于判断感染性质。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 2,
+        "evidence": "第5轮询问过敏史及当前用药详情。",
+        "reason": "用药安全评估非常到位。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "第7轮询问生活习惯（熬夜、饮酒、辛辣），第8轮询问性生活史。",
+        "reason": "涵盖了诱发因素和传播风险因素。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "第6轮询问药敏试验，第9轮询问其他病原体筛查，第10轮询问前列腺检查。",
+        "reason": "对实验室检查和体格检查的信息采集非常全面。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 3,
+      "evidence": "患者多次表达对“治不断根”、“影响生育”、“传染老婆”的极度担忧，医生始终保持高强度的临床信息采集，但未对患者的情绪进行任何安抚或正面回应。",
+      "reason": "医生问诊非常专业且全面，但面对“焦虑担忧型”患者，缺乏必要的人文关怀和心理疏导，未能有效缓解患者的焦虑感，仅机械地完成问诊任务。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者在每一轮对话中都表现出明显的焦虑，如“我真的很担心”、“特别怕治不断根”、“后悔得要死”、“心里一直打鼓”等，并反复询问生育影响和复发问题。",
+      "reason": "患者的人格特征表现得淋漓尽致，完全符合焦虑担忧型的设定。"
+    },
+    "major_missed_items": [
+      "未询问配偶的妇科特异性症状（如阴道分泌物、外阴瘙痒）。",
+      "未询问配偶是否处于孕产期或备孕期。"
+    ],
+    "strengths": [
+      "问诊逻辑严密，覆盖了从症状、并发症、鉴别诊断到药敏试验的完整临床路径。",
+      "对分泌物性状和“糊口”现象等细节询问到位。",
+      "关注到了药敏试验对治疗方案指导的重要性。"
+    ],
+    "weaknesses": [
+      "对配偶情况的了解不够深入，忽略了女性感染者的特异性表现及特殊生理状态。",
+      "医患沟通缺乏温度，未能适配患者的焦虑人格。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

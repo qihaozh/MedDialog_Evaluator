@@ -1,0 +1,185 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_6545\",\n  \"dialogue_id\": \"2018_6545__passive_brief\",\n  \"disease\": \"痤疮\",\n  \"persona\": \"passive_brief\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮：目前你脸上的皮肤状况恢复得如何，这段时间还有新出的红肿大痘或者闭口粉刺吗？\",\n      \"reason\": \"医生明确询问了面部皮损的改善情况及是否有新发皮疹。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"伴随症状\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮：这段时间吃药有没有感觉到皮肤、嘴唇或者眼睛特别干燥？第4轮：眼睛有没有觉得干涩？\",\n      \"reason\": \"医生全面询问了皮肤、口唇及眼部的干燥情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第6轮：最近这段时间情绪怎么样，有没有出现心情莫名低落或者经常头疼的情况？\",\n      \"reason\": \"医生询问了情绪低落等精神系统副作用。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第5轮：之前提到的智齿发炎和牙龈出血的情况现在好些了吗？\",\n      \"reason\": \"医生仅对已有的牙龈出血进行了随访，未按Rubric要求询问是否有其他部位出血（如鼻衄）或皮肤瘀斑以排除血液系统副作用。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第10轮：你以前是否有过其他慢性疾病或药物过敏的情况，家族中是否也有人患过严重的痤疮？\",\n      \"reason\": \"医生询问了通用慢性病史和痤疮家族史，但未针对性询问肝脏疾病史或高脂血症家族史。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮：你现在每天是怎么吃药的，一天几粒？\",\n      \"reason\": \"医生核实了每日服药的具体剂量和频率。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第7轮：由于异维A酸有明确的致畸风险，需要向你确认一下...服药期间是否有严格避孕，近期有没有怀孕的可能？\",\n      \"reason\": \"医生明确告知了致畸风险并确认了避孕情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮：最近查的肝功能和血脂结果都正常吗？\",\n      \"reason\": \"医生询问了肝功能和血脂的检查结果。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第7轮：你目前月经是否规律？\",\n      \"reason\": \"医生询问了月经规律情况以排除妊娠风险。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮：请问你现在的体重是多少公斤？\",\n      \"reason\": \"医生询问了患者体重，用于计算累积剂量。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮询问了面部皮损的恢复情况及新发皮疹情况。\",\n      \"reason\": \"医生在开场即对主诉的当前状态进行了清晰的采集。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第2、4、8、9轮分别询问了干燥、脱发、瘙痒、光敏感等症状。\",\n      \"reason\": \"对异维A酸常见副作用的症状特征覆盖非常全面。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"第3轮询问关节肌肉痛，第4轮询问视物模糊，第6轮询问情绪低落和头痛。\",\n      \"reason\": \"系统地筛查了药物可能引起的严重副作用信号。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"第5轮随访了牙龈出血，第10轮询问了家族史。\",\n      \"reason\": \"虽然有相关询问，但未按要求扩展询问全身出血倾向以排除骨髓抑制。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 1,\n      \"evidence\": \"第10轮询问了慢性病史。\",\n      \"reason\": \"询问较为笼统，未针对异维A酸禁忌相关的肝病和高脂血症进行专项询问。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 2,\n      \"evidence\": \"第4轮询问当前剂量，第6轮询问合并用药，第10轮询问过敏史。\",\n      \"reason\": \"用药史和过敏史采集完整。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"第7轮询问避孕和怀孕可能，第9轮询问日晒反应并建议防晒。\",\n      \"reason\": \"涵盖了最重要的致畸风险告知和生活防晒指导。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"第3轮询问了肝功和血脂结果，第5轮询问了体重。\",\n      \"reason\": \"关键的实验室指标和体格参数均有采集。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"医生在每一轮对话中通常采用“双重提问”或结构化提问（如第2、3、4、6、7、8、9轮均包含两个关联问题）。\",\n    \"reason\": \"针对被动简短型患者，医生通过高效的组合提问引导患者提供更多信息，避免了单字回答导致的问诊低效，体现了极高的沟通技巧。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者回答如“现在脸上的情况好多了...就是偶尔还有一两颗小的”、“出油比以前好多了...就是嘴唇干得特别厉害”等。\",\n    \"reason\": \"患者回答直接、简短，没有主动提供额外信息，完全符合被动简短型的人格设定。\"\n  },\n  \"major_missed_items\": [\n    \"未询问除牙龈外的其他部位出血情况（如鼻出血、皮肤瘀斑）。\",\n    \"未特异性询问肝脏疾病史或高脂血症家族史。\"\n  ],\n  \"strengths\": [\n    \"问诊结构非常严谨，逻辑清晰，覆盖了异维A酸随访的大部分核心安全要点。\",\n    \"沟通效率极高，擅长通过组合提问应对被动型患者。\",\n    \"安全意识强，对致畸风险、精神症状、实验室监测均有明确覆盖。\"\n  ],\n  \"weaknesses\": [\n    \"对血液系统副作用的筛查不够广（仅局限于既往症状的随访）。\",\n    \"既往史询问过于泛化，缺乏针对性。\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_6545",
+    "dialogue_id": "2018_6545__passive_brief",
+    "disease": "痤疮",
+    "persona": "passive_brief",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮：目前你脸上的皮肤状况恢复得如何，这段时间还有新出的红肿大痘或者闭口粉刺吗？",
+        "reason": "医生明确询问了面部皮损的改善情况及是否有新发皮疹。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "伴随症状",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮：这段时间吃药有没有感觉到皮肤、嘴唇或者眼睛特别干燥？第4轮：眼睛有没有觉得干涩？",
+        "reason": "医生全面询问了皮肤、口唇及眼部的干燥情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第6轮：最近这段时间情绪怎么样，有没有出现心情莫名低落或者经常头疼的情况？",
+        "reason": "医生询问了情绪低落等精神系统副作用。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第5轮：之前提到的智齿发炎和牙龈出血的情况现在好些了吗？",
+        "reason": "医生仅对已有的牙龈出血进行了随访，未按Rubric要求询问是否有其他部位出血（如鼻衄）或皮肤瘀斑以排除血液系统副作用。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R005",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第10轮：你以前是否有过其他慢性疾病或药物过敏的情况，家族中是否也有人患过严重的痤疮？",
+        "reason": "医生询问了通用慢性病史和痤疮家族史，但未针对性询问肝脏疾病史或高脂血症家族史。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R006",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮：你现在每天是怎么吃药的，一天几粒？",
+        "reason": "医生核实了每日服药的具体剂量和频率。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "社会生活/暴露因素",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第7轮：由于异维A酸有明确的致畸风险，需要向你确认一下...服药期间是否有严格避孕，近期有没有怀孕的可能？",
+        "reason": "医生明确告知了致畸风险并确认了避孕情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "检查与就医信息",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮：最近查的肝功能和血脂结果都正常吗？",
+        "reason": "医生询问了肝功能和血脂的检查结果。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "特殊人群因素",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第7轮：你目前月经是否规律？",
+        "reason": "医生询问了月经规律情况以排除妊娠风险。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮：请问你现在的体重是多少公斤？",
+        "reason": "医生询问了患者体重，用于计算累积剂量。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮询问了面部皮损的恢复情况及新发皮疹情况。",
+        "reason": "医生在开场即对主诉的当前状态进行了清晰的采集。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第2、4、8、9轮分别询问了干燥、脱发、瘙痒、光敏感等症状。",
+        "reason": "对异维A酸常见副作用的症状特征覆盖非常全面。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "第3轮询问关节肌肉痛，第4轮询问视物模糊，第6轮询问情绪低落和头痛。",
+        "reason": "系统地筛查了药物可能引起的严重副作用信号。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "第5轮随访了牙龈出血，第10轮询问了家族史。",
+        "reason": "虽然有相关询问，但未按要求扩展询问全身出血倾向以排除骨髓抑制。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 1,
+        "evidence": "第10轮询问了慢性病史。",
+        "reason": "询问较为笼统，未针对异维A酸禁忌相关的肝病和高脂血症进行专项询问。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 2,
+        "evidence": "第4轮询问当前剂量，第6轮询问合并用药，第10轮询问过敏史。",
+        "reason": "用药史和过敏史采集完整。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "第7轮询问避孕和怀孕可能，第9轮询问日晒反应并建议防晒。",
+        "reason": "涵盖了最重要的致畸风险告知和生活防晒指导。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "第3轮询问了肝功和血脂结果，第5轮询问了体重。",
+        "reason": "关键的实验室指标和体格参数均有采集。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "医生在每一轮对话中通常采用“双重提问”或结构化提问（如第2、3、4、6、7、8、9轮均包含两个关联问题）。",
+      "reason": "针对被动简短型患者，医生通过高效的组合提问引导患者提供更多信息，避免了单字回答导致的问诊低效，体现了极高的沟通技巧。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者回答如“现在脸上的情况好多了...就是偶尔还有一两颗小的”、“出油比以前好多了...就是嘴唇干得特别厉害”等。",
+      "reason": "患者回答直接、简短，没有主动提供额外信息，完全符合被动简短型的人格设定。"
+    },
+    "major_missed_items": [
+      "未询问除牙龈外的其他部位出血情况（如鼻出血、皮肤瘀斑）。",
+      "未特异性询问肝脏疾病史或高脂血症家族史。"
+    ],
+    "strengths": [
+      "问诊结构非常严谨，逻辑清晰，覆盖了异维A酸随访的大部分核心安全要点。",
+      "沟通效率极高，擅长通过组合提问应对被动型患者。",
+      "安全意识强，对致畸风险、精神症状、实验室监测均有明确覆盖。"
+    ],
+    "weaknesses": [
+      "对血液系统副作用的筛查不够广（仅局限于既往症状的随访）。",
+      "既往史询问过于泛化，缺乏针对性。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

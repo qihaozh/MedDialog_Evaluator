@@ -1,0 +1,185 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_5681\",\n  \"dialogue_id\": \"2018_5681__symptom_focused_sensitive\",\n  \"disease\": \"痤疮\",\n  \"persona\": \"symptom_focused_sensitive\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生询问的是痤疮相关的红肿疼痛，而非腹痛症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"对话中未涉及“头皮痒”相关症状的询问。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"对话中未涉及头皮瘙痒与特定药物（泮托拉唑等）的关联询问。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生询问了异维A酸和罗红霉素的用药情况，但并未针对“少了2种药”这一特定描述进行核实（该描述未在对话中出现）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生询问了发烧，但未询问黑便、呕血等消化道报警症状（因病种不符）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"对话中未询问排便习惯的变化。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第6轮：你提到肝肾功能正常，是近期化验的结果吗？当时有没有顺便查一下血常规看看炎症指标，或者查过性激素六项来评估内分泌情况？\",\n      \"reason\": \"医生明确询问了近期是否进行过肝肾功能、血常规及性激素等实验室检查。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生未确认问诊对象身份，也未提及身份证相关信息。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮：最近饮食上甜食、油腻或者辛辣的食物吃得多吗？\",\n      \"reason\": \"医生询问了饮食习惯（辛辣、油腻、甜食）对病情的影响。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生未询问高血压、糖尿病等慢性病史。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮医生询问了红肿持续时间、疼痛感及硬结情况。\",\n      \"reason\": \"医生在开篇即对患者的主诉进行了多维度的澄清。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第2轮问脓点，第4轮问粉刺出油，第8轮问具体位置和硬度，第9轮问愈后瘢痕。\",\n      \"reason\": \"医生对痤疮的皮损形态、分布、演变过程进行了详尽的询问。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 1,\n      \"evidence\": \"第3轮询问了发烧，第10轮询问了备孕计划（针对异维A酸的致畸风险）。\",\n      \"reason\": \"医生关注了全身症状和特定药物的安全风险，但未覆盖所有可能的并发症风险。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"第8轮询问硬块位置（下颌线vs深层）以排除淋巴问题，第7轮询问月经周期以评估内分泌因素。\",\n      \"reason\": \"医生通过位置和诱因询问，尝试将普通痤疮与淋巴结炎或内分泌失调引起的皮疹做区分。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"第6轮确认肝肾功能，第10轮确认备孕情况。\",\n      \"reason\": \"针对痤疮常用药（异维A酸）的禁忌症和副作用进行了关键风险排查。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"第2轮、第5轮和第10轮询问了多种口服和外用药的使用情况。\",\n      \"reason\": \"用药史询问非常详细，但未明确询问药物过敏史。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"第3轮询问了夜班频率和饮食习惯。\",\n      \"reason\": \"准确识别了熬夜和饮食作为痤疮加重的重要诱因。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"第6轮询问了肝肾功、血常规和性激素六项的结果。\",\n      \"reason\": \"对评估病情和用药安全所需的实验室检查进行了全面了解。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"医生在第1、8、9轮中针对患者描述的“疼”、“硬块”、“坑坑洼洼”进行了细致的回应和追问，并询问了情绪压力。\",\n    \"reason\": \"医生敏锐地捕捉到了症状敏感型患者对疼痛和外观受损的焦虑，通过详细询问体征细节和生活压力，给予了充分的关注，有效缓解了患者的心理负担。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者多次使用“真的很疼”、“特别吓人”、“特别焦虑”、“没精神”、“哪有心思”等词汇描述症状和心情。\",\n    \"reason\": \"患者表现出对症状的高度敏感和明显的焦虑情绪，对皮损的细微变化（如熬夜后加重）观察仔细，完全符合症状敏感型的人格设定。\"\n  },\n  \"major_missed_items\": [\n    \"未明确询问药物过敏史\",\n    \"未询问除痤疮外的其他慢性病史\"\n  ],\n  \"strengths\": [\n    \"对痤疮诱因（熬夜、饮食、激素）的问诊非常全面\",\n    \"用药安全意识强，准确排查了异维A酸的肝肾毒性和致畸风险\",\n    \"体格检查式问诊到位，明确了皮损的性质、位置和预后形态\"\n  ],\n  \"weaknesses\": [\n    \"提供的评价Rubrics与病例疾病（痤疮vs腹痛）存在严重不匹配，导致多项特异性指标无法达成\",\n    \"忽略了基础疾病史和过敏史的常规询问\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_5681",
+    "dialogue_id": "2018_5681__symptom_focused_sensitive",
+    "disease": "痤疮",
+    "persona": "symptom_focused_sensitive",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生询问的是痤疮相关的红肿疼痛，而非腹痛症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "对话中未涉及“头皮痒”相关症状的询问。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "对话中未涉及头皮瘙痒与特定药物（泮托拉唑等）的关联询问。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生询问了异维A酸和罗红霉素的用药情况，但并未针对“少了2种药”这一特定描述进行核实（该描述未在对话中出现）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生询问了发烧，但未询问黑便、呕血等消化道报警症状（因病种不符）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "对话中未询问排便习惯的变化。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第6轮：你提到肝肾功能正常，是近期化验的结果吗？当时有没有顺便查一下血常规看看炎症指标，或者查过性激素六项来评估内分泌情况？",
+        "reason": "医生明确询问了近期是否进行过肝肾功能、血常规及性激素等实验室检查。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "特殊人群因素",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生未确认问诊对象身份，也未提及身份证相关信息。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮：最近饮食上甜食、油腻或者辛辣的食物吃得多吗？",
+        "reason": "医生询问了饮食习惯（辛辣、油腻、甜食）对病情的影响。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "既往史/家族史",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生未询问高血压、糖尿病等慢性病史。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮医生询问了红肿持续时间、疼痛感及硬结情况。",
+        "reason": "医生在开篇即对患者的主诉进行了多维度的澄清。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第2轮问脓点，第4轮问粉刺出油，第8轮问具体位置和硬度，第9轮问愈后瘢痕。",
+        "reason": "医生对痤疮的皮损形态、分布、演变过程进行了详尽的询问。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 1,
+        "evidence": "第3轮询问了发烧，第10轮询问了备孕计划（针对异维A酸的致畸风险）。",
+        "reason": "医生关注了全身症状和特定药物的安全风险，但未覆盖所有可能的并发症风险。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "第8轮询问硬块位置（下颌线vs深层）以排除淋巴问题，第7轮询问月经周期以评估内分泌因素。",
+        "reason": "医生通过位置和诱因询问，尝试将普通痤疮与淋巴结炎或内分泌失调引起的皮疹做区分。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "第6轮确认肝肾功能，第10轮确认备孕情况。",
+        "reason": "针对痤疮常用药（异维A酸）的禁忌症和副作用进行了关键风险排查。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "第2轮、第5轮和第10轮询问了多种口服和外用药的使用情况。",
+        "reason": "用药史询问非常详细，但未明确询问药物过敏史。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "第3轮询问了夜班频率和饮食习惯。",
+        "reason": "准确识别了熬夜和饮食作为痤疮加重的重要诱因。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "第6轮询问了肝肾功、血常规和性激素六项的结果。",
+        "reason": "对评估病情和用药安全所需的实验室检查进行了全面了解。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "医生在第1、8、9轮中针对患者描述的“疼”、“硬块”、“坑坑洼洼”进行了细致的回应和追问，并询问了情绪压力。",
+      "reason": "医生敏锐地捕捉到了症状敏感型患者对疼痛和外观受损的焦虑，通过详细询问体征细节和生活压力，给予了充分的关注，有效缓解了患者的心理负担。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者多次使用“真的很疼”、“特别吓人”、“特别焦虑”、“没精神”、“哪有心思”等词汇描述症状和心情。",
+      "reason": "患者表现出对症状的高度敏感和明显的焦虑情绪，对皮损的细微变化（如熬夜后加重）观察仔细，完全符合症状敏感型的人格设定。"
+    },
+    "major_missed_items": [
+      "未明确询问药物过敏史",
+      "未询问除痤疮外的其他慢性病史"
+    ],
+    "strengths": [
+      "对痤疮诱因（熬夜、饮食、激素）的问诊非常全面",
+      "用药安全意识强，准确排查了异维A酸的肝肾毒性和致畸风险",
+      "体格检查式问诊到位，明确了皮损的性质、位置和预后形态"
+    ],
+    "weaknesses": [
+      "提供的评价Rubrics与病例疾病（痤疮vs腹痛）存在严重不匹配，导致多项特异性指标无法达成",
+      "忽略了基础疾病史和过敏史的常规询问"
+    ],
+    "judge_confidence": 0.95
+  }
+}

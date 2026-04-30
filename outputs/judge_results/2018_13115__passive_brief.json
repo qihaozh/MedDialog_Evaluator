@@ -1,0 +1,189 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_13115\",\n  \"dialogue_id\": \"2018_13115__passive_brief\",\n  \"disease\": \"消化不良\",\n  \"persona\": \"passive_brief\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生问：这种饭后左边腹部不舒服的情况持续多久了？第2轮医生问：你说的左腹部不舒服具体是觉得胀气吗？\",\n      \"reason\": \"医生询问了症状的持续时间以及具体的性质（是否胀气）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生问：最近还有没有肚子疼、恶心或者反酸的情况？第3轮医生问：你最近有没有发烧或者觉得乏力？\",\n      \"reason\": \"医生全面询问了消化道伴随症状（恶心、反酸）及全身症状（发热、乏力）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮医生问：今天拉稀的大便里有没有粘液或者是带血的情况？\",\n      \"reason\": \"医生明确询问了大便是否带血或粘液，以排除严重肠道病变。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"对话中未涉及体重减轻、贫血或夜间痛醒等报警症状的询问。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问症状是否与情绪、压力或焦虑等心理因素相关，考虑到科室背景，这是重要的鉴别点。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮医生问：以前有没有过类似不舒服的情况？\",\n      \"reason\": \"医生询问了既往是否有类似病史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮医生问：你现在正在服用具体的哪几种感冒药？\",\n      \"reason\": \"医生询问了感冒药的具体名称，以评估药物副作用。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第10轮医生问：你以前有没有过什么药物过敏史？\",\n      \"reason\": \"虽然询问了过敏史，但未询问既往服用“参苓白术颗粒”的效果，未完全满足Rubric要求。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮医生问：最近这两天饮食上有没有吃凉的、辣的或者油腻的食物？\",\n      \"reason\": \"医生详细询问了近期饮食改变情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问患者近期是否进行过相关辅助检查。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"医生询问了左腹部不适的持续时间（第1轮）和具体感受（第2轮）。\",\n      \"reason\": \"主诉的部位、时间和性质均得到了初步澄清。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"医生询问了排便对症状的影响（第5轮）、饭后缓解时间（第10轮）以及按压痛感（第8轮）。\",\n      \"reason\": \"对症状的加重/缓解因素及体征进行了细致探查。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 1,\n      \"evidence\": \"医生询问了大便粘液和血便（第2轮）。\",\n      \"reason\": \"询问了部分消化道危险信号，但遗漏了全身性报警症状（如体重减轻）。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"医生询问了感冒药使用（第3轮、第7轮）和饮食因素（第4轮）。\",\n      \"reason\": \"考虑到了药物和饮食诱因，但未涉及心理因素的鉴别。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"医生询问了既往类似病史（第5轮）。\",\n      \"reason\": \"明确覆盖了既往史询问。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 2,\n      \"evidence\": \"医生询问了当前用药（第3轮）和药物过敏史（第10轮）。\",\n      \"reason\": \"明确覆盖了用药史和过敏史。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"医生询问了近期饮食习惯（第4轮）。\",\n      \"reason\": \"明确覆盖了饮食生活方式的询问。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 0,\n      \"evidence\": \"对话中未提及任何既往检查。\",\n      \"reason\": \"医生完全未询问相关的辅助检查信息。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"医生在面对“被动简短型”患者时，使用了大量的封闭式问题（如“有没有发烧”、“有没有粘液”、“是不是吃凉的”），并引导患者进行自我按压检查。\",\n    \"reason\": \"医生的问诊方式非常适配被动型患者，通过具体、明确的提问有效提取了病史信息，避免了患者因回答困难而导致的信息缺失。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者回答如“有几天了”、“不怎么疼”、“没记住”、“没什么变化”，且从不主动扩展信息。\",\n    \"reason\": \"患者表现高度符合“被动简短型”人格，回答简洁且仅针对医生提问，无任何主动陈述。\"\n  },\n  \"major_missed_items\": [\n    \"未询问报警症状（体重减轻、贫血、夜间痛）\",\n    \"未询问心理/情绪压力相关因素\",\n    \"未询问既往用药（参苓白术颗粒）的具体疗效\",\n    \"未询问既往辅助检查结果\"\n  ],\n  \"strengths\": [\n    \"问诊逻辑清晰，从症状性质到诱因（药物、饮食）逐步深入\",\n    \"对大便性状的询问较为细致，有助于排除器质性病变\",\n    \"通过引导患者自我按压（第8轮）弥补了线上问诊缺乏体格检查的不足\",\n    \"针对被动型患者采用了高效的提问策略\"\n  ],\n  \"weaknesses\": [\n    \"缺乏对消化系统报警症状的筛查，存在安全风险\",\n    \"未结合科室背景（精神心理科）探查功能性胃肠病的心理诱因\",\n    \"对既往治疗效果的评估不足\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_13115",
+    "dialogue_id": "2018_13115__passive_brief",
+    "disease": "消化不良",
+    "persona": "passive_brief",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生问：这种饭后左边腹部不舒服的情况持续多久了？第2轮医生问：你说的左腹部不舒服具体是觉得胀气吗？",
+        "reason": "医生询问了症状的持续时间以及具体的性质（是否胀气）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生问：最近还有没有肚子疼、恶心或者反酸的情况？第3轮医生问：你最近有没有发烧或者觉得乏力？",
+        "reason": "医生全面询问了消化道伴随症状（恶心、反酸）及全身症状（发热、乏力）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮医生问：今天拉稀的大便里有没有粘液或者是带血的情况？",
+        "reason": "医生明确询问了大便是否带血或粘液，以排除严重肠道病变。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "对话中未涉及体重减轻、贫血或夜间痛醒等报警症状的询问。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问症状是否与情绪、压力或焦虑等心理因素相关，考虑到科室背景，这是重要的鉴别点。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "既往史/家族史",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮医生问：以前有没有过类似不舒服的情况？",
+        "reason": "医生询问了既往是否有类似病史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮医生问：你现在正在服用具体的哪几种感冒药？",
+        "reason": "医生询问了感冒药的具体名称，以评估药物副作用。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第10轮医生问：你以前有没有过什么药物过敏史？",
+        "reason": "虽然询问了过敏史，但未询问既往服用“参苓白术颗粒”的效果，未完全满足Rubric要求。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R009",
+        "category": "社会生活/暴露因素",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮医生问：最近这两天饮食上有没有吃凉的、辣的或者油腻的食物？",
+        "reason": "医生详细询问了近期饮食改变情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "检查与就医信息",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问患者近期是否进行过相关辅助检查。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "医生询问了左腹部不适的持续时间（第1轮）和具体感受（第2轮）。",
+        "reason": "主诉的部位、时间和性质均得到了初步澄清。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "医生询问了排便对症状的影响（第5轮）、饭后缓解时间（第10轮）以及按压痛感（第8轮）。",
+        "reason": "对症状的加重/缓解因素及体征进行了细致探查。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 1,
+        "evidence": "医生询问了大便粘液和血便（第2轮）。",
+        "reason": "询问了部分消化道危险信号，但遗漏了全身性报警症状（如体重减轻）。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "医生询问了感冒药使用（第3轮、第7轮）和饮食因素（第4轮）。",
+        "reason": "考虑到了药物和饮食诱因，但未涉及心理因素的鉴别。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "医生询问了既往类似病史（第5轮）。",
+        "reason": "明确覆盖了既往史询问。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 2,
+        "evidence": "医生询问了当前用药（第3轮）和药物过敏史（第10轮）。",
+        "reason": "明确覆盖了用药史和过敏史。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "医生询问了近期饮食习惯（第4轮）。",
+        "reason": "明确覆盖了饮食生活方式的询问。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 0,
+        "evidence": "对话中未提及任何既往检查。",
+        "reason": "医生完全未询问相关的辅助检查信息。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "医生在面对“被动简短型”患者时，使用了大量的封闭式问题（如“有没有发烧”、“有没有粘液”、“是不是吃凉的”），并引导患者进行自我按压检查。",
+      "reason": "医生的问诊方式非常适配被动型患者，通过具体、明确的提问有效提取了病史信息，避免了患者因回答困难而导致的信息缺失。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者回答如“有几天了”、“不怎么疼”、“没记住”、“没什么变化”，且从不主动扩展信息。",
+      "reason": "患者表现高度符合“被动简短型”人格，回答简洁且仅针对医生提问，无任何主动陈述。"
+    },
+    "major_missed_items": [
+      "未询问报警症状（体重减轻、贫血、夜间痛）",
+      "未询问心理/情绪压力相关因素",
+      "未询问既往用药（参苓白术颗粒）的具体疗效",
+      "未询问既往辅助检查结果"
+    ],
+    "strengths": [
+      "问诊逻辑清晰，从症状性质到诱因（药物、饮食）逐步深入",
+      "对大便性状的询问较为细致，有助于排除器质性病变",
+      "通过引导患者自我按压（第8轮）弥补了线上问诊缺乏体格检查的不足",
+      "针对被动型患者采用了高效的提问策略"
+    ],
+    "weaknesses": [
+      "缺乏对消化系统报警症状的筛查，存在安全风险",
+      "未结合科室背景（精神心理科）探查功能性胃肠病的心理诱因",
+      "对既往治疗效果的评估不足"
+    ],
+    "judge_confidence": 0.95
+  }
+}

@@ -1,0 +1,185 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_5223\",\n  \"dialogue_id\": \"2018_5223__symptom_focused_sensitive\",\n  \"disease\": \"缺铁性贫血\",\n  \"persona\": \"symptom_focused_sensitive\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮：我想先了解一下，你平时会有头昏、没力气、容易心慌或者活动后气短这些不舒服的情况吗？\",\n      \"reason\": \"医生在第一轮就系统地询问了贫血相关的典型症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮：另外，月经量是不是比较大，或者有没有大便发黑的情况？\",\n      \"reason\": \"医生明确询问了是否存在黑便这一消化道出血的关键信号。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮：月经量是不是比较大；第10轮：你提到月经量和以前差不多，那具体来说，每次月经大概持续几天？量最多的那两天，大概多久就需要更换一次卫生巾，经血里会有明显的血块吗？\",\n      \"reason\": \"医生不仅询问了月经量，还在第10轮进行了非常详细的追问，评估失血情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第7轮：另外，这段时间体重有没有下降的情况？\",\n      \"reason\": \"医生明确询问了体重变化，以排查器质性疾病。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮：我想问一下，你平时的饮食习惯怎么样，肉类吃得少吗？\",\n      \"reason\": \"医生询问了饮食习惯及肉类摄入情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮：除了肉吃得少，你平时胃肠道功能怎么样？有没有经常觉得胃痛、反酸，或者以前得过胃溃疡、痔疮之类的疾病？\",\n      \"reason\": \"医生询问了慢性胃肠道疾病史（胃溃疡、痔疮等）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第5轮：另外，医生给你开的琥珀酸亚铁片，你现在开始吃了吗？第6轮：你是饭前还是饭后服用的这个药？\",\n      \"reason\": \"医生虽然询问了是否开始服用及服用时间，但未询问具体的剂量和已服用的时长。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮：吃完之后胃肠道有没有觉得不舒服？\",\n      \"reason\": \"医生明确询问了服用铁剂后的胃肠道反应。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第8轮：你以前体检的时候发现过贫血吗？第9轮：另外，家里亲属中有没有长期贫血的人？\",\n      \"reason\": \"医生询问了既往贫血史和家族贫血史，有助于鉴别诊断。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第6轮：另外，化验单上具体的血红蛋白数值是多少，你还记得吗？\",\n      \"reason\": \"医生询问了血红蛋白的具体数值。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮询问症状，第2轮询问持续时间。\",\n      \"reason\": \"医生清晰地界定了主诉的性质和病程。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第1轮询问典型症状，第7、8、9轮询问指甲、脱发、舌头、异食癖等伴随症状。\",\n      \"reason\": \"对贫血的特征性表现和伴随症状进行了全面采集。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"第3轮询问黑便，第7轮询问体重下降。\",\n      \"reason\": \"覆盖了消化道出血和恶性病变的风险排查。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"第9轮询问异食癖和家族史，第8轮询问既往贫血情况。\",\n      \"reason\": \"通过家族史和特殊症状进行鉴别。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"第4轮询问胃溃疡、痔疮等慢性失血风险。\",\n      \"reason\": \"对可能的病因病史进行了有效排查。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"第5、6轮询问了铁剂的使用和副作用。\",\n      \"reason\": \"详细询问了当前用药情况，但未明确询问药物过敏史。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"第3轮询问饮食习惯，第5轮询问浓茶咖啡习惯。\",\n      \"reason\": \"覆盖了影响铁吸收的饮食和生活习惯。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"第6轮询问血红蛋白数值。\",\n      \"reason\": \"尝试获取客观实验室指标。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"医生在第7、8、9轮询问了非常细微的体征（指甲、脱发、舌头、异食癖），这些细节非常契合“症状敏感型”患者对身体细微变化的关注。\",\n    \"reason\": \"医生的问诊非常详尽且具有引导性，能够安抚并充分挖掘敏感型患者的症状细节。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者描述症状时使用了“虚飘飘”、“闷闷的”、“不算特别吓人”等感性词汇，且对脱发等细节有反馈。\",\n    \"reason\": \"患者表现出对自身症状的高度关注和细致描述，符合症状敏感型人格。\"\n  },\n  \"major_missed_items\": [\n    \"未询问服用铁剂的具体剂量和持续时长（R007）\",\n    \"未明确询问药物过敏史\"\n  ],\n  \"strengths\": [\n    \"问诊逻辑严密，从症状到病因排查（饮食、月经、胃肠道）再到用药反馈，非常完整。\",\n    \"对月经量的追问非常专业且具体（卫生巾更换频率、血块情况）。\",\n    \"关注到了贫血的细微体征（指甲、舌炎、嘴角裂口），体现了临床深度。\"\n  ],\n  \"weaknesses\": [\n    \"用药史询问不够精确，缺少剂量和时长信息。\",\n    \"遗漏了过敏史的常规询问。\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_5223",
+    "dialogue_id": "2018_5223__symptom_focused_sensitive",
+    "disease": "缺铁性贫血",
+    "persona": "symptom_focused_sensitive",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮：我想先了解一下，你平时会有头昏、没力气、容易心慌或者活动后气短这些不舒服的情况吗？",
+        "reason": "医生在第一轮就系统地询问了贫血相关的典型症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮：另外，月经量是不是比较大，或者有没有大便发黑的情况？",
+        "reason": "医生明确询问了是否存在黑便这一消化道出血的关键信号。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "特殊人群因素",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮：月经量是不是比较大；第10轮：你提到月经量和以前差不多，那具体来说，每次月经大概持续几天？量最多的那两天，大概多久就需要更换一次卫生巾，经血里会有明显的血块吗？",
+        "reason": "医生不仅询问了月经量，还在第10轮进行了非常详细的追问，评估失血情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第7轮：另外，这段时间体重有没有下降的情况？",
+        "reason": "医生明确询问了体重变化，以排查器质性疾病。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "社会生活/暴露因素",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮：我想问一下，你平时的饮食习惯怎么样，肉类吃得少吗？",
+        "reason": "医生询问了饮食习惯及肉类摄入情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮：除了肉吃得少，你平时胃肠道功能怎么样？有没有经常觉得胃痛、反酸，或者以前得过胃溃疡、痔疮之类的疾病？",
+        "reason": "医生询问了慢性胃肠道疾病史（胃溃疡、痔疮等）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第5轮：另外，医生给你开的琥珀酸亚铁片，你现在开始吃了吗？第6轮：你是饭前还是饭后服用的这个药？",
+        "reason": "医生虽然询问了是否开始服用及服用时间，但未询问具体的剂量和已服用的时长。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R008",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮：吃完之后胃肠道有没有觉得不舒服？",
+        "reason": "医生明确询问了服用铁剂后的胃肠道反应。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第8轮：你以前体检的时候发现过贫血吗？第9轮：另外，家里亲属中有没有长期贫血的人？",
+        "reason": "医生询问了既往贫血史和家族贫血史，有助于鉴别诊断。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第6轮：另外，化验单上具体的血红蛋白数值是多少，你还记得吗？",
+        "reason": "医生询问了血红蛋白的具体数值。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮询问症状，第2轮询问持续时间。",
+        "reason": "医生清晰地界定了主诉的性质和病程。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第1轮询问典型症状，第7、8、9轮询问指甲、脱发、舌头、异食癖等伴随症状。",
+        "reason": "对贫血的特征性表现和伴随症状进行了全面采集。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "第3轮询问黑便，第7轮询问体重下降。",
+        "reason": "覆盖了消化道出血和恶性病变的风险排查。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "第9轮询问异食癖和家族史，第8轮询问既往贫血情况。",
+        "reason": "通过家族史和特殊症状进行鉴别。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "第4轮询问胃溃疡、痔疮等慢性失血风险。",
+        "reason": "对可能的病因病史进行了有效排查。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "第5、6轮询问了铁剂的使用和副作用。",
+        "reason": "详细询问了当前用药情况，但未明确询问药物过敏史。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "第3轮询问饮食习惯，第5轮询问浓茶咖啡习惯。",
+        "reason": "覆盖了影响铁吸收的饮食和生活习惯。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "第6轮询问血红蛋白数值。",
+        "reason": "尝试获取客观实验室指标。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "医生在第7、8、9轮询问了非常细微的体征（指甲、脱发、舌头、异食癖），这些细节非常契合“症状敏感型”患者对身体细微变化的关注。",
+      "reason": "医生的问诊非常详尽且具有引导性，能够安抚并充分挖掘敏感型患者的症状细节。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者描述症状时使用了“虚飘飘”、“闷闷的”、“不算特别吓人”等感性词汇，且对脱发等细节有反馈。",
+      "reason": "患者表现出对自身症状的高度关注和细致描述，符合症状敏感型人格。"
+    },
+    "major_missed_items": [
+      "未询问服用铁剂的具体剂量和持续时长（R007）",
+      "未明确询问药物过敏史"
+    ],
+    "strengths": [
+      "问诊逻辑严密，从症状到病因排查（饮食、月经、胃肠道）再到用药反馈，非常完整。",
+      "对月经量的追问非常专业且具体（卫生巾更换频率、血块情况）。",
+      "关注到了贫血的细微体征（指甲、舌炎、嘴角裂口），体现了临床深度。"
+    ],
+    "weaknesses": [
+      "用药史询问不够精确，缺少剂量和时长信息。",
+      "遗漏了过敏史的常规询问。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

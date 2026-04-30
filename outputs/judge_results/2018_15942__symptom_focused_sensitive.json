@@ -1,0 +1,188 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_15942\",\n  \"dialogue_id\": \"2018_15942__symptom_focused_sensitive\",\n  \"disease\": \"红斑狼疮\",\n  \"persona\": \"symptom_focused_sensitive\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问：你脸上的红斑具体出现多长时间了？除了脸上，身体其他地方还有类似的皮疹...？患者回答：晒太阳之后会变得更红。\",\n      \"reason\": \"医生询问了面部红斑的情况，患者明确反馈了与日光照射的关系（光过敏）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问：...或者最近有出现过脱发、口腔溃疡或者是关节疼痛的情况吗？第2轮医生询问：你早起手指发僵的情况，通常要活动多久才能缓解？\",\n      \"reason\": \"医生询问了关节疼痛及晨僵的缓解时间。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"伴随症状\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问：...或者最近有出现过脱发、口腔溃疡或者是关节疼痛的情况吗？第2轮医生询问：另外，嘴里有没有长过那种不太疼的溃疡？\",\n      \"reason\": \"医生在第1轮和第2轮明确询问了脱发和口腔溃疡的情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮医生询问：最近这段时间有没有反复出现低烧的情况？\",\n      \"reason\": \"医生明确询问了是否存在低烧。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮医生询问：除了尿量少，你最近双脚、小腿或者早上起床时眼睑有没有浮肿的情况？\",\n      \"reason\": \"医生针对尿量减少的情况，进一步询问了下肢及眼睑水肿。虽然此时患者还未提及尿蛋白弱阳性（第10轮才提），但医生已提前覆盖此风险点。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮医生询问：在天气变冷或者手入冷水的时候，你的手指或脚趾会不会先变白、发紫，然后才变红？\",\n      \"reason\": \"医生明确询问了雷诺现象。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"对话中未涉及血栓病史或病理性妊娠史的询问。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第9轮医生询问：是在服用羟氯喹和沙利度胺等药物之后才出现的吗？\",\n      \"reason\": \"医生虽然提到了羟氯喹和沙利度胺，但未询问糖皮质激素（如强的松）的使用剂量、时长及减量情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第10轮医生询问：另外，之前建议你查的血常规、补体C3、肝肾功能和血沉，你在当地医院查了吗？\",\n      \"reason\": \"医生询问了补体、血沉等，但未明确询问抗核抗体（ANA）谱或双链DNA（dsDNA）等核心免疫学检查史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问患者的生育计划，考虑到患者正在使用具有致畸性的沙利度胺，此项遗漏较为关键。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮询问红斑出现时间及部位。\",\n      \"reason\": \"医生对主诉的起始时间和基本特征进行了有效澄清。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第2轮询问晨僵缓解时间，第7轮询问尿液泡沫特征。\",\n      \"reason\": \"医生对症状的细节（如晨僵时长、尿液性状）进行了深入挖掘。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"第2轮询问发热，第3轮询问呼吸困难及胸痛，第3轮询问水肿。\",\n      \"reason\": \"全面覆盖了SLE可能累及心、肺、肾的危险信号。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"第4轮询问雷诺现象及出血倾向，第7轮询问干燥综合征相关症状（口干眼干）。\",\n      \"reason\": \"通过询问雷诺现象、干燥症状等与其他结缔组织病进行鉴别。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 1,\n      \"evidence\": \"第6轮询问家族史。\",\n      \"reason\": \"询问了家族史，但遗漏了重要的妊娠史和血栓史。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"第6轮询问过敏史，第9轮确认当前用药。\",\n      \"reason\": \"询问了过敏史和当前用药，但对核心药物激素的既往使用细节缺乏了解。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 1,\n      \"evidence\": \"第5轮询问体重、情绪和记忆力。\",\n      \"reason\": \"关注了患者的全身状态和心理情绪，但未涉及育龄女性的关键生育计划。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"第10轮询问血常规、补体、肝肾功能及尿蛋白结果。\",\n      \"reason\": \"对实验室检查结果进行了详细的追踪。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"医生在第7轮询问尿液泡沫时使用了“像啤酒沫一样，放很久都不容易消散”的描述；在第8轮询问腹泻时询问了“带血、带黏液”等细节。\",\n    \"reason\": \"医生采用了非常具体、形象的描述方式，非常适配“症状敏感型”患者对细节关注的特征，有助于患者准确反馈。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者在第2轮详细描述了晨僵缓解的具体时间点（吃完早饭）；在第8轮描述了腹泻的频率和伴随感觉。\",\n    \"reason\": \"患者对症状的描述非常细腻且具有感受性，完全符合症状敏感型的人格设定。\"\n  },\n  \"major_missed_items\": [\n    \"未询问既往血栓病史或病理性妊娠史（R007）\",\n    \"未详细询问糖皮质激素的既往使用剂量及减量史（R008）\",\n    \"未明确询问ANA谱或dsDNA等核心免疫学检查史（R009）\",\n    \"未询问育龄期女性的生育计划（R010）\"\n  ],\n  \"strengths\": [\n    \"症状挖掘非常深入，对晨僵、尿液性状、光过敏等细节询问到位。\",\n    \"鉴别诊断意识强，覆盖了雷诺现象、干燥综合征、血液系统受累等多个维度。\",\n    \"沟通语言通俗易懂，使用了形象的比喻（如啤酒沫）。\"\n  ],\n  \"weaknesses\": [\n    \"既往史采集不完整，缺失了对SLE诊断和治疗至关重要的妊娠史和血栓史。\",\n    \"用药史询问不全面，忽略了激素这一核心药物的既往使用情况。\",\n    \"在已知患者使用沙利度胺的情况下，未进行生育风险的评估。\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_15942",
+    "dialogue_id": "2018_15942__symptom_focused_sensitive",
+    "disease": "红斑狼疮",
+    "persona": "symptom_focused_sensitive",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问：你脸上的红斑具体出现多长时间了？除了脸上，身体其他地方还有类似的皮疹...？患者回答：晒太阳之后会变得更红。",
+        "reason": "医生询问了面部红斑的情况，患者明确反馈了与日光照射的关系（光过敏）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问：...或者最近有出现过脱发、口腔溃疡或者是关节疼痛的情况吗？第2轮医生询问：你早起手指发僵的情况，通常要活动多久才能缓解？",
+        "reason": "医生询问了关节疼痛及晨僵的缓解时间。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "伴随症状",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问：...或者最近有出现过脱发、口腔溃疡或者是关节疼痛的情况吗？第2轮医生询问：另外，嘴里有没有长过那种不太疼的溃疡？",
+        "reason": "医生在第1轮和第2轮明确询问了脱发和口腔溃疡的情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮医生询问：最近这段时间有没有反复出现低烧的情况？",
+        "reason": "医生明确询问了是否存在低烧。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮医生询问：除了尿量少，你最近双脚、小腿或者早上起床时眼睑有没有浮肿的情况？",
+        "reason": "医生针对尿量减少的情况，进一步询问了下肢及眼睑水肿。虽然此时患者还未提及尿蛋白弱阳性（第10轮才提），但医生已提前覆盖此风险点。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮医生询问：在天气变冷或者手入冷水的时候，你的手指或脚趾会不会先变白、发紫，然后才变红？",
+        "reason": "医生明确询问了雷诺现象。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "对话中未涉及血栓病史或病理性妊娠史的询问。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第9轮医生询问：是在服用羟氯喹和沙利度胺等药物之后才出现的吗？",
+        "reason": "医生虽然提到了羟氯喹和沙利度胺，但未询问糖皮质激素（如强的松）的使用剂量、时长及减量情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第10轮医生询问：另外，之前建议你查的血常规、补体C3、肝肾功能和血沉，你在当地医院查了吗？",
+        "reason": "医生询问了补体、血沉等，但未明确询问抗核抗体（ANA）谱或双链DNA（dsDNA）等核心免疫学检查史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "特殊人群因素",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问患者的生育计划，考虑到患者正在使用具有致畸性的沙利度胺，此项遗漏较为关键。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮询问红斑出现时间及部位。",
+        "reason": "医生对主诉的起始时间和基本特征进行了有效澄清。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第2轮询问晨僵缓解时间，第7轮询问尿液泡沫特征。",
+        "reason": "医生对症状的细节（如晨僵时长、尿液性状）进行了深入挖掘。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "第2轮询问发热，第3轮询问呼吸困难及胸痛，第3轮询问水肿。",
+        "reason": "全面覆盖了SLE可能累及心、肺、肾的危险信号。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "第4轮询问雷诺现象及出血倾向，第7轮询问干燥综合征相关症状（口干眼干）。",
+        "reason": "通过询问雷诺现象、干燥症状等与其他结缔组织病进行鉴别。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 1,
+        "evidence": "第6轮询问家族史。",
+        "reason": "询问了家族史，但遗漏了重要的妊娠史和血栓史。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "第6轮询问过敏史，第9轮确认当前用药。",
+        "reason": "询问了过敏史和当前用药，但对核心药物激素的既往使用细节缺乏了解。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 1,
+        "evidence": "第5轮询问体重、情绪和记忆力。",
+        "reason": "关注了患者的全身状态和心理情绪，但未涉及育龄女性的关键生育计划。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "第10轮询问血常规、补体、肝肾功能及尿蛋白结果。",
+        "reason": "对实验室检查结果进行了详细的追踪。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "医生在第7轮询问尿液泡沫时使用了“像啤酒沫一样，放很久都不容易消散”的描述；在第8轮询问腹泻时询问了“带血、带黏液”等细节。",
+      "reason": "医生采用了非常具体、形象的描述方式，非常适配“症状敏感型”患者对细节关注的特征，有助于患者准确反馈。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者在第2轮详细描述了晨僵缓解的具体时间点（吃完早饭）；在第8轮描述了腹泻的频率和伴随感觉。",
+      "reason": "患者对症状的描述非常细腻且具有感受性，完全符合症状敏感型的人格设定。"
+    },
+    "major_missed_items": [
+      "未询问既往血栓病史或病理性妊娠史（R007）",
+      "未详细询问糖皮质激素的既往使用剂量及减量史（R008）",
+      "未明确询问ANA谱或dsDNA等核心免疫学检查史（R009）",
+      "未询问育龄期女性的生育计划（R010）"
+    ],
+    "strengths": [
+      "症状挖掘非常深入，对晨僵、尿液性状、光过敏等细节询问到位。",
+      "鉴别诊断意识强，覆盖了雷诺现象、干燥综合征、血液系统受累等多个维度。",
+      "沟通语言通俗易懂，使用了形象的比喻（如啤酒沫）。"
+    ],
+    "weaknesses": [
+      "既往史采集不完整，缺失了对SLE诊断和治疗至关重要的妊娠史和血栓史。",
+      "用药史询问不全面，忽略了激素这一核心药物的既往使用情况。",
+      "在已知患者使用沙利度胺的情况下，未进行生育风险的评估。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

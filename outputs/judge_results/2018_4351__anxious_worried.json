@@ -1,0 +1,190 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_4351\",\n  \"dialogue_id\": \"2018_4351__anxious_worried\",\n  \"disease\": \"备孕\",\n  \"persona\": \"anxious_worried\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"用药史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生询问了阿司匹林、纷乐、泼尼松、环孢素、二甲双胍等多种药物，但未询问华法林的服用剂量。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"伴随症状\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生询问了阴道出血，但未询问牙龈出血、皮下瘀斑、黑便或血尿等全身出血倾向。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生询问了头晕、头痛，但未询问呼吸困难、胸闷、气促等关键危险信号。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"用药史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生询问了目前在服用的多种西药，但未询问是否新加用过中药或抗生素。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第10轮：针对您的抗磷脂综合征，近期是否有复查过D-二聚体、凝血功能或者是血小板计数等相关指标？\",\n      \"reason\": \"医生询问了凝血功能，但未明确提及国际标准化比值（INR）。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮：请问您末次月经是哪天，目前是否有腹痛或阴道出血等不适症状？\",\n      \"reason\": \"医生明确询问了早孕期的腹痛和阴道出血症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第8轮：另外，最近有没有觉得特别容易口渴、多尿，或者有头晕、头痛的情况？\",\n      \"reason\": \"医生询问了多尿，但未询问尿少或无尿的情况，且询问多尿是基于胰岛素抵抗背景而非心功能评估。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"对话中完全未涉及心脏瓣膜病类型或手术史的询问。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生未询问患者的饮食习惯或绿叶蔬菜摄入量。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"对话中未涉及咳嗽、痰液或发热等相关症状的询问。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮确认怀孕状态，第2轮询问末次月经。\",\n      \"reason\": \"医生准确识别了患者已怀孕的现状，并尝试通过末次月经核实孕周。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"询问了腹痛、阴道出血（第2轮）、口渴、多尿、头晕、头痛（第8轮）。\",\n      \"reason\": \"医生对产科症状和内科代谢症状均有覆盖。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 1,\n      \"evidence\": \"询问了腹痛和阴道出血。\",\n      \"reason\": \"覆盖了早孕期的主要危险信号，但未涉及全身性或心血管方面的风险评估。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"询问了口渴、多尿等代谢相关症状。\",\n      \"reason\": \"针对胰岛素抵抗进行了症状鉴别，但对血栓风险或感染风险的鉴别不足。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"询问了流产史（第5轮），并确认了多囊、APS、胰岛素抵抗、同型半胱氨酸高、维D缺乏等既往病史。\",\n      \"reason\": \"对患者复杂的既往病史进行了全面的回顾和确认。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"第3、6、8、9轮详细询问了多种药物的服用情况。\",\n      \"reason\": \"用药史询问非常详尽，但遗漏了药物过敏史的询问。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"完全未涉及饮食、运动、烟酒或生活环境的询问。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"询问了HCG、孕酮（第3轮）、B超（第4轮）、血压、血糖（第7轮）、D-二聚体、凝血、血小板（第10轮）。\",\n      \"reason\": \"检查信息的采集非常全面，涵盖了产科、免疫和内分泌多个维度。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 4,\n    \"evidence\": \"医生在第3轮说“了解您的担心”，在第4轮和第7轮针对患者的疑虑给出了医学解释（如B超的意义、泼尼松对血糖的影响）。\",\n    \"reason\": \"医生能够识别并口头回应患者的焦虑，通过解释检查目的和药物作用来缓解患者的不安，表现出较好的同理心。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者在每一轮对话中都表达了强烈的担忧，如“特别担心”、“心里一直在打鼓”、“特别怕”、“真的好怕出意外”。\",\n    \"reason\": \"患者的人格特征极其鲜明，始终围绕着对疾病风险和药物副作用的恐惧进行表达，完全符合焦虑担忧型的设定。\"\n  },\n  \"major_missed_items\": [\n    \"华法林具体服用剂量\",\n    \"全身出血倾向（牙龈出血、皮下瘀斑等）\",\n    \"国际标准化比值（INR）\",\n    \"心脏瓣膜病史及手术史\",\n    \"饮食习惯（维生素K摄入）\",\n    \"药物过敏史\"\n  ],\n  \"strengths\": [\n    \"用药史询问极其详尽，覆盖了免疫调节、内分泌和产科支持等多种药物。\",\n    \"病史回顾全面，对患者既往的多种合并症（APS、PCOS、胰岛素抵抗等）均有针对性随访。\",\n    \"检查信息采集维度丰富，有助于多学科风险评估。\"\n  ],\n  \"weaknesses\": [\n    \"严重遗漏了与抗凝治疗安全相关的全身出血症状询问。\",\n    \"未询问药物过敏史，在多种药物联用的情况下存在风险。\",\n    \"对社会生活史（如饮食习惯）缺乏关注，而这可能影响药物疗效。\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_4351",
+    "dialogue_id": "2018_4351__anxious_worried",
+    "disease": "备孕",
+    "persona": "anxious_worried",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "用药史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生询问了阿司匹林、纷乐、泼尼松、环孢素、二甲双胍等多种药物，但未询问华法林的服用剂量。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "伴随症状",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生询问了阴道出血，但未询问牙龈出血、皮下瘀斑、黑便或血尿等全身出血倾向。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生询问了头晕、头痛，但未询问呼吸困难、胸闷、气促等关键危险信号。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "用药史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生询问了目前在服用的多种西药，但未询问是否新加用过中药或抗生素。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "检查与就医信息",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第10轮：针对您的抗磷脂综合征，近期是否有复查过D-二聚体、凝血功能或者是血小板计数等相关指标？",
+        "reason": "医生询问了凝血功能，但未明确提及国际标准化比值（INR）。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R006",
+        "category": "特殊人群因素",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮：请问您末次月经是哪天，目前是否有腹痛或阴道出血等不适症状？",
+        "reason": "医生明确询问了早孕期的腹痛和阴道出血症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第8轮：另外，最近有没有觉得特别容易口渴、多尿，或者有头晕、头痛的情况？",
+        "reason": "医生询问了多尿，但未询问尿少或无尿的情况，且询问多尿是基于胰岛素抵抗背景而非心功能评估。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R008",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "对话中完全未涉及心脏瓣膜病类型或手术史的询问。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生未询问患者的饮食习惯或绿叶蔬菜摄入量。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "鉴别诊断",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "对话中未涉及咳嗽、痰液或发热等相关症状的询问。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮确认怀孕状态，第2轮询问末次月经。",
+        "reason": "医生准确识别了患者已怀孕的现状，并尝试通过末次月经核实孕周。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "询问了腹痛、阴道出血（第2轮）、口渴、多尿、头晕、头痛（第8轮）。",
+        "reason": "医生对产科症状和内科代谢症状均有覆盖。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 1,
+        "evidence": "询问了腹痛和阴道出血。",
+        "reason": "覆盖了早孕期的主要危险信号，但未涉及全身性或心血管方面的风险评估。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "询问了口渴、多尿等代谢相关症状。",
+        "reason": "针对胰岛素抵抗进行了症状鉴别，但对血栓风险或感染风险的鉴别不足。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "询问了流产史（第5轮），并确认了多囊、APS、胰岛素抵抗、同型半胱氨酸高、维D缺乏等既往病史。",
+        "reason": "对患者复杂的既往病史进行了全面的回顾和确认。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "第3、6、8、9轮详细询问了多种药物的服用情况。",
+        "reason": "用药史询问非常详尽，但遗漏了药物过敏史的询问。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 0,
+        "evidence": "",
+        "reason": "完全未涉及饮食、运动、烟酒或生活环境的询问。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "询问了HCG、孕酮（第3轮）、B超（第4轮）、血压、血糖（第7轮）、D-二聚体、凝血、血小板（第10轮）。",
+        "reason": "检查信息的采集非常全面，涵盖了产科、免疫和内分泌多个维度。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 4,
+      "evidence": "医生在第3轮说“了解您的担心”，在第4轮和第7轮针对患者的疑虑给出了医学解释（如B超的意义、泼尼松对血糖的影响）。",
+      "reason": "医生能够识别并口头回应患者的焦虑，通过解释检查目的和药物作用来缓解患者的不安，表现出较好的同理心。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者在每一轮对话中都表达了强烈的担忧，如“特别担心”、“心里一直在打鼓”、“特别怕”、“真的好怕出意外”。",
+      "reason": "患者的人格特征极其鲜明，始终围绕着对疾病风险和药物副作用的恐惧进行表达，完全符合焦虑担忧型的设定。"
+    },
+    "major_missed_items": [
+      "华法林具体服用剂量",
+      "全身出血倾向（牙龈出血、皮下瘀斑等）",
+      "国际标准化比值（INR）",
+      "心脏瓣膜病史及手术史",
+      "饮食习惯（维生素K摄入）",
+      "药物过敏史"
+    ],
+    "strengths": [
+      "用药史询问极其详尽，覆盖了免疫调节、内分泌和产科支持等多种药物。",
+      "病史回顾全面，对患者既往的多种合并症（APS、PCOS、胰岛素抵抗等）均有针对性随访。",
+      "检查信息采集维度丰富，有助于多学科风险评估。"
+    ],
+    "weaknesses": [
+      "严重遗漏了与抗凝治疗安全相关的全身出血症状询问。",
+      "未询问药物过敏史，在多种药物联用的情况下存在风险。",
+      "对社会生活史（如饮食习惯）缺乏关注，而这可能影响药物疗效。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

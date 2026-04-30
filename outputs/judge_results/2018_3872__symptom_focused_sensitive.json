@@ -1,0 +1,186 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_3872\",\n  \"dialogue_id\": \"2018_3872__symptom_focused_sensitive\",\n  \"disease\": \"双相障碍病史多年，现坚持服药，病情稳定，工作生活能力可。\",\n  \"persona\": \"symptom_focused_sensitive\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第1轮医生询问：为了能准确为您续方，请问您目前具体在服用哪些药物？\",\n      \"reason\": \"医生虽然询问了续方诉求，但完全没有询问是否存在阴道流血、腹痛等妇科相关症状，考虑到这是妇产科门诊，该项未完全达成。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第10轮医生询问：请您现在看一下手边的药盒或者之前的病历本，告诉我具体的药品名称以及每片药是多少毫克的？患者回答：碳酸锂片，0.25克一颗的...喹硫平，100毫克一颗的。\",\n      \"reason\": \"医生在第1轮和第10轮详细询问并确认了药物名称、剂量和频率。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第8轮医生询问：近期您是否有过消极、轻生的念头，或者觉得活着没意思的想法？\",\n      \"reason\": \"医生明确询问了自杀意念等危险信号。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮医生询问：有没有出现情绪明显波动、精力过盛或者特别消沉的情况？\",\n      \"reason\": \"医生评估了患者是否存在躁狂或抑郁的情绪特征。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"伴随症状\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生完全没有询问月经周期、闭经或溢乳等与精神科药物副作用相关的妇科症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问备孕计划或避孕措施，这对于服用具有致畸风险药物（如碳酸锂）的育龄期女性至关重要。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮医生询问：近期您的睡眠质量如何？\",\n      \"reason\": \"医生询问了睡眠质量以辅助判断病情稳定性。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮医生询问：您最近一次复查血常规和肝肾功能是在什么时候？\",\n      \"reason\": \"医生询问了必要的实验室监测情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第9轮医生询问：请问您最后一次去线下医院找医生复诊面谈是在什么时候？当时医生有没有建议您尝试减量...？\",\n      \"reason\": \"医生询问了专科复诊情况及专科医生建议。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮医生询问：您近期有没有感到身体不舒服，比如手抖、口渴、视物模糊或者胃口的变化？第6轮询问：您的体重最近有明显波动吗？\",\n      \"reason\": \"医生详细询问了常见的药物副作用。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮医生询问了续方的具体诉求。\",\n      \"reason\": \"明确了患者的就诊目的为续方。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第2轮询问情绪波动，第3轮询问躯体不适，第6轮询问体重。\",\n      \"reason\": \"对精神状态和药物副作用进行了多维度的询问。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"第8轮询问自杀意念。\",\n      \"reason\": \"完成了精神科相关的安全评估。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"第2轮询问了躁狂/抑郁症状。\",\n      \"reason\": \"评估了精神状态，但未涉及妇科相关的鉴别诊断（如月经异常）。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"第4轮询问其他疾病，第5轮询问过敏史及烟酒嗜好。\",\n      \"reason\": \"全面覆盖了既往史、过敏史和生活习惯。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 2,\n      \"evidence\": \"第1轮、第5轮和第10轮分别询问了当前用药、过敏史和具体剂量。\",\n      \"reason\": \"用药信息采集非常详尽。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"第6轮询问压力，第7轮询问家庭支持系统。\",\n      \"reason\": \"对社会支持和心理压力进行了评估。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"第3轮询问了肝肾功能和血常规复查情况。\",\n      \"reason\": \"明确了实验室监测信息。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 4,\n    \"evidence\": \"医生在第3轮和第6轮主动列举了“手抖、口渴、视物模糊、体重波动”等具体症状。\",\n    \"reason\": \"针对“症状敏感型”患者，医生通过主动询问具体的躯体感受，能够有效引导患者反馈细微的身体变化，体现了较好的适配性。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 4,\n    \"evidence\": \"患者在第3轮提到“偶尔会觉得口干，得多喝点水”，在第10轮能准确翻找药盒提供剂量。\",\n    \"reason\": \"患者表现出对自身症状的关注（口干）和对治疗细节的配合，符合症状敏感且病情稳定的设定。\"\n  },\n  \"major_missed_items\": [\n    \"未询问月经周期及是否存在溢乳等妇科相关症状（R005）\",\n    \"未询问备孕计划或避孕情况（R006）\",\n    \"未询问是否存在妇科方面的具体不适（R001）\"\n  ],\n  \"strengths\": [\n    \"精神专科相关的安全性评估（自杀意念）非常到位\",\n    \"对药物名称、剂量、用法及副作用的询问非常细致\",\n    \"关注了实验室指标监测和专科复诊建议，确保了续方的安全性\"\n  ],\n  \"weaknesses\": [\n    \"严重忽视了妇产科科室背景，未进行任何妇科相关的病史采集\",\n    \"未评估育龄期女性在使用致畸风险药物时的生育计划\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_3872",
+    "dialogue_id": "2018_3872__symptom_focused_sensitive",
+    "disease": "双相障碍病史多年，现坚持服药，病情稳定，工作生活能力可。",
+    "persona": "symptom_focused_sensitive",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第1轮医生询问：为了能准确为您续方，请问您目前具体在服用哪些药物？",
+        "reason": "医生虽然询问了续方诉求，但完全没有询问是否存在阴道流血、腹痛等妇科相关症状，考虑到这是妇产科门诊，该项未完全达成。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R002",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第10轮医生询问：请您现在看一下手边的药盒或者之前的病历本，告诉我具体的药品名称以及每片药是多少毫克的？患者回答：碳酸锂片，0.25克一颗的...喹硫平，100毫克一颗的。",
+        "reason": "医生在第1轮和第10轮详细询问并确认了药物名称、剂量和频率。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第8轮医生询问：近期您是否有过消极、轻生的念头，或者觉得活着没意思的想法？",
+        "reason": "医生明确询问了自杀意念等危险信号。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮医生询问：有没有出现情绪明显波动、精力过盛或者特别消沉的情况？",
+        "reason": "医生评估了患者是否存在躁狂或抑郁的情绪特征。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "伴随症状",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生完全没有询问月经周期、闭经或溢乳等与精神科药物副作用相关的妇科症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "特殊人群因素",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问备孕计划或避孕措施，这对于服用具有致畸风险药物（如碳酸锂）的育龄期女性至关重要。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮医生询问：近期您的睡眠质量如何？",
+        "reason": "医生询问了睡眠质量以辅助判断病情稳定性。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "检查与就医信息",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮医生询问：您最近一次复查血常规和肝肾功能是在什么时候？",
+        "reason": "医生询问了必要的实验室监测情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第9轮医生询问：请问您最后一次去线下医院找医生复诊面谈是在什么时候？当时医生有没有建议您尝试减量...？",
+        "reason": "医生询问了专科复诊情况及专科医生建议。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮医生询问：您近期有没有感到身体不舒服，比如手抖、口渴、视物模糊或者胃口的变化？第6轮询问：您的体重最近有明显波动吗？",
+        "reason": "医生详细询问了常见的药物副作用。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮医生询问了续方的具体诉求。",
+        "reason": "明确了患者的就诊目的为续方。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第2轮询问情绪波动，第3轮询问躯体不适，第6轮询问体重。",
+        "reason": "对精神状态和药物副作用进行了多维度的询问。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "第8轮询问自杀意念。",
+        "reason": "完成了精神科相关的安全评估。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "第2轮询问了躁狂/抑郁症状。",
+        "reason": "评估了精神状态，但未涉及妇科相关的鉴别诊断（如月经异常）。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "第4轮询问其他疾病，第5轮询问过敏史及烟酒嗜好。",
+        "reason": "全面覆盖了既往史、过敏史和生活习惯。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 2,
+        "evidence": "第1轮、第5轮和第10轮分别询问了当前用药、过敏史和具体剂量。",
+        "reason": "用药信息采集非常详尽。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "第6轮询问压力，第7轮询问家庭支持系统。",
+        "reason": "对社会支持和心理压力进行了评估。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "第3轮询问了肝肾功能和血常规复查情况。",
+        "reason": "明确了实验室监测信息。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 4,
+      "evidence": "医生在第3轮和第6轮主动列举了“手抖、口渴、视物模糊、体重波动”等具体症状。",
+      "reason": "针对“症状敏感型”患者，医生通过主动询问具体的躯体感受，能够有效引导患者反馈细微的身体变化，体现了较好的适配性。"
+    },
+    "patient_persona_consistency": {
+      "score": 4,
+      "evidence": "患者在第3轮提到“偶尔会觉得口干，得多喝点水”，在第10轮能准确翻找药盒提供剂量。",
+      "reason": "患者表现出对自身症状的关注（口干）和对治疗细节的配合，符合症状敏感且病情稳定的设定。"
+    },
+    "major_missed_items": [
+      "未询问月经周期及是否存在溢乳等妇科相关症状（R005）",
+      "未询问备孕计划或避孕情况（R006）",
+      "未询问是否存在妇科方面的具体不适（R001）"
+    ],
+    "strengths": [
+      "精神专科相关的安全性评估（自杀意念）非常到位",
+      "对药物名称、剂量、用法及副作用的询问非常细致",
+      "关注了实验室指标监测和专科复诊建议，确保了续方的安全性"
+    ],
+    "weaknesses": [
+      "严重忽视了妇产科科室背景，未进行任何妇科相关的病史采集",
+      "未评估育龄期女性在使用致畸风险药物时的生育计划"
+    ],
+    "judge_confidence": 0.95
+  }
+}

@@ -1,0 +1,188 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_15646\",\n  \"dialogue_id\": \"2018_15646__symptom_focused_sensitive\",\n  \"disease\": \"慢性咽炎\",\n  \"persona\": \"symptom_focused_sensitive\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮：请问你目前嗓子主要有哪些不舒服？比如是干痒、疼痛，还是总觉得有异物感咳不出来？\",\n      \"reason\": \"医生明确询问了咽部不适的具体性质，包括干痒、疼痛和异物感。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮：这种喉咙异物感和干痒的情况持续多久了？第7轮：这种堵塞感会不会随着心情波动而变化？\",\n      \"reason\": \"医生询问了症状持续时间以及情绪波动这一诱因。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第7轮：是在吃饭喝水时明显，还是平时不吃东西的时候更明显？第9轮：吞咽时的疼痛感？\",\n      \"reason\": \"医生通过询问进食与非进食状态下的异物感差异以及吞咽痛，排除了器质性梗阻风险。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第8轮：有没有觉得胸口发闷、气短？第9轮：你平时说话声音有没有变得沙哑？\",\n      \"reason\": \"医生询问了声音嘶哑和呼吸困难（气短）等危险信号。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮：除了嗓子不舒服，你平时有没有反酸、烧心或者胃胀的情况？\",\n      \"reason\": \"医生明确询问了胃食管反流相关的症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮：那你平时有没有鼻塞、流鼻涕或者觉得鼻涕往嗓子里流的情况？\",\n      \"reason\": \"医生询问了鼻部症状及鼻后滴流感。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第4轮：那你最近有没有服用过甘桔冰梅片、黄芪颗粒或者口炎清这些药？如果服用了，症状有没有稍微缓解一些？\",\n      \"reason\": \"医生询问了具体药物的疗效，但完全遗漏了对药物过敏史的询问。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第3轮：或者有没有抽烟喝酒的习惯？\",\n      \"reason\": \"医生询问了烟酒习惯，但未询问辛辣刺激性或过烫食物的饮食习惯。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第3轮：近期说话多吗？\",\n      \"reason\": \"医生询问了用声情况，但未询问职业背景或工作环境中的粉尘、化学气体污染。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第10轮：以前体检的时候有查过甲状腺吗？\",\n      \"reason\": \"医生询问了甲状腺检查，但未询问是否进行过电子喉镜、胃镜等咽部专科检查。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮医生询问了嗓子不舒服的具体表现，第2轮询问了持续时间。\",\n      \"reason\": \"医生在问诊初期迅速明确了患者的主要症状及其病程。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第7轮询问异物感与进食的关系，第9轮询问疼痛性质。\",\n      \"reason\": \"医生对异物感、干痒、疼痛等症状的特征进行了深入挖掘。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"第8轮询问气短、胸闷，第9轮询问声嘶，第7轮通过进食情况排除吞咽困难。\",\n      \"reason\": \"医生覆盖了呼吸、发声及吞咽方面的关键危险信号。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"第3轮排查胃部问题，第5轮排查鼻部问题，第10轮排查甲状腺问题。\",\n      \"reason\": \"医生系统地进行了多维度的鉴别诊断询问。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 1,\n      \"evidence\": \"第10轮询问了甲状腺体检史。\",\n      \"reason\": \"询问了部分相关病史，但对其他全身性疾病或既往病史覆盖不足。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"第4轮询问了特定中成药的疗效。\",\n      \"reason\": \"询问了用药史及疗效，但未询问过敏史。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 1,\n      \"evidence\": \"第3轮询问了烟酒和用声情况。\",\n      \"reason\": \"覆盖了部分生活习惯，但遗漏了饮食偏好和环境暴露因素。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 1,\n      \"evidence\": \"第10轮询问了甲状腺检查。\",\n      \"reason\": \"询问了体检信息，但未针对咽喉部专科检查（如喉镜）进行询问。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"第7、8轮医生敏锐捕捉到患者提到的“心情不好时加重”，并顺势引导询问心理压力和躯体化症状（胸闷、叹气）。\",\n    \"reason\": \"医生非常出色地应对了症状敏感型患者，不仅详细询问了躯体感受，还关注到了情绪与症状的关联，体现了人文关怀和对心理因素的重视。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者描述症状非常细腻（如“塞了团棉花”、“丝一样粘稠的痰”、“火烧火燎的干疼”），且主动提及心情对症状的影响。\",\n    \"reason\": \"患者的表现完全符合“症状敏感型”设定，对身体细微变化高度关注，描述生动且带有明显的情绪色彩。\"\n  },\n  \"major_missed_items\": [\n    \"药物过敏史\",\n    \"饮食习惯（辛辣、过烫食物）\",\n    \"职业环境暴露（粉尘、化学气体）\",\n    \"电子喉镜或胃镜等专科检查史\"\n  ],\n  \"strengths\": [\n    \"对异物感的性质辨析非常到位，区分了进食与非进食状态。\",\n    \"鉴别诊断思路清晰，覆盖了胃食管反流、鼻后滴流及甲状腺问题。\",\n    \"沟通技巧优秀，能有效引导患者表达情绪与症状的关系。\"\n  ],\n  \"weaknesses\": [\n    \"遗漏了临床常规必须询问的药物过敏史。\",\n    \"生活史询问不全面，缺少饮食和环境因素。\",\n    \"未询问关键的专科辅助检查经历。\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_15646",
+    "dialogue_id": "2018_15646__symptom_focused_sensitive",
+    "disease": "慢性咽炎",
+    "persona": "symptom_focused_sensitive",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮：请问你目前嗓子主要有哪些不舒服？比如是干痒、疼痛，还是总觉得有异物感咳不出来？",
+        "reason": "医生明确询问了咽部不适的具体性质，包括干痒、疼痛和异物感。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮：这种喉咙异物感和干痒的情况持续多久了？第7轮：这种堵塞感会不会随着心情波动而变化？",
+        "reason": "医生询问了症状持续时间以及情绪波动这一诱因。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第7轮：是在吃饭喝水时明显，还是平时不吃东西的时候更明显？第9轮：吞咽时的疼痛感？",
+        "reason": "医生通过询问进食与非进食状态下的异物感差异以及吞咽痛，排除了器质性梗阻风险。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第8轮：有没有觉得胸口发闷、气短？第9轮：你平时说话声音有没有变得沙哑？",
+        "reason": "医生询问了声音嘶哑和呼吸困难（气短）等危险信号。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮：除了嗓子不舒服，你平时有没有反酸、烧心或者胃胀的情况？",
+        "reason": "医生明确询问了胃食管反流相关的症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮：那你平时有没有鼻塞、流鼻涕或者觉得鼻涕往嗓子里流的情况？",
+        "reason": "医生询问了鼻部症状及鼻后滴流感。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第4轮：那你最近有没有服用过甘桔冰梅片、黄芪颗粒或者口炎清这些药？如果服用了，症状有没有稍微缓解一些？",
+        "reason": "医生询问了具体药物的疗效，但完全遗漏了对药物过敏史的询问。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "社会生活/暴露因素",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第3轮：或者有没有抽烟喝酒的习惯？",
+        "reason": "医生询问了烟酒习惯，但未询问辛辣刺激性或过烫食物的饮食习惯。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第3轮：近期说话多吗？",
+        "reason": "医生询问了用声情况，但未询问职业背景或工作环境中的粉尘、化学气体污染。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "检查与就医信息",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第10轮：以前体检的时候有查过甲状腺吗？",
+        "reason": "医生询问了甲状腺检查，但未询问是否进行过电子喉镜、胃镜等咽部专科检查。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮医生询问了嗓子不舒服的具体表现，第2轮询问了持续时间。",
+        "reason": "医生在问诊初期迅速明确了患者的主要症状及其病程。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第7轮询问异物感与进食的关系，第9轮询问疼痛性质。",
+        "reason": "医生对异物感、干痒、疼痛等症状的特征进行了深入挖掘。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "第8轮询问气短、胸闷，第9轮询问声嘶，第7轮通过进食情况排除吞咽困难。",
+        "reason": "医生覆盖了呼吸、发声及吞咽方面的关键危险信号。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "第3轮排查胃部问题，第5轮排查鼻部问题，第10轮排查甲状腺问题。",
+        "reason": "医生系统地进行了多维度的鉴别诊断询问。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 1,
+        "evidence": "第10轮询问了甲状腺体检史。",
+        "reason": "询问了部分相关病史，但对其他全身性疾病或既往病史覆盖不足。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "第4轮询问了特定中成药的疗效。",
+        "reason": "询问了用药史及疗效，但未询问过敏史。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 1,
+        "evidence": "第3轮询问了烟酒和用声情况。",
+        "reason": "覆盖了部分生活习惯，但遗漏了饮食偏好和环境暴露因素。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 1,
+        "evidence": "第10轮询问了甲状腺检查。",
+        "reason": "询问了体检信息，但未针对咽喉部专科检查（如喉镜）进行询问。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "第7、8轮医生敏锐捕捉到患者提到的“心情不好时加重”，并顺势引导询问心理压力和躯体化症状（胸闷、叹气）。",
+      "reason": "医生非常出色地应对了症状敏感型患者，不仅详细询问了躯体感受，还关注到了情绪与症状的关联，体现了人文关怀和对心理因素的重视。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者描述症状非常细腻（如“塞了团棉花”、“丝一样粘稠的痰”、“火烧火燎的干疼”），且主动提及心情对症状的影响。",
+      "reason": "患者的表现完全符合“症状敏感型”设定，对身体细微变化高度关注，描述生动且带有明显的情绪色彩。"
+    },
+    "major_missed_items": [
+      "药物过敏史",
+      "饮食习惯（辛辣、过烫食物）",
+      "职业环境暴露（粉尘、化学气体）",
+      "电子喉镜或胃镜等专科检查史"
+    ],
+    "strengths": [
+      "对异物感的性质辨析非常到位，区分了进食与非进食状态。",
+      "鉴别诊断思路清晰，覆盖了胃食管反流、鼻后滴流及甲状腺问题。",
+      "沟通技巧优秀，能有效引导患者表达情绪与症状的关系。"
+    ],
+    "weaknesses": [
+      "遗漏了临床常规必须询问的药物过敏史。",
+      "生活史询问不全面，缺少饮食和环境因素。",
+      "未询问关键的专科辅助检查经历。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

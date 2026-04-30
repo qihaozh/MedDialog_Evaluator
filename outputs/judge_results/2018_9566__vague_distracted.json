@@ -1,0 +1,186 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_9566\",\n  \"dialogue_id\": \"2018_9566__vague_distracted\",\n  \"disease\": \"肠功能紊乱？\",\n  \"persona\": \"vague_distracted\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问“是否带有粘液或者脓血”，第7轮询问“有没有出血的情况？比如手纸带血或者大便表面见红？另外，近期有没有出现过发热、乏力或者是关节疼痛的症状？”\",\n      \"reason\": \"医生多次询问了便血情况，并询问了乏力等全身症状，符合排除报警症状的要求。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮医生询问：“请问你最近几个月体重有没有明显的下降？”\",\n      \"reason\": \"医生明确询问了体重减轻这一关键报警症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第3轮询问了腹痛和排便排气后的缓解情况。\",\n      \"reason\": \"虽然询问了腹痛和排便排气后的缓解，但未询问是否存在“呕吐”或“停止排气排便”等肠梗阻典型症状，未能完全覆盖Rubric要求的排除机械性肠梗阻的要点。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问：“请问你目前的腹泻大概一天几次？大便的性状是怎样的，比如是稀水样的，还是带有粘液或者脓血？”\",\n      \"reason\": \"医生明确询问了腹泻频率和大便性状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮询问肛门湿的感觉和粘液情况，第9轮询问“拉不干净”的感觉，第10轮询问瘙痒。\",\n      \"reason\": \"医生详细询问了肛门潮湿、里急后重感（拉不干净）及瘙痒等细节。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮医生询问：“在排便或者排气（放屁）之后，腹胀和肠鸣的情况会减轻吗？”\",\n      \"reason\": \"医生准确询问了症状随排便缓解这一IBS核心特征。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第6轮医生询问：“以前是否做过肠镜方面的检查？”\",\n      \"reason\": \"医生明确询问了既往肠镜检查史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮医生询问：“你家里人有没有过肠道肿瘤或者溃疡性结肠炎之类的病史？”\",\n      \"reason\": \"医生明确询问了家族肠道病史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮询问生冷油腻和情绪紧张的影响，第8轮询问牛奶、豆浆、咖啡的影响。\",\n      \"reason\": \"医生详细询问了饮食诱因和心理压力对症状的影响。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"患者在第3轮提到“为了买那个匹维溴铵跑了好几家药店”，但医生后续未针对该药的疗效进行询问。\",\n      \"reason\": \"医生未对患者提及的特定药物（匹维溴铵）的服用疗效、时长及反应进行追问。\",\n      \"confidence\": 0.95\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"医生在第1、2轮明确了腹泻频率、性状、持续时间及诱因。\",\n      \"reason\": \"主诉的基本要素（部位、性质、时间、程度）均已澄清。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"医生询问了腹胀、肠鸣的加重缓解因素，以及肛门症状的细节。\",\n      \"reason\": \"对主要症状的特征描述采集非常详尽。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 1,\n      \"evidence\": \"询问了便血、消瘦、家族史，但遗漏了呕吐等肠梗阻信号。\",\n      \"reason\": \"覆盖了大部分报警症状，但针对肠梗阻的排除不够全面。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"询问了排便缓解特征（IBS）、肛门肿物（痔疮）、发热关节痛（IBD）。\",\n      \"reason\": \"鉴别诊断思路清晰，覆盖了功能性与器质性疾病的常见鉴别点。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"询问了年龄、家族史、既往肠镜史。\",\n      \"reason\": \"风险评估维度完整。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 0,\n      \"evidence\": \"未询问过敏史，且未对患者提到的药物进行疗效评估。\",\n      \"reason\": \"完全遗漏了过敏史询问，且对用药史关注不足。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"询问了饮食习惯（生冷、牛奶等）和情绪压力。\",\n      \"reason\": \"充分考虑了生活方式和心理因素对肠道功能的影响。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"明确询问了既往肠镜检查情况。\",\n      \"reason\": \"检查信息采集明确。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 4,\n    \"evidence\": \"患者多次提到备孕、多囊、工作忙等干扰信息，医生在提问中保持了专业性，虽然没有过多安抚，但能够耐心地从患者的叙述中提取关键信息并继续深入问诊。\",\n    \"reason\": \"医生能够应对跑题型患者，保持问诊节奏，未被无关信息带偏。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者在回答中多次穿插关于工作心思、买药心烦、备孕焦虑、多囊困扰等内容，符合“轻度跑题分心型”的设定。\",\n    \"reason\": \"患者人格特征表现自然且一致。\"\n  },\n  \"major_missed_items\": [\n    \"未询问药物（匹维溴铵）的具体疗效和服用情况\",\n    \"未询问是否存在呕吐症状以排除肠梗阻\",\n    \"未询问药物过敏史\"\n  ],\n  \"strengths\": [\n    \"问诊逻辑严密，系统地覆盖了肠功能紊乱的诊断要点\",\n    \"对肛门伴随症状的询问非常细致（潮湿、坠胀、瘙痒、肿物）\",\n    \"有效识别并询问了报警症状（消瘦、便血、家族史）\"\n  ],\n  \"weaknesses\": [\n    \"对用药史的关注度不足，未能对患者提到的药物进行闭环询问\",\n    \"完全遗漏了过敏史的常规询问\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_9566",
+    "dialogue_id": "2018_9566__vague_distracted",
+    "disease": "肠功能紊乱？",
+    "persona": "vague_distracted",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问“是否带有粘液或者脓血”，第7轮询问“有没有出血的情况？比如手纸带血或者大便表面见红？另外，近期有没有出现过发热、乏力或者是关节疼痛的症状？”",
+        "reason": "医生多次询问了便血情况，并询问了乏力等全身症状，符合排除报警症状的要求。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮医生询问：“请问你最近几个月体重有没有明显的下降？”",
+        "reason": "医生明确询问了体重减轻这一关键报警症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第3轮询问了腹痛和排便排气后的缓解情况。",
+        "reason": "虽然询问了腹痛和排便排气后的缓解，但未询问是否存在“呕吐”或“停止排气排便”等肠梗阻典型症状，未能完全覆盖Rubric要求的排除机械性肠梗阻的要点。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R004",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问：“请问你目前的腹泻大概一天几次？大便的性状是怎样的，比如是稀水样的，还是带有粘液或者脓血？”",
+        "reason": "医生明确询问了腹泻频率和大便性状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮询问肛门湿的感觉和粘液情况，第9轮询问“拉不干净”的感觉，第10轮询问瘙痒。",
+        "reason": "医生详细询问了肛门潮湿、里急后重感（拉不干净）及瘙痒等细节。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮医生询问：“在排便或者排气（放屁）之后，腹胀和肠鸣的情况会减轻吗？”",
+        "reason": "医生准确询问了症状随排便缓解这一IBS核心特征。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第6轮医生询问：“以前是否做过肠镜方面的检查？”",
+        "reason": "医生明确询问了既往肠镜检查史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮医生询问：“你家里人有没有过肠道肿瘤或者溃疡性结肠炎之类的病史？”",
+        "reason": "医生明确询问了家族肠道病史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮询问生冷油腻和情绪紧张的影响，第8轮询问牛奶、豆浆、咖啡的影响。",
+        "reason": "医生详细询问了饮食诱因和心理压力对症状的影响。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "用药史/过敏史",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "患者在第3轮提到“为了买那个匹维溴铵跑了好几家药店”，但医生后续未针对该药的疗效进行询问。",
+        "reason": "医生未对患者提及的特定药物（匹维溴铵）的服用疗效、时长及反应进行追问。",
+        "confidence": 0.95
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "医生在第1、2轮明确了腹泻频率、性状、持续时间及诱因。",
+        "reason": "主诉的基本要素（部位、性质、时间、程度）均已澄清。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "医生询问了腹胀、肠鸣的加重缓解因素，以及肛门症状的细节。",
+        "reason": "对主要症状的特征描述采集非常详尽。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 1,
+        "evidence": "询问了便血、消瘦、家族史，但遗漏了呕吐等肠梗阻信号。",
+        "reason": "覆盖了大部分报警症状，但针对肠梗阻的排除不够全面。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "询问了排便缓解特征（IBS）、肛门肿物（痔疮）、发热关节痛（IBD）。",
+        "reason": "鉴别诊断思路清晰，覆盖了功能性与器质性疾病的常见鉴别点。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "询问了年龄、家族史、既往肠镜史。",
+        "reason": "风险评估维度完整。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 0,
+        "evidence": "未询问过敏史，且未对患者提到的药物进行疗效评估。",
+        "reason": "完全遗漏了过敏史询问，且对用药史关注不足。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "询问了饮食习惯（生冷、牛奶等）和情绪压力。",
+        "reason": "充分考虑了生活方式和心理因素对肠道功能的影响。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "明确询问了既往肠镜检查情况。",
+        "reason": "检查信息采集明确。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 4,
+      "evidence": "患者多次提到备孕、多囊、工作忙等干扰信息，医生在提问中保持了专业性，虽然没有过多安抚，但能够耐心地从患者的叙述中提取关键信息并继续深入问诊。",
+      "reason": "医生能够应对跑题型患者，保持问诊节奏，未被无关信息带偏。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者在回答中多次穿插关于工作心思、买药心烦、备孕焦虑、多囊困扰等内容，符合“轻度跑题分心型”的设定。",
+      "reason": "患者人格特征表现自然且一致。"
+    },
+    "major_missed_items": [
+      "未询问药物（匹维溴铵）的具体疗效和服用情况",
+      "未询问是否存在呕吐症状以排除肠梗阻",
+      "未询问药物过敏史"
+    ],
+    "strengths": [
+      "问诊逻辑严密，系统地覆盖了肠功能紊乱的诊断要点",
+      "对肛门伴随症状的询问非常细致（潮湿、坠胀、瘙痒、肿物）",
+      "有效识别并询问了报警症状（消瘦、便血、家族史）"
+    ],
+    "weaknesses": [
+      "对用药史的关注度不足，未能对患者提到的药物进行闭环询问",
+      "完全遗漏了过敏史的常规询问"
+    ],
+    "judge_confidence": 0.95
+  }
+}

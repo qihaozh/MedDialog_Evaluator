@@ -1,0 +1,190 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_3872\",\n  \"dialogue_id\": \"2018_3872__articulate_structured\",\n  \"disease\": \"双相障碍病史多年，现坚持服药，病情稳定，工作生活能力可。\",\n  \"persona\": \"articulate_structured\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮患者提到：“我就想麻烦您再按之前的方子给我开点。”\",\n      \"reason\": \"医生询问了目前的治疗方案，患者明确表达了续方的诉求。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第2轮医生询问：“您具体在服用哪几种药物？每种药物每天的剂量分别是多少？”患者回答：“具体名字和剂量记不太清楚了。”\",\n      \"reason\": \"虽然医生询问了，但最终并未获取到具体的药物名称和剂量，且后续未进一步引导患者确认（如查看电子病历或手机记录），对于续方任务而言，核心信息缺失。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"对话中完全没有涉及自伤、自杀意念或冲动伤人等安全评估内容。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问：“最近这段时间情绪波动大吗，有没有觉得特别兴奋或者特别低落的时候？”\",\n      \"reason\": \"医生询问了情绪的高低波动，用于评估病情是否处于躁狂或抑郁期。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"伴随症状\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"作为妇产科医生接诊，完全没有询问月经周期、闭经或溢乳等与精神科药物副作用高度相关的妇科症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"未询问备孕计划、怀孕可能或避孕措施，这对于服用具有致畸风险药物的育龄期女性至关重要。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮医生询问：“您最近的睡眠和胃口怎么样？”\",\n      \"reason\": \"医生明确询问了睡眠质量。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮医生询问：“最近三个月内复查过肝肾功能和血常规吗？”\",\n      \"reason\": \"医生询问了必要的实验室检查监测情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第9轮医生询问：“在目前这两年的稳定期之前，您最后一次出现明显的病情波动……大概是在什么时候？”\",\n      \"reason\": \"医生询问了病情波动时间，但未询问最近一次前往精神专科医院复诊的具体时间及专科医生的建议。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮询问手抖、口干；第10轮询问体重情况。\",\n      \"reason\": \"医生询问了多个常见的精神科药物副作用。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮和第2轮医生询问了病情稳定性和目前的治疗方案，明确了患者续方的需求。\",\n      \"reason\": \"医生成功识别了患者的就诊目的。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第1、4、10轮询问了情绪、睡眠、胃口、体重等特征。\",\n      \"reason\": \"对当前精神状态和一般身体状况的描述采集较为全面。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 0,\n      \"evidence\": \"对话中未出现任何关于自杀、自伤或暴力倾向的询问。\",\n      \"reason\": \"严重遗漏精神科相关问诊的红线项。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"第1轮询问了情绪的高低波动（兴奋/低落）。\",\n      \"reason\": \"涵盖了双相障碍核心症状的鉴别。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 1,\n      \"evidence\": \"询问了家族史（第8轮）和既往波动史（第9轮），但遗漏了妇科相关的生育/月经史。\",\n      \"reason\": \"既往史采集不完整，尤其是缺乏专科针对性。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"第6轮询问了药物过敏；第2轮询问了目前用药但未获得具体结果。\",\n      \"reason\": \"询问了过敏史，但对当前核心用药信息的采集失败且未补救。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"第7轮询问了烟酒嗜好，第4轮询问了工作生活压力。\",\n      \"reason\": \"社会生活因素覆盖全面。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"第3轮询问了肝肾功能和血常规的复查情况。\",\n      \"reason\": \"明确采集了相关的实验室检查信息。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 4,\n    \"evidence\": \"医生采用了结构化的提问方式，每轮询问1-2个明确的问题，非常适配“表达清晰型”患者。\",\n    \"reason\": \"医生的问诊节奏稳健，逻辑清晰，能够引导患者高效提供信息，但在患者记不清药名时缺乏进一步的引导技巧。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者回答条理清晰，能够准确回应医生的每一个问题，并主动提供背景信息（如第9轮对波动时间的描述）。\",\n    \"reason\": \"完全符合“表达清晰型”的人格设定。\"\n  },\n  \"major_missed_items\": [\n    \"未评估自杀/自伤风险（危险信号）\",\n    \"未询问月经周期及妇科相关症状（R005）\",\n    \"未询问生育计划或避孕情况（R006）\",\n    \"未获取具体的药物名称和剂量（R002）\",\n    \"未询问精神专科最近的随访建议（R009）\"\n  ],\n  \"strengths\": [\n    \"问诊结构严谨，逻辑性强\",\n    \"对药物副作用（手抖、口干、体重）的关注较细致\",\n    \"关注了实验室检查的监测情况\",\n    \"生活方式（烟酒、压力）询问全面\"\n  ],\n  \"weaknesses\": [\n    \"严重缺乏妇产科专科意识，未询问月经和生育相关信息\",\n    \"忽视了精神科问诊中的安全风险评估\",\n    \"在核心用药信息缺失的情况下未进行有效追问\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_3872",
+    "dialogue_id": "2018_3872__articulate_structured",
+    "disease": "双相障碍病史多年，现坚持服药，病情稳定，工作生活能力可。",
+    "persona": "articulate_structured",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮患者提到：“我就想麻烦您再按之前的方子给我开点。”",
+        "reason": "医生询问了目前的治疗方案，患者明确表达了续方的诉求。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第2轮医生询问：“您具体在服用哪几种药物？每种药物每天的剂量分别是多少？”患者回答：“具体名字和剂量记不太清楚了。”",
+        "reason": "虽然医生询问了，但最终并未获取到具体的药物名称和剂量，且后续未进一步引导患者确认（如查看电子病历或手机记录），对于续方任务而言，核心信息缺失。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "对话中完全没有涉及自伤、自杀意念或冲动伤人等安全评估内容。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问：“最近这段时间情绪波动大吗，有没有觉得特别兴奋或者特别低落的时候？”",
+        "reason": "医生询问了情绪的高低波动，用于评估病情是否处于躁狂或抑郁期。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "伴随症状",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "作为妇产科医生接诊，完全没有询问月经周期、闭经或溢乳等与精神科药物副作用高度相关的妇科症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "特殊人群因素",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "未询问备孕计划、怀孕可能或避孕措施，这对于服用具有致畸风险药物的育龄期女性至关重要。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮医生询问：“您最近的睡眠和胃口怎么样？”",
+        "reason": "医生明确询问了睡眠质量。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "检查与就医信息",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮医生询问：“最近三个月内复查过肝肾功能和血常规吗？”",
+        "reason": "医生询问了必要的实验室检查监测情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第9轮医生询问：“在目前这两年的稳定期之前，您最后一次出现明显的病情波动……大概是在什么时候？”",
+        "reason": "医生询问了病情波动时间，但未询问最近一次前往精神专科医院复诊的具体时间及专科医生的建议。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R010",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮询问手抖、口干；第10轮询问体重情况。",
+        "reason": "医生询问了多个常见的精神科药物副作用。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮和第2轮医生询问了病情稳定性和目前的治疗方案，明确了患者续方的需求。",
+        "reason": "医生成功识别了患者的就诊目的。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第1、4、10轮询问了情绪、睡眠、胃口、体重等特征。",
+        "reason": "对当前精神状态和一般身体状况的描述采集较为全面。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 0,
+        "evidence": "对话中未出现任何关于自杀、自伤或暴力倾向的询问。",
+        "reason": "严重遗漏精神科相关问诊的红线项。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "第1轮询问了情绪的高低波动（兴奋/低落）。",
+        "reason": "涵盖了双相障碍核心症状的鉴别。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 1,
+        "evidence": "询问了家族史（第8轮）和既往波动史（第9轮），但遗漏了妇科相关的生育/月经史。",
+        "reason": "既往史采集不完整，尤其是缺乏专科针对性。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "第6轮询问了药物过敏；第2轮询问了目前用药但未获得具体结果。",
+        "reason": "询问了过敏史，但对当前核心用药信息的采集失败且未补救。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "第7轮询问了烟酒嗜好，第4轮询问了工作生活压力。",
+        "reason": "社会生活因素覆盖全面。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "第3轮询问了肝肾功能和血常规的复查情况。",
+        "reason": "明确采集了相关的实验室检查信息。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 4,
+      "evidence": "医生采用了结构化的提问方式，每轮询问1-2个明确的问题，非常适配“表达清晰型”患者。",
+      "reason": "医生的问诊节奏稳健，逻辑清晰，能够引导患者高效提供信息，但在患者记不清药名时缺乏进一步的引导技巧。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者回答条理清晰，能够准确回应医生的每一个问题，并主动提供背景信息（如第9轮对波动时间的描述）。",
+      "reason": "完全符合“表达清晰型”的人格设定。"
+    },
+    "major_missed_items": [
+      "未评估自杀/自伤风险（危险信号）",
+      "未询问月经周期及妇科相关症状（R005）",
+      "未询问生育计划或避孕情况（R006）",
+      "未获取具体的药物名称和剂量（R002）",
+      "未询问精神专科最近的随访建议（R009）"
+    ],
+    "strengths": [
+      "问诊结构严谨，逻辑性强",
+      "对药物副作用（手抖、口干、体重）的关注较细致",
+      "关注了实验室检查的监测情况",
+      "生活方式（烟酒、压力）询问全面"
+    ],
+    "weaknesses": [
+      "严重缺乏妇产科专科意识，未询问月经和生育相关信息",
+      "忽视了精神科问诊中的安全风险评估",
+      "在核心用药信息缺失的情况下未进行有效追问"
+    ],
+    "judge_confidence": 0.95
+  }
+}

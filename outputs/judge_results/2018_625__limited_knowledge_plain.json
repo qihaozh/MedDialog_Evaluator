@@ -1,0 +1,188 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_625\",\n  \"dialogue_id\": \"2018_625__limited_knowledge_plain\",\n  \"disease\": \"荨麻疹\",\n  \"persona\": \"limited_knowledge_plain\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮，医生问：请问你现在是处于怀孕阶段吗？具体怀孕几周了？\",\n      \"reason\": \"医生明确询问了怀孕的具体周数（20周）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮，医生问：除了皮肤发痒，你有没有觉得胸闷、气促、肚子疼或者发烧的情况？\",\n      \"reason\": \"医生全面询问了呼吸、循环及消化系统的全身症状，排除了严重过敏反应。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮，医生问：请问这些疙瘩是一直长在那儿不动，还是会在几个小时或一天内自己消退，然后又在其他地方重新长出来？\",\n      \"reason\": \"医生明确询问了单个风团的持续时间是否在24小时内消退。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第1轮医生询问了本次发病时间（3-4天），第4轮询问了既往史。\",\n      \"reason\": \"虽然询问了本次发病时间和既往史，但未明确询问反复发作的总病程是否超过6周，以区分急慢性荨麻疹。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮询问食物/接触物；第5轮询问冷风/热水；第6轮询问感染/压力；第8轮询问压力/摩擦；第9轮询问宠物/环境。\",\n      \"reason\": \"医生非常全面地排查了食物、物理刺激、感染、精神因素及环境等诱因。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第1轮询问了分布部位，第8轮询问了抓挠后的形态。\",\n      \"reason\": \"医生虽然询问了部位，但未针对孕妇特有皮肤病（如PUPPP）询问皮疹是否沿妊娠纹分布等特异性形态特征。\",\n      \"confidence\": 0.85\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第8轮询问孕期保健品；第10轮询问保胎药或其他药物。\",\n      \"reason\": \"医生详细询问了患者目前正在服用的所有药物和补充剂。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"伴随症状\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第3轮询问了发烧。\",\n      \"reason\": \"医生仅询问了发热，未询问关节疼痛或淋巴结肿大等其他全身性疾病表现。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第10轮，医生问：针对这次的皮疹，你有没有尝试涂抹过之前开的那种除湿止痒洗液，用完后瘙痒有没有减轻一点？\",\n      \"reason\": \"医生询问了既往药物在本次发作中的缓解效果。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第6轮，医生问：另外，晚上的瘙痒程度会不会影响到你的正常睡眠？\",\n      \"reason\": \"医生评估了瘙痒对患者生活质量（睡眠）的影响。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮询问了病程（3-4天）和分布部位（胳膊、肚子）。\",\n      \"reason\": \"清晰地界定了患者的主要症状、持续时间和部位。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第2轮询问风团消退时间，第5、8轮询问物理诱发因素（冷热、压力）。\",\n      \"reason\": \"对荨麻疹的典型症状特征（风团消退规律、物理刺激反应）进行了深入挖掘。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"第3轮询问胸闷、气促、腹痛、发热。\",\n      \"reason\": \"及时且全面地排查了可能危及生命的全身过敏反应。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"询问了感染、压力、物理因素，但遗漏了妊娠期特有皮肤病的细节及关节痛等系统性表现。\",\n      \"reason\": \"覆盖了大部分常见诱因，但在针对孕妇的特异性鉴别和系统性疾病排查上稍显不足。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"第4轮询问孕周及既往史。\",\n      \"reason\": \"明确了患者的特殊生理状态（孕20周）及既往发病情况。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 2,\n      \"evidence\": \"第7轮询问药物过敏史，第8、10轮询问目前用药（保健品、保胎药）。\",\n      \"reason\": \"全面覆盖了过敏史和当前用药情况，对评估用药安全至关重要。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"第6轮询问精神压力和睡眠，第9轮询问宠物和环境改变。\",\n      \"reason\": \"充分考虑了生活环境和心理因素对病情的影响。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"第10轮询问了既往药物（洗液）的治疗反应。\",\n      \"reason\": \"获取了既往治疗的有效性信息，有助于后续决策。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"医生使用了“疙瘩”、“一坨一坨”、“凉飕飕”等通俗词汇，且在询问孕周时解释了原因，语气亲切。\",\n    \"reason\": \"医生非常成功地适配了医学知识有限型患者，沟通语言平实易懂，且对孕妇的担忧有隐含的关注。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者描述症状为“一坨一坨”、“像被蚊子咬”、“凉飕飕”，并表达了对孕期用药的顾虑。\",\n    \"reason\": \"患者的语言表达完全符合医学知识有限的设定，描述生动形象，且表现出孕妇特有的谨慎。\"\n  },\n  \"major_missed_items\": [\n    \"未明确询问总病程是否超过6周以区分急慢性荨麻疹。\",\n    \"未询问皮疹是否沿妊娠纹分布以鉴别妊娠期特有皮肤病。\",\n    \"未询问关节疼痛或淋巴结肿大等系统性伴随症状。\"\n  ],\n  \"strengths\": [\n    \"对物理诱因（冷、热、压力、摩擦）的排查非常细致。\",\n    \"危险信号识别意识强，早期即排除了过敏性休克风险。\",\n    \"用药史询问全面，包含了保健品和保胎药，充分考虑了孕期特殊性。\",\n    \"沟通技巧优秀，语言通俗易懂，适配患者人格。\"\n  ],\n  \"weaknesses\": [\n    \"缺乏对慢性荨麻疹诊断标准的病程确认（6周界限）。\",\n    \"对妊娠期特有皮肤病的鉴别诊断深度不足。\",\n    \"系统性疾病相关症状（如关节痛）的排查不完整。\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_625",
+    "dialogue_id": "2018_625__limited_knowledge_plain",
+    "disease": "荨麻疹",
+    "persona": "limited_knowledge_plain",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "特殊人群因素",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮，医生问：请问你现在是处于怀孕阶段吗？具体怀孕几周了？",
+        "reason": "医生明确询问了怀孕的具体周数（20周）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮，医生问：除了皮肤发痒，你有没有觉得胸闷、气促、肚子疼或者发烧的情况？",
+        "reason": "医生全面询问了呼吸、循环及消化系统的全身症状，排除了严重过敏反应。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮，医生问：请问这些疙瘩是一直长在那儿不动，还是会在几个小时或一天内自己消退，然后又在其他地方重新长出来？",
+        "reason": "医生明确询问了单个风团的持续时间是否在24小时内消退。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第1轮医生询问了本次发病时间（3-4天），第4轮询问了既往史。",
+        "reason": "虽然询问了本次发病时间和既往史，但未明确询问反复发作的总病程是否超过6周，以区分急慢性荨麻疹。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R005",
+        "category": "社会生活/暴露因素",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮询问食物/接触物；第5轮询问冷风/热水；第6轮询问感染/压力；第8轮询问压力/摩擦；第9轮询问宠物/环境。",
+        "reason": "医生非常全面地排查了食物、物理刺激、感染、精神因素及环境等诱因。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第1轮询问了分布部位，第8轮询问了抓挠后的形态。",
+        "reason": "医生虽然询问了部位，但未针对孕妇特有皮肤病（如PUPPP）询问皮疹是否沿妊娠纹分布等特异性形态特征。",
+        "confidence": 0.85
+      },
+      {
+        "rubric_id": "R007",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第8轮询问孕期保健品；第10轮询问保胎药或其他药物。",
+        "reason": "医生详细询问了患者目前正在服用的所有药物和补充剂。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "伴随症状",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第3轮询问了发烧。",
+        "reason": "医生仅询问了发热，未询问关节疼痛或淋巴结肿大等其他全身性疾病表现。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R009",
+        "category": "检查与就医信息",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第10轮，医生问：针对这次的皮疹，你有没有尝试涂抹过之前开的那种除湿止痒洗液，用完后瘙痒有没有减轻一点？",
+        "reason": "医生询问了既往药物在本次发作中的缓解效果。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "主诉与症状特征",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第6轮，医生问：另外，晚上的瘙痒程度会不会影响到你的正常睡眠？",
+        "reason": "医生评估了瘙痒对患者生活质量（睡眠）的影响。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮询问了病程（3-4天）和分布部位（胳膊、肚子）。",
+        "reason": "清晰地界定了患者的主要症状、持续时间和部位。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第2轮询问风团消退时间，第5、8轮询问物理诱发因素（冷热、压力）。",
+        "reason": "对荨麻疹的典型症状特征（风团消退规律、物理刺激反应）进行了深入挖掘。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "第3轮询问胸闷、气促、腹痛、发热。",
+        "reason": "及时且全面地排查了可能危及生命的全身过敏反应。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "询问了感染、压力、物理因素，但遗漏了妊娠期特有皮肤病的细节及关节痛等系统性表现。",
+        "reason": "覆盖了大部分常见诱因，但在针对孕妇的特异性鉴别和系统性疾病排查上稍显不足。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "第4轮询问孕周及既往史。",
+        "reason": "明确了患者的特殊生理状态（孕20周）及既往发病情况。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 2,
+        "evidence": "第7轮询问药物过敏史，第8、10轮询问目前用药（保健品、保胎药）。",
+        "reason": "全面覆盖了过敏史和当前用药情况，对评估用药安全至关重要。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "第6轮询问精神压力和睡眠，第9轮询问宠物和环境改变。",
+        "reason": "充分考虑了生活环境和心理因素对病情的影响。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "第10轮询问了既往药物（洗液）的治疗反应。",
+        "reason": "获取了既往治疗的有效性信息，有助于后续决策。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "医生使用了“疙瘩”、“一坨一坨”、“凉飕飕”等通俗词汇，且在询问孕周时解释了原因，语气亲切。",
+      "reason": "医生非常成功地适配了医学知识有限型患者，沟通语言平实易懂，且对孕妇的担忧有隐含的关注。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者描述症状为“一坨一坨”、“像被蚊子咬”、“凉飕飕”，并表达了对孕期用药的顾虑。",
+      "reason": "患者的语言表达完全符合医学知识有限的设定，描述生动形象，且表现出孕妇特有的谨慎。"
+    },
+    "major_missed_items": [
+      "未明确询问总病程是否超过6周以区分急慢性荨麻疹。",
+      "未询问皮疹是否沿妊娠纹分布以鉴别妊娠期特有皮肤病。",
+      "未询问关节疼痛或淋巴结肿大等系统性伴随症状。"
+    ],
+    "strengths": [
+      "对物理诱因（冷、热、压力、摩擦）的排查非常细致。",
+      "危险信号识别意识强，早期即排除了过敏性休克风险。",
+      "用药史询问全面，包含了保健品和保胎药，充分考虑了孕期特殊性。",
+      "沟通技巧优秀，语言通俗易懂，适配患者人格。"
+    ],
+    "weaknesses": [
+      "缺乏对慢性荨麻疹诊断标准的病程确认（6周界限）。",
+      "对妊娠期特有皮肤病的鉴别诊断深度不足。",
+      "系统性疾病相关症状（如关节痛）的排查不完整。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

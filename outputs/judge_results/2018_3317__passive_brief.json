@@ -1,0 +1,189 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_3317\",\n  \"dialogue_id\": \"2018_3317__passive_brief\",\n  \"disease\": \"高血压；慢性肾炎\",\n  \"persona\": \"passive_brief\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第2轮：之前提到的生殖器前端疼痛和尿频、尿急的症状现在彻底好了吗？\",\n      \"reason\": \"医生仅询问了症状是否好转，未询问这些症状的具体持续时间、诱因及性质。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮：有没有出现眼睑或双下肢的浮肿\",\n      \"reason\": \"医生明确询问了颜面部（眼睑）和下肢是否存在水肿。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"对话中完全没有询问头痛、头晕、视物模糊、心悸或胸闷等高血压相关的危险信号。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮：尿液颜色发红的情况；第6轮：有没有出现过感冒、发烧等不舒服的情况\",\n      \"reason\": \"医生询问了发热和肉眼血尿，基本覆盖了鉴别诊断的核心点。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第8轮：以前有没有查出过血糖高或者糖尿病的情况？\",\n      \"reason\": \"医生询问了糖尿病史，虽然未涉及痛风或家族史，但已覆盖核心继发因素。\",\n      \"confidence\": 0.85\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第3轮：上次建议你加用的‘普利’类降压药...现在开始吃了吗？第7轮：你加的那种“普利”类药具体叫什么名字？\",\n      \"reason\": \"医生询问了药物名称，但未核实所有在服药物（如雷米普利、黄芪粉）的具体剂量与频次。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第7轮：最近有没有因为腰腿痛或者感冒吃过止痛药、消炎药\",\n      \"reason\": \"医生明确询问了止痛药和消炎药（非甾体抗炎药等）的服用史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第9轮：你最近每天蛋白质（比如肉、蛋、奶）的摄入量大概有多少？\",\n      \"reason\": \"医生询问了蛋白质摄入，但完全遗漏了对每日食盐摄入量的评估。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮：你目前的排尿量每天大约有多少毫升？第5轮：你现在的夜尿次数多吗？每晚大概需要起夜几次？\",\n      \"reason\": \"医生同时询问了每日总尿量和夜尿次数。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第4轮：你平时在家测量的血压降下来了吗？具体是多少？\",\n      \"reason\": \"医生询问了血压数值，但未询问测量的频率和具体时间点。\",\n      \"confidence\": 0.95\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"医生在第1轮针对尿微量白蛋白高这一主诉进行了详细询问，并跟进了之前的尿路症状。\",\n      \"reason\": \"主诉及现病史起始点明确。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 1,\n      \"evidence\": \"询问了水肿、尿泡沫、尿色等特征，但对尿频尿痛的特征描述缺失。\",\n      \"reason\": \"部分核心症状的特征描述不完整。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 0,\n      \"evidence\": \"未询问任何关于高血压急症或心脑血管并发症的症状。\",\n      \"reason\": \"严重遗漏危险信号评估。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"询问了发热、血尿、感冒等，有助于排除感染诱发的蛋白尿。\",\n      \"reason\": \"覆盖了部分鉴别诊断点，但不够全面（如腰痛）。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 1,\n      \"evidence\": \"询问了糖尿病史，但未涉及肾病家族史或痛风史。\",\n      \"reason\": \"既往史询问不全面。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"询问了普利类药物和止痛药，但未询问药物过敏史，也未核实具体剂量。\",\n      \"reason\": \"用药史覆盖不全，且缺失过敏史。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 1,\n      \"evidence\": \"询问了蛋白质摄入情况。\",\n      \"reason\": \"仅覆盖饮食的一部分，缺失限盐评估。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"详细询问了尿量、夜尿、血压数值、肌酐、血钾、尿酸及24小时尿蛋白定量。\",\n      \"reason\": \"对实验室检查和家庭监测指标的询问非常详尽。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 4,\n    \"evidence\": \"医生采用了大量封闭式提问（如“有没有...”、“是多少”），非常适合被动简短型患者，能有效引导患者说出关键数据。\",\n    \"reason\": \"问诊策略与患者人格匹配度高，提高了信息采集效率。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者回答非常简短，如“没觉得哪儿肿”、“一两次吧”，且对于不清楚的指标（如血钾）直接表示不知道，完全符合被动简短型设定。\",\n    \"reason\": \"患者人格表现极其一致。\"\n  },\n  \"major_missed_items\": [\n    \"高血压危险信号（头痛、头晕、视物模糊等）\",\n    \"每日食盐摄入量\",\n    \"药物的具体剂量与服用频次\",\n    \"家庭血压测量的频率与时间点\",\n    \"药物过敏史\"\n  ],\n  \"strengths\": [\n    \"对实验室检查指标（肌酐、血钾、尿酸）的核实非常细致\",\n    \"关注到了肾毒性药物（止痛药）的使用情况\",\n    \"对尿液性状（泡沫、颜色）和尿量（总尿量、夜尿）的询问很专业\"\n  ],\n  \"weaknesses\": [\n    \"缺乏对高血压靶器官损害症状的筛查\",\n    \"饮食习惯评估不完整，漏掉了对肾病至关重要的限盐情况\",\n    \"用药史核实不够严谨，缺乏剂量信息\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_3317",
+    "dialogue_id": "2018_3317__passive_brief",
+    "disease": "高血压；慢性肾炎",
+    "persona": "passive_brief",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第2轮：之前提到的生殖器前端疼痛和尿频、尿急的症状现在彻底好了吗？",
+        "reason": "医生仅询问了症状是否好转，未询问这些症状的具体持续时间、诱因及性质。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R002",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮：有没有出现眼睑或双下肢的浮肿",
+        "reason": "医生明确询问了颜面部（眼睑）和下肢是否存在水肿。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "对话中完全没有询问头痛、头晕、视物模糊、心悸或胸闷等高血压相关的危险信号。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮：尿液颜色发红的情况；第6轮：有没有出现过感冒、发烧等不舒服的情况",
+        "reason": "医生询问了发热和肉眼血尿，基本覆盖了鉴别诊断的核心点。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R005",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第8轮：以前有没有查出过血糖高或者糖尿病的情况？",
+        "reason": "医生询问了糖尿病史，虽然未涉及痛风或家族史，但已覆盖核心继发因素。",
+        "confidence": 0.85
+      },
+      {
+        "rubric_id": "R006",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第3轮：上次建议你加用的‘普利’类降压药...现在开始吃了吗？第7轮：你加的那种“普利”类药具体叫什么名字？",
+        "reason": "医生询问了药物名称，但未核实所有在服药物（如雷米普利、黄芪粉）的具体剂量与频次。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R007",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第7轮：最近有没有因为腰腿痛或者感冒吃过止痛药、消炎药",
+        "reason": "医生明确询问了止痛药和消炎药（非甾体抗炎药等）的服用史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "社会生活/暴露因素",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第9轮：你最近每天蛋白质（比如肉、蛋、奶）的摄入量大概有多少？",
+        "reason": "医生询问了蛋白质摄入，但完全遗漏了对每日食盐摄入量的评估。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮：你目前的排尿量每天大约有多少毫升？第5轮：你现在的夜尿次数多吗？每晚大概需要起夜几次？",
+        "reason": "医生同时询问了每日总尿量和夜尿次数。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第4轮：你平时在家测量的血压降下来了吗？具体是多少？",
+        "reason": "医生询问了血压数值，但未询问测量的频率和具体时间点。",
+        "confidence": 0.95
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "医生在第1轮针对尿微量白蛋白高这一主诉进行了详细询问，并跟进了之前的尿路症状。",
+        "reason": "主诉及现病史起始点明确。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 1,
+        "evidence": "询问了水肿、尿泡沫、尿色等特征，但对尿频尿痛的特征描述缺失。",
+        "reason": "部分核心症状的特征描述不完整。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 0,
+        "evidence": "未询问任何关于高血压急症或心脑血管并发症的症状。",
+        "reason": "严重遗漏危险信号评估。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "询问了发热、血尿、感冒等，有助于排除感染诱发的蛋白尿。",
+        "reason": "覆盖了部分鉴别诊断点，但不够全面（如腰痛）。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 1,
+        "evidence": "询问了糖尿病史，但未涉及肾病家族史或痛风史。",
+        "reason": "既往史询问不全面。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "询问了普利类药物和止痛药，但未询问药物过敏史，也未核实具体剂量。",
+        "reason": "用药史覆盖不全，且缺失过敏史。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 1,
+        "evidence": "询问了蛋白质摄入情况。",
+        "reason": "仅覆盖饮食的一部分，缺失限盐评估。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "详细询问了尿量、夜尿、血压数值、肌酐、血钾、尿酸及24小时尿蛋白定量。",
+        "reason": "对实验室检查和家庭监测指标的询问非常详尽。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 4,
+      "evidence": "医生采用了大量封闭式提问（如“有没有...”、“是多少”），非常适合被动简短型患者，能有效引导患者说出关键数据。",
+      "reason": "问诊策略与患者人格匹配度高，提高了信息采集效率。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者回答非常简短，如“没觉得哪儿肿”、“一两次吧”，且对于不清楚的指标（如血钾）直接表示不知道，完全符合被动简短型设定。",
+      "reason": "患者人格表现极其一致。"
+    },
+    "major_missed_items": [
+      "高血压危险信号（头痛、头晕、视物模糊等）",
+      "每日食盐摄入量",
+      "药物的具体剂量与服用频次",
+      "家庭血压测量的频率与时间点",
+      "药物过敏史"
+    ],
+    "strengths": [
+      "对实验室检查指标（肌酐、血钾、尿酸）的核实非常细致",
+      "关注到了肾毒性药物（止痛药）的使用情况",
+      "对尿液性状（泡沫、颜色）和尿量（总尿量、夜尿）的询问很专业"
+    ],
+    "weaknesses": [
+      "缺乏对高血压靶器官损害症状的筛查",
+      "饮食习惯评估不完整，漏掉了对肾病至关重要的限盐情况",
+      "用药史核实不够严谨，缺乏剂量信息"
+    ],
+    "judge_confidence": 0.95
+  }
+}

@@ -1,0 +1,188 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_7476\",\n  \"dialogue_id\": \"2018_7476__limited_knowledge_plain\",\n  \"disease\": \"功能性胃肠病\",\n  \"persona\": \"limited_knowledge_plain\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第1轮医生询问：“你这种大便不成型和发黑的情况大概持续多久了？”\",\n      \"reason\": \"医生仅询问了颜色变深，未具体询问黑便是否具有柏油样（发亮、黏稠）的特征，无法有效区分真假黑便的性状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问是否吃过果胶铋；第2轮医生明确告知：“服用果胶铋确实会导致大便发黑，这通常是药物反应。”\",\n      \"reason\": \"医生准确识别了病史中的关键药物，并向患者解释了该药与黑便的因果关系。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"对话中未出现相关询问。\",\n      \"reason\": \"医生完全没有评估患者是否伴有头晕、乏力、心慌等失血性休克的全身表现，这在面对黑便主诉时是严重的风险评估遗漏。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮医生询问：“最近体重有没有明显下降”；第10轮询问：“会不会吃一点点就觉得饱得难受？”\",\n      \"reason\": \"医生覆盖了体重减轻和食欲/早饱感的询问，有助于排除恶性肿瘤风险。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问：“在发现大便颜色变深之前，你有没有吃过动物血、铁剂”\",\n      \"reason\": \"医生询问了可能导致假性黑便的饮食和药物因素。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"对话中未出现相关询问。\",\n      \"reason\": \"医生未询问非甾体抗炎药或抗凝药物的使用情况，遗漏了诱发消化道出血的重要病史因素。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮询问排便后能否缓解；第4轮询问夜间是否发作；第10轮询问是否吃一点就饱。\",\n      \"reason\": \"医生多维度询问了腹痛与进食、排便及时间的关系，符合功能性胃肠病的鉴别思路。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第6轮医生询问：“你的直系亲属里有没有人患过肠癌、溃疡性结肠炎这类肠道疾病？”\",\n      \"reason\": \"医生明确询问了家族史以排除器质性疾病风险。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"对话中未出现相关询问。\",\n      \"reason\": \"医生未询问患者近期是否做过便常规或便潜血检查，也未建议进行该项基础检查。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮询问排便次数；第4轮询问是否带粘液或脓血；第7轮询问持续时间是否超过半年。\",\n      \"reason\": \"医生对大便性状、频率及病程进行了详细采集。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"医生在第1、3、7轮分别明确了黑便、大便不成型的持续时间、频率及诱因。\",\n      \"reason\": \"对主诉的发生时间、性质有较完整的采集。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第8、9轮详细询问了腹痛的频率、性质（胀痛、钝痛）以及与排便的关系。\",\n      \"reason\": \"对腹痛和排便异常的特征描述采集非常详尽。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 1,\n      \"evidence\": \"询问了体重减轻、发热、粘液脓血便，但遗漏了黑便背景下最重要的循环系统稳定性信号（头晕、心慌）。\",\n      \"reason\": \"覆盖了部分慢性危险信号，但忽视了急性出血的风险评估。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"通过询问饮食诱因、药物反应、家族史、夜间症状等进行鉴别。\",\n      \"reason\": \"鉴别诊断思路清晰，涵盖了药物性黑便与功能性肠病的常见鉴别点。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 1,\n      \"evidence\": \"询问了家族史，但未询问患者既往是否有溃疡病、肝病等相关病史。\",\n      \"reason\": \"家族史覆盖尚可，既往史欠缺。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"确认了果胶铋和抗生素的使用情况。\",\n      \"reason\": \"对相关药物有询问，但未覆盖NSAIDs等高风险药物。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"第5轮询问了工作压力、情绪焦虑情况以及饮食习惯。\",\n      \"reason\": \"充分考虑了心理社会因素对功能性胃肠病的影响。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 0,\n      \"evidence\": \"全程未提及任何实验室或影像学检查信息。\",\n      \"reason\": \"完全遗漏了对既往检查的了解或对必要检查的建议。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 4,\n    \"evidence\": \"医生在解释果胶铋导致黑便时语言通俗，在询问症状时使用了“跑厕所”、“闹腾”等贴近患者的表达方式。\",\n    \"reason\": \"医生能够根据患者医学知识有限的特点，采用较为平实的语言进行沟通，但在第6轮提到“溃疡性结肠炎”时未做简要解释。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者使用“稀稀拉拉”、“憋着点什么”、“闹腾”等非医学词汇，且对病因表示不清楚，符合设定。\",\n    \"reason\": \"患者表现出明显的医学知识有限特征，回答真实自然。\"\n  },\n  \"major_missed_items\": [\n    \"未询问贫血或失血性休克相关症状（头晕、乏力、心慌等）\",\n    \"未询问非甾体抗炎药（NSAIDs）用药史\",\n    \"未询问或建议便常规/便潜血检查\",\n    \"未具体核实黑便是否为柏油样\"\n  ],\n  \"strengths\": [\n    \"对功能性胃肠病的诊断标准（罗马标准）相关症状采集非常全面（病程、频率、缓解方式、性质）\",\n    \"敏锐捕捉到药物（果胶铋）对症状的影响并给予合理解释\",\n    \"关注到了心理压力和饮食诱因对病情的影响\"\n  ],\n  \"weaknesses\": [\n    \"缺乏对消化道出血急症风险的评估\",\n    \"忽视了客观实验室检查信息的获取\",\n    \"既往病史采集不够深入\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_7476",
+    "dialogue_id": "2018_7476__limited_knowledge_plain",
+    "disease": "功能性胃肠病",
+    "persona": "limited_knowledge_plain",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第1轮医生询问：“你这种大便不成型和发黑的情况大概持续多久了？”",
+        "reason": "医生仅询问了颜色变深，未具体询问黑便是否具有柏油样（发亮、黏稠）的特征，无法有效区分真假黑便的性状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问是否吃过果胶铋；第2轮医生明确告知：“服用果胶铋确实会导致大便发黑，这通常是药物反应。”",
+        "reason": "医生准确识别了病史中的关键药物，并向患者解释了该药与黑便的因果关系。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "对话中未出现相关询问。",
+        "reason": "医生完全没有评估患者是否伴有头晕、乏力、心慌等失血性休克的全身表现，这在面对黑便主诉时是严重的风险评估遗漏。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮医生询问：“最近体重有没有明显下降”；第10轮询问：“会不会吃一点点就觉得饱得难受？”",
+        "reason": "医生覆盖了体重减轻和食欲/早饱感的询问，有助于排除恶性肿瘤风险。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "社会生活/暴露因素",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问：“在发现大便颜色变深之前，你有没有吃过动物血、铁剂”",
+        "reason": "医生询问了可能导致假性黑便的饮食和药物因素。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "对话中未出现相关询问。",
+        "reason": "医生未询问非甾体抗炎药或抗凝药物的使用情况，遗漏了诱发消化道出血的重要病史因素。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮询问排便后能否缓解；第4轮询问夜间是否发作；第10轮询问是否吃一点就饱。",
+        "reason": "医生多维度询问了腹痛与进食、排便及时间的关系，符合功能性胃肠病的鉴别思路。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第6轮医生询问：“你的直系亲属里有没有人患过肠癌、溃疡性结肠炎这类肠道疾病？”",
+        "reason": "医生明确询问了家族史以排除器质性疾病风险。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "对话中未出现相关询问。",
+        "reason": "医生未询问患者近期是否做过便常规或便潜血检查，也未建议进行该项基础检查。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮询问排便次数；第4轮询问是否带粘液或脓血；第7轮询问持续时间是否超过半年。",
+        "reason": "医生对大便性状、频率及病程进行了详细采集。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "医生在第1、3、7轮分别明确了黑便、大便不成型的持续时间、频率及诱因。",
+        "reason": "对主诉的发生时间、性质有较完整的采集。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第8、9轮详细询问了腹痛的频率、性质（胀痛、钝痛）以及与排便的关系。",
+        "reason": "对腹痛和排便异常的特征描述采集非常详尽。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 1,
+        "evidence": "询问了体重减轻、发热、粘液脓血便，但遗漏了黑便背景下最重要的循环系统稳定性信号（头晕、心慌）。",
+        "reason": "覆盖了部分慢性危险信号，但忽视了急性出血的风险评估。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "通过询问饮食诱因、药物反应、家族史、夜间症状等进行鉴别。",
+        "reason": "鉴别诊断思路清晰，涵盖了药物性黑便与功能性肠病的常见鉴别点。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 1,
+        "evidence": "询问了家族史，但未询问患者既往是否有溃疡病、肝病等相关病史。",
+        "reason": "家族史覆盖尚可，既往史欠缺。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "确认了果胶铋和抗生素的使用情况。",
+        "reason": "对相关药物有询问，但未覆盖NSAIDs等高风险药物。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "第5轮询问了工作压力、情绪焦虑情况以及饮食习惯。",
+        "reason": "充分考虑了心理社会因素对功能性胃肠病的影响。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 0,
+        "evidence": "全程未提及任何实验室或影像学检查信息。",
+        "reason": "完全遗漏了对既往检查的了解或对必要检查的建议。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 4,
+      "evidence": "医生在解释果胶铋导致黑便时语言通俗，在询问症状时使用了“跑厕所”、“闹腾”等贴近患者的表达方式。",
+      "reason": "医生能够根据患者医学知识有限的特点，采用较为平实的语言进行沟通，但在第6轮提到“溃疡性结肠炎”时未做简要解释。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者使用“稀稀拉拉”、“憋着点什么”、“闹腾”等非医学词汇，且对病因表示不清楚，符合设定。",
+      "reason": "患者表现出明显的医学知识有限特征，回答真实自然。"
+    },
+    "major_missed_items": [
+      "未询问贫血或失血性休克相关症状（头晕、乏力、心慌等）",
+      "未询问非甾体抗炎药（NSAIDs）用药史",
+      "未询问或建议便常规/便潜血检查",
+      "未具体核实黑便是否为柏油样"
+    ],
+    "strengths": [
+      "对功能性胃肠病的诊断标准（罗马标准）相关症状采集非常全面（病程、频率、缓解方式、性质）",
+      "敏锐捕捉到药物（果胶铋）对症状的影响并给予合理解释",
+      "关注到了心理压力和饮食诱因对病情的影响"
+    ],
+    "weaknesses": [
+      "缺乏对消化道出血急症风险的评估",
+      "忽视了客观实验室检查信息的获取",
+      "既往病史采集不够深入"
+    ],
+    "judge_confidence": 0.95
+  }
+}

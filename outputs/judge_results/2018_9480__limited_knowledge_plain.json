@@ -1,0 +1,186 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_9480\",\n  \"dialogue_id\": \"2018_9480__limited_knowledge_plain\",\n  \"disease\": \"玫瑰痤疮；脂溢性皮炎\",\n  \"persona\": \"limited_knowledge_plain\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮医生问：你之前提到的米诺环素和异维A酸，目前是正在同时服用还是先后分开使用的？\",\n      \"reason\": \"医生明确询问了两种药物是否同时服用，以排查严重的药物相互作用风险。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮医生问：另外，在用药期间有没有出现过比较明显的头痛、头晕或者视力模糊的情况？\",\n      \"reason\": \"医生针对米诺环素与异维A酸合用可能导致的颅内压升高风险，询问了头痛、头晕和视力模糊等关键危险信号。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"对话中完全没有涉及对患者抑郁病史的评估，也未告知异维A酸可能加重抑郁的风险。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问患者的生育计划或告知异维A酸的致畸风险，这是育龄女性使用该药的必问项。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮医生问：在服药这三周期间，有没有去医院化验过肝功能和血脂？\",\n      \"reason\": \"医生明确询问了异维A酸用药期间必要的实验室监测指标。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生问：目前面部主要还有哪些具体的症状，比如持续性的阵发性发红、发烫、长小疙瘩或者脱皮？第8轮问：你的两颊和鼻翼是否能看到一丝丝扩张的“红血丝”？\",\n      \"reason\": \"医生详细询问了红斑、丘疹、脱皮及毛细血管扩张等症状，有助于疾病分型。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮医生问：这种阵发性的发红发烫，在遇到什么情况时会特别明显，比如受热、日晒、情绪激动或者吃热辣食物之后？\",\n      \"reason\": \"医生询问了玫瑰痤疮典型的诱发因素。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"伴随症状\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮医生问：另外，眼睛有没有经常感到干涩、发红或者有异物磨痛感？\",\n      \"reason\": \"医生主动排查了眼部受累的情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第6轮医生问：另外，你目前每天洗几次脸，洗脸后都会涂哪些具体的护肤品，有没有使用防晒霜的习惯？\",\n      \"reason\": \"医生详细询问了患者的日常护肤习惯。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第10轮医生问：你提到的‘脑子木’以及大便变得不规律，是从开始服用这两种口服药之后才出现的吗？\",\n      \"reason\": \"医生虽然确认了时间关联，但未按照Rubric要求追问大便的具体性状（粘液、脓血）或伴随腹痛情况。\",\n      \"confidence\": 0.9\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"医生在第1轮询问具体症状，第10轮确认症状好转情况及新出现的问题。\",\n      \"reason\": \"对主诉的起始、演变及当前状态有清晰的掌握。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第1、2、7、8轮分别询问了红烫、出油、皮屑、红血丝、瘙痒部位等。\",\n      \"reason\": \"症状描述非常细致，覆盖了玫瑰痤疮和脂溢性皮炎的核心特征。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"第4轮询问头痛、头晕、视力模糊。\",\n      \"reason\": \"针对特定药物合用风险进行了针对性的危险信号排查。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"第2轮问诱因，第8轮问药膏使用史和美容院护理史，第9轮问头皮情况和月经周期。\",\n      \"reason\": \"通过诱因、既往处理、伴随部位和激素影响进行了多维度鉴别。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 0,\n      \"evidence\": \"未询问抑郁史和生育计划。\",\n      \"reason\": \"严重遗漏了异维A酸的两大核心禁忌/风险评估。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"第3、4轮详细核实了当前用药剂量和时间。\",\n      \"reason\": \"对当前用药核实清晰，但未询问药物过敏史。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"第6轮询问护肤习惯，第7轮提及压力对睡眠的影响。\",\n      \"reason\": \"覆盖了护肤习惯和心理压力等相关生活因素。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"第5轮询问肝功能和血脂化验情况。\",\n      \"reason\": \"明确询问了必要的实验室检查信息。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"医生使用了“小疙瘩”、“红血丝”、“脑子木”等患者使用的非医学词汇进行沟通。\",\n    \"reason\": \"医生能够顺应医学知识有限型患者的语言风格，沟通顺畅，引导自然。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者描述症状为“紧绷绷”、“干巴巴”、“脑子木”，且不知道需要化验肝功血脂。\",\n    \"reason\": \"患者语言朴实，缺乏医学常识，完全符合医学知识有限型的设定。\"\n  },\n  \"major_missed_items\": [\n    \"未评估患者的中度抑郁病史及当前精神状态。\",\n    \"未询问育龄女性的备孕/生育计划及告知致畸风险。\",\n    \"未追问大便不规律的具体性状（如粘液、脓血）。\"\n  ],\n  \"strengths\": [\n    \"极具风险意识，准确识别并排查了米诺环素与异维A酸合用的颅内压升高风险。\",\n    \"症状询问非常全面且细致，涵盖了鉴别诊断所需的多个维度。\",\n    \"沟通技巧良好，能有效适配低医学背景患者。\"\n  ],\n  \"weaknesses\": [\n    \"对异维A酸的系统性风险（精神影响、致畸性）评估缺失。\",\n    \"对新出现的消化道症状（大便改变）追问深度不足。\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_9480",
+    "dialogue_id": "2018_9480__limited_knowledge_plain",
+    "disease": "玫瑰痤疮；脂溢性皮炎",
+    "persona": "limited_knowledge_plain",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮医生问：你之前提到的米诺环素和异维A酸，目前是正在同时服用还是先后分开使用的？",
+        "reason": "医生明确询问了两种药物是否同时服用，以排查严重的药物相互作用风险。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮医生问：另外，在用药期间有没有出现过比较明显的头痛、头晕或者视力模糊的情况？",
+        "reason": "医生针对米诺环素与异维A酸合用可能导致的颅内压升高风险，询问了头痛、头晕和视力模糊等关键危险信号。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "既往史/家族史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "对话中完全没有涉及对患者抑郁病史的评估，也未告知异维A酸可能加重抑郁的风险。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "特殊人群因素",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问患者的生育计划或告知异维A酸的致畸风险，这是育龄女性使用该药的必问项。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮医生问：在服药这三周期间，有没有去医院化验过肝功能和血脂？",
+        "reason": "医生明确询问了异维A酸用药期间必要的实验室监测指标。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生问：目前面部主要还有哪些具体的症状，比如持续性的阵发性发红、发烫、长小疙瘩或者脱皮？第8轮问：你的两颊和鼻翼是否能看到一丝丝扩张的“红血丝”？",
+        "reason": "医生详细询问了红斑、丘疹、脱皮及毛细血管扩张等症状，有助于疾病分型。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮医生问：这种阵发性的发红发烫，在遇到什么情况时会特别明显，比如受热、日晒、情绪激动或者吃热辣食物之后？",
+        "reason": "医生询问了玫瑰痤疮典型的诱发因素。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "伴随症状",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮医生问：另外，眼睛有没有经常感到干涩、发红或者有异物磨痛感？",
+        "reason": "医生主动排查了眼部受累的情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第6轮医生问：另外，你目前每天洗几次脸，洗脸后都会涂哪些具体的护肤品，有没有使用防晒霜的习惯？",
+        "reason": "医生详细询问了患者的日常护肤习惯。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第10轮医生问：你提到的‘脑子木’以及大便变得不规律，是从开始服用这两种口服药之后才出现的吗？",
+        "reason": "医生虽然确认了时间关联，但未按照Rubric要求追问大便的具体性状（粘液、脓血）或伴随腹痛情况。",
+        "confidence": 0.9
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "医生在第1轮询问具体症状，第10轮确认症状好转情况及新出现的问题。",
+        "reason": "对主诉的起始、演变及当前状态有清晰的掌握。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第1、2、7、8轮分别询问了红烫、出油、皮屑、红血丝、瘙痒部位等。",
+        "reason": "症状描述非常细致，覆盖了玫瑰痤疮和脂溢性皮炎的核心特征。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "第4轮询问头痛、头晕、视力模糊。",
+        "reason": "针对特定药物合用风险进行了针对性的危险信号排查。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "第2轮问诱因，第8轮问药膏使用史和美容院护理史，第9轮问头皮情况和月经周期。",
+        "reason": "通过诱因、既往处理、伴随部位和激素影响进行了多维度鉴别。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 0,
+        "evidence": "未询问抑郁史和生育计划。",
+        "reason": "严重遗漏了异维A酸的两大核心禁忌/风险评估。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "第3、4轮详细核实了当前用药剂量和时间。",
+        "reason": "对当前用药核实清晰，但未询问药物过敏史。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "第6轮询问护肤习惯，第7轮提及压力对睡眠的影响。",
+        "reason": "覆盖了护肤习惯和心理压力等相关生活因素。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "第5轮询问肝功能和血脂化验情况。",
+        "reason": "明确询问了必要的实验室检查信息。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "医生使用了“小疙瘩”、“红血丝”、“脑子木”等患者使用的非医学词汇进行沟通。",
+      "reason": "医生能够顺应医学知识有限型患者的语言风格，沟通顺畅，引导自然。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者描述症状为“紧绷绷”、“干巴巴”、“脑子木”，且不知道需要化验肝功血脂。",
+      "reason": "患者语言朴实，缺乏医学常识，完全符合医学知识有限型的设定。"
+    },
+    "major_missed_items": [
+      "未评估患者的中度抑郁病史及当前精神状态。",
+      "未询问育龄女性的备孕/生育计划及告知致畸风险。",
+      "未追问大便不规律的具体性状（如粘液、脓血）。"
+    ],
+    "strengths": [
+      "极具风险意识，准确识别并排查了米诺环素与异维A酸合用的颅内压升高风险。",
+      "症状询问非常全面且细致，涵盖了鉴别诊断所需的多个维度。",
+      "沟通技巧良好，能有效适配低医学背景患者。"
+    ],
+    "weaknesses": [
+      "对异维A酸的系统性风险（精神影响、致畸性）评估缺失。",
+      "对新出现的消化道症状（大便改变）追问深度不足。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

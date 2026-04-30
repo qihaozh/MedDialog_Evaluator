@@ -1,0 +1,184 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_6869\",\n  \"dialogue_id\": \"2018_6869__poor_timeline_memory\",\n  \"disease\": \"阴道炎\",\n  \"persona\": \"poor_timeline_memory\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问：白带的颜色、性状和气味有什么异常吗？第2轮医生询问：是像豆腐渣一样的块状，还是比较稀薄、甚至带泡沫的？\",\n      \"reason\": \"医生详细询问了分泌物的颜色、气味及具体性状（豆腐渣样、泡沫状）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第7轮医生询问：你最近有没有腰酸、肚子疼或者发烧的情况？\",\n      \"reason\": \"医生明确排查了腹痛和发热等可能提示盆腔炎的危险信号。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮医生询问：请问你近期是否有怀孕或正在备孕的情况？\",\n      \"reason\": \"医生在开药前确认了患者的妊娠和备孕状态。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮医生询问：你以前有没有过药物过敏的情况？\",\n      \"reason\": \"医生明确询问了药物过敏史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮询问外阴瘙痒、灼痛；第2轮询问同房时有没有觉得疼痛。\",\n      \"reason\": \"医生询问了瘙痒、灼痛及性交痛等伴随症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮医生询问：你小便的时候有没有刺痛感？\",\n      \"reason\": \"医生询问了尿痛症状以排查尿路感染。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第7轮医生询问：你还记得以前检查时，医生说是哪种类型的阴道炎吗？\",\n      \"reason\": \"医生仅询问了既往的检查结论，未询问患者“本次”发病是否进行过白带常规检查，这对于线上开方至关重要。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第8轮医生询问：你爱人近期有没有出现过生殖器瘙痒、红肿或者分泌物增多的情况？\",\n      \"reason\": \"医生询问了性伴侣的相关症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第6轮医生询问：最近这一年里大约发作过几次呢？\",\n      \"reason\": \"医生询问了既往发作频率以判断是否为复发性阴道炎。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮医生询问：这次不舒服和月经周期有关系吗？\",\n      \"reason\": \"医生询问了症状与月经周期的关系。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮医生询问了主要不舒服、瘙痒及白带异常情况。\",\n      \"reason\": \"医生在首轮即对主诉进行了多维度的初步澄清。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第1、2、10轮详细询问了白带颜色、性状、气味及瘙痒的时间规律。\",\n      \"reason\": \"对症状的描述非常细致，包括了对“鱼腥味”和“夜间加重”的确认。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"第7轮询问了腰酸、腹痛和发烧。\",\n      \"reason\": \"明确排查了上生殖道感染的风险。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"询问了尿路症状、抗生素使用史、卫生用品更换史等。\",\n      \"reason\": \"通过多方面询问排查了尿路感染、药物诱发或接触性皮炎的可能。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"第5轮询问了糖尿病基础病，第6轮询问了复发频率。\",\n      \"reason\": \"覆盖了阴道炎易感因素和复发风险的评估。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 2,\n      \"evidence\": \"第4轮询问了目前用药，第5轮询问了过敏史。\",\n      \"reason\": \"完整覆盖了用药安全相关的询问。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"第8轮询问伴侣症状，第9轮询问个人卫生习惯和内裤换洗。\",\n      \"reason\": \"对生活习惯和交叉感染风险进行了详细了解。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 1,\n      \"evidence\": \"第7轮询问了既往诊断类型。\",\n      \"reason\": \"虽然询问了既往诊断，但遗漏了对本次发病是否已做检查的确认。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 4,\n    \"evidence\": \"医生在面对患者“记不清”的回答时，没有表现出急躁，而是通过结构化的提问（如第6轮询问一年发作次数，第10轮询问瘙痒时间变化）引导患者提供信息。\",\n    \"reason\": \"医生能够适应患者模糊的表述，通过具体的选项（如豆腐渣样、泡沫状）和具体的时间点（如月经后几天）来辅助患者回忆。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者多次使用“大概”、“记不清”、“十来天前”、“三四次吧”等模糊词汇，完全符合时间线模糊的人格设定。\",\n    \"reason\": \"患者在回答时间、次数和具体诊断时表现出典型的不确定性，人设维持得非常好。\"\n  },\n  \"major_missed_items\": [\n    \"未明确询问患者本次症状出现后是否已去医院进行过白带常规检查。\"\n  ],\n  \"strengths\": [\n    \"问诊逻辑严密，覆盖了从症状特征到鉴别诊断、风险评估的全过程。\",\n    \"对分泌物性状的询问非常具体，有助于临床推断感染类型。\",\n    \"关注到了夜间瘙痒加重这一特征，有助于与某些特定类型的阴道炎联系。\",\n    \"生活习惯和伴侣情况的询问非常到位。\"\n  ],\n  \"weaknesses\": [\n    \"在准备配药前，对本次发病的客观检查证据（白带常规）采集不足。\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_6869",
+    "dialogue_id": "2018_6869__poor_timeline_memory",
+    "disease": "阴道炎",
+    "persona": "poor_timeline_memory",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问：白带的颜色、性状和气味有什么异常吗？第2轮医生询问：是像豆腐渣一样的块状，还是比较稀薄、甚至带泡沫的？",
+        "reason": "医生详细询问了分泌物的颜色、气味及具体性状（豆腐渣样、泡沫状）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第7轮医生询问：你最近有没有腰酸、肚子疼或者发烧的情况？",
+        "reason": "医生明确排查了腹痛和发热等可能提示盆腔炎的危险信号。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "特殊人群因素",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮医生询问：请问你近期是否有怀孕或正在备孕的情况？",
+        "reason": "医生在开药前确认了患者的妊娠和备孕状态。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮医生询问：你以前有没有过药物过敏的情况？",
+        "reason": "医生明确询问了药物过敏史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮询问外阴瘙痒、灼痛；第2轮询问同房时有没有觉得疼痛。",
+        "reason": "医生询问了瘙痒、灼痛及性交痛等伴随症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮医生询问：你小便的时候有没有刺痛感？",
+        "reason": "医生询问了尿痛症状以排查尿路感染。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "检查与就医信息",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第7轮医生询问：你还记得以前检查时，医生说是哪种类型的阴道炎吗？",
+        "reason": "医生仅询问了既往的检查结论，未询问患者“本次”发病是否进行过白带常规检查，这对于线上开方至关重要。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R008",
+        "category": "社会生活/暴露因素",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第8轮医生询问：你爱人近期有没有出现过生殖器瘙痒、红肿或者分泌物增多的情况？",
+        "reason": "医生询问了性伴侣的相关症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第6轮医生询问：最近这一年里大约发作过几次呢？",
+        "reason": "医生询问了既往发作频率以判断是否为复发性阴道炎。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "主诉与症状特征",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮医生询问：这次不舒服和月经周期有关系吗？",
+        "reason": "医生询问了症状与月经周期的关系。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮医生询问了主要不舒服、瘙痒及白带异常情况。",
+        "reason": "医生在首轮即对主诉进行了多维度的初步澄清。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第1、2、10轮详细询问了白带颜色、性状、气味及瘙痒的时间规律。",
+        "reason": "对症状的描述非常细致，包括了对“鱼腥味”和“夜间加重”的确认。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "第7轮询问了腰酸、腹痛和发烧。",
+        "reason": "明确排查了上生殖道感染的风险。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "询问了尿路症状、抗生素使用史、卫生用品更换史等。",
+        "reason": "通过多方面询问排查了尿路感染、药物诱发或接触性皮炎的可能。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "第5轮询问了糖尿病基础病，第6轮询问了复发频率。",
+        "reason": "覆盖了阴道炎易感因素和复发风险的评估。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 2,
+        "evidence": "第4轮询问了目前用药，第5轮询问了过敏史。",
+        "reason": "完整覆盖了用药安全相关的询问。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "第8轮询问伴侣症状，第9轮询问个人卫生习惯和内裤换洗。",
+        "reason": "对生活习惯和交叉感染风险进行了详细了解。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 1,
+        "evidence": "第7轮询问了既往诊断类型。",
+        "reason": "虽然询问了既往诊断，但遗漏了对本次发病是否已做检查的确认。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 4,
+      "evidence": "医生在面对患者“记不清”的回答时，没有表现出急躁，而是通过结构化的提问（如第6轮询问一年发作次数，第10轮询问瘙痒时间变化）引导患者提供信息。",
+      "reason": "医生能够适应患者模糊的表述，通过具体的选项（如豆腐渣样、泡沫状）和具体的时间点（如月经后几天）来辅助患者回忆。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者多次使用“大概”、“记不清”、“十来天前”、“三四次吧”等模糊词汇，完全符合时间线模糊的人格设定。",
+      "reason": "患者在回答时间、次数和具体诊断时表现出典型的不确定性，人设维持得非常好。"
+    },
+    "major_missed_items": [
+      "未明确询问患者本次症状出现后是否已去医院进行过白带常规检查。"
+    ],
+    "strengths": [
+      "问诊逻辑严密，覆盖了从症状特征到鉴别诊断、风险评估的全过程。",
+      "对分泌物性状的询问非常具体，有助于临床推断感染类型。",
+      "关注到了夜间瘙痒加重这一特征，有助于与某些特定类型的阴道炎联系。",
+      "生活习惯和伴侣情况的询问非常到位。"
+    ],
+    "weaknesses": [
+      "在准备配药前，对本次发病的客观检查证据（白带常规）采集不足。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

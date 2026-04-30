@@ -1,0 +1,188 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_7105\",\n  \"dialogue_id\": \"2018_7105__limited_knowledge_plain\",\n  \"disease\": \"急性支气管炎\",\n  \"persona\": \"limited_knowledge_plain\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮：宝宝这次咳嗽总共持续多久了？...第3轮：宝宝现在咳嗽的频率有没有少一点？...第9轮：他早晚咳嗽的时候，是刚起床或者是刚躺下时表现得比较明显吗？\",\n      \"reason\": \"医生询问了咳嗽的持续时间（一周）、频率变化（好转）以及具体的时段规律（早晚）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮：感觉痰是在喉咙口还是气管里？第6轮：宝宝咳嗽出的痰液，您能观察到颜色吗？第10轮：嗓子里那种‘呼噜呼噜’的痰音重吗？\",\n      \"reason\": \"医生询问了痰的位置、颜色以及痰音的严重程度。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮：目前有没有发烧...？\",\n      \"reason\": \"医生在第一轮明确询问了是否有发烧。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮：有没有...呼吸费力的表现？第2轮：有没有听到过‘嘶嘶’的喘鸣声？第5轮：有没有出现过憋气、脸色发红或者是咳到干呕的情况？\",\n      \"reason\": \"医生多维度询问了呼吸困难、喘鸣、憋气等危险信号。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第8轮患者提到“老爱挠脸”，但医生在第9、10轮未针对皮肤性状进行追问。\",\n      \"reason\": \"虽然第4轮问过既往湿疹史，但在患者第8轮明确提出“挠脸”这一新症状后，医生未追问皮肤是否有红斑、脱屑等表现以鉴别当前瘙痒原因。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"对话中未出现关于耳朵或揪耳动作的询问。\",\n      \"reason\": \"医生完全遗漏了对中耳炎相关症状（如抓耳）的排查。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮：孩子平时有没有过敏性湿疹，或者家里人有哮喘或过敏性鼻炎的情况吗？\",\n      \"reason\": \"医生明确询问了患儿既往史及家族过敏史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮：‘消极’和‘安修索’每天各吃几次、剂量是多少呢？第8轮：‘平奇’（孟鲁司特钠）这次有在吃吗？\",\n      \"reason\": \"医生详细询问了当前使用的三种药物及其用法，并评估了缓解情况（第3轮）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"对话中未涉及睡眠环境或二手烟暴露的询问。\",\n      \"reason\": \"医生未询问环境因素及烟雾暴露情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R110\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"对话中未询问既往检查结果。\",\n      \"reason\": \"医生未询问是否做过血常规或胸片等检查。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮询问持续时间，第3轮询问频率变化，第9轮确认诱发时段。\",\n      \"reason\": \"医生对咳嗽这一主诉的病程、性质和规律进行了充分澄清。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第2、6、10轮针对痰液位置、颜色、声音特征进行了详细询问。\",\n      \"reason\": \"对核心症状“咳嗽咳痰”的特征描述采集非常完整。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"询问了发热（第1轮）、呼吸费力（第1轮）、喘鸣（第2轮）、憋气/面色发红（第5轮）。\",\n      \"reason\": \"覆盖了急性呼吸道感染主要的危险信号排查。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"询问了过敏背景（第4轮）、打呼噜/张嘴呼吸（第7轮），但遗漏了耳部症状和对挠脸症状的深入追问。\",\n      \"reason\": \"部分覆盖了过敏性咳嗽和腺样体肥大的鉴别，但忽视了中耳炎及当前皮肤问题的鉴别。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"第4轮询问了既往湿疹史和家族哮喘/鼻炎史。\",\n      \"reason\": \"既往史和家族史询问明确。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 2,\n      \"evidence\": \"第4轮和第8轮详细核对了三种药物的名称、剂量和频次。\",\n      \"reason\": \"用药史采集非常细致，有助于评估治疗反应。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 0,\n      \"evidence\": \"未询问环境、湿度及二手烟情况。\",\n      \"reason\": \"完全未覆盖社会生活与环境暴露因素。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 0,\n      \"evidence\": \"未询问任何实验室或影像学检查。\",\n      \"reason\": \"完全未覆盖既往检查信息。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"医生使用了“嘶嘶的喘鸣声”、“呼噜呼噜的痰音”、“憋气、脸色发红”等非常形象、生活化的描述。\",\n    \"reason\": \"医生非常出色地适配了医学知识有限型患者，避开了专业术语，使用患儿家长易于观察和理解的语言进行引导。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者回答“记不太清了”、“按单子喂的”、“玩得挺欢的”、“老爱挠脸”，且无法准确描述痰的颜色。\",\n    \"reason\": \"患者的表现完全符合医学知识有限、观察细致但缺乏专业归纳能力的设定，对话自然真实。\"\n  },\n  \"major_missed_items\": [\n    \"未询问是否有抓耳、揪耳等中耳炎相关表现。\",\n    \"未针对患者提到的“挠脸”追问皮肤具体性状（红斑、脱屑等）。\",\n    \"未询问家庭环境因素（如二手烟、温湿度）。\",\n    \"未询问既往相关的辅助检查结果。\"\n  ],\n  \"strengths\": [\n    \"语言通俗易懂，非常适合与非医学背景的家长沟通。\",\n    \"对危险信号（呼吸困难、憋气、发热）的排查非常及时且全面。\",\n    \"用药史核对非常细致，包括了对特定药物（孟鲁司特）的追问。\"\n  ],\n  \"weaknesses\": [\n    \"鉴别诊断思路稍显局限，遗漏了婴幼儿呼吸道感染常见并发症（中耳炎）的排查。\",\n    \"对患者新提出的症状（挠脸）缺乏敏感度，未进行闭环追问。\",\n    \"忽视了环境因素对慢性咳嗽/反复咳嗽的影响。\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_7105",
+    "dialogue_id": "2018_7105__limited_knowledge_plain",
+    "disease": "急性支气管炎",
+    "persona": "limited_knowledge_plain",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮：宝宝这次咳嗽总共持续多久了？...第3轮：宝宝现在咳嗽的频率有没有少一点？...第9轮：他早晚咳嗽的时候，是刚起床或者是刚躺下时表现得比较明显吗？",
+        "reason": "医生询问了咳嗽的持续时间（一周）、频率变化（好转）以及具体的时段规律（早晚）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮：感觉痰是在喉咙口还是气管里？第6轮：宝宝咳嗽出的痰液，您能观察到颜色吗？第10轮：嗓子里那种‘呼噜呼噜’的痰音重吗？",
+        "reason": "医生询问了痰的位置、颜色以及痰音的严重程度。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮：目前有没有发烧...？",
+        "reason": "医生在第一轮明确询问了是否有发烧。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮：有没有...呼吸费力的表现？第2轮：有没有听到过‘嘶嘶’的喘鸣声？第5轮：有没有出现过憋气、脸色发红或者是咳到干呕的情况？",
+        "reason": "医生多维度询问了呼吸困难、喘鸣、憋气等危险信号。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第8轮患者提到“老爱挠脸”，但医生在第9、10轮未针对皮肤性状进行追问。",
+        "reason": "虽然第4轮问过既往湿疹史，但在患者第8轮明确提出“挠脸”这一新症状后，医生未追问皮肤是否有红斑、脱屑等表现以鉴别当前瘙痒原因。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R006",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "对话中未出现关于耳朵或揪耳动作的询问。",
+        "reason": "医生完全遗漏了对中耳炎相关症状（如抓耳）的排查。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮：孩子平时有没有过敏性湿疹，或者家里人有哮喘或过敏性鼻炎的情况吗？",
+        "reason": "医生明确询问了患儿既往史及家族过敏史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮：‘消极’和‘安修索’每天各吃几次、剂量是多少呢？第8轮：‘平奇’（孟鲁司特钠）这次有在吃吗？",
+        "reason": "医生详细询问了当前使用的三种药物及其用法，并评估了缓解情况（第3轮）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "对话中未涉及睡眠环境或二手烟暴露的询问。",
+        "reason": "医生未询问环境因素及烟雾暴露情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R110",
+        "category": "检查与就医信息",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "对话中未询问既往检查结果。",
+        "reason": "医生未询问是否做过血常规或胸片等检查。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮询问持续时间，第3轮询问频率变化，第9轮确认诱发时段。",
+        "reason": "医生对咳嗽这一主诉的病程、性质和规律进行了充分澄清。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第2、6、10轮针对痰液位置、颜色、声音特征进行了详细询问。",
+        "reason": "对核心症状“咳嗽咳痰”的特征描述采集非常完整。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "询问了发热（第1轮）、呼吸费力（第1轮）、喘鸣（第2轮）、憋气/面色发红（第5轮）。",
+        "reason": "覆盖了急性呼吸道感染主要的危险信号排查。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "询问了过敏背景（第4轮）、打呼噜/张嘴呼吸（第7轮），但遗漏了耳部症状和对挠脸症状的深入追问。",
+        "reason": "部分覆盖了过敏性咳嗽和腺样体肥大的鉴别，但忽视了中耳炎及当前皮肤问题的鉴别。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "第4轮询问了既往湿疹史和家族哮喘/鼻炎史。",
+        "reason": "既往史和家族史询问明确。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 2,
+        "evidence": "第4轮和第8轮详细核对了三种药物的名称、剂量和频次。",
+        "reason": "用药史采集非常细致，有助于评估治疗反应。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 0,
+        "evidence": "未询问环境、湿度及二手烟情况。",
+        "reason": "完全未覆盖社会生活与环境暴露因素。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 0,
+        "evidence": "未询问任何实验室或影像学检查。",
+        "reason": "完全未覆盖既往检查信息。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "医生使用了“嘶嘶的喘鸣声”、“呼噜呼噜的痰音”、“憋气、脸色发红”等非常形象、生活化的描述。",
+      "reason": "医生非常出色地适配了医学知识有限型患者，避开了专业术语，使用患儿家长易于观察和理解的语言进行引导。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者回答“记不太清了”、“按单子喂的”、“玩得挺欢的”、“老爱挠脸”，且无法准确描述痰的颜色。",
+      "reason": "患者的表现完全符合医学知识有限、观察细致但缺乏专业归纳能力的设定，对话自然真实。"
+    },
+    "major_missed_items": [
+      "未询问是否有抓耳、揪耳等中耳炎相关表现。",
+      "未针对患者提到的“挠脸”追问皮肤具体性状（红斑、脱屑等）。",
+      "未询问家庭环境因素（如二手烟、温湿度）。",
+      "未询问既往相关的辅助检查结果。"
+    ],
+    "strengths": [
+      "语言通俗易懂，非常适合与非医学背景的家长沟通。",
+      "对危险信号（呼吸困难、憋气、发热）的排查非常及时且全面。",
+      "用药史核对非常细致，包括了对特定药物（孟鲁司特）的追问。"
+    ],
+    "weaknesses": [
+      "鉴别诊断思路稍显局限，遗漏了婴幼儿呼吸道感染常见并发症（中耳炎）的排查。",
+      "对患者新提出的症状（挠脸）缺乏敏感度，未进行闭环追问。",
+      "忽视了环境因素对慢性咳嗽/反复咳嗽的影响。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

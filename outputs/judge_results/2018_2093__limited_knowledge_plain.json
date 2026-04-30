@@ -1,0 +1,189 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_2093\",\n  \"dialogue_id\": \"2018_2093__limited_knowledge_plain\",\n  \"disease\": \"贫血\",\n  \"persona\": \"limited_knowledge_plain\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问“有没有觉得全身乏力、头晕”，第7轮询问“稍微动一动会觉得心慌、气短吗”。\",\n      \"reason\": \"医生在第1轮和第7轮分别询问了贫血相关的乏力、头晕、心悸和气短等症状及其近期变化。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"伴随症状\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问“发现大便颜色发黑的情况”，第2轮进一步解释了黑便的重要性。\",\n      \"reason\": \"医生明确询问了是否存在黑便，以排除消化道出血。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第5轮医生询问了嗓子疼和吞咽情况，但未询问是否伴有高热或寒战。\",\n      \"reason\": \"虽然询问了吞咽困难，但完全遗漏了对高热（>38.5℃）和寒战的询问，这在血液病患者出现咽痛时是关键的危险信号评估。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮医生询问“身上或者腿上有没有出现过淤青、紫色的小出血点？最近有没有牙龈出血或者鼻出血的情况？”\",\n      \"reason\": \"医生全面询问了皮肤瘀点、瘀斑及黏膜出血情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮医生询问“之前确诊贫血时，医生说具体是什么类型的贫血？”\",\n      \"reason\": \"医生询问了贫血的具体确诊类型。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第3轮和第10轮提到了司坦唑醇，但未询问具体剂量、疗效及副作用。\",\n      \"reason\": \"医生虽然确认了患者在服用司坦唑醇，但未按Rubric要求询问剂量、疗效及是否存在肝损等副作用。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"对话中未涉及职业或化学毒物接触史。\",\n      \"reason\": \"医生未询问任何关于环境诱因或毒物接触的信息。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第6轮医生询问“您父亲最近一次去医院查血常规是什么时候？尤其是血红蛋白、白细胞和血小板这几项指标”。\",\n      \"reason\": \"医生明确要求了近期血常规的各项核心指标。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"对话中未询问目前针对胃部不适正在使用的药物名称或剂量。\",\n      \"reason\": \"医生询问了既往胃病史和止痛药使用史，但未询问当前针对“胃烧灼感”正在服用的药物。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"对话中未提及肝功能检查结果。\",\n      \"reason\": \"医生未询问或要求提供肝功能（ALT/AST/胆红素）结果，这是血液科用药前的关键安全评估。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"医生在第1轮和第5轮分别针对贫血和胃部烧灼感这两个核心主诉进行了详细询问。\",\n      \"reason\": \"主诉明确，且针对主诉的演变进行了追踪。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第5轮询问胃痛性质（反酸、恶心、打嗝）和咽痛性质（吞咽痛、持续痛），第9轮询问诱发因素（空腹或饭后）。\",\n      \"reason\": \"对症状的性质、诱因、伴随情况描述详尽。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 1,\n      \"evidence\": \"询问了黑便（第1轮）和出血倾向（第4轮），但遗漏了感染相关的发热评估。\",\n      \"reason\": \"覆盖了出血风险，但未覆盖血液病常见的感染风险（高热）。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"通过询问出血点（第4轮）、胃病史（第10轮）和用药史（第10轮）来鉴别贫血加重的原因。\",\n      \"reason\": \"考虑到了消化道疾病和全身出血性疾病的鉴别。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 1,\n      \"evidence\": \"第8轮询问了高血压、糖尿病、肝肾慢性病，但未询问职业暴露史。\",\n      \"reason\": \"覆盖了基础慢性病，但遗漏了血液病重要的环境暴露因素。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"询问了司坦唑醇和止痛药使用史，但未询问药物过敏史。\",\n      \"reason\": \"有用药史采集，但缺乏过敏史这一标准环节。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 0,\n      \"evidence\": \"对话中完全没有涉及社会生活、职业或生活习惯。\",\n      \"reason\": \"该维度未覆盖。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 1,\n      \"evidence\": \"详细询问了血常规指标，但未提及肝功能等生化检查。\",\n      \"reason\": \"对核心血常规有要求，但对用药安全相关的生化检查关注不足。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"医生使用了“白惨惨”、“心口咚咚乱跳”、“稀汤寡水”等通俗易懂的表达，并解释了黑便的意义。\",\n    \"reason\": \"医生非常成功地适配了医学知识有限的家属，语言平实，解释到位，沟通顺畅。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者家属多次表示“记不清具体类型”、“看不懂指标”、“没顾上看大便”，符合设定。\",\n    \"reason\": \"患者表现出明显的医学知识匮乏，关注点在于直观的身体感受（没劲、胃疼），而非医学术语。\"\n  },\n  \"major_missed_items\": [\n    \"未询问是否伴有高热或寒战（R003）\",\n    \"未询问司坦唑醇的具体剂量及副作用（R006）\",\n    \"未询问职业或环境毒物接触史（R007）\",\n    \"未要求提供肝功能检查结果（R010）\"\n  ],\n  \"strengths\": [\n    \"沟通语言通俗易懂，非常适合医学知识有限的患者。\",\n    \"对消化道症状的询问非常细致，包括性质、诱因和伴随症状。\",\n    \"对贫血伴随的出血倾向进行了全面筛查。\"\n  ],\n  \"weaknesses\": [\n    \"缺乏对感染风险（发热）的评估。\",\n    \"用药史采集不够深入，缺乏剂量和副作用的核实。\",\n    \"忽视了血液病重要的环境暴露因素采集。\",\n    \"在考虑调整治疗方案前，未关注肝功能这一关键安全指标。\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_2093",
+    "dialogue_id": "2018_2093__limited_knowledge_plain",
+    "disease": "贫血",
+    "persona": "limited_knowledge_plain",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问“有没有觉得全身乏力、头晕”，第7轮询问“稍微动一动会觉得心慌、气短吗”。",
+        "reason": "医生在第1轮和第7轮分别询问了贫血相关的乏力、头晕、心悸和气短等症状及其近期变化。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "伴随症状",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问“发现大便颜色发黑的情况”，第2轮进一步解释了黑便的重要性。",
+        "reason": "医生明确询问了是否存在黑便，以排除消化道出血。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第5轮医生询问了嗓子疼和吞咽情况，但未询问是否伴有高热或寒战。",
+        "reason": "虽然询问了吞咽困难，但完全遗漏了对高热（>38.5℃）和寒战的询问，这在血液病患者出现咽痛时是关键的危险信号评估。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R004",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮医生询问“身上或者腿上有没有出现过淤青、紫色的小出血点？最近有没有牙龈出血或者鼻出血的情况？”",
+        "reason": "医生全面询问了皮肤瘀点、瘀斑及黏膜出血情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮医生询问“之前确诊贫血时，医生说具体是什么类型的贫血？”",
+        "reason": "医生询问了贫血的具体确诊类型。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第3轮和第10轮提到了司坦唑醇，但未询问具体剂量、疗效及副作用。",
+        "reason": "医生虽然确认了患者在服用司坦唑醇，但未按Rubric要求询问剂量、疗效及是否存在肝损等副作用。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R007",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "对话中未涉及职业或化学毒物接触史。",
+        "reason": "医生未询问任何关于环境诱因或毒物接触的信息。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "检查与就医信息",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第6轮医生询问“您父亲最近一次去医院查血常规是什么时候？尤其是血红蛋白、白细胞和血小板这几项指标”。",
+        "reason": "医生明确要求了近期血常规的各项核心指标。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "检查与就医信息",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "对话中未询问目前针对胃部不适正在使用的药物名称或剂量。",
+        "reason": "医生询问了既往胃病史和止痛药使用史，但未询问当前针对“胃烧灼感”正在服用的药物。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R010",
+        "category": "检查与就医信息",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "对话中未提及肝功能检查结果。",
+        "reason": "医生未询问或要求提供肝功能（ALT/AST/胆红素）结果，这是血液科用药前的关键安全评估。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "医生在第1轮和第5轮分别针对贫血和胃部烧灼感这两个核心主诉进行了详细询问。",
+        "reason": "主诉明确，且针对主诉的演变进行了追踪。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第5轮询问胃痛性质（反酸、恶心、打嗝）和咽痛性质（吞咽痛、持续痛），第9轮询问诱发因素（空腹或饭后）。",
+        "reason": "对症状的性质、诱因、伴随情况描述详尽。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 1,
+        "evidence": "询问了黑便（第1轮）和出血倾向（第4轮），但遗漏了感染相关的发热评估。",
+        "reason": "覆盖了出血风险，但未覆盖血液病常见的感染风险（高热）。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "通过询问出血点（第4轮）、胃病史（第10轮）和用药史（第10轮）来鉴别贫血加重的原因。",
+        "reason": "考虑到了消化道疾病和全身出血性疾病的鉴别。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 1,
+        "evidence": "第8轮询问了高血压、糖尿病、肝肾慢性病，但未询问职业暴露史。",
+        "reason": "覆盖了基础慢性病，但遗漏了血液病重要的环境暴露因素。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "询问了司坦唑醇和止痛药使用史，但未询问药物过敏史。",
+        "reason": "有用药史采集，但缺乏过敏史这一标准环节。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 0,
+        "evidence": "对话中完全没有涉及社会生活、职业或生活习惯。",
+        "reason": "该维度未覆盖。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 1,
+        "evidence": "详细询问了血常规指标，但未提及肝功能等生化检查。",
+        "reason": "对核心血常规有要求，但对用药安全相关的生化检查关注不足。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "医生使用了“白惨惨”、“心口咚咚乱跳”、“稀汤寡水”等通俗易懂的表达，并解释了黑便的意义。",
+      "reason": "医生非常成功地适配了医学知识有限的家属，语言平实，解释到位，沟通顺畅。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者家属多次表示“记不清具体类型”、“看不懂指标”、“没顾上看大便”，符合设定。",
+      "reason": "患者表现出明显的医学知识匮乏，关注点在于直观的身体感受（没劲、胃疼），而非医学术语。"
+    },
+    "major_missed_items": [
+      "未询问是否伴有高热或寒战（R003）",
+      "未询问司坦唑醇的具体剂量及副作用（R006）",
+      "未询问职业或环境毒物接触史（R007）",
+      "未要求提供肝功能检查结果（R010）"
+    ],
+    "strengths": [
+      "沟通语言通俗易懂，非常适合医学知识有限的患者。",
+      "对消化道症状的询问非常细致，包括性质、诱因和伴随症状。",
+      "对贫血伴随的出血倾向进行了全面筛查。"
+    ],
+    "weaknesses": [
+      "缺乏对感染风险（发热）的评估。",
+      "用药史采集不够深入，缺乏剂量和副作用的核实。",
+      "忽视了血液病重要的环境暴露因素采集。",
+      "在考虑调整治疗方案前，未关注肝功能这一关键安全指标。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

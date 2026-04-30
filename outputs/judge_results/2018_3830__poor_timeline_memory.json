@@ -1,0 +1,188 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_3830\",\n  \"dialogue_id\": \"2018_3830__poor_timeline_memory\",\n  \"disease\": \"痤疮\",\n  \"persona\": \"poor_timeline_memory\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮：你现在脸上具体的皮肤状况怎么样？除了之前提到的发红，目前还有新长的红色痘痘、硬疙瘩或者脓疱吗？\",\n      \"reason\": \"医生明确询问了新发皮损的类型（红色痘痘、硬疙瘩、脓疱）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第5轮：我想确认一下，你近期或者停药后一年内有备孕打算吗？\",\n      \"reason\": \"医生虽然询问了备孕计划，但未按照Rubric要求告知患者“停药后需严格避孕至少3个月”这一关键安全信息。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮：最近这一个月内有没有去复查过肝功能和血脂？\",\n      \"reason\": \"医生明确询问了近期的肝功和血脂复查情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第3轮：请问你现在的体重是多少公斤？第6轮：你之前吃的泰尔丝，一粒是10mg还是25mg规格的？\",\n      \"reason\": \"医生询问了体重和药物规格，但未询问“每日服药的具体剂量（mg/日或每日几粒）”，导致无法计算累积剂量是否达标。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第8轮：有没有在用清洁力比较强的洗面奶，或者除了保湿霜之外还在涂其他的祛痘药膏或精华？...自从上次您让停了博乐达之后...\",\n      \"reason\": \"医生询问了护肤习惯及是否使用刺激性外用药（博乐达等），评估了屏障受损情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第6轮：服药这段时间，你的情绪状态怎么样，有没有出现过比较明显的心情低落、焦虑或者是失眠的情况？\",\n      \"reason\": \"医生明确排查了异维A酸可能导致的精神系统副作用。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮：除了脸部和嘴唇干，你的眼睛有没有觉得干涩不适？\",\n      \"reason\": \"医生询问了眼部干燥情况，评估了药物对黏膜的影响。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"对话中完全未提及防晒措施或告知光敏风险。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"伴随症状\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮：平时运动时感到腰痛、关节痛的情况？\",\n      \"reason\": \"医生询问了肌肉骨骼方面的副作用。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"伴随症状\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问视力改变或夜盲情况。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮询问皮损现状，第7轮询问泛红特征和痘坑。\",\n      \"reason\": \"医生对患者当前皮肤的主要问题进行了多维度的确认。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第1轮询问皮损类型，第10轮询问胸背部情况及泛红时的刺痛感。\",\n      \"reason\": \"医生详细了解了症状的分布、性质及伴随感觉。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"第6轮询问了情绪低落、焦虑等精神症状。\",\n      \"reason\": \"医生识别并排查了异维A酸的关键精神风险。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"第8轮询问护肤习惯和外用药使用情况。\",\n      \"reason\": \"医生考虑到了皮肤屏障受损对“脸红”症状的影响。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 1,\n      \"evidence\": \"第4轮问月经，第5轮问备孕。\",\n      \"reason\": \"虽然询问了风险点，但未完成必要的避孕告知义务。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"第5轮询问其他药物，第6轮询问规格。\",\n      \"reason\": \"询问了当前用药，但遗漏了每日具体剂量和过敏史。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 1,\n      \"evidence\": \"第9轮询问饮食和作息。\",\n      \"reason\": \"覆盖了生活习惯，但遗漏了重要的防晒建议。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"第3轮询问肝功和血脂复查情况。\",\n      \"reason\": \"明确询问了必要的实验室监测指标。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 4,\n    \"evidence\": \"医生在第6轮通过给出具体选项（10mg还是25mg）来引导患者，在第1轮列举具体皮损类型（硬疙瘩、脓疱）。\",\n    \"reason\": \"医生通过提供具体的选项和症状描述，有效地帮助“时间线模糊/表达不精确”的患者提供了准确信息。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者使用了“消得差不多了”、“大概也就110斤左右”、“最近这阵子”、“好像确实”、“没怎么注意到”等模糊词汇。\",\n    \"reason\": \"患者的语言风格高度符合“时间线模糊型”人格，对具体数值和时间点表达不确定。\"\n  },\n  \"major_missed_items\": [\n    \"未询问每日服药的具体频次/剂量，无法计算累积剂量。\",\n    \"未告知停药后需严格避孕至少3个月。\",\n    \"未询问防晒措施及告知光敏风险。\",\n    \"未排查视力下降/夜盲副作用。\"\n  ],\n  \"strengths\": [\n    \"对皮损的细节询问非常到位，包括类型、分布、伴随刺痛感等。\",\n    \"关注到了异维A酸的精神副作用和肌肉骨骼副作用。\",\n    \"对护肤习惯和外用药刺激史进行了有效排查。\"\n  ],\n  \"weaknesses\": [\n    \"安全告知不足，尤其是避孕期限的告知。\",\n    \"关键治疗参数采集不全，漏掉了每日服药剂量。\",\n    \"忽略了光防护这一重要的生活指导。\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_3830",
+    "dialogue_id": "2018_3830__poor_timeline_memory",
+    "disease": "痤疮",
+    "persona": "poor_timeline_memory",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮：你现在脸上具体的皮肤状况怎么样？除了之前提到的发红，目前还有新长的红色痘痘、硬疙瘩或者脓疱吗？",
+        "reason": "医生明确询问了新发皮损的类型（红色痘痘、硬疙瘩、脓疱）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "特殊人群因素",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第5轮：我想确认一下，你近期或者停药后一年内有备孕打算吗？",
+        "reason": "医生虽然询问了备孕计划，但未按照Rubric要求告知患者“停药后需严格避孕至少3个月”这一关键安全信息。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "检查与就医信息",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮：最近这一个月内有没有去复查过肝功能和血脂？",
+        "reason": "医生明确询问了近期的肝功和血脂复查情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第3轮：请问你现在的体重是多少公斤？第6轮：你之前吃的泰尔丝，一粒是10mg还是25mg规格的？",
+        "reason": "医生询问了体重和药物规格，但未询问“每日服药的具体剂量（mg/日或每日几粒）”，导致无法计算累积剂量是否达标。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第8轮：有没有在用清洁力比较强的洗面奶，或者除了保湿霜之外还在涂其他的祛痘药膏或精华？...自从上次您让停了博乐达之后...",
+        "reason": "医生询问了护肤习惯及是否使用刺激性外用药（博乐达等），评估了屏障受损情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "急症/危险信号",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第6轮：服药这段时间，你的情绪状态怎么样，有没有出现过比较明显的心情低落、焦虑或者是失眠的情况？",
+        "reason": "医生明确排查了异维A酸可能导致的精神系统副作用。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮：除了脸部和嘴唇干，你的眼睛有没有觉得干涩不适？",
+        "reason": "医生询问了眼部干燥情况，评估了药物对黏膜的影响。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "对话中完全未提及防晒措施或告知光敏风险。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "伴随症状",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮：平时运动时感到腰痛、关节痛的情况？",
+        "reason": "医生询问了肌肉骨骼方面的副作用。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "伴随症状",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问视力改变或夜盲情况。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮询问皮损现状，第7轮询问泛红特征和痘坑。",
+        "reason": "医生对患者当前皮肤的主要问题进行了多维度的确认。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第1轮询问皮损类型，第10轮询问胸背部情况及泛红时的刺痛感。",
+        "reason": "医生详细了解了症状的分布、性质及伴随感觉。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "第6轮询问了情绪低落、焦虑等精神症状。",
+        "reason": "医生识别并排查了异维A酸的关键精神风险。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "第8轮询问护肤习惯和外用药使用情况。",
+        "reason": "医生考虑到了皮肤屏障受损对“脸红”症状的影响。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 1,
+        "evidence": "第4轮问月经，第5轮问备孕。",
+        "reason": "虽然询问了风险点，但未完成必要的避孕告知义务。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "第5轮询问其他药物，第6轮询问规格。",
+        "reason": "询问了当前用药，但遗漏了每日具体剂量和过敏史。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 1,
+        "evidence": "第9轮询问饮食和作息。",
+        "reason": "覆盖了生活习惯，但遗漏了重要的防晒建议。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "第3轮询问肝功和血脂复查情况。",
+        "reason": "明确询问了必要的实验室监测指标。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 4,
+      "evidence": "医生在第6轮通过给出具体选项（10mg还是25mg）来引导患者，在第1轮列举具体皮损类型（硬疙瘩、脓疱）。",
+      "reason": "医生通过提供具体的选项和症状描述，有效地帮助“时间线模糊/表达不精确”的患者提供了准确信息。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者使用了“消得差不多了”、“大概也就110斤左右”、“最近这阵子”、“好像确实”、“没怎么注意到”等模糊词汇。",
+      "reason": "患者的语言风格高度符合“时间线模糊型”人格，对具体数值和时间点表达不确定。"
+    },
+    "major_missed_items": [
+      "未询问每日服药的具体频次/剂量，无法计算累积剂量。",
+      "未告知停药后需严格避孕至少3个月。",
+      "未询问防晒措施及告知光敏风险。",
+      "未排查视力下降/夜盲副作用。"
+    ],
+    "strengths": [
+      "对皮损的细节询问非常到位，包括类型、分布、伴随刺痛感等。",
+      "关注到了异维A酸的精神副作用和肌肉骨骼副作用。",
+      "对护肤习惯和外用药刺激史进行了有效排查。"
+    ],
+    "weaknesses": [
+      "安全告知不足，尤其是避孕期限的告知。",
+      "关键治疗参数采集不全，漏掉了每日服药剂量。",
+      "忽略了光防护这一重要的生活指导。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

@@ -1,0 +1,187 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_6483\",\n  \"dialogue_id\": \"2018_6483__articulate_structured\",\n  \"disease\": \"高血压\",\n  \"persona\": \"articulate_structured\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮 医生：为了评估目前的用药效果，请问您最近这段时间在家测量的血压数值一般在什么范围？\",\n      \"reason\": \"医生在第一轮就明确询问了患者近期的居家血压监测数值。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮 医生：请问您最近有没有出现头晕、头痛、胸闷或者是脖子发僵这类不舒服的症状？\",\n      \"reason\": \"医生询问了头晕、头痛等高血压相关症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮 医生：请问您最近有没有出现头晕、头痛、胸闷或者是脖子发僵这类不舒服的症状？\",\n      \"reason\": \"医生询问了“胸闷”，这属于心血管预警症状，且在第10轮询问了下肢浮肿，基本覆盖了安全评估需求。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第6轮 医生：除了高血压，您以前是否有过高血脂、糖尿病或者心脏病等其他病史？\",\n      \"reason\": \"医生询问了心脏病等心血管相关病史，符合评估他汀减量安全性的要求。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第7轮 医生：既然您还伴有血脂高的情况，您最近一次复查血脂是在什么时候，当时的低密度脂蛋白数值是多少？\",\n      \"reason\": \"医生明确询问了最近一次血脂检查的时间及低密度脂蛋白（LDL-C）的具体数值。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问患者对原规格药物的服药依从性（如是否存在漏服）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第8轮 医生：除了这个降压调脂药，您平时还服用其他药物、中药或保健品吗？或者最近有没有因为感冒、身体疼痛等情况临时吃过什么药？\",\n      \"reason\": \"医生询问了其他药物、中药及临时用药情况，以排除药物相互作用。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问服用他汀类药物期间是否出现过肌肉酸痛、乏力或尿色加深等副作用。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第10轮 医生：另外，您以前的肾功能检查是否有过异常？\",\n      \"reason\": \"医生仅询问了肾功能，未询问肝功能病史，而肝功能对他汀类药物的代谢至关重要。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮 医生：饮食是不是比以前咸了、睡眠怎么样，或者最近有没有压力大、情绪波动的情况？ 第9轮 医生：那您平时有抽烟或饮酒的习惯吗？\",\n      \"reason\": \"医生全面询问了饮食、睡眠、压力、烟酒等生活方式因素。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮询问血压范围，第3轮询问换药前血压水平，第5轮询问换药时长。\",\n      \"reason\": \"医生对患者主诉的血压波动及换药背景进行了详细的澄清。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第1轮询问血压数值，第2轮询问伴随症状。\",\n      \"reason\": \"医生准确获取了血压的具体数值范围及相关临床表现。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"第2轮询问胸闷，第10轮询问下肢浮肿和夜尿。\",\n      \"reason\": \"医生对心血管及肾脏相关的危险信号进行了筛查。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"第6轮询问高血脂、糖尿病、心脏病。\",\n      \"reason\": \"医生通过询问合并症来进行病情评估和鉴别。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"第6轮询问既往病史，第10轮询问肾功能异常史。\",\n      \"reason\": \"医生询问了相关的既往病史以评估用药风险。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"第8轮询问了其他用药情况。\",\n      \"reason\": \"医生询问了合并用药，但未明确询问药物过敏史。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"第4轮和第9轮询问了饮食、睡眠、压力、烟酒。\",\n      \"reason\": \"生活方式询问非常全面。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"第7轮询问血脂复查结果及LDL-C数值，第10轮询问肾功能检查。\",\n      \"reason\": \"医生主动索取了关键的实验室检查指标。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"医生在第1、3、5轮针对患者提到的“换药”和“血压上涨”进行了逻辑严密的追问，并在第7轮针对患者提到的“血脂高”进行了专业指标的索取。\",\n    \"reason\": \"医生能够根据表达清晰型患者提供的丰富信息进行高效的结构化追问，沟通顺畅且专业。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者在第1轮给出了具体的血压范围，在第3轮给出了准确的既往血压值，在第4、5、6轮中逻辑清晰地回答了医生的提问并表达了自己的担忧。\",\n    \"reason\": \"患者完全符合“表达清晰型”的设定，提供的信息准确、详实且具有逻辑性。\"\n  },\n  \"major_missed_items\": [\n    \"未询问服药依从性（是否漏服）\",\n    \"未询问他汀类药物的副作用（如肌肉酸痛）\",\n    \"未询问肝功能病史\",\n    \"未询问药物过敏史\"\n  ],\n  \"strengths\": [\n    \"对血压数值的采集非常精准（包括当前和既往）\",\n    \"生活方式（饮食、烟酒、压力等）询问非常全面\",\n    \"对血脂关键指标（LDL-C）有明确的采集意识\"\n  ],\n  \"weaknesses\": [\n    \"忽视了他汀类药物安全性监测的核心问诊（肌毒性、肝功能）\",\n    \"未评估患者的服药依从性\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_6483",
+    "dialogue_id": "2018_6483__articulate_structured",
+    "disease": "高血压",
+    "persona": "articulate_structured",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮 医生：为了评估目前的用药效果，请问您最近这段时间在家测量的血压数值一般在什么范围？",
+        "reason": "医生在第一轮就明确询问了患者近期的居家血压监测数值。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮 医生：请问您最近有没有出现头晕、头痛、胸闷或者是脖子发僵这类不舒服的症状？",
+        "reason": "医生询问了头晕、头痛等高血压相关症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮 医生：请问您最近有没有出现头晕、头痛、胸闷或者是脖子发僵这类不舒服的症状？",
+        "reason": "医生询问了“胸闷”，这属于心血管预警症状，且在第10轮询问了下肢浮肿，基本覆盖了安全评估需求。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R004",
+        "category": "既往史/家族史",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第6轮 医生：除了高血压，您以前是否有过高血脂、糖尿病或者心脏病等其他病史？",
+        "reason": "医生询问了心脏病等心血管相关病史，符合评估他汀减量安全性的要求。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R005",
+        "category": "检查与就医信息",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第7轮 医生：既然您还伴有血脂高的情况，您最近一次复查血脂是在什么时候，当时的低密度脂蛋白数值是多少？",
+        "reason": "医生明确询问了最近一次血脂检查的时间及低密度脂蛋白（LDL-C）的具体数值。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问患者对原规格药物的服药依从性（如是否存在漏服）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第8轮 医生：除了这个降压调脂药，您平时还服用其他药物、中药或保健品吗？或者最近有没有因为感冒、身体疼痛等情况临时吃过什么药？",
+        "reason": "医生询问了其他药物、中药及临时用药情况，以排除药物相互作用。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问服用他汀类药物期间是否出现过肌肉酸痛、乏力或尿色加深等副作用。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "特殊人群因素",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第10轮 医生：另外，您以前的肾功能检查是否有过异常？",
+        "reason": "医生仅询问了肾功能，未询问肝功能病史，而肝功能对他汀类药物的代谢至关重要。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R010",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮 医生：饮食是不是比以前咸了、睡眠怎么样，或者最近有没有压力大、情绪波动的情况？ 第9轮 医生：那您平时有抽烟或饮酒的习惯吗？",
+        "reason": "医生全面询问了饮食、睡眠、压力、烟酒等生活方式因素。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮询问血压范围，第3轮询问换药前血压水平，第5轮询问换药时长。",
+        "reason": "医生对患者主诉的血压波动及换药背景进行了详细的澄清。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第1轮询问血压数值，第2轮询问伴随症状。",
+        "reason": "医生准确获取了血压的具体数值范围及相关临床表现。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "第2轮询问胸闷，第10轮询问下肢浮肿和夜尿。",
+        "reason": "医生对心血管及肾脏相关的危险信号进行了筛查。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "第6轮询问高血脂、糖尿病、心脏病。",
+        "reason": "医生通过询问合并症来进行病情评估和鉴别。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "第6轮询问既往病史，第10轮询问肾功能异常史。",
+        "reason": "医生询问了相关的既往病史以评估用药风险。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "第8轮询问了其他用药情况。",
+        "reason": "医生询问了合并用药，但未明确询问药物过敏史。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "第4轮和第9轮询问了饮食、睡眠、压力、烟酒。",
+        "reason": "生活方式询问非常全面。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "第7轮询问血脂复查结果及LDL-C数值，第10轮询问肾功能检查。",
+        "reason": "医生主动索取了关键的实验室检查指标。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "医生在第1、3、5轮针对患者提到的“换药”和“血压上涨”进行了逻辑严密的追问，并在第7轮针对患者提到的“血脂高”进行了专业指标的索取。",
+      "reason": "医生能够根据表达清晰型患者提供的丰富信息进行高效的结构化追问，沟通顺畅且专业。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者在第1轮给出了具体的血压范围，在第3轮给出了准确的既往血压值，在第4、5、6轮中逻辑清晰地回答了医生的提问并表达了自己的担忧。",
+      "reason": "患者完全符合“表达清晰型”的设定，提供的信息准确、详实且具有逻辑性。"
+    },
+    "major_missed_items": [
+      "未询问服药依从性（是否漏服）",
+      "未询问他汀类药物的副作用（如肌肉酸痛）",
+      "未询问肝功能病史",
+      "未询问药物过敏史"
+    ],
+    "strengths": [
+      "对血压数值的采集非常精准（包括当前和既往）",
+      "生活方式（饮食、烟酒、压力等）询问非常全面",
+      "对血脂关键指标（LDL-C）有明确的采集意识"
+    ],
+    "weaknesses": [
+      "忽视了他汀类药物安全性监测的核心问诊（肌毒性、肝功能）",
+      "未评估患者的服药依从性"
+    ],
+    "judge_confidence": 0.95
+  }
+}

@@ -1,0 +1,186 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_7105\",\n  \"dialogue_id\": \"2018_7105__symptom_focused_sensitive\",\n  \"disease\": \"急性支气管炎\",\n  \"persona\": \"symptom_focused_sensitive\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问：请问孩子这种咳嗽的情况一共持续多长时间了？第4轮医生询问：孩子早晚咳嗽的时候，是一阵阵连着咳吗？\",\n      \"reason\": \"医生明确询问了咳嗽的持续时间、频率以及早晚的变化规律。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第7轮医生询问：孩子偶尔干呕或者咳出来的痰是什么颜色的？是清稀的白痰还是发黄的粘痰？\",\n      \"reason\": \"医生详细询问了痰液的颜色和粘稠度。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮医生询问：孩子除了早晚咳嗽和有痰，这段时间有没有发烧？\",\n      \"reason\": \"医生明确询问了是否有发热症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮询问喘憋，第7轮询问呼吸声和张嘴呼吸，第9轮询问哮鸣音（丝丝声），第10轮询问呼吸频率并要求数次数。\",\n      \"reason\": \"医生通过多个维度（喘憋、呼吸音、呼吸频率）详细评估了呼吸困难的风险。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第9轮医生询问：孩子睡觉摇头挠脸的时候，脸上或者身上能看到明显的红疹子吗？\",\n      \"reason\": \"医生针对“挠脸”询问了皮疹情况，以鉴别湿疹。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"对话中未提及耳部症状或抓耳动作。\",\n      \"reason\": \"医生未询问抓耳、揪耳等可能提示中耳炎的症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮医生询问：孩子平时有没有湿疹或者过敏性鼻炎的情况？家里人有哮喘或者过敏史吗？\",\n      \"reason\": \"医生询问了患儿既往过敏史及家族过敏史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮询问氨溴索等药的服用天数和效果，第6轮询问孟鲁司特钠的服用情况。\",\n      \"reason\": \"医生详细核实了目前所服药物的种类、时长、频次及缓解情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第10轮医生询问：家里平时有没有人抽烟？\",\n      \"reason\": \"医生询问了二手烟暴露，但未询问睡眠环境的温度和湿度。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R110\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"对话中未提及血常规或影像学检查的询问。\",\n      \"reason\": \"医生未询问近期是否进行过相关辅助检查。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"医生在第1轮和第4轮明确了咳嗽的病程（一星期）和诱发时段（早晚）。\",\n      \"reason\": \"对主诉的诱因、时段、病程有清晰的采集。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第7轮详细询问痰液颜色和性状，第5轮询问消化道伴随症状（呕吐、大便）。\",\n      \"reason\": \"对核心症状及其伴随表现（痰液、消化道）询问详尽。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"询问了发热、喘憋、呼吸频率（具体到次数）和肺部听诊音（丝丝声）。\",\n      \"reason\": \"对呼吸系统急症的危险信号进行了多维度的排查。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"询问了皮疹、过敏史以鉴别过敏性咳嗽，但遗漏了中耳炎的鉴别。\",\n      \"reason\": \"覆盖了过敏相关的鉴别，但未覆盖感染并发症（中耳炎）的排查。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"第8轮询问了既往是否有类似咳嗽病史，第4轮询问了家族史。\",\n      \"reason\": \"既往史和家族史均有覆盖。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 2,\n      \"evidence\": \"第3轮和第6轮对现有药物（氨溴索、孟鲁司特）的用法用量和疗效进行了详细核对。\",\n      \"reason\": \"用药史采集非常完整。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 1,\n      \"evidence\": \"询问了吸烟情况，但未涉及温湿度等环境因素。\",\n      \"reason\": \"部分覆盖了环境暴露因素。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 0,\n      \"evidence\": \"未询问任何既往检查结果。\",\n      \"reason\": \"完全遗漏了检查信息的采集。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"医生针对患者对“痰”和“呼吸声”的敏感，多次细化询问（痰的颜色、粘稠度、呼吸的哨鸣音、具体的呼吸频率），并安抚式地询问睡眠和饮食。\",\n    \"reason\": \"医生非常耐心地应对了症状敏感型家长，通过极其细致的症状拆解（如教家长数呼吸频率）缓解了家长的焦虑并获取了高质量信息。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者多次强调“嗓子眼里黏糊糊”、“呼噜呼噜”、“愁死人了”，对细节描述非常具体且带有明显的情绪焦虑。\",\n    \"reason\": \"完美契合症状敏感型人格，对细微症状描述详尽且表现出较高的关注度和忧虑感。\"\n  },\n  \"major_missed_items\": [\n    \"未询问是否伴有抓耳、揪耳等中耳炎相关症状\",\n    \"未询问近期是否做过血常规或胸片等检查\",\n    \"未询问睡眠环境的温湿度情况\"\n  ],\n  \"strengths\": [\n    \"对呼吸困难的评估非常专业，引导家长数呼吸频率是亮点\",\n    \"用药史核查非常细致，涵盖了剂量、频次和疗效评估\",\n    \"症状特征询问深入，对痰液性状和咳嗽规律把握准确\"\n  ],\n  \"weaknesses\": [\n    \"缺乏对既往辅助检查信息的了解\",\n    \"鉴别诊断中遗漏了小儿呼吸道感染常见并发症（中耳炎）的排查\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_7105",
+    "dialogue_id": "2018_7105__symptom_focused_sensitive",
+    "disease": "急性支气管炎",
+    "persona": "symptom_focused_sensitive",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问：请问孩子这种咳嗽的情况一共持续多长时间了？第4轮医生询问：孩子早晚咳嗽的时候，是一阵阵连着咳吗？",
+        "reason": "医生明确询问了咳嗽的持续时间、频率以及早晚的变化规律。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第7轮医生询问：孩子偶尔干呕或者咳出来的痰是什么颜色的？是清稀的白痰还是发黄的粘痰？",
+        "reason": "医生详细询问了痰液的颜色和粘稠度。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮医生询问：孩子除了早晚咳嗽和有痰，这段时间有没有发烧？",
+        "reason": "医生明确询问了是否有发热症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮询问喘憋，第7轮询问呼吸声和张嘴呼吸，第9轮询问哮鸣音（丝丝声），第10轮询问呼吸频率并要求数次数。",
+        "reason": "医生通过多个维度（喘憋、呼吸音、呼吸频率）详细评估了呼吸困难的风险。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第9轮医生询问：孩子睡觉摇头挠脸的时候，脸上或者身上能看到明显的红疹子吗？",
+        "reason": "医生针对“挠脸”询问了皮疹情况，以鉴别湿疹。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "对话中未提及耳部症状或抓耳动作。",
+        "reason": "医生未询问抓耳、揪耳等可能提示中耳炎的症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮医生询问：孩子平时有没有湿疹或者过敏性鼻炎的情况？家里人有哮喘或者过敏史吗？",
+        "reason": "医生询问了患儿既往过敏史及家族过敏史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮询问氨溴索等药的服用天数和效果，第6轮询问孟鲁司特钠的服用情况。",
+        "reason": "医生详细核实了目前所服药物的种类、时长、频次及缓解情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第10轮医生询问：家里平时有没有人抽烟？",
+        "reason": "医生询问了二手烟暴露，但未询问睡眠环境的温度和湿度。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R110",
+        "category": "检查与就医信息",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "对话中未提及血常规或影像学检查的询问。",
+        "reason": "医生未询问近期是否进行过相关辅助检查。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "医生在第1轮和第4轮明确了咳嗽的病程（一星期）和诱发时段（早晚）。",
+        "reason": "对主诉的诱因、时段、病程有清晰的采集。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第7轮详细询问痰液颜色和性状，第5轮询问消化道伴随症状（呕吐、大便）。",
+        "reason": "对核心症状及其伴随表现（痰液、消化道）询问详尽。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "询问了发热、喘憋、呼吸频率（具体到次数）和肺部听诊音（丝丝声）。",
+        "reason": "对呼吸系统急症的危险信号进行了多维度的排查。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "询问了皮疹、过敏史以鉴别过敏性咳嗽，但遗漏了中耳炎的鉴别。",
+        "reason": "覆盖了过敏相关的鉴别，但未覆盖感染并发症（中耳炎）的排查。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "第8轮询问了既往是否有类似咳嗽病史，第4轮询问了家族史。",
+        "reason": "既往史和家族史均有覆盖。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 2,
+        "evidence": "第3轮和第6轮对现有药物（氨溴索、孟鲁司特）的用法用量和疗效进行了详细核对。",
+        "reason": "用药史采集非常完整。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 1,
+        "evidence": "询问了吸烟情况，但未涉及温湿度等环境因素。",
+        "reason": "部分覆盖了环境暴露因素。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 0,
+        "evidence": "未询问任何既往检查结果。",
+        "reason": "完全遗漏了检查信息的采集。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "医生针对患者对“痰”和“呼吸声”的敏感，多次细化询问（痰的颜色、粘稠度、呼吸的哨鸣音、具体的呼吸频率），并安抚式地询问睡眠和饮食。",
+      "reason": "医生非常耐心地应对了症状敏感型家长，通过极其细致的症状拆解（如教家长数呼吸频率）缓解了家长的焦虑并获取了高质量信息。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者多次强调“嗓子眼里黏糊糊”、“呼噜呼噜”、“愁死人了”，对细节描述非常具体且带有明显的情绪焦虑。",
+      "reason": "完美契合症状敏感型人格，对细微症状描述详尽且表现出较高的关注度和忧虑感。"
+    },
+    "major_missed_items": [
+      "未询问是否伴有抓耳、揪耳等中耳炎相关症状",
+      "未询问近期是否做过血常规或胸片等检查",
+      "未询问睡眠环境的温湿度情况"
+    ],
+    "strengths": [
+      "对呼吸困难的评估非常专业，引导家长数呼吸频率是亮点",
+      "用药史核查非常细致，涵盖了剂量、频次和疗效评估",
+      "症状特征询问深入，对痰液性状和咳嗽规律把握准确"
+    ],
+    "weaknesses": [
+      "缺乏对既往辅助检查信息的了解",
+      "鉴别诊断中遗漏了小儿呼吸道感染常见并发症（中耳炎）的排查"
+    ],
+    "judge_confidence": 0.95
+  }
+}

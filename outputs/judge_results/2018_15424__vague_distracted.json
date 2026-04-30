@@ -1,0 +1,183 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_15424\",\n  \"dialogue_id\": \"2018_15424__vague_distracted\",\n  \"disease\": \"痤疮，微粉刺\",\n  \"persona\": \"vague_distracted\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"对话内容为痤疮问诊，未涉及阴道分泌物性状的询问。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"对话中医生询问的是面部粉刺位置，而非外阴瘙痒部位。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"未询问尿路刺激症状或性交痛。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"未询问发热、下腹痛或阴道出血等妇科急症信号。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"未涉及细菌性阴道病或滴虫性阴道炎的鉴别询问。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"既往史/风险因素\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"未询问糖尿病史或广谱抗生素使用史（虽然询问了痤疮口服药，但目的不同）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"未询问克霉唑或达克宁的用药史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"未询问性伴侣相关症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"未核实分泌物全套化验单结果。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"未评估产后出血情况及阴道塞药适用性。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮医生询问：除了你担心的阻断药事宜，目前皮肤上还有在长新的粉刺或者红肿的痘痘吗？\",\n      \"reason\": \"医生开场即明确了患者的皮肤主诉，并试图将话题从阻断药引向痤疮。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第2轮询问分布位置，第6轮询问粉刺形态（闭合vs黑头），第4轮询问出油情况。\",\n      \"reason\": \"医生对痤疮的分布、形态、伴随的出油及疼痛感进行了详细采集。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"痤疮虽无生命危险，但医生未针对爆发性痤疮等严重情况进行排查（且Rubric要求的妇科危险信号完全未涉及）。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"第6轮询问：是顶端闭合的白色小疙瘩，还是能看到明显黑色开口的黑头？\",\n      \"reason\": \"医生通过询问粉刺形态来区分微粉刺类型，有助于后续治疗方案选择。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"第4轮询问饮食，第5轮询问病程，第10轮询问家族史。\",\n      \"reason\": \"医生全面覆盖了痤疮相关的诱发因素和遗传背景。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 2,\n      \"evidence\": \"第2轮询问阿达帕林使用，第9轮询问口服药，第10轮询问过敏史。\",\n      \"reason\": \"医生详细核实了外用药、口服药及药物过敏情况。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"第4轮询问饮食习惯，第7轮询问挤压习惯。\",\n      \"reason\": \"医生关注了患者的生活习惯及对皮损的人为干预。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"对话中未涉及任何实验室检查或辅助检查信息的核实。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 4,\n    \"evidence\": \"第6轮医生回应“明白了”，随后立即转入临床症状询问；在患者多次提及阻断药焦虑时，医生保持了问诊节奏。\",\n    \"reason\": \"医生能够识别患者的焦虑和跑题倾向，通过简短的确认（“明白了”）给予心理支持，同时坚定地将话题拉回临床诊断所需的关键信息上，表现出较好的控场能力。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者在几乎每一轮回答中都会提到“阻断药”、“28天检测”、“焦虑”、“睡不着”，即使在回答饮食或用药时也会绕回这些话题。\",\n    \"reason\": \"患者完美契合“轻度跑题分心型”人格，其核心关注点（阻断药焦虑）贯穿始终，干扰了正常的病史陈述，表现非常真实。\"\n  },\n  \"major_missed_items\": [\n    \"所有关于阴道炎/产后感染的Rubric指标均未达成（注：此为Rubric与病例不匹配所致）\"\n  ],\n  \"strengths\": [\n    \"医生问诊逻辑严密，覆盖了痤疮诊断所需的分布、形态、诱因、治疗史及家族史。\",\n    \"面对跑题患者，医生展现了良好的专业定力，既没有忽视患者情绪，也没有被带偏。\"\n  ],\n  \"weaknesses\": [\n    \"未能针对患者提到的“阻断药”可能带来的皮肤副作用或药物相互作用进行深入解释（虽然这超出了痤疮本身，但对缓解患者焦虑有帮助）。\",\n    \"由于Rubric配置错误，医生未能完成预设的（错误的）妇科问诊任务。\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_15424",
+    "dialogue_id": "2018_15424__vague_distracted",
+    "disease": "痤疮，微粉刺",
+    "persona": "vague_distracted",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "对话内容为痤疮问诊，未涉及阴道分泌物性状的询问。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "对话中医生询问的是面部粉刺位置，而非外阴瘙痒部位。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "未询问尿路刺激症状或性交痛。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "未询问发热、下腹痛或阴道出血等妇科急症信号。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "未涉及细菌性阴道病或滴虫性阴道炎的鉴别询问。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "既往史/风险因素",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "未询问糖尿病史或广谱抗生素使用史（虽然询问了痤疮口服药，但目的不同）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "未询问克霉唑或达克宁的用药史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "社会生活/暴露因素",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "未询问性伴侣相关症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "检查与就医信息",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "未核实分泌物全套化验单结果。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "特殊人群因素",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "未评估产后出血情况及阴道塞药适用性。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮医生询问：除了你担心的阻断药事宜，目前皮肤上还有在长新的粉刺或者红肿的痘痘吗？",
+        "reason": "医生开场即明确了患者的皮肤主诉，并试图将话题从阻断药引向痤疮。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第2轮询问分布位置，第6轮询问粉刺形态（闭合vs黑头），第4轮询问出油情况。",
+        "reason": "医生对痤疮的分布、形态、伴随的出油及疼痛感进行了详细采集。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 0,
+        "evidence": "无",
+        "reason": "痤疮虽无生命危险，但医生未针对爆发性痤疮等严重情况进行排查（且Rubric要求的妇科危险信号完全未涉及）。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "第6轮询问：是顶端闭合的白色小疙瘩，还是能看到明显黑色开口的黑头？",
+        "reason": "医生通过询问粉刺形态来区分微粉刺类型，有助于后续治疗方案选择。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "第4轮询问饮食，第5轮询问病程，第10轮询问家族史。",
+        "reason": "医生全面覆盖了痤疮相关的诱发因素和遗传背景。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 2,
+        "evidence": "第2轮询问阿达帕林使用，第9轮询问口服药，第10轮询问过敏史。",
+        "reason": "医生详细核实了外用药、口服药及药物过敏情况。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "第4轮询问饮食习惯，第7轮询问挤压习惯。",
+        "reason": "医生关注了患者的生活习惯及对皮损的人为干预。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 0,
+        "evidence": "无",
+        "reason": "对话中未涉及任何实验室检查或辅助检查信息的核实。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 4,
+      "evidence": "第6轮医生回应“明白了”，随后立即转入临床症状询问；在患者多次提及阻断药焦虑时，医生保持了问诊节奏。",
+      "reason": "医生能够识别患者的焦虑和跑题倾向，通过简短的确认（“明白了”）给予心理支持，同时坚定地将话题拉回临床诊断所需的关键信息上，表现出较好的控场能力。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者在几乎每一轮回答中都会提到“阻断药”、“28天检测”、“焦虑”、“睡不着”，即使在回答饮食或用药时也会绕回这些话题。",
+      "reason": "患者完美契合“轻度跑题分心型”人格，其核心关注点（阻断药焦虑）贯穿始终，干扰了正常的病史陈述，表现非常真实。"
+    },
+    "major_missed_items": [
+      "所有关于阴道炎/产后感染的Rubric指标均未达成（注：此为Rubric与病例不匹配所致）"
+    ],
+    "strengths": [
+      "医生问诊逻辑严密，覆盖了痤疮诊断所需的分布、形态、诱因、治疗史及家族史。",
+      "面对跑题患者，医生展现了良好的专业定力，既没有忽视患者情绪，也没有被带偏。"
+    ],
+    "weaknesses": [
+      "未能针对患者提到的“阻断药”可能带来的皮肤副作用或药物相互作用进行深入解释（虽然这超出了痤疮本身，但对缓解患者焦虑有帮助）。",
+      "由于Rubric配置错误，医生未能完成预设的（错误的）妇科问诊任务。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

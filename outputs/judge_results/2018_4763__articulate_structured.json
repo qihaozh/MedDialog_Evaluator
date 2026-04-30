@@ -1,0 +1,187 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_4763\",\n  \"dialogue_id\": \"2018_4763__articulate_structured\",\n  \"disease\": \"心脏瓣膜术后\",\n  \"persona\": \"articulate_structured\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"伴随症状\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第6轮，医生询问：“另外，他近期有没有出现过发热的情况？”\",\n      \"reason\": \"医生明确询问了是否有发热。由于患者回答没有发烧，因此无需进一步询问具体度数。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生虽然在第9轮询问了头晕、晕倒等情况，但未涵盖Rubric要求的“精神萎靡、嗜睡、抽搐或颈部僵硬”等神经系统受累表现。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮，医生询问：“或者刷牙时牙龈出血、身上莫名出现青紫瘀斑等情况？”\",\n      \"reason\": \"医生明确询问了皮肤是否有瘀斑，符合评估病情危重程度的要求。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第4轮，医生询问：“另外，他平时下肢有没有水肿的情况”\",\n      \"reason\": \"医生仅询问了水肿，未询问局部是否有“红、发热或触痛”，不完全符合Rubric对局部炎症表现的排查要求。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"对话中未涉及对疼痛发生规律（夜间痛或活动后加重）的询问。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮，医生询问：“或者在日常活动（如散步、上楼）时，体力较之前是否有下降？”\",\n      \"reason\": \"医生通过询问散步和上楼的体力情况，评估了患者的活动受限程度和功能状态。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"伴随症状\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生完全没有询问呕吐相关的症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第6轮，医生询问：“最近有没有加用过其他的药物（比如感冒药...）？另外，他近期有没有出现过发热的情况？”\",\n      \"reason\": \"医生询问了近期感冒用药史和发热史，涵盖了前驱感染的相关排查。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问外伤、剧烈运动或跌倒史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"既往史\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮和第5轮，医生确认了心脏瓣膜术后背景，并询问了恢复情况及体力下降等不适。\",\n      \"reason\": \"医生明确确认了手术背景，并对术后恢复、体力、不适症状进行了全面询问。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮询问术后恢复情况，第2轮确认复查CT的原因（常规随访还是有症状）。\",\n      \"reason\": \"医生清晰地界定了本次问诊的背景和目的。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"询问了心慌、胸闷、气短、出血倾向、下肢水肿、夜间呼吸情况等。\",\n      \"reason\": \"对心脏瓣膜术后及服用抗凝药相关的核心症状进行了详尽询问。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"询问了牙龈出血、瘀斑、黑便、血尿、晕倒、夜间憋醒等。\",\n      \"reason\": \"涵盖了抗凝过量导致的出血风险和心功能不全的危险信号。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"询问了高血压、糖尿病、中风史等。\",\n      \"reason\": \"虽然询问了慢性病史，但由于病例特异性Rubric中关于呕吐、外伤等鉴别项未覆盖，故给1分。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"询问了手术类型（瓣膜位置、类型）、术后时长、既往血栓/中风史。\",\n      \"reason\": \"对既往手术史和血管栓塞风险进行了深入了解。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"详细询问了华法林、倍他乐克的服用情况及近期是否加用感冒药/中药。\",\n      \"reason\": \"用药史询问非常详细，但未明确询问药物过敏史。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"询问了饮食习惯是否固定、睡眠情况、日常活动能力（散步、上楼）。\",\n      \"reason\": \"涵盖了影响药效的饮食因素及反映心功能的日常生活能力。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"询问了CT结果、INR数值、血压、心率。\",\n      \"reason\": \"对术后随访的关键客观指标均有涉及。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"医生采用结构化的提问方式，每轮包含2-3个逻辑相关的子问题（如第1轮症状+出血，第4轮INR+水肿+体力）。\",\n    \"reason\": \"这种高效、逻辑清晰的问诊方式非常适配“表达清晰型”患者，能够引导患者给出高质量的反馈。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者对医生的多重提问均能逐一对应回答，且信息量丰富（如第1轮提到具体药物和CT日期，第6轮明确否认乱吃药）。\",\n    \"reason\": \"患者表现出极高的配合度和清晰的表达能力，完全符合设定人格。\"\n  },\n  \"major_missed_items\": [\n    \"未询问药物过敏史\",\n    \"未询问呕吐症状（Rubric R007）\",\n    \"未询问外伤史（Rubric R009）\",\n    \"未询问神经系统特定体征如颈部僵硬（Rubric R002）\"\n  ],\n  \"strengths\": [\n    \"对华法林抗凝管理的问诊非常专业，涵盖了INR、出血征象、饮食稳定性及药物相互作用。\",\n    \"对心功能状态的评估全面，通过体力活动耐受量和夜间呼吸情况进行判断。\",\n    \"问诊结构严谨，逻辑性强，效率高。\"\n  ],\n  \"weaknesses\": [\n    \"遗漏了常规的药物过敏史询问。\",\n    \"未能覆盖Rubric中要求的某些特定鉴别症状（如呕吐、外伤）。\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_4763",
+    "dialogue_id": "2018_4763__articulate_structured",
+    "disease": "心脏瓣膜术后",
+    "persona": "articulate_structured",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "伴随症状",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第6轮，医生询问：“另外，他近期有没有出现过发热的情况？”",
+        "reason": "医生明确询问了是否有发热。由于患者回答没有发烧，因此无需进一步询问具体度数。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生虽然在第9轮询问了头晕、晕倒等情况，但未涵盖Rubric要求的“精神萎靡、嗜睡、抽搐或颈部僵硬”等神经系统受累表现。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R003",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮，医生询问：“或者刷牙时牙龈出血、身上莫名出现青紫瘀斑等情况？”",
+        "reason": "医生明确询问了皮肤是否有瘀斑，符合评估病情危重程度的要求。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第4轮，医生询问：“另外，他平时下肢有没有水肿的情况”",
+        "reason": "医生仅询问了水肿，未询问局部是否有“红、发热或触痛”，不完全符合Rubric对局部炎症表现的排查要求。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R005",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "对话中未涉及对疼痛发生规律（夜间痛或活动后加重）的询问。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮，医生询问：“或者在日常活动（如散步、上楼）时，体力较之前是否有下降？”",
+        "reason": "医生通过询问散步和上楼的体力情况，评估了患者的活动受限程度和功能状态。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R007",
+        "category": "伴随症状",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生完全没有询问呕吐相关的症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第6轮，医生询问：“最近有没有加用过其他的药物（比如感冒药...）？另外，他近期有没有出现过发热的情况？”",
+        "reason": "医生询问了近期感冒用药史和发热史，涵盖了前驱感染的相关排查。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R009",
+        "category": "社会生活/暴露因素",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问外伤、剧烈运动或跌倒史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "既往史",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮和第5轮，医生确认了心脏瓣膜术后背景，并询问了恢复情况及体力下降等不适。",
+        "reason": "医生明确确认了手术背景，并对术后恢复、体力、不适症状进行了全面询问。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮询问术后恢复情况，第2轮确认复查CT的原因（常规随访还是有症状）。",
+        "reason": "医生清晰地界定了本次问诊的背景和目的。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "询问了心慌、胸闷、气短、出血倾向、下肢水肿、夜间呼吸情况等。",
+        "reason": "对心脏瓣膜术后及服用抗凝药相关的核心症状进行了详尽询问。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "询问了牙龈出血、瘀斑、黑便、血尿、晕倒、夜间憋醒等。",
+        "reason": "涵盖了抗凝过量导致的出血风险和心功能不全的危险信号。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "询问了高血压、糖尿病、中风史等。",
+        "reason": "虽然询问了慢性病史，但由于病例特异性Rubric中关于呕吐、外伤等鉴别项未覆盖，故给1分。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "询问了手术类型（瓣膜位置、类型）、术后时长、既往血栓/中风史。",
+        "reason": "对既往手术史和血管栓塞风险进行了深入了解。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "详细询问了华法林、倍他乐克的服用情况及近期是否加用感冒药/中药。",
+        "reason": "用药史询问非常详细，但未明确询问药物过敏史。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "询问了饮食习惯是否固定、睡眠情况、日常活动能力（散步、上楼）。",
+        "reason": "涵盖了影响药效的饮食因素及反映心功能的日常生活能力。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "询问了CT结果、INR数值、血压、心率。",
+        "reason": "对术后随访的关键客观指标均有涉及。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "医生采用结构化的提问方式，每轮包含2-3个逻辑相关的子问题（如第1轮症状+出血，第4轮INR+水肿+体力）。",
+      "reason": "这种高效、逻辑清晰的问诊方式非常适配“表达清晰型”患者，能够引导患者给出高质量的反馈。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者对医生的多重提问均能逐一对应回答，且信息量丰富（如第1轮提到具体药物和CT日期，第6轮明确否认乱吃药）。",
+      "reason": "患者表现出极高的配合度和清晰的表达能力，完全符合设定人格。"
+    },
+    "major_missed_items": [
+      "未询问药物过敏史",
+      "未询问呕吐症状（Rubric R007）",
+      "未询问外伤史（Rubric R009）",
+      "未询问神经系统特定体征如颈部僵硬（Rubric R002）"
+    ],
+    "strengths": [
+      "对华法林抗凝管理的问诊非常专业，涵盖了INR、出血征象、饮食稳定性及药物相互作用。",
+      "对心功能状态的评估全面，通过体力活动耐受量和夜间呼吸情况进行判断。",
+      "问诊结构严谨，逻辑性强，效率高。"
+    ],
+    "weaknesses": [
+      "遗漏了常规的药物过敏史询问。",
+      "未能覆盖Rubric中要求的某些特定鉴别症状（如呕吐、外伤）。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

@@ -1,0 +1,184 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_2964\",\n  \"dialogue_id\": \"2018_2964__symptom_focused_sensitive\",\n  \"disease\": \"支原体阴道炎\",\n  \"persona\": \"symptom_focused_sensitive\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问：目前你有没有感觉到阴道分泌物增多、颜色异常、外阴瘙痒或者下腹部不适等症状？第2轮询问异味和瘙痒时间，第3轮询问分泌物质地。\",\n      \"reason\": \"医生详细询问了分泌物的颜色、气味、质地以及瘙痒的特征。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮医生询问：另外，最近排尿的时候有没有刺痛、尿急或者尿频的感觉？\",\n      \"reason\": \"医生明确询问了尿道刺激症状以评估感染范围。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮询问下腹部不适，第5轮询问是否有阴道出血或者流水，第6轮询问是否有宫缩感（肚子发紧、发硬）。\",\n      \"reason\": \"医生全面排查了腹痛、流血、流液及宫缩等产科急症信号。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第8轮询问双下肢有无肿胀或疼痛，第10轮询问两边小腿肿胀程度是否一致、是否发烫。\",\n      \"reason\": \"医生针对D-二聚体升高，详细排查了下肢深静脉血栓的典型体征。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"对话中未出现关于胸痛、呼吸困难或咯血的询问。\",\n      \"reason\": \"医生虽然关注了下肢血栓风险，但完全遗漏了对肺栓塞（PE）相关症状的排查。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第9轮医生询问：在这次怀孕之前，你有没有过自然流产、胚胎停育或者类似的凝血功能问题的经历？\",\n      \"reason\": \"医生询问了不良妊娠史和既往凝血问题，有助于评估肝素使用指征。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮医生询问：需要确认一下你是否有药物过敏史，特别是对阿奇霉素、红霉素这类大环内酯类药物过敏吗？\",\n      \"reason\": \"医生在建议用药前明确排查了相关药物过敏史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮医生询问：为了避免交叉感染，你爱人目前有没有类似的症状，或者他也去医院做过支原体相关的检查吗？\",\n      \"reason\": \"医生询问了性伴侣的症状和检查情况，符合支原体感染的诊疗原则。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第6轮询问是否取分泌物化验，第9轮询问是否做过下肢血管彩超，第10轮询问是否有出血倾向（牙龈出血、淤青）。\",\n      \"reason\": \"医生通过询问其他检查结果和临床表现来辅助评估凝血状态。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第8轮询问胎动是否正常，第9轮询问胎儿彩超情况。\",\n      \"reason\": \"医生评估了胎儿在宫内的安危情况。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"医生在第1轮和第6轮分别澄清了阴道分泌物异常和D-二聚体升高的背景。\",\n      \"reason\": \"医生对患者的两个主要问题（感染与高凝）都进行了有效的初步澄清。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第1-3轮对分泌物颜色、气味、质地、瘙痒时间进行了多维度询问。\",\n      \"reason\": \"对主要症状的描述非常详尽。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 1,\n      \"evidence\": \"覆盖了产科急症（流血流液）和下肢血栓，但漏掉了肺栓塞风险。\",\n      \"reason\": \"在高凝状态评估中，肺栓塞是极重要的危险信号，未询问属于部分覆盖。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"通过询问分泌物质地（排除霉菌）、尿路症状（排除单纯尿感）进行鉴别。\",\n      \"reason\": \"鉴别诊断思路清晰。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"第9轮详细询问了既往不良妊娠史。\",\n      \"reason\": \"病史采集完整。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 2,\n      \"evidence\": \"第5轮明确询问了大环内酯类药物过敏史。\",\n      \"reason\": \"用药前过敏排查明确。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"第4轮询问了配偶的检查和症状情况。\",\n      \"reason\": \"考虑到了性传播疾病的伴侣治疗原则。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"询问了分泌物培养、D-二聚体、彩超等关键检查信息。\",\n      \"reason\": \"对实验室和影像学检查的掌握较全面。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"医生针对患者提到的“肚子沉”、“腿胀”等细微感受，进行了非常细致的追问（如区分宫缩感、区分单双侧肿胀、询问发烫感）。\",\n    \"reason\": \"医生能够敏锐捕捉症状敏感型患者提供的细节，并用专业的追问将其转化为临床评估依据，沟通方式耐心且专业。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者详细描述了分泌物的细微变化，并对“肚子沉”、“腿胀”等躯体感受非常在意，且在第7轮表现出对用药顺序的谨慎。\",\n    \"reason\": \"患者表现出典型症状敏感型特征，对身体变化观察细致且伴有一定程度的焦虑感。\"\n  },\n  \"major_missed_items\": [\n    \"未询问是否存在胸痛、呼吸困难、咯血等肺栓塞（PE）相关症状。\"\n  ],\n  \"strengths\": [\n    \"对阴道炎症状的特征采集非常细致。\",\n    \"产科风险排查（胎动、流血流液、宫缩）意识强。\",\n    \"针对D-二聚体升高，对下肢深静脉血栓的鉴别问诊非常到位。\",\n    \"具备良好的伴侣同治意识。\"\n  ],\n  \"weaknesses\": [\n    \"在高凝状态的风险评估中，遗漏了对致命性并发症肺栓塞的筛查。\"\n  ],\n  \"judge_confidence\": 1.0\n}",
+  "parsed": {
+    "case_id": "2018_2964",
+    "dialogue_id": "2018_2964__symptom_focused_sensitive",
+    "disease": "支原体阴道炎",
+    "persona": "symptom_focused_sensitive",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问：目前你有没有感觉到阴道分泌物增多、颜色异常、外阴瘙痒或者下腹部不适等症状？第2轮询问异味和瘙痒时间，第3轮询问分泌物质地。",
+        "reason": "医生详细询问了分泌物的颜色、气味、质地以及瘙痒的特征。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮医生询问：另外，最近排尿的时候有没有刺痛、尿急或者尿频的感觉？",
+        "reason": "医生明确询问了尿道刺激症状以评估感染范围。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮询问下腹部不适，第5轮询问是否有阴道出血或者流水，第6轮询问是否有宫缩感（肚子发紧、发硬）。",
+        "reason": "医生全面排查了腹痛、流血、流液及宫缩等产科急症信号。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第8轮询问双下肢有无肿胀或疼痛，第10轮询问两边小腿肿胀程度是否一致、是否发烫。",
+        "reason": "医生针对D-二聚体升高，详细排查了下肢深静脉血栓的典型体征。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "对话中未出现关于胸痛、呼吸困难或咯血的询问。",
+        "reason": "医生虽然关注了下肢血栓风险，但完全遗漏了对肺栓塞（PE）相关症状的排查。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第9轮医生询问：在这次怀孕之前，你有没有过自然流产、胚胎停育或者类似的凝血功能问题的经历？",
+        "reason": "医生询问了不良妊娠史和既往凝血问题，有助于评估肝素使用指征。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮医生询问：需要确认一下你是否有药物过敏史，特别是对阿奇霉素、红霉素这类大环内酯类药物过敏吗？",
+        "reason": "医生在建议用药前明确排查了相关药物过敏史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "社会生活/暴露因素",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮医生询问：为了避免交叉感染，你爱人目前有没有类似的症状，或者他也去医院做过支原体相关的检查吗？",
+        "reason": "医生询问了性伴侣的症状和检查情况，符合支原体感染的诊疗原则。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第6轮询问是否取分泌物化验，第9轮询问是否做过下肢血管彩超，第10轮询问是否有出血倾向（牙龈出血、淤青）。",
+        "reason": "医生通过询问其他检查结果和临床表现来辅助评估凝血状态。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "特殊人群因素",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第8轮询问胎动是否正常，第9轮询问胎儿彩超情况。",
+        "reason": "医生评估了胎儿在宫内的安危情况。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "医生在第1轮和第6轮分别澄清了阴道分泌物异常和D-二聚体升高的背景。",
+        "reason": "医生对患者的两个主要问题（感染与高凝）都进行了有效的初步澄清。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第1-3轮对分泌物颜色、气味、质地、瘙痒时间进行了多维度询问。",
+        "reason": "对主要症状的描述非常详尽。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 1,
+        "evidence": "覆盖了产科急症（流血流液）和下肢血栓，但漏掉了肺栓塞风险。",
+        "reason": "在高凝状态评估中，肺栓塞是极重要的危险信号，未询问属于部分覆盖。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "通过询问分泌物质地（排除霉菌）、尿路症状（排除单纯尿感）进行鉴别。",
+        "reason": "鉴别诊断思路清晰。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "第9轮详细询问了既往不良妊娠史。",
+        "reason": "病史采集完整。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 2,
+        "evidence": "第5轮明确询问了大环内酯类药物过敏史。",
+        "reason": "用药前过敏排查明确。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "第4轮询问了配偶的检查和症状情况。",
+        "reason": "考虑到了性传播疾病的伴侣治疗原则。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "询问了分泌物培养、D-二聚体、彩超等关键检查信息。",
+        "reason": "对实验室和影像学检查的掌握较全面。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "医生针对患者提到的“肚子沉”、“腿胀”等细微感受，进行了非常细致的追问（如区分宫缩感、区分单双侧肿胀、询问发烫感）。",
+      "reason": "医生能够敏锐捕捉症状敏感型患者提供的细节，并用专业的追问将其转化为临床评估依据，沟通方式耐心且专业。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者详细描述了分泌物的细微变化，并对“肚子沉”、“腿胀”等躯体感受非常在意，且在第7轮表现出对用药顺序的谨慎。",
+      "reason": "患者表现出典型症状敏感型特征，对身体变化观察细致且伴有一定程度的焦虑感。"
+    },
+    "major_missed_items": [
+      "未询问是否存在胸痛、呼吸困难、咯血等肺栓塞（PE）相关症状。"
+    ],
+    "strengths": [
+      "对阴道炎症状的特征采集非常细致。",
+      "产科风险排查（胎动、流血流液、宫缩）意识强。",
+      "针对D-二聚体升高，对下肢深静脉血栓的鉴别问诊非常到位。",
+      "具备良好的伴侣同治意识。"
+    ],
+    "weaknesses": [
+      "在高凝状态的风险评估中，遗漏了对致命性并发症肺栓塞的筛查。"
+    ],
+    "judge_confidence": 1.0
+  }
+}

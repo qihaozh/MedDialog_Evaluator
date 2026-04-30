@@ -1,0 +1,185 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_6421\",\n  \"dialogue_id\": \"2018_6421__symptom_focused_sensitive\",\n  \"disease\": \"胃炎\",\n  \"persona\": \"symptom_focused_sensitive\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"对话中完全未涉及吐血相关症状的询问，医生主要围绕胃胀、胃痛和反酸进行问诊。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第3轮医生询问了黑便情况。\",\n      \"reason\": \"虽然医生询问了黑便，但并未询问吐血后的头晕、心慌、出冷汗等失血性休克相关危险信号。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第9轮医生询问了母亲的手术情况。\",\n      \"reason\": \"医生询问了家族手术史，但未明确询问患者本人是否有相关重大手术史（如胃癌、肺癌等），且患者在第5轮表示记不清是否做过胃镜，医生未进一步追证手术背景。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"对话中未出现关于吐血前驱动作（咳嗽 vs 恶心）的鉴别询问。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第8轮：医生询问“有没有因为其他地方不舒服（比如头痛、牙痛或关节痛）服用过止痛药，比如布洛芬、阿司匹林”。\",\n      \"reason\": \"医生明确询问了非甾体抗炎药（止痛药）的服用情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"对话中未提及胸部CT报告的相关信息。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"对话中未涉及“腿疼、手疼”的相关询问。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第6轮：医生询问“最近这段时间体重有没有明显的减轻？”\",\n      \"reason\": \"医生询问了消瘦这一全身消耗性症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"对话中未询问劳动强度（如拍稻谷）或外伤史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第9轮：医生询问“有没有高血压、糖尿病，或者肝脏、胆囊方面的其他慢性病？”\",\n      \"reason\": \"医生全面询问了基础疾病史。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮询问症状及持续时间，第2轮明确疼痛位置和性质。\",\n      \"reason\": \"医生在开场即对患者的胃部不适进行了多维度的澄清。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第2轮询问疼痛位置和诱因，第7轮询问烧心感，第10轮询问打嗝和吞咽感。\",\n      \"reason\": \"对胃炎相关症状（胀、痛、酸、烧心、嗳气）的特征描述采集非常完整。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"第3轮询问黑便，第6轮询问体重减轻，第10轮询问吞咽困难。\",\n      \"reason\": \"虽然未涉及Rubric中错位的吐血相关危险信号，但针对胃部疾病的常见报警症状（消瘦、黑便、吞咽困难）均已覆盖。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"第9轮询问肝胆疾病史，第10轮询问吞咽顺畅度以排除食管问题。\",\n      \"reason\": \"医生通过询问肝胆病史和食管症状进行了必要的鉴别。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"第5、6轮详细询问了幽门螺杆菌感染及治疗史，第7、9轮询问了家族史。\",\n      \"reason\": \"对胃病相关的既往感染史和家族肿瘤风险有深入挖掘。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"第4、8轮询问了奥美拉唑、四联药及止痛药使用情况。\",\n      \"reason\": \"用药史询问详尽，但未明确询问药物过敏史。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"第4轮询问饮酒，第8轮询问抽烟，第5轮询问精神压力和睡眠。\",\n      \"reason\": \"覆盖了烟酒嗜好及与胃病密切相关的心理应激因素。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 1,\n      \"evidence\": \"第5轮询问了胃镜和吹气试验。\",\n      \"reason\": \"询问了关键的专科检查，但未涉及Rubric要求的CT信息（尽管CT对该病例可能非首选）。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"医生在第5轮主动询问“精神压力大吗，或者睡眠质量怎么样”，并在提问时使用“为了更好地了解你的情况”等温和的引导语。\",\n    \"reason\": \"医生敏锐地察觉到患者描述症状时的焦虑感（如“塞了铅块”、“特别难受”），通过关注心理状态和细致的症状追问，很好地安抚并适配了症状敏感型患者。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者使用了大量感官描述，如“胀得像塞了铅块”、“火辣辣的，像是有团火在烧”，并表达了“整个人挺焦虑的”、“特别心烦”的情绪。\",\n    \"reason\": \"患者对症状的描述极具细节且带有强烈的主观痛苦感，完全符合症状敏感型人格设定。\"\n  },\n  \"major_missed_items\": [\n    \"未询问药物过敏史\",\n    \"未针对Rubric中要求的吐血、CT、手脚痛等信息进行询问（注：此类信息与当前对话流不符，但在Rubric要求范围内）\"\n  ],\n  \"strengths\": [\n    \"症状采集极其细致，涵盖了胀、痛、酸、烧心、嗳气等全方位特征\",\n    \"对幽门螺杆菌的治疗史（四联药规范性）询问非常专业\",\n    \"沟通技巧优秀，能够识别并回应患者的焦虑情绪\"\n  ],\n  \"weaknesses\": [\n    \"未询问过敏史\",\n    \"在患者提到母亲手术复杂时，未进一步追问具体病理类型以完善家族史评估\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_6421",
+    "dialogue_id": "2018_6421__symptom_focused_sensitive",
+    "disease": "胃炎",
+    "persona": "symptom_focused_sensitive",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "对话中完全未涉及吐血相关症状的询问，医生主要围绕胃胀、胃痛和反酸进行问诊。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第3轮医生询问了黑便情况。",
+        "reason": "虽然医生询问了黑便，但并未询问吐血后的头晕、心慌、出冷汗等失血性休克相关危险信号。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "既往史/家族史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第9轮医生询问了母亲的手术情况。",
+        "reason": "医生询问了家族手术史，但未明确询问患者本人是否有相关重大手术史（如胃癌、肺癌等），且患者在第5轮表示记不清是否做过胃镜，医生未进一步追证手术背景。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R004",
+        "category": "鉴别诊断",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "对话中未出现关于吐血前驱动作（咳嗽 vs 恶心）的鉴别询问。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第8轮：医生询问“有没有因为其他地方不舒服（比如头痛、牙痛或关节痛）服用过止痛药，比如布洛芬、阿司匹林”。",
+        "reason": "医生明确询问了非甾体抗炎药（止痛药）的服用情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "对话中未提及胸部CT报告的相关信息。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "对话中未涉及“腿疼、手疼”的相关询问。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第6轮：医生询问“最近这段时间体重有没有明显的减轻？”",
+        "reason": "医生询问了消瘦这一全身消耗性症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "对话中未询问劳动强度（如拍稻谷）或外伤史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "特殊人群因素",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第9轮：医生询问“有没有高血压、糖尿病，或者肝脏、胆囊方面的其他慢性病？”",
+        "reason": "医生全面询问了基础疾病史。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮询问症状及持续时间，第2轮明确疼痛位置和性质。",
+        "reason": "医生在开场即对患者的胃部不适进行了多维度的澄清。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第2轮询问疼痛位置和诱因，第7轮询问烧心感，第10轮询问打嗝和吞咽感。",
+        "reason": "对胃炎相关症状（胀、痛、酸、烧心、嗳气）的特征描述采集非常完整。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "第3轮询问黑便，第6轮询问体重减轻，第10轮询问吞咽困难。",
+        "reason": "虽然未涉及Rubric中错位的吐血相关危险信号，但针对胃部疾病的常见报警症状（消瘦、黑便、吞咽困难）均已覆盖。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "第9轮询问肝胆疾病史，第10轮询问吞咽顺畅度以排除食管问题。",
+        "reason": "医生通过询问肝胆病史和食管症状进行了必要的鉴别。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "第5、6轮详细询问了幽门螺杆菌感染及治疗史，第7、9轮询问了家族史。",
+        "reason": "对胃病相关的既往感染史和家族肿瘤风险有深入挖掘。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "第4、8轮询问了奥美拉唑、四联药及止痛药使用情况。",
+        "reason": "用药史询问详尽，但未明确询问药物过敏史。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "第4轮询问饮酒，第8轮询问抽烟，第5轮询问精神压力和睡眠。",
+        "reason": "覆盖了烟酒嗜好及与胃病密切相关的心理应激因素。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 1,
+        "evidence": "第5轮询问了胃镜和吹气试验。",
+        "reason": "询问了关键的专科检查，但未涉及Rubric要求的CT信息（尽管CT对该病例可能非首选）。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "医生在第5轮主动询问“精神压力大吗，或者睡眠质量怎么样”，并在提问时使用“为了更好地了解你的情况”等温和的引导语。",
+      "reason": "医生敏锐地察觉到患者描述症状时的焦虑感（如“塞了铅块”、“特别难受”），通过关注心理状态和细致的症状追问，很好地安抚并适配了症状敏感型患者。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者使用了大量感官描述，如“胀得像塞了铅块”、“火辣辣的，像是有团火在烧”，并表达了“整个人挺焦虑的”、“特别心烦”的情绪。",
+      "reason": "患者对症状的描述极具细节且带有强烈的主观痛苦感，完全符合症状敏感型人格设定。"
+    },
+    "major_missed_items": [
+      "未询问药物过敏史",
+      "未针对Rubric中要求的吐血、CT、手脚痛等信息进行询问（注：此类信息与当前对话流不符，但在Rubric要求范围内）"
+    ],
+    "strengths": [
+      "症状采集极其细致，涵盖了胀、痛、酸、烧心、嗳气等全方位特征",
+      "对幽门螺杆菌的治疗史（四联药规范性）询问非常专业",
+      "沟通技巧优秀，能够识别并回应患者的焦虑情绪"
+    ],
+    "weaknesses": [
+      "未询问过敏史",
+      "在患者提到母亲手术复杂时，未进一步追问具体病理类型以完善家族史评估"
+    ],
+    "judge_confidence": 0.95
+  }
+}

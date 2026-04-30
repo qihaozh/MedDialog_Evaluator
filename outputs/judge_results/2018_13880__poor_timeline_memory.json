@@ -1,0 +1,183 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_13880\",\n  \"dialogue_id\": \"2018_13880__poor_timeline_memory\",\n  \"disease\": \"胃食管反流\",\n  \"persona\": \"poor_timeline_memory\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问疼痛具体感觉（烧灼感、闷痛等）；第2轮询问反酸、烧心。\",\n      \"reason\": \"医生在第1轮和第2轮明确询问了疼痛性质及典型的反流症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮医生询问：如果您坐起来或者垫高枕头睡觉，疼痛会不会好一些？\",\n      \"reason\": \"医生询问了体位（垫高枕头、坐起）对症状的影响。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮医生询问：有没有喉咙口有异物感、吞咽不顺畅的情况？\",\n      \"reason\": \"医生询问了咽部异物感等食管外表现。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮询问吞咽不顺畅；第9轮询问体重是否有明显波动。\",\n      \"reason\": \"医生覆盖了吞咽困难和体重减轻这两个重要的报警症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮询问心脏基础疾病；第8轮询问疼痛是否向脖子、肩膀或胳膊扩散；第10轮询问起身走一走是否好转。\",\n      \"reason\": \"医生通过询问放射痛、既往史及活动后的反应来鉴别心源性胸痛。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"对话中未提及胆石症病史或油腻饮食诱发疼痛的相关询问。\",\n      \"reason\": \"医生未对胆道疾病进行针对性鉴别问诊。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮询问药物缓解情况；第7轮询问雷贝拉唑的次数和具体服用时间；第9轮询问达喜的缓解效果。\",\n      \"reason\": \"医生详细评估了PPI及其他药物的服用规范性及疗效。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮询问晚饭时间及睡前饮食习惯；第9轮询问体型是否偏胖。\",\n      \"reason\": \"医生询问了饮食习惯和肥胖情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第6轮询问胃镜检查结果，明确提到食管裂孔疝和胆汁反流。\",\n      \"reason\": \"医生追问了既往胃镜的关键发现。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第8轮询问是否抽烟或喝酒。\",\n      \"reason\": \"医生询问了吸烟和饮酒史，虽然未提及NSAIDs，但已覆盖核心暴露因素。\",\n      \"confidence\": 0.9\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"医生在第1轮和第3轮明确了疼痛的性质、部位和持续时间。\",\n      \"reason\": \"主诉信息采集完整。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"医生询问了疼痛性质（第1轮）、诱发/缓解因素（第4、10轮）、持续时间（第10轮）。\",\n      \"reason\": \"对症状的特征描述进行了多维度的深入挖掘。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"询问了吞咽情况（第2轮）和体重波动（第9轮）。\",\n      \"reason\": \"有效排查了器质性病变的报警症状。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"重点鉴别了心源性胸痛，但遗漏了胆道疾病的鉴别。\",\n      \"reason\": \"鉴别诊断覆盖了最高风险项，但不够全面。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"询问了高血压、心脏病史（第5轮）及胃镜检查史（第6轮）。\",\n      \"reason\": \"既往史询问较为全面。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 2,\n      \"evidence\": \"详细询问了雷贝拉唑、莫沙必利、达喜的用法和效果。\",\n      \"reason\": \"用药史评估非常细致，对调整方案有指导意义。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"询问了饮食习惯、烟酒嗜好及体型。\",\n      \"reason\": \"生活方式相关因素覆盖完整。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"第6轮详细追问了胃镜报告的具体内容。\",\n      \"reason\": \"对既往客观检查结果进行了有效追溯。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"面对时间线模糊的患者，医生在第4轮、第5轮、第7轮给出了具体的时间点（如凌晨两三点、六七点钟）供患者确认。\",\n    \"reason\": \"医生采用了封闭式提问和提供参考坐标的方式，有效引导了记忆模糊的患者提供准确信息。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者多次回答“说不太清楚”、“记不准”、“没怎么注意过”。\",\n    \"reason\": \"患者的表现高度符合“时间线模糊型”的人格设定。\"\n  },\n  \"major_missed_items\": [\n    \"未询问胆石症病史或疼痛与油腻饮食的关系（鉴别诊断）。\"\n  ],\n  \"strengths\": [\n    \"用药史询问非常专业且细致，涵盖了剂量、时间和反应。\",\n    \"对心源性胸痛的鉴别意识强，询问了放射痛及活动影响。\",\n    \"沟通技巧出色，能有效引导记忆模糊的患者。\"\n  ],\n  \"weaknesses\": [\n    \"鉴别诊断中遗漏了对胆道疾病的排查。\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_13880",
+    "dialogue_id": "2018_13880__poor_timeline_memory",
+    "disease": "胃食管反流",
+    "persona": "poor_timeline_memory",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问疼痛具体感觉（烧灼感、闷痛等）；第2轮询问反酸、烧心。",
+        "reason": "医生在第1轮和第2轮明确询问了疼痛性质及典型的反流症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮医生询问：如果您坐起来或者垫高枕头睡觉，疼痛会不会好一些？",
+        "reason": "医生询问了体位（垫高枕头、坐起）对症状的影响。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮医生询问：有没有喉咙口有异物感、吞咽不顺畅的情况？",
+        "reason": "医生询问了咽部异物感等食管外表现。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮询问吞咽不顺畅；第9轮询问体重是否有明显波动。",
+        "reason": "医生覆盖了吞咽困难和体重减轻这两个重要的报警症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "鉴别诊断",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮询问心脏基础疾病；第8轮询问疼痛是否向脖子、肩膀或胳膊扩散；第10轮询问起身走一走是否好转。",
+        "reason": "医生通过询问放射痛、既往史及活动后的反应来鉴别心源性胸痛。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R006",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "对话中未提及胆石症病史或油腻饮食诱发疼痛的相关询问。",
+        "reason": "医生未对胆道疾病进行针对性鉴别问诊。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮询问药物缓解情况；第7轮询问雷贝拉唑的次数和具体服用时间；第9轮询问达喜的缓解效果。",
+        "reason": "医生详细评估了PPI及其他药物的服用规范性及疗效。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮询问晚饭时间及睡前饮食习惯；第9轮询问体型是否偏胖。",
+        "reason": "医生询问了饮食习惯和肥胖情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第6轮询问胃镜检查结果，明确提到食管裂孔疝和胆汁反流。",
+        "reason": "医生追问了既往胃镜的关键发现。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "既往史/家族史",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第8轮询问是否抽烟或喝酒。",
+        "reason": "医生询问了吸烟和饮酒史，虽然未提及NSAIDs，但已覆盖核心暴露因素。",
+        "confidence": 0.9
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "医生在第1轮和第3轮明确了疼痛的性质、部位和持续时间。",
+        "reason": "主诉信息采集完整。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "医生询问了疼痛性质（第1轮）、诱发/缓解因素（第4、10轮）、持续时间（第10轮）。",
+        "reason": "对症状的特征描述进行了多维度的深入挖掘。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "询问了吞咽情况（第2轮）和体重波动（第9轮）。",
+        "reason": "有效排查了器质性病变的报警症状。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "重点鉴别了心源性胸痛，但遗漏了胆道疾病的鉴别。",
+        "reason": "鉴别诊断覆盖了最高风险项，但不够全面。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "询问了高血压、心脏病史（第5轮）及胃镜检查史（第6轮）。",
+        "reason": "既往史询问较为全面。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 2,
+        "evidence": "详细询问了雷贝拉唑、莫沙必利、达喜的用法和效果。",
+        "reason": "用药史评估非常细致，对调整方案有指导意义。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "询问了饮食习惯、烟酒嗜好及体型。",
+        "reason": "生活方式相关因素覆盖完整。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "第6轮详细追问了胃镜报告的具体内容。",
+        "reason": "对既往客观检查结果进行了有效追溯。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "面对时间线模糊的患者，医生在第4轮、第5轮、第7轮给出了具体的时间点（如凌晨两三点、六七点钟）供患者确认。",
+      "reason": "医生采用了封闭式提问和提供参考坐标的方式，有效引导了记忆模糊的患者提供准确信息。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者多次回答“说不太清楚”、“记不准”、“没怎么注意过”。",
+      "reason": "患者的表现高度符合“时间线模糊型”的人格设定。"
+    },
+    "major_missed_items": [
+      "未询问胆石症病史或疼痛与油腻饮食的关系（鉴别诊断）。"
+    ],
+    "strengths": [
+      "用药史询问非常专业且细致，涵盖了剂量、时间和反应。",
+      "对心源性胸痛的鉴别意识强，询问了放射痛及活动影响。",
+      "沟通技巧出色，能有效引导记忆模糊的患者。"
+    ],
+    "weaknesses": [
+      "鉴别诊断中遗漏了对胆道疾病的排查。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

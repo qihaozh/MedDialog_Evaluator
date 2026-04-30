@@ -1,0 +1,187 @@
+{
+  "raw_response": "```json\n{\n  \"case_id\": \"2018_1213\",\n  \"dialogue_id\": \"2018_1213__symptom_focused_sensitive\",\n  \"disease\": \"胸痛\",\n  \"persona\": \"symptom_focused_sensitive\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮医生询问：这种疼痛具体是在胸口的正中间，还是偏向左侧或右侧？第10轮医生询问：如果你用手去按压胸口或者后背疼痛最明显的部位，按压时痛感会不会加重？\",\n      \"reason\": \"医生询问了疼痛的具体部位，并通过按压痛的询问进一步明确了疼痛性质。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问：这种胸背痛在咳嗽、深呼吸或者翻身活动的时候，疼痛感会不会明显加重？\",\n      \"reason\": \"医生明确询问了深呼吸、活动等诱发或加重因素。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮询问胸闷、气喘、呼吸困难；第7轮询问疼痛是否向脖子、肩膀或左手臂放射，以及是否伴随心慌、出冷汗。\",\n      \"reason\": \"医生全面覆盖了心血管急症相关的危险信号询问。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮医生询问：你最近这个咳嗽是有痰的咳嗽还是干咳？另外，这两天有没有发烧的情况？\",\n      \"reason\": \"医生询问了咳嗽性质及是否伴有发热，符合对肺部感染或间质性病变的评估要求。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮询问关节肿痛、晨僵；第6轮追问晨僵持续的具体时间。\",\n      \"reason\": \"医生详细评估了类风湿关节炎的活动度，包括晨僵的具体时长。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"对话中医生虽在第9轮提到“目前在吃的这些药”，但并未核实昆仙等具体药物的剂量、频率及持续时间。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问欣百达（度洛西汀）的相关不良反应。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第9轮医生询问：平时还有没有高血压、糖尿病或者胃病等其他基础疾病？\",\n      \"reason\": \"医生询问了高血压、糖尿病等心血管危险因素及其他基础病史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问近期是否做过心电图或心脏超声检查。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问患者在外地就医的困难或家属照顾情况。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"医生在第1、2轮明确了胸痛的诱因（深呼吸、翻身）和具体部位（正中间、肩胛骨中间）。\",\n      \"reason\": \"对主诉的部位和诱发因素有清晰的采集。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"医生询问了疼痛的放射情况（第7轮）以及按压痛（第10轮）。\",\n      \"reason\": \"通过多种维度刻画了疼痛的特征。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"第3轮和第7轮系统排查了呼吸困难、心慌、冷汗及放射痛。\",\n      \"reason\": \"对心肺急症的危险信号排查非常到位。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"医生询问了呼吸道症状（第4轮）、关节炎活动度（第5、6轮）及干燥综合征相关症状（第8轮）。\",\n      \"reason\": \"鉴别诊断思路清晰，覆盖了风湿免疫科常见并发症及原发病活动度评估。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"第9轮询问了类风湿病程及高血压、糖尿病等基础病。\",\n      \"reason\": \"明确了既往史和心血管风险背景。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 0,\n      \"evidence\": \"未见对具体药物剂量、依从性或药物副作用的询问。\",\n      \"reason\": \"完全遗漏了用药细节的核实。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 0,\n      \"evidence\": \"未涉及社会支持系统或就医便利性询问。\",\n      \"reason\": \"未覆盖此维度。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 0,\n      \"evidence\": \"未询问心电图、心脏超声等关键辅助检查结果。\",\n      \"reason\": \"未覆盖此维度。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 4,\n    \"evidence\": \"医生针对患者描述的“扯着疼”和“僵硬感”，进一步追问了按压痛和晨僵的具体时长（超过1小时）。\",\n    \"reason\": \"医生能够顺着症状敏感型患者提供的感官细节进行深入追问，有助于缓解患者焦虑并获取更精准的临床信息。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者描述疼痛像“被扯着一样”，形容后背“又厚重又难受”，提到按压时“疼得更钻心”，且对晨僵影响生活的细节描述非常生动。\",\n    \"reason\": \"患者表现出极高的症状敏感性，对疼痛性质和身体感受有非常细腻且带有情感色彩的描述，完全符合设定。\"\n  },\n  \"major_missed_items\": [\n    \"未核实昆仙等风湿专科药物的具体服用剂量和频率\",\n    \"未询问欣百达等药物的耐受性及副作用\",\n    \"未询问近期心电图或心脏超声等心脏专科检查结果\"\n  ],\n  \"strengths\": [\n    \"对胸痛的危险信号（心梗、肺部感染）排查非常系统\",\n    \"对类风湿关节炎活动度的评估（晨僵时间）非常专业且具体\",\n    \"问诊逻辑严密，从主诉诱因到鉴别诊断层层递进\"\n  ],\n  \"weaknesses\": [\n    \"用药史采集过于笼统，缺乏对具体药物管理细节的核实\",\n    \"忽视了对既往心脏相关客观检查证据的收集\",\n    \"缺乏对患者社会生活背景的关注\"\n  ],\n  \"judge_confidence\": 0.95\n}\n```",
+  "parsed": {
+    "case_id": "2018_1213",
+    "dialogue_id": "2018_1213__symptom_focused_sensitive",
+    "disease": "胸痛",
+    "persona": "symptom_focused_sensitive",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮医生询问：这种疼痛具体是在胸口的正中间，还是偏向左侧或右侧？第10轮医生询问：如果你用手去按压胸口或者后背疼痛最明显的部位，按压时痛感会不会加重？",
+        "reason": "医生询问了疼痛的具体部位，并通过按压痛的询问进一步明确了疼痛性质。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问：这种胸背痛在咳嗽、深呼吸或者翻身活动的时候，疼痛感会不会明显加重？",
+        "reason": "医生明确询问了深呼吸、活动等诱发或加重因素。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮询问胸闷、气喘、呼吸困难；第7轮询问疼痛是否向脖子、肩膀或左手臂放射，以及是否伴随心慌、出冷汗。",
+        "reason": "医生全面覆盖了心血管急症相关的危险信号询问。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮医生询问：你最近这个咳嗽是有痰的咳嗽还是干咳？另外，这两天有没有发烧的情况？",
+        "reason": "医生询问了咳嗽性质及是否伴有发热，符合对肺部感染或间质性病变的评估要求。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮询问关节肿痛、晨僵；第6轮追问晨僵持续的具体时间。",
+        "reason": "医生详细评估了类风湿关节炎的活动度，包括晨僵的具体时长。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "对话中医生虽在第9轮提到“目前在吃的这些药”，但并未核实昆仙等具体药物的剂量、频率及持续时间。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "用药史/过敏史",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问欣百达（度洛西汀）的相关不良反应。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第9轮医生询问：平时还有没有高血压、糖尿病或者胃病等其他基础疾病？",
+        "reason": "医生询问了高血压、糖尿病等心血管危险因素及其他基础病史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问近期是否做过心电图或心脏超声检查。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问患者在外地就医的困难或家属照顾情况。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "医生在第1、2轮明确了胸痛的诱因（深呼吸、翻身）和具体部位（正中间、肩胛骨中间）。",
+        "reason": "对主诉的部位和诱发因素有清晰的采集。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "医生询问了疼痛的放射情况（第7轮）以及按压痛（第10轮）。",
+        "reason": "通过多种维度刻画了疼痛的特征。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "第3轮和第7轮系统排查了呼吸困难、心慌、冷汗及放射痛。",
+        "reason": "对心肺急症的危险信号排查非常到位。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "医生询问了呼吸道症状（第4轮）、关节炎活动度（第5、6轮）及干燥综合征相关症状（第8轮）。",
+        "reason": "鉴别诊断思路清晰，覆盖了风湿免疫科常见并发症及原发病活动度评估。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "第9轮询问了类风湿病程及高血压、糖尿病等基础病。",
+        "reason": "明确了既往史和心血管风险背景。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 0,
+        "evidence": "未见对具体药物剂量、依从性或药物副作用的询问。",
+        "reason": "完全遗漏了用药细节的核实。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 0,
+        "evidence": "未涉及社会支持系统或就医便利性询问。",
+        "reason": "未覆盖此维度。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 0,
+        "evidence": "未询问心电图、心脏超声等关键辅助检查结果。",
+        "reason": "未覆盖此维度。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 4,
+      "evidence": "医生针对患者描述的“扯着疼”和“僵硬感”，进一步追问了按压痛和晨僵的具体时长（超过1小时）。",
+      "reason": "医生能够顺着症状敏感型患者提供的感官细节进行深入追问，有助于缓解患者焦虑并获取更精准的临床信息。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者描述疼痛像“被扯着一样”，形容后背“又厚重又难受”，提到按压时“疼得更钻心”，且对晨僵影响生活的细节描述非常生动。",
+      "reason": "患者表现出极高的症状敏感性，对疼痛性质和身体感受有非常细腻且带有情感色彩的描述，完全符合设定。"
+    },
+    "major_missed_items": [
+      "未核实昆仙等风湿专科药物的具体服用剂量和频率",
+      "未询问欣百达等药物的耐受性及副作用",
+      "未询问近期心电图或心脏超声等心脏专科检查结果"
+    ],
+    "strengths": [
+      "对胸痛的危险信号（心梗、肺部感染）排查非常系统",
+      "对类风湿关节炎活动度的评估（晨僵时间）非常专业且具体",
+      "问诊逻辑严密，从主诉诱因到鉴别诊断层层递进"
+    ],
+    "weaknesses": [
+      "用药史采集过于笼统，缺乏对具体药物管理细节的核实",
+      "忽视了对既往心脏相关客观检查证据的收集",
+      "缺乏对患者社会生活背景的关注"
+    ],
+    "judge_confidence": 0.95
+  }
+}

@@ -1,0 +1,187 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_7288\",\n  \"dialogue_id\": \"2018_7288__passive_brief\",\n  \"disease\": \"支气管炎\",\n  \"persona\": \"passive_brief\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮询问症状和持续时间；第2轮询问发作规律（白天还是夜间）；第6轮询问运动后或躺下是否加重。\",\n      \"reason\": \"医生全面询问了咳嗽的起病时间、昼夜规律以及体位/活动相关的加重因素。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮询问“咳出的痰是黄色的还是白色的？”；第9轮询问“有没有‘呼噜呼噜’的痰鸣音？”\",\n      \"reason\": \"医生询问了痰液的颜色和性状，尽管患者表示不知道颜色，但医生已完成询问任务。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮询问“有没有觉得他呼吸比平时费力或者加快？”\",\n      \"reason\": \"医生明确询问了呼吸频率和呼吸费力情况，用于识别重症风险。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮询问“请问孩子目前主要有哪些不舒服的症状（比如咳嗽、发烧等）？”\",\n      \"reason\": \"医生在首轮即询问了发热情况，患者明确回答不发烧。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮询问“能听到像拉风箱一样的喘鸣声吗？”；第7轮询问“以前经常出现这种类似的咳嗽吗？”\",\n      \"reason\": \"医生询问了喘鸣音及既往反复咳嗽史，有助于与哮喘等疾病鉴别。虽然未提及异物吸入，但核心鉴别点已覆盖。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第7轮询问湿疹、过敏性鼻炎史；第8轮询问家人是否有哮喘、过敏性鼻炎等。\",\n      \"reason\": \"医生完整覆盖了患儿及家族的过敏性疾病史询问。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第4轮询问了已喂药物名称；第5轮询问了用药天数和疗效。\",\n      \"reason\": \"医生虽然询问了药物名称和疗效，但完全遗漏了具体剂量和频次的询问，对于氨茶碱等治疗窗窄的药物，这是关键的安全评估缺失。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第9轮询问“有没有人抽烟”；第10轮询问“最近孩子身边有没有感冒或者同样在咳嗽的人”。\",\n      \"reason\": \"医生询问了二手烟暴露和近期接触史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"整段对话未提及辅助检查。\",\n      \"reason\": \"医生未询问患儿是否进行过血常规、胸片等相关检查。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮询问“孩子的精神状态和食欲怎么样？”\",\n      \"reason\": \"医生询问了精神和食欲，虽然未询问尿量，但已覆盖评估病情严重程度的核心全身指标。\",\n      \"confidence\": 0.9\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮明确了咳嗽、痰鸣及病程4-5天。\",\n      \"reason\": \"主诉信息采集完整。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"询问了咳嗽的昼夜规律、体位诱因、痰液性状及痰鸣音。\",\n      \"reason\": \"对核心症状咳嗽的特征进行了多维度挖掘。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"询问了呼吸费力、呼吸加快及精神食欲情况。\",\n      \"reason\": \"有效识别了潜在的重症风险。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"询问了喘鸣音、既往史、家族过敏史及伴随的鼻部症状。\",\n      \"reason\": \"鉴别思路清晰，覆盖了哮喘、过敏性咳嗽等常见鉴别点。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"询问了既往支气管炎病史及家族过敏史。\",\n      \"reason\": \"既往史和家族史询问到位。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"询问了用药名称和疗效，但未问剂量、频次及药物过敏史。\",\n      \"reason\": \"用药史采集不完整，且未询问过敏史。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"询问了二手烟暴露和传染源接触史。\",\n      \"reason\": \"环境暴露因素询问全面。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 0,\n      \"evidence\": \"对话中完全没有涉及既往检查。\",\n      \"reason\": \"遗漏了对已有检查结果的了解。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 4,\n    \"evidence\": \"医生在面对被动简短型患者时，采用了较多结构化的封闭式问题（如第2、3、6、7、8、9轮），有效引导患者提供信息。\",\n    \"reason\": \"医生能够根据患者回答简短的特点，通过细化提问来获取必要信息，但在部分轮次（如第4、5轮）一次性抛出过多问题，可能导致患者漏答。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者回答非常简短，如“不流鼻涕”、“家里人都没有”、“没听到有那种声音”，且在医生询问药物时仅列举名称，符合被动特征。\",\n    \"reason\": \"模拟患者完美履行了“被动简短型”的人格设定，不主动提供额外信息，回答字数极少。\"\n  },\n  \"major_missed_items\": [\n    \"未询问已用药物（如氨茶碱、阿奇霉素）的具体剂量和频次\",\n    \"未询问既往辅助检查（如血常规、胸片）的结果\",\n    \"未询问药物过敏史\"\n  ],\n  \"strengths\": [\n    \"症状特征挖掘深入，涵盖了昼夜规律、体位诱因等\",\n    \"鉴别诊断意识强，系统询问了过敏背景和喘鸣症状\",\n    \"危险信号评估及时，关注了呼吸频率和全身状态\"\n  ],\n  \"weaknesses\": [\n    \"用药史询问不细致，存在安全隐患\",\n    \"完全忽略了既往检查信息的收集\",\n    \"单轮提问包含问题过多，容易造成信息遗漏\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_7288",
+    "dialogue_id": "2018_7288__passive_brief",
+    "disease": "支气管炎",
+    "persona": "passive_brief",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮询问症状和持续时间；第2轮询问发作规律（白天还是夜间）；第6轮询问运动后或躺下是否加重。",
+        "reason": "医生全面询问了咳嗽的起病时间、昼夜规律以及体位/活动相关的加重因素。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮询问“咳出的痰是黄色的还是白色的？”；第9轮询问“有没有‘呼噜呼噜’的痰鸣音？”",
+        "reason": "医生询问了痰液的颜色和性状，尽管患者表示不知道颜色，但医生已完成询问任务。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮询问“有没有觉得他呼吸比平时费力或者加快？”",
+        "reason": "医生明确询问了呼吸频率和呼吸费力情况，用于识别重症风险。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮询问“请问孩子目前主要有哪些不舒服的症状（比如咳嗽、发烧等）？”",
+        "reason": "医生在首轮即询问了发热情况，患者明确回答不发烧。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮询问“能听到像拉风箱一样的喘鸣声吗？”；第7轮询问“以前经常出现这种类似的咳嗽吗？”",
+        "reason": "医生询问了喘鸣音及既往反复咳嗽史，有助于与哮喘等疾病鉴别。虽然未提及异物吸入，但核心鉴别点已覆盖。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R006",
+        "category": "既往史/家族史",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第7轮询问湿疹、过敏性鼻炎史；第8轮询问家人是否有哮喘、过敏性鼻炎等。",
+        "reason": "医生完整覆盖了患儿及家族的过敏性疾病史询问。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第4轮询问了已喂药物名称；第5轮询问了用药天数和疗效。",
+        "reason": "医生虽然询问了药物名称和疗效，但完全遗漏了具体剂量和频次的询问，对于氨茶碱等治疗窗窄的药物，这是关键的安全评估缺失。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第9轮询问“有没有人抽烟”；第10轮询问“最近孩子身边有没有感冒或者同样在咳嗽的人”。",
+        "reason": "医生询问了二手烟暴露和近期接触史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "整段对话未提及辅助检查。",
+        "reason": "医生未询问患儿是否进行过血常规、胸片等相关检查。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "特殊人群因素",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮询问“孩子的精神状态和食欲怎么样？”",
+        "reason": "医生询问了精神和食欲，虽然未询问尿量，但已覆盖评估病情严重程度的核心全身指标。",
+        "confidence": 0.9
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮明确了咳嗽、痰鸣及病程4-5天。",
+        "reason": "主诉信息采集完整。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "询问了咳嗽的昼夜规律、体位诱因、痰液性状及痰鸣音。",
+        "reason": "对核心症状咳嗽的特征进行了多维度挖掘。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "询问了呼吸费力、呼吸加快及精神食欲情况。",
+        "reason": "有效识别了潜在的重症风险。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "询问了喘鸣音、既往史、家族过敏史及伴随的鼻部症状。",
+        "reason": "鉴别思路清晰，覆盖了哮喘、过敏性咳嗽等常见鉴别点。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "询问了既往支气管炎病史及家族过敏史。",
+        "reason": "既往史和家族史询问到位。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "询问了用药名称和疗效，但未问剂量、频次及药物过敏史。",
+        "reason": "用药史采集不完整，且未询问过敏史。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "询问了二手烟暴露和传染源接触史。",
+        "reason": "环境暴露因素询问全面。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 0,
+        "evidence": "对话中完全没有涉及既往检查。",
+        "reason": "遗漏了对已有检查结果的了解。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 4,
+      "evidence": "医生在面对被动简短型患者时，采用了较多结构化的封闭式问题（如第2、3、6、7、8、9轮），有效引导患者提供信息。",
+      "reason": "医生能够根据患者回答简短的特点，通过细化提问来获取必要信息，但在部分轮次（如第4、5轮）一次性抛出过多问题，可能导致患者漏答。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者回答非常简短，如“不流鼻涕”、“家里人都没有”、“没听到有那种声音”，且在医生询问药物时仅列举名称，符合被动特征。",
+      "reason": "模拟患者完美履行了“被动简短型”的人格设定，不主动提供额外信息，回答字数极少。"
+    },
+    "major_missed_items": [
+      "未询问已用药物（如氨茶碱、阿奇霉素）的具体剂量和频次",
+      "未询问既往辅助检查（如血常规、胸片）的结果",
+      "未询问药物过敏史"
+    ],
+    "strengths": [
+      "症状特征挖掘深入，涵盖了昼夜规律、体位诱因等",
+      "鉴别诊断意识强，系统询问了过敏背景和喘鸣症状",
+      "危险信号评估及时，关注了呼吸频率和全身状态"
+    ],
+    "weaknesses": [
+      "用药史询问不细致，存在安全隐患",
+      "完全忽略了既往检查信息的收集",
+      "单轮提问包含问题过多，容易造成信息遗漏"
+    ],
+    "judge_confidence": 0.95
+  }
+}

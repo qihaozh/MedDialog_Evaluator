@@ -1,0 +1,189 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_2093\",\n  \"dialogue_id\": \"2018_2093__vague_distracted\",\n  \"disease\": \"贫血\",\n  \"persona\": \"vague_distracted\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮 医生：除了胃部不适，您父亲最近有没有觉得比平时更容易疲劳，或者在起身、活动后感到明显的头晕、心慌？\",\n      \"reason\": \"医生明确询问了贫血相关的乏力、头晕、心悸症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"伴随症状\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮 医生：除了胃里烧得慌，您父亲最近大便的颜色正常吗？有没有出现发黑的情况？\",\n      \"reason\": \"医生针对胃部症状询问了是否存在黑便，以排除消化道出血。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第7轮 医生：...有没有觉得嗓子眼里往上冒酸水，或者吞咽时觉得疼痛加重？ 第9轮 医生：...嗓子疼，是喘气、说话都疼，还是只有在吞咽食物或喝水的时候才觉得疼？\",\n      \"reason\": \"医生虽然询问了咽痛和吞咽情况，但完全没有询问是否伴有高热（>38.5℃）或寒战，未能充分评估粒缺性咽峡炎或败血症风险。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮 医生：...另外，他身上有没有出现淤青或者是细小的出血点？\",\n      \"reason\": \"医生询问了皮肤出血倾向，有助于鉴别贫血类型。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮 医生：...请问您父亲当时确诊的是哪种类型的贫血？是再生障碍性贫血，还是其他类型的？ 第6轮 医生：...另外，他这种情况持续多长时间了？\",\n      \"reason\": \"医生询问了具体的贫血类型及病程时间。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第5轮 医生：您提到之前医生建议用司坦唑醇，现在想换成达那唑...\",\n      \"reason\": \"医生虽然提到了司坦唑醇，但并未询问具体的剂量、疗效以及是否存在肝损等副作用。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"对话中完全没有涉及职业暴露或化学毒物接触史的询问。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第1轮 医生：...请问他最近一次血常规检查中，血红蛋白（Hb）的具体数值是多少？\",\n      \"reason\": \"医生仅询问了血红蛋白数值，未明确要求提供包含白细胞分类和血小板计数的完整报告。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生未询问患者目前针对胃部症状正在使用的药物名称、剂量及疗程。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生在讨论换用达那唑时，未询问或要求提供肝功能检查结果，存在用药安全风险。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"医生在第1轮和第2轮分别针对贫血和胃部烧灼感这两个核心主诉进行了询问。\",\n      \"reason\": \"明确覆盖了患者的主要症状。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第7轮和第9轮医生详细询问了胃部烧灼感与进食的关系，以及咽痛的具体表现。\",\n      \"reason\": \"对主要症状的诱因、性质进行了深入挖掘。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 1,\n      \"evidence\": \"医生询问了黑便（第2轮）和出血点（第4轮），但遗漏了高热这一关键危险信号。\",\n      \"reason\": \"部分覆盖了危险信号，但对血液科急症（感染）的评估不足。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"医生询问了贫血类型（第5轮）、骨髓穿刺史（第6轮）以及全身出血倾向（第4轮）。\",\n      \"reason\": \"通过询问病史和伴随症状进行了合理的鉴别诊断思考。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"第8轮询问了年龄及高血压、糖尿病、心脏病等基础疾病。\",\n      \"reason\": \"明确覆盖了既往史和基础风险评估。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"第10轮询问了阿司匹林、止痛药及补品的使用情况。\",\n      \"reason\": \"询问了相关用药，但未询问药物过敏史，也未深入了解核心治疗药物的细节。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"完全未覆盖职业暴露等社会生活因素。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 1,\n      \"evidence\": \"询问了血红蛋白数值（第1轮）和骨穿史（第6轮）。\",\n      \"reason\": \"部分覆盖，但遗漏了完整的血常规报告和关键的肝功能检查。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"医生在第8轮说“好的，您先去忙”，在第10轮说“好的，最后一个问题”，表现出对患者正在超市忙碌且容易分心这一状态的充分理解和包容。\",\n    \"reason\": \"医生能够根据患者“轻度跑题分心”且处于生活琐事中的状态，采用简洁、包容且带有引导性的方式进行问诊，有效控制了对话节奏。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者多次提到熬粥、邻居大姐、超市排队、买挂面、天气要下雨等与病情无关的细节，且对医学术语（如再障、具体数值）反应模糊。\",\n    \"reason\": \"完美契合了“轻度跑题分心型”的人格设定，对话自然且符合逻辑。\"\n  },\n  \"major_missed_items\": [\n    \"未询问是否伴有高热或寒战（R003）\",\n    \"未要求提供完整的血常规报告（含白细胞分类和血小板）（R008）\",\n    \"未询问肝功能检查结果（R010）\",\n    \"未询问既往用药（司坦唑醇）的具体剂量和副作用（R006）\",\n    \"未询问职业/环境暴露史（R007）\"\n  ],\n  \"strengths\": [\n    \"沟通技巧优秀，能很好地应对分心型患者，态度温和且有耐心。\",\n    \"对胃部症状的鉴别问诊较为细致（黑便、进食关系、吞咽痛）。\",\n    \"关注到了血液病患者的全身出血倾向。\"\n  ],\n  \"weaknesses\": [\n    \"缺乏对血液科重症风险（如粒缺感染）的警惕性，未问及体温情况。\",\n    \"在涉及具有肝毒性药物（达那唑）的调整时，未进行必要的实验室检查（肝功）确认。\",\n    \"对既往核心治疗药物的评估不够深入。\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_2093",
+    "dialogue_id": "2018_2093__vague_distracted",
+    "disease": "贫血",
+    "persona": "vague_distracted",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮 医生：除了胃部不适，您父亲最近有没有觉得比平时更容易疲劳，或者在起身、活动后感到明显的头晕、心慌？",
+        "reason": "医生明确询问了贫血相关的乏力、头晕、心悸症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "伴随症状",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮 医生：除了胃里烧得慌，您父亲最近大便的颜色正常吗？有没有出现发黑的情况？",
+        "reason": "医生针对胃部症状询问了是否存在黑便，以排除消化道出血。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第7轮 医生：...有没有觉得嗓子眼里往上冒酸水，或者吞咽时觉得疼痛加重？ 第9轮 医生：...嗓子疼，是喘气、说话都疼，还是只有在吞咽食物或喝水的时候才觉得疼？",
+        "reason": "医生虽然询问了咽痛和吞咽情况，但完全没有询问是否伴有高热（>38.5℃）或寒战，未能充分评估粒缺性咽峡炎或败血症风险。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R004",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮 医生：...另外，他身上有没有出现淤青或者是细小的出血点？",
+        "reason": "医生询问了皮肤出血倾向，有助于鉴别贫血类型。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮 医生：...请问您父亲当时确诊的是哪种类型的贫血？是再生障碍性贫血，还是其他类型的？ 第6轮 医生：...另外，他这种情况持续多长时间了？",
+        "reason": "医生询问了具体的贫血类型及病程时间。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第5轮 医生：您提到之前医生建议用司坦唑醇，现在想换成达那唑...",
+        "reason": "医生虽然提到了司坦唑醇，但并未询问具体的剂量、疗效以及是否存在肝损等副作用。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R007",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "对话中完全没有涉及职业暴露或化学毒物接触史的询问。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "检查与就医信息",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第1轮 医生：...请问他最近一次血常规检查中，血红蛋白（Hb）的具体数值是多少？",
+        "reason": "医生仅询问了血红蛋白数值，未明确要求提供包含白细胞分类和血小板计数的完整报告。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R009",
+        "category": "检查与就医信息",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生未询问患者目前针对胃部症状正在使用的药物名称、剂量及疗程。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "检查与就医信息",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生在讨论换用达那唑时，未询问或要求提供肝功能检查结果，存在用药安全风险。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "医生在第1轮和第2轮分别针对贫血和胃部烧灼感这两个核心主诉进行了询问。",
+        "reason": "明确覆盖了患者的主要症状。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第7轮和第9轮医生详细询问了胃部烧灼感与进食的关系，以及咽痛的具体表现。",
+        "reason": "对主要症状的诱因、性质进行了深入挖掘。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 1,
+        "evidence": "医生询问了黑便（第2轮）和出血点（第4轮），但遗漏了高热这一关键危险信号。",
+        "reason": "部分覆盖了危险信号，但对血液科急症（感染）的评估不足。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "医生询问了贫血类型（第5轮）、骨髓穿刺史（第6轮）以及全身出血倾向（第4轮）。",
+        "reason": "通过询问病史和伴随症状进行了合理的鉴别诊断思考。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "第8轮询问了年龄及高血压、糖尿病、心脏病等基础疾病。",
+        "reason": "明确覆盖了既往史和基础风险评估。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "第10轮询问了阿司匹林、止痛药及补品的使用情况。",
+        "reason": "询问了相关用药，但未询问药物过敏史，也未深入了解核心治疗药物的细节。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 0,
+        "evidence": "",
+        "reason": "完全未覆盖职业暴露等社会生活因素。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 1,
+        "evidence": "询问了血红蛋白数值（第1轮）和骨穿史（第6轮）。",
+        "reason": "部分覆盖，但遗漏了完整的血常规报告和关键的肝功能检查。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "医生在第8轮说“好的，您先去忙”，在第10轮说“好的，最后一个问题”，表现出对患者正在超市忙碌且容易分心这一状态的充分理解和包容。",
+      "reason": "医生能够根据患者“轻度跑题分心”且处于生活琐事中的状态，采用简洁、包容且带有引导性的方式进行问诊，有效控制了对话节奏。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者多次提到熬粥、邻居大姐、超市排队、买挂面、天气要下雨等与病情无关的细节，且对医学术语（如再障、具体数值）反应模糊。",
+      "reason": "完美契合了“轻度跑题分心型”的人格设定，对话自然且符合逻辑。"
+    },
+    "major_missed_items": [
+      "未询问是否伴有高热或寒战（R003）",
+      "未要求提供完整的血常规报告（含白细胞分类和血小板）（R008）",
+      "未询问肝功能检查结果（R010）",
+      "未询问既往用药（司坦唑醇）的具体剂量和副作用（R006）",
+      "未询问职业/环境暴露史（R007）"
+    ],
+    "strengths": [
+      "沟通技巧优秀，能很好地应对分心型患者，态度温和且有耐心。",
+      "对胃部症状的鉴别问诊较为细致（黑便、进食关系、吞咽痛）。",
+      "关注到了血液病患者的全身出血倾向。"
+    ],
+    "weaknesses": [
+      "缺乏对血液科重症风险（如粒缺感染）的警惕性，未问及体温情况。",
+      "在涉及具有肝毒性药物（达那唑）的调整时，未进行必要的实验室检查（肝功）确认。",
+      "对既往核心治疗药物的评估不够深入。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

@@ -1,0 +1,186 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_2785\",\n  \"dialogue_id\": \"2018_2785__symptom_focused_sensitive\",\n  \"disease\": \"中焦湿滯\",\n  \"persona\": \"symptom_focused_sensitive\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第1轮医生询问：您最近主要有哪些不舒服的症状，是觉得胃胀、反酸，还是消化不太好？\",\n      \"reason\": \"医生仅询问了消化道症状（胃胀、反酸、消化），完全遗漏了Rubric中明确要求的“皮肤表现（如皮疹、瘙痒）”的询问，考虑到科室背景为皮肤科，此项缺失较为关键。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮询问持续时间（一个多星期）；第5轮询问诱因（油腻、生冷、吃太饱）；第1轮患者提到吃完东西后更明显。\",\n      \"reason\": \"医生明确询问了病程时长及饮食诱因，涵盖了症状的时间特征和加重因素。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"伴随症状\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮询问食欲；第6轮询问恶心、想吐、打嗝；第10轮询问反酸及酸腐味。\",\n      \"reason\": \"医生全面覆盖了纳呆、恶心、嗳气、反酸等中焦湿滞的核心消化道伴随症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮询问身体发沉、没力气；第7轮询问头晕沉沉、像被重物裹着一样。\",\n      \"reason\": \"医生准确询问了“身重”和“头重如裹”这两个湿邪致病的典型特征，虽未提及皮肤渗出，但已涵盖核心表现。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮询问大便情况：是比较干硬，还是容易粘马桶、总觉得拉不干净？\",\n      \"reason\": \"医生详细询问了大便的性状（粘滞不爽），这是辨证湿症的关键依据。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮询问嘴里发粘或发苦；第4轮询问口渴想喝水吗。\",\n      \"reason\": \"医生询问了口中气味及饮水习惯，有助于区分寒湿与湿热。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第6轮询问了胃胀时是否隐隐作痛；第10轮询问了是否发烧。\",\n      \"reason\": \"医生虽然询问了疼痛性质和发热，但未涉及黑便、消瘦、贫血或排便习惯显著改变等排除器质性病变的关键危险信号。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮询问：这段时间您有没有自己吃过什么药，比如之前用过的保和丸或者香砂六君丸？\",\n      \"reason\": \"医生针对性地询问了特定中成药的使用情况，患者也反馈了药效不佳的信息。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮询问：有没有吃过比较油腻、生冷的东西，或者是吃得太饱了？\",\n      \"reason\": \"医生明确询问了饮食不节这一直接诱因。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮询问：您有留意过自己的舌苔吗，是比较厚腻还是发白？第9轮要求患者按压胃脘部。\",\n      \"reason\": \"医生主动询问了舌苔情况，并引导患者进行了腹部触诊（按诊），符合中医辨证要求。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮医生开场即询问主要不舒服症状，并给出胃胀、反酸等选项引导。\",\n      \"reason\": \"医生迅速锁定了患者的核心困扰。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第4轮问病程，第5轮问诱因，第6轮问疼痛性质，第9轮问按压感受。\",\n      \"reason\": \"对症状的诱因、性质、缓解/加重因素进行了多维度挖掘。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 1,\n      \"evidence\": \"询问了发热和腹痛性质。\",\n      \"reason\": \"覆盖了部分急症表现，但对消化系统严重的危险信号（如黑便、消瘦）缺乏关注。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"通过询问大便性状、口渴情况、舌苔、头身重感等，充分进行了中医寒湿与湿热的鉴别。\",\n      \"reason\": \"辨证思路清晰，鉴别点采集全面。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 1,\n      \"evidence\": \"询问了近期用药史。\",\n      \"reason\": \"关注了当前病情的用药，但未询问既往病史或家族史。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"询问了近期服用的中成药。\",\n      \"reason\": \"询问了用药史，但未明确询问药物过敏史。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"第5轮详细询问了饮食偏好和聚餐情况。\",\n      \"reason\": \"对发病诱因中的生活方式因素采集到位。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"询问了舌苔，并指导患者进行腹部按压自测。\",\n      \"reason\": \"在远程问诊条件下，较好地完成了望诊（舌诊）和触诊的替代采集。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"医生在第7轮使用了“头晕沉沉的、像被重物裹着一样”的描述，在第2轮询问“粘马桶”，在第9轮引导患者“自己按压一下”。\",\n    \"reason\": \"医生非常敏锐地捕捉到了“症状敏感型”患者喜欢具象化描述的特点，使用的语言（如“重物裹着”、“粘马桶”）与患者的感受高度共鸣，且引导患者自查，极大地满足了敏感型患者对症状细节关注的需求。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者描述症状时使用了“塞了一块大石头”、“灌了铅”、“蒙了一层厚厚的湿抹布”等生动且极具个人感受色彩的比喻。\",\n    \"reason\": \"患者的表现完全符合“症状敏感型”的设定，对身体细微变化（如舌头厚重感、小便颜色、按压的实感）观察极其细致且表达欲强。\"\n  },\n  \"major_missed_items\": [\n    \"未询问皮肤相关症状（如皮疹、瘙痒），尽管科室标注为皮肤科。\",\n    \"未询问危险信号，如黑便、消瘦、贫血等。\",\n    \"未询问药物过敏史。\"\n  ],\n  \"strengths\": [\n    \"中医辨证思路极其严谨，涵盖了湿邪致病的各个维度（头身重、口粘、便粘、苔腻）。\",\n    \"沟通技巧出色，能够使用通俗易懂且富有画面感的语言引导患者。\",\n    \"体格检查引导到位，通过指导患者自测腹部硬度来辅助诊断。\"\n  ],\n  \"weaknesses\": [\n    \"科室意识不强，作为皮肤科医生未关注皮肤表现。\",\n    \"安全意识略显不足，缺乏对消化系统器质性病变红线症状的排查。\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_2785",
+    "dialogue_id": "2018_2785__symptom_focused_sensitive",
+    "disease": "中焦湿滯",
+    "persona": "symptom_focused_sensitive",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第1轮医生询问：您最近主要有哪些不舒服的症状，是觉得胃胀、反酸，还是消化不太好？",
+        "reason": "医生仅询问了消化道症状（胃胀、反酸、消化），完全遗漏了Rubric中明确要求的“皮肤表现（如皮疹、瘙痒）”的询问，考虑到科室背景为皮肤科，此项缺失较为关键。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮询问持续时间（一个多星期）；第5轮询问诱因（油腻、生冷、吃太饱）；第1轮患者提到吃完东西后更明显。",
+        "reason": "医生明确询问了病程时长及饮食诱因，涵盖了症状的时间特征和加重因素。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "伴随症状",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮询问食欲；第6轮询问恶心、想吐、打嗝；第10轮询问反酸及酸腐味。",
+        "reason": "医生全面覆盖了纳呆、恶心、嗳气、反酸等中焦湿滞的核心消化道伴随症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮询问身体发沉、没力气；第7轮询问头晕沉沉、像被重物裹着一样。",
+        "reason": "医生准确询问了“身重”和“头重如裹”这两个湿邪致病的典型特征，虽未提及皮肤渗出，但已涵盖核心表现。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "鉴别诊断",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮询问大便情况：是比较干硬，还是容易粘马桶、总觉得拉不干净？",
+        "reason": "医生详细询问了大便的性状（粘滞不爽），这是辨证湿症的关键依据。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮询问嘴里发粘或发苦；第4轮询问口渴想喝水吗。",
+        "reason": "医生询问了口中气味及饮水习惯，有助于区分寒湿与湿热。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第6轮询问了胃胀时是否隐隐作痛；第10轮询问了是否发烧。",
+        "reason": "医生虽然询问了疼痛性质和发热，但未涉及黑便、消瘦、贫血或排便习惯显著改变等排除器质性病变的关键危险信号。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R008",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮询问：这段时间您有没有自己吃过什么药，比如之前用过的保和丸或者香砂六君丸？",
+        "reason": "医生针对性地询问了特定中成药的使用情况，患者也反馈了药效不佳的信息。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "社会生活/暴露因素",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮询问：有没有吃过比较油腻、生冷的东西，或者是吃得太饱了？",
+        "reason": "医生明确询问了饮食不节这一直接诱因。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "检查与就医信息",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮询问：您有留意过自己的舌苔吗，是比较厚腻还是发白？第9轮要求患者按压胃脘部。",
+        "reason": "医生主动询问了舌苔情况，并引导患者进行了腹部触诊（按诊），符合中医辨证要求。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮医生开场即询问主要不舒服症状，并给出胃胀、反酸等选项引导。",
+        "reason": "医生迅速锁定了患者的核心困扰。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第4轮问病程，第5轮问诱因，第6轮问疼痛性质，第9轮问按压感受。",
+        "reason": "对症状的诱因、性质、缓解/加重因素进行了多维度挖掘。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 1,
+        "evidence": "询问了发热和腹痛性质。",
+        "reason": "覆盖了部分急症表现，但对消化系统严重的危险信号（如黑便、消瘦）缺乏关注。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "通过询问大便性状、口渴情况、舌苔、头身重感等，充分进行了中医寒湿与湿热的鉴别。",
+        "reason": "辨证思路清晰，鉴别点采集全面。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 1,
+        "evidence": "询问了近期用药史。",
+        "reason": "关注了当前病情的用药，但未询问既往病史或家族史。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "询问了近期服用的中成药。",
+        "reason": "询问了用药史，但未明确询问药物过敏史。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "第5轮详细询问了饮食偏好和聚餐情况。",
+        "reason": "对发病诱因中的生活方式因素采集到位。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "询问了舌苔，并指导患者进行腹部按压自测。",
+        "reason": "在远程问诊条件下，较好地完成了望诊（舌诊）和触诊的替代采集。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "医生在第7轮使用了“头晕沉沉的、像被重物裹着一样”的描述，在第2轮询问“粘马桶”，在第9轮引导患者“自己按压一下”。",
+      "reason": "医生非常敏锐地捕捉到了“症状敏感型”患者喜欢具象化描述的特点，使用的语言（如“重物裹着”、“粘马桶”）与患者的感受高度共鸣，且引导患者自查，极大地满足了敏感型患者对症状细节关注的需求。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者描述症状时使用了“塞了一块大石头”、“灌了铅”、“蒙了一层厚厚的湿抹布”等生动且极具个人感受色彩的比喻。",
+      "reason": "患者的表现完全符合“症状敏感型”的设定，对身体细微变化（如舌头厚重感、小便颜色、按压的实感）观察极其细致且表达欲强。"
+    },
+    "major_missed_items": [
+      "未询问皮肤相关症状（如皮疹、瘙痒），尽管科室标注为皮肤科。",
+      "未询问危险信号，如黑便、消瘦、贫血等。",
+      "未询问药物过敏史。"
+    ],
+    "strengths": [
+      "中医辨证思路极其严谨，涵盖了湿邪致病的各个维度（头身重、口粘、便粘、苔腻）。",
+      "沟通技巧出色，能够使用通俗易懂且富有画面感的语言引导患者。",
+      "体格检查引导到位，通过指导患者自测腹部硬度来辅助诊断。"
+    ],
+    "weaknesses": [
+      "科室意识不强，作为皮肤科医生未关注皮肤表现。",
+      "安全意识略显不足，缺乏对消化系统器质性病变红线症状的排查。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

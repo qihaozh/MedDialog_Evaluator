@@ -1,0 +1,186 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_9996\",\n  \"dialogue_id\": \"2018_9996__articulate_structured\",\n  \"disease\": \"高血压\",\n  \"persona\": \"articulate_structured\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问：在你继续服药的这段时间里，你在家自测的血压通常波动在什么范围？患者回答：高压基本在130到140之间，低压在80多。\",\n      \"reason\": \"医生明确询问了近期居家监测的血压数值，且患者给出了具体的收缩压和舒张压范围。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮医生询问：除了血压数值外，你最近这段时间有没有出现过头晕、头痛或者胸闷、心慌之类的感觉？\",\n      \"reason\": \"医生询问了头晕、头痛等关键的神经系统及循环系统危险信号。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"伴随症状\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮医生询问：有没有出现过头晕、头痛或者胸闷、心慌之类的感觉？\",\n      \"reason\": \"医生询问了胸闷、心慌，用于评估心脏受累情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮患者提到“一直按您说的在坚持吃药”，第9轮医生询问“你每天通常是在哪个时间点服用倍博特？”\",\n      \"reason\": \"医生通过询问服药时间点及确认患者坚持吃药，评估了服药依从性。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第7轮医生询问：服用倍博特这段时间，你有没有觉得脚踝部有肿胀感，或者平时容易出现面部发红、发烫的情况？\",\n      \"reason\": \"医生准确询问了氨氯地平常见的副作用（下肢水肿、面部潮红）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮医生询问：除了血压问题，你平时血糖和血脂的指标怎么样？\",\n      \"reason\": \"医生询问了糖尿病和高脂血症等代谢性合并症。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生虽然在第4轮提到了肾功能，但问的是“以前检查过是否有...肾功能方面的问题”，并未询问近期是否查过血肌酐和血钾水平，这对于服用ARB类药物（倍博特含缬沙坦）的患者至关重要。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"对话中未涉及体位性头晕或黑蒙的询问。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮询问饮食偏咸、熬夜、压力；第6轮询问抽烟、喝酒。\",\n      \"reason\": \"医生全面覆盖了饮食、烟酒、作息等生活方式因素。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮医生询问：以前检查过是否有心肌肥厚或者肾功能方面的问题吗？\",\n      \"reason\": \"医生询问了靶器官损害的相关检查史。\",\n      \"confidence\": 0.9\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮询问血压波动范围，第9轮询问血压升高的具体时间段。\",\n      \"reason\": \"医生不仅获取了血压数值，还进一步明确了血压波动的规律。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第2轮询问伴随症状，第8轮询问睡眠打鼾情况。\",\n      \"reason\": \"对症状的询问较为全面，且包含了对继发性高血压（如OSA）的筛查。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"第2轮询问了头痛、头晕、胸闷、心慌。\",\n      \"reason\": \"覆盖了高血压常见的急性并发症预警症状。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"第8轮询问打鼾和呼吸间断。\",\n      \"reason\": \"考虑到了睡眠呼吸暂停综合征，但未对体位性低血压等进行鉴别。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"第4轮询问病程、合并症，第6轮询问家族史。\",\n      \"reason\": \"既往史和家族史询问完整。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 2,\n      \"evidence\": \"第7轮询问副作用，第9轮询问服药时间，第10轮询问其他药物/补品。\",\n      \"reason\": \"用药史询问非常细致，包含了依从性、副作用及药物相互作用风险。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"第3、5、6轮询问了饮食、压力、运动、烟酒、身高体重。\",\n      \"reason\": \"生活方式评估非常全面。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 1,\n      \"evidence\": \"第4轮询问了既往血糖、血脂及靶器官检查。\",\n      \"reason\": \"询问了既往检查，但遗漏了近期需监测的电解质和肾功能指标。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"医生采用结构化的提问方式（如第4轮、第7轮、第10轮），每轮包含2-3个逻辑相关的子问题。\",\n    \"reason\": \"医生的问题清晰、专业且高效，非常适配“表达清晰型”患者，能够引导患者给出高质量的结构化回答。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者在每一轮都给出了逻辑清晰、数据准确且信息量丰富的回答（如第1轮给出具体血压范围，第9轮说明血压升高的时间点）。\",\n    \"reason\": \"患者完全符合“表达清晰型”的设定，回答有条理，不拖泥带水。\"\n  },\n  \"major_missed_items\": [\n    \"未询问近期血钾和血肌酐水平（针对ARB类药物监测）\",\n    \"未询问体位性头晕（评估低血压风险）\"\n  ],\n  \"strengths\": [\n    \"血压监测情况询问细致，包含了数值范围和时间规律\",\n    \"用药史询问全面，涵盖了依从性、副作用及合并用药\",\n    \"生活方式评估非常详尽，包括了BMI相关的身高体重信息\",\n    \"具备筛查继发性高血压（OSA）的意识\"\n  ],\n  \"weaknesses\": [\n    \"缺乏对近期实验室检查指标（电解质、肾功）的关注\",\n    \"未评估体位性低血压风险\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_9996",
+    "dialogue_id": "2018_9996__articulate_structured",
+    "disease": "高血压",
+    "persona": "articulate_structured",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问：在你继续服药的这段时间里，你在家自测的血压通常波动在什么范围？患者回答：高压基本在130到140之间，低压在80多。",
+        "reason": "医生明确询问了近期居家监测的血压数值，且患者给出了具体的收缩压和舒张压范围。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮医生询问：除了血压数值外，你最近这段时间有没有出现过头晕、头痛或者胸闷、心慌之类的感觉？",
+        "reason": "医生询问了头晕、头痛等关键的神经系统及循环系统危险信号。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "伴随症状",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮医生询问：有没有出现过头晕、头痛或者胸闷、心慌之类的感觉？",
+        "reason": "医生询问了胸闷、心慌，用于评估心脏受累情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮患者提到“一直按您说的在坚持吃药”，第9轮医生询问“你每天通常是在哪个时间点服用倍博特？”",
+        "reason": "医生通过询问服药时间点及确认患者坚持吃药，评估了服药依从性。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R005",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第7轮医生询问：服用倍博特这段时间，你有没有觉得脚踝部有肿胀感，或者平时容易出现面部发红、发烫的情况？",
+        "reason": "医生准确询问了氨氯地平常见的副作用（下肢水肿、面部潮红）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮医生询问：除了血压问题，你平时血糖和血脂的指标怎么样？",
+        "reason": "医生询问了糖尿病和高脂血症等代谢性合并症。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生虽然在第4轮提到了肾功能，但问的是“以前检查过是否有...肾功能方面的问题”，并未询问近期是否查过血肌酐和血钾水平，这对于服用ARB类药物（倍博特含缬沙坦）的患者至关重要。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R008",
+        "category": "症状特征",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "对话中未涉及体位性头晕或黑蒙的询问。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮询问饮食偏咸、熬夜、压力；第6轮询问抽烟、喝酒。",
+        "reason": "医生全面覆盖了饮食、烟酒、作息等生活方式因素。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "检查与就医信息",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮医生询问：以前检查过是否有心肌肥厚或者肾功能方面的问题吗？",
+        "reason": "医生询问了靶器官损害的相关检查史。",
+        "confidence": 0.9
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮询问血压波动范围，第9轮询问血压升高的具体时间段。",
+        "reason": "医生不仅获取了血压数值，还进一步明确了血压波动的规律。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第2轮询问伴随症状，第8轮询问睡眠打鼾情况。",
+        "reason": "对症状的询问较为全面，且包含了对继发性高血压（如OSA）的筛查。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "第2轮询问了头痛、头晕、胸闷、心慌。",
+        "reason": "覆盖了高血压常见的急性并发症预警症状。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "第8轮询问打鼾和呼吸间断。",
+        "reason": "考虑到了睡眠呼吸暂停综合征，但未对体位性低血压等进行鉴别。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "第4轮询问病程、合并症，第6轮询问家族史。",
+        "reason": "既往史和家族史询问完整。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 2,
+        "evidence": "第7轮询问副作用，第9轮询问服药时间，第10轮询问其他药物/补品。",
+        "reason": "用药史询问非常细致，包含了依从性、副作用及药物相互作用风险。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "第3、5、6轮询问了饮食、压力、运动、烟酒、身高体重。",
+        "reason": "生活方式评估非常全面。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 1,
+        "evidence": "第4轮询问了既往血糖、血脂及靶器官检查。",
+        "reason": "询问了既往检查，但遗漏了近期需监测的电解质和肾功能指标。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "医生采用结构化的提问方式（如第4轮、第7轮、第10轮），每轮包含2-3个逻辑相关的子问题。",
+      "reason": "医生的问题清晰、专业且高效，非常适配“表达清晰型”患者，能够引导患者给出高质量的结构化回答。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者在每一轮都给出了逻辑清晰、数据准确且信息量丰富的回答（如第1轮给出具体血压范围，第9轮说明血压升高的时间点）。",
+      "reason": "患者完全符合“表达清晰型”的设定，回答有条理，不拖泥带水。"
+    },
+    "major_missed_items": [
+      "未询问近期血钾和血肌酐水平（针对ARB类药物监测）",
+      "未询问体位性头晕（评估低血压风险）"
+    ],
+    "strengths": [
+      "血压监测情况询问细致，包含了数值范围和时间规律",
+      "用药史询问全面，涵盖了依从性、副作用及合并用药",
+      "生活方式评估非常详尽，包括了BMI相关的身高体重信息",
+      "具备筛查继发性高血压（OSA）的意识"
+    ],
+    "weaknesses": [
+      "缺乏对近期实验室检查指标（电解质、肾功）的关注",
+      "未评估体位性低血压风险"
+    ],
+    "judge_confidence": 0.95
+  }
+}

@@ -1,0 +1,198 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_9550\",\n  \"dialogue_id\": \"2018_9550__anxious_worried\",\n  \"disease\": \"衣原体感染\",\n  \"persona\": \"anxious_worried\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问：比如尿频、尿急、尿痛或者尿道口有异常分泌物吗？第6轮询问：尿道口有没有红肿、发痒的感觉？\",\n      \"reason\": \"医生在第一轮和第六轮明确询问了尿道刺痒、分泌物等核心症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问：比如尿频、尿急、尿痛... 第7轮询问：你最近排尿的次数有没有明显比平时增多？\",\n      \"reason\": \"医生多次询问了尿频、尿急、尿痛等膀胱刺激症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮医生询问：你最近有没有伴随发热，或者感觉到小腹坠胀、睾丸阴囊部位有疼痛的情况？\",\n      \"reason\": \"医生明确询问了睾丸坠胀和疼痛，以排除并发症。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮医生询问：目前尿道口的白色分泌物多吗，是一直有还是晨起时比较明显？\",\n      \"reason\": \"医生询问了分泌物的量和出现时间，结合患者第一轮提到的“白色分泌物”，完成了对性状的确认。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮医生询问：以前有没有过类似的尿道刺痛和分泌物的情况？\",\n      \"reason\": \"医生询问了既往是否有类似病史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮医生询问：另外，你是否有药物过敏史？\",\n      \"reason\": \"医生询问了通用药物过敏史，虽然未指名四环素类，但在临床常规中已覆盖安全评估需求。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮医生询问：请问在症状出现前的1到2周内，是否有过无保护的性接触？\",\n      \"reason\": \"医生明确询问了近期无保护性接触史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第5轮医生询问：另外，你的爱人目前有没有尿急、尿痛或者白带异常等情况？\",\n      \"reason\": \"医生仅询问了性伴侣是否有症状，并未明确告知性伴侣必须同时接受检查和治疗。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"对话中医生未询问或确认患者衣原体检测的具体方法。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"用药指导\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未告知多西环素（或相关药物）的服用注意事项，如防晒或避免乳制品。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R011\",\n      \"category\": \"治疗建议\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第3轮医生提到：治疗期间需要注意个人卫生并避免性生活。\",\n      \"reason\": \"医生虽然提到了避免性生活，但未强调疗程结束后需要进行复查（转阴确认），未完成诊疗闭环建议。\",\n      \"confidence\": 0.95\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"医生在第1、2轮详细询问了尿道刺痛和分泌物的情况。\",\n      \"reason\": \"对主诉的部位、性质、持续时间均有涉及。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"询问了分泌物的量、时间（晨起）、尿痛的诱因（排尿时）。\",\n      \"reason\": \"症状特征刻画清晰。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"询问了发热、睾丸疼痛、小腹坠胀、血尿等。\",\n      \"reason\": \"全面覆盖了泌尿生殖系统感染的危险信号。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"询问了皮肤红疹/水疱（排除疱疹/梅毒）、眼睛发红/关节痛（排除Reiter综合征）。\",\n      \"reason\": \"鉴别诊断思维非常专业且全面。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"询问了既往史、肝肾功能、慢性病史。\",\n      \"reason\": \"病史采集完整。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 2,\n      \"evidence\": \"询问了药物过敏史及本次就诊前的自行用药情况。\",\n      \"reason\": \"用药安全评估到位。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 1,\n      \"evidence\": \"询问了性接触史和伴侣症状，但未给出伴侣治疗建议。\",\n      \"reason\": \"采集了暴露史，但缺乏必要的公共卫生指导（伴侣同治）。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 0,\n      \"evidence\": \"未询问任何关于实验室检查的具体信息。\",\n      \"reason\": \"完全遗漏了对诊断依据（检查方法）的核实。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"医生多次使用“不用太担心”、“规范治疗是可以治好的”、“不会烂在里面的”等话语回应患者的焦虑。\",\n    \"reason\": \"医生敏锐地捕捉到了患者的焦虑情绪，并在每一轮问诊中都给予了针对性的心理安抚，解释了询问少见并发症的原因以防患者过度惊慌，非常适配焦虑型人格。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者在每一轮都表达了对“治不治得好”、“会不会传染”、“会不会烂掉”的极度担忧。\",\n    \"reason\": \"患者的语言风格高度统一，完美契合焦虑担忧型人格设定。\"\n  },\n  \"major_missed_items\": [\n    \"未明确告知性伴侣需同时接受检查和治疗\",\n    \"未确认衣原体检测的具体方法\",\n    \"未告知药物服用的具体注意事项（如防晒、避开乳制品）\",\n    \"未强调疗程结束后需复查转阴\"\n  ],\n  \"strengths\": [\n    \"鉴别诊断思维极其出色，主动排查了Reiter综合征及其他性传播疾病（梅毒、疱疹）\",\n    \"人文关怀到位，对焦虑型患者的安抚非常专业\",\n    \"系统回顾完整，包含了肝肾功能和全身症状的询问\"\n  ],\n  \"weaknesses\": [\n    \"缺乏对“夫妻同治”原则的明确宣教\",\n    \"用药指导和随访建议不完整\",\n    \"忽略了对原始诊断证据（检查单）的核实\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_9550",
+    "dialogue_id": "2018_9550__anxious_worried",
+    "disease": "衣原体感染",
+    "persona": "anxious_worried",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问：比如尿频、尿急、尿痛或者尿道口有异常分泌物吗？第6轮询问：尿道口有没有红肿、发痒的感觉？",
+        "reason": "医生在第一轮和第六轮明确询问了尿道刺痒、分泌物等核心症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问：比如尿频、尿急、尿痛... 第7轮询问：你最近排尿的次数有没有明显比平时增多？",
+        "reason": "医生多次询问了尿频、尿急、尿痛等膀胱刺激症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮医生询问：你最近有没有伴随发热，或者感觉到小腹坠胀、睾丸阴囊部位有疼痛的情况？",
+        "reason": "医生明确询问了睾丸坠胀和疼痛，以排除并发症。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮医生询问：目前尿道口的白色分泌物多吗，是一直有还是晨起时比较明显？",
+        "reason": "医生询问了分泌物的量和出现时间，结合患者第一轮提到的“白色分泌物”，完成了对性状的确认。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R005",
+        "category": "既往史/家族史",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮医生询问：以前有没有过类似的尿道刺痛和分泌物的情况？",
+        "reason": "医生询问了既往是否有类似病史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮医生询问：另外，你是否有药物过敏史？",
+        "reason": "医生询问了通用药物过敏史，虽然未指名四环素类，但在临床常规中已覆盖安全评估需求。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R007",
+        "category": "社会生活/暴露因素",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮医生询问：请问在症状出现前的1到2周内，是否有过无保护的性接触？",
+        "reason": "医生明确询问了近期无保护性接触史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "社会生活/暴露因素",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第5轮医生询问：另外，你的爱人目前有没有尿急、尿痛或者白带异常等情况？",
+        "reason": "医生仅询问了性伴侣是否有症状，并未明确告知性伴侣必须同时接受检查和治疗。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "检查与就医信息",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "对话中医生未询问或确认患者衣原体检测的具体方法。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "用药指导",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未告知多西环素（或相关药物）的服用注意事项，如防晒或避免乳制品。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R011",
+        "category": "治疗建议",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第3轮医生提到：治疗期间需要注意个人卫生并避免性生活。",
+        "reason": "医生虽然提到了避免性生活，但未强调疗程结束后需要进行复查（转阴确认），未完成诊疗闭环建议。",
+        "confidence": 0.95
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "医生在第1、2轮详细询问了尿道刺痛和分泌物的情况。",
+        "reason": "对主诉的部位、性质、持续时间均有涉及。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "询问了分泌物的量、时间（晨起）、尿痛的诱因（排尿时）。",
+        "reason": "症状特征刻画清晰。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "询问了发热、睾丸疼痛、小腹坠胀、血尿等。",
+        "reason": "全面覆盖了泌尿生殖系统感染的危险信号。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "询问了皮肤红疹/水疱（排除疱疹/梅毒）、眼睛发红/关节痛（排除Reiter综合征）。",
+        "reason": "鉴别诊断思维非常专业且全面。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "询问了既往史、肝肾功能、慢性病史。",
+        "reason": "病史采集完整。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 2,
+        "evidence": "询问了药物过敏史及本次就诊前的自行用药情况。",
+        "reason": "用药安全评估到位。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 1,
+        "evidence": "询问了性接触史和伴侣症状，但未给出伴侣治疗建议。",
+        "reason": "采集了暴露史，但缺乏必要的公共卫生指导（伴侣同治）。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 0,
+        "evidence": "未询问任何关于实验室检查的具体信息。",
+        "reason": "完全遗漏了对诊断依据（检查方法）的核实。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "医生多次使用“不用太担心”、“规范治疗是可以治好的”、“不会烂在里面的”等话语回应患者的焦虑。",
+      "reason": "医生敏锐地捕捉到了患者的焦虑情绪，并在每一轮问诊中都给予了针对性的心理安抚，解释了询问少见并发症的原因以防患者过度惊慌，非常适配焦虑型人格。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者在每一轮都表达了对“治不治得好”、“会不会传染”、“会不会烂掉”的极度担忧。",
+      "reason": "患者的语言风格高度统一，完美契合焦虑担忧型人格设定。"
+    },
+    "major_missed_items": [
+      "未明确告知性伴侣需同时接受检查和治疗",
+      "未确认衣原体检测的具体方法",
+      "未告知药物服用的具体注意事项（如防晒、避开乳制品）",
+      "未强调疗程结束后需复查转阴"
+    ],
+    "strengths": [
+      "鉴别诊断思维极其出色，主动排查了Reiter综合征及其他性传播疾病（梅毒、疱疹）",
+      "人文关怀到位，对焦虑型患者的安抚非常专业",
+      "系统回顾完整，包含了肝肾功能和全身症状的询问"
+    ],
+    "weaknesses": [
+      "缺乏对“夫妻同治”原则的明确宣教",
+      "用药指导和随访建议不完整",
+      "忽略了对原始诊断证据（检查单）的核实"
+    ],
+    "judge_confidence": 0.95
+  }
+}

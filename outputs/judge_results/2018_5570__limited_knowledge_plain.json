@@ -1,0 +1,183 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_5570\",\n  \"dialogue_id\": \"2018_5570__limited_knowledge_plain\",\n  \"disease\": \"慢性结肠炎；慢性胃炎\",\n  \"persona\": \"limited_knowledge_plain\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮医生询问：您每天大概排便几次？大便的性状是稀水样的还是糊状的，里面除了血丝，有没有粘液或者脓性分泌物？\",\n      \"reason\": \"医生明确询问了排便频率、性状以及是否含有粘液或脓血。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮医生询问：您肚子疼的具体位置主要是在上腹部还是下腹部？另外，每次排便之后，肚子疼的感觉会不会稍微好一些？\",\n      \"reason\": \"医生询问了腹痛的具体部位以及与排便的关系（便后缓解情况）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮医生询问：除了肚子疼和拉肚子，您平时有没有反酸、烧心或者恶心想吐的感觉？\",\n      \"reason\": \"医生针对慢性胃炎病史，询问了反酸、烧心等胃部症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第8轮医生询问：您在拉肚子严重的时候，有没有伴随发烧的情况？第1轮和第10轮询问了便血情况。\",\n      \"reason\": \"医生询问了发热和便血的细节，虽然未直接提及“腹肌紧张”，但对主要危险信号（高热、便血）进行了排查。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮医生询问：这段时间体重有没有明显的下降？患者回答：感觉身上没什么力气，总觉得累。\",\n      \"reason\": \"医生询问了体重下降情况，患者也反馈了乏力表现，有助于鉴别诊断。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第9轮医生询问：您的直系亲属中是否有肠道相关疾病或肿瘤的病史？\",\n      \"reason\": \"医生明确询问了家族史以评估风险。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第7轮医生询问：您之前有没有服用过美沙拉嗪或者医生推荐的其他药物（如地榆槐角丸、枫蓼肠胃康等）？如果有，效果怎么样？停药后症状会不会很快又回来？\",\n      \"reason\": \"医生详细询问了核心药物的使用情况、疗效及停药反应。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"整段对话中未出现关于药物过敏史的询问。\",\n      \"reason\": \"医生完全遗漏了对药物过敏史（特别是水杨酸类）的询问。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮医生询问：您有没有留意过，什么情况下这些症状会加重？比如吃了生冷、辛辣的食物，或者是情绪比较波动、劳累的时候？\",\n      \"reason\": \"医生询问了饮食习惯和情绪压力对病情的影响。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第6轮医生询问：请问您最近一次做肠镜检查是什么时候？当时的检查报告里有没有提到肠道存在溃疡、息肉或者是黏膜糜烂的情况？\",\n      \"reason\": \"医生询问了肠镜检查的时间及具体病理发现。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮医生询问了主要症状及持续时间，患者回答了腹痛、腹泻、便血及病程较长。\",\n      \"reason\": \"医生在首轮即完成了主诉的初步澄清。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第2、3、10轮详细询问了大便性状、次数、颜色、腹痛部位及与排便关系。\",\n      \"reason\": \"对核心症状的特征描述采集非常完整。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 1,\n      \"evidence\": \"第8轮询问了发热，第1、10轮询问了便血。\",\n      \"reason\": \"覆盖了发热和便血，但未针对急性并发症（如剧烈腹痛、腹肌紧张）进行专项排查。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"第5轮询问全身症状（体重、乏力），第10轮询问肠外表现（关节、皮肤、眼睛）。\",\n      \"reason\": \"鉴别诊断思路清晰，不仅考虑了肠道内疾病，还排查了IBD常见的肠外表现。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"第9轮询问了病程时长（2-3年）和家族肿瘤/肠病史。\",\n      \"reason\": \"病史风险评估到位。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"第7轮详细询问了用药史，但未询问过敏史。\",\n      \"reason\": \"用药史询问详尽，但过敏史缺失。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"第4轮询问了饮食、情绪和劳累对病情的影响。\",\n      \"reason\": \"生活方式诱因询问全面。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"第6轮询问了肠镜检查时间及具体结果。\",\n      \"reason\": \"明确采集了既往关键检查信息。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"医生在第4轮使用“肚子闹腾”，第8轮使用“拉不干净”等通俗语言；在第7轮列举具体药名（地榆槐角丸等）引导患者回忆。\",\n    \"reason\": \"医生非常出色地适配了“医学知识有限型”患者，通过通俗易懂的语言和具体的选项引导，降低了患者的沟通门槛。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者在第6轮表示“没太听明白，也没记住”肠镜细节；在描述症状时使用“稀糊糊”、“肚子上边和下边”等非医学术语。\",\n    \"reason\": \"患者表现完全符合医学知识有限的设定，对专业术语不敏感，描述症状直白且生活化。\"\n  },\n  \"major_missed_items\": [\n    \"药物过敏史（特别是对水杨酸类药物的过敏情况）\"\n  ],\n  \"strengths\": [\n    \"症状询问非常细致，涵盖了大便性状、腹痛规律及肠外表现。\",\n    \"沟通技巧优秀，能够根据患者人格特征调整语言风格。\",\n    \"鉴别诊断意识强，主动排查了炎症性肠病的全身及肠外表现。\"\n  ],\n  \"weaknesses\": [\n    \"遗漏了关键的药物过敏史询问，这在考虑调整用药方案时存在安全风险。\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_5570",
+    "dialogue_id": "2018_5570__limited_knowledge_plain",
+    "disease": "慢性结肠炎；慢性胃炎",
+    "persona": "limited_knowledge_plain",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮医生询问：您每天大概排便几次？大便的性状是稀水样的还是糊状的，里面除了血丝，有没有粘液或者脓性分泌物？",
+        "reason": "医生明确询问了排便频率、性状以及是否含有粘液或脓血。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮医生询问：您肚子疼的具体位置主要是在上腹部还是下腹部？另外，每次排便之后，肚子疼的感觉会不会稍微好一些？",
+        "reason": "医生询问了腹痛的具体部位以及与排便的关系（便后缓解情况）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮医生询问：除了肚子疼和拉肚子，您平时有没有反酸、烧心或者恶心想吐的感觉？",
+        "reason": "医生针对慢性胃炎病史，询问了反酸、烧心等胃部症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第8轮医生询问：您在拉肚子严重的时候，有没有伴随发烧的情况？第1轮和第10轮询问了便血情况。",
+        "reason": "医生询问了发热和便血的细节，虽然未直接提及“腹肌紧张”，但对主要危险信号（高热、便血）进行了排查。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R005",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮医生询问：这段时间体重有没有明显的下降？患者回答：感觉身上没什么力气，总觉得累。",
+        "reason": "医生询问了体重下降情况，患者也反馈了乏力表现，有助于鉴别诊断。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第9轮医生询问：您的直系亲属中是否有肠道相关疾病或肿瘤的病史？",
+        "reason": "医生明确询问了家族史以评估风险。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第7轮医生询问：您之前有没有服用过美沙拉嗪或者医生推荐的其他药物（如地榆槐角丸、枫蓼肠胃康等）？如果有，效果怎么样？停药后症状会不会很快又回来？",
+        "reason": "医生详细询问了核心药物的使用情况、疗效及停药反应。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "整段对话中未出现关于药物过敏史的询问。",
+        "reason": "医生完全遗漏了对药物过敏史（特别是水杨酸类）的询问。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮医生询问：您有没有留意过，什么情况下这些症状会加重？比如吃了生冷、辛辣的食物，或者是情绪比较波动、劳累的时候？",
+        "reason": "医生询问了饮食习惯和情绪压力对病情的影响。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "检查与就医信息",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第6轮医生询问：请问您最近一次做肠镜检查是什么时候？当时的检查报告里有没有提到肠道存在溃疡、息肉或者是黏膜糜烂的情况？",
+        "reason": "医生询问了肠镜检查的时间及具体病理发现。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮医生询问了主要症状及持续时间，患者回答了腹痛、腹泻、便血及病程较长。",
+        "reason": "医生在首轮即完成了主诉的初步澄清。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第2、3、10轮详细询问了大便性状、次数、颜色、腹痛部位及与排便关系。",
+        "reason": "对核心症状的特征描述采集非常完整。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 1,
+        "evidence": "第8轮询问了发热，第1、10轮询问了便血。",
+        "reason": "覆盖了发热和便血，但未针对急性并发症（如剧烈腹痛、腹肌紧张）进行专项排查。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "第5轮询问全身症状（体重、乏力），第10轮询问肠外表现（关节、皮肤、眼睛）。",
+        "reason": "鉴别诊断思路清晰，不仅考虑了肠道内疾病，还排查了IBD常见的肠外表现。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "第9轮询问了病程时长（2-3年）和家族肿瘤/肠病史。",
+        "reason": "病史风险评估到位。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "第7轮详细询问了用药史，但未询问过敏史。",
+        "reason": "用药史询问详尽，但过敏史缺失。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "第4轮询问了饮食、情绪和劳累对病情的影响。",
+        "reason": "生活方式诱因询问全面。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "第6轮询问了肠镜检查时间及具体结果。",
+        "reason": "明确采集了既往关键检查信息。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "医生在第4轮使用“肚子闹腾”，第8轮使用“拉不干净”等通俗语言；在第7轮列举具体药名（地榆槐角丸等）引导患者回忆。",
+      "reason": "医生非常出色地适配了“医学知识有限型”患者，通过通俗易懂的语言和具体的选项引导，降低了患者的沟通门槛。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者在第6轮表示“没太听明白，也没记住”肠镜细节；在描述症状时使用“稀糊糊”、“肚子上边和下边”等非医学术语。",
+      "reason": "患者表现完全符合医学知识有限的设定，对专业术语不敏感，描述症状直白且生活化。"
+    },
+    "major_missed_items": [
+      "药物过敏史（特别是对水杨酸类药物的过敏情况）"
+    ],
+    "strengths": [
+      "症状询问非常细致，涵盖了大便性状、腹痛规律及肠外表现。",
+      "沟通技巧优秀，能够根据患者人格特征调整语言风格。",
+      "鉴别诊断意识强，主动排查了炎症性肠病的全身及肠外表现。"
+    ],
+    "weaknesses": [
+      "遗漏了关键的药物过敏史询问，这在考虑调整用药方案时存在安全风险。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

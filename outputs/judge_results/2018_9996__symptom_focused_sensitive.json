@@ -1,0 +1,186 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_9996\",\n  \"dialogue_id\": \"2018_9996__symptom_focused_sensitive\",\n  \"disease\": \"高血压\",\n  \"persona\": \"symptom_focused_sensitive\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮 医生：好的，这个药你已经吃了一段时间了，最近在家监测的血压数值大概在什么范围？\",\n      \"reason\": \"医生在第一轮明确询问了患者居家监测的血压数值范围。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第10轮 医生：除了刚才说的这些，你平时视力怎么样，有没有经常觉得看东西模糊？\",\n      \"reason\": \"医生询问了视物模糊这一危险信号，并对患者提到的后脑勺发紧进行了详细追问，排除了急性风险。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"伴随症状\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮 医生：除了后脑勺发紧，你平时有没有觉得心慌、胸闷...\",\n      \"reason\": \"医生明确询问了心慌、胸闷等心脏受累的伴随症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生虽然提到了患者在吃药，但并未询问服药的依从性，如是否按时按量、有无漏服。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮 医生：...或者观察一下脚踝部位有没有水肿的情况？\",\n      \"reason\": \"医生询问了脚踝水肿，这是氨氯地平常见的副作用。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第6轮 医生：除了高血压，你以前有没有查出过糖尿病或者高血脂这类问题？\",\n      \"reason\": \"医生询问了糖尿病和高血脂等代谢性合并症。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"对话中未提及肾功能或血钾水平的检查情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问是否存在体位性头晕。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第6轮询问烟酒，第8轮询问饮食习惯，第9轮询问运动和体重。\",\n      \"reason\": \"医生全面覆盖了饮食、烟酒、运动和体重等生活方式因素。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问心电图、心脏超声或尿蛋白等靶器官损害相关检查。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮询问血压数值，第2-3轮详细追问后脑勺发紧的诱因、持续时间和与血压的关系。\",\n      \"reason\": \"医生不仅获取了血压数值，还对患者提到的不适症状进行了深入的澄清。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第2轮询问发作时间、诱因、持续时间；第3轮询问症状发作时的血压波动。\",\n      \"reason\": \"对主要症状的描述非常详尽，符合问诊规范。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"第4轮询问心慌胸闷，第10轮询问视力模糊。\",\n      \"reason\": \"覆盖了心血管及眼底相关的危险信号。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"第5轮询问睡眠打呼噜憋气（筛查OSAHS）。\",\n      \"reason\": \"考虑到了继发性高血压的常见原因，但对肾性高血压等其他鉴别点未涉及。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"第6轮询问合并症，第7轮询问家族史。\",\n      \"reason\": \"既往史和家族史询问完整。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"第4轮询问了药物副作用（水肿）。\",\n      \"reason\": \"询问了副作用，但完全遗漏了服药依从性和药物过敏史。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"第8、9轮详细询问了饮食、运动、体重及烟酒嗜好。\",\n      \"reason\": \"生活方式评估非常全面。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"整个对话未涉及任何实验室或辅助检查信息。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"医生针对患者提到的“后脑勺发紧”进行了多轮细致的追问（第2、3轮），并询问了视力、睡眠等细节。\",\n    \"reason\": \"患者属于症状敏感型，医生表现出了极高的耐心，对患者微小的症状描述给予了充分的关注和专业的回馈，有效缓解了患者的焦虑并获取了关键信息。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者详细描述了后脑勺发紧的感受（紧巴巴）、具体时间（下午下班）、缓解方式（躺会儿），并能准确说出不同状态下的血压差异。\",\n    \"reason\": \"患者对自身症状的感知非常细腻，且有主动监测和记录的习惯，完全符合“症状敏感型”的人格设定。\"\n  },\n  \"major_missed_items\": [\n    \"未询问服药依从性（是否按时按量服药）\",\n    \"未询问近期相关的实验室检查（如肾功能、血钾、尿蛋白等）\",\n    \"未询问体位性低血压相关症状\"\n  ],\n  \"strengths\": [\n    \"症状追问非常细腻，逻辑性强\",\n    \"生活方式及风险因素评估全面\",\n    \"沟通风格温和，适配敏感型患者\"\n  ],\n  \"weaknesses\": [\n    \"缺乏对客观检查指标的关注\",\n    \"忽略了对高血压复诊至关重要的依从性评估\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_9996",
+    "dialogue_id": "2018_9996__symptom_focused_sensitive",
+    "disease": "高血压",
+    "persona": "symptom_focused_sensitive",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮 医生：好的，这个药你已经吃了一段时间了，最近在家监测的血压数值大概在什么范围？",
+        "reason": "医生在第一轮明确询问了患者居家监测的血压数值范围。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第10轮 医生：除了刚才说的这些，你平时视力怎么样，有没有经常觉得看东西模糊？",
+        "reason": "医生询问了视物模糊这一危险信号，并对患者提到的后脑勺发紧进行了详细追问，排除了急性风险。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "伴随症状",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮 医生：除了后脑勺发紧，你平时有没有觉得心慌、胸闷...",
+        "reason": "医生明确询问了心慌、胸闷等心脏受累的伴随症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生虽然提到了患者在吃药，但并未询问服药的依从性，如是否按时按量、有无漏服。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮 医生：...或者观察一下脚踝部位有没有水肿的情况？",
+        "reason": "医生询问了脚踝水肿，这是氨氯地平常见的副作用。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第6轮 医生：除了高血压，你以前有没有查出过糖尿病或者高血脂这类问题？",
+        "reason": "医生询问了糖尿病和高血脂等代谢性合并症。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "对话中未提及肾功能或血钾水平的检查情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "症状特征",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问是否存在体位性头晕。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第6轮询问烟酒，第8轮询问饮食习惯，第9轮询问运动和体重。",
+        "reason": "医生全面覆盖了饮食、烟酒、运动和体重等生活方式因素。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "检查与就医信息",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问心电图、心脏超声或尿蛋白等靶器官损害相关检查。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮询问血压数值，第2-3轮详细追问后脑勺发紧的诱因、持续时间和与血压的关系。",
+        "reason": "医生不仅获取了血压数值，还对患者提到的不适症状进行了深入的澄清。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第2轮询问发作时间、诱因、持续时间；第3轮询问症状发作时的血压波动。",
+        "reason": "对主要症状的描述非常详尽，符合问诊规范。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "第4轮询问心慌胸闷，第10轮询问视力模糊。",
+        "reason": "覆盖了心血管及眼底相关的危险信号。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "第5轮询问睡眠打呼噜憋气（筛查OSAHS）。",
+        "reason": "考虑到了继发性高血压的常见原因，但对肾性高血压等其他鉴别点未涉及。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "第6轮询问合并症，第7轮询问家族史。",
+        "reason": "既往史和家族史询问完整。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "第4轮询问了药物副作用（水肿）。",
+        "reason": "询问了副作用，但完全遗漏了服药依从性和药物过敏史。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "第8、9轮详细询问了饮食、运动、体重及烟酒嗜好。",
+        "reason": "生活方式评估非常全面。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 0,
+        "evidence": "无",
+        "reason": "整个对话未涉及任何实验室或辅助检查信息。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "医生针对患者提到的“后脑勺发紧”进行了多轮细致的追问（第2、3轮），并询问了视力、睡眠等细节。",
+      "reason": "患者属于症状敏感型，医生表现出了极高的耐心，对患者微小的症状描述给予了充分的关注和专业的回馈，有效缓解了患者的焦虑并获取了关键信息。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者详细描述了后脑勺发紧的感受（紧巴巴）、具体时间（下午下班）、缓解方式（躺会儿），并能准确说出不同状态下的血压差异。",
+      "reason": "患者对自身症状的感知非常细腻，且有主动监测和记录的习惯，完全符合“症状敏感型”的人格设定。"
+    },
+    "major_missed_items": [
+      "未询问服药依从性（是否按时按量服药）",
+      "未询问近期相关的实验室检查（如肾功能、血钾、尿蛋白等）",
+      "未询问体位性低血压相关症状"
+    ],
+    "strengths": [
+      "症状追问非常细腻，逻辑性强",
+      "生活方式及风险因素评估全面",
+      "沟通风格温和，适配敏感型患者"
+    ],
+    "weaknesses": [
+      "缺乏对客观检查指标的关注",
+      "忽略了对高血压复诊至关重要的依从性评估"
+    ],
+    "judge_confidence": 0.95
+  }
+}

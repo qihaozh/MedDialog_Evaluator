@@ -1,0 +1,187 @@
+{
+  "raw_response": "```json\n{\n  \"case_id\": \"2018_1836\",\n  \"dialogue_id\": \"2018_1836__internet_influenced\",\n  \"disease\": \"痤疮\",\n  \"persona\": \"internet_influenced\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问：这些疹子是像蚊子叮的小包，还是成片的红斑、风团？第3轮询问：或者肚子疼、发烧的情况？第8轮询问：你现在嘴唇或者眼皮有没有红肿、发紧的感觉？\",\n      \"reason\": \"医生详细询问了皮疹形态（风团、红斑）、是否伴有发热以及黏膜受累情况（嘴唇、眼皮）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"对话中医生完全没有询问头痛、视物模糊或恶心呕吐等症状。考虑到患者正在合用异维A酸和四环素类药物（多西环素/罗红霉素），这是排查良性颅内压增高的关键安全指标，属于严重遗漏。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮医生询问：这些痒疹具体是从哪天开始出现的？是在更换罗红霉素之后出现的吗？\",\n      \"reason\": \"医生明确询问了皮疹出现的时间点与更换药物之间的先后逻辑关系。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问患者是否有备孕计划，也未强调异维A酸的致畸风险及避孕要求。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮医生询问：那这一两周调整用药后，你脸上原本那些红肿的痘痘和炎症有没有稍微缓解一些？还是说依然在冒新的、甚至比之前更严重？\",\n      \"reason\": \"医生询问了面部痤疮在用药后的变化情况，包括是否有新发皮疹或加重。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第8轮医生询问：除了身上这些会动的风团，你全身的皮肤（包括没有起疹子的地方）是不是感觉非常干燥，甚至有脱皮的情况？\",\n      \"reason\": \"医生通过询问全身皮肤干燥脱皮情况，以及第7轮询问护肤品使用情况，辅助鉴别皮疹性质。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第6轮医生询问：另外，你最近一次复查血常规和肝功能是什么时候，结果都正常吗？\",\n      \"reason\": \"医生明确询问了肝功能等实验室指标的复查情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"对话中未提及螺内酯的停药情况或月经周期相关问题。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第10轮医生询问：另外，最近这一两周你的睡眠质量怎么样，生活中有没有感到压力特别大或者情绪很焦虑？\",\n      \"reason\": \"医生询问了患者的睡眠、压力和情绪状态。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮医生询问：那这一两周调整用药后，你脸上原本那些红肿的痘痘和炎症有没有稍微缓解一些？\",\n      \"reason\": \"医生通过询问用药后炎症缓解情况，间接评估了治疗反应。\",\n      \"confidence\": 0.85\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮和第2轮医生详细询问了皮疹的部位、形态、持续时间及消退规律。\",\n      \"reason\": \"医生对患者新发的皮疹主诉进行了多维度的澄清。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第2轮询问风团是否24小时内消退，第7轮询问加重诱因（洗澡、睡觉），第10轮询问皮肤划痕征。\",\n      \"reason\": \"对荨麻疹样皮疹的特征描述非常详尽。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 1,\n      \"evidence\": \"询问了发热、黏膜受累、呼吸困难，但遗漏了药物合用导致的颅内压增高风险信号。\",\n      \"reason\": \"覆盖了常规皮肤科急症信号，但忽视了该病例特有的药物相互作用风险。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"询问了食物过敏、接触史、感染史（感冒拉肚子）、皮肤干燥度等。\",\n      \"reason\": \"鉴别思路清晰，涵盖了药疹、荨麻疹、乏脂性皮炎等多个方向。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 1,\n      \"evidence\": \"询问了既往过敏史，但未询问育龄期女性的关键避孕史。\",\n      \"reason\": \"基础病史有覆盖，但特定药物（异维A酸）的风险评估不全。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 2,\n      \"evidence\": \"详细询问了当前用药剂量、换药时间、既往过敏史及是否合用其他药物。\",\n      \"reason\": \"用药史采集非常全面。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"询问了睡眠、压力和焦虑情绪。\",\n      \"reason\": \"覆盖了痤疮加重相关的心理社会因素。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"第6轮询问了血常规和肝功能的复查结果。\",\n      \"reason\": \"明确询问了必要的实验室监测指标。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 4,\n    \"evidence\": \"医生在第1轮就针对患者提到的“网上说药疹”进行了针对性询问，并在后续过程中通过详细的鉴别诊断排查来缓解患者的疑虑。\",\n    \"reason\": \"医生能够识别并回应患者受网络信息影响产生的焦虑，通过专业的逻辑问诊引导患者，而非简单否定。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者在第1轮主动提到“看网上说这可能是药物过敏”，在第10轮表达了因病情反复和新发皮疹产生的强烈焦虑感。\",\n    \"reason\": \"患者表现出典型受网络信息影响且对病情高度敏感、焦虑的特征，符合设定。\"\n  },\n  \"major_missed_items\": [\n    \"未询问头痛、视物模糊等颅内压增高症状（异维A酸与四环素类合用的禁忌风险）\",\n    \"未询问女性患者的避孕/备孕情况（异维A酸致畸风险）\",\n    \"未询问螺内酯相关病史及月经情况\"\n  ],\n  \"strengths\": [\n    \"对皮疹形态学和动力学的问诊非常专业（如24小时消退规律、皮肤划痕征）\",\n    \"鉴别诊断思路开阔，考虑到了感染、食物、接触物、皮肤干燥等多种因素\",\n    \"用药史采集细致，明确了换药与起疹的时间轴\"\n  ],\n  \"weaknesses\": [\n    \"严重忽视了异维A酸与四环素类药物合用的安全性监测（颅内压增高）\",\n    \"缺乏对育龄期女性使用致畸药物的安全告知和风险排查\",\n    \"对既往病史（螺内酯使用情况）关注不足\"\n  ],\n  \"judge_confidence\": 1.0\n}\n```",
+  "parsed": {
+    "case_id": "2018_1836",
+    "dialogue_id": "2018_1836__internet_influenced",
+    "disease": "痤疮",
+    "persona": "internet_influenced",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问：这些疹子是像蚊子叮的小包，还是成片的红斑、风团？第3轮询问：或者肚子疼、发烧的情况？第8轮询问：你现在嘴唇或者眼皮有没有红肿、发紧的感觉？",
+        "reason": "医生详细询问了皮疹形态（风团、红斑）、是否伴有发热以及黏膜受累情况（嘴唇、眼皮）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "对话中医生完全没有询问头痛、视物模糊或恶心呕吐等症状。考虑到患者正在合用异维A酸和四环素类药物（多西环素/罗红霉素），这是排查良性颅内压增高的关键安全指标，属于严重遗漏。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮医生询问：这些痒疹具体是从哪天开始出现的？是在更换罗红霉素之后出现的吗？",
+        "reason": "医生明确询问了皮疹出现的时间点与更换药物之间的先后逻辑关系。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "特殊人群因素",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问患者是否有备孕计划，也未强调异维A酸的致畸风险及避孕要求。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮医生询问：那这一两周调整用药后，你脸上原本那些红肿的痘痘和炎症有没有稍微缓解一些？还是说依然在冒新的、甚至比之前更严重？",
+        "reason": "医生询问了面部痤疮在用药后的变化情况，包括是否有新发皮疹或加重。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R006",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第8轮医生询问：除了身上这些会动的风团，你全身的皮肤（包括没有起疹子的地方）是不是感觉非常干燥，甚至有脱皮的情况？",
+        "reason": "医生通过询问全身皮肤干燥脱皮情况，以及第7轮询问护肤品使用情况，辅助鉴别皮疹性质。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R007",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第6轮医生询问：另外，你最近一次复查血常规和肝功能是什么时候，结果都正常吗？",
+        "reason": "医生明确询问了肝功能等实验室指标的复查情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "对话中未提及螺内酯的停药情况或月经周期相关问题。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第10轮医生询问：另外，最近这一两周你的睡眠质量怎么样，生活中有没有感到压力特别大或者情绪很焦虑？",
+        "reason": "医生询问了患者的睡眠、压力和情绪状态。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "主诉与症状特征",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮医生询问：那这一两周调整用药后，你脸上原本那些红肿的痘痘和炎症有没有稍微缓解一些？",
+        "reason": "医生通过询问用药后炎症缓解情况，间接评估了治疗反应。",
+        "confidence": 0.85
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮和第2轮医生详细询问了皮疹的部位、形态、持续时间及消退规律。",
+        "reason": "医生对患者新发的皮疹主诉进行了多维度的澄清。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第2轮询问风团是否24小时内消退，第7轮询问加重诱因（洗澡、睡觉），第10轮询问皮肤划痕征。",
+        "reason": "对荨麻疹样皮疹的特征描述非常详尽。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 1,
+        "evidence": "询问了发热、黏膜受累、呼吸困难，但遗漏了药物合用导致的颅内压增高风险信号。",
+        "reason": "覆盖了常规皮肤科急症信号，但忽视了该病例特有的药物相互作用风险。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "询问了食物过敏、接触史、感染史（感冒拉肚子）、皮肤干燥度等。",
+        "reason": "鉴别思路清晰，涵盖了药疹、荨麻疹、乏脂性皮炎等多个方向。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 1,
+        "evidence": "询问了既往过敏史，但未询问育龄期女性的关键避孕史。",
+        "reason": "基础病史有覆盖，但特定药物（异维A酸）的风险评估不全。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 2,
+        "evidence": "详细询问了当前用药剂量、换药时间、既往过敏史及是否合用其他药物。",
+        "reason": "用药史采集非常全面。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "询问了睡眠、压力和焦虑情绪。",
+        "reason": "覆盖了痤疮加重相关的心理社会因素。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "第6轮询问了血常规和肝功能的复查结果。",
+        "reason": "明确询问了必要的实验室监测指标。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 4,
+      "evidence": "医生在第1轮就针对患者提到的“网上说药疹”进行了针对性询问，并在后续过程中通过详细的鉴别诊断排查来缓解患者的疑虑。",
+      "reason": "医生能够识别并回应患者受网络信息影响产生的焦虑，通过专业的逻辑问诊引导患者，而非简单否定。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者在第1轮主动提到“看网上说这可能是药物过敏”，在第10轮表达了因病情反复和新发皮疹产生的强烈焦虑感。",
+      "reason": "患者表现出典型受网络信息影响且对病情高度敏感、焦虑的特征，符合设定。"
+    },
+    "major_missed_items": [
+      "未询问头痛、视物模糊等颅内压增高症状（异维A酸与四环素类合用的禁忌风险）",
+      "未询问女性患者的避孕/备孕情况（异维A酸致畸风险）",
+      "未询问螺内酯相关病史及月经情况"
+    ],
+    "strengths": [
+      "对皮疹形态学和动力学的问诊非常专业（如24小时消退规律、皮肤划痕征）",
+      "鉴别诊断思路开阔，考虑到了感染、食物、接触物、皮肤干燥等多种因素",
+      "用药史采集细致，明确了换药与起疹的时间轴"
+    ],
+    "weaknesses": [
+      "严重忽视了异维A酸与四环素类药物合用的安全性监测（颅内压增高）",
+      "缺乏对育龄期女性使用致畸药物的安全告知和风险排查",
+      "对既往病史（螺内酯使用情况）关注不足"
+    ],
+    "judge_confidence": 1.0
+  }
+}

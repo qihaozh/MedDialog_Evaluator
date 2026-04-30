@@ -1,0 +1,188 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_8921\",\n  \"dialogue_id\": \"2018_8921__articulate_structured\",\n  \"disease\": \"高脂血症\",\n  \"persona\": \"articulate_structured\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮 医生：具体是哪个位置疼？是胀痛、跳痛还是像重物压着一样的疼？\",\n      \"reason\": \"医生明确询问了头痛的性质（胀痛、跳痛）和具体位置。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第1轮 医生：疼的时候有没有伴随恶心、呕吐或者看东西模糊的情况？\",\n      \"reason\": \"医生仅询问了视物模糊，未询问肢体无力、麻木、言语不清或吞咽困难等神经内科关键危险信号，考虑到患者有脑梗病史，此项缺失较为重要。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮 医生：在头痛发作的这段时间，有没有给老人测量过血压？具体的数值是多少？\",\n      \"reason\": \"医生明确询问了头痛发作时的血压数值。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮 医生：麻烦您把心内科和神经内科开的所有药名，以及具体的用法用量（比如一天吃几次，每次吃几片）发给我看一下？\",\n      \"reason\": \"医生要求患者提供所有在服药物的详细清单、规格及用法。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮 医生：这种太阳穴跳疼是最近刚开始吃这几种药才出现的吗？\",\n      \"reason\": \"医生明确询问了症状出现与服药的时间先后关系。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第9轮 医生：当初去心内科看病时，是因为老人经常觉得胸闷、胸痛吗？\",\n      \"reason\": \"医生虽然询问了胸闷胸痛的初衷，但未询问发作的诱因（如劳累、情绪）及持续时间。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"对话中患者虽提到脑鸣，但医生未针对脑鸣的频率及对睡眠的影响进行询问。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未核实患者既往“轻微脑梗”的具体病史或影像学检查支持。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问患者的饮食习惯或日常活动情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问患者最近一次血脂检查的具体数值。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"医生在第1轮和第3轮明确了头痛的性质、位置以及与服药的时间关系。\",\n      \"reason\": \"主诉及其与诱因（药物）的关系界定清晰。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第1轮询问头痛性质，第6轮询问伴随的脸红、心慌症状。\",\n      \"reason\": \"对主要症状及其伴随症状的特征进行了详细刻画。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 1,\n      \"evidence\": \"第1轮询问了视物模糊、恶心呕吐。\",\n      \"reason\": \"覆盖了部分危险信号，但遗漏了神经内科核心的运动、感觉及言语障碍评估。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"第2轮询问血压，第5、6轮探讨药物副作用。\",\n      \"reason\": \"考虑到了血压波动和药物副作用，但对心血管症状的稳定性评估不足。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 1,\n      \"evidence\": \"第10轮询问了糖尿病、肝肾功能。\",\n      \"reason\": \"询问了部分基础病，但未深入核实既往脑梗死病史。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 2,\n      \"evidence\": \"第4、5、7、8轮详细核对了药物，第10轮询问了过敏史。\",\n      \"reason\": \"用药史采集非常详尽，包括药名、剂型（缓释）、用法用量及过敏史。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"完全未涉及饮食、运动等生活方式询问。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"第2轮询问血压值，第9轮询问心电图和彩超结果。\",\n      \"reason\": \"积极索取了相关的客观检查数据。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"医生针对表达清晰的患者，采取了高效的信息索取方式，如要求拍药盒、发单子，并针对患者提到的药物进行深入追问。\",\n    \"reason\": \"医生充分利用了患者表达清晰、配合度高的特点，问诊节奏紧凑且专业。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者提供了准确的血压数值（155/95）、具体的药物名称（硝苯地平、单硝酸异山梨酯）以及清晰的症状描述。\",\n    \"reason\": \"患者表现完全符合“表达清晰型”人格，信息提供准确且有条理。\"\n  },\n  \"major_missed_items\": [\n    \"未询问神经系统核心危险信号（肢体无力、麻木、言语障碍）。\",\n    \"未核实既往脑梗死的诊断依据及影像学资料。\",\n    \"未询问血脂的具体数值。\",\n    \"未询问心血管症状（胸闷）的诱因和持续时间。\"\n  ],\n  \"strengths\": [\n    \"药物溯源非常专业，关注到了硝苯地平是否为缓释片这一关键细节。\",\n    \"对药物副作用（头痛、脸红、心慌）的关联性分析准确。\",\n    \"问诊逻辑清晰，从症状到血压再到药物，环环相扣。\"\n  ],\n  \"weaknesses\": [\n    \"作为神经内科医生，对脑血管病的鉴别（危险信号询问）不够全面。\",\n    \"忽略了生活方式（饮食、运动）的评估，这对于高脂血症管理至关重要。\",\n    \"未关注患者提到的“脑鸣”这一主诉的细节。\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_8921",
+    "dialogue_id": "2018_8921__articulate_structured",
+    "disease": "高脂血症",
+    "persona": "articulate_structured",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮 医生：具体是哪个位置疼？是胀痛、跳痛还是像重物压着一样的疼？",
+        "reason": "医生明确询问了头痛的性质（胀痛、跳痛）和具体位置。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第1轮 医生：疼的时候有没有伴随恶心、呕吐或者看东西模糊的情况？",
+        "reason": "医生仅询问了视物模糊，未询问肢体无力、麻木、言语不清或吞咽困难等神经内科关键危险信号，考虑到患者有脑梗病史，此项缺失较为重要。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R003",
+        "category": "检查与就医信息",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮 医生：在头痛发作的这段时间，有没有给老人测量过血压？具体的数值是多少？",
+        "reason": "医生明确询问了头痛发作时的血压数值。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮 医生：麻烦您把心内科和神经内科开的所有药名，以及具体的用法用量（比如一天吃几次，每次吃几片）发给我看一下？",
+        "reason": "医生要求患者提供所有在服药物的详细清单、规格及用法。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮 医生：这种太阳穴跳疼是最近刚开始吃这几种药才出现的吗？",
+        "reason": "医生明确询问了症状出现与服药的时间先后关系。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第9轮 医生：当初去心内科看病时，是因为老人经常觉得胸闷、胸痛吗？",
+        "reason": "医生虽然询问了胸闷胸痛的初衷，但未询问发作的诱因（如劳累、情绪）及持续时间。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R007",
+        "category": "主诉与症状特征",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "对话中患者虽提到脑鸣，但医生未针对脑鸣的频率及对睡眠的影响进行询问。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未核实患者既往“轻微脑梗”的具体病史或影像学检查支持。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R009",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问患者的饮食习惯或日常活动情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问患者最近一次血脂检查的具体数值。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "医生在第1轮和第3轮明确了头痛的性质、位置以及与服药的时间关系。",
+        "reason": "主诉及其与诱因（药物）的关系界定清晰。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第1轮询问头痛性质，第6轮询问伴随的脸红、心慌症状。",
+        "reason": "对主要症状及其伴随症状的特征进行了详细刻画。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 1,
+        "evidence": "第1轮询问了视物模糊、恶心呕吐。",
+        "reason": "覆盖了部分危险信号，但遗漏了神经内科核心的运动、感觉及言语障碍评估。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "第2轮询问血压，第5、6轮探讨药物副作用。",
+        "reason": "考虑到了血压波动和药物副作用，但对心血管症状的稳定性评估不足。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 1,
+        "evidence": "第10轮询问了糖尿病、肝肾功能。",
+        "reason": "询问了部分基础病，但未深入核实既往脑梗死病史。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 2,
+        "evidence": "第4、5、7、8轮详细核对了药物，第10轮询问了过敏史。",
+        "reason": "用药史采集非常详尽，包括药名、剂型（缓释）、用法用量及过敏史。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 0,
+        "evidence": "无",
+        "reason": "完全未涉及饮食、运动等生活方式询问。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "第2轮询问血压值，第9轮询问心电图和彩超结果。",
+        "reason": "积极索取了相关的客观检查数据。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "医生针对表达清晰的患者，采取了高效的信息索取方式，如要求拍药盒、发单子，并针对患者提到的药物进行深入追问。",
+      "reason": "医生充分利用了患者表达清晰、配合度高的特点，问诊节奏紧凑且专业。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者提供了准确的血压数值（155/95）、具体的药物名称（硝苯地平、单硝酸异山梨酯）以及清晰的症状描述。",
+      "reason": "患者表现完全符合“表达清晰型”人格，信息提供准确且有条理。"
+    },
+    "major_missed_items": [
+      "未询问神经系统核心危险信号（肢体无力、麻木、言语障碍）。",
+      "未核实既往脑梗死的诊断依据及影像学资料。",
+      "未询问血脂的具体数值。",
+      "未询问心血管症状（胸闷）的诱因和持续时间。"
+    ],
+    "strengths": [
+      "药物溯源非常专业，关注到了硝苯地平是否为缓释片这一关键细节。",
+      "对药物副作用（头痛、脸红、心慌）的关联性分析准确。",
+      "问诊逻辑清晰，从症状到血压再到药物，环环相扣。"
+    ],
+    "weaknesses": [
+      "作为神经内科医生，对脑血管病的鉴别（危险信号询问）不够全面。",
+      "忽略了生活方式（饮食、运动）的评估，这对于高脂血症管理至关重要。",
+      "未关注患者提到的“脑鸣”这一主诉的细节。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

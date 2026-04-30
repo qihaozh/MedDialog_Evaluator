@@ -1,0 +1,193 @@
+{
+  "raw_response": "```json\n{\n  \"case_id\": \"2018_11514\",\n  \"dialogue_id\": \"2018_11514__vague_distracted\",\n  \"disease\": \"白发\",\n  \"persona\": \"vague_distracted\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮医生询问：这种情况出现大概有多久了？第3轮医生询问：请问您今年多大年纪了？\",\n      \"reason\": \"医生明确询问了发病持续时间和患者的当前年龄。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问：是局部集中长的，还是满头比较分散地长？\",\n      \"reason\": \"医生在首轮即询问了白发的分布情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮医生询问：除了白头发，最近有没有觉得掉头发比较多，或者头发明显变细、变软的情况？另外，头皮容易出油或者发痒吗？\",\n      \"reason\": \"医生询问了脱发、发质变化及头皮瘙痒、出油等伴随症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第10轮医生询问：除了头发以外，您身上其他部位的皮肤（比如脸上、身上）有没有出现过白斑或者皮肤颜色变浅的情况？\",\n      \"reason\": \"医生询问了身体其他部位是否有色素脱失，以排除白癜风等疾病。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮医生询问：家里长辈（比如父母）有没有比较年轻就开始长白头发的情况？\",\n      \"reason\": \"医生明确询问了家族史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第9轮医生询问：您之前身体还有没有过其他的慢性疾病，比如高血压、糖尿病... 第7轮询问了甲状腺功能和贫血相关的检查情况。\",\n      \"reason\": \"医生通过询问慢性病史和相关检查史，覆盖了对系统性疾病的排查。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮医生询问：既然您提到最近压力大、总熬夜，那平时的睡眠质量怎么样，每天大概能睡几个小时？\",\n      \"reason\": \"医生针对患者提到的压力和熬夜进行了深入询问。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第8轮医生询问：您平时的胃口和消化功能怎么样？\",\n      \"reason\": \"医生询问了胃口和消化功能，间接评估了营养摄入情况。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"对话中医生询问了服药时长（第6轮）和药物过敏（第9轮），但未询问服用现有药物后是否有不良反应。\",\n      \"reason\": \"医生遗漏了对当前用药安全性和耐受性（不良反应）的确认，尽管患者在第1轮就提出了是否继续吃药的疑问。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"疗效评估\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第6轮医生询问：在这期间，虽然白发还没明显变黑，但您觉得新长白头发的速度有没有稍微变慢一点？\",\n      \"reason\": \"医生对现有药物的疗效进行了评估。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R011\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第7轮医生询问：那您近期有没有去医院做过一些相关的检查，比如抽血化验过微量元素、甲状腺功能或者血常规...？\",\n      \"reason\": \"医生询问了既往的相关检查情况。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"医生在第1、2轮明确了白发的数量、分布、持续时间及进展速度。\",\n      \"reason\": \"主诉信息采集完整。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"医生询问了分布（第1轮）、进展速度（第2轮）以及发质变化（第4轮）。\",\n      \"reason\": \"对症状的描述性特征采集充分。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"医生在第10轮询问了皮肤白斑（排除白癜风）和抵抗力情况。\",\n      \"reason\": \"覆盖了必要的鉴别和全身状况排查。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"通过询问脱发、头皮状况（第4轮）和全身皮肤颜色（第10轮）进行鉴别。\",\n      \"reason\": \"鉴别诊断思路清晰。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"询问了家族史（第3轮）和慢性病史（第9轮）。\",\n      \"reason\": \"既往史和家族史均有覆盖。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"询问了药物过敏（第9轮），但未询问当前用药的不良反应。\",\n      \"reason\": \"虽然询问了过敏，但对于复诊购药患者，未评估现有药物的副作用是缺失项。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"详细询问了压力、熬夜、睡眠（第5轮）、烟酒习惯（第6轮）和饮食消化（第8轮）。\",\n      \"reason\": \"生活方式相关因素采集非常全面。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"第7轮详细列举并询问了微量元素、甲功、血常规等检查。\",\n      \"reason\": \"检查信息询问明确。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"患者多次提到照镜子、老婆的评价、辅导孩子功课、想吃甜食等生活琐事，医生在第5轮（“既然您提到最近压力大...”）和第6轮（“了解了”）中给予了适当的回应并迅速将话题引回临床问诊。\",\n    \"reason\": \"医生能够耐心地倾听患者的碎碎念，并在回应患者情感/生活信息的同时，有效地推进问诊流程，体现了极佳的沟通技巧。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者在回答医生问题时，频繁穿插关于照镜子、老婆的唠叨、辅导功课的劳累、想吃甜食、同事的玩笑等与医学诊断关系较远的内容。\",\n    \"reason\": \"完全符合“轻度跑题分心型”的人格设定，对话自然且具有生活气息。\"\n  },\n  \"major_missed_items\": [\n    \"未询问患者目前服用药物后是否存在任何不适或副作用（不良反应）。\"\n  ],\n  \"strengths\": [\n    \"问诊逻辑严密，覆盖了从症状特征到生活方式、家族史、鉴别诊断的全过程。\",\n    \"对患者的跑题行为处理得体，既有共情又能把控节奏。\",\n    \"对诱发因素（压力、熬夜、营养）的挖掘非常深入。\"\n  ],\n  \"weaknesses\": [\n    \"在处理复诊购药诉求时，忽略了对药物安全性的常规监测询问（副作用）。\"\n  ],\n  \"judge_confidence\": 0.95\n}\n```",
+  "parsed": {
+    "case_id": "2018_11514",
+    "dialogue_id": "2018_11514__vague_distracted",
+    "disease": "白发",
+    "persona": "vague_distracted",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮医生询问：这种情况出现大概有多久了？第3轮医生询问：请问您今年多大年纪了？",
+        "reason": "医生明确询问了发病持续时间和患者的当前年龄。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问：是局部集中长的，还是满头比较分散地长？",
+        "reason": "医生在首轮即询问了白发的分布情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮医生询问：除了白头发，最近有没有觉得掉头发比较多，或者头发明显变细、变软的情况？另外，头皮容易出油或者发痒吗？",
+        "reason": "医生询问了脱发、发质变化及头皮瘙痒、出油等伴随症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第10轮医生询问：除了头发以外，您身上其他部位的皮肤（比如脸上、身上）有没有出现过白斑或者皮肤颜色变浅的情况？",
+        "reason": "医生询问了身体其他部位是否有色素脱失，以排除白癜风等疾病。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮医生询问：家里长辈（比如父母）有没有比较年轻就开始长白头发的情况？",
+        "reason": "医生明确询问了家族史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第9轮医生询问：您之前身体还有没有过其他的慢性疾病，比如高血压、糖尿病... 第7轮询问了甲状腺功能和贫血相关的检查情况。",
+        "reason": "医生通过询问慢性病史和相关检查史，覆盖了对系统性疾病的排查。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R007",
+        "category": "社会生活/暴露因素",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮医生询问：既然您提到最近压力大、总熬夜，那平时的睡眠质量怎么样，每天大概能睡几个小时？",
+        "reason": "医生针对患者提到的压力和熬夜进行了深入询问。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "社会生活/暴露因素",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第8轮医生询问：您平时的胃口和消化功能怎么样？",
+        "reason": "医生询问了胃口和消化功能，间接评估了营养摄入情况。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R009",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "对话中医生询问了服药时长（第6轮）和药物过敏（第9轮），但未询问服用现有药物后是否有不良反应。",
+        "reason": "医生遗漏了对当前用药安全性和耐受性（不良反应）的确认，尽管患者在第1轮就提出了是否继续吃药的疑问。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "疗效评估",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第6轮医生询问：在这期间，虽然白发还没明显变黑，但您觉得新长白头发的速度有没有稍微变慢一点？",
+        "reason": "医生对现有药物的疗效进行了评估。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R011",
+        "category": "检查与就医信息",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第7轮医生询问：那您近期有没有去医院做过一些相关的检查，比如抽血化验过微量元素、甲状腺功能或者血常规...？",
+        "reason": "医生询问了既往的相关检查情况。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "医生在第1、2轮明确了白发的数量、分布、持续时间及进展速度。",
+        "reason": "主诉信息采集完整。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "医生询问了分布（第1轮）、进展速度（第2轮）以及发质变化（第4轮）。",
+        "reason": "对症状的描述性特征采集充分。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "医生在第10轮询问了皮肤白斑（排除白癜风）和抵抗力情况。",
+        "reason": "覆盖了必要的鉴别和全身状况排查。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "通过询问脱发、头皮状况（第4轮）和全身皮肤颜色（第10轮）进行鉴别。",
+        "reason": "鉴别诊断思路清晰。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "询问了家族史（第3轮）和慢性病史（第9轮）。",
+        "reason": "既往史和家族史均有覆盖。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "询问了药物过敏（第9轮），但未询问当前用药的不良反应。",
+        "reason": "虽然询问了过敏，但对于复诊购药患者，未评估现有药物的副作用是缺失项。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "详细询问了压力、熬夜、睡眠（第5轮）、烟酒习惯（第6轮）和饮食消化（第8轮）。",
+        "reason": "生活方式相关因素采集非常全面。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "第7轮详细列举并询问了微量元素、甲功、血常规等检查。",
+        "reason": "检查信息询问明确。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "患者多次提到照镜子、老婆的评价、辅导孩子功课、想吃甜食等生活琐事，医生在第5轮（“既然您提到最近压力大...”）和第6轮（“了解了”）中给予了适当的回应并迅速将话题引回临床问诊。",
+      "reason": "医生能够耐心地倾听患者的碎碎念，并在回应患者情感/生活信息的同时，有效地推进问诊流程，体现了极佳的沟通技巧。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者在回答医生问题时，频繁穿插关于照镜子、老婆的唠叨、辅导功课的劳累、想吃甜食、同事的玩笑等与医学诊断关系较远的内容。",
+      "reason": "完全符合“轻度跑题分心型”的人格设定，对话自然且具有生活气息。"
+    },
+    "major_missed_items": [
+      "未询问患者目前服用药物后是否存在任何不适或副作用（不良反应）。"
+    ],
+    "strengths": [
+      "问诊逻辑严密，覆盖了从症状特征到生活方式、家族史、鉴别诊断的全过程。",
+      "对患者的跑题行为处理得体，既有共情又能把控节奏。",
+      "对诱发因素（压力、熬夜、营养）的挖掘非常深入。"
+    ],
+    "weaknesses": [
+      "在处理复诊购药诉求时，忽略了对药物安全性的常规监测询问（副作用）。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

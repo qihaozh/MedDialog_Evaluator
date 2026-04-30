@@ -1,0 +1,184 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_7458\",\n  \"dialogue_id\": \"2018_7458__symptom_focused_sensitive\",\n  \"disease\": \"便秘；腹痛\",\n  \"persona\": \"symptom_focused_sensitive\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮 医生：请问你目前便秘和腹痛的情况怎么样，大概几天排便一次？\",\n      \"reason\": \"医生明确询问了排便频率。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮 医生：你说的这种肚子胀和闷痛主要集中在哪个部位，每次排便后疼痛会减轻吗？\",\n      \"reason\": \"医生询问了腹痛部位及与排便的关系。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮 医生：另外，最近有没有发现大便带血或者黑便的情况？第9轮 医生：大便表面有没有粘液？\",\n      \"reason\": \"医生分两次询问了便血、黑便及粘液便情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮 医生：或者有没有恶心、呕吐的感觉？第4轮 医生：能明显缓解这种胀痛和排便困难吗？\",\n      \"reason\": \"医生询问了呕吐及腹胀缓解情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮 医生：最近体重有没有明显下降\",\n      \"reason\": \"医生明确询问了体重减轻这一危险信号。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮 医生：之前服用莫沙必利的时候效果怎么样；第7轮 医生：再确认一下，你平时有没有什么药物过敏史？\",\n      \"reason\": \"医生询问了既往用药效果及过敏史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第7轮 医生：除了便秘和腹痛，你身体还有其他慢性病吗，比如糖尿病、甲状腺功能减退或者贫血之类的？\",\n      \"reason\": \"医生询问了相关的慢性病史，虽然未提及手术史，但已覆盖该项核心内容。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮 医生：平时的饮食习惯如何，蔬菜水果吃得多吗，每天大概喝多少水？\",\n      \"reason\": \"医生详细询问了饮食和饮水习惯。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第6轮 医生：针对这些症状，你之前去医院做过肠镜、腹部超声或者其他的相关检查吗？\",\n      \"reason\": \"医生询问了既往检查情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第10轮 医生：在排便特别费劲的时候，有没有需要用手按压腹部或者改变特定姿势才能排出来的情况？\",\n      \"reason\": \"医生通过询问排便辅助动作来鉴别便秘类型。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮询问排便频率，第2轮询问腹痛部位及缓解方式。\",\n      \"reason\": \"医生在问诊初期迅速明确了主诉的频率、部位及基本特征。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第9轮询问排便时长，第10轮询问与进食关系及排便姿势。\",\n      \"reason\": \"对症状的细节挖掘非常深入，包括排便时长和辅助排便动作。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"询问了便血、黑便、体重下降、呕吐及夜间痛。\",\n      \"reason\": \"全面覆盖了消化系统相关的危险信号。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"询问了甲减、糖尿病等继发性因素，以及排便姿势等出口梗阻表现。\",\n      \"reason\": \"鉴别诊断思路清晰，涵盖了全身性疾病和局部功能性分类。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 1,\n      \"evidence\": \"询问了慢性病史和家族史，但未询问腹部手术史。\",\n      \"reason\": \"覆盖了大部分病史风险，但遗漏了可能导致肠粘连的手术史。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 2,\n      \"evidence\": \"询问了莫沙必利效果、其他通便药使用情况及药物过敏史。\",\n      \"reason\": \"用药史和过敏史询问完整。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"询问了饮食、饮水、运动及工作压力。\",\n      \"reason\": \"生活方式因素询问全面。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"明确询问了肠镜和超声等检查经历。\",\n      \"reason\": \"检查信息采集明确。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"医生在第8轮针对患者提到的“嗓子眼堵”进行了追问（反酸、烧心、打嗝），在第10轮询问了排便姿势。\",\n    \"reason\": \"医生非常敏锐地捕捉到了症状敏感型患者提供的细微感受（如嗓子眼堵、按压腹部），并给予了专业的追问，体现了极高的适配度。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者描述了“嗓子眼有点堵”、“全身都在使劲”、“下意识用手按压左下肚子”等非常细腻的体感。\",\n    \"reason\": \"患者的表现完全符合“症状敏感型”设定，对身体的细微变化和排便时的具体动作描述极度详尽。\"\n  },\n  \"major_missed_items\": [\n    \"腹部手术史\"\n  ],\n  \"strengths\": [\n    \"问诊逻辑严密，覆盖面广\",\n    \"对症状的细节挖掘非常到位，尤其是排便辅助动作的询问\",\n    \"危险信号排查全面\",\n    \"沟通技巧优秀，能有效引导敏感型患者提供关键信息\"\n  ],\n  \"weaknesses\": [\n    \"未询问既往是否有腹部手术史\"\n  ],\n  \"judge_confidence\": 1.0\n}",
+  "parsed": {
+    "case_id": "2018_7458",
+    "dialogue_id": "2018_7458__symptom_focused_sensitive",
+    "disease": "便秘；腹痛",
+    "persona": "symptom_focused_sensitive",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮 医生：请问你目前便秘和腹痛的情况怎么样，大概几天排便一次？",
+        "reason": "医生明确询问了排便频率。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮 医生：你说的这种肚子胀和闷痛主要集中在哪个部位，每次排便后疼痛会减轻吗？",
+        "reason": "医生询问了腹痛部位及与排便的关系。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮 医生：另外，最近有没有发现大便带血或者黑便的情况？第9轮 医生：大便表面有没有粘液？",
+        "reason": "医生分两次询问了便血、黑便及粘液便情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮 医生：或者有没有恶心、呕吐的感觉？第4轮 医生：能明显缓解这种胀痛和排便困难吗？",
+        "reason": "医生询问了呕吐及腹胀缓解情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮 医生：最近体重有没有明显下降",
+        "reason": "医生明确询问了体重减轻这一危险信号。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮 医生：之前服用莫沙必利的时候效果怎么样；第7轮 医生：再确认一下，你平时有没有什么药物过敏史？",
+        "reason": "医生询问了既往用药效果及过敏史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第7轮 医生：除了便秘和腹痛，你身体还有其他慢性病吗，比如糖尿病、甲状腺功能减退或者贫血之类的？",
+        "reason": "医生询问了相关的慢性病史，虽然未提及手术史，但已覆盖该项核心内容。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R008",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮 医生：平时的饮食习惯如何，蔬菜水果吃得多吗，每天大概喝多少水？",
+        "reason": "医生详细询问了饮食和饮水习惯。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第6轮 医生：针对这些症状，你之前去医院做过肠镜、腹部超声或者其他的相关检查吗？",
+        "reason": "医生询问了既往检查情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第10轮 医生：在排便特别费劲的时候，有没有需要用手按压腹部或者改变特定姿势才能排出来的情况？",
+        "reason": "医生通过询问排便辅助动作来鉴别便秘类型。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮询问排便频率，第2轮询问腹痛部位及缓解方式。",
+        "reason": "医生在问诊初期迅速明确了主诉的频率、部位及基本特征。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第9轮询问排便时长，第10轮询问与进食关系及排便姿势。",
+        "reason": "对症状的细节挖掘非常深入，包括排便时长和辅助排便动作。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "询问了便血、黑便、体重下降、呕吐及夜间痛。",
+        "reason": "全面覆盖了消化系统相关的危险信号。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "询问了甲减、糖尿病等继发性因素，以及排便姿势等出口梗阻表现。",
+        "reason": "鉴别诊断思路清晰，涵盖了全身性疾病和局部功能性分类。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 1,
+        "evidence": "询问了慢性病史和家族史，但未询问腹部手术史。",
+        "reason": "覆盖了大部分病史风险，但遗漏了可能导致肠粘连的手术史。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 2,
+        "evidence": "询问了莫沙必利效果、其他通便药使用情况及药物过敏史。",
+        "reason": "用药史和过敏史询问完整。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "询问了饮食、饮水、运动及工作压力。",
+        "reason": "生活方式因素询问全面。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "明确询问了肠镜和超声等检查经历。",
+        "reason": "检查信息采集明确。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "医生在第8轮针对患者提到的“嗓子眼堵”进行了追问（反酸、烧心、打嗝），在第10轮询问了排便姿势。",
+      "reason": "医生非常敏锐地捕捉到了症状敏感型患者提供的细微感受（如嗓子眼堵、按压腹部），并给予了专业的追问，体现了极高的适配度。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者描述了“嗓子眼有点堵”、“全身都在使劲”、“下意识用手按压左下肚子”等非常细腻的体感。",
+      "reason": "患者的表现完全符合“症状敏感型”设定，对身体的细微变化和排便时的具体动作描述极度详尽。"
+    },
+    "major_missed_items": [
+      "腹部手术史"
+    ],
+    "strengths": [
+      "问诊逻辑严密，覆盖面广",
+      "对症状的细节挖掘非常到位，尤其是排便辅助动作的询问",
+      "危险信号排查全面",
+      "沟通技巧优秀，能有效引导敏感型患者提供关键信息"
+    ],
+    "weaknesses": [
+      "未询问既往是否有腹部手术史"
+    ],
+    "judge_confidence": 1.0
+  }
+}

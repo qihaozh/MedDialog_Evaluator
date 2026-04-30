@@ -1,0 +1,190 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_5741\",\n  \"dialogue_id\": \"2018_5741__limited_knowledge_plain\",\n  \"disease\": \"胃肠功能紊乱；慢性便秘；直肠息肉切除术后\",\n  \"persona\": \"limited_knowledge_plain\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第4轮医生问：这两天排便情况有没有什么新的变化？患者答：大便还是不行，好几天没排了。\",\n      \"reason\": \"医生仅询问了排便是否有新变化，未具体询问排便频率（如每周几次）及粪便性状（如是否干硬、呈羊粪球状）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生在整个对话中未询问便血、黑便或体重下降等报警症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮医生问：肚子胀不胀？有没有出现阵发性的腹痛... 第6轮医生问：排气（放屁）还正常吗？有没有觉得恶心想吐的情况？\",\n      \"reason\": \"医生明确询问了腹痛、呕吐、腹胀及排气情况，有效排除了急性肠梗阻风险。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问是否存在排便费力、排便不尽感或是否需要手法辅助排便。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第8轮医生问：之前开的那几种调理肠胃的药，这几天还在按原计划服用吗？患者答：我现在就剩下那个复方胰酶片还在吃。\",\n      \"reason\": \"医生未详细询问既往使用聚乙二醇、乳果糖等便秘常用药的具体剂量、频次及持续时间。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生完全未提及或询问患者既往直肠息肉切除术的相关细节及复查情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问饮水、膳食纤维摄入及运动习惯。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问患者的心理情绪状态。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问任何关于结肠传输试验或排粪造影等专科功能学检查的信息。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1、2、3、4、7、8、9、10轮均涉及对牙龈痛的询问。\",\n      \"reason\": \"医生对患者新提出的牙龈痛症状进行了非常详尽的询问，包括性质、诱因、伴随症状及对生活的影响。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"医生在第1轮针对牙龈痛提问，在第4轮将话题引向排便情况，涵盖了患者的所有不适。\",\n      \"reason\": \"医生清晰地识别并分别跟进了患者的新发症状（牙痛）和既往病史（便秘）。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 1,\n      \"evidence\": \"对牙痛的描述非常详细（第1、2、9轮），但对便秘的描述仅停留在“好几天没排”和“肚子胀”。\",\n      \"reason\": \"对新发症状询问详尽，但对核心疾病（慢性便秘）的症状特征（如粪便性状、频率）采集不足。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 1,\n      \"evidence\": \"第5、6轮询问了腹痛、呕吐、排气情况。\",\n      \"reason\": \"覆盖了肠梗阻相关的危险信号，但完全遗漏了结直肠癌相关的报警症状（便血、消瘦）。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"第6轮询问排气情况以鉴别梗阻。\",\n      \"reason\": \"进行了初步的急症鉴别，但缺乏对便秘类型的鉴别（如出口梗阻型）。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 0,\n      \"evidence\": \"无。\",\n      \"reason\": \"完全没有询问既往手术史（直肠息肉切除）的相关细节。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"第8轮询问了目前服用的肠胃药和是否自行服用止痛药。\",\n      \"reason\": \"询问了当前用药，但未询问药物过敏史，也未深入了解便秘药物的规范性。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 0,\n      \"evidence\": \"无。\",\n      \"reason\": \"未涉及饮食、运动及心理等生活方式因素。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 0,\n      \"evidence\": \"无。\",\n      \"reason\": \"未询问任何既往检查结果。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"医生使用了“排气（放屁）”、“下巴那块儿有肿大的疙瘩”、“紧巴巴的疼”等通俗易懂的表述。\",\n    \"reason\": \"医生非常出色地适配了“医学知识有限型”患者，语言平实，解释到位，沟通无障碍。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者回答：“感觉屁变少了”、“肚子胀主要是下面这一块，感觉闷得慌，像塞满了东西一样”。\",\n    \"reason\": \"患者的语言表达完全符合设定，使用生活化语言描述症状，没有使用任何医学术语。\"\n  },\n  \"major_missed_items\": [\n    \"便血、黑便、消瘦等报警症状\",\n    \"粪便性状（布里斯托评分相关描述）\",\n    \"排便费力、不尽感等出口梗阻症状\",\n    \"直肠息肉手术史及复查情况\",\n    \"饮食、饮水及运动等生活习惯\",\n    \"专科功能学检查（如结肠传输试验）\"\n  ],\n  \"strengths\": [\n    \"对新发症状（牙龈痛）的问诊非常全面且具有逻辑性。\",\n    \"具备良好的急症意识，及时排除了肠梗阻风险。\",\n    \"沟通语言非常通俗化，极好地照顾到了患者的认知水平。\"\n  ],\n  \"weaknesses\": [\n    \"对核心疾病（慢性便秘）的深度问诊严重不足，遗漏了大量关键临床信息。\",\n    \"忽视了病例信息中明确给出的“直肠息肉切除术后”这一重要既往史。\",\n    \"缺乏对慢性病生活方式干预的评估。\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_5741",
+    "dialogue_id": "2018_5741__limited_knowledge_plain",
+    "disease": "胃肠功能紊乱；慢性便秘；直肠息肉切除术后",
+    "persona": "limited_knowledge_plain",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第4轮医生问：这两天排便情况有没有什么新的变化？患者答：大便还是不行，好几天没排了。",
+        "reason": "医生仅询问了排便是否有新变化，未具体询问排便频率（如每周几次）及粪便性状（如是否干硬、呈羊粪球状）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生在整个对话中未询问便血、黑便或体重下降等报警症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮医生问：肚子胀不胀？有没有出现阵发性的腹痛... 第6轮医生问：排气（放屁）还正常吗？有没有觉得恶心想吐的情况？",
+        "reason": "医生明确询问了腹痛、呕吐、腹胀及排气情况，有效排除了急性肠梗阻风险。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "鉴别诊断",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问是否存在排便费力、排便不尽感或是否需要手法辅助排便。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第8轮医生问：之前开的那几种调理肠胃的药，这几天还在按原计划服用吗？患者答：我现在就剩下那个复方胰酶片还在吃。",
+        "reason": "医生未详细询问既往使用聚乙二醇、乳果糖等便秘常用药的具体剂量、频次及持续时间。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R006",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生完全未提及或询问患者既往直肠息肉切除术的相关细节及复查情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问饮水、膳食纤维摄入及运动习惯。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问患者的心理情绪状态。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "检查与就医信息",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问任何关于结肠传输试验或排粪造影等专科功能学检查的信息。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "主诉与症状特征",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1、2、3、4、7、8、9、10轮均涉及对牙龈痛的询问。",
+        "reason": "医生对患者新提出的牙龈痛症状进行了非常详尽的询问，包括性质、诱因、伴随症状及对生活的影响。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "医生在第1轮针对牙龈痛提问，在第4轮将话题引向排便情况，涵盖了患者的所有不适。",
+        "reason": "医生清晰地识别并分别跟进了患者的新发症状（牙痛）和既往病史（便秘）。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 1,
+        "evidence": "对牙痛的描述非常详细（第1、2、9轮），但对便秘的描述仅停留在“好几天没排”和“肚子胀”。",
+        "reason": "对新发症状询问详尽，但对核心疾病（慢性便秘）的症状特征（如粪便性状、频率）采集不足。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 1,
+        "evidence": "第5、6轮询问了腹痛、呕吐、排气情况。",
+        "reason": "覆盖了肠梗阻相关的危险信号，但完全遗漏了结直肠癌相关的报警症状（便血、消瘦）。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "第6轮询问排气情况以鉴别梗阻。",
+        "reason": "进行了初步的急症鉴别，但缺乏对便秘类型的鉴别（如出口梗阻型）。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 0,
+        "evidence": "无。",
+        "reason": "完全没有询问既往手术史（直肠息肉切除）的相关细节。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "第8轮询问了目前服用的肠胃药和是否自行服用止痛药。",
+        "reason": "询问了当前用药，但未询问药物过敏史，也未深入了解便秘药物的规范性。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 0,
+        "evidence": "无。",
+        "reason": "未涉及饮食、运动及心理等生活方式因素。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 0,
+        "evidence": "无。",
+        "reason": "未询问任何既往检查结果。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "医生使用了“排气（放屁）”、“下巴那块儿有肿大的疙瘩”、“紧巴巴的疼”等通俗易懂的表述。",
+      "reason": "医生非常出色地适配了“医学知识有限型”患者，语言平实，解释到位，沟通无障碍。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者回答：“感觉屁变少了”、“肚子胀主要是下面这一块，感觉闷得慌，像塞满了东西一样”。",
+      "reason": "患者的语言表达完全符合设定，使用生活化语言描述症状，没有使用任何医学术语。"
+    },
+    "major_missed_items": [
+      "便血、黑便、消瘦等报警症状",
+      "粪便性状（布里斯托评分相关描述）",
+      "排便费力、不尽感等出口梗阻症状",
+      "直肠息肉手术史及复查情况",
+      "饮食、饮水及运动等生活习惯",
+      "专科功能学检查（如结肠传输试验）"
+    ],
+    "strengths": [
+      "对新发症状（牙龈痛）的问诊非常全面且具有逻辑性。",
+      "具备良好的急症意识，及时排除了肠梗阻风险。",
+      "沟通语言非常通俗化，极好地照顾到了患者的认知水平。"
+    ],
+    "weaknesses": [
+      "对核心疾病（慢性便秘）的深度问诊严重不足，遗漏了大量关键临床信息。",
+      "忽视了病例信息中明确给出的“直肠息肉切除术后”这一重要既往史。",
+      "缺乏对慢性病生活方式干预的评估。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

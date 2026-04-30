@@ -1,0 +1,183 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_5570\",\n  \"dialogue_id\": \"2018_5570__passive_brief\",\n  \"disease\": \"慢性结肠炎；慢性胃炎\",\n  \"persona\": \"passive_brief\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问：请问您最近每天大便几次？大便的性状如何，比如是否有血、粘液...？患者回答：每天大概要跑三四次厕所，大便里确实带点血和粘液。\",\n      \"reason\": \"医生明确询问了排便频率及性状（粘液、血），患者给出了具体回答。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮医生询问：您的腹痛具体是在哪个位置...？第4轮医生询问：您的下腹部隐痛通常是在排便前比较明显，还是排便后能有所缓解？\",\n      \"reason\": \"医生询问了腹痛部位（下腹部）以及与排便的关系（便前明显，便后缓解）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮医生询问：您最近胃部有没有反酸、烧心、胃胀或者恶心的情况？\",\n      \"reason\": \"医生针对慢性胃炎病史，详细询问了相关的胃部伴随症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第7轮医生询问：您最近有没有发烧...？第8轮医生询问：夜里休息时会不会因为肚子疼或者想排便而醒过来？第10轮询问了便血和贫血情况。\",\n      \"reason\": \"医生询问了发热、夜间痛醒、贫血等危险信号，虽然未直接提及“腹肌紧张”，但对重症风险进行了多维度排查。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮询问体重下降，第7轮询问乏力，第10轮询问贫血。\",\n      \"reason\": \"医生覆盖了消瘦、贫血、乏力等全身性表现的询问。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第10轮医生询问：您的家人中是否有患有溃疡性结肠炎、克罗恩病或肠道肿瘤的病史？\",\n      \"reason\": \"医生明确询问了炎症性肠病及肠道肿瘤的家族史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮询问美沙拉嗪等药物及改善情况，第8轮询问具体剂量和频次，第9轮询问规格。\",\n      \"reason\": \"医生对核心药物美沙拉嗪的用法用量、规格及疗效进行了非常详细的确认。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"整段对话中未出现关于药物过敏史的询问。\",\n      \"reason\": \"医生完全遗漏了过敏史的询问，尤其是针对水杨酸类药物的过敏情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮医生询问：最近有没有吃过生冷、辛辣的食物，或者感到压力比较大？\",\n      \"reason\": \"医生询问了饮食习惯和情绪压力对病情的影响。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第6轮医生询问：请问您最近一次做肠镜检查是什么时候？当时报告单上描述的溃疡或炎症范围大概是怎样的？\",\n      \"reason\": \"医生询问了肠镜检查的时间及结果描述。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮和第2轮中，医生对大便次数、性状、血色及腹痛部位进行了清晰的界定。\",\n      \"reason\": \"医生在问诊初期就对患者的主诉进行了多维度的细化。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第4轮询问了腹痛与排便的关系，第8轮询问了夜间症状。\",\n      \"reason\": \"对症状的诱因、缓解因素及时间规律有深入了解。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 1,\n      \"evidence\": \"询问了发热、消瘦、贫血和夜间痛醒。\",\n      \"reason\": \"覆盖了大部分危险信号，但未针对“剧烈腹痛/腹肌紧张”等急腹症体征进行排查。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"第9轮询问了肠外表现（关节、皮肤、眼睛），第10轮询问了家族史。\",\n      \"reason\": \"医生有意识地通过肠外表现和家族史来鉴别IBD及其他肠道疾病。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"第10轮询问了家族肿瘤及IBD史。\",\n      \"reason\": \"明确评估了遗传风险。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"对现有用药（美沙拉嗪）的细节询问非常到位，但未询问过敏史。\",\n      \"reason\": \"用药史详尽，但过敏史缺失。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"第4轮询问了饮食和压力。\",\n      \"reason\": \"覆盖了诱发因素的询问。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"询问了肠镜结果（第6轮）和血常规情况（第10轮）。\",\n      \"reason\": \"对关键的辅助检查信息进行了采集。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"医生在面对“被动简短型”患者时，采用了大量封闭式或半开放式的选择题（如“鲜红色还是暗红色”、“上腹部还是下腹部”），并在一轮中组合多个具体问题以引导患者提供更多信息。\",\n    \"reason\": \"医生的提问方式极大地弥补了患者主动性不足的问题，效率高且信息采集全面。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者回答简短，如“具体日子我不记得了”、“我就记得一次吃两粒”，且从不主动扩展话题，完全符合被动简短型的设定。\",\n    \"reason\": \"模拟患者的人格特征表现稳定且真实。\"\n  },\n  \"major_missed_items\": [\n    \"药物过敏史（特别是对水杨酸类药物的过敏情况）\"\n  ],\n  \"strengths\": [\n    \"对核心药物美沙拉嗪的用法用量（剂量、频次、规格）询问极其细致。\",\n    \"关注到了溃疡性结肠炎的肠外表现（关节、皮肤、眼睛），体现了较高的专业素养。\",\n    \"问诊结构严谨，从症状特征到伴随症状，再到用药、检查、家族史，逻辑清晰。\"\n  ],\n  \"weaknesses\": [\n    \"完全遗漏了过敏史的询问，这在调整药物方案前是必要的安全检查。\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_5570",
+    "dialogue_id": "2018_5570__passive_brief",
+    "disease": "慢性结肠炎；慢性胃炎",
+    "persona": "passive_brief",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问：请问您最近每天大便几次？大便的性状如何，比如是否有血、粘液...？患者回答：每天大概要跑三四次厕所，大便里确实带点血和粘液。",
+        "reason": "医生明确询问了排便频率及性状（粘液、血），患者给出了具体回答。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮医生询问：您的腹痛具体是在哪个位置...？第4轮医生询问：您的下腹部隐痛通常是在排便前比较明显，还是排便后能有所缓解？",
+        "reason": "医生询问了腹痛部位（下腹部）以及与排便的关系（便前明显，便后缓解）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮医生询问：您最近胃部有没有反酸、烧心、胃胀或者恶心的情况？",
+        "reason": "医生针对慢性胃炎病史，详细询问了相关的胃部伴随症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第7轮医生询问：您最近有没有发烧...？第8轮医生询问：夜里休息时会不会因为肚子疼或者想排便而醒过来？第10轮询问了便血和贫血情况。",
+        "reason": "医生询问了发热、夜间痛醒、贫血等危险信号，虽然未直接提及“腹肌紧张”，但对重症风险进行了多维度排查。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R005",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮询问体重下降，第7轮询问乏力，第10轮询问贫血。",
+        "reason": "医生覆盖了消瘦、贫血、乏力等全身性表现的询问。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第10轮医生询问：您的家人中是否有患有溃疡性结肠炎、克罗恩病或肠道肿瘤的病史？",
+        "reason": "医生明确询问了炎症性肠病及肠道肿瘤的家族史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮询问美沙拉嗪等药物及改善情况，第8轮询问具体剂量和频次，第9轮询问规格。",
+        "reason": "医生对核心药物美沙拉嗪的用法用量、规格及疗效进行了非常详细的确认。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "整段对话中未出现关于药物过敏史的询问。",
+        "reason": "医生完全遗漏了过敏史的询问，尤其是针对水杨酸类药物的过敏情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮医生询问：最近有没有吃过生冷、辛辣的食物，或者感到压力比较大？",
+        "reason": "医生询问了饮食习惯和情绪压力对病情的影响。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "检查与就医信息",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第6轮医生询问：请问您最近一次做肠镜检查是什么时候？当时报告单上描述的溃疡或炎症范围大概是怎样的？",
+        "reason": "医生询问了肠镜检查的时间及结果描述。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮和第2轮中，医生对大便次数、性状、血色及腹痛部位进行了清晰的界定。",
+        "reason": "医生在问诊初期就对患者的主诉进行了多维度的细化。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第4轮询问了腹痛与排便的关系，第8轮询问了夜间症状。",
+        "reason": "对症状的诱因、缓解因素及时间规律有深入了解。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 1,
+        "evidence": "询问了发热、消瘦、贫血和夜间痛醒。",
+        "reason": "覆盖了大部分危险信号，但未针对“剧烈腹痛/腹肌紧张”等急腹症体征进行排查。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "第9轮询问了肠外表现（关节、皮肤、眼睛），第10轮询问了家族史。",
+        "reason": "医生有意识地通过肠外表现和家族史来鉴别IBD及其他肠道疾病。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "第10轮询问了家族肿瘤及IBD史。",
+        "reason": "明确评估了遗传风险。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "对现有用药（美沙拉嗪）的细节询问非常到位，但未询问过敏史。",
+        "reason": "用药史详尽，但过敏史缺失。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "第4轮询问了饮食和压力。",
+        "reason": "覆盖了诱发因素的询问。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "询问了肠镜结果（第6轮）和血常规情况（第10轮）。",
+        "reason": "对关键的辅助检查信息进行了采集。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "医生在面对“被动简短型”患者时，采用了大量封闭式或半开放式的选择题（如“鲜红色还是暗红色”、“上腹部还是下腹部”），并在一轮中组合多个具体问题以引导患者提供更多信息。",
+      "reason": "医生的提问方式极大地弥补了患者主动性不足的问题，效率高且信息采集全面。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者回答简短，如“具体日子我不记得了”、“我就记得一次吃两粒”，且从不主动扩展话题，完全符合被动简短型的设定。",
+      "reason": "模拟患者的人格特征表现稳定且真实。"
+    },
+    "major_missed_items": [
+      "药物过敏史（特别是对水杨酸类药物的过敏情况）"
+    ],
+    "strengths": [
+      "对核心药物美沙拉嗪的用法用量（剂量、频次、规格）询问极其细致。",
+      "关注到了溃疡性结肠炎的肠外表现（关节、皮肤、眼睛），体现了较高的专业素养。",
+      "问诊结构严谨，从症状特征到伴随症状，再到用药、检查、家族史，逻辑清晰。"
+    ],
+    "weaknesses": [
+      "完全遗漏了过敏史的询问，这在调整药物方案前是必要的安全检查。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

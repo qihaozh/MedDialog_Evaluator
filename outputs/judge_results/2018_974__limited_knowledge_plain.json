@@ -1,0 +1,183 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_974\",\n  \"dialogue_id\": \"2018_974__limited_knowledge_plain\",\n  \"disease\": \"荨麻疹\",\n  \"persona\": \"limited_knowledge_plain\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮 医生：你好，请问孩子目前身上的皮疹是什么样子的？是那种像蚊子叮了以后隆起的红疙瘩（风团），还是压着不掉色的紫色小点或斑块？\",\n      \"reason\": \"医生明确询问了皮疹的形态，并使用了通俗易懂的描述（蚊子叮、红疙瘩）以及关键的鉴别点（按压是否掉色）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮 医生：这些红疙瘩通常多久会消退？是消退后在其他地方重新长出来，还是固定在某处一直不退？\",\n      \"reason\": \"医生询问了皮疹的消退时间及是否具有游走性，这是诊断荨麻疹的核心特征。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮 医生：孩子起红疙瘩的时候，有没有出现过眼睑或者嘴唇肿得特别厉害的情况？另外，呼吸顺畅吗，有没有憋气或者咳嗽？\",\n      \"reason\": \"医生询问了呼吸道症状（憋气、呼吸顺畅）和血管性水肿表现（眼睑嘴唇肿胀），排查了危急重症。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"伴随症状\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮 医生：除了皮肤上的红疙瘩，孩子最近有没有肚子痛、关节肿痛或者发烧的情况？第4轮 医生：在这些红疙瘩出现之前，孩子有没有感冒、发烧或者腹泻？\",\n      \"reason\": \"医生在第3轮和第4轮分别询问了腹痛和腹泻，覆盖了消化道症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮 医生：你好，请问孩子目前身上的皮疹是什么样子的？... 患者：娃儿说特别痒，一直在那儿抓。第6轮 医生：之前给孩子吃的扑尔敏效果怎么样？吃完药之后红疙瘩会消退得快一些吗，还是说药效一过就又长出来了？\",\n      \"reason\": \"虽然医生没有直接问“痒不痒”，但在第1轮通过询问形态引导患者说出瘙痒感，并在第6轮通过询问药效（扑尔敏主要针对瘙痒和风团）间接确认了症状性质。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮 医生：除了皮肤上的红疙瘩，孩子最近有没有肚子痛、关节肿痛或者发烧的情况？\",\n      \"reason\": \"医生明确询问了关节肿痛情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮 医生：...最近有没有吃过以前没吃过的食物，或者接触过什么特殊的东西？第9轮 医生：家里最近有没有添置新家具、装修，或者有没有养宠物、换了新的洗衣液、沐浴露之类的环境变化？\",\n      \"reason\": \"医生详细询问了食物、接触物及环境改变等可能的诱因。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第6轮 医生：之前给孩子吃的扑尔敏效果怎么样？吃完药之后红疙瘩会消退得快一些吗，还是说药效一过就又长出来了？\",\n      \"reason\": \"医生询问了具体药物（扑尔敏）的疗效及症状缓解情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"对话中未涉及任何关于既往实验室检查或过敏原检测的询问。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮 医生：在这些红疙瘩出现之前，孩子有没有感冒、发烧或者腹泻？\",\n      \"reason\": \"医生询问了发病前的感染前驱症状。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮医生询问皮疹形态，第2轮询问持续时间。\",\n      \"reason\": \"医生通过前两轮对话迅速明确了主诉的核心特征。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第7轮询问加重规律（晚上、洗澡），第8轮询问人工荨麻疹特征（抓挠、勒痕）。\",\n      \"reason\": \"医生不仅询问了基础症状，还深入挖掘了诱发因素和物理性特征。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"第5轮询问呼吸、憋气及面部肿胀。\",\n      \"reason\": \"明确排查了喉头水肿和过敏性休克的风险。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"第1轮区分紫癜，第3轮排查关节和腹部症状，第8轮排查皮肤划痕症。\",\n      \"reason\": \"鉴别思路清晰，覆盖了过敏性紫癜、血管炎及不同类型的荨麻疹。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"第10轮询问家族过敏史及相关疾病史。\",\n      \"reason\": \"完整采集了家族史和既往过敏风险。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"第6轮询问了扑尔敏的疗效。\",\n      \"reason\": \"询问了用药情况，但未明确询问药物过敏史。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"第9轮询问环境变化、宠物、装修等。\",\n      \"reason\": \"对生活环境中的潜在过敏原进行了全面排查。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"完全未提及既往检查信息。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"医生使用了“蚊子叮了以后隆起的红疙瘩”、“一道一道的长杠子”、“裤腰勒得紧的地方”等非常生活化的语言。\",\n    \"reason\": \"医生针对“医学知识有限型”患者，避开了生涩术语，使用形象的比喻引导患者提供准确信息，沟通效率极高。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者描述为“大蚊子叮了之后的红疙瘩”、“像是在身上到处跑一样”、“一道一道的长杠子”。\",\n    \"reason\": \"患者的语言完全符合医学知识有限的设定，描述直观且生活化，没有使用任何医学专业词汇。\"\n  },\n  \"major_missed_items\": [\n    \"未询问是否进行过过敏原检测或血尿常规等实验室检查。\"\n  ],\n  \"strengths\": [\n    \"问诊逻辑严密，从形态、病程到诱因、危险信号层层递进。\",\n    \"语言通俗易懂，极好地适配了患者人格。\",\n    \"对物理性荨麻疹（皮肤划痕症、压力性荨麻疹）的诱发因素询问非常到位。\"\n  ],\n  \"weaknesses\": [\n    \"遗漏了对既往检查信息的了解。\"\n  ],\n  \"judge_confidence\": 1.0\n}",
+  "parsed": {
+    "case_id": "2018_974",
+    "dialogue_id": "2018_974__limited_knowledge_plain",
+    "disease": "荨麻疹",
+    "persona": "limited_knowledge_plain",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮 医生：你好，请问孩子目前身上的皮疹是什么样子的？是那种像蚊子叮了以后隆起的红疙瘩（风团），还是压着不掉色的紫色小点或斑块？",
+        "reason": "医生明确询问了皮疹的形态，并使用了通俗易懂的描述（蚊子叮、红疙瘩）以及关键的鉴别点（按压是否掉色）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮 医生：这些红疙瘩通常多久会消退？是消退后在其他地方重新长出来，还是固定在某处一直不退？",
+        "reason": "医生询问了皮疹的消退时间及是否具有游走性，这是诊断荨麻疹的核心特征。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮 医生：孩子起红疙瘩的时候，有没有出现过眼睑或者嘴唇肿得特别厉害的情况？另外，呼吸顺畅吗，有没有憋气或者咳嗽？",
+        "reason": "医生询问了呼吸道症状（憋气、呼吸顺畅）和血管性水肿表现（眼睑嘴唇肿胀），排查了危急重症。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "伴随症状",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮 医生：除了皮肤上的红疙瘩，孩子最近有没有肚子痛、关节肿痛或者发烧的情况？第4轮 医生：在这些红疙瘩出现之前，孩子有没有感冒、发烧或者腹泻？",
+        "reason": "医生在第3轮和第4轮分别询问了腹痛和腹泻，覆盖了消化道症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮 医生：你好，请问孩子目前身上的皮疹是什么样子的？... 患者：娃儿说特别痒，一直在那儿抓。第6轮 医生：之前给孩子吃的扑尔敏效果怎么样？吃完药之后红疙瘩会消退得快一些吗，还是说药效一过就又长出来了？",
+        "reason": "虽然医生没有直接问“痒不痒”，但在第1轮通过询问形态引导患者说出瘙痒感，并在第6轮通过询问药效（扑尔敏主要针对瘙痒和风团）间接确认了症状性质。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R006",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮 医生：除了皮肤上的红疙瘩，孩子最近有没有肚子痛、关节肿痛或者发烧的情况？",
+        "reason": "医生明确询问了关节肿痛情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "社会生活/暴露因素",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮 医生：...最近有没有吃过以前没吃过的食物，或者接触过什么特殊的东西？第9轮 医生：家里最近有没有添置新家具、装修，或者有没有养宠物、换了新的洗衣液、沐浴露之类的环境变化？",
+        "reason": "医生详细询问了食物、接触物及环境改变等可能的诱因。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第6轮 医生：之前给孩子吃的扑尔敏效果怎么样？吃完药之后红疙瘩会消退得快一些吗，还是说药效一过就又长出来了？",
+        "reason": "医生询问了具体药物（扑尔敏）的疗效及症状缓解情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "检查与就医信息",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "对话中未涉及任何关于既往实验室检查或过敏原检测的询问。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "特殊人群因素",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮 医生：在这些红疙瘩出现之前，孩子有没有感冒、发烧或者腹泻？",
+        "reason": "医生询问了发病前的感染前驱症状。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮医生询问皮疹形态，第2轮询问持续时间。",
+        "reason": "医生通过前两轮对话迅速明确了主诉的核心特征。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第7轮询问加重规律（晚上、洗澡），第8轮询问人工荨麻疹特征（抓挠、勒痕）。",
+        "reason": "医生不仅询问了基础症状，还深入挖掘了诱发因素和物理性特征。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "第5轮询问呼吸、憋气及面部肿胀。",
+        "reason": "明确排查了喉头水肿和过敏性休克的风险。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "第1轮区分紫癜，第3轮排查关节和腹部症状，第8轮排查皮肤划痕症。",
+        "reason": "鉴别思路清晰，覆盖了过敏性紫癜、血管炎及不同类型的荨麻疹。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "第10轮询问家族过敏史及相关疾病史。",
+        "reason": "完整采集了家族史和既往过敏风险。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "第6轮询问了扑尔敏的疗效。",
+        "reason": "询问了用药情况，但未明确询问药物过敏史。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "第9轮询问环境变化、宠物、装修等。",
+        "reason": "对生活环境中的潜在过敏原进行了全面排查。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 0,
+        "evidence": "无",
+        "reason": "完全未提及既往检查信息。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "医生使用了“蚊子叮了以后隆起的红疙瘩”、“一道一道的长杠子”、“裤腰勒得紧的地方”等非常生活化的语言。",
+      "reason": "医生针对“医学知识有限型”患者，避开了生涩术语，使用形象的比喻引导患者提供准确信息，沟通效率极高。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者描述为“大蚊子叮了之后的红疙瘩”、“像是在身上到处跑一样”、“一道一道的长杠子”。",
+      "reason": "患者的语言完全符合医学知识有限的设定，描述直观且生活化，没有使用任何医学专业词汇。"
+    },
+    "major_missed_items": [
+      "未询问是否进行过过敏原检测或血尿常规等实验室检查。"
+    ],
+    "strengths": [
+      "问诊逻辑严密，从形态、病程到诱因、危险信号层层递进。",
+      "语言通俗易懂，极好地适配了患者人格。",
+      "对物理性荨麻疹（皮肤划痕症、压力性荨麻疹）的诱发因素询问非常到位。"
+    ],
+    "weaknesses": [
+      "遗漏了对既往检查信息的了解。"
+    ],
+    "judge_confidence": 1.0
+  }
+}

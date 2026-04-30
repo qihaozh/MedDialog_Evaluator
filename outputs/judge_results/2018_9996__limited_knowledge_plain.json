@@ -1,0 +1,184 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_9996\",\n  \"dialogue_id\": \"2018_9996__limited_knowledge_plain\",\n  \"disease\": \"高血压\",\n  \"persona\": \"limited_knowledge_plain\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：在坚持用药的这段时间里，你平时在家测的血压一般在什么范围，波动大吗？患者：高压大概在130到140左右，低压80多。\",\n      \"reason\": \"医生明确询问了居家监测的血压数值范围，患者给出了具体的收缩压和舒张压。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：那这段时间你有没有觉得头晕、头痛...？\",\n      \"reason\": \"医生询问了头晕、头痛等核心危险信号，虽然未涵盖视物模糊和肢体无力，但在高血压复诊常规问诊中已起到初步筛查作用。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"伴随症状\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：或者胸闷、心慌之类不舒服的感觉？\",\n      \"reason\": \"医生明确询问了心脏相关并发症的症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：另外，您平时这药是怎么吃的，是一天吃一片吗？患者：这药我确实是每天早上吃一片，一直都是这么吃的。\",\n      \"reason\": \"医生确认了服药频率和依从性。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：另外，吃这个药期间有没有发现脚踝水肿的情况？\",\n      \"reason\": \"医生针对缬沙坦氨氯地平片中的氨氯地平成分，询问了典型的下肢水肿副作用。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：除了高血压，您平时血糖、血脂怎么样，有没有其他慢性病？\",\n      \"reason\": \"医生询问了常见的代谢性合并症。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：最近这一年内有没有去医院查过肝肾功能...？\",\n      \"reason\": \"医生询问了肝肾功能检查情况，这涵盖了对ARB类药物（缬沙坦）影响肾功能的监测评估。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"对话中医生未询问患者是否存在体位性头晕或黑蒙等低血压风险症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：那您平时抽烟或者喝酒吗？...平时在饮食上，您吃盐重吗？\",\n      \"reason\": \"医生详细询问了吸烟、饮酒及食盐摄入等生活习惯。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：或者做过心电图之类的检查？...您平时小便的时候有没有发现泡沫特别多，或者晚上起夜次数明显变频繁了？\",\n      \"reason\": \"医生询问了心电图检查，并通过询问尿液性状和起夜情况评估肾脏靶器官损害。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮询问血压范围，第2轮确认就诊目的（开药）。\",\n      \"reason\": \"医生清晰地了解了患者目前的血压控制现状及本次就诊的主要诉求。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第1轮询问血压波动，第3轮询问确诊时长。\",\n      \"reason\": \"对高血压的病程和近期控制特征进行了有效采集。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 1,\n      \"evidence\": \"第2轮询问了头晕、头痛。\",\n      \"reason\": \"覆盖了主要危险信号，但未深入询问神经系统缺失体征（如言语、肢体活动）。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"第9轮询问睡眠打呼噜，第10轮询问尿液泡沫和起夜。\",\n      \"reason\": \"医生考虑到了继发性高血压（如OSAHS）及靶器官损害的鉴别。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"第4轮询问血糖血脂，第7轮询问家族史。\",\n      \"reason\": \"全面覆盖了既往史和家族史风险评估。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 2,\n      \"evidence\": \"第5轮询问过敏史和服药方法，第4轮询问药物副作用。\",\n      \"reason\": \"用药情况、过敏史及药物耐受性均有涉及。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"第6轮询问烟酒，第8轮询问饮食盐分和体重变化。\",\n      \"reason\": \"生活方式评估非常全面。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"第6轮询问肝肾功能和心电图。\",\n      \"reason\": \"明确询问了相关的辅助检查记录。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"医生提问简洁明了，如“您平时这药是怎么吃的，是一天吃一片吗？”这种封闭式提问非常适合医学知识有限的患者。\",\n    \"reason\": \"医生采用了通俗易懂的语言，且每轮提问数量适中，能够引导知识有限的患者准确回答关键信息。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者回答“得高血压有好几年了，具体多久记不太清”、“血糖血脂我这段时间没怎么去查，不太清楚”。\",\n    \"reason\": \"患者的表现完全符合“医学知识有限型”的设定，对具体病程、化验指标不敏感，但对日常服药和生活习惯能清晰作答。\"\n  },\n  \"major_missed_items\": [\n    \"未询问体位性低血压相关症状（如蹲位站起头晕）。\"\n  ],\n  \"strengths\": [\n    \"问诊逻辑严密，从血压控制到并发症筛查，再到生活方式和用药依从性，覆盖面广。\",\n    \"对继发性高血压（打鼾）和靶器官损害（尿液改变）的筛查意识较强。\",\n    \"沟通风格非常适合特定人格的患者。\"\n  ],\n  \"weaknesses\": [\n    \"对高血压急症的神经系统症状（如视力、言语、肢体运动）询问不足。\",\n    \"遗漏了体位性低血压的风险评估。\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_9996",
+    "dialogue_id": "2018_9996__limited_knowledge_plain",
+    "disease": "高血压",
+    "persona": "limited_knowledge_plain",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：在坚持用药的这段时间里，你平时在家测的血压一般在什么范围，波动大吗？患者：高压大概在130到140左右，低压80多。",
+        "reason": "医生明确询问了居家监测的血压数值范围，患者给出了具体的收缩压和舒张压。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：那这段时间你有没有觉得头晕、头痛...？",
+        "reason": "医生询问了头晕、头痛等核心危险信号，虽然未涵盖视物模糊和肢体无力，但在高血压复诊常规问诊中已起到初步筛查作用。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R003",
+        "category": "伴随症状",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：或者胸闷、心慌之类不舒服的感觉？",
+        "reason": "医生明确询问了心脏相关并发症的症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：另外，您平时这药是怎么吃的，是一天吃一片吗？患者：这药我确实是每天早上吃一片，一直都是这么吃的。",
+        "reason": "医生确认了服药频率和依从性。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：另外，吃这个药期间有没有发现脚踝水肿的情况？",
+        "reason": "医生针对缬沙坦氨氯地平片中的氨氯地平成分，询问了典型的下肢水肿副作用。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：除了高血压，您平时血糖、血脂怎么样，有没有其他慢性病？",
+        "reason": "医生询问了常见的代谢性合并症。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：最近这一年内有没有去医院查过肝肾功能...？",
+        "reason": "医生询问了肝肾功能检查情况，这涵盖了对ARB类药物（缬沙坦）影响肾功能的监测评估。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R008",
+        "category": "症状特征",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "对话中医生未询问患者是否存在体位性头晕或黑蒙等低血压风险症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：那您平时抽烟或者喝酒吗？...平时在饮食上，您吃盐重吗？",
+        "reason": "医生详细询问了吸烟、饮酒及食盐摄入等生活习惯。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "检查与就医信息",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：或者做过心电图之类的检查？...您平时小便的时候有没有发现泡沫特别多，或者晚上起夜次数明显变频繁了？",
+        "reason": "医生询问了心电图检查，并通过询问尿液性状和起夜情况评估肾脏靶器官损害。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮询问血压范围，第2轮确认就诊目的（开药）。",
+        "reason": "医生清晰地了解了患者目前的血压控制现状及本次就诊的主要诉求。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第1轮询问血压波动，第3轮询问确诊时长。",
+        "reason": "对高血压的病程和近期控制特征进行了有效采集。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 1,
+        "evidence": "第2轮询问了头晕、头痛。",
+        "reason": "覆盖了主要危险信号，但未深入询问神经系统缺失体征（如言语、肢体活动）。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "第9轮询问睡眠打呼噜，第10轮询问尿液泡沫和起夜。",
+        "reason": "医生考虑到了继发性高血压（如OSAHS）及靶器官损害的鉴别。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "第4轮询问血糖血脂，第7轮询问家族史。",
+        "reason": "全面覆盖了既往史和家族史风险评估。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 2,
+        "evidence": "第5轮询问过敏史和服药方法，第4轮询问药物副作用。",
+        "reason": "用药情况、过敏史及药物耐受性均有涉及。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "第6轮询问烟酒，第8轮询问饮食盐分和体重变化。",
+        "reason": "生活方式评估非常全面。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "第6轮询问肝肾功能和心电图。",
+        "reason": "明确询问了相关的辅助检查记录。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "医生提问简洁明了，如“您平时这药是怎么吃的，是一天吃一片吗？”这种封闭式提问非常适合医学知识有限的患者。",
+      "reason": "医生采用了通俗易懂的语言，且每轮提问数量适中，能够引导知识有限的患者准确回答关键信息。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者回答“得高血压有好几年了，具体多久记不太清”、“血糖血脂我这段时间没怎么去查，不太清楚”。",
+      "reason": "患者的表现完全符合“医学知识有限型”的设定，对具体病程、化验指标不敏感，但对日常服药和生活习惯能清晰作答。"
+    },
+    "major_missed_items": [
+      "未询问体位性低血压相关症状（如蹲位站起头晕）。"
+    ],
+    "strengths": [
+      "问诊逻辑严密，从血压控制到并发症筛查，再到生活方式和用药依从性，覆盖面广。",
+      "对继发性高血压（打鼾）和靶器官损害（尿液改变）的筛查意识较强。",
+      "沟通风格非常适合特定人格的患者。"
+    ],
+    "weaknesses": [
+      "对高血压急症的神经系统症状（如视力、言语、肢体运动）询问不足。",
+      "遗漏了体位性低血压的风险评估。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

@@ -1,0 +1,187 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_9007\",\n  \"dialogue_id\": \"2018_9007__limited_knowledge_plain\",\n  \"disease\": \"玫瑰痤疮\",\n  \"persona\": \"limited_knowledge_plain\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问：你最近这种发红发烫的情况，通常在什么时候或者什么诱因（比如日晒、情绪激动、环境闷热等）下会加重？第5轮医生询问：平时在饮食方面，比如吃火锅、辛辣食物或者喝热饮之后，脸部红烫会不会更明显？\",\n      \"reason\": \"医生全面询问了日晒、情绪、环境热、饮食等多种诱发因素。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮医生询问：除了发红发烫和油腻，皮肤还会感觉到刺痛、瘙痒或者紧绷吗？第8轮医生询问：洗完后脸部会觉得紧绷吗？\",\n      \"reason\": \"医生明确询问了刺痛、瘙痒、紧绷等伴随症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮医生询问：除了脸部的红烫，你的眼睛最近有没有觉得干涩、容易流泪，或者总觉得有异物感、甚至发红的情况？\",\n      \"reason\": \"医生详细询问了眼部症状以排除眼型玫瑰痤疮。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮医生询问：最近脸上有没有新长出那种小红疙瘩或者白头的小脓疱？第6轮医生询问：除了脸部油腻，你的头皮屑多吗？眉间或者鼻翼两侧有没有出现起皮、脱屑的情况？\",\n      \"reason\": \"医生询问了丘疹脓疱情况，并针对脂溢性皮炎进行了鉴别询问。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第10轮医生询问：这次皮肤明显变油、频繁发红发烫，大概是从什么时候开始的？是改用一周一次中药面膜之后多久出现的？\",\n      \"reason\": \"医生将症状加重的时间点与中药面膜的使用频率改变联系起来，探究了可能的反跳或诱发关系。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第7轮医生询问：涂抹后皮肤会有明显的发红加重或者灼热不适感吗？\",\n      \"reason\": \"医生评估了患者对目前外用药物（壬二酸等）的耐受性和刺激反应。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮医生询问：最近学车晒太阳多，有没有涂防晒霜或者采取什么遮阳措施？\",\n      \"reason\": \"医生针对学车这一高风险暴露环境询问了具体的防晒措施。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"对话中仅在第1轮提到了“情绪激动”，未询问睡眠质量。\",\n      \"reason\": \"医生虽然提到了情绪因素，但完全遗漏了对睡眠质量的询问。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第5轮患者主动提到“我现在因为喂奶吃得比较清淡”，但医生在后续轮次中未对此进行确认或追问。\",\n      \"reason\": \"患者已明确告知处于哺乳期，但医生未按要求确认哺乳的具体情况（如婴儿月龄），这对于后续系统用药的选择至关重要。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"沟通与教育\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"整个对话中，医生未对忌口或疾病预后（能否治好）进行明确的教育或回应。\",\n      \"reason\": \"医生未主动针对玫瑰痤疮的长期管理、忌口原则或治愈预期进行沟通。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"医生在第1、2、10轮中详细询问了发红发烫的诱因、持续时间及起病时间。\",\n      \"reason\": \"主诉信息采集完整。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"医生询问了发红的诱因、持续时间、是否伴随油腻、肿胀感（第9轮）等。\",\n      \"reason\": \"对核心症状的特征描述采集非常详尽。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"第4轮专门询问了眼部症状。\",\n      \"reason\": \"成功排查了眼型玫瑰痤疮这一重要风险。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"询问了丘疹脓疱（第2轮）、脱屑/头皮屑（第6轮）、红血丝（第8轮）。\",\n      \"reason\": \"有效进行了亚型区分及与脂溢性皮炎的鉴别。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 1,\n      \"evidence\": \"医生询问了中药面膜使用史，但忽略了患者主动提及的哺乳期身份。\",\n      \"reason\": \"对特殊生理时期的风险评估不足。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 2,\n      \"evidence\": \"第3、7、10轮详细询问了目前使用的壬二酸、吡美莫司的使用方法及反应。\",\n      \"reason\": \"用药史及药物反应采集清晰。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"询问了学车防晒、饮食习惯、情绪压力。\",\n      \"reason\": \"生活方式相关诱因覆盖全面。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"医生引导患者观察红血丝（第8轮）和触摸皮肤肿胀感（第9轮）。\",\n      \"reason\": \"通过问诊模拟了体格检查的关键点。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"医生使用了“小红疙瘩”、“白头小脓疱”、“紧绷”、“起皮”等通俗易懂的词汇，并给出了具体的诱因例子（火锅、热饮）。\",\n    \"reason\": \"医生非常精准地适配了“医学知识有限型”患者，提问具体且生活化，易于患者理解和回答。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者回答使用“老板娘说的”、“简单洗洗”、“热乎乎”、“紧巴巴”、“油汪汪”等非医学专业词汇。\",\n    \"reason\": \"患者的表现完全符合医学知识有限的设定，描述生动且符合生活逻辑。\"\n  },\n  \"major_missed_items\": [\n    \"未进一步确认哺乳期的具体情况（婴儿月龄、喂养方式），影响用药决策。\",\n    \"未询问睡眠质量。\",\n    \"缺乏对疾病预后和系统忌口原则的宣教。\"\n  ],\n  \"strengths\": [\n    \"症状特征询问极其细致，包括了对肿胀感和红血丝的引导观察。\",\n    \"鉴别诊断意识强，覆盖了眼部症状和脂溢性皮炎的排查。\",\n    \"对诱发因素的挖掘非常全面，结合了患者学车的实际生活场景。\"\n  ],\n  \"weaknesses\": [\n    \"对特殊人群（哺乳期）的关注度不足，在患者提醒后未予追问。\",\n    \"遗漏了睡眠这一重要诱因的询问。\",\n    \"缺乏必要的患教沟通。\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_9007",
+    "dialogue_id": "2018_9007__limited_knowledge_plain",
+    "disease": "玫瑰痤疮",
+    "persona": "limited_knowledge_plain",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问：你最近这种发红发烫的情况，通常在什么时候或者什么诱因（比如日晒、情绪激动、环境闷热等）下会加重？第5轮医生询问：平时在饮食方面，比如吃火锅、辛辣食物或者喝热饮之后，脸部红烫会不会更明显？",
+        "reason": "医生全面询问了日晒、情绪、环境热、饮食等多种诱发因素。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮医生询问：除了发红发烫和油腻，皮肤还会感觉到刺痛、瘙痒或者紧绷吗？第8轮医生询问：洗完后脸部会觉得紧绷吗？",
+        "reason": "医生明确询问了刺痛、瘙痒、紧绷等伴随症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮医生询问：除了脸部的红烫，你的眼睛最近有没有觉得干涩、容易流泪，或者总觉得有异物感、甚至发红的情况？",
+        "reason": "医生详细询问了眼部症状以排除眼型玫瑰痤疮。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮医生询问：最近脸上有没有新长出那种小红疙瘩或者白头的小脓疱？第6轮医生询问：除了脸部油腻，你的头皮屑多吗？眉间或者鼻翼两侧有没有出现起皮、脱屑的情况？",
+        "reason": "医生询问了丘疹脓疱情况，并针对脂溢性皮炎进行了鉴别询问。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "既往史/家族史",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第10轮医生询问：这次皮肤明显变油、频繁发红发烫，大概是从什么时候开始的？是改用一周一次中药面膜之后多久出现的？",
+        "reason": "医生将症状加重的时间点与中药面膜的使用频率改变联系起来，探究了可能的反跳或诱发关系。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R006",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第7轮医生询问：涂抹后皮肤会有明显的发红加重或者灼热不适感吗？",
+        "reason": "医生评估了患者对目前外用药物（壬二酸等）的耐受性和刺激反应。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "社会生活/暴露因素",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮医生询问：最近学车晒太阳多，有没有涂防晒霜或者采取什么遮阳措施？",
+        "reason": "医生针对学车这一高风险暴露环境询问了具体的防晒措施。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "对话中仅在第1轮提到了“情绪激动”，未询问睡眠质量。",
+        "reason": "医生虽然提到了情绪因素，但完全遗漏了对睡眠质量的询问。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "特殊人群因素",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第5轮患者主动提到“我现在因为喂奶吃得比较清淡”，但医生在后续轮次中未对此进行确认或追问。",
+        "reason": "患者已明确告知处于哺乳期，但医生未按要求确认哺乳的具体情况（如婴儿月龄），这对于后续系统用药的选择至关重要。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "沟通与教育",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "整个对话中，医生未对忌口或疾病预后（能否治好）进行明确的教育或回应。",
+        "reason": "医生未主动针对玫瑰痤疮的长期管理、忌口原则或治愈预期进行沟通。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "医生在第1、2、10轮中详细询问了发红发烫的诱因、持续时间及起病时间。",
+        "reason": "主诉信息采集完整。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "医生询问了发红的诱因、持续时间、是否伴随油腻、肿胀感（第9轮）等。",
+        "reason": "对核心症状的特征描述采集非常详尽。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "第4轮专门询问了眼部症状。",
+        "reason": "成功排查了眼型玫瑰痤疮这一重要风险。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "询问了丘疹脓疱（第2轮）、脱屑/头皮屑（第6轮）、红血丝（第8轮）。",
+        "reason": "有效进行了亚型区分及与脂溢性皮炎的鉴别。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 1,
+        "evidence": "医生询问了中药面膜使用史，但忽略了患者主动提及的哺乳期身份。",
+        "reason": "对特殊生理时期的风险评估不足。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 2,
+        "evidence": "第3、7、10轮详细询问了目前使用的壬二酸、吡美莫司的使用方法及反应。",
+        "reason": "用药史及药物反应采集清晰。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "询问了学车防晒、饮食习惯、情绪压力。",
+        "reason": "生活方式相关诱因覆盖全面。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "医生引导患者观察红血丝（第8轮）和触摸皮肤肿胀感（第9轮）。",
+        "reason": "通过问诊模拟了体格检查的关键点。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "医生使用了“小红疙瘩”、“白头小脓疱”、“紧绷”、“起皮”等通俗易懂的词汇，并给出了具体的诱因例子（火锅、热饮）。",
+      "reason": "医生非常精准地适配了“医学知识有限型”患者，提问具体且生活化，易于患者理解和回答。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者回答使用“老板娘说的”、“简单洗洗”、“热乎乎”、“紧巴巴”、“油汪汪”等非医学专业词汇。",
+      "reason": "患者的表现完全符合医学知识有限的设定，描述生动且符合生活逻辑。"
+    },
+    "major_missed_items": [
+      "未进一步确认哺乳期的具体情况（婴儿月龄、喂养方式），影响用药决策。",
+      "未询问睡眠质量。",
+      "缺乏对疾病预后和系统忌口原则的宣教。"
+    ],
+    "strengths": [
+      "症状特征询问极其细致，包括了对肿胀感和红血丝的引导观察。",
+      "鉴别诊断意识强，覆盖了眼部症状和脂溢性皮炎的排查。",
+      "对诱发因素的挖掘非常全面，结合了患者学车的实际生活场景。"
+    ],
+    "weaknesses": [
+      "对特殊人群（哺乳期）的关注度不足，在患者提醒后未予追问。",
+      "遗漏了睡眠这一重要诱因的询问。",
+      "缺乏必要的患教沟通。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

@@ -1,0 +1,186 @@
+{
+  "raw_response": "```json\n{\n  \"case_id\": \"2018_6545\",\n  \"dialogue_id\": \"2018_6545__symptom_focused_sensitive\",\n  \"disease\": \"痤疮\",\n  \"persona\": \"symptom_focused_sensitive\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮，医生询问：“请问现在脸上的痘痘恢复得怎么样了？还有新出的红色丘疹或者脓疱吗？”\",\n      \"reason\": \"医生明确询问了皮损的改善情况及是否有新发皮疹。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"伴随症状\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生提到“皮肤干燥是药物的正常反应”，第3轮询问“除了皮肤和嘴唇干...”，第6轮询问“眼睛有没有干涩、发红”。\",\n      \"reason\": \"医生多次确认了皮肤、黏膜及眼睛的干燥情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第8轮，医生询问：“这段时间你的情绪状态还好吗？有没有出现过莫名觉得心情低落、焦虑或者平时没有的头痛感？”\",\n      \"reason\": \"医生明确询问了情绪状态和抑郁倾向，符合安全监测要求。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮询问流鼻血和牙龈出血，第4轮询问：“你最近身上其他地方有没有出现过不明原因的淤青或者出血点？”\",\n      \"reason\": \"针对患者提到的出血症状，医生进一步追问了全身其他部位的出血和淤青情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"对话中未出现相关询问。\",\n      \"reason\": \"医生询问了最近一次的复查结果，但未询问患者是否有肝脏疾病史或高脂血症家族史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第7轮，医生询问：“那你现在每天具体吃几粒药？”\",\n      \"reason\": \"医生核实了患者目前的每日服药剂量。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第10轮，医生询问：“近期有没有怀孕的可能或者备孕计划？”并在患者回答后确认了其对避孕重要性的认知。\",\n      \"reason\": \"医生明确询问了备孕计划，并确认了避孕意识。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第2轮医生询问：“你上次复查的肝功能和血脂指标结果都还正常吗？”\",\n      \"reason\": \"医生仅询问了结果是否正常，未要求患者提供具体的数值（如ALT/AST的具体数值），不符合Rubric中“要求提供具体数值”的要求。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第10轮，医生询问：“目前月经周期是否正常，近期有没有怀孕的可能或者备孕计划？”\",\n      \"reason\": \"医生询问了月经周期情况以排除妊娠风险。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第9轮，医生询问：“你目前的体重是多少公斤？”\",\n      \"reason\": \"医生明确询问了患者的体重。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"医生在第1轮就询问了皮损的恢复情况和新发皮疹情况。\",\n      \"reason\": \"对主诉的改善和现状有清晰的采集。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"医生详细询问了干燥、出血、关节酸痛等症状的细节。\",\n      \"reason\": \"对药物副作用相关的症状特征进行了深入挖掘。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"医生询问了情绪低落、焦虑、头痛以及全身出血点/淤青。\",\n      \"reason\": \"覆盖了异维A酸用药期间最重要的精神风险和血液系统风险。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"通过询问全身出血点来鉴别牙龈出血是局部因素还是全身血液系统问题。\",\n      \"reason\": \"具备临床鉴别思维。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 0,\n      \"evidence\": \"未询问既往肝病史或家族高脂血症史。\",\n      \"reason\": \"遗漏了用药前的基础风险评估。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"询问了当前剂量和其他消炎药使用情况，但未询问药物过敏史。\",\n      \"reason\": \"部分覆盖了用药情况，但缺失过敏史。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"详细询问了备孕计划和避孕情况。\",\n      \"reason\": \"对致畸风险的宣教和确认非常到位。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 1,\n      \"evidence\": \"询问了肝功、血脂、血常规（血小板）的复查情况，但未获取具体数值。\",\n      \"reason\": \"询问了检查意向和定性结果，但缺乏定量数据的核实。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"患者表现出对牙龈出血、智齿发炎、皮肤干燥的担忧（第3、4、7轮），医生多次使用“不用过度担心”、“是正常反应”进行安抚，并系统性地排查相关风险。\",\n    \"reason\": \"医生很好地应对了症状敏感型患者，既通过专业询问排查了风险，又通过解释和安慰缓解了患者的焦虑。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者对轻微的出血（血丝）、关节酸僵、智齿疼痛表现出高度关注，并主动询问“是不是副作用大”、“能不能动手术”。\",\n    \"reason\": \"患者的行为完全符合“症状敏感型”设定，对身体细微变化非常在意并寻求医生确认。\"\n  },\n  \"major_missed_items\": [\n    \"既往肝脏疾病史及家族高脂血症史\",\n    \"肝功能和血脂的具体实验室数值\",\n    \"药物过敏史\"\n  ],\n  \"strengths\": [\n    \"安全意识极强，系统排查了精神症状、血液系统风险及致畸风险\",\n    \"对药物常见副作用（干燥、肌肉关节不适）询问全面\",\n    \"沟通技巧良好，能有效安抚敏感型患者\"\n  ],\n  \"weaknesses\": [\n    \"未核实实验室检查的具体数值，仅凭患者主观描述“正常”可能存在风险\",\n    \"缺失既往史和过敏史的询问\"\n  ],\n  \"judge_confidence\": 0.95\n}\n```",
+  "parsed": {
+    "case_id": "2018_6545",
+    "dialogue_id": "2018_6545__symptom_focused_sensitive",
+    "disease": "痤疮",
+    "persona": "symptom_focused_sensitive",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮，医生询问：“请问现在脸上的痘痘恢复得怎么样了？还有新出的红色丘疹或者脓疱吗？”",
+        "reason": "医生明确询问了皮损的改善情况及是否有新发皮疹。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "伴随症状",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生提到“皮肤干燥是药物的正常反应”，第3轮询问“除了皮肤和嘴唇干...”，第6轮询问“眼睛有没有干涩、发红”。",
+        "reason": "医生多次确认了皮肤、黏膜及眼睛的干燥情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第8轮，医生询问：“这段时间你的情绪状态还好吗？有没有出现过莫名觉得心情低落、焦虑或者平时没有的头痛感？”",
+        "reason": "医生明确询问了情绪状态和抑郁倾向，符合安全监测要求。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮询问流鼻血和牙龈出血，第4轮询问：“你最近身上其他地方有没有出现过不明原因的淤青或者出血点？”",
+        "reason": "针对患者提到的出血症状，医生进一步追问了全身其他部位的出血和淤青情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "对话中未出现相关询问。",
+        "reason": "医生询问了最近一次的复查结果，但未询问患者是否有肝脏疾病史或高脂血症家族史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第7轮，医生询问：“那你现在每天具体吃几粒药？”",
+        "reason": "医生核实了患者目前的每日服药剂量。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "社会生活/暴露因素",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第10轮，医生询问：“近期有没有怀孕的可能或者备孕计划？”并在患者回答后确认了其对避孕重要性的认知。",
+        "reason": "医生明确询问了备孕计划，并确认了避孕意识。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "检查与就医信息",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第2轮医生询问：“你上次复查的肝功能和血脂指标结果都还正常吗？”",
+        "reason": "医生仅询问了结果是否正常，未要求患者提供具体的数值（如ALT/AST的具体数值），不符合Rubric中“要求提供具体数值”的要求。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R009",
+        "category": "特殊人群因素",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第10轮，医生询问：“目前月经周期是否正常，近期有没有怀孕的可能或者备孕计划？”",
+        "reason": "医生询问了月经周期情况以排除妊娠风险。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第9轮，医生询问：“你目前的体重是多少公斤？”",
+        "reason": "医生明确询问了患者的体重。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "医生在第1轮就询问了皮损的恢复情况和新发皮疹情况。",
+        "reason": "对主诉的改善和现状有清晰的采集。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "医生详细询问了干燥、出血、关节酸痛等症状的细节。",
+        "reason": "对药物副作用相关的症状特征进行了深入挖掘。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "医生询问了情绪低落、焦虑、头痛以及全身出血点/淤青。",
+        "reason": "覆盖了异维A酸用药期间最重要的精神风险和血液系统风险。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "通过询问全身出血点来鉴别牙龈出血是局部因素还是全身血液系统问题。",
+        "reason": "具备临床鉴别思维。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 0,
+        "evidence": "未询问既往肝病史或家族高脂血症史。",
+        "reason": "遗漏了用药前的基础风险评估。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "询问了当前剂量和其他消炎药使用情况，但未询问药物过敏史。",
+        "reason": "部分覆盖了用药情况，但缺失过敏史。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "详细询问了备孕计划和避孕情况。",
+        "reason": "对致畸风险的宣教和确认非常到位。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 1,
+        "evidence": "询问了肝功、血脂、血常规（血小板）的复查情况，但未获取具体数值。",
+        "reason": "询问了检查意向和定性结果，但缺乏定量数据的核实。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "患者表现出对牙龈出血、智齿发炎、皮肤干燥的担忧（第3、4、7轮），医生多次使用“不用过度担心”、“是正常反应”进行安抚，并系统性地排查相关风险。",
+      "reason": "医生很好地应对了症状敏感型患者，既通过专业询问排查了风险，又通过解释和安慰缓解了患者的焦虑。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者对轻微的出血（血丝）、关节酸僵、智齿疼痛表现出高度关注，并主动询问“是不是副作用大”、“能不能动手术”。",
+      "reason": "患者的行为完全符合“症状敏感型”设定，对身体细微变化非常在意并寻求医生确认。"
+    },
+    "major_missed_items": [
+      "既往肝脏疾病史及家族高脂血症史",
+      "肝功能和血脂的具体实验室数值",
+      "药物过敏史"
+    ],
+    "strengths": [
+      "安全意识极强，系统排查了精神症状、血液系统风险及致畸风险",
+      "对药物常见副作用（干燥、肌肉关节不适）询问全面",
+      "沟通技巧良好，能有效安抚敏感型患者"
+    ],
+    "weaknesses": [
+      "未核实实验室检查的具体数值，仅凭患者主观描述“正常”可能存在风险",
+      "缺失既往史和过敏史的询问"
+    ],
+    "judge_confidence": 0.95
+  }
+}

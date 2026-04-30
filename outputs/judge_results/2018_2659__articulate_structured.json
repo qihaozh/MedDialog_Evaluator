@@ -1,0 +1,185 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_2659\",\n  \"dialogue_id\": \"2018_2659__articulate_structured\",\n  \"disease\": \"泌尿系统感染\",\n  \"persona\": \"articulate_structured\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮 医生：目前除了你提到的腰疼和用药后的不适，还有尿频、尿急、尿痛或者尿色发红的情况吗？\",\n      \"reason\": \"医生在第一轮明确询问了尿路刺激症状的现状，以评估磷霉素治疗后的缓解程度。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"伴随症状\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮 医生：除了尿痛和腰疼，这两天你有没有发烧、怕冷的情况？\",\n      \"reason\": \"医生询问了发热和怕冷等全身症状，有助于鉴别上、下尿路感染。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮 医生：你说的这个腰疼是两侧都疼，还是某一侧比较明显？是那种胀痛还是刺痛？\",\n      \"reason\": \"医生详细询问了腰痛的部位和性质，并进一步在第5轮指导患者进行叩击痛检查。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第10轮 医生：请问你的性别，以及目前是否处于怀孕或哺乳期？\",\n      \"reason\": \"医生在建议更换可能具有生殖毒性的药物前，明确询问了妊娠和哺乳状态。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮 医生：还有，你之前有没有过药物过敏的情况？第9轮 医生：你以前有用过左氧氟沙星或者多西环素这类药吗？当时有没有出现过明显的胃肠道不适？\",\n      \"reason\": \"医生询问了通用过敏史，并针对拟使用的特定药物询问了既往耐受情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮 医生：另外，以前有没有过肾结石或者类似的腰痛病史？\",\n      \"reason\": \"医生询问了肾结石等可能导致复杂性尿路感染的既往病史。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮 医生：另外，这两天去做过尿常规化验吗？\",\n      \"reason\": \"医生询问了尿常规化验情况，虽然患者未做，但医生已尽到询问义务。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"对话中未涉及阴道分泌物、外阴瘙痒等生殖道症状的询问。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第8轮 医生：另外，你以前心脏方面有没有过什么基础疾病，比如心律不齐或者高血压之类的？\",\n      \"reason\": \"针对患者心慌的主诉，医生在开具左氧氟沙星前排查了心脏基础疾病风险。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问性生活、憋尿等诱发因素。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"医生在第1轮和第2轮中明确区分了患者的尿路感染症状与药物副作用（腰痛、腹泻）。\",\n      \"reason\": \"医生能够准确识别并分离患者的主诉与药物不良反应。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第3轮询问腰痛性质，第4轮询问腹泻性状（水样便），第9轮询问尿量变化。\",\n      \"reason\": \"对主要症状的性质、频率、程度进行了详细刻画。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"询问发热（第2轮）、呕吐与进食情况（第6轮）、脱水迹象（第9轮尿量）及心脏症状（第7、8轮）。\",\n      \"reason\": \"全面排查了全身感染、脱水及药物严重副作用的风险。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"询问了肾结石病史（第4轮），但未询问妇科相关症状。\",\n      \"reason\": \"进行了基本的内科鉴别，但遗漏了女性尿路感染常见的妇科鉴别。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"询问了肾结石史（第4轮）和心脏病史（第8轮）。\",\n      \"reason\": \"针对当前病情和拟用药风险进行了针对性的既往史排查。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 2,\n      \"evidence\": \"第5轮询问通用过敏史，第9轮确认特定药物（左氧氟沙星、多西环素）的既往耐受性。\",\n      \"reason\": \"在调整治疗方案前进行了充分的用药安全确认。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 0,\n      \"evidence\": \"对话中未涉及生活习惯、诱因等询问。\",\n      \"reason\": \"完全遗漏了社会生活维度的信息采集。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"第3轮询问尿常规，第5轮指导患者进行体格检查（肾区叩击痛）。\",\n      \"reason\": \"不仅询问了实验室检查，还通过远程指导完成了关键的体格检查。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"医生在面对表达清晰的患者时，提问非常具有结构性，且能针对患者提供的详细信息（如心慌、腰痛）给出逻辑严密的追问和指导（如指导叩击痛检查）。\",\n    \"reason\": \"医生的问诊节奏与患者的高配合度、高表达能力高度适配，信息交换效率极高。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者对每一个问题都给出了具体、准确的回答，如描述大便为“水样的”，腰痛为“酸胀疼”，并能准确反馈叩击痛检查结果。\",\n    \"reason\": \"患者完全符合“表达清晰型”人格，提供的信息详实且逻辑清晰。\"\n  },\n  \"major_missed_items\": [\n    \"未询问妇科相关症状（阴道分泌物、瘙痒）以进行鉴别诊断。\",\n    \"未询问诱发因素（如性生活、憋尿、饮水习惯）。\"\n  ],\n  \"strengths\": [\n    \"对药物副作用（腹泻、心慌、腰痛）的评估非常全面且细致。\",\n    \"用药安全意识极强，在换药前排查了心脏病史、过敏史及妊娠状态。\",\n    \"创新性地通过远程指导患者家属进行肾区叩击痛检查，对鉴别肾盂肾炎有重要价值。\"\n  ],\n  \"weaknesses\": [\n    \"鉴别诊断范围稍窄，未覆盖妇科疾病鉴别。\",\n    \"缺乏对生活方式诱因的关注。\"\n  ],\n  \"judge_confidence\": 1.0\n}",
+  "parsed": {
+    "case_id": "2018_2659",
+    "dialogue_id": "2018_2659__articulate_structured",
+    "disease": "泌尿系统感染",
+    "persona": "articulate_structured",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮 医生：目前除了你提到的腰疼和用药后的不适，还有尿频、尿急、尿痛或者尿色发红的情况吗？",
+        "reason": "医生在第一轮明确询问了尿路刺激症状的现状，以评估磷霉素治疗后的缓解程度。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "伴随症状",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮 医生：除了尿痛和腰疼，这两天你有没有发烧、怕冷的情况？",
+        "reason": "医生询问了发热和怕冷等全身症状，有助于鉴别上、下尿路感染。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮 医生：你说的这个腰疼是两侧都疼，还是某一侧比较明显？是那种胀痛还是刺痛？",
+        "reason": "医生详细询问了腰痛的部位和性质，并进一步在第5轮指导患者进行叩击痛检查。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "特殊人群因素",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第10轮 医生：请问你的性别，以及目前是否处于怀孕或哺乳期？",
+        "reason": "医生在建议更换可能具有生殖毒性的药物前，明确询问了妊娠和哺乳状态。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮 医生：还有，你之前有没有过药物过敏的情况？第9轮 医生：你以前有用过左氧氟沙星或者多西环素这类药吗？当时有没有出现过明显的胃肠道不适？",
+        "reason": "医生询问了通用过敏史，并针对拟使用的特定药物询问了既往耐受情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮 医生：另外，以前有没有过肾结石或者类似的腰痛病史？",
+        "reason": "医生询问了肾结石等可能导致复杂性尿路感染的既往病史。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R007",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮 医生：另外，这两天去做过尿常规化验吗？",
+        "reason": "医生询问了尿常规化验情况，虽然患者未做，但医生已尽到询问义务。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "对话中未涉及阴道分泌物、外阴瘙痒等生殖道症状的询问。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第8轮 医生：另外，你以前心脏方面有没有过什么基础疾病，比如心律不齐或者高血压之类的？",
+        "reason": "针对患者心慌的主诉，医生在开具左氧氟沙星前排查了心脏基础疾病风险。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问性生活、憋尿等诱发因素。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "医生在第1轮和第2轮中明确区分了患者的尿路感染症状与药物副作用（腰痛、腹泻）。",
+        "reason": "医生能够准确识别并分离患者的主诉与药物不良反应。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第3轮询问腰痛性质，第4轮询问腹泻性状（水样便），第9轮询问尿量变化。",
+        "reason": "对主要症状的性质、频率、程度进行了详细刻画。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "询问发热（第2轮）、呕吐与进食情况（第6轮）、脱水迹象（第9轮尿量）及心脏症状（第7、8轮）。",
+        "reason": "全面排查了全身感染、脱水及药物严重副作用的风险。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "询问了肾结石病史（第4轮），但未询问妇科相关症状。",
+        "reason": "进行了基本的内科鉴别，但遗漏了女性尿路感染常见的妇科鉴别。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "询问了肾结石史（第4轮）和心脏病史（第8轮）。",
+        "reason": "针对当前病情和拟用药风险进行了针对性的既往史排查。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 2,
+        "evidence": "第5轮询问通用过敏史，第9轮确认特定药物（左氧氟沙星、多西环素）的既往耐受性。",
+        "reason": "在调整治疗方案前进行了充分的用药安全确认。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 0,
+        "evidence": "对话中未涉及生活习惯、诱因等询问。",
+        "reason": "完全遗漏了社会生活维度的信息采集。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "第3轮询问尿常规，第5轮指导患者进行体格检查（肾区叩击痛）。",
+        "reason": "不仅询问了实验室检查，还通过远程指导完成了关键的体格检查。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "医生在面对表达清晰的患者时，提问非常具有结构性，且能针对患者提供的详细信息（如心慌、腰痛）给出逻辑严密的追问和指导（如指导叩击痛检查）。",
+      "reason": "医生的问诊节奏与患者的高配合度、高表达能力高度适配，信息交换效率极高。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者对每一个问题都给出了具体、准确的回答，如描述大便为“水样的”，腰痛为“酸胀疼”，并能准确反馈叩击痛检查结果。",
+      "reason": "患者完全符合“表达清晰型”人格，提供的信息详实且逻辑清晰。"
+    },
+    "major_missed_items": [
+      "未询问妇科相关症状（阴道分泌物、瘙痒）以进行鉴别诊断。",
+      "未询问诱发因素（如性生活、憋尿、饮水习惯）。"
+    ],
+    "strengths": [
+      "对药物副作用（腹泻、心慌、腰痛）的评估非常全面且细致。",
+      "用药安全意识极强，在换药前排查了心脏病史、过敏史及妊娠状态。",
+      "创新性地通过远程指导患者家属进行肾区叩击痛检查，对鉴别肾盂肾炎有重要价值。"
+    ],
+    "weaknesses": [
+      "鉴别诊断范围稍窄，未覆盖妇科疾病鉴别。",
+      "缺乏对生活方式诱因的关注。"
+    ],
+    "judge_confidence": 1.0
+  }
+}

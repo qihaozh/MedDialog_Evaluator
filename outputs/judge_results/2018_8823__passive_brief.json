@@ -1,0 +1,187 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_8823\",\n  \"dialogue_id\": \"2018_8823__passive_brief\",\n  \"disease\": \"甲减\",\n  \"persona\": \"passive_brief\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮 医生：另外，你现在是怀孕第几周，还是已经分娩进入产后期了？\",\n      \"reason\": \"医生明确询问了患者当前的生育状态（产后）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第7轮 医生：请问你目前的体重是多少？\",\n      \"reason\": \"医生询问了患者当前的体重，这是计算药量的依据。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮 医生：请问你最近一次化验的促甲状腺激素（TSH）和游离甲状腺素（FT4）的具体数值是多少？\",\n      \"reason\": \"医生在首轮即询问了核心的实验室检查数值。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮 医生：请问你目前每天服用的优甲乐具体是多少微克？\",\n      \"reason\": \"医生询问了当前的服药剂量。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"对话中医生未询问是否存在漏服或自行减药等依从性问题。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮 医生：请问你平时服药的具体方法是怎样的，比如是否每天早晨空腹服用，以及是否与补钙、补铁药物或早餐间隔了足够的时间？\",\n      \"reason\": \"医生详细询问了服药方式及干扰因素。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮 医生：除了数值升高，你最近有感觉到乏力、怕冷或者心慌等不舒服吗？；第5轮 医生：产后这段时间你有没有心慌、手抖、出汗多或者睡眠不好的情况？\",\n      \"reason\": \"医生分别询问了甲减和甲亢的相关症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问孕期是否存在并发症或胎儿发育异常情况。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问新生儿的甲状腺功能筛查结果。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第10轮 医生：请问当时医生有没有提到过发病的原因？比如是因为桥本甲状腺炎，还是做过甲状腺手术或者碘131治疗？\",\n      \"reason\": \"医生询问了甲减的病因及既往治疗史。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"医生在第1轮询问了TSH/FT4数值及症状，第3轮确认了产后状态。\",\n      \"reason\": \"医生快速定位了患者的病情阶段和核心指标。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第1轮和第5轮分别针对甲减和药物过量可能导致的甲亢症状进行了排查。\",\n      \"reason\": \"症状询问全面，涵盖了病情控制的两个极端。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 0,\n      \"evidence\": \"未询问孕期并发症及新生儿筛查情况。\",\n      \"reason\": \"遗漏了妊娠甲减中关于胎儿和产科风险的关键询问。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"第8轮询问了抗体情况，第10轮询问了病因。\",\n      \"reason\": \"对病因有初步探寻，但未深入展开。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"第9轮和第10轮询问了孕前确诊情况及手术史。\",\n      \"reason\": \"明确了疾病的既往背景。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 2,\n      \"evidence\": \"第2轮、第3轮、第4轮详细询问了药量、服药方法及孕前药量。\",\n      \"reason\": \"用药史采集非常详尽，包括了干扰吸收的因素。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 1,\n      \"evidence\": \"第4轮询问了母乳喂养，第7轮询问了体重。\",\n      \"reason\": \"关注了产后哺乳和体重这两个影响药量的生活因素。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"询问了甲功数值、抗体、超声及产后复查情况。\",\n      \"reason\": \"检查信息覆盖全面。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"医生在面对回答简短的患者时，采用了结构化的提问方式（如第2轮、第10轮），在一个回合内给出多个选项或明确的询问点，有效引导了信息产出。\",\n    \"reason\": \"医生能够针对被动型患者调整提问策略，提高沟通效率。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者回答非常简短（如“目前是母乳喂养”、“记不太清楚了”），且对于不确定的检查结果表现出被动态度。\",\n    \"reason\": \"完全符合被动简短型人格设定。\"\n  },\n  \"major_missed_items\": [\n    \"新生儿甲状腺功能筛查结果\",\n    \"服药依从性（漏服/自行减药）\",\n    \"孕期产科并发症史\"\n  ],\n  \"strengths\": [\n    \"对服药细节（空腹、间隔时间、干扰药物）询问非常专业\",\n    \"对产后药量调整的逻辑清晰（结合体重、哺乳、孕前剂量）\",\n    \"症状排查兼顾了甲亢与甲减\"\n  ],\n  \"weaknesses\": [\n    \"忽视了对新生儿健康的关注（甲筛结果）\",\n    \"未确认患者是否存在漏服等依从性问题\",\n    \"未追溯孕期胎儿发育及产科风险\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_8823",
+    "dialogue_id": "2018_8823__passive_brief",
+    "disease": "甲减",
+    "persona": "passive_brief",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "特殊人群因素",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮 医生：另外，你现在是怀孕第几周，还是已经分娩进入产后期了？",
+        "reason": "医生明确询问了患者当前的生育状态（产后）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第7轮 医生：请问你目前的体重是多少？",
+        "reason": "医生询问了患者当前的体重，这是计算药量的依据。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "检查与就医信息",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮 医生：请问你最近一次化验的促甲状腺激素（TSH）和游离甲状腺素（FT4）的具体数值是多少？",
+        "reason": "医生在首轮即询问了核心的实验室检查数值。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮 医生：请问你目前每天服用的优甲乐具体是多少微克？",
+        "reason": "医生询问了当前的服药剂量。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "对话中医生未询问是否存在漏服或自行减药等依从性问题。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮 医生：请问你平时服药的具体方法是怎样的，比如是否每天早晨空腹服用，以及是否与补钙、补铁药物或早餐间隔了足够的时间？",
+        "reason": "医生详细询问了服药方式及干扰因素。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮 医生：除了数值升高，你最近有感觉到乏力、怕冷或者心慌等不舒服吗？；第5轮 医生：产后这段时间你有没有心慌、手抖、出汗多或者睡眠不好的情况？",
+        "reason": "医生分别询问了甲减和甲亢的相关症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "急症/危险信号",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问孕期是否存在并发症或胎儿发育异常情况。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R009",
+        "category": "特殊人群因素",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问新生儿的甲状腺功能筛查结果。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "既往史/家族史",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第10轮 医生：请问当时医生有没有提到过发病的原因？比如是因为桥本甲状腺炎，还是做过甲状腺手术或者碘131治疗？",
+        "reason": "医生询问了甲减的病因及既往治疗史。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "医生在第1轮询问了TSH/FT4数值及症状，第3轮确认了产后状态。",
+        "reason": "医生快速定位了患者的病情阶段和核心指标。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第1轮和第5轮分别针对甲减和药物过量可能导致的甲亢症状进行了排查。",
+        "reason": "症状询问全面，涵盖了病情控制的两个极端。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 0,
+        "evidence": "未询问孕期并发症及新生儿筛查情况。",
+        "reason": "遗漏了妊娠甲减中关于胎儿和产科风险的关键询问。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "第8轮询问了抗体情况，第10轮询问了病因。",
+        "reason": "对病因有初步探寻，但未深入展开。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "第9轮和第10轮询问了孕前确诊情况及手术史。",
+        "reason": "明确了疾病的既往背景。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 2,
+        "evidence": "第2轮、第3轮、第4轮详细询问了药量、服药方法及孕前药量。",
+        "reason": "用药史采集非常详尽，包括了干扰吸收的因素。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 1,
+        "evidence": "第4轮询问了母乳喂养，第7轮询问了体重。",
+        "reason": "关注了产后哺乳和体重这两个影响药量的生活因素。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "询问了甲功数值、抗体、超声及产后复查情况。",
+        "reason": "检查信息覆盖全面。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "医生在面对回答简短的患者时，采用了结构化的提问方式（如第2轮、第10轮），在一个回合内给出多个选项或明确的询问点，有效引导了信息产出。",
+      "reason": "医生能够针对被动型患者调整提问策略，提高沟通效率。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者回答非常简短（如“目前是母乳喂养”、“记不太清楚了”），且对于不确定的检查结果表现出被动态度。",
+      "reason": "完全符合被动简短型人格设定。"
+    },
+    "major_missed_items": [
+      "新生儿甲状腺功能筛查结果",
+      "服药依从性（漏服/自行减药）",
+      "孕期产科并发症史"
+    ],
+    "strengths": [
+      "对服药细节（空腹、间隔时间、干扰药物）询问非常专业",
+      "对产后药量调整的逻辑清晰（结合体重、哺乳、孕前剂量）",
+      "症状排查兼顾了甲亢与甲减"
+    ],
+    "weaknesses": [
+      "忽视了对新生儿健康的关注（甲筛结果）",
+      "未确认患者是否存在漏服等依从性问题",
+      "未追溯孕期胎儿发育及产科风险"
+    ],
+    "judge_confidence": 0.95
+  }
+}

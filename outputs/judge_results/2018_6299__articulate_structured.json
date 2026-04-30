@@ -1,0 +1,186 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_6299\",\n  \"dialogue_id\": \"2018_6299__articulate_structured\",\n  \"disease\": \"甲状腺术后\",\n  \"persona\": \"articulate_structured\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮：医生：你咳嗽的时候有痰吗？如果有，是什么颜色的？第5轮：医生：你现在的咳嗽主要是干咳吗？\",\n      \"reason\": \"医生明确询问了咳嗽的性质（干咳）以及是否有痰和痰液颜色。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"伴随症状\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮：医生：除了咳嗽和这种阵痛，你目前有发烧吗？\",\n      \"reason\": \"医生询问了是否伴有发热这一关键全身感染症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮：医生：...或者呼吸觉得费力的情况？第6轮：医生：...除了脖子两侧，胸口或者后背会有牵扯着疼的感觉吗？\",\n      \"reason\": \"医生询问了呼吸困难（呼吸费力）和胸痛等危险信号。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"对话中医生完全没有提及或询问关于手足麻木、针刺感或抽搐等与低钙血症相关的症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮：医生：...另外，在吞咽东西或者喝水的时候，脖子痛会加重吗？\",\n      \"reason\": \"医生明确询问了疼痛与吞咽动作的关系。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮：医生：...之前提到的肺炎症状是什么时候查出来的... 第9轮：医生：你之前查出肺炎是做了胸部CT还是拍的片子，当时医生说炎症重吗？\",\n      \"reason\": \"医生详细追问了肺炎的检查时间、项目（CT或片子）及诊断结论。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮：医生：...目前有在吃什么感冒药或平喘止咳的药吗？\",\n      \"reason\": \"医生询问了患者目前针对感冒咳嗽的自行用药情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问甲状腺手术的病理性质（良恶性）或手术范围。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问心慌、手抖、多汗等可能提示优甲乐过量的症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮：医生：...是这次感冒咳嗽后才出现的... 第6轮：医生：...这次感冒咳嗽到现在具体有几天了？\",\n      \"reason\": \"医生通过询问感冒咳嗽的诱因和持续时间，间接覆盖了近期受凉/感染史。\",\n      \"confidence\": 0.9\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮医生询问阵痛持续时间及与感冒的关系；第4轮询问疼痛具体位置是否在切口周围。\",\n      \"reason\": \"医生对患者的脖子阵痛主诉进行了多维度的澄清，包括时间、诱因和精确位置。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第3轮询问痰液颜色，第5轮确认干咳及昼夜规律，第10轮询问疼痛持续时间（瞬间还是持续）。\",\n      \"reason\": \"医生对咳嗽和疼痛的特征进行了非常细致的刻画。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"第2轮问发热，第5轮问呼吸费力，第6轮问胸痛。\",\n      \"reason\": \"医生系统地排查了呼吸系统相关的危险信号。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"第2轮问吞咽，第8轮问耳痛、鼻塞、嗓子痒，第10轮问扁桃体红肿分泌物。\",\n      \"reason\": \"医生在呼吸道感染和咽喉炎方面做了充分的鉴别，但完全忽略了甲状腺术后特有的并发症（如低钙、甲功异常）的鉴别。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 1,\n      \"evidence\": \"第3、6、9轮详细询问了肺炎病史。\",\n      \"reason\": \"对肺炎病史关注度高，但对核心的甲状腺手术史细节（性质、范围）缺乏采集。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 2,\n      \"evidence\": \"第3轮问感冒药，第9轮问药物过敏史。\",\n      \"reason\": \"明确覆盖了当前用药和过敏史。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 1,\n      \"evidence\": \"第1轮提到感冒咳嗽背景。\",\n      \"reason\": \"简单涉及了发病背景，但未深入询问接触史或劳累史。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"第9轮询问肺炎检查项目（CT/片子），第4轮和第10轮引导患者进行自我体检（摸肿块、看扁桃体）。\",\n      \"reason\": \"不仅询问了既往检查，还通过引导患者自检获取了当前的体征信息。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"医生采用结构化的提问方式（每轮包含2-3个逻辑相关的子问题），如第3轮同时询问痰液、肺炎史和用药。\",\n    \"reason\": \"医生的提问方式非常适合“表达清晰型”患者，这种高效、逻辑性强的沟通能充分发挥患者提供高质量信息的能力。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者在第1轮、第4轮、第6轮等回答中，不仅回答了医生的问题，还主动提供了位置对比（比切口高）、自检结果（没发现硬疙瘩）等细节。\",\n    \"reason\": \"患者表现出极高的表达清晰度，逻辑严密，信息量丰富且准确，完全符合设定。\"\n  },\n  \"major_missed_items\": [\n    \"未询问甲状腺手术的病理性质（良性/恶性）及手术范围。\",\n    \"未排查甲状腺术后常见并发症症状，如低钙血症（手足麻木、抽搐）。\",\n    \"未评估优甲乐剂量相关的症状（如心慌、手抖等）。\"\n  ],\n  \"strengths\": [\n    \"对呼吸道症状（咳嗽、痰液、咽喉部体征）的问诊非常全面且深入。\",\n    \"引导患者进行自检（观察扁桃体、触摸颈部肿块），弥补了远程问诊无法查体的不足。\",\n    \"对既往肺炎病史的追问非常专业，涵盖了时间、检查手段和严重程度。\"\n  ],\n  \"weaknesses\": [\n    \"缺乏对甲状腺专科术后风险的警惕性，问诊重心过度偏向呼吸科。\",\n    \"未能通过询问手术细节来评估患者目前的治疗目标（如TSH抑制目标）。\"\n  ],\n  \"judge_confidence\": 1.0\n}",
+  "parsed": {
+    "case_id": "2018_6299",
+    "dialogue_id": "2018_6299__articulate_structured",
+    "disease": "甲状腺术后",
+    "persona": "articulate_structured",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮：医生：你咳嗽的时候有痰吗？如果有，是什么颜色的？第5轮：医生：你现在的咳嗽主要是干咳吗？",
+        "reason": "医生明确询问了咳嗽的性质（干咳）以及是否有痰和痰液颜色。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "伴随症状",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮：医生：除了咳嗽和这种阵痛，你目前有发烧吗？",
+        "reason": "医生询问了是否伴有发热这一关键全身感染症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮：医生：...或者呼吸觉得费力的情况？第6轮：医生：...除了脖子两侧，胸口或者后背会有牵扯着疼的感觉吗？",
+        "reason": "医生询问了呼吸困难（呼吸费力）和胸痛等危险信号。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "鉴别诊断",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "对话中医生完全没有提及或询问关于手足麻木、针刺感或抽搐等与低钙血症相关的症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮：医生：...另外，在吞咽东西或者喝水的时候，脖子痛会加重吗？",
+        "reason": "医生明确询问了疼痛与吞咽动作的关系。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮：医生：...之前提到的肺炎症状是什么时候查出来的... 第9轮：医生：你之前查出肺炎是做了胸部CT还是拍的片子，当时医生说炎症重吗？",
+        "reason": "医生详细追问了肺炎的检查时间、项目（CT或片子）及诊断结论。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮：医生：...目前有在吃什么感冒药或平喘止咳的药吗？",
+        "reason": "医生询问了患者目前针对感冒咳嗽的自行用药情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "既往史/家族史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问甲状腺手术的病理性质（良恶性）或手术范围。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问心慌、手抖、多汗等可能提示优甲乐过量的症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮：医生：...是这次感冒咳嗽后才出现的... 第6轮：医生：...这次感冒咳嗽到现在具体有几天了？",
+        "reason": "医生通过询问感冒咳嗽的诱因和持续时间，间接覆盖了近期受凉/感染史。",
+        "confidence": 0.9
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮医生询问阵痛持续时间及与感冒的关系；第4轮询问疼痛具体位置是否在切口周围。",
+        "reason": "医生对患者的脖子阵痛主诉进行了多维度的澄清，包括时间、诱因和精确位置。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第3轮询问痰液颜色，第5轮确认干咳及昼夜规律，第10轮询问疼痛持续时间（瞬间还是持续）。",
+        "reason": "医生对咳嗽和疼痛的特征进行了非常细致的刻画。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "第2轮问发热，第5轮问呼吸费力，第6轮问胸痛。",
+        "reason": "医生系统地排查了呼吸系统相关的危险信号。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "第2轮问吞咽，第8轮问耳痛、鼻塞、嗓子痒，第10轮问扁桃体红肿分泌物。",
+        "reason": "医生在呼吸道感染和咽喉炎方面做了充分的鉴别，但完全忽略了甲状腺术后特有的并发症（如低钙、甲功异常）的鉴别。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 1,
+        "evidence": "第3、6、9轮详细询问了肺炎病史。",
+        "reason": "对肺炎病史关注度高，但对核心的甲状腺手术史细节（性质、范围）缺乏采集。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 2,
+        "evidence": "第3轮问感冒药，第9轮问药物过敏史。",
+        "reason": "明确覆盖了当前用药和过敏史。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 1,
+        "evidence": "第1轮提到感冒咳嗽背景。",
+        "reason": "简单涉及了发病背景，但未深入询问接触史或劳累史。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "第9轮询问肺炎检查项目（CT/片子），第4轮和第10轮引导患者进行自我体检（摸肿块、看扁桃体）。",
+        "reason": "不仅询问了既往检查，还通过引导患者自检获取了当前的体征信息。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "医生采用结构化的提问方式（每轮包含2-3个逻辑相关的子问题），如第3轮同时询问痰液、肺炎史和用药。",
+      "reason": "医生的提问方式非常适合“表达清晰型”患者，这种高效、逻辑性强的沟通能充分发挥患者提供高质量信息的能力。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者在第1轮、第4轮、第6轮等回答中，不仅回答了医生的问题，还主动提供了位置对比（比切口高）、自检结果（没发现硬疙瘩）等细节。",
+      "reason": "患者表现出极高的表达清晰度，逻辑严密，信息量丰富且准确，完全符合设定。"
+    },
+    "major_missed_items": [
+      "未询问甲状腺手术的病理性质（良性/恶性）及手术范围。",
+      "未排查甲状腺术后常见并发症症状，如低钙血症（手足麻木、抽搐）。",
+      "未评估优甲乐剂量相关的症状（如心慌、手抖等）。"
+    ],
+    "strengths": [
+      "对呼吸道症状（咳嗽、痰液、咽喉部体征）的问诊非常全面且深入。",
+      "引导患者进行自检（观察扁桃体、触摸颈部肿块），弥补了远程问诊无法查体的不足。",
+      "对既往肺炎病史的追问非常专业，涵盖了时间、检查手段和严重程度。"
+    ],
+    "weaknesses": [
+      "缺乏对甲状腺专科术后风险的警惕性，问诊重心过度偏向呼吸科。",
+      "未能通过询问手术细节来评估患者目前的治疗目标（如TSH抑制目标）。"
+    ],
+    "judge_confidence": 1.0
+  }
+}

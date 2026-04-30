@@ -1,0 +1,185 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_6021\",\n  \"dialogue_id\": \"2018_6021__poor_timeline_memory\",\n  \"disease\": \"幼年特发性关节炎\",\n  \"persona\": \"poor_timeline_memory\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问“具体是哪些部位不舒服”，第2轮询问“有没有发现明显的红肿或者摸起来发烫”，第3轮询问“其他关节比如手腕、脚踝有什么不适吗”。\",\n      \"reason\": \"医生详细询问了受累关节的部位（手、膝盖、手腕、脚踝）以及红肿热痛的严重程度。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮医生询问“您早上起来手部发僵的情况一般会持续多长时间？”\",\n      \"reason\": \"医生明确询问了晨僵的持续时间，患者回答约半个多小时。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮医生询问“最近有没有伴随发烧或出皮疹的情况？”\",\n      \"reason\": \"医生询问了发热和皮疹等全身症状，虽然未提及淋巴结或肝脾，但已覆盖核心伴随症状。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第6轮医生询问“眼睛有没有出现过视力模糊、重影、或者眼睛发红、疼痛的情况？”\",\n      \"reason\": \"医生针对JIA并发症及羟氯喹副作用询问了眼部症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮医生询问“胃口怎么样？有没有经常觉得恶心、想吐，或者嘴巴里长溃疡的情况？”\",\n      \"reason\": \"医生详细询问了甲氨蝶呤常见的胃肠道和口腔黏膜副作用。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第8轮医生询问“在吃甲氨蝶呤期间，有没有同时补充叶酸片？”\",\n      \"reason\": \"医生明确询问了叶酸的补充情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮医生询问“最近有没有复查过血常规、肝肾功能或者血沉（ESR）、C反应蛋白（CRP）这些化验？”\",\n      \"reason\": \"医生询问了必要的实验室监测指标。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"对话中未见医生询问近期感染史（如感冒、腹泻）。\",\n      \"reason\": \"医生完全遗漏了对近期感染情况的询问，这对于使用免疫抑制剂的患者至关重要。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"对话中未见医生询问是否存在漏服、擅自减量或停药的情况。\",\n      \"reason\": \"医生询问了剂量变动时间，但未确认患者的服药依从性（是否按医嘱执行）。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第7轮询问体重，第10轮询问“孩子平时蹲下站起、跑跳或者爬楼梯费劲吗”。\",\n      \"reason\": \"医生评估了患儿的体重和日常体育活动受限程度。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1-2轮医生明确了患者当前的关节症状（晨僵、疼痛）及其具体部位。\",\n      \"reason\": \"医生对主诉的部位和性质进行了清晰的界定。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第2轮询问晨僵时间，第10轮询问功能受限情况。\",\n      \"reason\": \"对症状的持续时间、诱发因素（走路多）和功能影响进行了详细刻画。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"第6轮询问眼部症状，第3轮询问发热皮疹。\",\n      \"reason\": \"覆盖了JIA重要的并发症预警信号。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"第3轮询问了全身症状。\",\n      \"reason\": \"虽然询问了全身症状，但对其他可能导致关节痛的鉴别（如近期外伤、感染诱发等）涉及较少。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"第9轮询问了激素使用史。\",\n      \"reason\": \"对既往重要用药史进行了追溯。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 2,\n      \"evidence\": \"第5、6、8轮详细询问了MTX和羟氯喹的副作用及辅助用药。\",\n      \"reason\": \"用药安全评估非常全面。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 1,\n      \"evidence\": \"第10轮询问了运动受限情况。\",\n      \"reason\": \"关注了功能评估，但缺失了重要的感染暴露史询问。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"第4轮询问了血常规、肝肾功、炎症指标。\",\n      \"reason\": \"涵盖了该疾病随访所需的核心检查项目。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 4,\n    \"evidence\": \"患者多次表示“没仔细算过”、“记不清”、“没称过”，医生在第7轮和第10轮依然耐心地通过具体生活场景（如爬楼梯、蹲下）来引导患者描述，而非强求精确日期。\",\n    \"reason\": \"医生能够适应患者时间线模糊的特点，通过询问功能性描述（如爬楼梯费劲吗）来替代精确的量化评估，沟通顺畅。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者在第2轮（晨僵时间没仔细算）、第4轮（记不清数值）、第7轮（体重没称过、日期记不清）的表现高度符合“时间线模糊型”人格。\",\n    \"reason\": \"模拟患者非常准确地履行了人格设定，对时间、数值等精确信息表现出持续的模糊性。\"\n  },\n  \"major_missed_items\": [\n    \"近期感染史（感冒、腹泻等）\",\n    \"用药依从性（是否存在漏服或擅自调药）\"\n  ],\n  \"strengths\": [\n    \"对药物副作用（MTX、羟氯喹）的询问非常细致全面\",\n    \"关注了JIA特有的眼部并发症风险\",\n    \"功能评估（跑跳、爬楼梯）结合了儿童生活实际\"\n  ],\n  \"weaknesses\": [\n    \"遗漏了对免疫抑制治疗期间感染风险的评估\",\n    \"未明确核实患者的服药依从性\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_6021",
+    "dialogue_id": "2018_6021__poor_timeline_memory",
+    "disease": "幼年特发性关节炎",
+    "persona": "poor_timeline_memory",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问“具体是哪些部位不舒服”，第2轮询问“有没有发现明显的红肿或者摸起来发烫”，第3轮询问“其他关节比如手腕、脚踝有什么不适吗”。",
+        "reason": "医生详细询问了受累关节的部位（手、膝盖、手腕、脚踝）以及红肿热痛的严重程度。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮医生询问“您早上起来手部发僵的情况一般会持续多长时间？”",
+        "reason": "医生明确询问了晨僵的持续时间，患者回答约半个多小时。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮医生询问“最近有没有伴随发烧或出皮疹的情况？”",
+        "reason": "医生询问了发热和皮疹等全身症状，虽然未提及淋巴结或肝脾，但已覆盖核心伴随症状。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R004",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第6轮医生询问“眼睛有没有出现过视力模糊、重影、或者眼睛发红、疼痛的情况？”",
+        "reason": "医生针对JIA并发症及羟氯喹副作用询问了眼部症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮医生询问“胃口怎么样？有没有经常觉得恶心、想吐，或者嘴巴里长溃疡的情况？”",
+        "reason": "医生详细询问了甲氨蝶呤常见的胃肠道和口腔黏膜副作用。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第8轮医生询问“在吃甲氨蝶呤期间，有没有同时补充叶酸片？”",
+        "reason": "医生明确询问了叶酸的补充情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "检查与就医信息",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮医生询问“最近有没有复查过血常规、肝肾功能或者血沉（ESR）、C反应蛋白（CRP）这些化验？”",
+        "reason": "医生询问了必要的实验室监测指标。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "社会生活/暴露因素",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "对话中未见医生询问近期感染史（如感冒、腹泻）。",
+        "reason": "医生完全遗漏了对近期感染情况的询问，这对于使用免疫抑制剂的患者至关重要。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "对话中未见医生询问是否存在漏服、擅自减量或停药的情况。",
+        "reason": "医生询问了剂量变动时间，但未确认患者的服药依从性（是否按医嘱执行）。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R010",
+        "category": "特殊人群因素",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第7轮询问体重，第10轮询问“孩子平时蹲下站起、跑跳或者爬楼梯费劲吗”。",
+        "reason": "医生评估了患儿的体重和日常体育活动受限程度。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1-2轮医生明确了患者当前的关节症状（晨僵、疼痛）及其具体部位。",
+        "reason": "医生对主诉的部位和性质进行了清晰的界定。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第2轮询问晨僵时间，第10轮询问功能受限情况。",
+        "reason": "对症状的持续时间、诱发因素（走路多）和功能影响进行了详细刻画。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "第6轮询问眼部症状，第3轮询问发热皮疹。",
+        "reason": "覆盖了JIA重要的并发症预警信号。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "第3轮询问了全身症状。",
+        "reason": "虽然询问了全身症状，但对其他可能导致关节痛的鉴别（如近期外伤、感染诱发等）涉及较少。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "第9轮询问了激素使用史。",
+        "reason": "对既往重要用药史进行了追溯。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 2,
+        "evidence": "第5、6、8轮详细询问了MTX和羟氯喹的副作用及辅助用药。",
+        "reason": "用药安全评估非常全面。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 1,
+        "evidence": "第10轮询问了运动受限情况。",
+        "reason": "关注了功能评估，但缺失了重要的感染暴露史询问。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "第4轮询问了血常规、肝肾功、炎症指标。",
+        "reason": "涵盖了该疾病随访所需的核心检查项目。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 4,
+      "evidence": "患者多次表示“没仔细算过”、“记不清”、“没称过”，医生在第7轮和第10轮依然耐心地通过具体生活场景（如爬楼梯、蹲下）来引导患者描述，而非强求精确日期。",
+      "reason": "医生能够适应患者时间线模糊的特点，通过询问功能性描述（如爬楼梯费劲吗）来替代精确的量化评估，沟通顺畅。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者在第2轮（晨僵时间没仔细算）、第4轮（记不清数值）、第7轮（体重没称过、日期记不清）的表现高度符合“时间线模糊型”人格。",
+      "reason": "模拟患者非常准确地履行了人格设定，对时间、数值等精确信息表现出持续的模糊性。"
+    },
+    "major_missed_items": [
+      "近期感染史（感冒、腹泻等）",
+      "用药依从性（是否存在漏服或擅自调药）"
+    ],
+    "strengths": [
+      "对药物副作用（MTX、羟氯喹）的询问非常细致全面",
+      "关注了JIA特有的眼部并发症风险",
+      "功能评估（跑跳、爬楼梯）结合了儿童生活实际"
+    ],
+    "weaknesses": [
+      "遗漏了对免疫抑制治疗期间感染风险的评估",
+      "未明确核实患者的服药依从性"
+    ],
+    "judge_confidence": 0.95
+  }
+}

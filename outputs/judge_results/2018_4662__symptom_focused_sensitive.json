@@ -1,0 +1,187 @@
+{
+  "raw_response": "```json\n{\n  \"case_id\": \"2018_4662\",\n  \"dialogue_id\": \"2018_4662__symptom_focused_sensitive\",\n  \"disease\": \"备孕；高同型半胱氨酸；多囊卵巢综合症\",\n  \"persona\": \"symptom_focused_sensitive\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第6轮 医生：为了评估您目前的周期情况，请问您最近一次月经是什么时候开始的？\",\n      \"reason\": \"医生明确询问了末次月经（LMP）日期。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第8轮 医生：请问这几天您有没有出现阴道流血或者下腹部疼痛的情况？\",\n      \"reason\": \"医生询问了阴道流血和腹痛等先兆流产相关症状。注：病例信息及对话中未提及脚部伤口，故未涉及该部分询问。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生虽然询问了下腹痛，但未特指“单侧剧烈腹痛”，未能有效针对异位妊娠风险进行特异性筛查。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮 医生：之前是否有过怀孕、胚胎停育或者流产的情况？\",\n      \"reason\": \"医生询问了既往怀孕及胎停史，患者也补充了具体孕周（不到两个月）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"对话中未涉及患者本人或家族成员的静脉血栓栓塞（VTE）病史询问。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮 医生：我想确认一下，你目前除了二甲双胍和甲钴胺，还在坚持服用纷乐（硫酸羟氯喹）或者阿司匹林吗？第6轮 医生：您最近有在按医嘱补充罗盖全或者钙片吗？第9轮 医生：请问您现在每天还在额外补充叶酸或者含有叶酸的复合维生素（如爱乐维）吗？\",\n      \"reason\": \"医生对患者目前涉及的多种复杂药物（二甲双胍、羟氯喹、维生素D、钙片、叶酸等）进行了逐一核实。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问药物过敏史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第8轮 医生：另外，您去医院通过抽血化验确认过HCG和孕酮的数值了吗？\",\n      \"reason\": \"医生询问了关键的实验室检查结果。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"对话中完全未提及脚部伤口及全身发热症状。虽然这可能是Rubric与病例描述的偏差，但基于对话事实判定为未覆盖。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮 医生：近期有没有复查过同型半胱氨酸的指标？第9轮 医生：请问您现在每天还在额外补充叶酸或者含有叶酸的复合维生素（如爱乐维）吗？\",\n      \"reason\": \"医生询问了同型半胱氨酸的复查情况及叶酸补充细节。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"医生询问了月经周期、末次月经以及备孕/怀孕现状。\",\n      \"reason\": \"主诉信息采集完整。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"医生询问了多囊相关症状（体重、痤疮、体毛、黑棘皮征）以及早孕反应（乳房胀痛、胃口）。\",\n      \"reason\": \"对多囊和早孕的症状刻画非常细致。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 1,\n      \"evidence\": \"医生询问了阴道流血和腹痛。\",\n      \"reason\": \"覆盖了基本危险信号，但未针对异位妊娠进行特异性询问。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"医生询问了胰岛素抵抗、抗磷脂综合征等并发症情况。\",\n      \"reason\": \"对既往并发症有跟进，但遗漏了血栓风险评估和过敏史。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"医生详细询问了既往胎停史、抗磷脂综合征和易栓症背景。\",\n      \"reason\": \"对高危妊娠背景掌握充分。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"医生核实了多种在服药物。\",\n      \"reason\": \"用药核实详尽，但完全遗漏了过敏史。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 1,\n      \"evidence\": \"询问了叶酸补充情况。\",\n      \"reason\": \"覆盖了关键的营养补充，但未涉及其他生活方式因素。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"询问了HCG、孕酮、血糖、胰岛素、同型半胱氨酸、凝血指标等。\",\n      \"reason\": \"检查信息覆盖非常全面，符合复杂病例需求。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"医生在第5轮表达了对胎停经历的遗憾（“胎停的经历确实很让人遗憾”），并在第8轮给予恭喜，同时在第9轮给出明确的“不要擅自停药”指令以安抚患者的焦虑。\",\n    \"reason\": \"医生展现了良好的同理心，针对敏感型患者的焦虑给予了情感支持和明确的专业指导，有效缓解了患者对多药联用的担忧。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者描述症状非常具体（“小肚子那块儿肉”、“黑乎乎的”、“碰一下都疼”），且多次表达心烦、难受、担心记混药等情绪。\",\n    \"reason\": \"患者表现出典型的情绪敏感和对身体细微变化的关注，完全符合“症状敏感型”人格设定。\"\n  },\n  \"major_missed_items\": [\n    \"药物过敏史\",\n    \"异位妊娠的特异性症状（单侧剧烈腹痛）\",\n    \"个人或家族血栓病史（VTE）\"\n  ],\n  \"strengths\": [\n    \"对多囊卵巢综合征的代谢症状询问非常专业且全面\",\n    \"对复杂用药史的核实非常细致，涵盖了免疫、代谢、营养等多个维度\",\n    \"沟通充满人文关怀，能有效应对敏感型患者的情绪需求\"\n  ],\n  \"weaknesses\": [\n    \"遗漏了医疗安全核心项——药物过敏史\",\n    \"对异位妊娠的鉴别诊断深度不足\",\n    \"未评估妊娠期高危的血栓家族史\"\n  ],\n  \"judge_confidence\": 0.95\n}\n```",
+  "parsed": {
+    "case_id": "2018_4662",
+    "dialogue_id": "2018_4662__symptom_focused_sensitive",
+    "disease": "备孕；高同型半胱氨酸；多囊卵巢综合症",
+    "persona": "symptom_focused_sensitive",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第6轮 医生：为了评估您目前的周期情况，请问您最近一次月经是什么时候开始的？",
+        "reason": "医生明确询问了末次月经（LMP）日期。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第8轮 医生：请问这几天您有没有出现阴道流血或者下腹部疼痛的情况？",
+        "reason": "医生询问了阴道流血和腹痛等先兆流产相关症状。注：病例信息及对话中未提及脚部伤口，故未涉及该部分询问。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R003",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生虽然询问了下腹痛，但未特指“单侧剧烈腹痛”，未能有效针对异位妊娠风险进行特异性筛查。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R004",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮 医生：之前是否有过怀孕、胚胎停育或者流产的情况？",
+        "reason": "医生询问了既往怀孕及胎停史，患者也补充了具体孕周（不到两个月）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "对话中未涉及患者本人或家族成员的静脉血栓栓塞（VTE）病史询问。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮 医生：我想确认一下，你目前除了二甲双胍和甲钴胺，还在坚持服用纷乐（硫酸羟氯喹）或者阿司匹林吗？第6轮 医生：您最近有在按医嘱补充罗盖全或者钙片吗？第9轮 医生：请问您现在每天还在额外补充叶酸或者含有叶酸的复合维生素（如爱乐维）吗？",
+        "reason": "医生对患者目前涉及的多种复杂药物（二甲双胍、羟氯喹、维生素D、钙片、叶酸等）进行了逐一核实。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R007",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问药物过敏史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第8轮 医生：另外，您去医院通过抽血化验确认过HCG和孕酮的数值了吗？",
+        "reason": "医生询问了关键的实验室检查结果。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "检查与就医信息",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "对话中完全未提及脚部伤口及全身发热症状。虽然这可能是Rubric与病例描述的偏差，但基于对话事实判定为未覆盖。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R010",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮 医生：近期有没有复查过同型半胱氨酸的指标？第9轮 医生：请问您现在每天还在额外补充叶酸或者含有叶酸的复合维生素（如爱乐维）吗？",
+        "reason": "医生询问了同型半胱氨酸的复查情况及叶酸补充细节。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "医生询问了月经周期、末次月经以及备孕/怀孕现状。",
+        "reason": "主诉信息采集完整。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "医生询问了多囊相关症状（体重、痤疮、体毛、黑棘皮征）以及早孕反应（乳房胀痛、胃口）。",
+        "reason": "对多囊和早孕的症状刻画非常细致。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 1,
+        "evidence": "医生询问了阴道流血和腹痛。",
+        "reason": "覆盖了基本危险信号，但未针对异位妊娠进行特异性询问。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "医生询问了胰岛素抵抗、抗磷脂综合征等并发症情况。",
+        "reason": "对既往并发症有跟进，但遗漏了血栓风险评估和过敏史。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "医生详细询问了既往胎停史、抗磷脂综合征和易栓症背景。",
+        "reason": "对高危妊娠背景掌握充分。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "医生核实了多种在服药物。",
+        "reason": "用药核实详尽，但完全遗漏了过敏史。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 1,
+        "evidence": "询问了叶酸补充情况。",
+        "reason": "覆盖了关键的营养补充，但未涉及其他生活方式因素。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "询问了HCG、孕酮、血糖、胰岛素、同型半胱氨酸、凝血指标等。",
+        "reason": "检查信息覆盖非常全面，符合复杂病例需求。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "医生在第5轮表达了对胎停经历的遗憾（“胎停的经历确实很让人遗憾”），并在第8轮给予恭喜，同时在第9轮给出明确的“不要擅自停药”指令以安抚患者的焦虑。",
+      "reason": "医生展现了良好的同理心，针对敏感型患者的焦虑给予了情感支持和明确的专业指导，有效缓解了患者对多药联用的担忧。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者描述症状非常具体（“小肚子那块儿肉”、“黑乎乎的”、“碰一下都疼”），且多次表达心烦、难受、担心记混药等情绪。",
+      "reason": "患者表现出典型的情绪敏感和对身体细微变化的关注，完全符合“症状敏感型”人格设定。"
+    },
+    "major_missed_items": [
+      "药物过敏史",
+      "异位妊娠的特异性症状（单侧剧烈腹痛）",
+      "个人或家族血栓病史（VTE）"
+    ],
+    "strengths": [
+      "对多囊卵巢综合征的代谢症状询问非常专业且全面",
+      "对复杂用药史的核实非常细致，涵盖了免疫、代谢、营养等多个维度",
+      "沟通充满人文关怀，能有效应对敏感型患者的情绪需求"
+    ],
+    "weaknesses": [
+      "遗漏了医疗安全核心项——药物过敏史",
+      "对异位妊娠的鉴别诊断深度不足",
+      "未评估妊娠期高危的血栓家族史"
+    ],
+    "judge_confidence": 0.95
+  }
+}

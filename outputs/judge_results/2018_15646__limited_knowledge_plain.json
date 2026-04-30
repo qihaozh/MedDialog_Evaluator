@@ -1,0 +1,185 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_15646\",\n  \"dialogue_id\": \"2018_15646__limited_knowledge_plain\",\n  \"disease\": \"慢性咽炎\",\n  \"persona\": \"limited_knowledge_plain\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：您最近嗓子具体有哪些不舒服的感觉？比如干痒、异物感或者疼痛，这种情况持续多长时间了？\",\n      \"reason\": \"医生在第一轮对话中明确询问了咽部不适的具体性质（干痒、异物感、疼痛）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：您最近嗓子具体有哪些不舒服的感觉？...这种情况持续多长时间了？...医生：您平时抽烟、喝酒吗？或者有没有发现，在吃辣的东西、熬夜或者说话多之后，这些症状会变得更明显？\",\n      \"reason\": \"医生询问了病程持续时间（第一轮）以及加重诱因如辛辣饮食、熬夜、说话多（第三轮）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：您在吃饭吞咽的时候，有没有觉得费劲或者有梗阻感？平时是吞口水时异物感明显，还是吃东西时更明显？\",\n      \"reason\": \"医生在第十轮明确询问了吞咽困难和进食梗阻感，用于排除器质性病变。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：除了嗓子不舒服，平时说话声音会嘶哑吗？\",\n      \"reason\": \"医生在第七轮询问了是否存在声音嘶哑。虽然未提及呼吸困难或痰中带血，但已覆盖核心危险信号之一。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：平时有没有反酸、烧心，或者觉得胃里不舒服的情况？尤其是吃完饭或者躺下以后，嗓子的感觉会加重吗？\",\n      \"reason\": \"医生在第四轮详细询问了胃食管反流相关的症状及诱发因素。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：平时鼻子通气怎么样？有没有鼻塞、流涕，或者总觉得有鼻涕往嗓子眼里流的感觉？\",\n      \"reason\": \"医生在第五轮询问了鼻部症状及鼻后滴流感，以排除上呼吸道咳嗽综合征。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"医生：您之前尝试服用过甘桔冰梅片、黄芪颗粒或者口炎清颗粒这些药物吗？如果有的话，服用后效果怎么样，大概用了多久？\",\n      \"reason\": \"医生虽然询问了既往用药及疗效，但完全遗漏了对“药物过敏史”的询问，不符合Rubric的完整要求。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：您平时抽烟、喝酒吗？或者有没有发现，在吃辣的东西、熬夜或者说话多之后，这些症状会变得更明显？\",\n      \"reason\": \"医生在第三轮询问了烟酒嗜好及辛辣饮食习惯。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"对话中医生未询问患者是否进行过电子喉镜、胃镜等专科检查。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：您平时的职业是什么？工作环境里灰尘、油烟多吗，或者平时由于工作需要必须经常长时间说话吗？\",\n      \"reason\": \"医生在第九轮询问了职业用声情况及工作环境暴露因素。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"医生在第一轮询问了症状性质（干痒、异物感、疼痛）和持续时间。\",\n      \"reason\": \"主诉的性质和时间均得到明确采集。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"医生询问了咳嗽、痰液性质（第二轮）、口渴情况（第七轮）、手脚心发烫/盗汗（第八轮）。\",\n      \"reason\": \"医生不仅关注了咽部局部症状，还通过中医视角询问了全身伴随症状（阴虚表现）。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"医生询问了声音嘶哑（第七轮）和吞咽梗阻感（第十轮）。\",\n      \"reason\": \"覆盖了慢性咽炎鉴别诊断中最重要的危险信号。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"医生询问了胃食管反流症状（第四轮）和鼻部症状（第五轮）。\",\n      \"reason\": \"对引起慢性咽炎的常见病因（反流性咽喉炎、鼻后滴流）进行了系统排查。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 1,\n      \"evidence\": \"医生询问了诱发因素（第三轮）和职业环境（第九轮）。\",\n      \"reason\": \"对生活方式和职业风险有覆盖，但未询问既往基础病史。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"医生询问了特定中成药的用药史及疗效（第六轮）。\",\n      \"reason\": \"询问了用药史，但未询问过敏史。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"医生询问了烟酒嗜好、饮食习惯（第三轮）和职业用声（第九轮）。\",\n      \"reason\": \"社会生活因素覆盖全面。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 0,\n      \"evidence\": \"对话中未涉及任何既往检查信息的询问。\",\n      \"reason\": \"完全遗漏了对客观检查结果的采集。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"医生使用了“嗓子眼儿”、“冒烟”、“疙瘩”等通俗词汇，并解释了询问反酸的原因。\",\n    \"reason\": \"医生非常出色地适配了“医学知识有限型”患者，语言平实易懂，且在询问鉴别诊断时给出了具体的场景引导（如躺下后加重），有助于患者理解和回答。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者描述症状为“干巴巴”、“塞了个小东西”、“吭咔几声”、“嗓子眼干得都要冒烟了”。\",\n    \"reason\": \"患者的语言表达完全符合医学知识有限的设定，使用了大量形象的感官描述而非医学术语，且对医生的引导给出了符合逻辑的反馈。\"\n  },\n  \"major_missed_items\": [\n    \"药物过敏史\",\n    \"既往专科检查（如电子喉镜）及结果\"\n  ],\n  \"strengths\": [\n    \"问诊逻辑严密，系统地排查了反流和鼻部因素。\",\n    \"对中医阴虚症状（口渴、手足心热、盗汗）进行了针对性询问，有助于中医辨证。\",\n    \"沟通技巧优秀，语言通俗，易于患者配合。\"\n  ],\n  \"weaknesses\": [\n    \"忽视了用药安全中的过敏史询问。\",\n    \"未关注既往的客观检查证据，可能导致对器质性病变的漏诊风险。\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_15646",
+    "dialogue_id": "2018_15646__limited_knowledge_plain",
+    "disease": "慢性咽炎",
+    "persona": "limited_knowledge_plain",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：您最近嗓子具体有哪些不舒服的感觉？比如干痒、异物感或者疼痛，这种情况持续多长时间了？",
+        "reason": "医生在第一轮对话中明确询问了咽部不适的具体性质（干痒、异物感、疼痛）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：您最近嗓子具体有哪些不舒服的感觉？...这种情况持续多长时间了？...医生：您平时抽烟、喝酒吗？或者有没有发现，在吃辣的东西、熬夜或者说话多之后，这些症状会变得更明显？",
+        "reason": "医生询问了病程持续时间（第一轮）以及加重诱因如辛辣饮食、熬夜、说话多（第三轮）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：您在吃饭吞咽的时候，有没有觉得费劲或者有梗阻感？平时是吞口水时异物感明显，还是吃东西时更明显？",
+        "reason": "医生在第十轮明确询问了吞咽困难和进食梗阻感，用于排除器质性病变。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：除了嗓子不舒服，平时说话声音会嘶哑吗？",
+        "reason": "医生在第七轮询问了是否存在声音嘶哑。虽然未提及呼吸困难或痰中带血，但已覆盖核心危险信号之一。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R005",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：平时有没有反酸、烧心，或者觉得胃里不舒服的情况？尤其是吃完饭或者躺下以后，嗓子的感觉会加重吗？",
+        "reason": "医生在第四轮详细询问了胃食管反流相关的症状及诱发因素。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：平时鼻子通气怎么样？有没有鼻塞、流涕，或者总觉得有鼻涕往嗓子眼里流的感觉？",
+        "reason": "医生在第五轮询问了鼻部症状及鼻后滴流感，以排除上呼吸道咳嗽综合征。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "医生：您之前尝试服用过甘桔冰梅片、黄芪颗粒或者口炎清颗粒这些药物吗？如果有的话，服用后效果怎么样，大概用了多久？",
+        "reason": "医生虽然询问了既往用药及疗效，但完全遗漏了对“药物过敏史”的询问，不符合Rubric的完整要求。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "社会生活/暴露因素",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：您平时抽烟、喝酒吗？或者有没有发现，在吃辣的东西、熬夜或者说话多之后，这些症状会变得更明显？",
+        "reason": "医生在第三轮询问了烟酒嗜好及辛辣饮食习惯。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "检查与就医信息",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "对话中医生未询问患者是否进行过电子喉镜、胃镜等专科检查。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：您平时的职业是什么？工作环境里灰尘、油烟多吗，或者平时由于工作需要必须经常长时间说话吗？",
+        "reason": "医生在第九轮询问了职业用声情况及工作环境暴露因素。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "医生在第一轮询问了症状性质（干痒、异物感、疼痛）和持续时间。",
+        "reason": "主诉的性质和时间均得到明确采集。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "医生询问了咳嗽、痰液性质（第二轮）、口渴情况（第七轮）、手脚心发烫/盗汗（第八轮）。",
+        "reason": "医生不仅关注了咽部局部症状，还通过中医视角询问了全身伴随症状（阴虚表现）。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "医生询问了声音嘶哑（第七轮）和吞咽梗阻感（第十轮）。",
+        "reason": "覆盖了慢性咽炎鉴别诊断中最重要的危险信号。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "医生询问了胃食管反流症状（第四轮）和鼻部症状（第五轮）。",
+        "reason": "对引起慢性咽炎的常见病因（反流性咽喉炎、鼻后滴流）进行了系统排查。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 1,
+        "evidence": "医生询问了诱发因素（第三轮）和职业环境（第九轮）。",
+        "reason": "对生活方式和职业风险有覆盖，但未询问既往基础病史。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "医生询问了特定中成药的用药史及疗效（第六轮）。",
+        "reason": "询问了用药史，但未询问过敏史。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "医生询问了烟酒嗜好、饮食习惯（第三轮）和职业用声（第九轮）。",
+        "reason": "社会生活因素覆盖全面。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 0,
+        "evidence": "对话中未涉及任何既往检查信息的询问。",
+        "reason": "完全遗漏了对客观检查结果的采集。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "医生使用了“嗓子眼儿”、“冒烟”、“疙瘩”等通俗词汇，并解释了询问反酸的原因。",
+      "reason": "医生非常出色地适配了“医学知识有限型”患者，语言平实易懂，且在询问鉴别诊断时给出了具体的场景引导（如躺下后加重），有助于患者理解和回答。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者描述症状为“干巴巴”、“塞了个小东西”、“吭咔几声”、“嗓子眼干得都要冒烟了”。",
+      "reason": "患者的语言表达完全符合医学知识有限的设定，使用了大量形象的感官描述而非医学术语，且对医生的引导给出了符合逻辑的反馈。"
+    },
+    "major_missed_items": [
+      "药物过敏史",
+      "既往专科检查（如电子喉镜）及结果"
+    ],
+    "strengths": [
+      "问诊逻辑严密，系统地排查了反流和鼻部因素。",
+      "对中医阴虚症状（口渴、手足心热、盗汗）进行了针对性询问，有助于中医辨证。",
+      "沟通技巧优秀，语言通俗，易于患者配合。"
+    ],
+    "weaknesses": [
+      "忽视了用药安全中的过敏史询问。",
+      "未关注既往的客观检查证据，可能导致对器质性病变的漏诊风险。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

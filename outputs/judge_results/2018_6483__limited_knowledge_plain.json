@@ -1,0 +1,184 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_6483\",\n  \"dialogue_id\": \"2018_6483__limited_knowledge_plain\",\n  \"disease\": \"高血压\",\n  \"persona\": \"limited_knowledge_plain\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：为了解你目前的病情控制情况，请问你最近几天测量的血压数值大概是多少？\",\n      \"reason\": \"医生在第一轮对话中明确询问了患者近期的血压数值。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：另外，这段时间有没有出现过头晕、心慌或者胸闷等不舒服的症状？... 医生：最近有没有发现视力模糊，或者晚上起夜次数变多？\",\n      \"reason\": \"医生询问了头晕、视力模糊等高血压相关症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：另外，这段时间有没有出现过头晕、心慌或者胸闷等不舒服的症状？\",\n      \"reason\": \"医生询问了心慌、胸闷等心血管预警症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：另外，以前有没有发生过脑梗、心梗或者做过心脏支架手术之类的情况？\",\n      \"reason\": \"医生在第四轮明确询问了心肌梗死、脑梗等重要既往病史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：此外，你最近一次复查血脂是什么时候，结果还正常吗？\",\n      \"reason\": \"医生在第二轮询问了血脂复查情况及结果。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生询问了服药时长，但未明确询问是否存在漏服或自行停药等依从性问题。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：除了这种降压降脂药，你平时还在服用其他的药物、中草药或者保健品吗？\",\n      \"reason\": \"医生在第八轮询问了合并用药情况，以排除药物相互作用。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：在吃这个药的半年里，你有没有觉得身上有哪里肌肉酸痛、没力气，或者平时有没有发现脚踝部位出现轻微浮肿的情况？\",\n      \"reason\": \"医生询问了肌肉酸痛、乏力等他汀类药物及降压药的副作用。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：除了高血压，你以前有没有查出过糖尿病、高尿酸或者是心脏、肾脏方面的问题？... 医生：我想确认下，你以前化验肝功能时，转氨酶这些指标都正常吗？\",\n      \"reason\": \"医生分别询问了肾脏病史和肝功能指标情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：另外，平时抽烟或者喝酒的情况怎么样？\",\n      \"reason\": \"医生询问了烟酒嗜好，属于生活方式的一部分。\",\n      \"confidence\": 0.9\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"医生询问了近期血压数值、目前服药规格及换药意向。\",\n      \"reason\": \"医生清晰地了解了患者目前的病情控制现状和核心诉求。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"医生询问了头晕、视力模糊、起夜次数等症状。\",\n      \"reason\": \"对高血压相关症状进行了多维度的覆盖。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"医生询问了心慌、胸闷以及既往心梗、脑梗病史。\",\n      \"reason\": \"有效排查了急性心脑血管事件风险。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"医生询问了糖尿病、高尿酸、肾脏问题等合并症。\",\n      \"reason\": \"对影响高血压风险分层的常见合并症进行了筛查。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"医生询问了高血压病程、家族史、身高体重。\",\n      \"reason\": \"全面收集了评估心血管风险所需的背景信息。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 2,\n      \"evidence\": \"医生询问了服药时长、合并用药、药物副作用及过敏史。\",\n      \"reason\": \"用药史采集非常详尽，涵盖了安全性评估的多个方面。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 1,\n      \"evidence\": \"医生询问了抽烟和喝酒情况。\",\n      \"reason\": \"覆盖了烟酒，但未涉及食盐摄入、运动及情绪等其他重要生活方式因素。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"医生询问了血脂复查结果、肝功能转氨酶指标。\",\n      \"reason\": \"针对他汀类药物减量和安全性监测，询问了关键的实验室检查信息。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"医生使用了“脚脖子肿”、“起夜次数”、“看东西模糊”等通俗易懂的表达，并解释了询问肝功能的原因。\",\n    \"reason\": \"医生非常出色地适配了“医学知识有限型”患者，语言平实，解释充分，避免了生僻术语，沟通效率高。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者回答“没太注意记数字”、“应该挺长时间没查过了”、“五十出头”，并主动询问是否需要每天量血压。\",\n    \"reason\": \"患者的表现完全符合医学知识有限、对具体指标不敏感但配合度较高的设定。\"\n  },\n  \"major_missed_items\": [\n    \"未明确询问患者的服药依从性（是否存在漏服情况）。\"\n  ],\n  \"strengths\": [\n    \"问诊逻辑严密，针对他汀减量这一核心问题，重点排查了既往心脑血管病史和肝功能情况。\",\n    \"安全性评估全面，涵盖了药物副作用（肌痛、水肿）和并发症预警症状。\",\n    \"沟通技巧优秀，语言通俗，能有效引导知识有限的患者提供信息。\"\n  ],\n  \"weaknesses\": [\n    \"对生活方式的询问略显单一，仅限于烟酒。\",\n    \"忽略了对服药依从性的确认。\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_6483",
+    "dialogue_id": "2018_6483__limited_knowledge_plain",
+    "disease": "高血压",
+    "persona": "limited_knowledge_plain",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：为了解你目前的病情控制情况，请问你最近几天测量的血压数值大概是多少？",
+        "reason": "医生在第一轮对话中明确询问了患者近期的血压数值。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：另外，这段时间有没有出现过头晕、心慌或者胸闷等不舒服的症状？... 医生：最近有没有发现视力模糊，或者晚上起夜次数变多？",
+        "reason": "医生询问了头晕、视力模糊等高血压相关症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：另外，这段时间有没有出现过头晕、心慌或者胸闷等不舒服的症状？",
+        "reason": "医生询问了心慌、胸闷等心血管预警症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "既往史/家族史",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：另外，以前有没有发生过脑梗、心梗或者做过心脏支架手术之类的情况？",
+        "reason": "医生在第四轮明确询问了心肌梗死、脑梗等重要既往病史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "检查与就医信息",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：此外，你最近一次复查血脂是什么时候，结果还正常吗？",
+        "reason": "医生在第二轮询问了血脂复查情况及结果。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生询问了服药时长，但未明确询问是否存在漏服或自行停药等依从性问题。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R007",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：除了这种降压降脂药，你平时还在服用其他的药物、中草药或者保健品吗？",
+        "reason": "医生在第八轮询问了合并用药情况，以排除药物相互作用。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：在吃这个药的半年里，你有没有觉得身上有哪里肌肉酸痛、没力气，或者平时有没有发现脚踝部位出现轻微浮肿的情况？",
+        "reason": "医生询问了肌肉酸痛、乏力等他汀类药物及降压药的副作用。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "特殊人群因素",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：除了高血压，你以前有没有查出过糖尿病、高尿酸或者是心脏、肾脏方面的问题？... 医生：我想确认下，你以前化验肝功能时，转氨酶这些指标都正常吗？",
+        "reason": "医生分别询问了肾脏病史和肝功能指标情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：另外，平时抽烟或者喝酒的情况怎么样？",
+        "reason": "医生询问了烟酒嗜好，属于生活方式的一部分。",
+        "confidence": 0.9
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "医生询问了近期血压数值、目前服药规格及换药意向。",
+        "reason": "医生清晰地了解了患者目前的病情控制现状和核心诉求。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "医生询问了头晕、视力模糊、起夜次数等症状。",
+        "reason": "对高血压相关症状进行了多维度的覆盖。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "医生询问了心慌、胸闷以及既往心梗、脑梗病史。",
+        "reason": "有效排查了急性心脑血管事件风险。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "医生询问了糖尿病、高尿酸、肾脏问题等合并症。",
+        "reason": "对影响高血压风险分层的常见合并症进行了筛查。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "医生询问了高血压病程、家族史、身高体重。",
+        "reason": "全面收集了评估心血管风险所需的背景信息。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 2,
+        "evidence": "医生询问了服药时长、合并用药、药物副作用及过敏史。",
+        "reason": "用药史采集非常详尽，涵盖了安全性评估的多个方面。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 1,
+        "evidence": "医生询问了抽烟和喝酒情况。",
+        "reason": "覆盖了烟酒，但未涉及食盐摄入、运动及情绪等其他重要生活方式因素。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "医生询问了血脂复查结果、肝功能转氨酶指标。",
+        "reason": "针对他汀类药物减量和安全性监测，询问了关键的实验室检查信息。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "医生使用了“脚脖子肿”、“起夜次数”、“看东西模糊”等通俗易懂的表达，并解释了询问肝功能的原因。",
+      "reason": "医生非常出色地适配了“医学知识有限型”患者，语言平实，解释充分，避免了生僻术语，沟通效率高。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者回答“没太注意记数字”、“应该挺长时间没查过了”、“五十出头”，并主动询问是否需要每天量血压。",
+      "reason": "患者的表现完全符合医学知识有限、对具体指标不敏感但配合度较高的设定。"
+    },
+    "major_missed_items": [
+      "未明确询问患者的服药依从性（是否存在漏服情况）。"
+    ],
+    "strengths": [
+      "问诊逻辑严密，针对他汀减量这一核心问题，重点排查了既往心脑血管病史和肝功能情况。",
+      "安全性评估全面，涵盖了药物副作用（肌痛、水肿）和并发症预警症状。",
+      "沟通技巧优秀，语言通俗，能有效引导知识有限的患者提供信息。"
+    ],
+    "weaknesses": [
+      "对生活方式的询问略显单一，仅限于烟酒。",
+      "忽略了对服药依从性的确认。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

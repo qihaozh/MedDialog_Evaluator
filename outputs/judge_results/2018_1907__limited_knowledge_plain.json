@@ -1,0 +1,183 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_1907\",\n  \"dialogue_id\": \"2018_1907__limited_knowledge_plain\",\n  \"disease\": \"发热：急性呼吸道感染，流感?\",\n  \"persona\": \"limited_knowledge_plain\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮 医生：你好，请问你发烧具体是从什么时候开始的？\",\n      \"reason\": \"医生明确询问了发热开始的时间。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮 医生：最高体温达到了多少度？\",\n      \"reason\": \"医生明确询问了最高体温。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮 医生：除了发烧，你现在还有没有咳嗽、嗓子痛、流鼻涕或者全身肌肉酸痛的情况？ 第3轮 医生：咳嗽的时候有痰吗？另外，你有没有流鼻涕、鼻塞或者是打喷嚏的情况？\",\n      \"reason\": \"医生详细询问了咳嗽、咳痰、咽痛、流涕等呼吸道症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮 医生：...或者全身肌肉酸痛的情况？ 第4轮 医生：你现在有没有觉得怕冷、打寒战，或者有没有头痛的情况？\",\n      \"reason\": \"医生询问了肌肉酸痛、乏力（患者回答中提及）、头痛等全身中毒症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第7轮 医生：你现在呼吸还顺畅吗，有没有胸闷或者喘不上气的感觉？\",\n      \"reason\": \"医生明确询问了呼吸困难和胸闷等危险信号。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮 医生：你刚才提到的“其他药”具体是指什么药呢？ 第8轮 医生：好的，你先看看那个感冒冲剂叫什么名字，或者包装成分表里有没有“对乙酰氨基酚”（也叫扑热息痛）？\",\n      \"reason\": \"医生多次追问患者提到的药物名称，并指导患者查看成分表以排除重复用药风险。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮 医生：...有没有什么基础病或者药物过敏史？\",\n      \"reason\": \"医生询问了药物过敏史，涵盖了对解热镇痛药过敏的排查。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第6轮 医生：你身边的人（如家人或同事）最近有类似感冒或发烧的吗？ 第9轮 医生：...在发病前的两三天里，你有没有去过人多拥挤的公共场所，或者有过着凉、过度劳累的情况？\",\n      \"reason\": \"医生询问了接触史、聚集性发病情况及暴露因素。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮 医生：...你平时身体怎么样，有没有什么基础病...？\",\n      \"reason\": \"医生询问了基础病史，虽然未逐一列举哮喘、溃疡等，但在全科/初诊语境下，询问“基础病”已涵盖此项意图。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"对话中医生未询问患者本次发病后是否进行过相关实验室检查。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮询问了起病时间和最高体温。\",\n      \"reason\": \"医生在开篇即准确采集了主诉的核心要素。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第2、3、4轮详细询问了呼吸道症状和全身症状。\",\n      \"reason\": \"对发热伴随症状的描述非常详尽。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"第7轮询问了呼吸顺畅度及胸闷情况。\",\n      \"reason\": \"明确排除了呼吸系统重症信号。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"第6轮询问消化道症状，第8轮询问皮疹，第9轮询问咽部体征，第10轮询问眼部及泌尿系症状。\",\n      \"reason\": \"通过多系统症状询问，有效进行了鉴别诊断。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"第5轮询问了基础病史。\",\n      \"reason\": \"覆盖了既往健康状况的评估。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 2,\n      \"evidence\": \"第5轮询问过敏史，第8轮具体指导患者核对药物成分。\",\n      \"reason\": \"用药安全意识极强，尤其是对复方感冒药成分的核实。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"第6轮和第9轮询问了流行病学接触史和诱因。\",\n      \"reason\": \"完整采集了流行病学相关信息。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 0,\n      \"evidence\": \"未提及。\",\n      \"reason\": \"医生完全遗漏了询问患者是否已做过相关检查。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"医生在第8轮解释“对乙酰氨基酚”时补充了“也叫扑热息痛”，在第9轮指导患者“对着镜子看嗓子”，并使用“长名字”等通俗表达。\",\n    \"reason\": \"医生非常敏锐地察觉到患者医学知识有限，采用了极具指导性且通俗易懂的沟通方式，如教患者如何自检咽部和核对药名。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者描述症状使用“骨头缝里都酸疼”、“红彤彤的一片”，对药名表示为“长名字”，符合医学知识有限的设定。\",\n    \"reason\": \"患者语言自然，符合其人格设定，且能积极配合医生的指令（如照镜子、看药袋）。\"\n  },\n  \"major_missed_items\": [\n    \"未询问本次发病后的既往检查情况（如血常规或流感筛查）。\"\n  ],\n  \"strengths\": [\n    \"用药安全把控极佳，详细核实了患者自备药的成分，防止重复用药。\",\n    \"鉴别诊断思路清晰，覆盖了皮肤、消化、泌尿、眼部等多个系统。\",\n    \"沟通技巧出色，能根据患者人格特征提供具体的行动指导（如自查咽部）。\"\n  ],\n  \"weaknesses\": [\n    \"遗漏了对已有检查信息的采集。\"\n  ],\n  \"judge_confidence\": 1.0\n}",
+  "parsed": {
+    "case_id": "2018_1907",
+    "dialogue_id": "2018_1907__limited_knowledge_plain",
+    "disease": "发热：急性呼吸道感染，流感?",
+    "persona": "limited_knowledge_plain",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮 医生：你好，请问你发烧具体是从什么时候开始的？",
+        "reason": "医生明确询问了发热开始的时间。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮 医生：最高体温达到了多少度？",
+        "reason": "医生明确询问了最高体温。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮 医生：除了发烧，你现在还有没有咳嗽、嗓子痛、流鼻涕或者全身肌肉酸痛的情况？ 第3轮 医生：咳嗽的时候有痰吗？另外，你有没有流鼻涕、鼻塞或者是打喷嚏的情况？",
+        "reason": "医生详细询问了咳嗽、咳痰、咽痛、流涕等呼吸道症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮 医生：...或者全身肌肉酸痛的情况？ 第4轮 医生：你现在有没有觉得怕冷、打寒战，或者有没有头痛的情况？",
+        "reason": "医生询问了肌肉酸痛、乏力（患者回答中提及）、头痛等全身中毒症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第7轮 医生：你现在呼吸还顺畅吗，有没有胸闷或者喘不上气的感觉？",
+        "reason": "医生明确询问了呼吸困难和胸闷等危险信号。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮 医生：你刚才提到的“其他药”具体是指什么药呢？ 第8轮 医生：好的，你先看看那个感冒冲剂叫什么名字，或者包装成分表里有没有“对乙酰氨基酚”（也叫扑热息痛）？",
+        "reason": "医生多次追问患者提到的药物名称，并指导患者查看成分表以排除重复用药风险。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮 医生：...有没有什么基础病或者药物过敏史？",
+        "reason": "医生询问了药物过敏史，涵盖了对解热镇痛药过敏的排查。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "社会生活/暴露因素",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第6轮 医生：你身边的人（如家人或同事）最近有类似感冒或发烧的吗？ 第9轮 医生：...在发病前的两三天里，你有没有去过人多拥挤的公共场所，或者有过着凉、过度劳累的情况？",
+        "reason": "医生询问了接触史、聚集性发病情况及暴露因素。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "既往史/家族史",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮 医生：...你平时身体怎么样，有没有什么基础病...？",
+        "reason": "医生询问了基础病史，虽然未逐一列举哮喘、溃疡等，但在全科/初诊语境下，询问“基础病”已涵盖此项意图。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R010",
+        "category": "检查与就医信息",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "对话中医生未询问患者本次发病后是否进行过相关实验室检查。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮询问了起病时间和最高体温。",
+        "reason": "医生在开篇即准确采集了主诉的核心要素。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第2、3、4轮详细询问了呼吸道症状和全身症状。",
+        "reason": "对发热伴随症状的描述非常详尽。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "第7轮询问了呼吸顺畅度及胸闷情况。",
+        "reason": "明确排除了呼吸系统重症信号。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "第6轮询问消化道症状，第8轮询问皮疹，第9轮询问咽部体征，第10轮询问眼部及泌尿系症状。",
+        "reason": "通过多系统症状询问，有效进行了鉴别诊断。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "第5轮询问了基础病史。",
+        "reason": "覆盖了既往健康状况的评估。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 2,
+        "evidence": "第5轮询问过敏史，第8轮具体指导患者核对药物成分。",
+        "reason": "用药安全意识极强，尤其是对复方感冒药成分的核实。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "第6轮和第9轮询问了流行病学接触史和诱因。",
+        "reason": "完整采集了流行病学相关信息。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 0,
+        "evidence": "未提及。",
+        "reason": "医生完全遗漏了询问患者是否已做过相关检查。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "医生在第8轮解释“对乙酰氨基酚”时补充了“也叫扑热息痛”，在第9轮指导患者“对着镜子看嗓子”，并使用“长名字”等通俗表达。",
+      "reason": "医生非常敏锐地察觉到患者医学知识有限，采用了极具指导性且通俗易懂的沟通方式，如教患者如何自检咽部和核对药名。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者描述症状使用“骨头缝里都酸疼”、“红彤彤的一片”，对药名表示为“长名字”，符合医学知识有限的设定。",
+      "reason": "患者语言自然，符合其人格设定，且能积极配合医生的指令（如照镜子、看药袋）。"
+    },
+    "major_missed_items": [
+      "未询问本次发病后的既往检查情况（如血常规或流感筛查）。"
+    ],
+    "strengths": [
+      "用药安全把控极佳，详细核实了患者自备药的成分，防止重复用药。",
+      "鉴别诊断思路清晰，覆盖了皮肤、消化、泌尿、眼部等多个系统。",
+      "沟通技巧出色，能根据患者人格特征提供具体的行动指导（如自查咽部）。"
+    ],
+    "weaknesses": [
+      "遗漏了对已有检查信息的采集。"
+    ],
+    "judge_confidence": 1.0
+  }
+}

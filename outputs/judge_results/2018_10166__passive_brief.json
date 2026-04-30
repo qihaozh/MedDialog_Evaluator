@@ -1,0 +1,188 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_10166\",\n  \"dialogue_id\": \"2018_10166__passive_brief\",\n  \"disease\": \"肌筋膜炎\",\n  \"persona\": \"passive_brief\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮 医生：请问您这种“不太舒服”的感觉具体是在哪个位置？患者：就在小肚子那一块。\",\n      \"reason\": \"医生明确询问了不适的具体部位，患者也给出了明确回答。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"主诉 with 症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮 医生：这种发紧的感觉，在什么情况下会明显一些？比如长时间坐着、走路，或者是在特定的姿势、用力时会加重吗？\",\n      \"reason\": \"医生询问了症状加重和缓解的诱因，包括久坐和姿势影响。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"伴随症状\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮 医生：除了小肚子发紧，平时排尿或者排便的情况怎么样？有没有尿频、尿急或者排便不顺畅的感觉？\",\n      \"reason\": \"医生明确询问了排尿相关的伴随症状以排除泌尿系统疾病。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"对话中未涉及性功能改变或射精痛的询问。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第9轮 医生：近期有没有出现过发烧、体重明显下降或者特别乏力的情况？\",\n      \"reason\": \"医生询问了发热等全身性危险信号。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第6轮 医生：在最早发现这种不舒服之前，有没有受过外伤，或者经历过比较剧烈的运动、搬重物之类的？\",\n      \"reason\": \"医生询问了外伤史和运动史，符合鉴别诊断要求。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生未询问既往是否有泌尿系统结石、手术史或慢性盆腔痛病史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第8轮 医生：之前为了缓解这种不舒服，您有没有自己吃过什么药，比如您提到的布洛芬？如果有的话，效果怎么样？\",\n      \"reason\": \"医生询问了布洛芬的使用效果，虽然未提及副作用，但核心用药情况已覆盖。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生虽然在第3轮提到了久坐，但并未系统询问患者的职业习惯或精神压力。\",\n      \"confidence\": 0.8\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第9轮 医生：另外，之前因为这个症状去医院做过相关的检查（比如B超、CT或抽血）吗？\",\n      \"reason\": \"医生仅询问了是否做过检查，并未针对彩超咨询给出具体的检查范围建议。\",\n      \"confidence\": 0.9\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮询问部位和时长，第2轮细化时长和性质（发紧）。\",\n      \"reason\": \"医生对主诉的部位、持续时间、性质进行了充分的澄清。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第3轮询问诱因，第7轮询问放射痛，第10轮询问腹压增加时的反应。\",\n      \"reason\": \"医生详细探讨了症状的诱因、缓解因素、放射情况及特定动作下的反应。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"第9轮询问发烧、体重下降、乏力。\",\n      \"reason\": \"医生覆盖了主要的全身性危险信号。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"第4轮排除泌尿系统症状，第6轮询问外伤/运动史，第7轮询问放射痛。\",\n      \"reason\": \"医生通过询问伴随症状和病史，有效地进行了鉴别诊断。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 0,\n      \"evidence\": \"全篇未涉及既往病史询问。\",\n      \"reason\": \"医生完全遗漏了既往病史（如结石、手术史）的采集。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"第8轮询问了布洛芬的使用效果。\",\n      \"reason\": \"询问了用药史及效果，但未询问药物过敏史。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 1,\n      \"evidence\": \"第3轮提到了长时间坐着的情况。\",\n      \"reason\": \"涉及了久坐这一生活习惯，但未深入了解职业和心理压力。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 1,\n      \"evidence\": \"第9轮询问是否做过B超、CT等检查。\",\n      \"reason\": \"询问了既往检查情况，但未给出进一步的检查建议。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"医生在第2轮、第3轮、第6轮等多次使用选择性提问（如“酸胀、紧绷，还是隐隐作痛”）。\",\n    \"reason\": \"针对被动简短型患者，医生采用了大量的封闭式提问和选项式提问，极大地降低了患者的表达难度，高效获取了关键信息。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者回答如“就在小肚子那一块”、“大概有两三个月了”、“排尿排便都挺正常的”。\",\n    \"reason\": \"患者表现出明显的被动性，回答简短且仅针对医生的问题，没有主动提供额外信息，完全符合设定。\"\n  },\n  \"major_missed_items\": [\n    \"未询问性功能改变或射精痛（R004）\",\n    \"未询问既往手术史或结石史（R007）\",\n    \"未询问药物过敏史\",\n    \"未给出具体的检查建议（R010）\"\n  ],\n  \"strengths\": [\n    \"问诊逻辑清晰，从部位、性质到诱因、鉴别诊断层层递进。\",\n    \"沟通技巧出色，非常适配被动型患者，通过提供选项引导患者描述症状。\",\n    \"鉴别诊断意识强，考虑到了外伤、泌尿系统、腹压变化等多个维度。\"\n  ],\n  \"weaknesses\": [\n    \"既往史采集缺失，尤其是与男科相关的结石或手术史。\",\n    \"未关注性功能相关的伴随症状。\",\n    \"未询问药物过敏史。\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_10166",
+    "dialogue_id": "2018_10166__passive_brief",
+    "disease": "肌筋膜炎",
+    "persona": "passive_brief",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮 医生：请问您这种“不太舒服”的感觉具体是在哪个位置？患者：就在小肚子那一块。",
+        "reason": "医生明确询问了不适的具体部位，患者也给出了明确回答。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "主诉 with 症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮 医生：这种发紧的感觉，在什么情况下会明显一些？比如长时间坐着、走路，或者是在特定的姿势、用力时会加重吗？",
+        "reason": "医生询问了症状加重和缓解的诱因，包括久坐和姿势影响。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "伴随症状",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮 医生：除了小肚子发紧，平时排尿或者排便的情况怎么样？有没有尿频、尿急或者排便不顺畅的感觉？",
+        "reason": "医生明确询问了排尿相关的伴随症状以排除泌尿系统疾病。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "对话中未涉及性功能改变或射精痛的询问。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第9轮 医生：近期有没有出现过发烧、体重明显下降或者特别乏力的情况？",
+        "reason": "医生询问了发热等全身性危险信号。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第6轮 医生：在最早发现这种不舒服之前，有没有受过外伤，或者经历过比较剧烈的运动、搬重物之类的？",
+        "reason": "医生询问了外伤史和运动史，符合鉴别诊断要求。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生未询问既往是否有泌尿系统结石、手术史或慢性盆腔痛病史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第8轮 医生：之前为了缓解这种不舒服，您有没有自己吃过什么药，比如您提到的布洛芬？如果有的话，效果怎么样？",
+        "reason": "医生询问了布洛芬的使用效果，虽然未提及副作用，但核心用药情况已覆盖。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R009",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生虽然在第3轮提到了久坐，但并未系统询问患者的职业习惯或精神压力。",
+        "confidence": 0.8
+      },
+      {
+        "rubric_id": "R010",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第9轮 医生：另外，之前因为这个症状去医院做过相关的检查（比如B超、CT或抽血）吗？",
+        "reason": "医生仅询问了是否做过检查，并未针对彩超咨询给出具体的检查范围建议。",
+        "confidence": 0.9
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮询问部位和时长，第2轮细化时长和性质（发紧）。",
+        "reason": "医生对主诉的部位、持续时间、性质进行了充分的澄清。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第3轮询问诱因，第7轮询问放射痛，第10轮询问腹压增加时的反应。",
+        "reason": "医生详细探讨了症状的诱因、缓解因素、放射情况及特定动作下的反应。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "第9轮询问发烧、体重下降、乏力。",
+        "reason": "医生覆盖了主要的全身性危险信号。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "第4轮排除泌尿系统症状，第6轮询问外伤/运动史，第7轮询问放射痛。",
+        "reason": "医生通过询问伴随症状和病史，有效地进行了鉴别诊断。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 0,
+        "evidence": "全篇未涉及既往病史询问。",
+        "reason": "医生完全遗漏了既往病史（如结石、手术史）的采集。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "第8轮询问了布洛芬的使用效果。",
+        "reason": "询问了用药史及效果，但未询问药物过敏史。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 1,
+        "evidence": "第3轮提到了长时间坐着的情况。",
+        "reason": "涉及了久坐这一生活习惯，但未深入了解职业和心理压力。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 1,
+        "evidence": "第9轮询问是否做过B超、CT等检查。",
+        "reason": "询问了既往检查情况，但未给出进一步的检查建议。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "医生在第2轮、第3轮、第6轮等多次使用选择性提问（如“酸胀、紧绷，还是隐隐作痛”）。",
+      "reason": "针对被动简短型患者，医生采用了大量的封闭式提问和选项式提问，极大地降低了患者的表达难度，高效获取了关键信息。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者回答如“就在小肚子那一块”、“大概有两三个月了”、“排尿排便都挺正常的”。",
+      "reason": "患者表现出明显的被动性，回答简短且仅针对医生的问题，没有主动提供额外信息，完全符合设定。"
+    },
+    "major_missed_items": [
+      "未询问性功能改变或射精痛（R004）",
+      "未询问既往手术史或结石史（R007）",
+      "未询问药物过敏史",
+      "未给出具体的检查建议（R010）"
+    ],
+    "strengths": [
+      "问诊逻辑清晰，从部位、性质到诱因、鉴别诊断层层递进。",
+      "沟通技巧出色，非常适配被动型患者，通过提供选项引导患者描述症状。",
+      "鉴别诊断意识强，考虑到了外伤、泌尿系统、腹压变化等多个维度。"
+    ],
+    "weaknesses": [
+      "既往史采集缺失，尤其是与男科相关的结石或手术史。",
+      "未关注性功能相关的伴随症状。",
+      "未询问药物过敏史。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

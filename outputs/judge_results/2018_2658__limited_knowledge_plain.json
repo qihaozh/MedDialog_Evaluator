@@ -1,0 +1,189 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_2658\",\n  \"dialogue_id\": \"2018_2658__limited_knowledge_plain\",\n  \"disease\": \"生殖系炎症\",\n  \"persona\": \"limited_knowledge_plain\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮医生询问：阴囊那种坠胀的感觉，是在你久站或者劳累后会加重，还是躺下休息就能缓解？第4轮询问：当你用力咳嗽或者憋气使劲的时候，那个疙瘩会变大或者更明显吗？\",\n      \"reason\": \"医生明确询问了症状与体位、劳累的关系，以及腹压增加对硬块的影响，符合区分精索静脉曲张与疝气的要求。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"伴随症状\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮医生询问：或者排尿时有尿频、尿急的情况？第7轮询问：或者发现尿道口有异常的分泌物（流脓流水）？\",\n      \"reason\": \"医生全面覆盖了下尿路症状及尿道分泌物的询问。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮医生询问：那个疙瘩表面的皮肤有没有红肿或者发烫？最近有没有发烧？\",\n      \"reason\": \"医生询问了局部红肿热痛及全身发热情况，用于排除急性炎症。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"对话中未出现关于会阴部、肛门周围坠胀或久坐加重的询问。\",\n      \"reason\": \"医生未针对慢性前列腺炎的典型部位症状进行鉴别询问。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"对话中未询问疼痛是否为突发性剧痛。\",\n      \"reason\": \"医生虽然询问了按压痛和坠胀感，但未排除睾丸扭转这一关键急症的突发剧痛特征。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"对话中仅在第1轮提到“想要通过手术改善生育问题”，但未询问不育时长及女方检查情况。\",\n      \"reason\": \"医生完全遗漏了评估手术指征所需的生育背景信息。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮医生询问：之前给你开的消炎药（左氧氟沙星和阿奇霉素）已经吃完了吗？用药期间这个疙瘩的大小和疼痛感有没有变化？\",\n      \"reason\": \"医生确认了用药情况及疗效，虽然未明确询问副作用，但核心意图已达成。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"对话中未涉及性接触史或配偶感染情况。\",\n      \"reason\": \"医生未进行病因溯源相关的社会生活史询问。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第10轮仅询问了精液颜色和性状，未询问精液常规的具体数值。\",\n      \"reason\": \"医生未获取诊断弱精症及评估病情严重程度的核心客观指标。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第8轮询问了是否做过局部彩超，但未追问精索静脉的具体内径或返流数据。\",\n      \"reason\": \"医生未获取诊断精索静脉曲张及决定手术方案的关键超声参数。\",\n      \"confidence\": 0.95\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮医生询问目前最主要的不舒服及硬块出现时间。\",\n      \"reason\": \"医生在开场明确了患者的核心诉求和主要症状。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第2、3、5、9轮详细询问了硬块的可移动性、大小（花生还是蚕豆）、位置、变化情况及与体位的关系。\",\n      \"reason\": \"对主要症状的物理特征和诱发缓解因素进行了深入挖掘。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 1,\n      \"evidence\": \"第3轮询问了发热和局部红肿。\",\n      \"reason\": \"覆盖了急性炎症信号，但遗漏了睾丸扭转等外科急症的剧痛询问。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"第4轮询问咳嗽对硬块影响（排疝），第6轮询问下肢感染（排淋巴结炎），第7轮询问蚯蚓状血管（查精索静脉曲张）。\",\n      \"reason\": \"进行了多维度的鉴别，但缺失了前列腺炎相关的部位询问。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 0,\n      \"evidence\": \"对话中未询问既往病史、家族史或生育背景细节。\",\n      \"reason\": \"完全缺失了对患者生育背景这一核心病史的采集。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"第4轮询问了特定药物的服用情况和疗效。\",\n      \"reason\": \"询问了用药史，但未询问药物过敏史。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 0,\n      \"evidence\": \"无相关内容。\",\n      \"reason\": \"未询问性生活史等相关暴露因素。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 1,\n      \"evidence\": \"第8轮询问了彩超检查经历，第10轮询问了精液性状。\",\n      \"reason\": \"提及了相关检查，但未深入追问具体的量化指标。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"医生使用了“花生还是蚕豆”、“一团蚯蚓”、“流脓流水”等非常通俗形象的词汇。\",\n    \"reason\": \"医生极好地适配了“医学知识有限型”患者，沟通语言平实易懂，有助于信息采集。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者使用“硬疙瘩”、“沉甸甸”、“拨不动”等非医学术语，且对检查结果的描述符合其知识水平。\",\n    \"reason\": \"患者表现高度符合设定，语言自然且符合逻辑。\"\n  },\n  \"major_missed_items\": [\n    \"未询问不育的具体时长及女方生育能力检查情况（R006）\",\n    \"未询问精液常规的具体数值（浓度、活力等）（R009）\",\n    \"未询问阴囊彩超的具体内径及返流数据（R010）\",\n    \"未排除突发剧痛以鉴别睾丸扭转（R005）\",\n    \"未询问性接触史（R008）\"\n  ],\n  \"strengths\": [\n    \"语言通俗易懂，擅长使用类比（如花生、蚯蚓）引导患者描述症状。\",\n    \"对腹股沟硬块的物理特征（大小、位置、移动度、质地）询问非常细致。\",\n    \"鉴别诊断思路清晰，考虑到了疝气、淋巴结炎和精索静脉曲张。\"\n  ],\n  \"weaknesses\": [\n    \"缺乏对客观检查数据（精液常规、彩超参数）的采集意识。\",\n    \"对核心手术指征（生育背景）的病史采集严重缺失。\",\n    \"遗漏了泌尿外科关键急症（睾丸扭转）的排查。\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_2658",
+    "dialogue_id": "2018_2658__limited_knowledge_plain",
+    "disease": "生殖系炎症",
+    "persona": "limited_knowledge_plain",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮医生询问：阴囊那种坠胀的感觉，是在你久站或者劳累后会加重，还是躺下休息就能缓解？第4轮询问：当你用力咳嗽或者憋气使劲的时候，那个疙瘩会变大或者更明显吗？",
+        "reason": "医生明确询问了症状与体位、劳累的关系，以及腹压增加对硬块的影响，符合区分精索静脉曲张与疝气的要求。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "伴随症状",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮医生询问：或者排尿时有尿频、尿急的情况？第7轮询问：或者发现尿道口有异常的分泌物（流脓流水）？",
+        "reason": "医生全面覆盖了下尿路症状及尿道分泌物的询问。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮医生询问：那个疙瘩表面的皮肤有没有红肿或者发烫？最近有没有发烧？",
+        "reason": "医生询问了局部红肿热痛及全身发热情况，用于排除急性炎症。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "对话中未出现关于会阴部、肛门周围坠胀或久坐加重的询问。",
+        "reason": "医生未针对慢性前列腺炎的典型部位症状进行鉴别询问。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "鉴别诊断",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "对话中未询问疼痛是否为突发性剧痛。",
+        "reason": "医生虽然询问了按压痛和坠胀感，但未排除睾丸扭转这一关键急症的突发剧痛特征。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R006",
+        "category": "既往史/家族史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "对话中仅在第1轮提到“想要通过手术改善生育问题”，但未询问不育时长及女方检查情况。",
+        "reason": "医生完全遗漏了评估手术指征所需的生育背景信息。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮医生询问：之前给你开的消炎药（左氧氟沙星和阿奇霉素）已经吃完了吗？用药期间这个疙瘩的大小和疼痛感有没有变化？",
+        "reason": "医生确认了用药情况及疗效，虽然未明确询问副作用，但核心意图已达成。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R008",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "对话中未涉及性接触史或配偶感染情况。",
+        "reason": "医生未进行病因溯源相关的社会生活史询问。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "检查与就医信息",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第10轮仅询问了精液颜色和性状，未询问精液常规的具体数值。",
+        "reason": "医生未获取诊断弱精症及评估病情严重程度的核心客观指标。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第8轮询问了是否做过局部彩超，但未追问精索静脉的具体内径或返流数据。",
+        "reason": "医生未获取诊断精索静脉曲张及决定手术方案的关键超声参数。",
+        "confidence": 0.95
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮医生询问目前最主要的不舒服及硬块出现时间。",
+        "reason": "医生在开场明确了患者的核心诉求和主要症状。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第2、3、5、9轮详细询问了硬块的可移动性、大小（花生还是蚕豆）、位置、变化情况及与体位的关系。",
+        "reason": "对主要症状的物理特征和诱发缓解因素进行了深入挖掘。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 1,
+        "evidence": "第3轮询问了发热和局部红肿。",
+        "reason": "覆盖了急性炎症信号，但遗漏了睾丸扭转等外科急症的剧痛询问。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "第4轮询问咳嗽对硬块影响（排疝），第6轮询问下肢感染（排淋巴结炎），第7轮询问蚯蚓状血管（查精索静脉曲张）。",
+        "reason": "进行了多维度的鉴别，但缺失了前列腺炎相关的部位询问。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 0,
+        "evidence": "对话中未询问既往病史、家族史或生育背景细节。",
+        "reason": "完全缺失了对患者生育背景这一核心病史的采集。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "第4轮询问了特定药物的服用情况和疗效。",
+        "reason": "询问了用药史，但未询问药物过敏史。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 0,
+        "evidence": "无相关内容。",
+        "reason": "未询问性生活史等相关暴露因素。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 1,
+        "evidence": "第8轮询问了彩超检查经历，第10轮询问了精液性状。",
+        "reason": "提及了相关检查，但未深入追问具体的量化指标。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "医生使用了“花生还是蚕豆”、“一团蚯蚓”、“流脓流水”等非常通俗形象的词汇。",
+      "reason": "医生极好地适配了“医学知识有限型”患者，沟通语言平实易懂，有助于信息采集。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者使用“硬疙瘩”、“沉甸甸”、“拨不动”等非医学术语，且对检查结果的描述符合其知识水平。",
+      "reason": "患者表现高度符合设定，语言自然且符合逻辑。"
+    },
+    "major_missed_items": [
+      "未询问不育的具体时长及女方生育能力检查情况（R006）",
+      "未询问精液常规的具体数值（浓度、活力等）（R009）",
+      "未询问阴囊彩超的具体内径及返流数据（R010）",
+      "未排除突发剧痛以鉴别睾丸扭转（R005）",
+      "未询问性接触史（R008）"
+    ],
+    "strengths": [
+      "语言通俗易懂，擅长使用类比（如花生、蚯蚓）引导患者描述症状。",
+      "对腹股沟硬块的物理特征（大小、位置、移动度、质地）询问非常细致。",
+      "鉴别诊断思路清晰，考虑到了疝气、淋巴结炎和精索静脉曲张。"
+    ],
+    "weaknesses": [
+      "缺乏对客观检查数据（精液常规、彩超参数）的采集意识。",
+      "对核心手术指征（生育背景）的病史采集严重缺失。",
+      "遗漏了泌尿外科关键急症（睾丸扭转）的排查。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

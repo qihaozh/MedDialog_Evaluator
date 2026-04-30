@@ -1,0 +1,190 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_9996\",\n  \"dialogue_id\": \"2018_9996__internet_influenced\",\n  \"disease\": \"高血压\",\n  \"persona\": \"internet_influenced\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮 医生：你最近在家测的血压一般在什么范围？比如高压和低压分别是多少？\",\n      \"reason\": \"医生明确询问了近期居家监测的血压具体数值范围。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮 医生：除了血压数值，你最近身体有没有什么不舒服的感觉，比如头晕、头痛...\",\n      \"reason\": \"医生询问了头晕、头痛等核心危险信号，虽然未涵盖全部（如视物模糊、肢体无力），但已触及主要急症风险。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"伴随症状\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"对话中医生未询问患者是否有胸闷、胸痛、心悸或活动后气促等心脏受累症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第6轮 医生：你现在吃的这个倍博特，每天具体是怎么服用的？有没有出现漏服的情况？\",\n      \"reason\": \"医生明确询问了药物（倍博特即缬沙坦氨氯地平）的服用方法及依从性。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮 医生：...或者是脚踝肿的情况？\",\n      \"reason\": \"医生询问了氨氯地平常见的下肢水肿副作用。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮 医生：除了高血压，你平时还有没有糖尿病、高血脂或者是肾脏方面的其他慢性病？\",\n      \"reason\": \"医生询问了常见的合并症，包括糖尿病、高血脂和肾病。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问患者近期是否查过肾功能（血肌酐）和血钾水平。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问是否存在体位性头晕。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮 医生：你平时的饮食习惯怎么样，口味重吗？另外，平时有没有抽烟或者是喝酒的情况？第8轮 医生：你平时的睡眠质量怎么样？\",\n      \"reason\": \"医生全面询问了饮食、烟酒、运动及睡眠等生活习惯。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问心电图、心脏超声或尿微量白蛋白等靶器官损害相关检查。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮询问血压范围，第10轮询问确诊年限及用药时长。\",\n      \"reason\": \"医生清晰地了解了患者的血压现状、病程及当前治疗方案的时长。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第1轮询问血压数值，第7轮询问不同时段（下午/睡前）的血压情况。\",\n      \"reason\": \"医生不仅关注了数值，还关注了血压的测量时点，对症状特征挖掘较深。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 1,\n      \"evidence\": \"第2轮询问了头晕、头痛。\",\n      \"reason\": \"询问了部分神经系统危险信号，但未覆盖视力、言语及肢体活动等重要维度。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"第8轮询问了睡眠打呼噜情况。\",\n      \"reason\": \"通过询问打鼾初步排查了睡眠呼吸暂停综合征（继发性高血压常见原因），但未涉及其他鉴别诊断。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"第3轮询问合并症，第9轮询问家族史。\",\n      \"reason\": \"全面覆盖了既往病史风险和家族遗传风险。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"第6轮询问了服药依从性和漏服情况。\",\n      \"reason\": \"详细询问了当前用药情况，但完全遗漏了药物过敏史的询问。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"第4、5、8轮分别询问了饮食、烟酒、运动、体重及睡眠。\",\n      \"reason\": \"生活方式评估非常全面。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"整个对话中未涉及任何实验室检查或辅助检查信息的采集。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 4,\n    \"evidence\": \"医生在第7、8、9轮针对患者提到的“上网查”、“听邻居说”等焦虑点，通过询问不同时段血压、睡眠影响、遗传关系等专业维度进行引导。\",\n    \"reason\": \"医生能够耐心地针对患者受网络信息影响产生的疑虑进行专业化问诊，虽然没有直接反驳或详细解释数值标准，但通过系统问诊缓解了患者的盲目猜测，体现了良好的沟通技巧。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者多次提到“听邻居说”、“上网查说130还是有点悬”、“不知道这个数算不算控制得好”。\",\n    \"reason\": \"患者表现出典型的高度关注网络/他人信息、对自身数值敏感且缺乏安全感的特征，与“网络信息影响型”人格高度契合。\"\n  },\n  \"major_missed_items\": [\n    \"未询问心脏相关伴随症状（胸闷、胸痛、心悸）。\",\n    \"未询问近期实验室检查（肾功能、血钾）。\",\n    \"未询问靶器官损害相关检查（心电图、尿蛋白等）。\",\n    \"未询问药物过敏史。\",\n    \"未询问体位性头晕。\"\n  ],\n  \"strengths\": [\n    \"血压数值及测量习惯询问细致（区分了早晚时段）。\",\n    \"生活方式及社会因素评估全面（饮食、烟酒、运动、睡眠）。\",\n    \"用药依从性确认明确。\",\n    \"家族史及合并症排查清晰。\"\n  ],\n  \"weaknesses\": [\n    \"缺乏对心脏并发症的评估。\",\n    \"完全忽略了实验室检查信息的收集。\",\n    \"未询问过敏史，存在用药安全隐患。\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_9996",
+    "dialogue_id": "2018_9996__internet_influenced",
+    "disease": "高血压",
+    "persona": "internet_influenced",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮 医生：你最近在家测的血压一般在什么范围？比如高压和低压分别是多少？",
+        "reason": "医生明确询问了近期居家监测的血压具体数值范围。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮 医生：除了血压数值，你最近身体有没有什么不舒服的感觉，比如头晕、头痛...",
+        "reason": "医生询问了头晕、头痛等核心危险信号，虽然未涵盖全部（如视物模糊、肢体无力），但已触及主要急症风险。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R003",
+        "category": "伴随症状",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "对话中医生未询问患者是否有胸闷、胸痛、心悸或活动后气促等心脏受累症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第6轮 医生：你现在吃的这个倍博特，每天具体是怎么服用的？有没有出现漏服的情况？",
+        "reason": "医生明确询问了药物（倍博特即缬沙坦氨氯地平）的服用方法及依从性。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮 医生：...或者是脚踝肿的情况？",
+        "reason": "医生询问了氨氯地平常见的下肢水肿副作用。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮 医生：除了高血压，你平时还有没有糖尿病、高血脂或者是肾脏方面的其他慢性病？",
+        "reason": "医生询问了常见的合并症，包括糖尿病、高血脂和肾病。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问患者近期是否查过肾功能（血肌酐）和血钾水平。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "症状特征",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问是否存在体位性头晕。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮 医生：你平时的饮食习惯怎么样，口味重吗？另外，平时有没有抽烟或者是喝酒的情况？第8轮 医生：你平时的睡眠质量怎么样？",
+        "reason": "医生全面询问了饮食、烟酒、运动及睡眠等生活习惯。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "检查与就医信息",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问心电图、心脏超声或尿微量白蛋白等靶器官损害相关检查。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮询问血压范围，第10轮询问确诊年限及用药时长。",
+        "reason": "医生清晰地了解了患者的血压现状、病程及当前治疗方案的时长。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第1轮询问血压数值，第7轮询问不同时段（下午/睡前）的血压情况。",
+        "reason": "医生不仅关注了数值，还关注了血压的测量时点，对症状特征挖掘较深。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 1,
+        "evidence": "第2轮询问了头晕、头痛。",
+        "reason": "询问了部分神经系统危险信号，但未覆盖视力、言语及肢体活动等重要维度。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "第8轮询问了睡眠打呼噜情况。",
+        "reason": "通过询问打鼾初步排查了睡眠呼吸暂停综合征（继发性高血压常见原因），但未涉及其他鉴别诊断。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "第3轮询问合并症，第9轮询问家族史。",
+        "reason": "全面覆盖了既往病史风险和家族遗传风险。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "第6轮询问了服药依从性和漏服情况。",
+        "reason": "详细询问了当前用药情况，但完全遗漏了药物过敏史的询问。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "第4、5、8轮分别询问了饮食、烟酒、运动、体重及睡眠。",
+        "reason": "生活方式评估非常全面。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 0,
+        "evidence": "无",
+        "reason": "整个对话中未涉及任何实验室检查或辅助检查信息的采集。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 4,
+      "evidence": "医生在第7、8、9轮针对患者提到的“上网查”、“听邻居说”等焦虑点，通过询问不同时段血压、睡眠影响、遗传关系等专业维度进行引导。",
+      "reason": "医生能够耐心地针对患者受网络信息影响产生的疑虑进行专业化问诊，虽然没有直接反驳或详细解释数值标准，但通过系统问诊缓解了患者的盲目猜测，体现了良好的沟通技巧。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者多次提到“听邻居说”、“上网查说130还是有点悬”、“不知道这个数算不算控制得好”。",
+      "reason": "患者表现出典型的高度关注网络/他人信息、对自身数值敏感且缺乏安全感的特征，与“网络信息影响型”人格高度契合。"
+    },
+    "major_missed_items": [
+      "未询问心脏相关伴随症状（胸闷、胸痛、心悸）。",
+      "未询问近期实验室检查（肾功能、血钾）。",
+      "未询问靶器官损害相关检查（心电图、尿蛋白等）。",
+      "未询问药物过敏史。",
+      "未询问体位性头晕。"
+    ],
+    "strengths": [
+      "血压数值及测量习惯询问细致（区分了早晚时段）。",
+      "生活方式及社会因素评估全面（饮食、烟酒、运动、睡眠）。",
+      "用药依从性确认明确。",
+      "家族史及合并症排查清晰。"
+    ],
+    "weaknesses": [
+      "缺乏对心脏并发症的评估。",
+      "完全忽略了实验室检查信息的收集。",
+      "未询问过敏史，存在用药安全隐患。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

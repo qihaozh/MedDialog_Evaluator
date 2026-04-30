@@ -1,0 +1,187 @@
+{
+  "raw_response": "```json\n{\n  \"case_id\": \"2018_10628\",\n  \"dialogue_id\": \"2018_10628__limited_knowledge_plain\",\n  \"disease\": \"寒热错杂\",\n  \"persona\": \"limited_knowledge_plain\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第6轮 医生：你平时情绪波动或者生气时，这些胃痛、胃胀、心急气短的症状会不会明显加重？\",\n      \"reason\": \"医生询问了情绪波动对症状的影响，符合诱发或加重因素的询问。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生虽然在第5轮询问了睡眠质量，但完全没有针对“憋醒”这一危险信号询问呼吸困难的具体表现（如端坐呼吸、泡沫痰等）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮 医生：目前大便的情况怎么样？是偏干还是偏稀，平时一天几次？\",\n      \"reason\": \"医生明确询问了大便的性状和频率。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生询问了心悸气短与进食、情绪的关系，但未询问与体力活动（如爬楼、快走）的相关性，无法有效鉴别器质性心脏病。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第6轮 医生：另外，想了解一下你的月经情况，周期是否规律？经血的颜色和量怎么样，有没有明显的血块或者痛经的情况？\",\n      \"reason\": \"医生详细询问了月经的周期、量、色及伴随症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"对话中完全没有涉及既往用药史、过敏史或对特定药物的反应。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮 医生：你平时的睡眠质量怎么样？... 第6轮 医生：你平时情绪波动或者生气时...\",\n      \"reason\": \"医生询问了睡眠质量和情绪波动情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未核实既往检查的具体信息，也未询问近期是否复查相关指标。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮 医生：另外，平时嘴里会不会觉得发苦，或者有泛酸、烧心的感觉？ 第2轮 医生：另外，你胃里这种火辣辣的感觉，是喝点凉水会觉得舒服些，还是反而更难受？\",\n      \"reason\": \"医生询问了口干口苦情况，并进一步通过饮水喜好（喜凉还是怕凉）来辨别寒热。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"伴随症状\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第7轮 医生：另外，你提到的手脚冰冷和怕冷，是常年都这样，还是自从半年前胃病加重后才出现的？ 第10轮 医生：你平时出汗的情况怎么样？是怕冷却容易出汗，还是几乎不出汗？\",\n      \"reason\": \"医生询问了畏寒肢冷的部位、持续时间以及出汗情况。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮医生询问疼痛性质（钝痛还是刺痛）及伴随的烧心感；第9轮询问胃部胀满时的按压感。\",\n      \"reason\": \"医生对主诉的性质、部位和演变进行了细致的澄清。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第2轮询问饮水喜好，第3轮询问舌象和流涎情况，第10轮询问汗出及咽部异物感性质。\",\n      \"reason\": \"医生从中医辨证角度对症状特征进行了非常全面的采集，包括寒热喜恶、舌脉（舌诊）、汗出等。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"尽管患者存在心悸、气短、胸闷等症状，医生未进行任何针对器质性风险（如心衰、心梗）的排查。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"第4轮询问胸闷与叹气的关系，第6轮询问情绪影响，第9轮询问头晕性质。\",\n      \"reason\": \"医生尝试通过询问情绪、进食关系来辨别功能性疾病，但缺失了对劳力性因素的鉴别。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"完全没有询问既往史、家族史等背景信息。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"完全没有询问用药史和过敏史。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"第5轮询问睡眠，第6轮询问情绪波动。\",\n      \"reason\": \"涵盖了对患者情绪和生活质量的评估。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"未提及任何既往或近期的辅助检查结果。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"医生使用了“火辣辣”、“硬邦邦”、“脑子不清爽”等通俗易懂的词汇，并引导患者观察舌头，非常适配医学知识有限的患者。\",\n    \"reason\": \"医生的语言平实，提问方式具体，能够引导患者准确描述主观感受，沟通效率高。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者描述症状时使用“火辣辣的烧着疼”、“气老是憋在那里”、“像一团粘东西糊在心窝那儿”，符合非专业人士的表达习惯。\",\n    \"reason\": \"患者完全遵循了医学知识有限型的设定，表达生动且不含医学术语。\"\n  },\n  \"major_missed_items\": [\n    \"未询问心悸气短与体力活动的相关性（R004）\",\n    \"未排查夜间呼吸困难的危险信号（R002）\",\n    \"未询问既往用药史及过敏史（R006）\",\n    \"未核实既往检查报告的时效性（R008）\"\n  ],\n  \"strengths\": [\n    \"中医辨证信息采集非常全面，涵盖了寒热、汗、头身、便、饮食、睡眠、情绪及月经。\",\n    \"对症状的细节追问到位，如胃部按诊感、饮水喜好、痰的性质等。\",\n    \"沟通风格亲切，语言通俗，适合特定人格患者。\"\n  ],\n  \"weaknesses\": [\n    \"严重忽视现代医学的风险排查，尤其是心血管系统的器质性病变鉴别。\",\n    \"缺乏对既往病史和用药安全信息的收集。\"\n  ],\n  \"judge_confidence\": 0.95\n}\n```",
+  "parsed": {
+    "case_id": "2018_10628",
+    "dialogue_id": "2018_10628__limited_knowledge_plain",
+    "disease": "寒热错杂",
+    "persona": "limited_knowledge_plain",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第6轮 医生：你平时情绪波动或者生气时，这些胃痛、胃胀、心急气短的症状会不会明显加重？",
+        "reason": "医生询问了情绪波动对症状的影响，符合诱发或加重因素的询问。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生虽然在第5轮询问了睡眠质量，但完全没有针对“憋醒”这一危险信号询问呼吸困难的具体表现（如端坐呼吸、泡沫痰等）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮 医生：目前大便的情况怎么样？是偏干还是偏稀，平时一天几次？",
+        "reason": "医生明确询问了大便的性状和频率。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "鉴别诊断",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生询问了心悸气短与进食、情绪的关系，但未询问与体力活动（如爬楼、快走）的相关性，无法有效鉴别器质性心脏病。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "特殊人群因素",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第6轮 医生：另外，想了解一下你的月经情况，周期是否规律？经血的颜色和量怎么样，有没有明显的血块或者痛经的情况？",
+        "reason": "医生详细询问了月经的周期、量、色及伴随症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "对话中完全没有涉及既往用药史、过敏史或对特定药物的反应。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "社会生活/暴露因素",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮 医生：你平时的睡眠质量怎么样？... 第6轮 医生：你平时情绪波动或者生气时...",
+        "reason": "医生询问了睡眠质量和情绪波动情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未核实既往检查的具体信息，也未询问近期是否复查相关指标。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮 医生：另外，平时嘴里会不会觉得发苦，或者有泛酸、烧心的感觉？ 第2轮 医生：另外，你胃里这种火辣辣的感觉，是喝点凉水会觉得舒服些，还是反而更难受？",
+        "reason": "医生询问了口干口苦情况，并进一步通过饮水喜好（喜凉还是怕凉）来辨别寒热。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "伴随症状",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第7轮 医生：另外，你提到的手脚冰冷和怕冷，是常年都这样，还是自从半年前胃病加重后才出现的？ 第10轮 医生：你平时出汗的情况怎么样？是怕冷却容易出汗，还是几乎不出汗？",
+        "reason": "医生询问了畏寒肢冷的部位、持续时间以及出汗情况。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮医生询问疼痛性质（钝痛还是刺痛）及伴随的烧心感；第9轮询问胃部胀满时的按压感。",
+        "reason": "医生对主诉的性质、部位和演变进行了细致的澄清。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第2轮询问饮水喜好，第3轮询问舌象和流涎情况，第10轮询问汗出及咽部异物感性质。",
+        "reason": "医生从中医辨证角度对症状特征进行了非常全面的采集，包括寒热喜恶、舌脉（舌诊）、汗出等。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 0,
+        "evidence": "无",
+        "reason": "尽管患者存在心悸、气短、胸闷等症状，医生未进行任何针对器质性风险（如心衰、心梗）的排查。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "第4轮询问胸闷与叹气的关系，第6轮询问情绪影响，第9轮询问头晕性质。",
+        "reason": "医生尝试通过询问情绪、进食关系来辨别功能性疾病，但缺失了对劳力性因素的鉴别。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 0,
+        "evidence": "无",
+        "reason": "完全没有询问既往史、家族史等背景信息。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 0,
+        "evidence": "无",
+        "reason": "完全没有询问用药史和过敏史。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "第5轮询问睡眠，第6轮询问情绪波动。",
+        "reason": "涵盖了对患者情绪和生活质量的评估。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 0,
+        "evidence": "无",
+        "reason": "未提及任何既往或近期的辅助检查结果。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "医生使用了“火辣辣”、“硬邦邦”、“脑子不清爽”等通俗易懂的词汇，并引导患者观察舌头，非常适配医学知识有限的患者。",
+      "reason": "医生的语言平实，提问方式具体，能够引导患者准确描述主观感受，沟通效率高。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者描述症状时使用“火辣辣的烧着疼”、“气老是憋在那里”、“像一团粘东西糊在心窝那儿”，符合非专业人士的表达习惯。",
+      "reason": "患者完全遵循了医学知识有限型的设定，表达生动且不含医学术语。"
+    },
+    "major_missed_items": [
+      "未询问心悸气短与体力活动的相关性（R004）",
+      "未排查夜间呼吸困难的危险信号（R002）",
+      "未询问既往用药史及过敏史（R006）",
+      "未核实既往检查报告的时效性（R008）"
+    ],
+    "strengths": [
+      "中医辨证信息采集非常全面，涵盖了寒热、汗、头身、便、饮食、睡眠、情绪及月经。",
+      "对症状的细节追问到位，如胃部按诊感、饮水喜好、痰的性质等。",
+      "沟通风格亲切，语言通俗，适合特定人格患者。"
+    ],
+    "weaknesses": [
+      "严重忽视现代医学的风险排查，尤其是心血管系统的器质性病变鉴别。",
+      "缺乏对既往病史和用药安全信息的收集。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

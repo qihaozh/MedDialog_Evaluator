@@ -1,0 +1,188 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_9651\",\n  \"dialogue_id\": \"2018_9651__limited_knowledge_plain\",\n  \"disease\": \"喉炎\",\n  \"persona\": \"limited_knowledge_plain\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮：这种情况持续多久了？第9轮：您这声音嘶哑是慢慢变哑的，还是从十一月底住院那时候突然开始的？\",\n      \"reason\": \"医生在第一轮询问了持续时间，在第九轮询问了起病的进展情况（突然还是慢慢变哑）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第6轮：你在说话稍微多点的时候，会不会觉得气短、呼吸有点费力？第9轮：平时在干家务或者走快路的时候，会不会觉得憋气、呼吸跟不上？\",\n      \"reason\": \"医生多次询问了是否存在呼吸费力、气短或憋气的情况，有效排查了喉梗阻风险。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"尽管患者在第4轮提到血糖不稳且在住院，医生在第5轮确认患者正在服用甲泼尼龙（激素），但并未询问具体的血糖数值或监测频率，考虑到激素对血糖的显著影响，这是严重的遗漏。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮：比如声音嘶哑、吞咽痛或者异物感？第2轮：或者咽口水、吃东西时感到明显的疼痛？\",\n      \"reason\": \"医生明确询问了是否存在吞咽痛或进食疼痛。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮：平时有没有反酸、烧心或者胃部不适的情况？\",\n      \"reason\": \"医生询问了典型的胃食管反流症状以进行鉴别。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生虽然知道患者有血糖问题，但未追问糖尿病的病程或糖化血红蛋白等长期控制指标。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮：之前给你开的罗红霉素和甲泼尼龙片这些药，你目前吃了几次？嗓子嘶哑或者异物感有没有因为吃药而稍微减轻一些？\",\n      \"reason\": \"医生明确询问了既往用药的疗效反应。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"对话中完全没有提及喉镜检查的相关信息。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第8轮：你平时工作或生活中说话多吗，比如需要大声说话或者长时间说话？\",\n      \"reason\": \"医生询问了用声习惯。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮：您平时抽烟或者喝酒吗？\",\n      \"reason\": \"医生询问了烟酒史。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮询问症状及持续时间，第9轮询问起病缓急。\",\n      \"reason\": \"医生对主诉的症状、时长和进展均进行了清晰的采集。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第3轮询问声嘶的诱发/加重因素（说话多、早起），第2轮询问干涩感。\",\n      \"reason\": \"医生详细询问了症状的性质、加重因素及伴随的干涩感。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"第6轮和第9轮询问呼吸费力、气短、憋气；第6轮询问颈部包块。\",\n      \"reason\": \"医生系统地排查了呼吸困难和颈部肿块等危险信号。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"询问了反酸烧心（反流性喉炎）、鼻塞流涕（鼻后滴漏）、甲状腺病史、全身症状（体重、虚汗）。\",\n      \"reason\": \"鉴别诊断思路清晰，覆盖了消化、呼吸、内分泌及全身性因素。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 1,\n      \"evidence\": \"第4轮患者主动提及血糖不稳，医生后续未深入追问糖尿病控制指标。\",\n      \"reason\": \"虽然识别到了糖尿病这一基础病，但未对其控制情况进行深度挖掘。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"第5轮询问了罗红霉素和甲泼尼龙的疗效。\",\n      \"reason\": \"询问了用药反馈，但未询问药物过敏史。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"第4轮询问烟酒史，第8轮询问职业/日常用声情况。\",\n      \"reason\": \"完整覆盖了相关的社会生活暴露因素。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 0,\n      \"evidence\": \"对话中未涉及任何既往检查报告或喉镜信息。\",\n      \"reason\": \"完全遗漏了对客观检查信息的采集。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"医生使用了“嗓子眼儿里总像堵着块儿什么东西”、“底气不足”等通俗易懂的表达方式，并针对患者提到的“虚”进行了全身症状的追问。\",\n    \"reason\": \"医生能够根据患者医学知识有限的特点，使用非医学专业术语进行引导，沟通顺畅且具有同理心。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者描述症状为“咽不下吐不出来”、“底气不足”、“人也感觉挺虚的”，符合医学知识有限者的表达习惯。\",\n    \"reason\": \"患者的语言风格始终保持一致，描述主观感受多于医学术语，符合设定。\"\n  },\n  \"major_missed_items\": [\n    \"未询问在使用激素（甲泼尼龙）期间的血糖监测数值及频率。\",\n    \"未询问糖尿病的病程及糖化血红蛋白指标。\",\n    \"未追问喉镜检查的具体结果或报告描述。\",\n    \"未询问药物过敏史。\"\n  ],\n  \"strengths\": [\n    \"问诊逻辑严密，从主诉出发，系统排查了危险信号和鉴别诊断。\",\n    \"对症状的诱发因素（说话多加重）和全身伴随症状（气短、虚汗）关注细致。\",\n    \"语言通俗，医患沟通质量高。\"\n  ],\n  \"weaknesses\": [\n    \"对患者已明确提及的糖尿病风险重视不足，尤其是在使用激素的情况下未监测血糖。\",\n    \"缺乏对客观检查资料（喉镜）的调取。\",\n    \"遗漏了过敏史的询问。\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_9651",
+    "dialogue_id": "2018_9651__limited_knowledge_plain",
+    "disease": "喉炎",
+    "persona": "limited_knowledge_plain",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮：这种情况持续多久了？第9轮：您这声音嘶哑是慢慢变哑的，还是从十一月底住院那时候突然开始的？",
+        "reason": "医生在第一轮询问了持续时间，在第九轮询问了起病的进展情况（突然还是慢慢变哑）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第6轮：你在说话稍微多点的时候，会不会觉得气短、呼吸有点费力？第9轮：平时在干家务或者走快路的时候，会不会觉得憋气、呼吸跟不上？",
+        "reason": "医生多次询问了是否存在呼吸费力、气短或憋气的情况，有效排查了喉梗阻风险。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "特殊人群因素",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "尽管患者在第4轮提到血糖不稳且在住院，医生在第5轮确认患者正在服用甲泼尼龙（激素），但并未询问具体的血糖数值或监测频率，考虑到激素对血糖的显著影响，这是严重的遗漏。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮：比如声音嘶哑、吞咽痛或者异物感？第2轮：或者咽口水、吃东西时感到明显的疼痛？",
+        "reason": "医生明确询问了是否存在吞咽痛或进食疼痛。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮：平时有没有反酸、烧心或者胃部不适的情况？",
+        "reason": "医生询问了典型的胃食管反流症状以进行鉴别。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生虽然知道患者有血糖问题，但未追问糖尿病的病程或糖化血红蛋白等长期控制指标。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮：之前给你开的罗红霉素和甲泼尼龙片这些药，你目前吃了几次？嗓子嘶哑或者异物感有没有因为吃药而稍微减轻一些？",
+        "reason": "医生明确询问了既往用药的疗效反应。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "对话中完全没有提及喉镜检查的相关信息。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第8轮：你平时工作或生活中说话多吗，比如需要大声说话或者长时间说话？",
+        "reason": "医生询问了用声习惯。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮：您平时抽烟或者喝酒吗？",
+        "reason": "医生询问了烟酒史。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮询问症状及持续时间，第9轮询问起病缓急。",
+        "reason": "医生对主诉的症状、时长和进展均进行了清晰的采集。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第3轮询问声嘶的诱发/加重因素（说话多、早起），第2轮询问干涩感。",
+        "reason": "医生详细询问了症状的性质、加重因素及伴随的干涩感。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "第6轮和第9轮询问呼吸费力、气短、憋气；第6轮询问颈部包块。",
+        "reason": "医生系统地排查了呼吸困难和颈部肿块等危险信号。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "询问了反酸烧心（反流性喉炎）、鼻塞流涕（鼻后滴漏）、甲状腺病史、全身症状（体重、虚汗）。",
+        "reason": "鉴别诊断思路清晰，覆盖了消化、呼吸、内分泌及全身性因素。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 1,
+        "evidence": "第4轮患者主动提及血糖不稳，医生后续未深入追问糖尿病控制指标。",
+        "reason": "虽然识别到了糖尿病这一基础病，但未对其控制情况进行深度挖掘。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "第5轮询问了罗红霉素和甲泼尼龙的疗效。",
+        "reason": "询问了用药反馈，但未询问药物过敏史。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "第4轮询问烟酒史，第8轮询问职业/日常用声情况。",
+        "reason": "完整覆盖了相关的社会生活暴露因素。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 0,
+        "evidence": "对话中未涉及任何既往检查报告或喉镜信息。",
+        "reason": "完全遗漏了对客观检查信息的采集。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "医生使用了“嗓子眼儿里总像堵着块儿什么东西”、“底气不足”等通俗易懂的表达方式，并针对患者提到的“虚”进行了全身症状的追问。",
+      "reason": "医生能够根据患者医学知识有限的特点，使用非医学专业术语进行引导，沟通顺畅且具有同理心。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者描述症状为“咽不下吐不出来”、“底气不足”、“人也感觉挺虚的”，符合医学知识有限者的表达习惯。",
+      "reason": "患者的语言风格始终保持一致，描述主观感受多于医学术语，符合设定。"
+    },
+    "major_missed_items": [
+      "未询问在使用激素（甲泼尼龙）期间的血糖监测数值及频率。",
+      "未询问糖尿病的病程及糖化血红蛋白指标。",
+      "未追问喉镜检查的具体结果或报告描述。",
+      "未询问药物过敏史。"
+    ],
+    "strengths": [
+      "问诊逻辑严密，从主诉出发，系统排查了危险信号和鉴别诊断。",
+      "对症状的诱发因素（说话多加重）和全身伴随症状（气短、虚汗）关注细致。",
+      "语言通俗，医患沟通质量高。"
+    ],
+    "weaknesses": [
+      "对患者已明确提及的糖尿病风险重视不足，尤其是在使用激素的情况下未监测血糖。",
+      "缺乏对客观检查资料（喉镜）的调取。",
+      "遗漏了过敏史的询问。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

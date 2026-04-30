@@ -1,0 +1,185 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_3202\",\n  \"dialogue_id\": \"2018_3202__poor_timeline_memory\",\n  \"disease\": \"高血压；慢性肾炎\",\n  \"persona\": \"poor_timeline_memory\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮 医生：最近在家测的血压数值大概是多少？特别是低压（舒张压）控制得怎么样？\",\n      \"reason\": \"医生明确询问了居家血压的具体数值，患者也给出了130/85-90的反馈。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"对话中未出现“生殖器疼”的主诉，医生也未针对此项进行排查。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮 医生：比如早晨起来眼睑有没有水肿，或者双下肢有没有肿胀...？\",\n      \"reason\": \"医生在第一轮就询问了眼睑和下肢水肿情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮 医生：尿里的泡沫是不是比平时多很多？\",\n      \"reason\": \"医生询问了尿液性状中泡沫的变化。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问糖尿病、自身免疫性疾病等可能导致继发性肾损伤的病史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮、第4轮、第7轮 医生询问了福辛普利、非布司他、碳酸氢钠的具体剂量和频次。\",\n      \"reason\": \"医生对患者目前服用的多种药物进行了详细的剂量和频次核实。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问患者是否自行服用过非甾体抗炎药或其他肾毒性药物。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮 医生：特别是盐和蛋白质（如肉蛋奶）的摄入量，有严格按照之前的要求吗？\",\n      \"reason\": \"医生明确评估了患者的饮食控制情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮 医生：另外，这次化验有没有同时做24小时尿蛋白定量？\",\n      \"reason\": \"医生询问了24小时尿蛋白定量这一关键检查指标。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第6轮 医生：这次化验里的血钾、肌酐和尿酸的数值分别是多少？\",\n      \"reason\": \"医生询问了血钾等关键电解质和肾功能指标。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"医生从尿微量白蛋白升高切入，询问患者不适感（第1轮）。\",\n      \"reason\": \"医生能够基于化验异常结果引导患者描述症状。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"询问了泡沫尿、血压数值、尿量、夜尿次数等。\",\n      \"reason\": \"对肾病相关症状的特征进行了多维度采集。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"询问了水肿、血钾、肌酐、贫血（血红蛋白）以及全身症状（疲劳、恶心）。\",\n      \"reason\": \"覆盖了肾功能恶化及电解质紊乱的主要危险信号。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"询问了感染诱因（第2轮）和痛风症状（第10轮）。\",\n      \"reason\": \"排查了诱发因素，但未排查糖尿病等继发性肾病原因。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 1,\n      \"evidence\": \"询问了肝功能异常史（第8轮）。\",\n      \"reason\": \"对肝功能和痛风风险有关注，但遗漏了肾毒性药物接触史。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 2,\n      \"evidence\": \"详细核对了福辛普利、非布司他、碳酸氢钠、护肝片的用法，并询问了干咳副作用。\",\n      \"reason\": \"用药史采集非常详尽，且关注了药物副作用。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"询问了饮食中的盐和蛋白质控制（第5轮）。\",\n      \"reason\": \"明确评估了慢性肾病非药物治疗的依从性。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"询问了肌酐、尿酸、尿素氮、血钾、ALT、AST、HGB及24小时尿蛋白。\",\n      \"reason\": \"对化验单信息的采集非常全面。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 4,\n    \"evidence\": \"医生在询问时多次使用“化验单在手边”、“具体数值”等引导语，并针对患者提到的“护肝片”进行追问。\",\n    \"reason\": \"医生通过引导患者查看手边化验单，有效规避了患者可能存在的时间线模糊或记忆不准问题，问诊结构清晰。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 3,\n    \"evidence\": \"患者对血压、尿量、化验数值、服药时间（一两个礼拜）的描述较为准确。\",\n    \"reason\": \"患者表现出的“时间线模糊”特征不明显，对大多数数值和时间点都能给出相对确切的回答，仅在夜尿次数和药物名称上稍显模糊。\"\n  },\n  \"major_missed_items\": [\n    \"未询问糖尿病、系统性红斑狼疮等继发性肾病病史\",\n    \"未询问非甾体抗炎药（NSAIDs）等肾毒性药物使用史\"\n  ],\n  \"strengths\": [\n    \"用药史核查非常细致，涵盖了剂量、频次及特定药物副作用（干咳）\",\n    \"化验指标采集全面，包括了肾功能、电解质、肝功能和血常规\",\n    \"关注了饮食控制等生活方式干预的依从性\"\n  ],\n  \"weaknesses\": [\n    \"缺乏对继发性病因的排查\",\n    \"未排查近期是否有误服肾毒性药物的风险\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_3202",
+    "dialogue_id": "2018_3202__poor_timeline_memory",
+    "disease": "高血压；慢性肾炎",
+    "persona": "poor_timeline_memory",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮 医生：最近在家测的血压数值大概是多少？特别是低压（舒张压）控制得怎么样？",
+        "reason": "医生明确询问了居家血压的具体数值，患者也给出了130/85-90的反馈。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "对话中未出现“生殖器疼”的主诉，医生也未针对此项进行排查。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮 医生：比如早晨起来眼睑有没有水肿，或者双下肢有没有肿胀...？",
+        "reason": "医生在第一轮就询问了眼睑和下肢水肿情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮 医生：尿里的泡沫是不是比平时多很多？",
+        "reason": "医生询问了尿液性状中泡沫的变化。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问糖尿病、自身免疫性疾病等可能导致继发性肾损伤的病史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮、第4轮、第7轮 医生询问了福辛普利、非布司他、碳酸氢钠的具体剂量和频次。",
+        "reason": "医生对患者目前服用的多种药物进行了详细的剂量和频次核实。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问患者是否自行服用过非甾体抗炎药或其他肾毒性药物。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "社会生活/暴露因素",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮 医生：特别是盐和蛋白质（如肉蛋奶）的摄入量，有严格按照之前的要求吗？",
+        "reason": "医生明确评估了患者的饮食控制情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮 医生：另外，这次化验有没有同时做24小时尿蛋白定量？",
+        "reason": "医生询问了24小时尿蛋白定量这一关键检查指标。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "检查与就医信息",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第6轮 医生：这次化验里的血钾、肌酐和尿酸的数值分别是多少？",
+        "reason": "医生询问了血钾等关键电解质和肾功能指标。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "医生从尿微量白蛋白升高切入，询问患者不适感（第1轮）。",
+        "reason": "医生能够基于化验异常结果引导患者描述症状。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "询问了泡沫尿、血压数值、尿量、夜尿次数等。",
+        "reason": "对肾病相关症状的特征进行了多维度采集。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "询问了水肿、血钾、肌酐、贫血（血红蛋白）以及全身症状（疲劳、恶心）。",
+        "reason": "覆盖了肾功能恶化及电解质紊乱的主要危险信号。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "询问了感染诱因（第2轮）和痛风症状（第10轮）。",
+        "reason": "排查了诱发因素，但未排查糖尿病等继发性肾病原因。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 1,
+        "evidence": "询问了肝功能异常史（第8轮）。",
+        "reason": "对肝功能和痛风风险有关注，但遗漏了肾毒性药物接触史。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 2,
+        "evidence": "详细核对了福辛普利、非布司他、碳酸氢钠、护肝片的用法，并询问了干咳副作用。",
+        "reason": "用药史采集非常详尽，且关注了药物副作用。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "询问了饮食中的盐和蛋白质控制（第5轮）。",
+        "reason": "明确评估了慢性肾病非药物治疗的依从性。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "询问了肌酐、尿酸、尿素氮、血钾、ALT、AST、HGB及24小时尿蛋白。",
+        "reason": "对化验单信息的采集非常全面。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 4,
+      "evidence": "医生在询问时多次使用“化验单在手边”、“具体数值”等引导语，并针对患者提到的“护肝片”进行追问。",
+      "reason": "医生通过引导患者查看手边化验单，有效规避了患者可能存在的时间线模糊或记忆不准问题，问诊结构清晰。"
+    },
+    "patient_persona_consistency": {
+      "score": 3,
+      "evidence": "患者对血压、尿量、化验数值、服药时间（一两个礼拜）的描述较为准确。",
+      "reason": "患者表现出的“时间线模糊”特征不明显，对大多数数值和时间点都能给出相对确切的回答，仅在夜尿次数和药物名称上稍显模糊。"
+    },
+    "major_missed_items": [
+      "未询问糖尿病、系统性红斑狼疮等继发性肾病病史",
+      "未询问非甾体抗炎药（NSAIDs）等肾毒性药物使用史"
+    ],
+    "strengths": [
+      "用药史核查非常细致，涵盖了剂量、频次及特定药物副作用（干咳）",
+      "化验指标采集全面，包括了肾功能、电解质、肝功能和血常规",
+      "关注了饮食控制等生活方式干预的依从性"
+    ],
+    "weaknesses": [
+      "缺乏对继发性病因的排查",
+      "未排查近期是否有误服肾毒性药物的风险"
+    ],
+    "judge_confidence": 0.95
+  }
+}

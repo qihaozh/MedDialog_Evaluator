@@ -1,0 +1,189 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_7032\",\n  \"dialogue_id\": \"2018_7032__articulate_structured\",\n  \"disease\": \"脂溢性皮炎\",\n  \"persona\": \"articulate_structured\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮，医生询问：“目前皮肤哪些部位出现了红斑、脱屑或瘙痒，症状相比之前有加重吗？”\",\n      \"reason\": \"医生询问了皮损的具体部位及形态特征。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1、2、4、6轮，医生分别询问了手麻的持续时间、单双侧、具体手指、伴随症状（无力、颈部不适）、发作频率（持续或阵发）、异常感觉（针刺蚁爬）及诱因。\",\n      \"reason\": \"医生对手麻这一非典型症状进行了非常详尽的特征询问。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第7轮，医生询问：“你服用拜新同大概有多久了？手麻的症状是在开始服用这个药之后才出现的吗？”\",\n      \"reason\": \"虽然医生询问了用药时间与症状的关系，但完全忽略了“小儿皮肤科”出现“成人降压药”这一严重逻辑矛盾，未核实使用者身份（是患儿还是家长代诊）及在儿科背景下使用该药的原因。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第3轮，医生仅询问了症状是否加重。\",\n      \"reason\": \"医生未询问二硫化硒洗剂的具体使用方法、频率及既往疗效。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮，医生询问：“目前皮肤哪些部位出现了红斑、脱屑或瘙痒”。\",\n      \"reason\": \"医生明确询问了瘙痒这一伴随症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第8轮，医生询问：“请问都做了哪些检查？目前的检查结果里，血糖、血脂或者颈椎X光之类的指标有没有异常？”\",\n      \"reason\": \"医生主动核实了患者提到的检查结果。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问腋窝、腹股沟等皮肤褶皱部位是否受累。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第9轮，医生询问了手部是否有肿胀感，但未针对皮肤病灶询问。\",\n      \"reason\": \"医生未询问皮肤患处是否有渗液、脓疱等继发感染迹象。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第10轮，医生询问：“你平时的饮食习惯怎么样，有没有偏食或者长期吃素的情况？”\",\n      \"reason\": \"医生询问了饮食习惯，虽然侧重点偏向贫血/神经症状筛查，但也覆盖了脂溢性皮炎的诱因询问。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问特应性皮炎、哮喘或过敏性鼻炎等过敏体质背景。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"医生在第1轮和第3轮分别针对患者提到的手麻和洗剂（皮肤问题）进行了初步澄清。\",\n      \"reason\": \"对两个主要症状/诉求均有覆盖。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第1、2、4、6、9轮对“手麻”进行了极细致的特征刻画；第3轮对“皮疹”部位和形态进行了询问。\",\n      \"reason\": \"症状特征采集非常全面，尤其是针对非典型症状。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 1,\n      \"evidence\": \"医生询问了手部无力、夜间加重、视力模糊等神经/循环系统危险信号，但遗漏了皮肤感染的危险信号。\",\n      \"reason\": \"对次要症状的危险信号关注较多，对主病（皮肤病）的感染信号未覆盖。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"医生通过询问血糖、颈椎、饮食习惯等对手麻进行了鉴别，但未对脂溢性皮炎进行褶皱部位受累的鉴别。\",\n      \"reason\": \"鉴别诊断重点偏移，主病鉴别不足。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 1,\n      \"evidence\": \"询问了高血压、糖尿病史，但未核实儿科门诊中成人病史的合理性。\",\n      \"reason\": \"采集了既往史，但缺乏对病例背景异常点的敏感度。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"询问了拜新同和二硫化硒的使用情况，但未询问药物过敏史。\",\n      \"reason\": \"覆盖了当前用药，遗漏了过敏史。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"第6轮询问烟酒习惯，第10轮询问饮食习惯。\",\n      \"reason\": \"社会生活史采集完整。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"第8轮主动询问了已做检查的具体项目和结果。\",\n      \"reason\": \"检查信息核实明确。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"医生采用了高度结构化的问诊方式，每轮询问2-3个逻辑关联的问题（如第2、4、6、9轮），非常适配“表达清晰型”患者的节奏。\",\n    \"reason\": \"医生的问诊风格严谨、有序，能够引导表达清晰的患者高效提供信息。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者对每一个问题都给出了逻辑清晰、信息量充足的回答，并主动补充了用药情况（拜新同）和检查进展。\",\n    \"reason\": \"完全符合“表达清晰型”的人格设定。\"\n  },\n  \"major_missed_items\": [\n    \"未核实患者身份（儿科门诊出现成人高血压患者的异常情况）\",\n    \"未询问皮肤褶皱部位（腋窝、腹股沟）是否受累以进行鉴别诊断\",\n    \"未询问皮肤患处是否有渗液、脓疱等感染迹象\",\n    \"未询问药物过敏史\",\n    \"未询问既往使用二硫化硒洗剂的具体频率和方法\"\n  ],\n  \"strengths\": [\n    \"对手麻症状的问诊极其详尽，覆盖了部位、性质、诱因、伴随症状等多个维度\",\n    \"问诊结构严谨，逻辑性强，能够高效提取患者信息\",\n    \"主动核实患者已有的检查报告，体现了对既往诊疗信息的重视\"\n  ],\n  \"weaknesses\": [\n    \"缺乏对科室背景（儿科）与患者信息（成人疾病/用药）矛盾点的职业敏感度\",\n    \"对主病（脂溢性皮炎）的深度问诊略显不足，部分鉴别诊断和感染信号缺失\",\n    \"遗漏了常规的过敏史询问\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_7032",
+    "dialogue_id": "2018_7032__articulate_structured",
+    "disease": "脂溢性皮炎",
+    "persona": "articulate_structured",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮，医生询问：“目前皮肤哪些部位出现了红斑、脱屑或瘙痒，症状相比之前有加重吗？”",
+        "reason": "医生询问了皮损的具体部位及形态特征。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1、2、4、6轮，医生分别询问了手麻的持续时间、单双侧、具体手指、伴随症状（无力、颈部不适）、发作频率（持续或阵发）、异常感觉（针刺蚁爬）及诱因。",
+        "reason": "医生对手麻这一非典型症状进行了非常详尽的特征询问。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第7轮，医生询问：“你服用拜新同大概有多久了？手麻的症状是在开始服用这个药之后才出现的吗？”",
+        "reason": "虽然医生询问了用药时间与症状的关系，但完全忽略了“小儿皮肤科”出现“成人降压药”这一严重逻辑矛盾，未核实使用者身份（是患儿还是家长代诊）及在儿科背景下使用该药的原因。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R004",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第3轮，医生仅询问了症状是否加重。",
+        "reason": "医生未询问二硫化硒洗剂的具体使用方法、频率及既往疗效。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R005",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮，医生询问：“目前皮肤哪些部位出现了红斑、脱屑或瘙痒”。",
+        "reason": "医生明确询问了瘙痒这一伴随症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第8轮，医生询问：“请问都做了哪些检查？目前的检查结果里，血糖、血脂或者颈椎X光之类的指标有没有异常？”",
+        "reason": "医生主动核实了患者提到的检查结果。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问腋窝、腹股沟等皮肤褶皱部位是否受累。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第9轮，医生询问了手部是否有肿胀感，但未针对皮肤病灶询问。",
+        "reason": "医生未询问皮肤患处是否有渗液、脓疱等继发感染迹象。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R009",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第10轮，医生询问：“你平时的饮食习惯怎么样，有没有偏食或者长期吃素的情况？”",
+        "reason": "医生询问了饮食习惯，虽然侧重点偏向贫血/神经症状筛查，但也覆盖了脂溢性皮炎的诱因询问。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R010",
+        "category": "既往史/家族史",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问特应性皮炎、哮喘或过敏性鼻炎等过敏体质背景。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "医生在第1轮和第3轮分别针对患者提到的手麻和洗剂（皮肤问题）进行了初步澄清。",
+        "reason": "对两个主要症状/诉求均有覆盖。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第1、2、4、6、9轮对“手麻”进行了极细致的特征刻画；第3轮对“皮疹”部位和形态进行了询问。",
+        "reason": "症状特征采集非常全面，尤其是针对非典型症状。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 1,
+        "evidence": "医生询问了手部无力、夜间加重、视力模糊等神经/循环系统危险信号，但遗漏了皮肤感染的危险信号。",
+        "reason": "对次要症状的危险信号关注较多，对主病（皮肤病）的感染信号未覆盖。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "医生通过询问血糖、颈椎、饮食习惯等对手麻进行了鉴别，但未对脂溢性皮炎进行褶皱部位受累的鉴别。",
+        "reason": "鉴别诊断重点偏移，主病鉴别不足。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 1,
+        "evidence": "询问了高血压、糖尿病史，但未核实儿科门诊中成人病史的合理性。",
+        "reason": "采集了既往史，但缺乏对病例背景异常点的敏感度。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "询问了拜新同和二硫化硒的使用情况，但未询问药物过敏史。",
+        "reason": "覆盖了当前用药，遗漏了过敏史。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "第6轮询问烟酒习惯，第10轮询问饮食习惯。",
+        "reason": "社会生活史采集完整。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "第8轮主动询问了已做检查的具体项目和结果。",
+        "reason": "检查信息核实明确。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "医生采用了高度结构化的问诊方式，每轮询问2-3个逻辑关联的问题（如第2、4、6、9轮），非常适配“表达清晰型”患者的节奏。",
+      "reason": "医生的问诊风格严谨、有序，能够引导表达清晰的患者高效提供信息。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者对每一个问题都给出了逻辑清晰、信息量充足的回答，并主动补充了用药情况（拜新同）和检查进展。",
+      "reason": "完全符合“表达清晰型”的人格设定。"
+    },
+    "major_missed_items": [
+      "未核实患者身份（儿科门诊出现成人高血压患者的异常情况）",
+      "未询问皮肤褶皱部位（腋窝、腹股沟）是否受累以进行鉴别诊断",
+      "未询问皮肤患处是否有渗液、脓疱等感染迹象",
+      "未询问药物过敏史",
+      "未询问既往使用二硫化硒洗剂的具体频率和方法"
+    ],
+    "strengths": [
+      "对手麻症状的问诊极其详尽，覆盖了部位、性质、诱因、伴随症状等多个维度",
+      "问诊结构严谨，逻辑性强，能够高效提取患者信息",
+      "主动核实患者已有的检查报告，体现了对既往诊疗信息的重视"
+    ],
+    "weaknesses": [
+      "缺乏对科室背景（儿科）与患者信息（成人疾病/用药）矛盾点的职业敏感度",
+      "对主病（脂溢性皮炎）的深度问诊略显不足，部分鉴别诊断和感染信号缺失",
+      "遗漏了常规的过敏史询问"
+    ],
+    "judge_confidence": 0.95
+  }
+}

@@ -1,0 +1,186 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_9566\",\n  \"dialogue_id\": \"2018_9566__internet_influenced\",\n  \"disease\": \"肠功能紊乱？\",\n  \"persona\": \"internet_influenced\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：你目前的腹胀、肠鸣和腹泻这些症状持续多久了？大便里有没有粘液或带血的情况？\",\n      \"reason\": \"医生在第一轮对话中明确询问了是否存在粘液或带血的情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：这半年多以来，你的体重有没有明显的减轻？\",\n      \"reason\": \"医生在第三轮对话中询问了体重是否有明显减轻。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生虽然询问了腹痛和排便情况，但未明确询问是否伴有呕吐，也未针对肠梗阻的“痛、吐、胀、闭”进行完整排查。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：另外，你每天大便的次数大概是多少，粪便的形状是稀水样还是糊状的？\",\n      \"reason\": \"医生在第二轮对话中详细询问了大便次数和性状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：关于你说的肛门“湿湿”的感觉，是能感觉到有分泌物流出来，还是伴有瘙痒的情况？\\n医生：这种肛门坠胀的感觉是在大便完之后更明显吗？有没有老觉得排不干净、还想蹲厕所的感觉？\",\n      \"reason\": \"医生在第五轮和第七轮中详细询问了肛门潮湿的细节及里急后重感。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：另外，平时肚子胀或者肠鸣的情况，在排便或排气之后能不能感觉到稍微缓解一些？\",\n      \"reason\": \"医生在第三轮中询问了症状是否随排便/排气缓解，这是诊断IBS的关键点。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：另外，关于这些症状，你之前有没有正式去做过肠镜检查？\",\n      \"reason\": \"医生在第六轮中询问了既往肠镜检查史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：你家里直系亲属中有肠道肿瘤或肠息肉的病史吗？\",\n      \"reason\": \"医生在第六轮中询问了家族史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：你观察过吗，这些症状跟饮食有没有关系，比如吃冷饮、辛辣食物后会加重吗？\\n医生：你最近的情绪压力大吗，有没有发现肚子不舒服的情况和心情波动有关？\",\n      \"reason\": \"医生在第四轮和第五轮分别询问了饮食诱因和情绪压力。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生在整个对话过程中完全没有询问既往用药情况。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"医生询问了症状持续时间（第1、2轮）、大便次数和性状（第2轮）。\",\n      \"reason\": \"医生对主诉的诱因、持续时间、性质等进行了充分澄清。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"医生询问了腹胀位置（第10轮）、肛门坠胀感（第7轮）、潮湿感细节（第5、9轮）。\",\n      \"reason\": \"对主要症状的特征描述采集非常详尽。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 1,\n      \"evidence\": \"询问了便血（第1轮）、体重减轻（第3轮）、发热（第9轮）。\",\n      \"reason\": \"覆盖了大部分报警症状，但遗漏了呕吐等肠梗阻相关信号。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"询问了排便缓解情况（第3轮）、痔疮史（第7轮）、肛门肿物（第8轮）、里急后重（第7轮）。\",\n      \"reason\": \"通过多种伴随症状和体征询问，有效进行了功能性与器质性疾病的鉴别。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"询问了家族肿瘤史（第6轮）和既往痔疮史（第7轮）。\",\n      \"reason\": \"覆盖了核心的家族史和既往相关病史。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 0,\n      \"evidence\": \"对话中未提及任何药物或过敏史。\",\n      \"reason\": \"完全遗漏了用药史和过敏史的采集。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"询问了饮食习惯（第4轮）和情绪压力（第5轮）。\",\n      \"reason\": \"明确覆盖了与肠功能紊乱密切相关的社会心理和生活方式因素。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"询问了既往肠镜检查情况（第6轮）。\",\n      \"reason\": \"明确询问了关键的辅助检查史。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 4,\n    \"evidence\": \"患者表现出对“大病”的焦虑和对肠镜的排斥，医生通过系统的风险排查（家族史、报警症状）来回应患者的疑虑。\",\n    \"reason\": \"医生问诊风格稳健，通过细致的症状询问缓解了患者的焦虑，虽然没有直接进行大段的心理疏导，但其专业的排查逻辑适配了“网络信息影响型”患者对确定性的需求。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者提到“老担心这肚子不舒服是什么大病”、“在网上看那个检查好像挺受罪的”、“医生，您之前说这可能是直肠炎，严重吗？”\",\n    \"reason\": \"患者完美契合了“网络信息影响型”人格，表现出过度焦虑、对网络信息的盲从以及对侵入性检查的恐惧。\"\n  },\n  \"major_missed_items\": [\n    \"既往用药史（如适怡、得舒特等药物的疗效评估）\",\n    \"呕吐症状（用于排除肠梗阻）\",\n    \"过敏史\"\n  ],\n  \"strengths\": [\n    \"症状询问非常细腻，尤其是对肛门坠胀和潮湿感的区分（分泌物 vs 皮肤感觉）。\",\n    \"鉴别诊断思路清晰，涵盖了IBS、直肠炎、痔疮等多个方向。\",\n    \"报警症状排查意识强，覆盖了便血、消瘦、家族史等关键点。\"\n  ],\n  \"weaknesses\": [\n    \"完全忽略了用药史的采集，这对于评估病情严重程度和制定下一步方案非常重要。\",\n    \"未询问呕吐症状，在排除肠梗阻方面不够严谨。\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_9566",
+    "dialogue_id": "2018_9566__internet_influenced",
+    "disease": "肠功能紊乱？",
+    "persona": "internet_influenced",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：你目前的腹胀、肠鸣和腹泻这些症状持续多久了？大便里有没有粘液或带血的情况？",
+        "reason": "医生在第一轮对话中明确询问了是否存在粘液或带血的情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：这半年多以来，你的体重有没有明显的减轻？",
+        "reason": "医生在第三轮对话中询问了体重是否有明显减轻。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生虽然询问了腹痛和排便情况，但未明确询问是否伴有呕吐，也未针对肠梗阻的“痛、吐、胀、闭”进行完整排查。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R004",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：另外，你每天大便的次数大概是多少，粪便的形状是稀水样还是糊状的？",
+        "reason": "医生在第二轮对话中详细询问了大便次数和性状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：关于你说的肛门“湿湿”的感觉，是能感觉到有分泌物流出来，还是伴有瘙痒的情况？\n医生：这种肛门坠胀的感觉是在大便完之后更明显吗？有没有老觉得排不干净、还想蹲厕所的感觉？",
+        "reason": "医生在第五轮和第七轮中详细询问了肛门潮湿的细节及里急后重感。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：另外，平时肚子胀或者肠鸣的情况，在排便或排气之后能不能感觉到稍微缓解一些？",
+        "reason": "医生在第三轮中询问了症状是否随排便/排气缓解，这是诊断IBS的关键点。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：另外，关于这些症状，你之前有没有正式去做过肠镜检查？",
+        "reason": "医生在第六轮中询问了既往肠镜检查史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：你家里直系亲属中有肠道肿瘤或肠息肉的病史吗？",
+        "reason": "医生在第六轮中询问了家族史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：你观察过吗，这些症状跟饮食有没有关系，比如吃冷饮、辛辣食物后会加重吗？\n医生：你最近的情绪压力大吗，有没有发现肚子不舒服的情况和心情波动有关？",
+        "reason": "医生在第四轮和第五轮分别询问了饮食诱因和情绪压力。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "用药史/过敏史",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生在整个对话过程中完全没有询问既往用药情况。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "医生询问了症状持续时间（第1、2轮）、大便次数和性状（第2轮）。",
+        "reason": "医生对主诉的诱因、持续时间、性质等进行了充分澄清。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "医生询问了腹胀位置（第10轮）、肛门坠胀感（第7轮）、潮湿感细节（第5、9轮）。",
+        "reason": "对主要症状的特征描述采集非常详尽。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 1,
+        "evidence": "询问了便血（第1轮）、体重减轻（第3轮）、发热（第9轮）。",
+        "reason": "覆盖了大部分报警症状，但遗漏了呕吐等肠梗阻相关信号。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "询问了排便缓解情况（第3轮）、痔疮史（第7轮）、肛门肿物（第8轮）、里急后重（第7轮）。",
+        "reason": "通过多种伴随症状和体征询问，有效进行了功能性与器质性疾病的鉴别。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "询问了家族肿瘤史（第6轮）和既往痔疮史（第7轮）。",
+        "reason": "覆盖了核心的家族史和既往相关病史。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 0,
+        "evidence": "对话中未提及任何药物或过敏史。",
+        "reason": "完全遗漏了用药史和过敏史的采集。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "询问了饮食习惯（第4轮）和情绪压力（第5轮）。",
+        "reason": "明确覆盖了与肠功能紊乱密切相关的社会心理和生活方式因素。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "询问了既往肠镜检查情况（第6轮）。",
+        "reason": "明确询问了关键的辅助检查史。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 4,
+      "evidence": "患者表现出对“大病”的焦虑和对肠镜的排斥，医生通过系统的风险排查（家族史、报警症状）来回应患者的疑虑。",
+      "reason": "医生问诊风格稳健，通过细致的症状询问缓解了患者的焦虑，虽然没有直接进行大段的心理疏导，但其专业的排查逻辑适配了“网络信息影响型”患者对确定性的需求。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者提到“老担心这肚子不舒服是什么大病”、“在网上看那个检查好像挺受罪的”、“医生，您之前说这可能是直肠炎，严重吗？”",
+      "reason": "患者完美契合了“网络信息影响型”人格，表现出过度焦虑、对网络信息的盲从以及对侵入性检查的恐惧。"
+    },
+    "major_missed_items": [
+      "既往用药史（如适怡、得舒特等药物的疗效评估）",
+      "呕吐症状（用于排除肠梗阻）",
+      "过敏史"
+    ],
+    "strengths": [
+      "症状询问非常细腻，尤其是对肛门坠胀和潮湿感的区分（分泌物 vs 皮肤感觉）。",
+      "鉴别诊断思路清晰，涵盖了IBS、直肠炎、痔疮等多个方向。",
+      "报警症状排查意识强，覆盖了便血、消瘦、家族史等关键点。"
+    ],
+    "weaknesses": [
+      "完全忽略了用药史的采集，这对于评估病情严重程度和制定下一步方案非常重要。",
+      "未询问呕吐症状，在排除肠梗阻方面不够严谨。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

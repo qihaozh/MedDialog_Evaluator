@@ -1,0 +1,186 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_9651\",\n  \"dialogue_id\": \"2018_9651__symptom_focused_sensitive\",\n  \"disease\": \"喉炎\",\n  \"persona\": \"symptom_focused_sensitive\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问：“这种状态持续多久了？”；第3轮医生询问：“你这种声音嘶哑是突然变严重的，还是慢慢发展的？”\",\n      \"reason\": \"医生明确询问了症状的持续时间以及病情的进展方式。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮医生询问：“另外，你会觉得呼吸费力吗？”；第7轮医生询问：“在平时不说话、静坐休息的时候也会觉得呼吸困难吗？”\",\n      \"reason\": \"医生多次确认是否存在呼吸困难，排除了喉梗阻等急症风险。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮医生询问：“你最近这几天测的空腹和餐后血糖分别是多少？”\",\n      \"reason\": \"医生针对患者使用激素的情况，重点询问了血糖的具体数值。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问：“有没有声音嘶哑、咽痛或者咳嗽的情况”；第8轮医生询问：“在喝水或者吃稀饭的时候，有没有出现过呛咳的情况？”\",\n      \"reason\": \"医生询问了咽痛及吞咽相关的呛咳症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮医生询问：“或者出现过感冒、反酸烧心的情况？”\",\n      \"reason\": \"医生询问了反酸烧心以鉴别咽喉反流。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生虽然询问了当前血糖值，但未询问糖尿病的病程及糖化血红蛋白（HbA1c）等长期控制指标。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第1轮患者提到“用了五天药也没觉得好转”，但医生未追问具体药物名称。\",\n      \"reason\": \"医生未追问既往具体使用过哪些药物（如罗红霉素等）及其疗效反应。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"对话中完全没有提及喉镜检查的相关信息。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮医生询问：“在嗓子出问题之前，有没有过度用嗓”\",\n      \"reason\": \"医生询问了是否存在过度用嗓的情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮医生询问：“平时有没有吸烟、饮酒或者经常吃辛辣刺激食物的情况？”\",\n      \"reason\": \"医生询问了烟酒史及饮食习惯。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮医生询问了症状性质（嘶哑、痛、咳）和持续时间。\",\n      \"reason\": \"主诉信息采集完整。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第3轮询问进展，第6轮询问昼夜/用声后的波动规律。\",\n      \"reason\": \"对症状的演变和诱发/加重因素有详细了解。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"询问了呼吸困难（第2、7轮）、吞咽呛咳（第8轮）、颈部肿块（第8轮）、体重减轻（第9轮）。\",\n      \"reason\": \"危险信号筛查非常全面。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"询问了反酸烧心（反流性喉炎）、感冒史（急性喉炎）、白色斑块（真菌感染）、手术史（神经损伤）。\",\n      \"reason\": \"鉴别诊断思路清晰，覆盖了感染性、非感染性及占位性病变。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 1,\n      \"evidence\": \"询问了血糖现状和手术史，但遗漏了糖尿病病程和长期控制指标。\",\n      \"reason\": \"基础病史采集尚可，但深度略显不足。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 2,\n      \"evidence\": \"询问了当前激素用法（第5轮）和药物过敏史（第7轮）。\",\n      \"reason\": \"用药现状和过敏史均有覆盖。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"询问了用嗓习惯、烟酒史和饮食习惯。\",\n      \"reason\": \"生活方式相关诱因询问全面。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 0,\n      \"evidence\": \"未询问任何既往检查结果。\",\n      \"reason\": \"完全遗漏了对既往检查（如喉镜）的追问。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"医生询问了“嗓子里有没有异物感”、“有没有发现上面长了白色的斑点”、“体重有没有明显的减轻”等非常具体的细节。\",\n    \"reason\": \"医生通过极其细致的症状询问，很好地应对了症状敏感型患者，给予了患者充分表达细微感受的空间，体现了高度的专业性和耐心。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者描述“像是有团东西堵在那儿，咽不下去也吐不出来，那种胀鼓鼓的感觉”、“感觉浑身没劲儿，腿脚都发软”。\",\n    \"reason\": \"患者对症状的描述非常细腻且带有明显的情绪/体感色彩，符合症状敏感型的设定。\"\n  },\n  \"major_missed_items\": [\n    \"未询问糖尿病的确切病程及糖化血红蛋白指标。\",\n    \"未追问患者之前使用的“五天药”具体是什么药物。\",\n    \"完全未提及喉镜检查的相关信息。\"\n  ],\n  \"strengths\": [\n    \"危险信号筛查极其严密，涵盖了呼吸、吞咽、肿块、体重等多个维度。\",\n    \"鉴别诊断思维广阔，考虑到了真菌性喉炎（询问白膜）和反流性喉炎。\",\n    \"对症状的细节挖掘深入，如声音嘶哑的昼夜节律。\"\n  ],\n  \"weaknesses\": [\n    \"缺乏对既往客观检查资料（喉镜）的获取意识。\",\n    \"对既往治疗史的细节（具体药名）关注不足。\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_9651",
+    "dialogue_id": "2018_9651__symptom_focused_sensitive",
+    "disease": "喉炎",
+    "persona": "symptom_focused_sensitive",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问：“这种状态持续多久了？”；第3轮医生询问：“你这种声音嘶哑是突然变严重的，还是慢慢发展的？”",
+        "reason": "医生明确询问了症状的持续时间以及病情的进展方式。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮医生询问：“另外，你会觉得呼吸费力吗？”；第7轮医生询问：“在平时不说话、静坐休息的时候也会觉得呼吸困难吗？”",
+        "reason": "医生多次确认是否存在呼吸困难，排除了喉梗阻等急症风险。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "特殊人群因素",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮医生询问：“你最近这几天测的空腹和餐后血糖分别是多少？”",
+        "reason": "医生针对患者使用激素的情况，重点询问了血糖的具体数值。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问：“有没有声音嘶哑、咽痛或者咳嗽的情况”；第8轮医生询问：“在喝水或者吃稀饭的时候，有没有出现过呛咳的情况？”",
+        "reason": "医生询问了咽痛及吞咽相关的呛咳症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮医生询问：“或者出现过感冒、反酸烧心的情况？”",
+        "reason": "医生询问了反酸烧心以鉴别咽喉反流。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生虽然询问了当前血糖值，但未询问糖尿病的病程及糖化血红蛋白（HbA1c）等长期控制指标。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第1轮患者提到“用了五天药也没觉得好转”，但医生未追问具体药物名称。",
+        "reason": "医生未追问既往具体使用过哪些药物（如罗红霉素等）及其疗效反应。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R007",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "对话中完全没有提及喉镜检查的相关信息。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮医生询问：“在嗓子出问题之前，有没有过度用嗓”",
+        "reason": "医生询问了是否存在过度用嗓的情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮医生询问：“平时有没有吸烟、饮酒或者经常吃辛辣刺激食物的情况？”",
+        "reason": "医生询问了烟酒史及饮食习惯。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮医生询问了症状性质（嘶哑、痛、咳）和持续时间。",
+        "reason": "主诉信息采集完整。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第3轮询问进展，第6轮询问昼夜/用声后的波动规律。",
+        "reason": "对症状的演变和诱发/加重因素有详细了解。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "询问了呼吸困难（第2、7轮）、吞咽呛咳（第8轮）、颈部肿块（第8轮）、体重减轻（第9轮）。",
+        "reason": "危险信号筛查非常全面。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "询问了反酸烧心（反流性喉炎）、感冒史（急性喉炎）、白色斑块（真菌感染）、手术史（神经损伤）。",
+        "reason": "鉴别诊断思路清晰，覆盖了感染性、非感染性及占位性病变。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 1,
+        "evidence": "询问了血糖现状和手术史，但遗漏了糖尿病病程和长期控制指标。",
+        "reason": "基础病史采集尚可，但深度略显不足。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 2,
+        "evidence": "询问了当前激素用法（第5轮）和药物过敏史（第7轮）。",
+        "reason": "用药现状和过敏史均有覆盖。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "询问了用嗓习惯、烟酒史和饮食习惯。",
+        "reason": "生活方式相关诱因询问全面。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 0,
+        "evidence": "未询问任何既往检查结果。",
+        "reason": "完全遗漏了对既往检查（如喉镜）的追问。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "医生询问了“嗓子里有没有异物感”、“有没有发现上面长了白色的斑点”、“体重有没有明显的减轻”等非常具体的细节。",
+      "reason": "医生通过极其细致的症状询问，很好地应对了症状敏感型患者，给予了患者充分表达细微感受的空间，体现了高度的专业性和耐心。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者描述“像是有团东西堵在那儿，咽不下去也吐不出来，那种胀鼓鼓的感觉”、“感觉浑身没劲儿，腿脚都发软”。",
+      "reason": "患者对症状的描述非常细腻且带有明显的情绪/体感色彩，符合症状敏感型的设定。"
+    },
+    "major_missed_items": [
+      "未询问糖尿病的确切病程及糖化血红蛋白指标。",
+      "未追问患者之前使用的“五天药”具体是什么药物。",
+      "完全未提及喉镜检查的相关信息。"
+    ],
+    "strengths": [
+      "危险信号筛查极其严密，涵盖了呼吸、吞咽、肿块、体重等多个维度。",
+      "鉴别诊断思维广阔，考虑到了真菌性喉炎（询问白膜）和反流性喉炎。",
+      "对症状的细节挖掘深入，如声音嘶哑的昼夜节律。"
+    ],
+    "weaknesses": [
+      "缺乏对既往客观检查资料（喉镜）的获取意识。",
+      "对既往治疗史的细节（具体药名）关注不足。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

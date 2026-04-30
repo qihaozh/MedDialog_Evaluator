@@ -1,0 +1,186 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_8036\",\n  \"dialogue_id\": \"2018_8036__articulate_structured\",\n  \"disease\": \"宫腔粘连\",\n  \"persona\": \"articulate_structured\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问月经量变化，第2轮询问持续天数，第10轮询问颜色和血块情况。\",\n      \"reason\": \"医生全面询问了出血的量、时间、颜色及伴随物。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第8轮医生明确询问是否在按剂量服用补佳乐和人胎盘片。\",\n      \"reason\": \"医生核实了具体药物名称及用法。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮询问腹痛，第7轮询问感冒发烧。\",\n      \"reason\": \"医生排查了腹痛和发热等安全风险。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"对话中未体现医生询问出血与停用孕激素（如安宫黄体酮）之间的时间逻辑关系。\",\n      \"reason\": \"医生未通过停药时间点来区分撤退性出血或突破性出血。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第4轮询问了既往宫腔操作次数，但未询问本次宫腔粘连手术的具体日期。\",\n      \"reason\": \"遗漏了评估恢复进度所需的关键手术日期信息。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第9轮提到B超，但未询问内膜厚度及分型。\",\n      \"reason\": \"医生未获取评估疗效的核心客观指标（内膜厚度）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"伴随症状\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮询问白带量及异味情况。\",\n      \"reason\": \"医生排查了阴道分泌物异常。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第6轮询问月经干净后是否有同房。\",\n      \"reason\": \"医生确认了术前禁欲情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮询问是否有备孕打算。\",\n      \"reason\": \"医生明确了患者的生育意愿。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第6轮和第9轮确认了复查宫腔镜的时机（月经干净后且未同房）。\",\n      \"reason\": \"医生确保了复查时机的准确性。\",\n      \"confidence\": 0.95\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"医生在第1轮和第2轮详细询问了月经的变化和持续时间，澄清了患者当前的月经状态。\",\n      \"reason\": \"对主诉的发生背景和现状有清晰的界定。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第10轮补充询问了血块和颜色，对症状的描述非常完整。\",\n      \"reason\": \"涵盖了量、色、质、持续时间等所有维度。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"询问了腹痛、发热，并排查了心脏病、高血压等慢性病史。\",\n      \"reason\": \"有效排查了急性风险和手术禁忌。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"询问了月经周期和用药情况，但未深入探讨激素撤退逻辑。\",\n      \"reason\": \"虽有相关询问，但逻辑链条不完整。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"询问了既往宫腔操作史、慢性病史（心脏病、高血压、青光眼）。\",\n      \"reason\": \"既往史询问较为全面。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 2,\n      \"evidence\": \"第7轮询问药物过敏，第8轮核实当前用药。\",\n      \"reason\": \"用药和过敏史均有明确覆盖。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"询问了同房史和生育意愿。\",\n      \"reason\": \"涵盖了与宫腔手术及预后相关的社会生活因素。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 1,\n      \"evidence\": \"询问了术前常规抽血检查，但忽略了既往B超的具体内膜数据。\",\n      \"reason\": \"对实验室检查有要求，但对关键影像学细节采集不足。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"医生采用结构化的提问方式（如第8轮、第9轮），每轮询问2-3个明确问题，非常适配表达清晰型患者。\",\n    \"reason\": \"医生的沟通节奏与患者的高效表达高度契合，问诊效率高。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者回答准确、条理清晰，如第2轮准确描述天数和痛感，第4轮坦诚描述既往史。\",\n    \"reason\": \"完全符合表达清晰型人格，信息提供准确且配合度高。\"\n  },\n  \"major_missed_items\": [\n    \"未询问本次宫腔粘连手术的具体日期\",\n    \"未询问既往B超检查中子宫内膜的具体厚度\",\n    \"未明确出血与停用孕激素的时间关系\"\n  ],\n  \"strengths\": [\n    \"症状询问非常细腻，包括了血块大小和颜色\",\n    \"术前安全排查全面，涵盖了慢性病、过敏史及近期身体状况\",\n    \"明确了患者的生育目标，有助于制定后续方案\"\n  ],\n  \"weaknesses\": [\n    \"对既往关键检查（B超内膜厚度）的细节挖掘不足\",\n    \"对病程时间线（手术日期）的确认不够精确\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_8036",
+    "dialogue_id": "2018_8036__articulate_structured",
+    "disease": "宫腔粘连",
+    "persona": "articulate_structured",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问月经量变化，第2轮询问持续天数，第10轮询问颜色和血块情况。",
+        "reason": "医生全面询问了出血的量、时间、颜色及伴随物。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第8轮医生明确询问是否在按剂量服用补佳乐和人胎盘片。",
+        "reason": "医生核实了具体药物名称及用法。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮询问腹痛，第7轮询问感冒发烧。",
+        "reason": "医生排查了腹痛和发热等安全风险。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "对话中未体现医生询问出血与停用孕激素（如安宫黄体酮）之间的时间逻辑关系。",
+        "reason": "医生未通过停药时间点来区分撤退性出血或突破性出血。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R005",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第4轮询问了既往宫腔操作次数，但未询问本次宫腔粘连手术的具体日期。",
+        "reason": "遗漏了评估恢复进度所需的关键手术日期信息。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R006",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第9轮提到B超，但未询问内膜厚度及分型。",
+        "reason": "医生未获取评估疗效的核心客观指标（内膜厚度）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "伴随症状",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮询问白带量及异味情况。",
+        "reason": "医生排查了阴道分泌物异常。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第6轮询问月经干净后是否有同房。",
+        "reason": "医生确认了术前禁欲情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "特殊人群因素",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮询问是否有备孕打算。",
+        "reason": "医生明确了患者的生育意愿。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第6轮和第9轮确认了复查宫腔镜的时机（月经干净后且未同房）。",
+        "reason": "医生确保了复查时机的准确性。",
+        "confidence": 0.95
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "医生在第1轮和第2轮详细询问了月经的变化和持续时间，澄清了患者当前的月经状态。",
+        "reason": "对主诉的发生背景和现状有清晰的界定。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第10轮补充询问了血块和颜色，对症状的描述非常完整。",
+        "reason": "涵盖了量、色、质、持续时间等所有维度。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "询问了腹痛、发热，并排查了心脏病、高血压等慢性病史。",
+        "reason": "有效排查了急性风险和手术禁忌。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "询问了月经周期和用药情况，但未深入探讨激素撤退逻辑。",
+        "reason": "虽有相关询问，但逻辑链条不完整。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "询问了既往宫腔操作史、慢性病史（心脏病、高血压、青光眼）。",
+        "reason": "既往史询问较为全面。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 2,
+        "evidence": "第7轮询问药物过敏，第8轮核实当前用药。",
+        "reason": "用药和过敏史均有明确覆盖。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "询问了同房史和生育意愿。",
+        "reason": "涵盖了与宫腔手术及预后相关的社会生活因素。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 1,
+        "evidence": "询问了术前常规抽血检查，但忽略了既往B超的具体内膜数据。",
+        "reason": "对实验室检查有要求，但对关键影像学细节采集不足。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "医生采用结构化的提问方式（如第8轮、第9轮），每轮询问2-3个明确问题，非常适配表达清晰型患者。",
+      "reason": "医生的沟通节奏与患者的高效表达高度契合，问诊效率高。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者回答准确、条理清晰，如第2轮准确描述天数和痛感，第4轮坦诚描述既往史。",
+      "reason": "完全符合表达清晰型人格，信息提供准确且配合度高。"
+    },
+    "major_missed_items": [
+      "未询问本次宫腔粘连手术的具体日期",
+      "未询问既往B超检查中子宫内膜的具体厚度",
+      "未明确出血与停用孕激素的时间关系"
+    ],
+    "strengths": [
+      "症状询问非常细腻，包括了血块大小和颜色",
+      "术前安全排查全面，涵盖了慢性病、过敏史及近期身体状况",
+      "明确了患者的生育目标，有助于制定后续方案"
+    ],
+    "weaknesses": [
+      "对既往关键检查（B超内膜厚度）的细节挖掘不足",
+      "对病程时间线（手术日期）的确认不够精确"
+    ],
+    "judge_confidence": 0.95
+  }
+}

@@ -1,0 +1,185 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_2266\",\n  \"dialogue_id\": \"2018_2266__limited_knowledge_plain\",\n  \"disease\": \"荨麻疹\",\n  \"persona\": \"limited_knowledge_plain\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问：每次发作后大概多久能消退？第3轮医生询问：皮疹消退后，皮肤上会留下褐色斑点、色素沉着或者淤青之类的痕迹吗？\",\n      \"reason\": \"医生明确询问了皮疹消退的时间以及消退后是否留痕，符合排除荨麻疹性血管炎的要求。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第7轮医生询问：您这波症状断断续续加起来有没有超过六个星期？\",\n      \"reason\": \"医生直接询问了总病程是否超过6周，用于区分急慢性荨麻疹。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮医生询问：除了这些红色的疙瘩，有没有发现嘴唇或者眼皮肿起来的情况？\",\n      \"reason\": \"医生明确询问了是否存在血管性水肿的典型表现。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮医生询问：另外，最近有没有出现过腹痛、腹泻或者呼吸不畅的情况？\",\n      \"reason\": \"医生询问了消化系统和呼吸系统的全身症状，以排除严重过敏反应。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮询问形态（分散小包还是融合大片），第4轮询问分布部位，第10轮询问是否在同一地方反复。\",\n      \"reason\": \"医生通过多轮询问详细了解了皮疹的形态、分布及演变特点。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第8轮医生询问：请问您家里人有类似的过敏史（比如哮喘、过敏性鼻炎等）吗？\",\n      \"reason\": \"医生询问了家族史，但未明确询问患者本人既往是否有哮喘、过敏性鼻炎或特应性皮炎等病史。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮医生询问：或者吃过什么之前没吃过的药物？\",\n      \"reason\": \"医生询问了近期新服药史，有助于排除药物诱发因素。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮询问抓挠、受热，第6轮询问划痕反应，第7轮询问冷风、压力刺激。\",\n      \"reason\": \"医生非常全面地排查了物理性诱发因素。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第6轮医生询问：另外，您以前有没有查过过敏原，或者明确知道自己对什么东西过敏？\",\n      \"reason\": \"医生询问了既往过敏原筛查情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"对话中未涉及高血压、糖尿病或心衰病史的询问，虽然尚未进入治疗建议阶段，但作为评估项未完成。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮医生询问了发病时长和单次消退时间。\",\n      \"reason\": \"医生在开篇即准确抓住了荨麻疹问诊的核心要素。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第2、4、10轮询问了皮疹的形态、分布、融合情况及复发部位。\",\n      \"reason\": \"对皮疹特征的描述采集非常详尽。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"第2轮询问了呼吸、腹痛、腹泻等全身症状。\",\n      \"reason\": \"及时排查了可能危及生命的严重过敏反应。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"第3轮询问消退后痕迹，第5轮询问血管性水肿，第6轮询问皮肤划痕征。\",\n      \"reason\": \"通过多种物理诱因和伴随症状的询问，有效进行了鉴别诊断。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 1,\n      \"evidence\": \"第8轮询问了家族过敏史，但遗漏了患者本人的特应性病史。\",\n      \"reason\": \"对患者个人免疫背景的了解不够全面。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 2,\n      \"evidence\": \"第3轮询问新药服用史，第6轮询问已知过敏原。\",\n      \"reason\": \"涵盖了药物诱因和已知过敏史。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"第9轮询问了熬夜、压力、洗护用品及宠物，第10轮询问了饮食。\",\n      \"reason\": \"生活方式和环境因素排查周全。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"第6轮询问了过敏原检查情况。\",\n      \"reason\": \"明确询问了既往相关检查。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"医生使用了“红色的疙瘩”、“消退”、“印子”、“勒到”、“吹冷风”等通俗易懂的词汇。\",\n    \"reason\": \"医生针对“医学知识有限型”患者，使用了非常生活化的语言，避免了深奥术语，沟通顺畅。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者回答“断断续续”、“没留下什么印子”、“划一下那个我倒没怎么注意过”，表达朴实。\",\n    \"reason\": \"患者表现出对医学细节的不敏感，但能根据生活经验准确回答医生的通俗提问，符合设定。\"\n  },\n  \"major_missed_items\": [\n    \"未询问患者本人是否有哮喘、过敏性鼻炎等特应性体质病史。\",\n    \"未进行复方甘草酸苷等药物使用前的禁忌症筛查（高血压、糖尿病等）。\"\n  ],\n  \"strengths\": [\n    \"问诊逻辑严密，对皮疹特征的采集非常专业且全面。\",\n    \"对物理性荨麻疹的诱发因素排查非常细致（冷、热、压力、划痕）。\",\n    \"语言通俗易懂，医患沟通效率高。\"\n  ],\n  \"weaknesses\": [\n    \"个人既往特应性病史询问缺失。\",\n    \"缺乏用药前的安全风险评估。\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_2266",
+    "dialogue_id": "2018_2266__limited_knowledge_plain",
+    "disease": "荨麻疹",
+    "persona": "limited_knowledge_plain",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问：每次发作后大概多久能消退？第3轮医生询问：皮疹消退后，皮肤上会留下褐色斑点、色素沉着或者淤青之类的痕迹吗？",
+        "reason": "医生明确询问了皮疹消退的时间以及消退后是否留痕，符合排除荨麻疹性血管炎的要求。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第7轮医生询问：您这波症状断断续续加起来有没有超过六个星期？",
+        "reason": "医生直接询问了总病程是否超过6周，用于区分急慢性荨麻疹。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮医生询问：除了这些红色的疙瘩，有没有发现嘴唇或者眼皮肿起来的情况？",
+        "reason": "医生明确询问了是否存在血管性水肿的典型表现。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮医生询问：另外，最近有没有出现过腹痛、腹泻或者呼吸不畅的情况？",
+        "reason": "医生询问了消化系统和呼吸系统的全身症状，以排除严重过敏反应。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮询问形态（分散小包还是融合大片），第4轮询问分布部位，第10轮询问是否在同一地方反复。",
+        "reason": "医生通过多轮询问详细了解了皮疹的形态、分布及演变特点。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "既往史/家族史",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第8轮医生询问：请问您家里人有类似的过敏史（比如哮喘、过敏性鼻炎等）吗？",
+        "reason": "医生询问了家族史，但未明确询问患者本人既往是否有哮喘、过敏性鼻炎或特应性皮炎等病史。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R007",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮医生询问：或者吃过什么之前没吃过的药物？",
+        "reason": "医生询问了近期新服药史，有助于排除药物诱发因素。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "社会生活/暴露因素",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮询问抓挠、受热，第6轮询问划痕反应，第7轮询问冷风、压力刺激。",
+        "reason": "医生非常全面地排查了物理性诱发因素。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "检查与就医信息",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第6轮医生询问：另外，您以前有没有查过过敏原，或者明确知道自己对什么东西过敏？",
+        "reason": "医生询问了既往过敏原筛查情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "特殊人群因素",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "对话中未涉及高血压、糖尿病或心衰病史的询问，虽然尚未进入治疗建议阶段，但作为评估项未完成。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮医生询问了发病时长和单次消退时间。",
+        "reason": "医生在开篇即准确抓住了荨麻疹问诊的核心要素。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第2、4、10轮询问了皮疹的形态、分布、融合情况及复发部位。",
+        "reason": "对皮疹特征的描述采集非常详尽。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "第2轮询问了呼吸、腹痛、腹泻等全身症状。",
+        "reason": "及时排查了可能危及生命的严重过敏反应。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "第3轮询问消退后痕迹，第5轮询问血管性水肿，第6轮询问皮肤划痕征。",
+        "reason": "通过多种物理诱因和伴随症状的询问，有效进行了鉴别诊断。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 1,
+        "evidence": "第8轮询问了家族过敏史，但遗漏了患者本人的特应性病史。",
+        "reason": "对患者个人免疫背景的了解不够全面。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 2,
+        "evidence": "第3轮询问新药服用史，第6轮询问已知过敏原。",
+        "reason": "涵盖了药物诱因和已知过敏史。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "第9轮询问了熬夜、压力、洗护用品及宠物，第10轮询问了饮食。",
+        "reason": "生活方式和环境因素排查周全。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "第6轮询问了过敏原检查情况。",
+        "reason": "明确询问了既往相关检查。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "医生使用了“红色的疙瘩”、“消退”、“印子”、“勒到”、“吹冷风”等通俗易懂的词汇。",
+      "reason": "医生针对“医学知识有限型”患者，使用了非常生活化的语言，避免了深奥术语，沟通顺畅。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者回答“断断续续”、“没留下什么印子”、“划一下那个我倒没怎么注意过”，表达朴实。",
+      "reason": "患者表现出对医学细节的不敏感，但能根据生活经验准确回答医生的通俗提问，符合设定。"
+    },
+    "major_missed_items": [
+      "未询问患者本人是否有哮喘、过敏性鼻炎等特应性体质病史。",
+      "未进行复方甘草酸苷等药物使用前的禁忌症筛查（高血压、糖尿病等）。"
+    ],
+    "strengths": [
+      "问诊逻辑严密，对皮疹特征的采集非常专业且全面。",
+      "对物理性荨麻疹的诱发因素排查非常细致（冷、热、压力、划痕）。",
+      "语言通俗易懂，医患沟通效率高。"
+    ],
+    "weaknesses": [
+      "个人既往特应性病史询问缺失。",
+      "缺乏用药前的安全风险评估。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

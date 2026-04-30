@@ -1,0 +1,187 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_2672\",\n  \"dialogue_id\": \"2018_2672__symptom_focused_sensitive\",\n  \"disease\": \"胃炎；焦虑抑郁\",\n  \"persona\": \"symptom_focused_sensitive\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第7轮 医生：这两个月下来，你的体重有没有明显的减轻？\",\n      \"reason\": \"医生询问了体重减轻这一重要的消化系统报警症状，虽然未提及黑便或呕血，但已覆盖核心危险信号之一。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"对话中完全没有涉及自伤、自杀等消极意念的询问，对于焦虑抑郁患者这是严重的安全评估缺失。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生未询问患者的药物过敏史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮 医生：你提到的睡眠不好，是入睡慢、半夜容易醒，还是早醒？\",\n      \"reason\": \"医生详细询问了睡眠障碍的具体表现形式。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第6轮 医生：这两个月因为肚子发紧和不舒服，有没有去医院做过胃镜或者腹部超声之类的检查？检查结果有没有提示什么问题？\",\n      \"reason\": \"医生询问了既往胃镜及超声检查的情况及结果。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第10轮 医生：你服用的黛力新和舒肝解郁胶囊具体每天吃几次，每次几粒？\",\n      \"reason\": \"医生明确询问了当前药物的具体服用剂量和频率。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮 医生：焦虑的时候除了肚子紧，会不会觉得心慌、胸闷，或者身上容易出汗？\",\n      \"reason\": \"医生询问了心慌、胸闷、出汗等自主神经功能紊乱症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生未询问黛力新等药物可能产生的副作用。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第9轮 医生：在出现这些症状之前，有没有遇到什么让你特别操心或者情绪压力大的事情？\",\n      \"reason\": \"医生询问了症状出现前的心理应激源和生活压力。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮 医生：便后这种紧绷感会减轻吗？第3轮 医生：这种上腹部发紧的感觉，通常是在吃完饭后更明显，还是空腹的时候比较严重？\",\n      \"reason\": \"医生详细询问了症状与进食、排便的逻辑关系。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1-3轮中，医生针对患者描述的“肚子发紧”进行了位置、性质、诱因的详细澄清。\",\n      \"reason\": \"医生对患者模糊的主诉进行了多维度的细化。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第3轮询问进食关系，第8轮询问气窜感与紧绷感的关系。\",\n      \"reason\": \"症状的诱发、缓解因素及伴随症状询问得非常详尽。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 1,\n      \"evidence\": \"第7轮询问了体重减轻。\",\n      \"reason\": \"覆盖了躯体危险信号，但完全遗漏了精神科核心的自杀风险评估。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"第1轮排除反酸烧心，第5轮询问自主神经症状。\",\n      \"reason\": \"通过询问其他躯体症状，有效区分了器质性胃病与躯体化障碍。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 1,\n      \"evidence\": \"第9轮询问既往史，第10轮询问Hp感染史。\",\n      \"reason\": \"询问了既往病史，但未涉及家族史或过敏风险。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"第4轮和第10轮详细核对了当前用药剂量和依从性。\",\n      \"reason\": \"对当前用药核查仔细，但未询问过敏史和药物副作用。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"第9轮询问了工作压力和家庭琐事。\",\n      \"reason\": \"明确识别了心理社会诱因。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"第6轮询问胃镜和超声，第10轮询问Hp检查结果。\",\n      \"reason\": \"对既往客观检查信息的采集比较全面。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 4,\n    \"evidence\": \"医生在面对患者反复强调“紧绷感”时，没有表现出不耐烦，而是顺着患者的描述深入询问其与情绪、睡眠的关系。\",\n    \"reason\": \"医生较好地应对了症状敏感型患者，通过细致的症状询问给予了患者被关注感，同时引导患者关注心理因素。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者多次使用“硬邦邦”、“紧巴巴”、“钻进死胡同”、“特别闹心”等感性且细节化的词汇描述症状。\",\n    \"reason\": \"患者表现出极高的症状敏感性，注意力高度集中在腹部不适上，且对症状的描述非常细腻，完全符合设定。\"\n  },\n  \"major_missed_items\": [\n    \"自伤、自杀意念的风险评估 (R002)\",\n    \"药物过敏史 (R003)\",\n    \"当前精神类药物（黛力新）的副作用监测 (R008)\"\n  ],\n  \"strengths\": [\n    \"对核心症状“腹部紧绷感”的特征、诱因、缓解因素询问非常到位。\",\n    \"成功地将躯体症状与患者的心理压力、睡眠障碍建立了逻辑联系。\",\n    \"用药史核查细致，关注到了具体的剂量和频率。\"\n  ],\n  \"weaknesses\": [\n    \"缺乏对焦虑抑郁患者必要的安全风险（自杀风险）评估。\",\n    \"忽视了临床常规的过敏史询问。\",\n    \"未关注长期服用精神类药物可能带来的副作用。\"\n  ],\n  \"judge_confidence\": 0.95\n}\n\n```",
+  "parsed": {
+    "case_id": "2018_2672",
+    "dialogue_id": "2018_2672__symptom_focused_sensitive",
+    "disease": "胃炎；焦虑抑郁",
+    "persona": "symptom_focused_sensitive",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第7轮 医生：这两个月下来，你的体重有没有明显的减轻？",
+        "reason": "医生询问了体重减轻这一重要的消化系统报警症状，虽然未提及黑便或呕血，但已覆盖核心危险信号之一。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "对话中完全没有涉及自伤、自杀等消极意念的询问，对于焦虑抑郁患者这是严重的安全评估缺失。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生未询问患者的药物过敏史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮 医生：你提到的睡眠不好，是入睡慢、半夜容易醒，还是早醒？",
+        "reason": "医生详细询问了睡眠障碍的具体表现形式。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第6轮 医生：这两个月因为肚子发紧和不舒服，有没有去医院做过胃镜或者腹部超声之类的检查？检查结果有没有提示什么问题？",
+        "reason": "医生询问了既往胃镜及超声检查的情况及结果。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第10轮 医生：你服用的黛力新和舒肝解郁胶囊具体每天吃几次，每次几粒？",
+        "reason": "医生明确询问了当前药物的具体服用剂量和频率。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮 医生：焦虑的时候除了肚子紧，会不会觉得心慌、胸闷，或者身上容易出汗？",
+        "reason": "医生询问了心慌、胸闷、出汗等自主神经功能紊乱症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生未询问黛力新等药物可能产生的副作用。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第9轮 医生：在出现这些症状之前，有没有遇到什么让你特别操心或者情绪压力大的事情？",
+        "reason": "医生询问了症状出现前的心理应激源和生活压力。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "主诉与症状特征",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮 医生：便后这种紧绷感会减轻吗？第3轮 医生：这种上腹部发紧的感觉，通常是在吃完饭后更明显，还是空腹的时候比较严重？",
+        "reason": "医生详细询问了症状与进食、排便的逻辑关系。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1-3轮中，医生针对患者描述的“肚子发紧”进行了位置、性质、诱因的详细澄清。",
+        "reason": "医生对患者模糊的主诉进行了多维度的细化。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第3轮询问进食关系，第8轮询问气窜感与紧绷感的关系。",
+        "reason": "症状的诱发、缓解因素及伴随症状询问得非常详尽。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 1,
+        "evidence": "第7轮询问了体重减轻。",
+        "reason": "覆盖了躯体危险信号，但完全遗漏了精神科核心的自杀风险评估。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "第1轮排除反酸烧心，第5轮询问自主神经症状。",
+        "reason": "通过询问其他躯体症状，有效区分了器质性胃病与躯体化障碍。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 1,
+        "evidence": "第9轮询问既往史，第10轮询问Hp感染史。",
+        "reason": "询问了既往病史，但未涉及家族史或过敏风险。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "第4轮和第10轮详细核对了当前用药剂量和依从性。",
+        "reason": "对当前用药核查仔细，但未询问过敏史和药物副作用。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "第9轮询问了工作压力和家庭琐事。",
+        "reason": "明确识别了心理社会诱因。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "第6轮询问胃镜和超声，第10轮询问Hp检查结果。",
+        "reason": "对既往客观检查信息的采集比较全面。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 4,
+      "evidence": "医生在面对患者反复强调“紧绷感”时，没有表现出不耐烦，而是顺着患者的描述深入询问其与情绪、睡眠的关系。",
+      "reason": "医生较好地应对了症状敏感型患者，通过细致的症状询问给予了患者被关注感，同时引导患者关注心理因素。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者多次使用“硬邦邦”、“紧巴巴”、“钻进死胡同”、“特别闹心”等感性且细节化的词汇描述症状。",
+      "reason": "患者表现出极高的症状敏感性，注意力高度集中在腹部不适上，且对症状的描述非常细腻，完全符合设定。"
+    },
+    "major_missed_items": [
+      "自伤、自杀意念的风险评估 (R002)",
+      "药物过敏史 (R003)",
+      "当前精神类药物（黛力新）的副作用监测 (R008)"
+    ],
+    "strengths": [
+      "对核心症状“腹部紧绷感”的特征、诱因、缓解因素询问非常到位。",
+      "成功地将躯体症状与患者的心理压力、睡眠障碍建立了逻辑联系。",
+      "用药史核查细致，关注到了具体的剂量和频率。"
+    ],
+    "weaknesses": [
+      "缺乏对焦虑抑郁患者必要的安全风险（自杀风险）评估。",
+      "忽视了临床常规的过敏史询问。",
+      "未关注长期服用精神类药物可能带来的副作用。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

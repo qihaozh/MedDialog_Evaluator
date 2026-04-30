@@ -1,0 +1,181 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_3130\",\n  \"dialogue_id\": \"2018_3130__limited_knowledge_plain\",\n  \"disease\": \"阳痿\",\n  \"persona\": \"limited_knowledge_plain\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮 医生：请问你这种勃起功能不佳的情况出现多长时间了？\",\n      \"reason\": \"医生询问了病程（多长时间），但未明确询问是“突然发生”还是“逐渐加重”，属于部分完成。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮 医生：那你在早晨醒来或者半夜的时候，有没有自发勃起的情况？第9轮 医生：你平时在看一些视觉刺激或者手淫这种独自进行的情况下，勃起硬度怎么样？\",\n      \"reason\": \"医生全面询问了晨勃以及非性交状态（视觉刺激/手淫）下的勃起情况，这是区分心理性与器质性的关键。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮 医生：除了硬度问题，你最近的性欲怎么样，跟以前相比有明显减退吗？\",\n      \"reason\": \"医生明确询问了性欲变化情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"伴随症状\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮 医生：另外，同房时从进入到射精通常能维持多久，有没有早泄的情况？\",\n      \"reason\": \"医生询问了射精维持时间和是否存在早泄。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮 医生：有没有高血压、糖尿病、高血脂或者心脏病这类基础疾病？第8轮 医生：你现在有没有因为其他身体问题正在吃什么药，尤其是治疗心脏方面的药物？\",\n      \"reason\": \"医生询问了心脏病史及相关药物，虽然未直接问体力活动时的胸痛气促，但已通过病史和用药进行了风险筛查。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第8轮 医生：你现在有没有因为其他身体问题正在吃什么药，尤其是治疗心脏方面的药物？\",\n      \"reason\": \"医生针对性地询问了心脏药物，这是为了排除硝酸酯类药物的使用禁忌。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮 医生：有没有高血压、糖尿病、高血脂或者心脏病这类基础疾病？\",\n      \"reason\": \"医生询问了常见的慢性代谢性疾病史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第7轮 医生：或者盆腔、外生殖器部位受过伤或动过手术？\",\n      \"reason\": \"医生询问了相关部位的手术和外伤史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮 医生：比如是否抽烟喝酒、熬夜，或者最近工作生活压力大吗？第6轮 医生：同房时你会不会因为担心硬度不够而感到特别紧张？\",\n      \"reason\": \"医生询问了生活习惯、工作压力以及心理紧张因素。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第7轮 医生：你之前有去医院做过相关的检查吗？比如抽血化验过性激素水平，或者做过阴茎海绵体相关的检查？\",\n      \"reason\": \"医生询问了既往的专科检查情况。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮询问了病程和硬度分级。\",\n      \"reason\": \"医生在第一轮就明确了主诉的核心要素。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"通过嘴唇、鼻尖、额头的比喻量化硬度，并询问了晨勃和手淫下的表现。\",\n      \"reason\": \"症状描述非常具体且易于患者理解。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"询问了心脏病史及心脏相关药物。\",\n      \"reason\": \"有效识别了PDE5抑制剂的使用禁忌风险。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"询问了晨勃、手淫勃起、心理压力、性欲及基础疾病。\",\n      \"reason\": \"鉴别诊断思路清晰，涵盖了心理性和器质性的主要鉴别点。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"询问了三高病史、手术外伤史。\",\n      \"reason\": \"既往史询问全面。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 2,\n      \"evidence\": \"询问了过敏史和目前正在服用的药物。\",\n      \"reason\": \"用药安全评估到位。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"询问了烟酒、熬夜、压力及BMI相关指标（身高体重）。\",\n      \"reason\": \"生活方式评估全面。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"询问了性激素和海绵体检查。\",\n      \"reason\": \"了解了既往就医背景。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"医生使用了“嘴唇、鼻尖、额头”来类比硬度，并询问“干那事儿”等通俗表达。\",\n    \"reason\": \"医生非常出色地适配了“医学知识有限型”患者，使用形象的比喻降低了沟通门槛，且语气亲切。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者回答“不知道什么激素不激素的”，并使用“软趴趴”、“干那事儿”等口语化表达。\",\n    \"reason\": \"患者的表现完全符合医学知识有限、表达朴实的设定。\"\n  },\n  \"major_missed_items\": [],\n  \"strengths\": [\n    \"使用了非常直观的硬度分级比喻，便于患者准确描述。\",\n    \"问诊逻辑严密，从症状到鉴别诊断再到禁忌症筛查一气呵成。\",\n    \"对心理因素（紧张、压力）和生活习惯（烟酒、熬夜）关注全面。\"\n  ],\n  \"weaknesses\": [\n    \"在询问起病方式时，可以更明确地对比“突然发生”还是“逐渐加重”。\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_3130",
+    "dialogue_id": "2018_3130__limited_knowledge_plain",
+    "disease": "阳痿",
+    "persona": "limited_knowledge_plain",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮 医生：请问你这种勃起功能不佳的情况出现多长时间了？",
+        "reason": "医生询问了病程（多长时间），但未明确询问是“突然发生”还是“逐渐加重”，属于部分完成。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R002",
+        "category": "鉴别诊断",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮 医生：那你在早晨醒来或者半夜的时候，有没有自发勃起的情况？第9轮 医生：你平时在看一些视觉刺激或者手淫这种独自进行的情况下，勃起硬度怎么样？",
+        "reason": "医生全面询问了晨勃以及非性交状态（视觉刺激/手淫）下的勃起情况，这是区分心理性与器质性的关键。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮 医生：除了硬度问题，你最近的性欲怎么样，跟以前相比有明显减退吗？",
+        "reason": "医生明确询问了性欲变化情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "伴随症状",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮 医生：另外，同房时从进入到射精通常能维持多久，有没有早泄的情况？",
+        "reason": "医生询问了射精维持时间和是否存在早泄。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮 医生：有没有高血压、糖尿病、高血脂或者心脏病这类基础疾病？第8轮 医生：你现在有没有因为其他身体问题正在吃什么药，尤其是治疗心脏方面的药物？",
+        "reason": "医生询问了心脏病史及相关药物，虽然未直接问体力活动时的胸痛气促，但已通过病史和用药进行了风险筛查。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R006",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第8轮 医生：你现在有没有因为其他身体问题正在吃什么药，尤其是治疗心脏方面的药物？",
+        "reason": "医生针对性地询问了心脏药物，这是为了排除硝酸酯类药物的使用禁忌。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮 医生：有没有高血压、糖尿病、高血脂或者心脏病这类基础疾病？",
+        "reason": "医生询问了常见的慢性代谢性疾病史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第7轮 医生：或者盆腔、外生殖器部位受过伤或动过手术？",
+        "reason": "医生询问了相关部位的手术和外伤史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮 医生：比如是否抽烟喝酒、熬夜，或者最近工作生活压力大吗？第6轮 医生：同房时你会不会因为担心硬度不够而感到特别紧张？",
+        "reason": "医生询问了生活习惯、工作压力以及心理紧张因素。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第7轮 医生：你之前有去医院做过相关的检查吗？比如抽血化验过性激素水平，或者做过阴茎海绵体相关的检查？",
+        "reason": "医生询问了既往的专科检查情况。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮询问了病程和硬度分级。",
+        "reason": "医生在第一轮就明确了主诉的核心要素。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "通过嘴唇、鼻尖、额头的比喻量化硬度，并询问了晨勃和手淫下的表现。",
+        "reason": "症状描述非常具体且易于患者理解。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "询问了心脏病史及心脏相关药物。",
+        "reason": "有效识别了PDE5抑制剂的使用禁忌风险。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "询问了晨勃、手淫勃起、心理压力、性欲及基础疾病。",
+        "reason": "鉴别诊断思路清晰，涵盖了心理性和器质性的主要鉴别点。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "询问了三高病史、手术外伤史。",
+        "reason": "既往史询问全面。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 2,
+        "evidence": "询问了过敏史和目前正在服用的药物。",
+        "reason": "用药安全评估到位。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "询问了烟酒、熬夜、压力及BMI相关指标（身高体重）。",
+        "reason": "生活方式评估全面。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "询问了性激素和海绵体检查。",
+        "reason": "了解了既往就医背景。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "医生使用了“嘴唇、鼻尖、额头”来类比硬度，并询问“干那事儿”等通俗表达。",
+      "reason": "医生非常出色地适配了“医学知识有限型”患者，使用形象的比喻降低了沟通门槛，且语气亲切。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者回答“不知道什么激素不激素的”，并使用“软趴趴”、“干那事儿”等口语化表达。",
+      "reason": "患者的表现完全符合医学知识有限、表达朴实的设定。"
+    },
+    "major_missed_items": [],
+    "strengths": [
+      "使用了非常直观的硬度分级比喻，便于患者准确描述。",
+      "问诊逻辑严密，从症状到鉴别诊断再到禁忌症筛查一气呵成。",
+      "对心理因素（紧张、压力）和生活习惯（烟酒、熬夜）关注全面。"
+    ],
+    "weaknesses": [
+      "在询问起病方式时，可以更明确地对比“突然发生”还是“逐渐加重”。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

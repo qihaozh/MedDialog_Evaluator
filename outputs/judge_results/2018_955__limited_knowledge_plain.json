@@ -1,0 +1,187 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_955\",\n  \"dialogue_id\": \"2018_955__limited_knowledge_plain\",\n  \"disease\": \"发热；胆囊炎？\",\n  \"persona\": \"limited_knowledge_plain\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮：请问你目前最高烧到多少度？第9轮：你这两天发烧是一直持续在比较高的温度，还是说会有明显的波动...？\",\n      \"reason\": \"医生询问了最高体温以及发热的热型（波动情况）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮：右上腹疼痛、肚子胀... 第2轮：是在吃完饭、尤其是油腻食物后更明显吗？第4轮：这种右侧肋下的疼痛会往你的右侧肩膀或者后背处放射吗？\",\n      \"reason\": \"医生详细询问了腹痛的部位、诱因（油腻饮食）及放射痛。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"伴随症状\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮：除了发热，身体还有哪里不舒服，比如...咳嗽咳痰吗？第5轮：除了偶尔咳嗽，你感觉胸闷吗？或者有没有气促、呼吸费力的感觉？\",\n      \"reason\": \"医生询问了咳嗽、咳痰、胸闷及呼吸困难等呼吸道症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮：你最近有没有恶心、呕吐，或者发现眼睛发黄、尿色变深的情况？第5轮：有没有腹泻？\",\n      \"reason\": \"医生询问了消化道症状（恶心呕吐、腹泻）及黄疸体征（眼睛发黄）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮：发烧前有没有怕冷、打寒战的感觉？第5轮：有没有气促、呼吸费力的感觉？\",\n      \"reason\": \"医生询问了寒战和呼吸费力等可能提示严重感染的全身症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"对话中未提及尿频、尿急、尿痛等尿路刺激症状的询问。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮：以前体检有没有查出过胆结石，或者以前也有过类似的腹痛吗？第7轮：有没有糖尿病等慢性病，或者以前肺部出过问题吗？\",\n      \"reason\": \"医生询问了胆结石病史、糖尿病及肺部病史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第6轮：刚才提到的那几种药（如茵栀黄、清开灵等）你开始吃了吗...\",\n      \"reason\": \"医生虽然提到了具体药物，但全程未询问患者是否有药物过敏史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第10轮：你刚才提到的CT和B超检查，具体是哪天做的？是在这三四天肚子疼、发烧开始之后去做的吗？\",\n      \"reason\": \"医生明确追问了既往检查的具体时间，以评估其参考价值。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生未询问不洁饮食史或受凉感冒史。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮询问最高体温和腹痛部位，第2轮询问腹痛持续时间。\",\n      \"reason\": \"医生在问诊初期就明确了发热和腹痛这两个核心主诉的基本情况。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第2轮询问诱因（油腻食物、呼吸咳嗽加重），第4轮询问放射痛，第9轮询问热型。\",\n      \"reason\": \"医生对主要症状的性质、诱因、加重因素和演变规律进行了深入挖掘。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"第3轮询问寒战，第5轮询问呼吸费力。\",\n      \"reason\": \"医生识别并询问了可能提示重症感染的全身中毒症状。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"询问了呼吸道症状（排除肺炎）和消化道症状，但遗漏了泌尿系统症状。\",\n      \"reason\": \"覆盖了大部分鉴别诊断方向，但对发热伴血象高的常见感染源（尿路）未作排除。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"第4轮和第7轮询问了胆囊、肺部病史及糖尿病史。\",\n      \"reason\": \"医生较全面地询问了与当前病情相关的既往病史。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 0,\n      \"evidence\": \"对话中完全没有询问过敏史。\",\n      \"reason\": \"在讨论具体治疗药物时未进行必要的安全核查。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 0,\n      \"evidence\": \"未询问饮食、受凉或流行病学接触史。\",\n      \"reason\": \"完全遗漏了诱发因素和社会生活史的采集。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"第10轮详细核实了既往影像学检查的时间点。\",\n      \"reason\": \"医生敏锐地捕捉到患者提到的“检查正常”可能存在时效性问题并进行了核实。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"医生使用了“大喘气”、“眼睛发黄”、“肚子右边闷闷地疼”等通俗易懂的词汇。\",\n    \"reason\": \"医生能够根据患者医学知识有限的特点，将医学术语转化为生活化语言，沟通顺畅。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者描述症状时使用“扯着疼”、“打哆嗦”、“气也还能喘得匀”等非专业表述。\",\n    \"reason\": \"患者的语言风格完全符合医学知识有限的设定，描述生动且不带医学术语。\"\n  },\n  \"major_missed_items\": [\n    \"药物过敏史\",\n    \"尿路刺激症状（尿频、尿急、尿痛）\",\n    \"诱发因素（不洁饮食、受凉）\"\n  ],\n  \"strengths\": [\n    \"对腹痛特征的挖掘非常细致，包括诱因、加重因素和放射痛。\",\n    \"具备良好的临床思维，通过询问呼吸道症状和既往史进行鉴别诊断。\",\n    \"对既往检查报告的时效性有很强的敏感度，进行了关键的追问。\"\n  ],\n  \"weaknesses\": [\n    \"严重遗漏了用药前的过敏史询问，存在安全隐患。\",\n    \"鉴别诊断不够全面，未排除泌尿系感染。\",\n    \"忽略了对发病诱因的了解。\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_955",
+    "dialogue_id": "2018_955__limited_knowledge_plain",
+    "disease": "发热；胆囊炎？",
+    "persona": "limited_knowledge_plain",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮：请问你目前最高烧到多少度？第9轮：你这两天发烧是一直持续在比较高的温度，还是说会有明显的波动...？",
+        "reason": "医生询问了最高体温以及发热的热型（波动情况）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮：右上腹疼痛、肚子胀... 第2轮：是在吃完饭、尤其是油腻食物后更明显吗？第4轮：这种右侧肋下的疼痛会往你的右侧肩膀或者后背处放射吗？",
+        "reason": "医生详细询问了腹痛的部位、诱因（油腻饮食）及放射痛。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "伴随症状",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮：除了发热，身体还有哪里不舒服，比如...咳嗽咳痰吗？第5轮：除了偶尔咳嗽，你感觉胸闷吗？或者有没有气促、呼吸费力的感觉？",
+        "reason": "医生询问了咳嗽、咳痰、胸闷及呼吸困难等呼吸道症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮：你最近有没有恶心、呕吐，或者发现眼睛发黄、尿色变深的情况？第5轮：有没有腹泻？",
+        "reason": "医生询问了消化道症状（恶心呕吐、腹泻）及黄疸体征（眼睛发黄）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮：发烧前有没有怕冷、打寒战的感觉？第5轮：有没有气促、呼吸费力的感觉？",
+        "reason": "医生询问了寒战和呼吸费力等可能提示严重感染的全身症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "对话中未提及尿频、尿急、尿痛等尿路刺激症状的询问。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮：以前体检有没有查出过胆结石，或者以前也有过类似的腹痛吗？第7轮：有没有糖尿病等慢性病，或者以前肺部出过问题吗？",
+        "reason": "医生询问了胆结石病史、糖尿病及肺部病史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第6轮：刚才提到的那几种药（如茵栀黄、清开灵等）你开始吃了吗...",
+        "reason": "医生虽然提到了具体药物，但全程未询问患者是否有药物过敏史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第10轮：你刚才提到的CT和B超检查，具体是哪天做的？是在这三四天肚子疼、发烧开始之后去做的吗？",
+        "reason": "医生明确追问了既往检查的具体时间，以评估其参考价值。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生未询问不洁饮食史或受凉感冒史。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮询问最高体温和腹痛部位，第2轮询问腹痛持续时间。",
+        "reason": "医生在问诊初期就明确了发热和腹痛这两个核心主诉的基本情况。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第2轮询问诱因（油腻食物、呼吸咳嗽加重），第4轮询问放射痛，第9轮询问热型。",
+        "reason": "医生对主要症状的性质、诱因、加重因素和演变规律进行了深入挖掘。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "第3轮询问寒战，第5轮询问呼吸费力。",
+        "reason": "医生识别并询问了可能提示重症感染的全身中毒症状。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "询问了呼吸道症状（排除肺炎）和消化道症状，但遗漏了泌尿系统症状。",
+        "reason": "覆盖了大部分鉴别诊断方向，但对发热伴血象高的常见感染源（尿路）未作排除。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "第4轮和第7轮询问了胆囊、肺部病史及糖尿病史。",
+        "reason": "医生较全面地询问了与当前病情相关的既往病史。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 0,
+        "evidence": "对话中完全没有询问过敏史。",
+        "reason": "在讨论具体治疗药物时未进行必要的安全核查。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 0,
+        "evidence": "未询问饮食、受凉或流行病学接触史。",
+        "reason": "完全遗漏了诱发因素和社会生活史的采集。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "第10轮详细核实了既往影像学检查的时间点。",
+        "reason": "医生敏锐地捕捉到患者提到的“检查正常”可能存在时效性问题并进行了核实。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "医生使用了“大喘气”、“眼睛发黄”、“肚子右边闷闷地疼”等通俗易懂的词汇。",
+      "reason": "医生能够根据患者医学知识有限的特点，将医学术语转化为生活化语言，沟通顺畅。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者描述症状时使用“扯着疼”、“打哆嗦”、“气也还能喘得匀”等非专业表述。",
+      "reason": "患者的语言风格完全符合医学知识有限的设定，描述生动且不带医学术语。"
+    },
+    "major_missed_items": [
+      "药物过敏史",
+      "尿路刺激症状（尿频、尿急、尿痛）",
+      "诱发因素（不洁饮食、受凉）"
+    ],
+    "strengths": [
+      "对腹痛特征的挖掘非常细致，包括诱因、加重因素和放射痛。",
+      "具备良好的临床思维，通过询问呼吸道症状和既往史进行鉴别诊断。",
+      "对既往检查报告的时效性有很强的敏感度，进行了关键的追问。"
+    ],
+    "weaknesses": [
+      "严重遗漏了用药前的过敏史询问，存在安全隐患。",
+      "鉴别诊断不够全面，未排除泌尿系感染。",
+      "忽略了对发病诱因的了解。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

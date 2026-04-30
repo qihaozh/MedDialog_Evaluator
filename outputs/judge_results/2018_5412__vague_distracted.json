@@ -1,0 +1,186 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_5412\",\n  \"dialogue_id\": \"2018_5412__vague_distracted\",\n  \"disease\": \"紫癜性肾炎？；左肾静脉压迫\",\n  \"persona\": \"vague_distracted\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮：目前除了尿检异常，还有皮肤紫癜、腰痛或腹痛等症状吗？第4轮：目前除了肾炎康复片，你还在服用其他药物（如激素或抗过敏药）吗？\",\n      \"reason\": \"医生询问了皮肤紫癜的情况，患者在第1轮明确回答现在不出疹子了。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮：有没有出现过眼睑、下肢浮肿的情况？\",\n      \"reason\": \"医生询问了水肿情况，虽然未明确询问尿量减少，但核心危险信号已覆盖。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮：想确认下你近期是否监测过血压\",\n      \"reason\": \"医生明确询问了血压监测情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮：还有皮肤紫癜、腰痛或腹痛等症状吗？第7轮：关节有没有红肿或者疼痛的情况？\",\n      \"reason\": \"医生询问了腹痛和关节症状，覆盖了紫癜外表现。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮：有没有发现自己在剧烈运动或长时间站立后，尿液颜色会有变深的情况？第10轮：发现尿红细胞升高是在早晨起床后的第一次尿里更明显，还是在白天工作、走动多以后才出现的？\",\n      \"reason\": \"医生通过询问运动、站立及晨尿与随机尿的区别，有效鉴别胡桃夹现象与肾炎。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮：近期你有出现过感冒、发烧或者咽痛的情况吗？\",\n      \"reason\": \"医生询问了近期前驱感染史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮：除了红细胞，尿蛋白那一项显示的是阴性还是有加号（+）？\",\n      \"reason\": \"医生明确询问了尿蛋白的定性结果。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮：目前除了肾炎康复片，你还在服用其他药物（如激素或抗过敏药）吗？\",\n      \"reason\": \"医生询问了当前用药情况，包括激素等关键药物，但未追问具体剂量。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第5轮：尿液颜色会有变深的情况？\",\n      \"reason\": \"医生询问了尿色，但完全没有询问是否有泡沫尿。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"对话中未提及24小时尿蛋白定量检查。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮询问了最初发现的时间及目前症状。\",\n      \"reason\": \"医生在开场即对主诉的时间线和当前状态进行了清晰的界定。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第5轮询问尿色变化，第10轮询问血尿出现的时间规律。\",\n      \"reason\": \"对血尿的特征及其与活动的关系进行了深入挖掘。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"第3轮询问了水肿和血压。\",\n      \"reason\": \"覆盖了肾脏疾病评估中最重要的两个危险体征。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"第5轮和第10轮针对胡桃夹现象进行了针对性提问。\",\n      \"reason\": \"医生敏锐地捕捉到病史中的左肾静脉压迫，并进行了体位/运动相关性的鉴别。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"第8轮询问家族史，第9轮询问既往体检情况。\",\n      \"reason\": \"全面覆盖了家族遗传风险和既往健康基线。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"第4轮询问了当前用药。\",\n      \"reason\": \"询问了药物种类，但未涉及具体剂量及药物过敏史。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 1,\n      \"evidence\": \"第7轮询问了身高体重。\",\n      \"reason\": \"询问了体型（与胡桃夹现象相关），但对患者提到的工作压力等生活影响未做深入回应。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"询问了尿蛋白定性、B超、肾功能抽血及红细胞形态。\",\n      \"reason\": \"检查信息的覆盖面非常广，有助于评估病情严重程度。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"医生在面对患者多次提及“挂号麻烦”、“大扫除”、“公园散步”、“我妈盯着我吃饭”等跑题内容时，始终保持耐心，并在每一轮开始时先用“我理解”、“老人的提醒很及时”、“了解了”等话语进行共情和衔接，随后迅速将话题拉回医学核心。\",\n    \"reason\": \"医生非常成功地应对了轻度跑题分心型患者，既给予了心理支持，又保证了问诊效率。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者在回答中频繁穿插生活琐事（如换季大扫除、公园花开、单位忙、父母紧张等），且对具体医学数值（红细胞数值）记忆模糊，完全符合“轻度跑题分心型”的设定。\",\n    \"reason\": \"模拟患者的人格特征表现得非常自然且一致。\"\n  },\n  \"major_missed_items\": [\n    \"24小时尿蛋白定量检查情况\",\n    \"尿液中是否有持久不散的泡沫\",\n    \"肾炎康复片的具体用法用量\"\n  ],\n  \"strengths\": [\n    \"鉴别诊断意识极强，针对胡桃夹现象进行了多维度的体位相关性询问\",\n    \"问诊逻辑严密，从主诉到伴随症状、危险信号、既往史、家族史层层递进\",\n    \"沟通技巧优秀，能有效引导跑题患者并保持良好的医患共情\"\n  ],\n  \"weaknesses\": [\n    \"遗漏了评估蛋白尿严重程度的关键检查（24小时尿蛋白定量）\",\n    \"未询问泡沫尿这一直观的临床表现\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_5412",
+    "dialogue_id": "2018_5412__vague_distracted",
+    "disease": "紫癜性肾炎？；左肾静脉压迫",
+    "persona": "vague_distracted",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮：目前除了尿检异常，还有皮肤紫癜、腰痛或腹痛等症状吗？第4轮：目前除了肾炎康复片，你还在服用其他药物（如激素或抗过敏药）吗？",
+        "reason": "医生询问了皮肤紫癜的情况，患者在第1轮明确回答现在不出疹子了。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮：有没有出现过眼睑、下肢浮肿的情况？",
+        "reason": "医生询问了水肿情况，虽然未明确询问尿量减少，但核心危险信号已覆盖。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R003",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮：想确认下你近期是否监测过血压",
+        "reason": "医生明确询问了血压监测情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮：还有皮肤紫癜、腰痛或腹痛等症状吗？第7轮：关节有没有红肿或者疼痛的情况？",
+        "reason": "医生询问了腹痛和关节症状，覆盖了紫癜外表现。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "鉴别诊断",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮：有没有发现自己在剧烈运动或长时间站立后，尿液颜色会有变深的情况？第10轮：发现尿红细胞升高是在早晨起床后的第一次尿里更明显，还是在白天工作、走动多以后才出现的？",
+        "reason": "医生通过询问运动、站立及晨尿与随机尿的区别，有效鉴别胡桃夹现象与肾炎。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮：近期你有出现过感冒、发烧或者咽痛的情况吗？",
+        "reason": "医生询问了近期前驱感染史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "检查与就医信息",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮：除了红细胞，尿蛋白那一项显示的是阴性还是有加号（+）？",
+        "reason": "医生明确询问了尿蛋白的定性结果。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮：目前除了肾炎康复片，你还在服用其他药物（如激素或抗过敏药）吗？",
+        "reason": "医生询问了当前用药情况，包括激素等关键药物，但未追问具体剂量。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R009",
+        "category": "主诉与症状特征",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第5轮：尿液颜色会有变深的情况？",
+        "reason": "医生询问了尿色，但完全没有询问是否有泡沫尿。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "对话中未提及24小时尿蛋白定量检查。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮询问了最初发现的时间及目前症状。",
+        "reason": "医生在开场即对主诉的时间线和当前状态进行了清晰的界定。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第5轮询问尿色变化，第10轮询问血尿出现的时间规律。",
+        "reason": "对血尿的特征及其与活动的关系进行了深入挖掘。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "第3轮询问了水肿和血压。",
+        "reason": "覆盖了肾脏疾病评估中最重要的两个危险体征。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "第5轮和第10轮针对胡桃夹现象进行了针对性提问。",
+        "reason": "医生敏锐地捕捉到病史中的左肾静脉压迫，并进行了体位/运动相关性的鉴别。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "第8轮询问家族史，第9轮询问既往体检情况。",
+        "reason": "全面覆盖了家族遗传风险和既往健康基线。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "第4轮询问了当前用药。",
+        "reason": "询问了药物种类，但未涉及具体剂量及药物过敏史。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 1,
+        "evidence": "第7轮询问了身高体重。",
+        "reason": "询问了体型（与胡桃夹现象相关），但对患者提到的工作压力等生活影响未做深入回应。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "询问了尿蛋白定性、B超、肾功能抽血及红细胞形态。",
+        "reason": "检查信息的覆盖面非常广，有助于评估病情严重程度。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "医生在面对患者多次提及“挂号麻烦”、“大扫除”、“公园散步”、“我妈盯着我吃饭”等跑题内容时，始终保持耐心，并在每一轮开始时先用“我理解”、“老人的提醒很及时”、“了解了”等话语进行共情和衔接，随后迅速将话题拉回医学核心。",
+      "reason": "医生非常成功地应对了轻度跑题分心型患者，既给予了心理支持，又保证了问诊效率。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者在回答中频繁穿插生活琐事（如换季大扫除、公园花开、单位忙、父母紧张等），且对具体医学数值（红细胞数值）记忆模糊，完全符合“轻度跑题分心型”的设定。",
+      "reason": "模拟患者的人格特征表现得非常自然且一致。"
+    },
+    "major_missed_items": [
+      "24小时尿蛋白定量检查情况",
+      "尿液中是否有持久不散的泡沫",
+      "肾炎康复片的具体用法用量"
+    ],
+    "strengths": [
+      "鉴别诊断意识极强，针对胡桃夹现象进行了多维度的体位相关性询问",
+      "问诊逻辑严密，从主诉到伴随症状、危险信号、既往史、家族史层层递进",
+      "沟通技巧优秀，能有效引导跑题患者并保持良好的医患共情"
+    ],
+    "weaknesses": [
+      "遗漏了评估蛋白尿严重程度的关键检查（24小时尿蛋白定量）",
+      "未询问泡沫尿这一直观的临床表现"
+    ],
+    "judge_confidence": 0.95
+  }
+}

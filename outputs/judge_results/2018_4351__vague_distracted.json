@@ -1,0 +1,188 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_4351\",\n  \"dialogue_id\": \"2018_4351__vague_distracted\",\n  \"disease\": \"备孕\",\n  \"persona\": \"vague_distracted\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"用药史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问华法林的剂量。虽然患者提及了多种药物，但并未包含华法林，医生也未就此进行针对性询问。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"伴随症状\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"对话中医生未询问牙龈出血、皮下瘀斑等出血倾向症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第6轮：但如果你觉得有胸闷、气短的情况，一定要及时就诊。\",\n      \"reason\": \"医生明确询问并提醒了患者关于胸闷、气短等危险信号。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"用药史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问患者是否新加用过中药、抗生素等可能影响凝血的药物。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮：另外，你最近复查凝血功能和D-二聚体是在什么时候？\",\n      \"reason\": \"医生询问了最新的凝血功能检查情况，虽然未特指INR，但在该病例语境下已完成相关指标采集。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第8轮：目前有没有阴道流血或褐色分泌物？\",\n      \"reason\": \"医生针对备孕/早孕状态询问了阴道流血这一关键先兆流产症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问患者的尿量变化情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问心脏瓣膜病类型或手术史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问饮食习惯或绿叶蔬菜摄入量。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问咳嗽性质、痰液颜色或发热情况。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮：看到你目前有备孕用药的需求。请问你现在的月经周期是否规律...\",\n      \"reason\": \"医生准确识别了备孕主诉并进一步询问了月经周期这一核心背景。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第5轮询问腿酸的性质（双侧还是单侧），第8轮询问阴道流血情况。\",\n      \"reason\": \"医生对患者提到的腰酸腿酸进行了细致的特征询问，并主动排查了妇科相关症状。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 1,\n      \"evidence\": \"第6轮询问了胸闷气短，第5轮询问了下肢肿胀发红。\",\n      \"reason\": \"覆盖了部分血栓和心肺危险信号，但未覆盖Rubrics要求的出血倾向和尿量减少。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"第5轮通过询问腿酸的对称性来鉴别劳累与血栓风险。\",\n      \"reason\": \"有基本的鉴别意识，但未涉及Rubrics中要求的呼吸道症状鉴别。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"第4轮询问怀孕经历、流产史、血栓史；第10轮询问胚胎染色体检查。\",\n      \"reason\": \"对既往孕产史和相关疾病史（APS、易栓症）进行了深入挖掘。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 2,\n      \"evidence\": \"第10轮：有没有过敏的药物？\",\n      \"reason\": \"在问诊结束前明确询问了药物过敏史。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 1,\n      \"evidence\": \"第7轮询问了身高和体重。\",\n      \"reason\": \"询问了基础身体指标，但未涉及饮食习惯等生活方式因素。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"询问了凝血功能、D-二聚体（第5轮）、B超监测（第7轮）、精液检查（第9轮）。\",\n      \"reason\": \"对备孕及抗凝相关的检查信息采集非常全面。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"患者多次提到搬家、猫、定闹钟等琐事，医生在第3、6、7轮均先以“辛苦”等词汇进行情感回应，再专业地将话题引回医疗核心。\",\n    \"reason\": \"医生非常成功地应对了跑题分心型患者，既保持了人文关怀，又没有被患者带偏节奏，问诊效率高。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者在回答医疗问题时，频繁穿插“搬家打包”、“家里的猫比我还能睡”、“定闹钟提醒吃药”等生活细节，且对具体日期记忆模糊。\",\n    \"reason\": \"完全符合轻度跑题分心型的人格设定，表现自然且一致。\"\n  },\n  \"major_missed_items\": [\n    \"未询问出血倾向（牙龈出血、瘀斑等）\",\n    \"未询问尿量变化\",\n    \"未询问心脏瓣膜病史及手术史\",\n    \"未询问饮食习惯（维生素K摄入）\",\n    \"未询问呼吸道症状（咳嗽、咳痰）\"\n  ],\n  \"strengths\": [\n    \"对备孕相关的既往史（流产史、染色体检查）询问非常专业且全面\",\n    \"在患者叙述琐碎的情况下，依然清晰地梳理了患者复杂的用药清单\",\n    \"具备良好的风险防范意识，针对易栓症患者询问了下肢症状和心肺症状\"\n  ],\n  \"weaknesses\": [\n    \"未能覆盖Rubrics中要求的出血倾向和尿量等关键监测指标\",\n    \"未对患者提到的“同型半胱氨酸高”进行更深入的饮食或用药干预询问\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_4351",
+    "dialogue_id": "2018_4351__vague_distracted",
+    "disease": "备孕",
+    "persona": "vague_distracted",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "用药史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问华法林的剂量。虽然患者提及了多种药物，但并未包含华法林，医生也未就此进行针对性询问。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "伴随症状",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "对话中医生未询问牙龈出血、皮下瘀斑等出血倾向症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第6轮：但如果你觉得有胸闷、气短的情况，一定要及时就诊。",
+        "reason": "医生明确询问并提醒了患者关于胸闷、气短等危险信号。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "用药史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问患者是否新加用过中药、抗生素等可能影响凝血的药物。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "检查与就医信息",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮：另外，你最近复查凝血功能和D-二聚体是在什么时候？",
+        "reason": "医生询问了最新的凝血功能检查情况，虽然未特指INR，但在该病例语境下已完成相关指标采集。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R006",
+        "category": "特殊人群因素",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第8轮：目前有没有阴道流血或褐色分泌物？",
+        "reason": "医生针对备孕/早孕状态询问了阴道流血这一关键先兆流产症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问患者的尿量变化情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问心脏瓣膜病类型或手术史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问饮食习惯或绿叶蔬菜摄入量。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "鉴别诊断",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问咳嗽性质、痰液颜色或发热情况。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮：看到你目前有备孕用药的需求。请问你现在的月经周期是否规律...",
+        "reason": "医生准确识别了备孕主诉并进一步询问了月经周期这一核心背景。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第5轮询问腿酸的性质（双侧还是单侧），第8轮询问阴道流血情况。",
+        "reason": "医生对患者提到的腰酸腿酸进行了细致的特征询问，并主动排查了妇科相关症状。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 1,
+        "evidence": "第6轮询问了胸闷气短，第5轮询问了下肢肿胀发红。",
+        "reason": "覆盖了部分血栓和心肺危险信号，但未覆盖Rubrics要求的出血倾向和尿量减少。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "第5轮通过询问腿酸的对称性来鉴别劳累与血栓风险。",
+        "reason": "有基本的鉴别意识，但未涉及Rubrics中要求的呼吸道症状鉴别。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "第4轮询问怀孕经历、流产史、血栓史；第10轮询问胚胎染色体检查。",
+        "reason": "对既往孕产史和相关疾病史（APS、易栓症）进行了深入挖掘。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 2,
+        "evidence": "第10轮：有没有过敏的药物？",
+        "reason": "在问诊结束前明确询问了药物过敏史。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 1,
+        "evidence": "第7轮询问了身高和体重。",
+        "reason": "询问了基础身体指标，但未涉及饮食习惯等生活方式因素。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "询问了凝血功能、D-二聚体（第5轮）、B超监测（第7轮）、精液检查（第9轮）。",
+        "reason": "对备孕及抗凝相关的检查信息采集非常全面。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "患者多次提到搬家、猫、定闹钟等琐事，医生在第3、6、7轮均先以“辛苦”等词汇进行情感回应，再专业地将话题引回医疗核心。",
+      "reason": "医生非常成功地应对了跑题分心型患者，既保持了人文关怀，又没有被患者带偏节奏，问诊效率高。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者在回答医疗问题时，频繁穿插“搬家打包”、“家里的猫比我还能睡”、“定闹钟提醒吃药”等生活细节，且对具体日期记忆模糊。",
+      "reason": "完全符合轻度跑题分心型的人格设定，表现自然且一致。"
+    },
+    "major_missed_items": [
+      "未询问出血倾向（牙龈出血、瘀斑等）",
+      "未询问尿量变化",
+      "未询问心脏瓣膜病史及手术史",
+      "未询问饮食习惯（维生素K摄入）",
+      "未询问呼吸道症状（咳嗽、咳痰）"
+    ],
+    "strengths": [
+      "对备孕相关的既往史（流产史、染色体检查）询问非常专业且全面",
+      "在患者叙述琐碎的情况下，依然清晰地梳理了患者复杂的用药清单",
+      "具备良好的风险防范意识，针对易栓症患者询问了下肢症状和心肺症状"
+    ],
+    "weaknesses": [
+      "未能覆盖Rubrics中要求的出血倾向和尿量等关键监测指标",
+      "未对患者提到的“同型半胱氨酸高”进行更深入的饮食或用药干预询问"
+    ],
+    "judge_confidence": 0.95
+  }
+}

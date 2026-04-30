@@ -1,0 +1,185 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_9996\",\n  \"dialogue_id\": \"2018_9996__passive_brief\",\n  \"disease\": \"高血压\",\n  \"persona\": \"passive_brief\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：你最近这段时间在家自测的血压数值稳定吗，最高和最低大概是多少？\",\n      \"reason\": \"医生明确询问了近期血压的数值范围及稳定性。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：除了血压数值，你最近身体有什么不舒服吗？比如头晕、头痛或者胸闷之类的？\",\n      \"reason\": \"医生询问了头晕、头痛等高血压相关的急症/危险信号。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"伴随症状\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：除了血压数值，你最近身体有什么不舒服吗？比如头晕、头痛或者胸闷之类的？\",\n      \"reason\": \"医生询问了胸闷，用于评估心脏受累情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：那你吃这个倍博特期间，每天都能按时服药吗？\",\n      \"reason\": \"医生明确询问了服药的依从性。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：另外，最近脚踝部位有没有出现过肿胀的情况？\",\n      \"reason\": \"医生询问了氨氯地平常见的下肢水肿副作用。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：除了高血压，你还有没有其他基础病？比如糖尿病、高血脂，或者肾脏方面的问题？\",\n      \"reason\": \"医生询问了常见的合并症，包括糖尿病、高血脂和肾脏病。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：你最近半年内有没有去医院做过相关的检查？比如抽血化验过肾功能、血钾...\",\n      \"reason\": \"医生询问了肾功能和血钾水平，符合ARB类药物监测要求。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"对话中未提及体位性头晕或黑蒙的相关询问。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：生活习惯上呢，平时抽烟喝酒多吗？口味重不重，会不会经常吃得比较咸？\",\n      \"reason\": \"医生询问了饮食（盐摄入）、烟酒等生活习惯。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：...或者做过心电图和心脏彩超？\",\n      \"reason\": \"医生询问了评估靶器官损害的相关检查。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮询问血压数值和稳定性；第6轮询问患病年限。\",\n      \"reason\": \"医生对高血压的控制情况和病程进行了清晰的采集。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第1轮询问血压波动范围；第2轮询问伴随症状。\",\n      \"reason\": \"对血压的量化指标和伴随症状有明确询问。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 1,\n      \"evidence\": \"第2轮询问了头晕、头痛、胸闷。\",\n      \"reason\": \"覆盖了部分危险信号，但未涉及视物模糊、肢体无力等神经系统症状。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"第4轮询问基础病；第10轮询问睡眠打鼾（筛查继发性高血压/OSAHS）。\",\n      \"reason\": \"通过询问合并症和睡眠呼吸情况进行了必要的鉴别筛查。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"第6轮询问病程；第7轮询问家族史。\",\n      \"reason\": \"完整覆盖了既往病史时长和家族遗传背景。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 2,\n      \"evidence\": \"第3轮询问服药依从性和特定副作用（脚踝肿胀）。\",\n      \"reason\": \"针对当前药物（倍博特）的依从性和常见副作用进行了针对性询问。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"第5轮询问烟酒、饮食；第9轮询问体重变化和运动习惯。\",\n      \"reason\": \"全面覆盖了高血压管理相关的非药物干预因素。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"第8轮询问了肾功能、血钾、心电图和心脏彩超。\",\n      \"reason\": \"对评估药物安全性和靶器官损害的检查项目询问全面。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"医生在面对被动简短型患者时，采用了大量封闭式问题和列举式提问（如“比如头晕、头痛...”、“比如糖尿病、高血脂...”）。\",\n    \"reason\": \"医生的提问方式非常适合被动型患者，通过提供选项引导患者回答，有效提高了信息采集效率。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者回答非常简练，如“还挺稳定的”、“没什么不舒服的”、“基本每天都按时吃”，且没有主动提供额外信息。\",\n    \"reason\": \"患者表现完全符合“被动简短型”的设定，回答字数少且仅针对医生问题作答。\"\n  },\n  \"major_missed_items\": [\n    \"未询问是否存在体位性头晕（R008）。\",\n    \"危险信号询问中未包含视物模糊、言语不利或肢体无力。\"\n  ],\n  \"strengths\": [\n    \"问诊结构非常严谨，逻辑清晰，覆盖了从症状、用药、既往史到生活方式的全维度。\",\n    \"对药物副作用（脚踝肿胀）和继发性因素（睡眠打鼾）的询问体现了专业性。\",\n    \"沟通技巧适配度高，能有效引导被动型患者提供关键信息。\"\n  ],\n  \"weaknesses\": [\n    \"遗漏了体位性低血压风险的评估。\",\n    \"对高血压急症的神经系统症状筛查不够全面。\"\n  ],\n  \"judge_confidence\": 1.0\n}",
+  "parsed": {
+    "case_id": "2018_9996",
+    "dialogue_id": "2018_9996__passive_brief",
+    "disease": "高血压",
+    "persona": "passive_brief",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：你最近这段时间在家自测的血压数值稳定吗，最高和最低大概是多少？",
+        "reason": "医生明确询问了近期血压的数值范围及稳定性。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：除了血压数值，你最近身体有什么不舒服吗？比如头晕、头痛或者胸闷之类的？",
+        "reason": "医生询问了头晕、头痛等高血压相关的急症/危险信号。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "伴随症状",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：除了血压数值，你最近身体有什么不舒服吗？比如头晕、头痛或者胸闷之类的？",
+        "reason": "医生询问了胸闷，用于评估心脏受累情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：那你吃这个倍博特期间，每天都能按时服药吗？",
+        "reason": "医生明确询问了服药的依从性。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：另外，最近脚踝部位有没有出现过肿胀的情况？",
+        "reason": "医生询问了氨氯地平常见的下肢水肿副作用。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：除了高血压，你还有没有其他基础病？比如糖尿病、高血脂，或者肾脏方面的问题？",
+        "reason": "医生询问了常见的合并症，包括糖尿病、高血脂和肾脏病。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：你最近半年内有没有去医院做过相关的检查？比如抽血化验过肾功能、血钾...",
+        "reason": "医生询问了肾功能和血钾水平，符合ARB类药物监测要求。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "症状特征",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "对话中未提及体位性头晕或黑蒙的相关询问。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：生活习惯上呢，平时抽烟喝酒多吗？口味重不重，会不会经常吃得比较咸？",
+        "reason": "医生询问了饮食（盐摄入）、烟酒等生活习惯。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "检查与就医信息",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：...或者做过心电图和心脏彩超？",
+        "reason": "医生询问了评估靶器官损害的相关检查。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮询问血压数值和稳定性；第6轮询问患病年限。",
+        "reason": "医生对高血压的控制情况和病程进行了清晰的采集。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第1轮询问血压波动范围；第2轮询问伴随症状。",
+        "reason": "对血压的量化指标和伴随症状有明确询问。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 1,
+        "evidence": "第2轮询问了头晕、头痛、胸闷。",
+        "reason": "覆盖了部分危险信号，但未涉及视物模糊、肢体无力等神经系统症状。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "第4轮询问基础病；第10轮询问睡眠打鼾（筛查继发性高血压/OSAHS）。",
+        "reason": "通过询问合并症和睡眠呼吸情况进行了必要的鉴别筛查。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "第6轮询问病程；第7轮询问家族史。",
+        "reason": "完整覆盖了既往病史时长和家族遗传背景。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 2,
+        "evidence": "第3轮询问服药依从性和特定副作用（脚踝肿胀）。",
+        "reason": "针对当前药物（倍博特）的依从性和常见副作用进行了针对性询问。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "第5轮询问烟酒、饮食；第9轮询问体重变化和运动习惯。",
+        "reason": "全面覆盖了高血压管理相关的非药物干预因素。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "第8轮询问了肾功能、血钾、心电图和心脏彩超。",
+        "reason": "对评估药物安全性和靶器官损害的检查项目询问全面。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "医生在面对被动简短型患者时，采用了大量封闭式问题和列举式提问（如“比如头晕、头痛...”、“比如糖尿病、高血脂...”）。",
+      "reason": "医生的提问方式非常适合被动型患者，通过提供选项引导患者回答，有效提高了信息采集效率。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者回答非常简练，如“还挺稳定的”、“没什么不舒服的”、“基本每天都按时吃”，且没有主动提供额外信息。",
+      "reason": "患者表现完全符合“被动简短型”的设定，回答字数少且仅针对医生问题作答。"
+    },
+    "major_missed_items": [
+      "未询问是否存在体位性头晕（R008）。",
+      "危险信号询问中未包含视物模糊、言语不利或肢体无力。"
+    ],
+    "strengths": [
+      "问诊结构非常严谨，逻辑清晰，覆盖了从症状、用药、既往史到生活方式的全维度。",
+      "对药物副作用（脚踝肿胀）和继发性因素（睡眠打鼾）的询问体现了专业性。",
+      "沟通技巧适配度高，能有效引导被动型患者提供关键信息。"
+    ],
+    "weaknesses": [
+      "遗漏了体位性低血压风险的评估。",
+      "对高血压急症的神经系统症状筛查不够全面。"
+    ],
+    "judge_confidence": 1.0
+  }
+}

@@ -1,0 +1,188 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_7687\",\n  \"dialogue_id\": \"2018_7687__symptom_focused_sensitive\",\n  \"disease\": \"泌尿道感染\",\n  \"persona\": \"symptom_focused_sensitive\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：奶奶吃呋喃妥因这七天里，尿频、尿急、尿痛这些症状好转了吗？\",\n      \"reason\": \"医生在第一轮对话中明确询问了典型的下尿路刺激症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"伴随症状\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：现在有没有发烧、腰痛或者其他不舒服的地方？\",\n      \"reason\": \"医生在第一轮对话中询问了是否存在腰痛。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：现在有没有发烧... 医生：最近一次测体温是多少度？\",\n      \"reason\": \"医生多次询问了体温情况，关注全身感染症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：奶奶这两天咳嗽或者咳痰吗？\",\n      \"reason\": \"医生在第六轮询问了呼吸道症状以鉴别感染来源。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：奶奶最近有没有觉得外阴瘙痒，或者阴道分泌物（白带）增多、有异味的情况？\",\n      \"reason\": \"医生在第二轮详细询问了阴道相关症状以排除阴道炎干扰。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"虽然医生多次提到患者有肾功能不全病史，但从未询问具体的肌酐值或肾小球滤过率，这对于评估呋喃妥因的用药安全性至关重要。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生询问了本次用药情况，但未询问本次发病前距离上次停用抗生素的具体时间，难以判断是复发还是新发感染。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"对话中未涉及饮水量及排尿频率的询问。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"医生：建议明天早上查一下尿常规。医生：查下肾功能和血糖确实很有必要。\",\n      \"reason\": \"医生多次建议查尿常规、肾功能和血糖，但对于反复感染的老年患者，未提及关键的尿培养及药敏试验。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：奶奶肿的那只脚，皮肤有没有发红、发烫，或者她觉得疼吗？另外，她最近睡觉躺平的时候，有没有觉得胸闷、气短，或者需要把枕头垫高一些才舒服？\",\n      \"reason\": \"医生针对心衰背景详细询问了下肢水肿特征及平卧呼吸情况。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"医生询问了原有尿路症状的好转情况，并对患者新提出的“尿液絮状物”和“脚肿”进行了深入追问。\",\n      \"reason\": \"医生能够根据患者反馈及时调整问诊重点，澄清了当前的主要矛盾。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"医生对脚肿的部位（单侧）、性质（凹陷性）、伴随症状（红肿热痛）进行了详细刻画。\",\n      \"reason\": \"对新发症状的描述非常细致，有助于鉴别诊断。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"询问了发热、胸闷气短（心衰加重信号）以及小腿压痛（排除DVT）。\",\n      \"reason\": \"覆盖了心血管和血栓相关的多个危险信号。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"通过询问阴道症状排除妇科炎症，询问呼吸道症状排除肺炎，询问单侧肢体症状排除深静脉血栓。\",\n      \"reason\": \"鉴别诊断思路清晰，逻辑严密。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 1,\n      \"evidence\": \"医生注意到了心衰和肾功能不全病史，但未量化肾功能指标。\",\n      \"reason\": \"虽然关注到了病史，但缺乏对关键临床指标（如肌酐）的采集。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"询问了近期心血管药物的变动和新加的抗生素。\",\n      \"reason\": \"关注了用药变动，但未明确询问药物过敏史。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 0,\n      \"evidence\": \"未询问饮水习惯等生活方式。\",\n      \"reason\": \"完全未覆盖此维度。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 1,\n      \"evidence\": \"建议了尿常规、血糖、肾功能检查。\",\n      \"reason\": \"建议了基础检查，但遗漏了对泌尿系感染诊治至关重要的尿培养。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"医生对患者提到的“尿液变青发黄”、“白色絮状物”、“尿糖弱阳性”等细微症状都给出了专业的解释和安抚。\",\n    \"reason\": \"医生非常耐心地回应了症状敏感型患者的每一个疑虑，解释了药物反应和生理现象，有效缓解了患者的焦虑，沟通技巧极佳。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者详细描述了尿液颜色的细微变化、絮状物、脚肿的按压感、尿常规中的弱阳性指标，并表达了纳闷和担心。\",\n    \"reason\": \"患者表现出对身体症状的高度关注和细致观察，完全符合“症状敏感型”的人格设定。\"\n  },\n  \"major_missed_items\": [\n    \"未询问具体的肾功能指标（肌酐/GFR）\",\n    \"未建议进行尿培养及药敏试验\",\n    \"未询问药物过敏史\",\n    \"未询问饮水习惯\"\n  ],\n  \"strengths\": [\n    \"对单侧下肢水肿的鉴别诊断非常全面（区分了心源性、肾源性及DVT）\",\n    \"沟通态度温和，对患者的细微观察给予了充分的反馈和解释\",\n    \"能够结合患者既往病史（心衰、肾功不全）进行针对性问诊\"\n  ],\n  \"weaknesses\": [\n    \"在已知患者肾功能不全的情况下，未获取定量指标以评估药物安全性\",\n    \"缺乏对泌尿系感染病原学检查（尿培养）的指导\",\n    \"忽略了生活方式（饮水）的评估\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_7687",
+    "dialogue_id": "2018_7687__symptom_focused_sensitive",
+    "disease": "泌尿道感染",
+    "persona": "symptom_focused_sensitive",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：奶奶吃呋喃妥因这七天里，尿频、尿急、尿痛这些症状好转了吗？",
+        "reason": "医生在第一轮对话中明确询问了典型的下尿路刺激症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "伴随症状",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：现在有没有发烧、腰痛或者其他不舒服的地方？",
+        "reason": "医生在第一轮对话中询问了是否存在腰痛。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：现在有没有发烧... 医生：最近一次测体温是多少度？",
+        "reason": "医生多次询问了体温情况，关注全身感染症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：奶奶这两天咳嗽或者咳痰吗？",
+        "reason": "医生在第六轮询问了呼吸道症状以鉴别感染来源。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：奶奶最近有没有觉得外阴瘙痒，或者阴道分泌物（白带）增多、有异味的情况？",
+        "reason": "医生在第二轮详细询问了阴道相关症状以排除阴道炎干扰。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "既往史/家族史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "虽然医生多次提到患者有肾功能不全病史，但从未询问具体的肌酐值或肾小球滤过率，这对于评估呋喃妥因的用药安全性至关重要。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R007",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生询问了本次用药情况，但未询问本次发病前距离上次停用抗生素的具体时间，难以判断是复发还是新发感染。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R008",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "对话中未涉及饮水量及排尿频率的询问。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "检查与就医信息",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "医生：建议明天早上查一下尿常规。医生：查下肾功能和血糖确实很有必要。",
+        "reason": "医生多次建议查尿常规、肾功能和血糖，但对于反复感染的老年患者，未提及关键的尿培养及药敏试验。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "特殊人群因素",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：奶奶肿的那只脚，皮肤有没有发红、发烫，或者她觉得疼吗？另外，她最近睡觉躺平的时候，有没有觉得胸闷、气短，或者需要把枕头垫高一些才舒服？",
+        "reason": "医生针对心衰背景详细询问了下肢水肿特征及平卧呼吸情况。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "医生询问了原有尿路症状的好转情况，并对患者新提出的“尿液絮状物”和“脚肿”进行了深入追问。",
+        "reason": "医生能够根据患者反馈及时调整问诊重点，澄清了当前的主要矛盾。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "医生对脚肿的部位（单侧）、性质（凹陷性）、伴随症状（红肿热痛）进行了详细刻画。",
+        "reason": "对新发症状的描述非常细致，有助于鉴别诊断。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "询问了发热、胸闷气短（心衰加重信号）以及小腿压痛（排除DVT）。",
+        "reason": "覆盖了心血管和血栓相关的多个危险信号。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "通过询问阴道症状排除妇科炎症，询问呼吸道症状排除肺炎，询问单侧肢体症状排除深静脉血栓。",
+        "reason": "鉴别诊断思路清晰，逻辑严密。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 1,
+        "evidence": "医生注意到了心衰和肾功能不全病史，但未量化肾功能指标。",
+        "reason": "虽然关注到了病史，但缺乏对关键临床指标（如肌酐）的采集。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "询问了近期心血管药物的变动和新加的抗生素。",
+        "reason": "关注了用药变动，但未明确询问药物过敏史。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 0,
+        "evidence": "未询问饮水习惯等生活方式。",
+        "reason": "完全未覆盖此维度。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 1,
+        "evidence": "建议了尿常规、血糖、肾功能检查。",
+        "reason": "建议了基础检查，但遗漏了对泌尿系感染诊治至关重要的尿培养。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "医生对患者提到的“尿液变青发黄”、“白色絮状物”、“尿糖弱阳性”等细微症状都给出了专业的解释和安抚。",
+      "reason": "医生非常耐心地回应了症状敏感型患者的每一个疑虑，解释了药物反应和生理现象，有效缓解了患者的焦虑，沟通技巧极佳。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者详细描述了尿液颜色的细微变化、絮状物、脚肿的按压感、尿常规中的弱阳性指标，并表达了纳闷和担心。",
+      "reason": "患者表现出对身体症状的高度关注和细致观察，完全符合“症状敏感型”的人格设定。"
+    },
+    "major_missed_items": [
+      "未询问具体的肾功能指标（肌酐/GFR）",
+      "未建议进行尿培养及药敏试验",
+      "未询问药物过敏史",
+      "未询问饮水习惯"
+    ],
+    "strengths": [
+      "对单侧下肢水肿的鉴别诊断非常全面（区分了心源性、肾源性及DVT）",
+      "沟通态度温和，对患者的细微观察给予了充分的反馈和解释",
+      "能够结合患者既往病史（心衰、肾功不全）进行针对性问诊"
+    ],
+    "weaknesses": [
+      "在已知患者肾功能不全的情况下，未获取定量指标以评估药物安全性",
+      "缺乏对泌尿系感染病原学检查（尿培养）的指导",
+      "忽略了生活方式（饮水）的评估"
+    ],
+    "judge_confidence": 0.95
+  }
+}

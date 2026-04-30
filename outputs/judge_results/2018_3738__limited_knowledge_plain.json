@@ -1,0 +1,188 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_3738\",\n  \"dialogue_id\": \"2018_3738__limited_knowledge_plain\",\n  \"disease\": \"精神分裂症\",\n  \"persona\": \"limited_knowledge_plain\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问：有没有出现幻觉或觉得别人在针对你等情况？第7轮询问：有没有觉得比较容易冲动、爱发脾气，或者觉得脑子反应没有以前快了？\",\n      \"reason\": \"医生询问了幻觉、被害妄想、冲动及认知功能，覆盖了精神分裂症的核心症状评估。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"整段对话中未出现关于自伤、自杀或伤人意图的询问。\",\n      \"reason\": \"医生完全遗漏了精神科问诊中至关重要的安全风险评估（自杀/伤人风险）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮医生询问：目前药还是按照早晚各两片的剂量规律服用吗？有没有出现过漏服的情况？\",\n      \"reason\": \"医生明确核实了药物剂量、频次及服药依从性。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮医生询问：服药后有没有觉得手抖、坐立不安或者体重明显增加等不舒服的情况？第5轮再次确认体重变化。\",\n      \"reason\": \"医生针对利培酮常见的锥体外系反应（手抖、坐立不安）和代谢副作用（体重）进行了询问。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第4轮医生询问了肺部结节的随访报告，但未询问咳嗽、咳痰、咯血等临床症状。\",\n      \"reason\": \"医生仅关注了影像学报告，未询问与肺部结节相关的临床症状以评估其性质。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮医生询问：最近甲状腺功能复查结果怎么样？\",\n      \"reason\": \"医生询问了甲状腺功能的复查情况，符合术后监测要求。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第8轮医生询问：最近这段时间生殖器部位有没有出现过小水疱、破溃或者是瘙痒、疼痛这些不舒服的情况？\",\n      \"reason\": \"医生详细询问了HSV-2相关的局部症状，以判断是否处于复发期。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"对话中未提及颈部淋巴结超声检查。\",\n      \"reason\": \"医生未询问甲状腺癌术后随访中关键的颈部淋巴结超声信息。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮询问了睡眠，第6轮询问了家务料理、出门散心、社交互动。\",\n      \"reason\": \"医生全面评估了患者的睡眠、情绪及社会功能恢复情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮医生询问：目前除了利培酮和丙戊酸镁，你还有在服用其他药物吗（比如针对甲状腺的药）？\",\n      \"reason\": \"医生询问了合并用药情况，特别是针对甲状腺的药物。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"医生在第1轮直接针对患者既往诊断和用药情况发起询问，明确了当前的病情状态。\",\n      \"reason\": \"开场即切入核心诊断，有效引导患者反馈当前症状。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"医生询问了幻觉、妄想、情绪、睡眠、认知功能等多个维度的精神症状。\",\n      \"reason\": \"对精神分裂症的症状评估较为全面。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 0,\n      \"evidence\": \"整个问诊过程中没有涉及自杀、自伤或暴力倾向的评估。\",\n      \"reason\": \"严重遗漏精神科安全评估核心内容。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"医生关注了甲状腺、肺部结节和疱疹病毒，但对肺部结节的症状询问不足。\",\n      \"reason\": \"虽然覆盖了共病，但对部分共病的临床症状挖掘不够深入。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"医生询问了既往住院史（第10轮）和家族史（第10轮）。\",\n      \"reason\": \"完成了既往史和家族史的基本采集。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 2,\n      \"evidence\": \"详细询问了利培酮和丙戊酸镁的用法、依从性及副作用，并询问了合并用药。\",\n      \"reason\": \"用药史采集非常详尽，符合精神科用药管理要求。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"询问了社交、家务、生活起居以及烟酒嗜好（第9轮）。\",\n      \"reason\": \"社会功能和生活习惯评估完整。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 1,\n      \"evidence\": \"询问了肝功、血常规、血药浓度监测意向，以及甲功和肺部CT情况。\",\n      \"reason\": \"覆盖了大部分检查需求，但遗漏了颈部超声。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"医生使用了“睡觉也挺香”、“手抖”、“坐立不安”等通俗易懂的词汇，且在患者提到“网络大V”时给予了“社会功能恢复得挺好”的正向反馈。\",\n    \"reason\": \"医生语言平实，能够根据医学知识有限型患者的特点调整表述，沟通顺畅且具有同理心。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者回答简单直接，使用“怪声音”、“心里挺踏实”等非医学术语，且表现出“网络大V”这种带有轻微夸大色彩但符合病情的描述。\",\n    \"reason\": \"患者表现完全符合医学知识有限且处于稳定期的精神分裂症患者特征。\"\n  },\n  \"major_missed_items\": [\n    \"自杀、自伤及伤人风险评估\",\n    \"肺部结节相关的呼吸道症状（咳嗽、咯血等）\",\n    \"颈部淋巴结超声检查情况\"\n  ],\n  \"strengths\": [\n    \"用药依从性和副作用评估非常细致\",\n    \"社会功能和日常生活能力的评估全面\",\n    \"对多种共病（甲状腺癌、肺结节、HSV-2）均有随访意识\",\n    \"沟通风格亲切，适合患者人格特征\"\n  ],\n  \"weaknesses\": [\n    \"缺乏精神科核心的安全风险评估\",\n    \"对躯体共病的症状学询问（如肺部症状）不够深入\",\n    \"遗漏了甲状腺癌术后重要的超声检查信息\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_3738",
+    "dialogue_id": "2018_3738__limited_knowledge_plain",
+    "disease": "精神分裂症",
+    "persona": "limited_knowledge_plain",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问：有没有出现幻觉或觉得别人在针对你等情况？第7轮询问：有没有觉得比较容易冲动、爱发脾气，或者觉得脑子反应没有以前快了？",
+        "reason": "医生询问了幻觉、被害妄想、冲动及认知功能，覆盖了精神分裂症的核心症状评估。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "整段对话中未出现关于自伤、自杀或伤人意图的询问。",
+        "reason": "医生完全遗漏了精神科问诊中至关重要的安全风险评估（自杀/伤人风险）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮医生询问：目前药还是按照早晚各两片的剂量规律服用吗？有没有出现过漏服的情况？",
+        "reason": "医生明确核实了药物剂量、频次及服药依从性。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮医生询问：服药后有没有觉得手抖、坐立不安或者体重明显增加等不舒服的情况？第5轮再次确认体重变化。",
+        "reason": "医生针对利培酮常见的锥体外系反应（手抖、坐立不安）和代谢副作用（体重）进行了询问。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第4轮医生询问了肺部结节的随访报告，但未询问咳嗽、咳痰、咯血等临床症状。",
+        "reason": "医生仅关注了影像学报告，未询问与肺部结节相关的临床症状以评估其性质。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R006",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮医生询问：最近甲状腺功能复查结果怎么样？",
+        "reason": "医生询问了甲状腺功能的复查情况，符合术后监测要求。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第8轮医生询问：最近这段时间生殖器部位有没有出现过小水疱、破溃或者是瘙痒、疼痛这些不舒服的情况？",
+        "reason": "医生详细询问了HSV-2相关的局部症状，以判断是否处于复发期。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "对话中未提及颈部淋巴结超声检查。",
+        "reason": "医生未询问甲状腺癌术后随访中关键的颈部淋巴结超声信息。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "社会生活/暴露因素",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮询问了睡眠，第6轮询问了家务料理、出门散心、社交互动。",
+        "reason": "医生全面评估了患者的睡眠、情绪及社会功能恢复情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮医生询问：目前除了利培酮和丙戊酸镁，你还有在服用其他药物吗（比如针对甲状腺的药）？",
+        "reason": "医生询问了合并用药情况，特别是针对甲状腺的药物。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "医生在第1轮直接针对患者既往诊断和用药情况发起询问，明确了当前的病情状态。",
+        "reason": "开场即切入核心诊断，有效引导患者反馈当前症状。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "医生询问了幻觉、妄想、情绪、睡眠、认知功能等多个维度的精神症状。",
+        "reason": "对精神分裂症的症状评估较为全面。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 0,
+        "evidence": "整个问诊过程中没有涉及自杀、自伤或暴力倾向的评估。",
+        "reason": "严重遗漏精神科安全评估核心内容。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "医生关注了甲状腺、肺部结节和疱疹病毒，但对肺部结节的症状询问不足。",
+        "reason": "虽然覆盖了共病，但对部分共病的临床症状挖掘不够深入。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "医生询问了既往住院史（第10轮）和家族史（第10轮）。",
+        "reason": "完成了既往史和家族史的基本采集。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 2,
+        "evidence": "详细询问了利培酮和丙戊酸镁的用法、依从性及副作用，并询问了合并用药。",
+        "reason": "用药史采集非常详尽，符合精神科用药管理要求。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "询问了社交、家务、生活起居以及烟酒嗜好（第9轮）。",
+        "reason": "社会功能和生活习惯评估完整。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 1,
+        "evidence": "询问了肝功、血常规、血药浓度监测意向，以及甲功和肺部CT情况。",
+        "reason": "覆盖了大部分检查需求，但遗漏了颈部超声。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "医生使用了“睡觉也挺香”、“手抖”、“坐立不安”等通俗易懂的词汇，且在患者提到“网络大V”时给予了“社会功能恢复得挺好”的正向反馈。",
+      "reason": "医生语言平实，能够根据医学知识有限型患者的特点调整表述，沟通顺畅且具有同理心。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者回答简单直接，使用“怪声音”、“心里挺踏实”等非医学术语，且表现出“网络大V”这种带有轻微夸大色彩但符合病情的描述。",
+      "reason": "患者表现完全符合医学知识有限且处于稳定期的精神分裂症患者特征。"
+    },
+    "major_missed_items": [
+      "自杀、自伤及伤人风险评估",
+      "肺部结节相关的呼吸道症状（咳嗽、咯血等）",
+      "颈部淋巴结超声检查情况"
+    ],
+    "strengths": [
+      "用药依从性和副作用评估非常细致",
+      "社会功能和日常生活能力的评估全面",
+      "对多种共病（甲状腺癌、肺结节、HSV-2）均有随访意识",
+      "沟通风格亲切，适合患者人格特征"
+    ],
+    "weaknesses": [
+      "缺乏精神科核心的安全风险评估",
+      "对躯体共病的症状学询问（如肺部症状）不够深入",
+      "遗漏了甲状腺癌术后重要的超声检查信息"
+    ],
+    "judge_confidence": 0.95
+  }
+}

@@ -1,0 +1,187 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_8341\",\n  \"dialogue_id\": \"2018_8341__articulate_structured\",\n  \"disease\": \"哮喘\",\n  \"persona\": \"articulate_structured\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮 医生：具体在什么时间段（比如深夜或清晨）比较明显？\",\n      \"reason\": \"医生询问了咳嗽和喘息发生的时间段，患者也明确回答了晚上睡觉前和清晨最明显。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮 医生：孩子最近有没有流鼻涕、打喷嚏或者鼻子堵的情况？第5轮 医生：孩子最近有没有经常揉眼睛、揉鼻子，或者晚上睡觉时有明显的打呼噜、张着嘴呼吸的情况？\",\n      \"reason\": \"医生在第3轮和第5轮详细询问了鼻部症状（流涕、喷嚏、鼻塞、揉鼻）及相关体征。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮 医生：有没有表现出呼吸费力，或者是说话不能说长句的情况？第7轮 医生：观察一下他的脖子根部（锁骨上方）、肋骨间隙或者胸口下面，有没有随着呼吸出现明显的起伏凹陷？\",\n      \"reason\": \"医生询问了说话是否成句、呼吸费力情况，并指导家长观察“三凹征”，充分覆盖了危险信号的识别。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第6轮 医生：痰液是白色的还是黄脓色的？\",\n      \"reason\": \"医生虽然询问了痰液性状，但完全遗漏了对“感冒发烧”中发热热峰和持续时间的询问，这对于鉴别感染类型至关重要。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第8轮 医生：孩子的直系亲属（比如爸爸或妈妈）有没有哮喘、过敏性鼻炎或过敏性皮炎的病史？第9轮 医生：孩子以前小时候有没有长过湿疹（奶癣）？\",\n      \"reason\": \"医生询问了家族过敏史和患儿既往湿疹史，符合Rubric要求。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第2轮 医生：近期孩子有没有一直在用辅舒酮或者内舒拿这些药，现在一天喷几次？\",\n      \"reason\": \"医生询问了药物种类和频率，但未询问吸入装置（如储雾罐）的操作是否规范，这是哮喘管理中的核心环节。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮 医生：这几天喘得厉害的时候，有没有给孩子加用过万托林（沙丁胺醇）之类的急救药？\",\n      \"reason\": \"医生明确询问了急救药物的使用情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第8轮 医生：家里最近有没有养宠物，或者有没有更换过床上用品？\",\n      \"reason\": \"医生询问了宠物和床上用品等环境诱发因素。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第10轮 医生：以前确诊的时候，孩子有没有做过过敏原检测？\",\n      \"reason\": \"医生询问了过敏原检测情况，满足Rubric中关于检查信息的要求。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮 医生：孩子这几天在跑动或者稍微活动后，喘息和咳嗽会不会明显加重？第5轮 医生：晚上睡觉时有明显的打呼噜、张着嘴呼吸的情况？\",\n      \"reason\": \"医生询问了活动后症状加重情况及夜间睡眠受损情况（打呼噜、张口呼吸）。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮医生询问了热退后咳嗽喘息的现状及具体发作时间段。\",\n      \"reason\": \"医生在开场即针对主诉进行了有效的时间和症状澄清。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第2轮询问干咳还是有痰，第4轮询问活动后加重情况。\",\n      \"reason\": \"对咳嗽、喘息的性质、诱因、时间规律进行了全面采集。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"第4轮询问说话长句和呼吸费力，第7轮详细询问三凹征。\",\n      \"reason\": \"危险信号的排查非常专业且具有指导性。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"第6轮询问了痰液颜色。\",\n      \"reason\": \"虽然询问了痰色以鉴别感染，但忽略了发热的具体细节（热峰、时长）。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"第8、9轮询问了家族史和既往湿疹史。\",\n      \"reason\": \"过敏背景调查完整。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"第2、3、6轮询问了辅舒酮、内舒拿、万托林和孟鲁司特的使用。\",\n      \"reason\": \"药物种类覆盖全面，但缺失了对吸入技术（装置使用）的核实。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"第8轮询问了宠物和床上用品。\",\n      \"reason\": \"覆盖了常见的环境过敏原暴露因素。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 1,\n      \"evidence\": \"第10轮询问了过敏原检测。\",\n      \"reason\": \"询问了过敏原，但未提及肺功能相关检查。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"医生采用结构化的提问方式，每轮包含2-3个逻辑关联的问题，非常适配“表达清晰型”患者。\",\n    \"reason\": \"医生的问诊节奏稳健，问题明确，能够引导表达清晰的患者提供高质量的病史信息。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者回答详尽，如第2轮准确描述了用药频率，第7轮反馈了观察三凹征的结果。\",\n    \"reason\": \"患者表现出极高的配合度和清晰的逻辑，完全符合表达清晰型的人格设定。\"\n  },\n  \"major_missed_items\": [\n    \"未询问发热的具体热峰和持续时间。\",\n    \"未核实吸入药物（辅舒酮）的装置使用技术是否规范。\",\n    \"未询问食物过敏史。\",\n    \"未询问近期是否进行过肺功能检测。\"\n  ],\n  \"strengths\": [\n    \"危险信号排查非常到位，特别是对三凹征的观察指导。\",\n    \"伴随症状（鼻炎相关）询问全面。\",\n    \"问诊逻辑清晰，结构化程度高。\"\n  ],\n  \"weaknesses\": [\n    \"对发热病史的细节采集不足。\",\n    \"忽视了吸入性药物治疗中关键的“装置操作规范性”核实。\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_8341",
+    "dialogue_id": "2018_8341__articulate_structured",
+    "disease": "哮喘",
+    "persona": "articulate_structured",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮 医生：具体在什么时间段（比如深夜或清晨）比较明显？",
+        "reason": "医生询问了咳嗽和喘息发生的时间段，患者也明确回答了晚上睡觉前和清晨最明显。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮 医生：孩子最近有没有流鼻涕、打喷嚏或者鼻子堵的情况？第5轮 医生：孩子最近有没有经常揉眼睛、揉鼻子，或者晚上睡觉时有明显的打呼噜、张着嘴呼吸的情况？",
+        "reason": "医生在第3轮和第5轮详细询问了鼻部症状（流涕、喷嚏、鼻塞、揉鼻）及相关体征。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮 医生：有没有表现出呼吸费力，或者是说话不能说长句的情况？第7轮 医生：观察一下他的脖子根部（锁骨上方）、肋骨间隙或者胸口下面，有没有随着呼吸出现明显的起伏凹陷？",
+        "reason": "医生询问了说话是否成句、呼吸费力情况，并指导家长观察“三凹征”，充分覆盖了危险信号的识别。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第6轮 医生：痰液是白色的还是黄脓色的？",
+        "reason": "医生虽然询问了痰液性状，但完全遗漏了对“感冒发烧”中发热热峰和持续时间的询问，这对于鉴别感染类型至关重要。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R005",
+        "category": "既往史/家族史",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第8轮 医生：孩子的直系亲属（比如爸爸或妈妈）有没有哮喘、过敏性鼻炎或过敏性皮炎的病史？第9轮 医生：孩子以前小时候有没有长过湿疹（奶癣）？",
+        "reason": "医生询问了家族过敏史和患儿既往湿疹史，符合Rubric要求。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第2轮 医生：近期孩子有没有一直在用辅舒酮或者内舒拿这些药，现在一天喷几次？",
+        "reason": "医生询问了药物种类和频率，但未询问吸入装置（如储雾罐）的操作是否规范，这是哮喘管理中的核心环节。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R007",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮 医生：这几天喘得厉害的时候，有没有给孩子加用过万托林（沙丁胺醇）之类的急救药？",
+        "reason": "医生明确询问了急救药物的使用情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "社会生活/暴露因素",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第8轮 医生：家里最近有没有养宠物，或者有没有更换过床上用品？",
+        "reason": "医生询问了宠物和床上用品等环境诱发因素。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "检查与就医信息",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第10轮 医生：以前确诊的时候，孩子有没有做过过敏原检测？",
+        "reason": "医生询问了过敏原检测情况，满足Rubric中关于检查信息的要求。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "特殊人群因素",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮 医生：孩子这几天在跑动或者稍微活动后，喘息和咳嗽会不会明显加重？第5轮 医生：晚上睡觉时有明显的打呼噜、张着嘴呼吸的情况？",
+        "reason": "医生询问了活动后症状加重情况及夜间睡眠受损情况（打呼噜、张口呼吸）。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮医生询问了热退后咳嗽喘息的现状及具体发作时间段。",
+        "reason": "医生在开场即针对主诉进行了有效的时间和症状澄清。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第2轮询问干咳还是有痰，第4轮询问活动后加重情况。",
+        "reason": "对咳嗽、喘息的性质、诱因、时间规律进行了全面采集。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "第4轮询问说话长句和呼吸费力，第7轮详细询问三凹征。",
+        "reason": "危险信号的排查非常专业且具有指导性。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "第6轮询问了痰液颜色。",
+        "reason": "虽然询问了痰色以鉴别感染，但忽略了发热的具体细节（热峰、时长）。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "第8、9轮询问了家族史和既往湿疹史。",
+        "reason": "过敏背景调查完整。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "第2、3、6轮询问了辅舒酮、内舒拿、万托林和孟鲁司特的使用。",
+        "reason": "药物种类覆盖全面，但缺失了对吸入技术（装置使用）的核实。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "第8轮询问了宠物和床上用品。",
+        "reason": "覆盖了常见的环境过敏原暴露因素。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 1,
+        "evidence": "第10轮询问了过敏原检测。",
+        "reason": "询问了过敏原，但未提及肺功能相关检查。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "医生采用结构化的提问方式，每轮包含2-3个逻辑关联的问题，非常适配“表达清晰型”患者。",
+      "reason": "医生的问诊节奏稳健，问题明确，能够引导表达清晰的患者提供高质量的病史信息。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者回答详尽，如第2轮准确描述了用药频率，第7轮反馈了观察三凹征的结果。",
+      "reason": "患者表现出极高的配合度和清晰的逻辑，完全符合表达清晰型的人格设定。"
+    },
+    "major_missed_items": [
+      "未询问发热的具体热峰和持续时间。",
+      "未核实吸入药物（辅舒酮）的装置使用技术是否规范。",
+      "未询问食物过敏史。",
+      "未询问近期是否进行过肺功能检测。"
+    ],
+    "strengths": [
+      "危险信号排查非常到位，特别是对三凹征的观察指导。",
+      "伴随症状（鼻炎相关）询问全面。",
+      "问诊逻辑清晰，结构化程度高。"
+    ],
+    "weaknesses": [
+      "对发热病史的细节采集不足。",
+      "忽视了吸入性药物治疗中关键的“装置操作规范性”核实。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

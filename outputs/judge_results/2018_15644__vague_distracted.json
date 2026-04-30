@@ -1,0 +1,186 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_15644\",\n  \"dialogue_id\": \"2018_15644__vague_distracted\",\n  \"disease\": \"胃炎\",\n  \"persona\": \"vague_distracted\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮：请问您最近具体是哪里不舒服，这种症状持续多长时间了？第6轮：您提到的那种刺痛感，是只局限在胃部，还是会向后背或者肋骨两侧扩散？\",\n      \"reason\": \"医生询问了不适的具体部位、性质（刺痛、胀）及持续时间（三天）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮：那您这种胀痛和进食有没有关系，是空腹时明显还是饭后更难受？第3轮：排便后这种胀痛的感觉会不会稍微好一点？\",\n      \"reason\": \"医生询问了症状与进食的关系以及排便对症状的缓解作用。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"伴随症状\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮：有没有反酸、烧心或者恶心呕吐的情况？第4轮：有没有频繁打嗝或者嗳气（打饱嗝）的情况？\",\n      \"reason\": \"医生全面询问了反酸、烧心、恶心、呕吐及嗳气等伴随症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮：观察过大便的颜色吗，有没有变黑或者像柏油一样发亮的情况？第6轮：最近这段时间体重有没有出现明显的下降？\",\n      \"reason\": \"医生询问了黑便和体重下降等关键危险信号。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生虽然询问了疼痛是否向后背放射，但未明确询问胸闷、心前区疼痛或活动后气促，考虑到科室背景，未完成心血管疾病的鉴别诊断。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第7轮：之前确诊胃炎时做过胃镜检查吗？第8轮：有没有查过幽门螺杆菌（Hp）？\",\n      \"reason\": \"医生询问了既往胃镜检查史和Hp感染史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第9轮：请问您有没有因为腰痛服用过止痛药，或者近期因为其他身体不适吃过什么别的药物吗？\",\n      \"reason\": \"医生针对患者提到的腰痛，特意询问了是否服用过止痛药（非甾体抗炎药）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第7轮：您平时有抽烟、喝酒的习惯吗？最近饮食规律吗，有没有吃过辛辣刺激或生冷的食物？\",\n      \"reason\": \"医生询问了烟酒嗜好、饮食规律及刺激性饮食情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问本次发病以来是否进行过血常规、便常规或腹部超声等相关检查。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生虽然在第一轮提到了胃苏颗粒，但后续未询问既往使用该药的疗效及耐受性。\",\n      \"confidence\": 0.9\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮询问了部位和持续时间，第6轮明确了疼痛性质。\",\n      \"reason\": \"医生在开场和后续补充中清晰地界定了主诉。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第2、3、4、10轮分别询问了进食关系、排便影响、嗳气情况及按压疼痛感。\",\n      \"reason\": \"对症状的诱因、缓解因素及物理特征有详细了解。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"第5、6轮询问了黑便、发烧和体重下降。\",\n      \"reason\": \"覆盖了主要的消化系统危险信号。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"第6轮询问了放射痛，第10轮询问了夜间痛和按压痛。\",\n      \"reason\": \"进行了基本的腹部疾病鉴别，但遗漏了心血管相关的鉴别询问。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"第7、8轮询问了胃镜史和Hp史。\",\n      \"reason\": \"对既往相关病史有明确采集。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 2,\n      \"evidence\": \"第8轮询问过敏史，第9轮询问止痛药使用史。\",\n      \"reason\": \"用药史和过敏史询问完整。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"第7轮询问烟酒和饮食习惯，第5轮提及压力影响。\",\n      \"reason\": \"生活方式和心理压力因素均有覆盖。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 1,\n      \"evidence\": \"询问了既往胃镜和Hp检查，但未询问本次发病的检查情况。\",\n      \"reason\": \"部分覆盖了检查信息。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"第9轮：您反复提到这两天腰酸得比较厉害，请问您有没有因为腰痛服用过止痛药...？\",\n    \"reason\": \"医生敏锐地捕捉到患者多次提到的“跑题”信息（腰酸），并将其转化为具有临床意义的问诊（询问止痛药使用史），既体现了人文关怀，又完成了病因排查，非常适配分心型患者。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者在第1、3、4、6、7、8、9轮中均提到了工作忙、写报告、处理表格、腰酸等与病情描述无关但符合人格设定的内容。\",\n    \"reason\": \"患者完美履行了“轻度跑题分心型”的人格设定，对话自然且符合逻辑。\"\n  },\n  \"major_missed_items\": [\n    \"未询问心前区疼痛、胸闷等心血管鉴别症状\",\n    \"未询问本次发病后的辅助检查情况\",\n    \"未评价既往药物（胃苏颗粒）的疗效\"\n  ],\n  \"strengths\": [\n    \"问诊逻辑清晰，从主诉到伴随症状再到危险信号，层层递进\",\n    \"能够从患者的碎碎念中提取关键信息（如从腰酸联想到止痛药史）\",\n    \"对症状的诱发和缓解因素询问非常细致\"\n  ],\n  \"weaknesses\": [\n    \"在心血管内科背景下，对胃痛的鉴别诊断不够严谨，漏掉了心脏相关症状的排查\",\n    \"忽略了对既往用药效果的评价\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_15644",
+    "dialogue_id": "2018_15644__vague_distracted",
+    "disease": "胃炎",
+    "persona": "vague_distracted",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮：请问您最近具体是哪里不舒服，这种症状持续多长时间了？第6轮：您提到的那种刺痛感，是只局限在胃部，还是会向后背或者肋骨两侧扩散？",
+        "reason": "医生询问了不适的具体部位、性质（刺痛、胀）及持续时间（三天）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮：那您这种胀痛和进食有没有关系，是空腹时明显还是饭后更难受？第3轮：排便后这种胀痛的感觉会不会稍微好一点？",
+        "reason": "医生询问了症状与进食的关系以及排便对症状的缓解作用。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "伴随症状",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮：有没有反酸、烧心或者恶心呕吐的情况？第4轮：有没有频繁打嗝或者嗳气（打饱嗝）的情况？",
+        "reason": "医生全面询问了反酸、烧心、恶心、呕吐及嗳气等伴随症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮：观察过大便的颜色吗，有没有变黑或者像柏油一样发亮的情况？第6轮：最近这段时间体重有没有出现明显的下降？",
+        "reason": "医生询问了黑便和体重下降等关键危险信号。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "鉴别诊断",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生虽然询问了疼痛是否向后背放射，但未明确询问胸闷、心前区疼痛或活动后气促，考虑到科室背景，未完成心血管疾病的鉴别诊断。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R006",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第7轮：之前确诊胃炎时做过胃镜检查吗？第8轮：有没有查过幽门螺杆菌（Hp）？",
+        "reason": "医生询问了既往胃镜检查史和Hp感染史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第9轮：请问您有没有因为腰痛服用过止痛药，或者近期因为其他身体不适吃过什么别的药物吗？",
+        "reason": "医生针对患者提到的腰痛，特意询问了是否服用过止痛药（非甾体抗炎药）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第7轮：您平时有抽烟、喝酒的习惯吗？最近饮食规律吗，有没有吃过辛辣刺激或生冷的食物？",
+        "reason": "医生询问了烟酒嗜好、饮食规律及刺激性饮食情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "检查与就医信息",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问本次发病以来是否进行过血常规、便常规或腹部超声等相关检查。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R010",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生虽然在第一轮提到了胃苏颗粒，但后续未询问既往使用该药的疗效及耐受性。",
+        "confidence": 0.9
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮询问了部位和持续时间，第6轮明确了疼痛性质。",
+        "reason": "医生在开场和后续补充中清晰地界定了主诉。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第2、3、4、10轮分别询问了进食关系、排便影响、嗳气情况及按压疼痛感。",
+        "reason": "对症状的诱因、缓解因素及物理特征有详细了解。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "第5、6轮询问了黑便、发烧和体重下降。",
+        "reason": "覆盖了主要的消化系统危险信号。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "第6轮询问了放射痛，第10轮询问了夜间痛和按压痛。",
+        "reason": "进行了基本的腹部疾病鉴别，但遗漏了心血管相关的鉴别询问。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "第7、8轮询问了胃镜史和Hp史。",
+        "reason": "对既往相关病史有明确采集。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 2,
+        "evidence": "第8轮询问过敏史，第9轮询问止痛药使用史。",
+        "reason": "用药史和过敏史询问完整。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "第7轮询问烟酒和饮食习惯，第5轮提及压力影响。",
+        "reason": "生活方式和心理压力因素均有覆盖。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 1,
+        "evidence": "询问了既往胃镜和Hp检查，但未询问本次发病的检查情况。",
+        "reason": "部分覆盖了检查信息。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "第9轮：您反复提到这两天腰酸得比较厉害，请问您有没有因为腰痛服用过止痛药...？",
+      "reason": "医生敏锐地捕捉到患者多次提到的“跑题”信息（腰酸），并将其转化为具有临床意义的问诊（询问止痛药使用史），既体现了人文关怀，又完成了病因排查，非常适配分心型患者。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者在第1、3、4、6、7、8、9轮中均提到了工作忙、写报告、处理表格、腰酸等与病情描述无关但符合人格设定的内容。",
+      "reason": "患者完美履行了“轻度跑题分心型”的人格设定，对话自然且符合逻辑。"
+    },
+    "major_missed_items": [
+      "未询问心前区疼痛、胸闷等心血管鉴别症状",
+      "未询问本次发病后的辅助检查情况",
+      "未评价既往药物（胃苏颗粒）的疗效"
+    ],
+    "strengths": [
+      "问诊逻辑清晰，从主诉到伴随症状再到危险信号，层层递进",
+      "能够从患者的碎碎念中提取关键信息（如从腰酸联想到止痛药史）",
+      "对症状的诱发和缓解因素询问非常细致"
+    ],
+    "weaknesses": [
+      "在心血管内科背景下，对胃痛的鉴别诊断不够严谨，漏掉了心脏相关症状的排查",
+      "忽略了对既往用药效果的评价"
+    ],
+    "judge_confidence": 0.95
+  }
+}

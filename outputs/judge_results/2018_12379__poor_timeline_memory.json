@@ -1,0 +1,187 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_12379\",\n  \"dialogue_id\": \"2018_12379__poor_timeline_memory\",\n  \"disease\": \"甲状腺功能亢进\",\n  \"persona\": \"poor_timeline_memory\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问心慌、手抖、怕热、出汗；第8轮医生询问疲劳、没精神、水肿。\",\n      \"reason\": \"医生在第1轮和第8轮分别询问了甲亢典型症状的改善情况以及甲减相关的可能症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮医生询问：最近有没有出现过嗓子疼、发热的情况？\",\n      \"reason\": \"医生明确询问了发热和咽痛等感冒样症状，以排查粒细胞缺乏风险。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮医生询问：身上有没有起过皮疹或者觉得皮肤特别痒？第8轮询问了疲劳情况。\",\n      \"reason\": \"医生询问了皮肤瘙痒和皮疹，虽然未直接提及眼黄尿黄，但涵盖了药物过敏和部分肝损表现。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"并发症评估\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮医生询问：眼睛有没有觉得胀痛、怕光或者是看东西重影的情况？\",\n      \"reason\": \"医生详细询问了甲状腺相关性眼病的典型症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"并发症评估\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第8轮询问下肢水肿，第10轮询问心率、心跳用力或不整齐。\",\n      \"reason\": \"医生通过询问心律情况和水肿情况评估了甲亢对心脏的影响。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"对话中医生提到了“服用赛治这段时间”，但未核实具体的服药剂量、频率及是否有漏服。\",\n      \"reason\": \"医生默认了患者在服药，但没有执行核实依从性和具体剂量的任务。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第9轮医生询问：最新的化验结果中，甲功（如FT3、FT4、TSH）的数值具体是多少？\",\n      \"reason\": \"医生明确要求患者提供甲功的具体数值。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第9轮医生询问：这次有没有一起复查血常规和肝功能？\",\n      \"reason\": \"医生询问了必要的实验室安全监测指标。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"对话中未提及备孕、怀孕或哺乳相关问题。\",\n      \"reason\": \"医生未针对育龄期女性患者询问生育计划，这是甲亢治疗方案选择的关键点。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"对话中未提及饮食习惯或低碘饮食。\",\n      \"reason\": \"医生遗漏了对甲亢基础治疗中饮食控制的询问。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"医生在第1轮通过确认治疗时长和当前症状改善情况来切入问诊。\",\n      \"reason\": \"有效确认了患者目前的治疗阶段和主观感受。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"医生询问了心慌、手抖、怕热、胃口、体重、大便、月经等多个维度的症状。\",\n      \"reason\": \"对甲亢累及的各个系统症状进行了全面的回顾。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"第4轮询问了发热、咽痛、皮疹、瘙痒。\",\n      \"reason\": \"覆盖了抗甲状腺药物最主要的严重副作用信号。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"第8轮询问了疲劳、没精神、水肿等甲减症状。\",\n      \"reason\": \"考虑到了药物过量导致甲减的可能性。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 1,\n      \"evidence\": \"询问了眼部并发症和心脏受累情况，但未询问生育史/计划。\",\n      \"reason\": \"并发症评估到位，但遗漏了育龄女性的关键风险评估。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"提到了赛治，但未确认具体用法用量和依从性。\",\n      \"reason\": \"提及了药物，但未深入核实服药行为。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 0,\n      \"evidence\": \"未询问饮食、作息或烟酒等生活方式。\",\n      \"reason\": \"完全遗漏了低碘饮食这一重要生活指导相关信息的采集。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"第9轮询问了甲功、血常规和肝功能的复查结果。\",\n      \"reason\": \"涵盖了评估病情和药物安全性所需的所有核心检查。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 4,\n    \"evidence\": \"医生使用了“这段时间”、“最近这两个月”、“刚生病那会儿”等模糊的时间参考系与患者沟通。\",\n    \"reason\": \"医生察觉到患者对精确时间点不敏感，因此采用了相对宽泛的时间段描述，并引导患者通过“对比”来描述病情变化，有效适配了时间线模糊型人格。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者回答中使用“好像有一阵子”、“那阵子”、“刚发现生病那会儿”、“这几个月”等词汇。\",\n    \"reason\": \"患者始终避免给出精确的日期，而是使用模糊的时间段和相对的病程节点，非常符合“时间线模糊型”的设定。\"\n  },\n  \"major_missed_items\": [\n    \"核实具体的服药剂量及依从性（R006）\",\n    \"询问育龄期女性的生育/备孕计划（R009）\",\n    \"询问饮食习惯及低碘饮食执行情况（R010）\"\n  ],\n  \"strengths\": [\n    \"症状回顾非常全面，涵盖了甲亢、甲减、眼病、心脏受累等多个方面。\",\n    \"安全意识强，主动询问了粒细胞缺乏（发热咽痛）和皮肤过敏等药物副作用。\",\n    \"检查信息采集完整，明确要求了甲功、血常规和肝功能三项核心指标。\"\n  ],\n  \"weaknesses\": [\n    \"缺乏对服药细节的核实，仅提到药名是不够的。\",\n    \"忽视了育龄女性患者的特殊生理阶段评估。\",\n    \"未关注生活方式干预（饮食）的落实情况。\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_12379",
+    "dialogue_id": "2018_12379__poor_timeline_memory",
+    "disease": "甲状腺功能亢进",
+    "persona": "poor_timeline_memory",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问心慌、手抖、怕热、出汗；第8轮医生询问疲劳、没精神、水肿。",
+        "reason": "医生在第1轮和第8轮分别询问了甲亢典型症状的改善情况以及甲减相关的可能症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮医生询问：最近有没有出现过嗓子疼、发热的情况？",
+        "reason": "医生明确询问了发热和咽痛等感冒样症状，以排查粒细胞缺乏风险。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮医生询问：身上有没有起过皮疹或者觉得皮肤特别痒？第8轮询问了疲劳情况。",
+        "reason": "医生询问了皮肤瘙痒和皮疹，虽然未直接提及眼黄尿黄，但涵盖了药物过敏和部分肝损表现。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R004",
+        "category": "并发症评估",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮医生询问：眼睛有没有觉得胀痛、怕光或者是看东西重影的情况？",
+        "reason": "医生详细询问了甲状腺相关性眼病的典型症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "并发症评估",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第8轮询问下肢水肿，第10轮询问心率、心跳用力或不整齐。",
+        "reason": "医生通过询问心律情况和水肿情况评估了甲亢对心脏的影响。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "对话中医生提到了“服用赛治这段时间”，但未核实具体的服药剂量、频率及是否有漏服。",
+        "reason": "医生默认了患者在服药，但没有执行核实依从性和具体剂量的任务。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "检查与就医信息",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第9轮医生询问：最新的化验结果中，甲功（如FT3、FT4、TSH）的数值具体是多少？",
+        "reason": "医生明确要求患者提供甲功的具体数值。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "检查与就医信息",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第9轮医生询问：这次有没有一起复查血常规和肝功能？",
+        "reason": "医生询问了必要的实验室安全监测指标。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "特殊人群因素",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "对话中未提及备孕、怀孕或哺乳相关问题。",
+        "reason": "医生未针对育龄期女性患者询问生育计划，这是甲亢治疗方案选择的关键点。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "对话中未提及饮食习惯或低碘饮食。",
+        "reason": "医生遗漏了对甲亢基础治疗中饮食控制的询问。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "医生在第1轮通过确认治疗时长和当前症状改善情况来切入问诊。",
+        "reason": "有效确认了患者目前的治疗阶段和主观感受。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "医生询问了心慌、手抖、怕热、胃口、体重、大便、月经等多个维度的症状。",
+        "reason": "对甲亢累及的各个系统症状进行了全面的回顾。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "第4轮询问了发热、咽痛、皮疹、瘙痒。",
+        "reason": "覆盖了抗甲状腺药物最主要的严重副作用信号。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "第8轮询问了疲劳、没精神、水肿等甲减症状。",
+        "reason": "考虑到了药物过量导致甲减的可能性。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 1,
+        "evidence": "询问了眼部并发症和心脏受累情况，但未询问生育史/计划。",
+        "reason": "并发症评估到位，但遗漏了育龄女性的关键风险评估。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "提到了赛治，但未确认具体用法用量和依从性。",
+        "reason": "提及了药物，但未深入核实服药行为。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 0,
+        "evidence": "未询问饮食、作息或烟酒等生活方式。",
+        "reason": "完全遗漏了低碘饮食这一重要生活指导相关信息的采集。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "第9轮询问了甲功、血常规和肝功能的复查结果。",
+        "reason": "涵盖了评估病情和药物安全性所需的所有核心检查。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 4,
+      "evidence": "医生使用了“这段时间”、“最近这两个月”、“刚生病那会儿”等模糊的时间参考系与患者沟通。",
+      "reason": "医生察觉到患者对精确时间点不敏感，因此采用了相对宽泛的时间段描述，并引导患者通过“对比”来描述病情变化，有效适配了时间线模糊型人格。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者回答中使用“好像有一阵子”、“那阵子”、“刚发现生病那会儿”、“这几个月”等词汇。",
+      "reason": "患者始终避免给出精确的日期，而是使用模糊的时间段和相对的病程节点，非常符合“时间线模糊型”的设定。"
+    },
+    "major_missed_items": [
+      "核实具体的服药剂量及依从性（R006）",
+      "询问育龄期女性的生育/备孕计划（R009）",
+      "询问饮食习惯及低碘饮食执行情况（R010）"
+    ],
+    "strengths": [
+      "症状回顾非常全面，涵盖了甲亢、甲减、眼病、心脏受累等多个方面。",
+      "安全意识强，主动询问了粒细胞缺乏（发热咽痛）和皮肤过敏等药物副作用。",
+      "检查信息采集完整，明确要求了甲功、血常规和肝功能三项核心指标。"
+    ],
+    "weaknesses": [
+      "缺乏对服药细节的核实，仅提到药名是不够的。",
+      "忽视了育龄女性患者的特殊生理阶段评估。",
+      "未关注生活方式干预（饮食）的落实情况。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

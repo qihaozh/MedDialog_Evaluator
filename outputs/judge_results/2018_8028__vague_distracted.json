@@ -1,0 +1,184 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_8028\",\n  \"dialogue_id\": \"2018_8028__vague_distracted\",\n  \"disease\": \"甲状腺结节\",\n  \"persona\": \"vague_distracted\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮，医生问：脖子有没有明显的压迫感、疼痛，或者吞咽不顺、声音嘶哑的情况？\",\n      \"reason\": \"医生明确询问了颈部压迫感。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮，医生问：或者吞咽不顺、声音嘶哑的情况？\",\n      \"reason\": \"医生询问了声音嘶哑和吞咽不顺等危险信号。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮，医生问：比如心慌、手抖、多汗... 第4轮，医生问：这段时间你的体重有没有出现明显的波动？\",\n      \"reason\": \"医生询问了甲亢/甲减相关的代谢症状及体重变化。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮，医生问：脖子有没有明显的压迫感、疼痛\",\n      \"reason\": \"医生询问了颈部疼痛情况，有助于鉴别亚甲炎。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮，医生问：或者胃肠道方面有没有因为吃药感到不适？\",\n      \"reason\": \"医生在续药前评估了平消胶囊的胃肠道耐受性。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮，医生问：另外，家里人有没有甲状腺结节或甲状腺功能方面的问题？\",\n      \"reason\": \"医生询问了家族甲状腺病史，虽然未特指癌症，但已覆盖核心风险评估。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第8轮，医生问：你小时候或者以前，脖子这个部位有没有接受过放射性治疗，或者因为其他原因频繁照过X光？\",\n      \"reason\": \"医生明确询问了头颈部放射线暴露史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第7轮，医生问：有没有提到血流信号或者钙化之类的情况？第8轮，医生问：有没有提到颈部淋巴结的情况？\",\n      \"reason\": \"医生详细核实了B超报告中的恶性风险特征（血流、钙化、淋巴结）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮，医生问：另外在饮食方面，比如海带、紫菜、海鲜等含碘量高的食物，你平时吃得频繁吗？\",\n      \"reason\": \"医生询问了碘摄入情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生询问了月经情况，但未询问是否有备孕计划或已怀孕，这对于甲状腺疾病管理至关重要。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮医生询问主观感受及结节相关压迫症状。\",\n      \"reason\": \"医生在开篇即对患者的主诉（结节缩小后的主观感受）进行了多维度的澄清。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第1、2、4轮询问了压迫感、疼痛、代谢症状及体重变化。\",\n      \"reason\": \"对症状的性质、伴随情况进行了全面采集。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"第1轮询问声音嘶哑、吞咽不顺。\",\n      \"reason\": \"明确排查了喉返神经受累及食管压迫等危险信号。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"第1、2、3轮询问疼痛、甲功异常症状及基础疾病。\",\n      \"reason\": \"通过询问疼痛排查炎症，通过代谢症状排查甲功异常，通过基础病排查其他干扰因素。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"第3、8轮询问家族史及放射线暴露史。\",\n      \"reason\": \"覆盖了甲状腺结节最重要的两个风险评估维度。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 2,\n      \"evidence\": \"第2、6轮询问药物副作用、过敏史及合并用药。\",\n      \"reason\": \"在续药场景下，对用药安全性的评估非常到位。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"第4、5、7轮询问饮食、情绪、睡眠、烟酒习惯。\",\n      \"reason\": \"生活方式及心理压力评估全面。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"第7、8、9轮询问B超细节（血流、钙化、淋巴结）及发现病史。\",\n      \"reason\": \"对客观检查结果的细节进行了深度挖掘。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"患者在每一轮都加入大量无关细节（如健身卡、团建、邻居送菜、买外套、染发），医生均以“那就好”、“了解了”、“好的”等简洁回应并迅速切回专业问诊。\",\n    \"reason\": \"医生表现出极高的专业素养，既给予了患者情感回应，又没有被患者的跑题带偏，高效地完成了多维度的信息采集。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者在回答医生问题后，总是习惯性地聊起生活琐事（如第7轮聊买外套，第10轮聊染发），完全符合“轻度跑题分心型”的设定。\",\n    \"reason\": \"模拟患者的人格特征非常鲜明且贯穿始终，增加了问诊难度，考验了医生的引导能力。\"\n  },\n  \"major_missed_items\": [\n    \"未询问育龄期女性患者的备孕或怀孕计划（R010）。\"\n  ],\n  \"strengths\": [\n    \"问诊逻辑极其严密，结构化程度高。\",\n    \"对B超报告细节的追问非常专业（钙化、血流、淋巴结）。\",\n    \"风险因素排查全面（放射线史、家族史）。\",\n    \"在面对跑题患者时，控场能力极强。\"\n  ],\n  \"weaknesses\": [\n    \"遗漏了对育龄女性生育计划的询问。\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_8028",
+    "dialogue_id": "2018_8028__vague_distracted",
+    "disease": "甲状腺结节",
+    "persona": "vague_distracted",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮，医生问：脖子有没有明显的压迫感、疼痛，或者吞咽不顺、声音嘶哑的情况？",
+        "reason": "医生明确询问了颈部压迫感。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮，医生问：或者吞咽不顺、声音嘶哑的情况？",
+        "reason": "医生询问了声音嘶哑和吞咽不顺等危险信号。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮，医生问：比如心慌、手抖、多汗... 第4轮，医生问：这段时间你的体重有没有出现明显的波动？",
+        "reason": "医生询问了甲亢/甲减相关的代谢症状及体重变化。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮，医生问：脖子有没有明显的压迫感、疼痛",
+        "reason": "医生询问了颈部疼痛情况，有助于鉴别亚甲炎。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮，医生问：或者胃肠道方面有没有因为吃药感到不适？",
+        "reason": "医生在续药前评估了平消胶囊的胃肠道耐受性。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮，医生问：另外，家里人有没有甲状腺结节或甲状腺功能方面的问题？",
+        "reason": "医生询问了家族甲状腺病史，虽然未特指癌症，但已覆盖核心风险评估。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R007",
+        "category": "社会生活/暴露因素",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第8轮，医生问：你小时候或者以前，脖子这个部位有没有接受过放射性治疗，或者因为其他原因频繁照过X光？",
+        "reason": "医生明确询问了头颈部放射线暴露史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "检查与就医信息",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第7轮，医生问：有没有提到血流信号或者钙化之类的情况？第8轮，医生问：有没有提到颈部淋巴结的情况？",
+        "reason": "医生详细核实了B超报告中的恶性风险特征（血流、钙化、淋巴结）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮，医生问：另外在饮食方面，比如海带、紫菜、海鲜等含碘量高的食物，你平时吃得频繁吗？",
+        "reason": "医生询问了碘摄入情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "特殊人群因素",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生询问了月经情况，但未询问是否有备孕计划或已怀孕，这对于甲状腺疾病管理至关重要。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮医生询问主观感受及结节相关压迫症状。",
+        "reason": "医生在开篇即对患者的主诉（结节缩小后的主观感受）进行了多维度的澄清。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第1、2、4轮询问了压迫感、疼痛、代谢症状及体重变化。",
+        "reason": "对症状的性质、伴随情况进行了全面采集。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "第1轮询问声音嘶哑、吞咽不顺。",
+        "reason": "明确排查了喉返神经受累及食管压迫等危险信号。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "第1、2、3轮询问疼痛、甲功异常症状及基础疾病。",
+        "reason": "通过询问疼痛排查炎症，通过代谢症状排查甲功异常，通过基础病排查其他干扰因素。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "第3、8轮询问家族史及放射线暴露史。",
+        "reason": "覆盖了甲状腺结节最重要的两个风险评估维度。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 2,
+        "evidence": "第2、6轮询问药物副作用、过敏史及合并用药。",
+        "reason": "在续药场景下，对用药安全性的评估非常到位。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "第4、5、7轮询问饮食、情绪、睡眠、烟酒习惯。",
+        "reason": "生活方式及心理压力评估全面。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "第7、8、9轮询问B超细节（血流、钙化、淋巴结）及发现病史。",
+        "reason": "对客观检查结果的细节进行了深度挖掘。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "患者在每一轮都加入大量无关细节（如健身卡、团建、邻居送菜、买外套、染发），医生均以“那就好”、“了解了”、“好的”等简洁回应并迅速切回专业问诊。",
+      "reason": "医生表现出极高的专业素养，既给予了患者情感回应，又没有被患者的跑题带偏，高效地完成了多维度的信息采集。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者在回答医生问题后，总是习惯性地聊起生活琐事（如第7轮聊买外套，第10轮聊染发），完全符合“轻度跑题分心型”的设定。",
+      "reason": "模拟患者的人格特征非常鲜明且贯穿始终，增加了问诊难度，考验了医生的引导能力。"
+    },
+    "major_missed_items": [
+      "未询问育龄期女性患者的备孕或怀孕计划（R010）。"
+    ],
+    "strengths": [
+      "问诊逻辑极其严密，结构化程度高。",
+      "对B超报告细节的追问非常专业（钙化、血流、淋巴结）。",
+      "风险因素排查全面（放射线史、家族史）。",
+      "在面对跑题患者时，控场能力极强。"
+    ],
+    "weaknesses": [
+      "遗漏了对育龄女性生育计划的询问。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

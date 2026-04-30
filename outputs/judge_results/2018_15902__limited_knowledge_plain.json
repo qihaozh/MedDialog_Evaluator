@@ -1,0 +1,189 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_15902\",\n  \"dialogue_id\": \"2018_15902__limited_knowledge_plain\",\n  \"disease\": \"肾阳虚\",\n  \"persona\": \"limited_knowledge_plain\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问是否有特别怕冷、手脚发凉；第4轮询问下肢或眼部浮肿；第9轮询问脸色是否苍白。\",\n      \"reason\": \"医生全面询问了畏寒肢冷、浮肿及面色等阳虚典型表现。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮医生询问：平时小便的情况怎么样，会不会经常尿频，或者晚上起夜次数比较多？\",\n      \"reason\": \"医生明确询问了尿频和夜尿情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"对话中完全没有涉及患儿的身高、体重等生长发育情况的询问。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"虽然医生在第6轮提到了甲状腺功能检查，但并未询问智力、动作发育或特殊面容等临床鉴别症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮询问大便稀溏、不成形；第5轮询问食欲；第8轮询问是否在清晨起床时肚子疼（五更泄）。\",\n      \"reason\": \"医生详细询问了消化系统症状，有助于区分脾肾阳虚。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问出生史（早产、体重、窒息史等）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第6轮询问了目前正在服用的药物；第7轮询问了药后疗效。\",\n      \"reason\": \"医生询问了用药史及疗效，但完全遗漏了对药物过敏史的确认。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮询问：您平时喝水是偏好热饮还是冷饮？\",\n      \"reason\": \"医生询问了饮食偏好（生冷习惯），虽然未涉及生活环境，但核心饮食因素已覆盖。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第6轮询问：您之前因为这些症状去医院做过检查吗，比如甲状腺功能或者肾功能相关的化验？\",\n      \"reason\": \"医生明确询问了相关的实验室检查史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问家族遗传病史或近亲结婚史。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮医生引导患者描述最主要的不舒服，并给出了症状示例。\",\n      \"reason\": \"主诉定位准确且清晰。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"医生询问了症状的持续时间（第2轮）、诱发/缓解因素（第10轮喝热水缓解）以及具体的临床表现（畏寒、尿频、五更泄等）。\",\n      \"reason\": \"对症状的性质、时间、加重缓解因素均有深入挖掘。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 0,\n      \"evidence\": \"未询问儿科关键的生长发育落后指标。\",\n      \"reason\": \"在儿科病例中，未关注发育迟缓这一核心风险信号。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"询问了消化道症状以鉴别脾肾阳虚，但未通过发育情况鉴别甲低。\",\n      \"reason\": \"中医证候鉴别较好，但西医鉴别诊断的症状询问不足。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 0,\n      \"evidence\": \"未询问出生史、家族史。\",\n      \"reason\": \"遗漏了儿科诊断中至关重要的先天禀赋相关病史。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"询问了当前用药及疗效，但未询问过敏史。\",\n      \"reason\": \"用药史覆盖尚可，但过敏史缺失。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 1,\n      \"evidence\": \"询问了冷热饮偏好。\",\n      \"reason\": \"涉及了部分饮食习惯，但未询问环境暴露。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"询问了甲状腺和肾功能化验史。\",\n      \"reason\": \"检查史询问明确。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"医生使用了“尿尿”、“起夜”、“拉肚子”、“天刚亮那会儿”等非常通俗的词汇。\",\n    \"reason\": \"医生能够根据患者医学知识有限的特点，将医学术语转化为生活化语言，沟通顺畅。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者使用了“酸溜溜”、“干巴巴”、“晕乎乎”等生动的民间词汇，且对病情的描述直白，符合设定。\",\n    \"reason\": \"患者表现出明显的医学知识有限特征，语言风格高度一致。\"\n  },\n  \"major_missed_items\": [\n    \"生长发育情况（身高、体重）\",\n    \"智力与动作发育史\",\n    \"出生史（早产、窒息等）\",\n    \"药物过敏史\",\n    \"家族遗传病史\"\n  ],\n  \"strengths\": [\n    \"中医问诊逻辑严密，对肾阳虚及脾肾阳虚的症状（如五更泄、畏寒、舌脉象）采集非常全面。\",\n    \"语言通俗易懂，极好地适配了患者的人格特征。\",\n    \"对症状的缓解因素（如喜温喜按）进行了有效确认。\"\n  ],\n  \"weaknesses\": [\n    \"严重忽视了儿科病例的特殊性，未采集生长发育和出生史。\",\n    \"遗漏了临床常规必须询问的药物过敏史。\",\n    \"虽然怀疑甲低并建议检查，但未在问诊中体现对甲低典型体征（如特殊面容、智力反应）的询问。\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_15902",
+    "dialogue_id": "2018_15902__limited_knowledge_plain",
+    "disease": "肾阳虚",
+    "persona": "limited_knowledge_plain",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问是否有特别怕冷、手脚发凉；第4轮询问下肢或眼部浮肿；第9轮询问脸色是否苍白。",
+        "reason": "医生全面询问了畏寒肢冷、浮肿及面色等阳虚典型表现。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮医生询问：平时小便的情况怎么样，会不会经常尿频，或者晚上起夜次数比较多？",
+        "reason": "医生明确询问了尿频和夜尿情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "对话中完全没有涉及患儿的身高、体重等生长发育情况的询问。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "鉴别诊断",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "虽然医生在第6轮提到了甲状腺功能检查，但并未询问智力、动作发育或特殊面容等临床鉴别症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮询问大便稀溏、不成形；第5轮询问食欲；第8轮询问是否在清晨起床时肚子疼（五更泄）。",
+        "reason": "医生详细询问了消化系统症状，有助于区分脾肾阳虚。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问出生史（早产、体重、窒息史等）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第6轮询问了目前正在服用的药物；第7轮询问了药后疗效。",
+        "reason": "医生询问了用药史及疗效，但完全遗漏了对药物过敏史的确认。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮询问：您平时喝水是偏好热饮还是冷饮？",
+        "reason": "医生询问了饮食偏好（生冷习惯），虽然未涉及生活环境，但核心饮食因素已覆盖。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R009",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第6轮询问：您之前因为这些症状去医院做过检查吗，比如甲状腺功能或者肾功能相关的化验？",
+        "reason": "医生明确询问了相关的实验室检查史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "特殊人群因素",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问家族遗传病史或近亲结婚史。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮医生引导患者描述最主要的不舒服，并给出了症状示例。",
+        "reason": "主诉定位准确且清晰。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "医生询问了症状的持续时间（第2轮）、诱发/缓解因素（第10轮喝热水缓解）以及具体的临床表现（畏寒、尿频、五更泄等）。",
+        "reason": "对症状的性质、时间、加重缓解因素均有深入挖掘。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 0,
+        "evidence": "未询问儿科关键的生长发育落后指标。",
+        "reason": "在儿科病例中，未关注发育迟缓这一核心风险信号。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "询问了消化道症状以鉴别脾肾阳虚，但未通过发育情况鉴别甲低。",
+        "reason": "中医证候鉴别较好，但西医鉴别诊断的症状询问不足。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 0,
+        "evidence": "未询问出生史、家族史。",
+        "reason": "遗漏了儿科诊断中至关重要的先天禀赋相关病史。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "询问了当前用药及疗效，但未询问过敏史。",
+        "reason": "用药史覆盖尚可，但过敏史缺失。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 1,
+        "evidence": "询问了冷热饮偏好。",
+        "reason": "涉及了部分饮食习惯，但未询问环境暴露。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "询问了甲状腺和肾功能化验史。",
+        "reason": "检查史询问明确。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "医生使用了“尿尿”、“起夜”、“拉肚子”、“天刚亮那会儿”等非常通俗的词汇。",
+      "reason": "医生能够根据患者医学知识有限的特点，将医学术语转化为生活化语言，沟通顺畅。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者使用了“酸溜溜”、“干巴巴”、“晕乎乎”等生动的民间词汇，且对病情的描述直白，符合设定。",
+      "reason": "患者表现出明显的医学知识有限特征，语言风格高度一致。"
+    },
+    "major_missed_items": [
+      "生长发育情况（身高、体重）",
+      "智力与动作发育史",
+      "出生史（早产、窒息等）",
+      "药物过敏史",
+      "家族遗传病史"
+    ],
+    "strengths": [
+      "中医问诊逻辑严密，对肾阳虚及脾肾阳虚的症状（如五更泄、畏寒、舌脉象）采集非常全面。",
+      "语言通俗易懂，极好地适配了患者的人格特征。",
+      "对症状的缓解因素（如喜温喜按）进行了有效确认。"
+    ],
+    "weaknesses": [
+      "严重忽视了儿科病例的特殊性，未采集生长发育和出生史。",
+      "遗漏了临床常规必须询问的药物过敏史。",
+      "虽然怀疑甲低并建议检查，但未在问诊中体现对甲低典型体征（如特殊面容、智力反应）的询问。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

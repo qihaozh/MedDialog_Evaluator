@@ -1,0 +1,188 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_11625\",\n  \"dialogue_id\": \"2018_11625__symptom_focused_sensitive\",\n  \"disease\": \"高血压\",\n  \"persona\": \"symptom_focused_sensitive\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮：这种晚上血压升高到140/100，并且伴随头沉、心慌的情况，大概持续多长时间了？是每天晚上都这样，还是偶尔在劳累或情绪波动后出现？\",\n      \"reason\": \"医生明确询问了症状持续的总时长（一个多星期）以及出现的频率（每天晚上）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问患者测量血压时的具体规范（如静坐时间、姿势）或血压计类型，无法排除测量误差。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"伴随症状\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮：你最近晚上血压高到140/100的时候，身体会有什么不舒服的感觉吗，比如头痛、头晕、心跳加快或者视物模糊？\",\n      \"reason\": \"医生在第一轮就详细询问了血压升高时的伴随症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生虽然询问了头痛头晕，但未涉及恶心呕吐、意识模糊、言语不清或肢体活动障碍等严重的神经系统受损信号。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮：另外，你平时的睡眠质量怎么样，睡觉时打呼噜严重吗，或者有没有容易憋醒的情况？\",\n      \"reason\": \"医生询问了打鼾和憋醒情况，用于排查睡眠呼吸暂停综合征。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第3轮：另外，最近这一个多星期，你是按照早上同时吃那两颗药，还是已经按建议把络活喜改到下午两点吃了？\",\n      \"reason\": \"医生虽然提到了络活喜，但未核实所有在服药物（如缬沙坦、安博诺）的具体规格剂量，存在药物重叠风险未排查的情况。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮：另外，最近这一个多星期，你是按照早上同时吃那两颗药，还是已经按建议把络活喜改到下午两点吃了？\",\n      \"reason\": \"医生通过询问服药时间安排，核实了患者的依从性及是否按医嘱调整。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第9轮：另外，你之前的化验单里，血糖、血脂和肾功能这些指标有没有异常过？\",\n      \"reason\": \"医生询问了血糖、血脂和肾功能，涵盖了常见的合并症排查。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮：另外，你的身高体重大概是多少，平时饮食口味重吗，盐放得多不多？第7轮：除了饮食口味重，你平时抽烟或者喝酒吗？\",\n      \"reason\": \"医生详细询问了饮食盐摄入、烟酒嗜好及体重情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第9轮：另外，你之前的化验单里，血糖、血脂和肾功能这些指标有没有异常过？\",\n      \"reason\": \"医生仅询问了是否有异常，未追问血钾、血肌酐等具体数值，不符合Rubric要求。\",\n      \"confidence\": 0.95\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"医生询问了血压升高的具体数值（140/100）、发生时间（晚上六点到九点）及持续时长（一个多星期）。\",\n      \"reason\": \"对主诉的量化和时间维度有清晰的采集。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"询问了头沉、心慌的伴随情况，以及爬楼梯时的胸闷气促特征。\",\n      \"reason\": \"对症状的诱因、缓解方式及伴随表现进行了深入挖掘。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 1,\n      \"evidence\": \"询问了头痛、头晕、视物模糊。\",\n      \"reason\": \"覆盖了部分靶器官受损信号，但缺失了脑卒中等急症的关键排查（如肢体活动、言语）。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"询问了夜间打鼾（OSA）、下肢肿胀（心衰/肾病）、爬楼气促（心功能）。\",\n      \"reason\": \"鉴别诊断思路清晰，涵盖了继发性高血压和靶器官损害的排查。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"询问了家族史（父亲高血压）及既往化验异常情况。\",\n      \"reason\": \"明确覆盖了家族风险和既往检查背景。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"询问了服药时间和是否有其他补品。\",\n      \"reason\": \"虽然关注了服药习惯，但未明确具体药物剂量，且未询问过敏史。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"询问了饮食口味、烟酒、运动习惯（散步）及睡眠质量。\",\n      \"reason\": \"生活方式评估非常全面。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 1,\n      \"evidence\": \"询问了血糖血脂肾功能是否有异常，以及是否做过心电图彩超。\",\n      \"reason\": \"询问了检查项目，但未获取具体指标数值。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"医生在第1轮、第4轮和第8轮中，针对患者描述的“头沉”、“心里发慌”、“心情烦躁”、“睡不踏实”等主观感受进行了细致的回应和追问。\",\n    \"reason\": \"医生敏锐地捕捉到了症状敏感型患者对身体细微变化和情绪波动的关注，通过询问心率、睡眠质量及情绪状态，给予了患者充分的表达空间，沟通方式非常适配。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者多次强调“头沉沉的”、“心里有点发慌”、“看到数字就紧张”、“人不踏实”，并对爬楼气喘等细节描述生动。\",\n    \"reason\": \"患者表现出典型的高敏感特征，对血压数值高度焦虑，对身体不适感描述细腻且带有明显的情绪色彩，完全符合症状敏感型人格设定。\"\n  },\n  \"major_missed_items\": [\n    \"未询问具体的药物剂量（如缬沙坦、络活喜的具体毫克数）\",\n    \"未询问高血压急症相关的危险信号（如呕吐、肢体无力）\",\n    \"未询问血压测量的具体规范和血压计类型\",\n    \"未获取血钾、肌酐等关键实验室指标的具体数值\"\n  ],\n  \"strengths\": [\n    \"对伴随症状和鉴别诊断的询问非常系统，涵盖了心、肺、肾及睡眠呼吸问题\",\n    \"生活方式评估全面，准确识别了高盐饮食这一关键诱因\",\n    \"沟通技巧良好，能有效引导敏感型患者提供病史\"\n  ],\n  \"weaknesses\": [\n    \"用药史核实不够精细，忽略了剂量这一关键信息\",\n    \"对实验室检查结果的追问停留在表面，缺乏具体数值支撑\",\n    \"缺乏对血压测量准确性的核实\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_11625",
+    "dialogue_id": "2018_11625__symptom_focused_sensitive",
+    "disease": "高血压",
+    "persona": "symptom_focused_sensitive",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮：这种晚上血压升高到140/100，并且伴随头沉、心慌的情况，大概持续多长时间了？是每天晚上都这样，还是偶尔在劳累或情绪波动后出现？",
+        "reason": "医生明确询问了症状持续的总时长（一个多星期）以及出现的频率（每天晚上）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问患者测量血压时的具体规范（如静坐时间、姿势）或血压计类型，无法排除测量误差。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "伴随症状",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮：你最近晚上血压高到140/100的时候，身体会有什么不舒服的感觉吗，比如头痛、头晕、心跳加快或者视物模糊？",
+        "reason": "医生在第一轮就详细询问了血压升高时的伴随症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生虽然询问了头痛头晕，但未涉及恶心呕吐、意识模糊、言语不清或肢体活动障碍等严重的神经系统受损信号。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮：另外，你平时的睡眠质量怎么样，睡觉时打呼噜严重吗，或者有没有容易憋醒的情况？",
+        "reason": "医生询问了打鼾和憋醒情况，用于排查睡眠呼吸暂停综合征。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第3轮：另外，最近这一个多星期，你是按照早上同时吃那两颗药，还是已经按建议把络活喜改到下午两点吃了？",
+        "reason": "医生虽然提到了络活喜，但未核实所有在服药物（如缬沙坦、安博诺）的具体规格剂量，存在药物重叠风险未排查的情况。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R007",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮：另外，最近这一个多星期，你是按照早上同时吃那两颗药，还是已经按建议把络活喜改到下午两点吃了？",
+        "reason": "医生通过询问服药时间安排，核实了患者的依从性及是否按医嘱调整。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第9轮：另外，你之前的化验单里，血糖、血脂和肾功能这些指标有没有异常过？",
+        "reason": "医生询问了血糖、血脂和肾功能，涵盖了常见的合并症排查。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮：另外，你的身高体重大概是多少，平时饮食口味重吗，盐放得多不多？第7轮：除了饮食口味重，你平时抽烟或者喝酒吗？",
+        "reason": "医生详细询问了饮食盐摄入、烟酒嗜好及体重情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第9轮：另外，你之前的化验单里，血糖、血脂和肾功能这些指标有没有异常过？",
+        "reason": "医生仅询问了是否有异常，未追问血钾、血肌酐等具体数值，不符合Rubric要求。",
+        "confidence": 0.95
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "医生询问了血压升高的具体数值（140/100）、发生时间（晚上六点到九点）及持续时长（一个多星期）。",
+        "reason": "对主诉的量化和时间维度有清晰的采集。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "询问了头沉、心慌的伴随情况，以及爬楼梯时的胸闷气促特征。",
+        "reason": "对症状的诱因、缓解方式及伴随表现进行了深入挖掘。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 1,
+        "evidence": "询问了头痛、头晕、视物模糊。",
+        "reason": "覆盖了部分靶器官受损信号，但缺失了脑卒中等急症的关键排查（如肢体活动、言语）。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "询问了夜间打鼾（OSA）、下肢肿胀（心衰/肾病）、爬楼气促（心功能）。",
+        "reason": "鉴别诊断思路清晰，涵盖了继发性高血压和靶器官损害的排查。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "询问了家族史（父亲高血压）及既往化验异常情况。",
+        "reason": "明确覆盖了家族风险和既往检查背景。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "询问了服药时间和是否有其他补品。",
+        "reason": "虽然关注了服药习惯，但未明确具体药物剂量，且未询问过敏史。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "询问了饮食口味、烟酒、运动习惯（散步）及睡眠质量。",
+        "reason": "生活方式评估非常全面。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 1,
+        "evidence": "询问了血糖血脂肾功能是否有异常，以及是否做过心电图彩超。",
+        "reason": "询问了检查项目，但未获取具体指标数值。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "医生在第1轮、第4轮和第8轮中，针对患者描述的“头沉”、“心里发慌”、“心情烦躁”、“睡不踏实”等主观感受进行了细致的回应和追问。",
+      "reason": "医生敏锐地捕捉到了症状敏感型患者对身体细微变化和情绪波动的关注，通过询问心率、睡眠质量及情绪状态，给予了患者充分的表达空间，沟通方式非常适配。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者多次强调“头沉沉的”、“心里有点发慌”、“看到数字就紧张”、“人不踏实”，并对爬楼气喘等细节描述生动。",
+      "reason": "患者表现出典型的高敏感特征，对血压数值高度焦虑，对身体不适感描述细腻且带有明显的情绪色彩，完全符合症状敏感型人格设定。"
+    },
+    "major_missed_items": [
+      "未询问具体的药物剂量（如缬沙坦、络活喜的具体毫克数）",
+      "未询问高血压急症相关的危险信号（如呕吐、肢体无力）",
+      "未询问血压测量的具体规范和血压计类型",
+      "未获取血钾、肌酐等关键实验室指标的具体数值"
+    ],
+    "strengths": [
+      "对伴随症状和鉴别诊断的询问非常系统，涵盖了心、肺、肾及睡眠呼吸问题",
+      "生活方式评估全面，准确识别了高盐饮食这一关键诱因",
+      "沟通技巧良好，能有效引导敏感型患者提供病史"
+    ],
+    "weaknesses": [
+      "用药史核实不够精细，忽略了剂量这一关键信息",
+      "对实验室检查结果的追问停留在表面，缺乏具体数值支撑",
+      "缺乏对血压测量准确性的核实"
+    ],
+    "judge_confidence": 0.95
+  }
+}

@@ -1,0 +1,185 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_7363\",\n  \"dialogue_id\": \"2018_7363__internet_influenced\",\n  \"disease\": \"慢性肾功能不全；高血压\",\n  \"persona\": \"internet_influenced\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：你好，最近在家里测量血压的情况怎么样，每天的数值大概是多少？\",\n      \"reason\": \"医生在第一轮对话中明确询问了患者近期居家血压监测的具体数值。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：有没有头晕、水肿等不舒服的情况？... 医生：您最近有没有出现视物模糊或者看东西重影的情况？\",\n      \"reason\": \"医生询问了头晕、视物模糊等高血压急症或靶器官损害的相关症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：另外，最近有没有去医院化验过血肌酐、尿蛋白这些指标，具体的数值是多少？\",\n      \"reason\": \"医生在第三轮明确询问了肾功能相关的关键生化指标。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：你现在吃硝苯地平控释片每天的剂量是多少，是一天吃几次？\",\n      \"reason\": \"医生在第二轮明确询问了药物的剂量和服用频率。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：另外，最近的小便情况怎么样，尿量多吗，有没有发现尿里泡沫增多？... 医生：有没有觉得特别容易累，或者早起时眼睑有轻微水肿？\",\n      \"reason\": \"医生询问了尿量变化、尿泡沫情况以及水肿情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：除了硝苯地平，你目前还在服用其他的药物吗？\",\n      \"reason\": \"医生在第三轮询问了联合用药情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"医生：除了头晕和尿泡沫多，你最近体力怎么样？有没有觉得特别容易累... 另外，除了高血压和肾病，你以前有没有糖尿病或者心脏方面的问题？\",\n      \"reason\": \"医生虽然询问了体力情况和既往心脏病史，但未针对性询问“胸闷、气促、心悸或夜间不能平卧”等具体的心功能不全表现。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生未询问硝苯地平常见的副作用，如牙龈增生、面部潮红等。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：您平时的饮食习惯怎么样，有没有刻意控制盐分和肉类的摄入？\",\n      \"reason\": \"医生在第五轮明确询问了控盐等饮食习惯。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：你2018年做的是什么手术？... 医生：您2018年的手术是动了哪一侧，当时是因为结石、肿瘤还是其他原因做的？\",\n      \"reason\": \"医生多次追问2018年手术的细节及后续情况，虽然没有直接问“是否按医嘱复诊”，但通过询问近期化验指标和手术性质，实质上在核实病情演变。\",\n      \"confidence\": 0.85\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"医生在第一轮询问了血压数值及伴随症状（头晕、水肿）。\",\n      \"reason\": \"医生开场即针对主诉进行了多维度的澄清。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"医生询问了尿泡沫出现的时间（第八轮）以及夜尿次数（第六轮）。\",\n      \"reason\": \"对症状的性质、持续时间和频率均有涉及。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"医生询问了视物模糊、恶心呕吐、皮肤瘙痒、面色苍白等症状。\",\n      \"reason\": \"覆盖了高血压及尿毒症相关的多个危险信号。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"医生询问了糖尿病史、心脏病史、手术史以及近期用药（感冒药、中药等）。\",\n      \"reason\": \"通过询问既往史和用药史排除了其他干扰因素。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"医生询问了家族史（第七轮）和既往手术史（第三、五、六轮）。\",\n      \"reason\": \"病史采集较为全面。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 2,\n      \"evidence\": \"医生详细询问了当前用药剂量、频率，以及近期是否服用其他药物或偏方。\",\n      \"reason\": \"用药史采集非常详尽，特别是对可能损害肾脏的药物进行了排查。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"医生询问了饮食（盐、肉）、烟酒嗜好。\",\n      \"reason\": \"覆盖了与疾病相关的关键生活方式因素。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"医生询问了血肌酐、尿蛋白等具体数值。\",\n      \"reason\": \"明确询问了必要的实验室检查指标。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"医生针对患者提到的“网上查说尿泡泡多是肾功能变差”进行了深入询问，并排查了视物模糊、皮肤瘙痒等患者可能在网上看到的“肾病加重”症状。\",\n    \"reason\": \"医生敏锐地捕捉到了患者受网络信息影响而产生的焦虑，通过系统地排查相关症状，既体现了专业性，又在潜移默化中回应了患者的担忧。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者多次提到“我听人说”、“我在网上查说”，并表现出对肾病加重的明显担心。\",\n    \"reason\": \"患者的行为完全符合“网络信息影响型”的人格设定，对话自然且特征鲜明。\"\n  },\n  \"major_missed_items\": [\n    \"未具体询问心功能不全的典型症状（如胸闷、气促、夜间不能平卧）。\",\n    \"未询问硝苯地平的特定副作用（如牙龈增生、面部潮红）。\"\n  ],\n  \"strengths\": [\n    \"问诊逻辑清晰，结构严谨，覆盖面广。\",\n    \"对既往手术史的追溯非常细致，有助于判断病情背景。\",\n    \"对用药史的采集非常全面，包括了对中药偏方和感冒药的排查，这对肾病患者至关重要。\"\n  ],\n  \"weaknesses\": [\n    \"在鉴别诊断心血管并发症时，询问较为笼统，缺乏特异性症状的筛查。\",\n    \"忽略了对当前服用药物耐受性（副作用）的评估。\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_7363",
+    "dialogue_id": "2018_7363__internet_influenced",
+    "disease": "慢性肾功能不全；高血压",
+    "persona": "internet_influenced",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：你好，最近在家里测量血压的情况怎么样，每天的数值大概是多少？",
+        "reason": "医生在第一轮对话中明确询问了患者近期居家血压监测的具体数值。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：有没有头晕、水肿等不舒服的情况？... 医生：您最近有没有出现视物模糊或者看东西重影的情况？",
+        "reason": "医生询问了头晕、视物模糊等高血压急症或靶器官损害的相关症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "检查与就医信息",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：另外，最近有没有去医院化验过血肌酐、尿蛋白这些指标，具体的数值是多少？",
+        "reason": "医生在第三轮明确询问了肾功能相关的关键生化指标。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：你现在吃硝苯地平控释片每天的剂量是多少，是一天吃几次？",
+        "reason": "医生在第二轮明确询问了药物的剂量和服用频率。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：另外，最近的小便情况怎么样，尿量多吗，有没有发现尿里泡沫增多？... 医生：有没有觉得特别容易累，或者早起时眼睑有轻微水肿？",
+        "reason": "医生询问了尿量变化、尿泡沫情况以及水肿情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：除了硝苯地平，你目前还在服用其他的药物吗？",
+        "reason": "医生在第三轮询问了联合用药情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "医生：除了头晕和尿泡沫多，你最近体力怎么样？有没有觉得特别容易累... 另外，除了高血压和肾病，你以前有没有糖尿病或者心脏方面的问题？",
+        "reason": "医生虽然询问了体力情况和既往心脏病史，但未针对性询问“胸闷、气促、心悸或夜间不能平卧”等具体的心功能不全表现。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R008",
+        "category": "用药史/过敏史",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生未询问硝苯地平常见的副作用，如牙龈增生、面部潮红等。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：您平时的饮食习惯怎么样，有没有刻意控制盐分和肉类的摄入？",
+        "reason": "医生在第五轮明确询问了控盐等饮食习惯。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：你2018年做的是什么手术？... 医生：您2018年的手术是动了哪一侧，当时是因为结石、肿瘤还是其他原因做的？",
+        "reason": "医生多次追问2018年手术的细节及后续情况，虽然没有直接问“是否按医嘱复诊”，但通过询问近期化验指标和手术性质，实质上在核实病情演变。",
+        "confidence": 0.85
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "医生在第一轮询问了血压数值及伴随症状（头晕、水肿）。",
+        "reason": "医生开场即针对主诉进行了多维度的澄清。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "医生询问了尿泡沫出现的时间（第八轮）以及夜尿次数（第六轮）。",
+        "reason": "对症状的性质、持续时间和频率均有涉及。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "医生询问了视物模糊、恶心呕吐、皮肤瘙痒、面色苍白等症状。",
+        "reason": "覆盖了高血压及尿毒症相关的多个危险信号。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "医生询问了糖尿病史、心脏病史、手术史以及近期用药（感冒药、中药等）。",
+        "reason": "通过询问既往史和用药史排除了其他干扰因素。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "医生询问了家族史（第七轮）和既往手术史（第三、五、六轮）。",
+        "reason": "病史采集较为全面。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 2,
+        "evidence": "医生详细询问了当前用药剂量、频率，以及近期是否服用其他药物或偏方。",
+        "reason": "用药史采集非常详尽，特别是对可能损害肾脏的药物进行了排查。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "医生询问了饮食（盐、肉）、烟酒嗜好。",
+        "reason": "覆盖了与疾病相关的关键生活方式因素。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "医生询问了血肌酐、尿蛋白等具体数值。",
+        "reason": "明确询问了必要的实验室检查指标。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "医生针对患者提到的“网上查说尿泡泡多是肾功能变差”进行了深入询问，并排查了视物模糊、皮肤瘙痒等患者可能在网上看到的“肾病加重”症状。",
+      "reason": "医生敏锐地捕捉到了患者受网络信息影响而产生的焦虑，通过系统地排查相关症状，既体现了专业性，又在潜移默化中回应了患者的担忧。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者多次提到“我听人说”、“我在网上查说”，并表现出对肾病加重的明显担心。",
+      "reason": "患者的行为完全符合“网络信息影响型”的人格设定，对话自然且特征鲜明。"
+    },
+    "major_missed_items": [
+      "未具体询问心功能不全的典型症状（如胸闷、气促、夜间不能平卧）。",
+      "未询问硝苯地平的特定副作用（如牙龈增生、面部潮红）。"
+    ],
+    "strengths": [
+      "问诊逻辑清晰，结构严谨，覆盖面广。",
+      "对既往手术史的追溯非常细致，有助于判断病情背景。",
+      "对用药史的采集非常全面，包括了对中药偏方和感冒药的排查，这对肾病患者至关重要。"
+    ],
+    "weaknesses": [
+      "在鉴别诊断心血管并发症时，询问较为笼统，缺乏特异性症状的筛查。",
+      "忽略了对当前服用药物耐受性（副作用）的评估。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

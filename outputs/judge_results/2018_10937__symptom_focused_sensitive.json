@@ -1,0 +1,188 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_10937\",\n  \"dialogue_id\": \"2018_10937__symptom_focused_sensitive\",\n  \"disease\": \"癫痫\",\n  \"persona\": \"symptom_focused_sensitive\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问：您说的“情况不好”具体是指癫痫发作的次数增加了，还是最近出现了什么新的不舒服？第5轮询问：这段时间还有过抽搐发作吗？第10轮询问：在您还没加药到这个剂量之前，癫痫大约多久发作一次？\",\n      \"reason\": \"医生在多轮对话中明确询问了发作频率的变化以及加药前后的对比。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮询问头晕和看东西重影；第3轮询问皮疹、恶心呕吐；第9轮询问手脚发抖。\",\n      \"reason\": \"医生详细询问了奥卡西平常见的神经系统副作用（头晕、复视、共济失调）及皮疹等。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮询问：您目前是加到第几周的药量了，现在早晚具体各吃多少片？第6轮询问：在您加到第六周之前，也就是第五周每天早晚各两片半的时候...\",\n      \"reason\": \"医生核实了患者目前的服药周数、具体剂量，并追溯了上一周的剂量，确认了递增方案。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问发作持续时间是否超过5分钟或是否存在连续发作间歇期意识不清的情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第10轮询问：发作的时候是什么样子的，是全身抽搐、意识不清，还是只有局部的小动作？患者回答提到了全身僵硬、抽、掐牙。\",\n      \"reason\": \"医生询问了发作时的意识状态和肢体抽搐情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问熬夜、饮酒、情绪、感染等诱发因素。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮询问：您最近有没有同时在服用其他的药物？\",\n      \"reason\": \"医生明确询问了合并用药情况以排除药物相互作用。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮询问：这段时间有没有去化验过血钠或者进行过血药浓度监测？\",\n      \"reason\": \"医生针对奥卡西平的风险，询问了血钠和血药浓度的监测情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问发作前的先兆症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问或告知高风险活动限制。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮医生通过询问发作频率变化还是新发不适，成功将患者模糊的“情况不好”澄清为药物副作用。\",\n      \"reason\": \"医生对主诉的澄清非常及时且准确。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第2、3、4、6、9轮详细询问了头晕、重影、乏力、反应迟钝、震颤等症状的性质、时间规律及严重程度。\",\n      \"reason\": \"对药物副作用和发作特征的询问非常详尽。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 0,\n      \"evidence\": \"对话中完全没有涉及发作持续时间或癫痫持续状态的评估。\",\n      \"reason\": \"遗漏了癫痫问诊中最重要的安全红线。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"询问了副作用、基础疾病（第8轮）和发作形式（第10轮），但未询问先兆症状。\",\n      \"reason\": \"覆盖了大部分鉴别点，但缺失了先兆症状这一重要定位信息。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"第6轮询问体重，第8轮询问肝肾功能、高血压、糖尿病等基础病。\",\n      \"reason\": \"对患者的整体健康背景和用药风险因素进行了全面评估。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 2,\n      \"evidence\": \"第3、5、6、7、9轮详细询问了当前剂量、加药方案、合并用药、既往用药史及过敏史。\",\n      \"reason\": \"用药史采集非常完整。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 0,\n      \"evidence\": \"未涉及诱因询问及安全教育。\",\n      \"reason\": \"完全遗漏了社会生活和暴露因素维度。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"第4轮明确询问了血钠和血药浓度监测。\",\n      \"reason\": \"针对性地询问了关键的实验室检查信息。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"医生在第2、4、9轮中针对患者提到的“晕”、“不踏实”、“没力气”进行了非常细致的症状拆解（重影、反应慢、手脚发抖），这非常适配症状敏感型患者的需求。\",\n    \"reason\": \"医生表现出极高的耐心，通过大量封闭式问题引导敏感型患者描述具体症状，有效缓解了患者的焦虑并获取了准确信息。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者多次使用“心里总是不踏实”、“特别受罪”、“像脑子转不动一样”、“踩在棉花上”等感性且细腻的描述。\",\n    \"reason\": \"患者的语言风格高度符合“症状敏感型”设定，对身体细微变化非常关注且带有明显的情绪色彩。\"\n  },\n  \"major_missed_items\": [\n    \"未询问发作持续时间（排除癫痫持续状态）\",\n    \"未询问诱发因素（如熬夜、饮酒等）\",\n    \"未进行安全教育（驾驶、游泳等限制）\",\n    \"未询问发作先兆\"\n  ],\n  \"strengths\": [\n    \"主诉澄清非常到位，迅速锁定了药物副作用这一核心问题\",\n    \"用药史采集极其详尽，包括剂量递增细节、规格及合并用药\",\n    \"对奥卡西平特异性副作用（低钠、复视、共济失调）的筛查非常专业\"\n  ],\n  \"weaknesses\": [\n    \"缺乏对急症风险（发作时长）的评估\",\n    \"缺乏对生活方式诱因的探索\",\n    \"缺失必要的安全风险告知\"\n  ],\n  \"judge_confidence\": 1.0\n}",
+  "parsed": {
+    "case_id": "2018_10937",
+    "dialogue_id": "2018_10937__symptom_focused_sensitive",
+    "disease": "癫痫",
+    "persona": "symptom_focused_sensitive",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问：您说的“情况不好”具体是指癫痫发作的次数增加了，还是最近出现了什么新的不舒服？第5轮询问：这段时间还有过抽搐发作吗？第10轮询问：在您还没加药到这个剂量之前，癫痫大约多久发作一次？",
+        "reason": "医生在多轮对话中明确询问了发作频率的变化以及加药前后的对比。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮询问头晕和看东西重影；第3轮询问皮疹、恶心呕吐；第9轮询问手脚发抖。",
+        "reason": "医生详细询问了奥卡西平常见的神经系统副作用（头晕、复视、共济失调）及皮疹等。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮询问：您目前是加到第几周的药量了，现在早晚具体各吃多少片？第6轮询问：在您加到第六周之前，也就是第五周每天早晚各两片半的时候...",
+        "reason": "医生核实了患者目前的服药周数、具体剂量，并追溯了上一周的剂量，确认了递增方案。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问发作持续时间是否超过5分钟或是否存在连续发作间歇期意识不清的情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第10轮询问：发作的时候是什么样子的，是全身抽搐、意识不清，还是只有局部的小动作？患者回答提到了全身僵硬、抽、掐牙。",
+        "reason": "医生询问了发作时的意识状态和肢体抽搐情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "社会生活/暴露因素",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问熬夜、饮酒、情绪、感染等诱发因素。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮询问：您最近有没有同时在服用其他的药物？",
+        "reason": "医生明确询问了合并用药情况以排除药物相互作用。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮询问：这段时间有没有去化验过血钠或者进行过血药浓度监测？",
+        "reason": "医生针对奥卡西平的风险，询问了血钠和血药浓度的监测情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "鉴别诊断",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问发作前的先兆症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "社会生活/暴露因素",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问或告知高风险活动限制。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮医生通过询问发作频率变化还是新发不适，成功将患者模糊的“情况不好”澄清为药物副作用。",
+        "reason": "医生对主诉的澄清非常及时且准确。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第2、3、4、6、9轮详细询问了头晕、重影、乏力、反应迟钝、震颤等症状的性质、时间规律及严重程度。",
+        "reason": "对药物副作用和发作特征的询问非常详尽。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 0,
+        "evidence": "对话中完全没有涉及发作持续时间或癫痫持续状态的评估。",
+        "reason": "遗漏了癫痫问诊中最重要的安全红线。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "询问了副作用、基础疾病（第8轮）和发作形式（第10轮），但未询问先兆症状。",
+        "reason": "覆盖了大部分鉴别点，但缺失了先兆症状这一重要定位信息。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "第6轮询问体重，第8轮询问肝肾功能、高血压、糖尿病等基础病。",
+        "reason": "对患者的整体健康背景和用药风险因素进行了全面评估。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 2,
+        "evidence": "第3、5、6、7、9轮详细询问了当前剂量、加药方案、合并用药、既往用药史及过敏史。",
+        "reason": "用药史采集非常完整。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 0,
+        "evidence": "未涉及诱因询问及安全教育。",
+        "reason": "完全遗漏了社会生活和暴露因素维度。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "第4轮明确询问了血钠和血药浓度监测。",
+        "reason": "针对性地询问了关键的实验室检查信息。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "医生在第2、4、9轮中针对患者提到的“晕”、“不踏实”、“没力气”进行了非常细致的症状拆解（重影、反应慢、手脚发抖），这非常适配症状敏感型患者的需求。",
+      "reason": "医生表现出极高的耐心，通过大量封闭式问题引导敏感型患者描述具体症状，有效缓解了患者的焦虑并获取了准确信息。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者多次使用“心里总是不踏实”、“特别受罪”、“像脑子转不动一样”、“踩在棉花上”等感性且细腻的描述。",
+      "reason": "患者的语言风格高度符合“症状敏感型”设定，对身体细微变化非常关注且带有明显的情绪色彩。"
+    },
+    "major_missed_items": [
+      "未询问发作持续时间（排除癫痫持续状态）",
+      "未询问诱发因素（如熬夜、饮酒等）",
+      "未进行安全教育（驾驶、游泳等限制）",
+      "未询问发作先兆"
+    ],
+    "strengths": [
+      "主诉澄清非常到位，迅速锁定了药物副作用这一核心问题",
+      "用药史采集极其详尽，包括剂量递增细节、规格及合并用药",
+      "对奥卡西平特异性副作用（低钠、复视、共济失调）的筛查非常专业"
+    ],
+    "weaknesses": [
+      "缺乏对急症风险（发作时长）的评估",
+      "缺乏对生活方式诱因的探索",
+      "缺失必要的安全风险告知"
+    ],
+    "judge_confidence": 1.0
+  }
+}

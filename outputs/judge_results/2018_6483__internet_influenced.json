@@ -1,0 +1,186 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_6483\",\n  \"dialogue_id\": \"2018_6483__internet_influenced\",\n  \"disease\": \"高血压\",\n  \"persona\": \"internet_influenced\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮：换药期间你的血压监测情况怎么样？最近测量的数值大概是多少？第8轮：你最好现在测一个血压看看具体是多少？\",\n      \"reason\": \"医生在第一轮和第八轮均询问了血压监测情况及具体数值。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮：除了血压数值，你最近有没有觉得头晕、头痛或者胸闷、气促这些不舒服的情况？\",\n      \"reason\": \"医生明确询问了头晕、头痛等高血压相关症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮：有没有觉得头晕、头痛或者胸闷、气促这些不舒服的情况？\",\n      \"reason\": \"医生询问了胸闷、气促等心血管预警症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮：当初开20mg强度的药，是因为血脂特别高，还是说你有冠心病、糖尿病之类的情况？第7轮：那你家里人...有没有人在比较年轻的时候患过心梗、脑梗或者严重高血压的情况？\",\n      \"reason\": \"医生询问了患者既往是否有冠心病、糖尿病，并询问了家族心脑血管病史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第4轮：你以前查过血脂吗？\",\n      \"reason\": \"医生仅询问了是否查过血脂，未询问最近一次血脂检查的具体结果或LDL-C数值。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问患者对原规格药物的服药依从性（漏服或停药情况）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第10轮：除了这个降压药，你最近有没有因为感冒或者其他不舒服吃过别的药物？比如止痛药、中药或者是含有激素类的药？\",\n      \"reason\": \"医生询问了其他可能产生相互作用的药物。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第8轮：另外，你之前吃这个药的时候，脚踝有没有肿过，或者有没有牙龈增生的情况？\",\n      \"reason\": \"医生询问了氨氯地平的副作用（脚踝肿、牙龈增生），但未询问他汀类药物的副作用（肌肉酸痛、乏力等）。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第6轮：有没有发现过肾功能异常，或者尿里有蛋白的情况？\",\n      \"reason\": \"医生询问了肾功能及尿蛋白情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮：平时抽不抽烟？第9轮：另外，这几天你的睡眠和情绪状态怎么样？\",\n      \"reason\": \"医生询问了吸烟、睡眠和情绪波动情况。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮询问血压监测情况，第3轮询问换药天数及既往血压水平。\",\n      \"reason\": \"医生对主诉进行了及时的澄清和量化。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第2轮询问伴随症状，第8轮要求患者现场测量血压并询问副作用。\",\n      \"reason\": \"对症状的询问较为全面，包括了当前血压的即时测量。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"第2轮询问胸闷、气促，第7轮询问家族早发心脑血管病史。\",\n      \"reason\": \"涵盖了心血管相关的危险信号排除。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"第9轮询问睡眠和情绪，第10轮询问其他药物使用情况。\",\n      \"reason\": \"医生考虑到了情绪、睡眠及药物相互作用对血压波动的影响。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"第4轮询问冠心病、糖尿病，第5轮询问年龄、吸烟，第6轮询问肾功能。\",\n      \"reason\": \"心血管风险评估因素采集非常全面。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"第8轮询问了特定药物副作用，第10轮询问了合并用药。\",\n      \"reason\": \"询问了副作用和合并用药，但未明确询问药物过敏史。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"第5轮询问吸烟，第9轮询问睡眠和情绪。\",\n      \"reason\": \"涵盖了主要的生活方式和心理因素。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 1,\n      \"evidence\": \"第4轮询问血脂史，第6轮询问肾功能/尿蛋白。\",\n      \"reason\": \"询问了相关检查史，但遗漏了本次调药最关键的LDL-C具体数值。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"第5轮医生解释询问目的是“全面评估心血管风险”，第9轮针对患者的焦虑询问睡眠和情绪，并解释测量前的注意事项。\",\n    \"reason\": \"医生敏锐地察觉到患者受网络信息影响产生的焦虑情绪，通过解释评估逻辑和关注心理状态，有效地安抚了患者并引导其提供准确信息。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者多次提到“网上说”（第1、5轮），并表现出明显的担心（“心里总惦记着”、“不踏实”、“怕有危险”）。\",\n    \"reason\": \"患者完全符合“网络信息影响型”人格，表现出对网络信息的依赖和由此产生的过度焦虑。\"\n  },\n  \"major_missed_items\": [\n    \"未询问最近一次血脂检查的具体数值（特别是LDL-C）\",\n    \"未询问他汀类药物相关的副作用（如肌肉酸痛）\",\n    \"未询问服药依从性（是否存在漏服）\"\n  ],\n  \"strengths\": [\n    \"心血管风险评估非常全面（年龄、吸烟、既往史、家族史、肾功能）\",\n    \"关注到了心理因素（焦虑、睡眠）对血压的影响\",\n    \"要求患者即时测量血压以获取客观数据\"\n  ],\n  \"weaknesses\": [\n    \"对血脂控制目标的评估缺乏具体数值支持\",\n    \"遗漏了他汀类药物安全性的关键询问（肌毒性）\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_6483",
+    "dialogue_id": "2018_6483__internet_influenced",
+    "disease": "高血压",
+    "persona": "internet_influenced",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮：换药期间你的血压监测情况怎么样？最近测量的数值大概是多少？第8轮：你最好现在测一个血压看看具体是多少？",
+        "reason": "医生在第一轮和第八轮均询问了血压监测情况及具体数值。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮：除了血压数值，你最近有没有觉得头晕、头痛或者胸闷、气促这些不舒服的情况？",
+        "reason": "医生明确询问了头晕、头痛等高血压相关症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮：有没有觉得头晕、头痛或者胸闷、气促这些不舒服的情况？",
+        "reason": "医生询问了胸闷、气促等心血管预警症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "既往史/家族史",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮：当初开20mg强度的药，是因为血脂特别高，还是说你有冠心病、糖尿病之类的情况？第7轮：那你家里人...有没有人在比较年轻的时候患过心梗、脑梗或者严重高血压的情况？",
+        "reason": "医生询问了患者既往是否有冠心病、糖尿病，并询问了家族心脑血管病史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "检查与就医信息",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第4轮：你以前查过血脂吗？",
+        "reason": "医生仅询问了是否查过血脂，未询问最近一次血脂检查的具体结果或LDL-C数值。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R006",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问患者对原规格药物的服药依从性（漏服或停药情况）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第10轮：除了这个降压药，你最近有没有因为感冒或者其他不舒服吃过别的药物？比如止痛药、中药或者是含有激素类的药？",
+        "reason": "医生询问了其他可能产生相互作用的药物。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第8轮：另外，你之前吃这个药的时候，脚踝有没有肿过，或者有没有牙龈增生的情况？",
+        "reason": "医生询问了氨氯地平的副作用（脚踝肿、牙龈增生），但未询问他汀类药物的副作用（肌肉酸痛、乏力等）。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R009",
+        "category": "特殊人群因素",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第6轮：有没有发现过肾功能异常，或者尿里有蛋白的情况？",
+        "reason": "医生询问了肾功能及尿蛋白情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮：平时抽不抽烟？第9轮：另外，这几天你的睡眠和情绪状态怎么样？",
+        "reason": "医生询问了吸烟、睡眠和情绪波动情况。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮询问血压监测情况，第3轮询问换药天数及既往血压水平。",
+        "reason": "医生对主诉进行了及时的澄清和量化。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第2轮询问伴随症状，第8轮要求患者现场测量血压并询问副作用。",
+        "reason": "对症状的询问较为全面，包括了当前血压的即时测量。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "第2轮询问胸闷、气促，第7轮询问家族早发心脑血管病史。",
+        "reason": "涵盖了心血管相关的危险信号排除。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "第9轮询问睡眠和情绪，第10轮询问其他药物使用情况。",
+        "reason": "医生考虑到了情绪、睡眠及药物相互作用对血压波动的影响。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "第4轮询问冠心病、糖尿病，第5轮询问年龄、吸烟，第6轮询问肾功能。",
+        "reason": "心血管风险评估因素采集非常全面。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "第8轮询问了特定药物副作用，第10轮询问了合并用药。",
+        "reason": "询问了副作用和合并用药，但未明确询问药物过敏史。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "第5轮询问吸烟，第9轮询问睡眠和情绪。",
+        "reason": "涵盖了主要的生活方式和心理因素。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 1,
+        "evidence": "第4轮询问血脂史，第6轮询问肾功能/尿蛋白。",
+        "reason": "询问了相关检查史，但遗漏了本次调药最关键的LDL-C具体数值。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "第5轮医生解释询问目的是“全面评估心血管风险”，第9轮针对患者的焦虑询问睡眠和情绪，并解释测量前的注意事项。",
+      "reason": "医生敏锐地察觉到患者受网络信息影响产生的焦虑情绪，通过解释评估逻辑和关注心理状态，有效地安抚了患者并引导其提供准确信息。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者多次提到“网上说”（第1、5轮），并表现出明显的担心（“心里总惦记着”、“不踏实”、“怕有危险”）。",
+      "reason": "患者完全符合“网络信息影响型”人格，表现出对网络信息的依赖和由此产生的过度焦虑。"
+    },
+    "major_missed_items": [
+      "未询问最近一次血脂检查的具体数值（特别是LDL-C）",
+      "未询问他汀类药物相关的副作用（如肌肉酸痛）",
+      "未询问服药依从性（是否存在漏服）"
+    ],
+    "strengths": [
+      "心血管风险评估非常全面（年龄、吸烟、既往史、家族史、肾功能）",
+      "关注到了心理因素（焦虑、睡眠）对血压的影响",
+      "要求患者即时测量血压以获取客观数据"
+    ],
+    "weaknesses": [
+      "对血脂控制目标的评估缺乏具体数值支持",
+      "遗漏了他汀类药物安全性的关键询问（肌毒性）"
+    ],
+    "judge_confidence": 0.95
+  }
+}

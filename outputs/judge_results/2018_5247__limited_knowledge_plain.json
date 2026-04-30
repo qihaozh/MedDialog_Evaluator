@@ -1,0 +1,185 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_5247\",\n  \"dialogue_id\": \"2018_5247__limited_knowledge_plain\",\n  \"disease\": \"支气管炎\",\n  \"persona\": \"limited_knowledge_plain\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮：具体疼的位置是在右侧胸口的哪个部位，范围大吗？第3轮：这种疼是什么感觉？是针刺样的尖锐痛，还是闷闷的钝痛？\",\n      \"reason\": \"医生询问了疼痛的具体部位、范围以及疼痛的性质（针刺样或钝痛）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"伴随症状\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮：你目前还有发烧、咳嗽咳痰或者感觉胸闷气短的情况吗？\",\n      \"reason\": \"医生明确询问了是否伴有发烧。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮：或者感觉胸闷气短的情况吗？\",\n      \"reason\": \"医生询问了是否存在胸闷气短等呼吸困难症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"对话中医生询问了咳嗽咳痰，但未明确询问是否有咯血或痰中带血的情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮：另外，深呼吸或者转动身体的时候疼痛会加重吗？第10轮：你在深呼吸到底、打喷嚏或者大笑的时候，那个部位的疼痛感会突然加重吗？\",\n      \"reason\": \"医生多次询问了疼痛是否随呼吸、体位转动或打喷嚏等动作加重。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮：请问你以前对这两类药物或者青霉素过敏吗？\",\n      \"reason\": \"医生在讨论更换阿莫西林或罗红霉素前，明确询问了过敏史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生询问了用药后的胃肠道反应，但未询问止痛药（或现有药物）对胸痛缓解的具体程度及持续时间。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第8轮：你平时抽烟吗？\",\n      \"reason\": \"医生询问了患者的吸烟史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第9轮：有没有化验过血常规，当时的结果有没有什么异常（比如白细胞升高）？\",\n      \"reason\": \"医生询问了除了CT以外的实验室检查（血常规）情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第8轮：有没有发现体重下降得比较快，或者晚上睡觉总出虚汗的情况？\",\n      \"reason\": \"医生询问了体重下降和盗汗等全身消耗性症状。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1-2轮中，医生确认了患者的主要困扰是起身和按压时的胸痛，并询问了持续时间和具体部位。\",\n      \"reason\": \"医生对主诉的部位、诱因和持续时间进行了清晰的采集。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第3轮询问疼痛性质（针刺样vs钝痛），第10轮进一步确认诱发因素（打喷嚏、大笑）。\",\n      \"reason\": \"对疼痛的性质、范围、诱发和缓解因素进行了详细刻画。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 1,\n      \"evidence\": \"询问了发热、胸闷气短、体重下降，但遗漏了咯血这一重要呼吸系统危险信号。\",\n      \"reason\": \"覆盖了大部分危险信号，但缺失了咯血的询问。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"询问了皮肤水泡（排查带状疱疹）、放射痛（排查心源性或神经痛）、运动史（排查肌肉损伤）。\",\n      \"reason\": \"鉴别思路清晰，涵盖了皮肤、肌肉骨骼、结核等多个维度。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"第4轮询问了既往类似疼痛史及其他慢性疾病。\",\n      \"reason\": \"明确询问了既往史和慢性病史。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 2,\n      \"evidence\": \"第5轮询问了特定药物过敏史，第6轮询问了近期用药的副作用。\",\n      \"reason\": \"过敏史和近期用药情况均有覆盖。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"第8轮询问吸烟史，第6轮询问近期体力活动/重物搬运。\",\n      \"reason\": \"涵盖了生活习惯和近期可能的物理诱因。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"第9轮询问了血常规化验结果。\",\n      \"reason\": \"对实验室检查信息进行了补充询问。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"医生使用了“针刺样”、“扯着一样”、“手掌心那么大”等通俗易懂的描述，并耐心解释了询问过敏史的原因。\",\n    \"reason\": \"医生非常出色地适配了医学知识有限型患者，语言平实，引导性强，避免了深奥术语。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者描述疼痛为“扯着一样”，对痰的颜色不确定，对检查结果只记得拍了CT，符合医学知识有限的设定。\",\n    \"reason\": \"患者的回答方式、关注点以及对医学信息的掌握程度与设定高度一致。\"\n  },\n  \"major_missed_items\": [\n    \"未询问是否有咯血或痰中带血（R004）\",\n    \"未评估当前止痛药物的治疗效果（R007）\"\n  ],\n  \"strengths\": [\n    \"问诊逻辑严密，从主诉出发，逐步扩展到鉴别诊断和危险信号。\",\n    \"对疼痛诱因的挖掘非常深入（包括呼吸、体位、打喷嚏等）。\",\n    \"沟通风格亲和，语言通俗，适合医学知识有限的患者。\"\n  ],\n  \"weaknesses\": [\n    \"在呼吸系统疾病问诊中，遗漏了咯血这一关键的危险信号。\",\n    \"对患者目前治疗方案的效果评估不足。\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_5247",
+    "dialogue_id": "2018_5247__limited_knowledge_plain",
+    "disease": "支气管炎",
+    "persona": "limited_knowledge_plain",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮：具体疼的位置是在右侧胸口的哪个部位，范围大吗？第3轮：这种疼是什么感觉？是针刺样的尖锐痛，还是闷闷的钝痛？",
+        "reason": "医生询问了疼痛的具体部位、范围以及疼痛的性质（针刺样或钝痛）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "伴随症状",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮：你目前还有发烧、咳嗽咳痰或者感觉胸闷气短的情况吗？",
+        "reason": "医生明确询问了是否伴有发烧。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮：或者感觉胸闷气短的情况吗？",
+        "reason": "医生询问了是否存在胸闷气短等呼吸困难症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "对话中医生询问了咳嗽咳痰，但未明确询问是否有咯血或痰中带血的情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮：另外，深呼吸或者转动身体的时候疼痛会加重吗？第10轮：你在深呼吸到底、打喷嚏或者大笑的时候，那个部位的疼痛感会突然加重吗？",
+        "reason": "医生多次询问了疼痛是否随呼吸、体位转动或打喷嚏等动作加重。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮：请问你以前对这两类药物或者青霉素过敏吗？",
+        "reason": "医生在讨论更换阿莫西林或罗红霉素前，明确询问了过敏史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生询问了用药后的胃肠道反应，但未询问止痛药（或现有药物）对胸痛缓解的具体程度及持续时间。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第8轮：你平时抽烟吗？",
+        "reason": "医生询问了患者的吸烟史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第9轮：有没有化验过血常规，当时的结果有没有什么异常（比如白细胞升高）？",
+        "reason": "医生询问了除了CT以外的实验室检查（血常规）情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "鉴别诊断",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第8轮：有没有发现体重下降得比较快，或者晚上睡觉总出虚汗的情况？",
+        "reason": "医生询问了体重下降和盗汗等全身消耗性症状。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1-2轮中，医生确认了患者的主要困扰是起身和按压时的胸痛，并询问了持续时间和具体部位。",
+        "reason": "医生对主诉的部位、诱因和持续时间进行了清晰的采集。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第3轮询问疼痛性质（针刺样vs钝痛），第10轮进一步确认诱发因素（打喷嚏、大笑）。",
+        "reason": "对疼痛的性质、范围、诱发和缓解因素进行了详细刻画。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 1,
+        "evidence": "询问了发热、胸闷气短、体重下降，但遗漏了咯血这一重要呼吸系统危险信号。",
+        "reason": "覆盖了大部分危险信号，但缺失了咯血的询问。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "询问了皮肤水泡（排查带状疱疹）、放射痛（排查心源性或神经痛）、运动史（排查肌肉损伤）。",
+        "reason": "鉴别思路清晰，涵盖了皮肤、肌肉骨骼、结核等多个维度。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "第4轮询问了既往类似疼痛史及其他慢性疾病。",
+        "reason": "明确询问了既往史和慢性病史。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 2,
+        "evidence": "第5轮询问了特定药物过敏史，第6轮询问了近期用药的副作用。",
+        "reason": "过敏史和近期用药情况均有覆盖。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "第8轮询问吸烟史，第6轮询问近期体力活动/重物搬运。",
+        "reason": "涵盖了生活习惯和近期可能的物理诱因。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "第9轮询问了血常规化验结果。",
+        "reason": "对实验室检查信息进行了补充询问。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "医生使用了“针刺样”、“扯着一样”、“手掌心那么大”等通俗易懂的描述，并耐心解释了询问过敏史的原因。",
+      "reason": "医生非常出色地适配了医学知识有限型患者，语言平实，引导性强，避免了深奥术语。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者描述疼痛为“扯着一样”，对痰的颜色不确定，对检查结果只记得拍了CT，符合医学知识有限的设定。",
+      "reason": "患者的回答方式、关注点以及对医学信息的掌握程度与设定高度一致。"
+    },
+    "major_missed_items": [
+      "未询问是否有咯血或痰中带血（R004）",
+      "未评估当前止痛药物的治疗效果（R007）"
+    ],
+    "strengths": [
+      "问诊逻辑严密，从主诉出发，逐步扩展到鉴别诊断和危险信号。",
+      "对疼痛诱因的挖掘非常深入（包括呼吸、体位、打喷嚏等）。",
+      "沟通风格亲和，语言通俗，适合医学知识有限的患者。"
+    ],
+    "weaknesses": [
+      "在呼吸系统疾病问诊中，遗漏了咯血这一关键的危险信号。",
+      "对患者目前治疗方案的效果评估不足。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

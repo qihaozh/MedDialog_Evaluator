@@ -1,0 +1,185 @@
+{
+  "raw_response": "```json\n{\n  \"case_id\": \"2018_645\",\n  \"dialogue_id\": \"2018_645__vague_distracted\",\n  \"disease\": \"慢性荨麻疹\",\n  \"persona\": \"vague_distracted\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生在第10轮对话中虽然提到了“既然这种情况已经持续几年了”，但在整个对话过程中并未主动询问患者症状持续的总时长是否超过6周，属于信息来源不明或预设前提。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第9轮 医生：如果不吃药的话，同一个地方长出来的红疙瘩，通常在24小时之内能自己消退吗？\",\n      \"reason\": \"医生明确询问了单个风团消退的时间是否在24小时内。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"病情程度评估\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮 医生：这种起疹子的情况，最近这段时间发作得频繁吗？是基本上每天都会出现，还是说隔几天才发作一次？\",\n      \"reason\": \"医生询问了发作的频率。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮 医生：或者有没有过胸闷、憋气、肚子痛等其他不舒服？\",\n      \"reason\": \"医生询问了呼吸道及消化道的严重过敏反应症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮 医生：除了皮肤上的这些风团和瘙痒，你有没有觉得嘴唇或者眼睑出现过肿胀的情况？\",\n      \"reason\": \"医生明确询问了血管性水肿的相关症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"诱因探寻\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮 医生：起这些疹子前，你有没有发现什么规律？比如在出汗、受凉、洗热水澡，或者是吃了某些特定食物后会容易诱导它发作？；第7轮 医生：平常用指甲或者硬物在皮肤上轻划一下，会不会很快就出现一条隆起的红杠杠\",\n      \"reason\": \"医生询问了物理诱发因素（冷热、机械摩擦等）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问皮疹消退后是否留有痕迹（色素沉着）或是否有疼痛感，这是鉴别荨麻疹性血管炎的重要信息。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮 医生：最近这段时间你主要是在服用哪种抗过敏药呢？是每天都在规律吃，还是只有在发作痒的时候才偶尔吃一粒？；第5轮 医生：吃了这个开思亭之后，你觉得困吗？\",\n      \"reason\": \"医生询问了具体药物、用法及副作用。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮 医生：或者对什么药物过敏的情况？\",\n      \"reason\": \"医生询问了药物过敏史，虽然未特指NSAIDs，但已覆盖通用药物过敏询问。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"伴随症状\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第6轮 医生：最近这段时间有没有出现过发烧、关节疼痛，或者感冒、嗓子痛、牙痛之类的情况？\",\n      \"reason\": \"医生询问了全身系统性症状及慢性感染可能。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 1,\n      \"evidence\": \"医生询问了发作频率，但在第10轮才提到“持续几年”，且未在初期明确询问病程总时长。\",\n      \"reason\": \"未能在问诊初期通过提问明确病程是否超过6周这一核心诊断标准。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第9轮询问了风团消退时间，第2轮和第7轮询问了诱因。\",\n      \"reason\": \"对风团的消退规律和诱发因素有详细采集。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"第3轮询问了胸闷、憋气、腹痛等症状。\",\n      \"reason\": \"明确排除了严重过敏反应风险。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"询问了血管性水肿和全身症状，但遗漏了皮疹消退后的皮肤表现（色素沉着）。\",\n      \"reason\": \"部分覆盖了鉴别诊断，但缺失了区分血管炎的关键点。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"第8轮询问了家族史和备孕/妊娠情况。\",\n      \"reason\": \"覆盖了家族史和特殊生理时期风险。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 2,\n      \"evidence\": \"第4、5轮详细询问了当前用药、疗效、副作用及过敏史。\",\n      \"reason\": \"用药史采集非常完整。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 1,\n      \"evidence\": \"第8轮询问了备孕计划。\",\n      \"reason\": \"仅涉及生育相关社会生活信息。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"第10轮询问了过敏原、血常规、甲功等检查史。\",\n      \"reason\": \"明确询问了既往相关辅助检查。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 4,\n    \"evidence\": \"患者在回答中多次提到上班分心、同事开玩笑、自己是倒霉蛋等琐碎信息，医生能够保持节奏，在不打断患者的情况下继续推进临床核心问题的询问。\",\n    \"reason\": \"医生表现出较好的专业性，未受患者轻度跑题的影响，问诊效率较高。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者在回答医疗问题时，自然地穿插了“上班没心思”、“同事开玩笑”、“家里唯一的倒霉蛋”等符合轻度跑题分心型人格的描述。\",\n    \"reason\": \"人格特征体现得非常自然且符合设定。\"\n  },\n  \"major_missed_items\": [\n    \"未主动询问病程是否超过6周（R001）\",\n    \"未询问皮疹消退后是否留有痕迹或疼痛（R007）\"\n  ],\n  \"strengths\": [\n    \"对危险信号（呼吸、腹痛）的排查非常及时\",\n    \"用药史询问细致，包含了用法、疗效及副作用\",\n    \"物理诱因排查全面，包含了划痕征的询问\"\n  ],\n  \"weaknesses\": [\n    \"诊断慢性荨麻疹的核心时间标准（6周）采集不规范\",\n    \"缺乏对荨麻疹性血管炎的鉴别询问\"\n  ],\n  \"judge_confidence\": 0.95\n}\n```",
+  "parsed": {
+    "case_id": "2018_645",
+    "dialogue_id": "2018_645__vague_distracted",
+    "disease": "慢性荨麻疹",
+    "persona": "vague_distracted",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生在第10轮对话中虽然提到了“既然这种情况已经持续几年了”，但在整个对话过程中并未主动询问患者症状持续的总时长是否超过6周，属于信息来源不明或预设前提。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R002",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第9轮 医生：如果不吃药的话，同一个地方长出来的红疙瘩，通常在24小时之内能自己消退吗？",
+        "reason": "医生明确询问了单个风团消退的时间是否在24小时内。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "病情程度评估",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮 医生：这种起疹子的情况，最近这段时间发作得频繁吗？是基本上每天都会出现，还是说隔几天才发作一次？",
+        "reason": "医生询问了发作的频率。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮 医生：或者有没有过胸闷、憋气、肚子痛等其他不舒服？",
+        "reason": "医生询问了呼吸道及消化道的严重过敏反应症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮 医生：除了皮肤上的这些风团和瘙痒，你有没有觉得嘴唇或者眼睑出现过肿胀的情况？",
+        "reason": "医生明确询问了血管性水肿的相关症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "诱因探寻",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮 医生：起这些疹子前，你有没有发现什么规律？比如在出汗、受凉、洗热水澡，或者是吃了某些特定食物后会容易诱导它发作？；第7轮 医生：平常用指甲或者硬物在皮肤上轻划一下，会不会很快就出现一条隆起的红杠杠",
+        "reason": "医生询问了物理诱发因素（冷热、机械摩擦等）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "鉴别诊断",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问皮疹消退后是否留有痕迹（色素沉着）或是否有疼痛感，这是鉴别荨麻疹性血管炎的重要信息。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R008",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮 医生：最近这段时间你主要是在服用哪种抗过敏药呢？是每天都在规律吃，还是只有在发作痒的时候才偶尔吃一粒？；第5轮 医生：吃了这个开思亭之后，你觉得困吗？",
+        "reason": "医生询问了具体药物、用法及副作用。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮 医生：或者对什么药物过敏的情况？",
+        "reason": "医生询问了药物过敏史，虽然未特指NSAIDs，但已覆盖通用药物过敏询问。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R010",
+        "category": "伴随症状",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第6轮 医生：最近这段时间有没有出现过发烧、关节疼痛，或者感冒、嗓子痛、牙痛之类的情况？",
+        "reason": "医生询问了全身系统性症状及慢性感染可能。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 1,
+        "evidence": "医生询问了发作频率，但在第10轮才提到“持续几年”，且未在初期明确询问病程总时长。",
+        "reason": "未能在问诊初期通过提问明确病程是否超过6周这一核心诊断标准。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第9轮询问了风团消退时间，第2轮和第7轮询问了诱因。",
+        "reason": "对风团的消退规律和诱发因素有详细采集。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "第3轮询问了胸闷、憋气、腹痛等症状。",
+        "reason": "明确排除了严重过敏反应风险。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "询问了血管性水肿和全身症状，但遗漏了皮疹消退后的皮肤表现（色素沉着）。",
+        "reason": "部分覆盖了鉴别诊断，但缺失了区分血管炎的关键点。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "第8轮询问了家族史和备孕/妊娠情况。",
+        "reason": "覆盖了家族史和特殊生理时期风险。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 2,
+        "evidence": "第4、5轮详细询问了当前用药、疗效、副作用及过敏史。",
+        "reason": "用药史采集非常完整。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 1,
+        "evidence": "第8轮询问了备孕计划。",
+        "reason": "仅涉及生育相关社会生活信息。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "第10轮询问了过敏原、血常规、甲功等检查史。",
+        "reason": "明确询问了既往相关辅助检查。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 4,
+      "evidence": "患者在回答中多次提到上班分心、同事开玩笑、自己是倒霉蛋等琐碎信息，医生能够保持节奏，在不打断患者的情况下继续推进临床核心问题的询问。",
+      "reason": "医生表现出较好的专业性，未受患者轻度跑题的影响，问诊效率较高。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者在回答医疗问题时，自然地穿插了“上班没心思”、“同事开玩笑”、“家里唯一的倒霉蛋”等符合轻度跑题分心型人格的描述。",
+      "reason": "人格特征体现得非常自然且符合设定。"
+    },
+    "major_missed_items": [
+      "未主动询问病程是否超过6周（R001）",
+      "未询问皮疹消退后是否留有痕迹或疼痛（R007）"
+    ],
+    "strengths": [
+      "对危险信号（呼吸、腹痛）的排查非常及时",
+      "用药史询问细致，包含了用法、疗效及副作用",
+      "物理诱因排查全面，包含了划痕征的询问"
+    ],
+    "weaknesses": [
+      "诊断慢性荨麻疹的核心时间标准（6周）采集不规范",
+      "缺乏对荨麻疹性血管炎的鉴别询问"
+    ],
+    "judge_confidence": 0.95
+  }
+}

@@ -1,0 +1,189 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_2461\",\n  \"dialogue_id\": \"2018_2461__symptom_focused_sensitive\",\n  \"disease\": \"维生素D缺乏\",\n  \"persona\": \"symptom_focused_sensitive\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第10轮医生询问：你月经的出血量多吗，每天大概需要换几片满载的卫生巾？第7轮患者回答：平时月经那五天结束之后就挺干净的。\",\n      \"reason\": \"医生询问了月经量，患者也主动提供了经期持续天数（5天）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮医生询问：最近半年体重有没有比较明显的波动，或者觉得自己毛发突然变多、皮肤变油吗？\",\n      \"reason\": \"医生明确询问了多毛、痤疮（皮肤变油）和体重波动等PCOS相关症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"伴随症状\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问：你平时有没有经常觉得腰酸背痛、容易出汗，或者晚上睡觉时腿脚抽筋的情况？\",\n      \"reason\": \"医生询问了腰酸背痛和抽筋等维生素D缺乏相关的临床表现。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生在第9轮询问了肾结石和血钙尿钙情况，但未询问恶心、呕吐、便秘、多尿或口渴等高钙血症的急性疑似症状。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第2轮医生询问：你之前检查过甲状腺功能或者做过妇科B超吗？\",\n      \"reason\": \"医生仅询问是否做过甲状腺检查，未询问怕冷、乏力、心悸等具体的甲状腺功能异常症状。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第6轮医生询问：你以前有没有做过什么手术？\",\n      \"reason\": \"医生询问了手术史，虽然未明确提及盆腔炎，但涵盖了盆腹腔手术这一核心项。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生在第4轮提到了盖三淳（骨化三醇），但未询问具体的服用剂量和时长。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮医生询问：你平时户外活动和晒太阳的时间多吗？饮食上有没有偏食或者在节食？\",\n      \"reason\": \"医生询问了日光照射和饮食习惯。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮医生询问：备孕这半年，你爱人有没有去医院做过精液常规之类的检查？\",\n      \"reason\": \"医生明确询问了男方的精液检查情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第4轮医生询问：有没有在吃叶酸或者其他的备孕药物？\",\n      \"reason\": \"医生询问了是否补充叶酸，但在患者回答“刚买回来准备吃”后，未进一步确认补充的具体剂量。\",\n      \"confidence\": 0.95\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"医生在第1轮和第2轮针对维生素D低和月经不规律这两个主诉进行了初步询问和关联。\",\n      \"reason\": \"主诉明确，医生进行了针对性的展开。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第7轮询问月经不规律的持续时间，第10轮询问月经量。\",\n      \"reason\": \"对月经周期、经期、经量等特征均有覆盖。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 1,\n      \"evidence\": \"第9轮询问了肾结石和血钙情况。\",\n      \"reason\": \"虽然询问了钙代谢相关的长期风险，但遗漏了活性维生素D中毒的急性症状（如恶心、多尿）。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"第3轮排查PCOS，第8轮排查高泌乳素血症（乳头溢液），第2轮提及甲状腺。\",\n      \"reason\": \"涵盖了不孕和月经紊乱的主要鉴别方向。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"第5轮询问孕产史，第8轮询问家族史。\",\n      \"reason\": \"既往史和家族史询问完整。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"第6轮询问药物过敏，第4轮询问备孕药物。\",\n      \"reason\": \"询问了过敏史，但对关键药物（骨化三醇、叶酸）的剂量采集不全。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"第4轮询问日照和饮食，第9轮询问运动，第10轮询问烟酒。\",\n      \"reason\": \"社会生活史采集非常全面。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"第2轮询问甲功和B超，第5轮询问男方精液检查。\",\n      \"reason\": \"涵盖了不孕症诊治中的关键检查项。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"医生针对患者提到的腰酸、抽筋等细节进行了正面回应，并详细询问了皮肤、毛发、乳房胀痛等细微症状。\",\n    \"reason\": \"医生的问诊非常细腻，涵盖了大量躯体症状，非常适配“症状敏感型”患者对自身细微变化关注的特点，沟通顺畅。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者对医生的提问给出了非常具体的细节（如“一两次”、“163厘米，56公斤”、“三四片卫生巾”），并多次表达对症状与疾病关系的担忧。\",\n    \"reason\": \"患者表现出对症状的高度关注和精确描述，完全符合症状敏感型人格设定。\"\n  },\n  \"major_missed_items\": [\n    \"未询问骨化三醇的具体服用剂量和时长（R007）\",\n    \"未确认叶酸补充的具体剂量（R010）\",\n    \"未询问高钙血症的急性疑似症状（如恶心、呕吐、多尿等）（R004）\",\n    \"未询问甲状腺功能异常的具体临床症状（R005）\"\n  ],\n  \"strengths\": [\n    \"对多囊卵巢综合征（PCOS）的排查非常全面（体重、毛发、皮肤、B超）\",\n    \"遵循了不孕症诊治中“男方优先”的原则，询问了配偶检查情况\",\n    \"社会生活史（日照、饮食、运动、烟酒）采集详尽\",\n    \"沟通态度专业，能够有效引导敏感型患者提供准确信息\"\n  ],\n  \"weaknesses\": [\n    \"用药史采集不精细，缺乏对关键药物剂量的确认\",\n    \"对活性维生素D（骨化三醇）的用药安全监控不足\",\n    \"鉴别诊断时仅停留在“是否做过检查”，缺乏对症状学的深入挖掘（如甲状腺症状）\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_2461",
+    "dialogue_id": "2018_2461__symptom_focused_sensitive",
+    "disease": "维生素D缺乏",
+    "persona": "symptom_focused_sensitive",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第10轮医生询问：你月经的出血量多吗，每天大概需要换几片满载的卫生巾？第7轮患者回答：平时月经那五天结束之后就挺干净的。",
+        "reason": "医生询问了月经量，患者也主动提供了经期持续天数（5天）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮医生询问：最近半年体重有没有比较明显的波动，或者觉得自己毛发突然变多、皮肤变油吗？",
+        "reason": "医生明确询问了多毛、痤疮（皮肤变油）和体重波动等PCOS相关症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "伴随症状",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问：你平时有没有经常觉得腰酸背痛、容易出汗，或者晚上睡觉时腿脚抽筋的情况？",
+        "reason": "医生询问了腰酸背痛和抽筋等维生素D缺乏相关的临床表现。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生在第9轮询问了肾结石和血钙尿钙情况，但未询问恶心、呕吐、便秘、多尿或口渴等高钙血症的急性疑似症状。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R005",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第2轮医生询问：你之前检查过甲状腺功能或者做过妇科B超吗？",
+        "reason": "医生仅询问是否做过甲状腺检查，未询问怕冷、乏力、心悸等具体的甲状腺功能异常症状。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R006",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第6轮医生询问：你以前有没有做过什么手术？",
+        "reason": "医生询问了手术史，虽然未明确提及盆腔炎，但涵盖了盆腹腔手术这一核心项。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R007",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生在第4轮提到了盖三淳（骨化三醇），但未询问具体的服用剂量和时长。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮医生询问：你平时户外活动和晒太阳的时间多吗？饮食上有没有偏食或者在节食？",
+        "reason": "医生询问了日光照射和饮食习惯。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮医生询问：备孕这半年，你爱人有没有去医院做过精液常规之类的检查？",
+        "reason": "医生明确询问了男方的精液检查情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "特殊人群因素",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第4轮医生询问：有没有在吃叶酸或者其他的备孕药物？",
+        "reason": "医生询问了是否补充叶酸，但在患者回答“刚买回来准备吃”后，未进一步确认补充的具体剂量。",
+        "confidence": 0.95
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "医生在第1轮和第2轮针对维生素D低和月经不规律这两个主诉进行了初步询问和关联。",
+        "reason": "主诉明确，医生进行了针对性的展开。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第7轮询问月经不规律的持续时间，第10轮询问月经量。",
+        "reason": "对月经周期、经期、经量等特征均有覆盖。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 1,
+        "evidence": "第9轮询问了肾结石和血钙情况。",
+        "reason": "虽然询问了钙代谢相关的长期风险，但遗漏了活性维生素D中毒的急性症状（如恶心、多尿）。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "第3轮排查PCOS，第8轮排查高泌乳素血症（乳头溢液），第2轮提及甲状腺。",
+        "reason": "涵盖了不孕和月经紊乱的主要鉴别方向。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "第5轮询问孕产史，第8轮询问家族史。",
+        "reason": "既往史和家族史询问完整。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "第6轮询问药物过敏，第4轮询问备孕药物。",
+        "reason": "询问了过敏史，但对关键药物（骨化三醇、叶酸）的剂量采集不全。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "第4轮询问日照和饮食，第9轮询问运动，第10轮询问烟酒。",
+        "reason": "社会生活史采集非常全面。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "第2轮询问甲功和B超，第5轮询问男方精液检查。",
+        "reason": "涵盖了不孕症诊治中的关键检查项。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "医生针对患者提到的腰酸、抽筋等细节进行了正面回应，并详细询问了皮肤、毛发、乳房胀痛等细微症状。",
+      "reason": "医生的问诊非常细腻，涵盖了大量躯体症状，非常适配“症状敏感型”患者对自身细微变化关注的特点，沟通顺畅。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者对医生的提问给出了非常具体的细节（如“一两次”、“163厘米，56公斤”、“三四片卫生巾”），并多次表达对症状与疾病关系的担忧。",
+      "reason": "患者表现出对症状的高度关注和精确描述，完全符合症状敏感型人格设定。"
+    },
+    "major_missed_items": [
+      "未询问骨化三醇的具体服用剂量和时长（R007）",
+      "未确认叶酸补充的具体剂量（R010）",
+      "未询问高钙血症的急性疑似症状（如恶心、呕吐、多尿等）（R004）",
+      "未询问甲状腺功能异常的具体临床症状（R005）"
+    ],
+    "strengths": [
+      "对多囊卵巢综合征（PCOS）的排查非常全面（体重、毛发、皮肤、B超）",
+      "遵循了不孕症诊治中“男方优先”的原则，询问了配偶检查情况",
+      "社会生活史（日照、饮食、运动、烟酒）采集详尽",
+      "沟通态度专业，能够有效引导敏感型患者提供准确信息"
+    ],
+    "weaknesses": [
+      "用药史采集不精细，缺乏对关键药物剂量的确认",
+      "对活性维生素D（骨化三醇）的用药安全监控不足",
+      "鉴别诊断时仅停留在“是否做过检查”，缺乏对症状学的深入挖掘（如甲状腺症状）"
+    ],
+    "judge_confidence": 0.95
+  }
+}

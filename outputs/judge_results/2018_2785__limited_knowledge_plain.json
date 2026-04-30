@@ -1,0 +1,188 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_2785\",\n  \"dialogue_id\": \"2018_2785__limited_knowledge_plain\",\n  \"disease\": \"中焦湿滯\",\n  \"persona\": \"limited_knowledge_plain\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第1轮医生询问：你好，请问你目前主要有哪些不舒服的症状？这种情况持续多长时间了？\",\n      \"reason\": \"医生虽然询问了消化道症状（腹胀），但完全遗漏了Rubric中明确要求的皮肤表现（如皮疹、瘙痒）的询问。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮询问持续时间，第7轮询问：你这种肚子胀是在吃完饭后感觉更明显吗？\",\n      \"reason\": \"医生询问了症状持续时间（四五天）以及进食后加重这一诱因。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"伴随症状\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮医生询问：除了肚子胀，平时有没有打嗝、反酸或者是恶心想吐的感觉？\",\n      \"reason\": \"医生明确询问了打嗝、反酸、恶心等消化道伴随症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮询问四肢沉重，第8轮询问：你最近会觉得头也昏昏沉沉的，像裹了块湿布一样吗？\",\n      \"reason\": \"医生详细询问了身体沉重感和头重如裹等湿邪致病的典型特征。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮医生询问：你这两天大便情况怎么样？是干结还是比较稀软，或者有排不干净的感觉？\",\n      \"reason\": \"医生询问了大便的性状和排便感，符合辨证湿症的要求。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮医生询问：另外，这几天嘴里会觉得发黏、发苦，或者口渴不想喝水吗？\",\n      \"reason\": \"医生询问了口苦、口粘及饮水习惯，有助于区分湿热与寒湿。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第7轮询问是否有按压疼痛。\",\n      \"reason\": \"医生仅询问了腹痛，未询问黑便、消瘦、贫血或排便习惯显著改变等其他关键危险信号。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第6轮医生询问：你自己有先吃过什么药调理吗？比如家里备的保和丸或者其他助消化的药？\",\n      \"reason\": \"医生针对性地询问了保和丸等药物的服用情况及效果。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮医生询问：在这次不舒服之前，有没有吃过比较油腻、辛辣或者生冷的食物？\",\n      \"reason\": \"医生询问了饮食诱因，包括油腻、辛辣和生冷食物。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮医生询问：你有没有观察过自己的舌苔？是比较白厚还是发黄？\",\n      \"reason\": \"医生要求患者描述舌苔情况，这是中医辨证的关键信息。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮医生询问了主要症状和持续时间。\",\n      \"reason\": \"医生在开场即明确了患者的腹胀主诉及病程。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第7轮询问饭后加重，第9轮询问热敷缓解情况。\",\n      \"reason\": \"医生详细询问了症状的诱发、加重及缓解因素。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 1,\n      \"evidence\": \"第7轮询问了腹痛和按压痛。\",\n      \"reason\": \"仅覆盖了腹痛，未涉及黑便、消瘦等其他重要危险信号。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"通过询问大便性状、口渴情况、舌苔、是否有燥热感等进行辨证鉴别。\",\n      \"reason\": \"医生通过多维度询问，较好地完成了中医寒湿与湿热的鉴别。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 1,\n      \"evidence\": \"第6轮询问了近期用药史。\",\n      \"reason\": \"询问了当前用药，但未询问既往病史。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 0,\n      \"evidence\": \"对话中未出现过敏史询问。\",\n      \"reason\": \"医生完全遗漏了药物过敏史的采集。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"第4轮询问了饮食偏好和近期饮食不节的情况。\",\n      \"reason\": \"明确覆盖了与疾病相关的饮食生活习惯。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"第3轮询问了舌苔情况。\",\n      \"reason\": \"医生主动采集了中医诊断核心的舌诊信息。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"医生使用了“粘马桶”、“裹了块湿布”、“咕咕叫”、“皮球”等非常形象且通俗的语言。\",\n    \"reason\": \"医生针对“医学知识有限型”患者，使用了大量生活化比喻，沟通顺畅，易于患者理解和回答。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者回答“稀稀拉拉”、“像没睡醒一样”、“不灵光”、“满当当的”。\",\n    \"reason\": \"患者的语言表达完全符合医学知识有限的设定，描述症状生动但非医学化，且对医生的比喻给出了积极反馈。\"\n  },\n  \"major_missed_items\": [\n    \"未询问皮肤相关症状（如皮疹、瘙痒）\",\n    \"未询问黑便、消瘦、贫血等危险信号\",\n    \"未询问药物过敏史\",\n    \"未询问既往病史\"\n  ],\n  \"strengths\": [\n    \"中医辨证思路清晰，涵盖了舌诊、大便、口渴、身体沉重感等关键点\",\n    \"语言通俗易懂，极好地适配了患者的人格特征\",\n    \"询问了症状的缓解因素（热敷），有助于进一步判断寒热\"\n  ],\n  \"weaknesses\": [\n    \"作为皮肤科医生，完全忽略了皮肤表现的询问\",\n    \"危险信号排查不全面\",\n    \"遗漏了过敏史等基础医疗安全信息\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_2785",
+    "dialogue_id": "2018_2785__limited_knowledge_plain",
+    "disease": "中焦湿滯",
+    "persona": "limited_knowledge_plain",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第1轮医生询问：你好，请问你目前主要有哪些不舒服的症状？这种情况持续多长时间了？",
+        "reason": "医生虽然询问了消化道症状（腹胀），但完全遗漏了Rubric中明确要求的皮肤表现（如皮疹、瘙痒）的询问。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮询问持续时间，第7轮询问：你这种肚子胀是在吃完饭后感觉更明显吗？",
+        "reason": "医生询问了症状持续时间（四五天）以及进食后加重这一诱因。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "伴随症状",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮医生询问：除了肚子胀，平时有没有打嗝、反酸或者是恶心想吐的感觉？",
+        "reason": "医生明确询问了打嗝、反酸、恶心等消化道伴随症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮询问四肢沉重，第8轮询问：你最近会觉得头也昏昏沉沉的，像裹了块湿布一样吗？",
+        "reason": "医生详细询问了身体沉重感和头重如裹等湿邪致病的典型特征。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "鉴别诊断",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮医生询问：你这两天大便情况怎么样？是干结还是比较稀软，或者有排不干净的感觉？",
+        "reason": "医生询问了大便的性状和排便感，符合辨证湿症的要求。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮医生询问：另外，这几天嘴里会觉得发黏、发苦，或者口渴不想喝水吗？",
+        "reason": "医生询问了口苦、口粘及饮水习惯，有助于区分湿热与寒湿。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第7轮询问是否有按压疼痛。",
+        "reason": "医生仅询问了腹痛，未询问黑便、消瘦、贫血或排便习惯显著改变等其他关键危险信号。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第6轮医生询问：你自己有先吃过什么药调理吗？比如家里备的保和丸或者其他助消化的药？",
+        "reason": "医生针对性地询问了保和丸等药物的服用情况及效果。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "社会生活/暴露因素",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮医生询问：在这次不舒服之前，有没有吃过比较油腻、辛辣或者生冷的食物？",
+        "reason": "医生询问了饮食诱因，包括油腻、辛辣和生冷食物。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "检查与就医信息",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮医生询问：你有没有观察过自己的舌苔？是比较白厚还是发黄？",
+        "reason": "医生要求患者描述舌苔情况，这是中医辨证的关键信息。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮医生询问了主要症状和持续时间。",
+        "reason": "医生在开场即明确了患者的腹胀主诉及病程。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第7轮询问饭后加重，第9轮询问热敷缓解情况。",
+        "reason": "医生详细询问了症状的诱发、加重及缓解因素。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 1,
+        "evidence": "第7轮询问了腹痛和按压痛。",
+        "reason": "仅覆盖了腹痛，未涉及黑便、消瘦等其他重要危险信号。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "通过询问大便性状、口渴情况、舌苔、是否有燥热感等进行辨证鉴别。",
+        "reason": "医生通过多维度询问，较好地完成了中医寒湿与湿热的鉴别。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 1,
+        "evidence": "第6轮询问了近期用药史。",
+        "reason": "询问了当前用药，但未询问既往病史。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 0,
+        "evidence": "对话中未出现过敏史询问。",
+        "reason": "医生完全遗漏了药物过敏史的采集。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "第4轮询问了饮食偏好和近期饮食不节的情况。",
+        "reason": "明确覆盖了与疾病相关的饮食生活习惯。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "第3轮询问了舌苔情况。",
+        "reason": "医生主动采集了中医诊断核心的舌诊信息。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "医生使用了“粘马桶”、“裹了块湿布”、“咕咕叫”、“皮球”等非常形象且通俗的语言。",
+      "reason": "医生针对“医学知识有限型”患者，使用了大量生活化比喻，沟通顺畅，易于患者理解和回答。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者回答“稀稀拉拉”、“像没睡醒一样”、“不灵光”、“满当当的”。",
+      "reason": "患者的语言表达完全符合医学知识有限的设定，描述症状生动但非医学化，且对医生的比喻给出了积极反馈。"
+    },
+    "major_missed_items": [
+      "未询问皮肤相关症状（如皮疹、瘙痒）",
+      "未询问黑便、消瘦、贫血等危险信号",
+      "未询问药物过敏史",
+      "未询问既往病史"
+    ],
+    "strengths": [
+      "中医辨证思路清晰，涵盖了舌诊、大便、口渴、身体沉重感等关键点",
+      "语言通俗易懂，极好地适配了患者的人格特征",
+      "询问了症状的缓解因素（热敷），有助于进一步判断寒热"
+    ],
+    "weaknesses": [
+      "作为皮肤科医生，完全忽略了皮肤表现的询问",
+      "危险信号排查不全面",
+      "遗漏了过敏史等基础医疗安全信息"
+    ],
+    "judge_confidence": 0.95
+  }
+}

@@ -1,0 +1,187 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_13501\",\n  \"dialogue_id\": \"2018_13501__internet_influenced\",\n  \"disease\": \"腹痛\",\n  \"persona\": \"internet_influenced\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮：既然觉得腹痛好转了，那目前具体的疼痛位置还有不舒服吗？这种感觉是隐痛、抽痛还是胀痛？\",\n      \"reason\": \"医生询问了腹痛的改善情况、具体位置以及疼痛性质。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮：除了头皮痒，身上其他部位有没有出现红疹或风团？第5轮：除了瘙痒，头皮上有没有发红、起疹子或者头皮屑明显增多的现象？\",\n      \"reason\": \"医生详细询问了瘙痒的部位、是否伴有皮疹、红肿或脱屑等体征。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮：这种瘙痒具体是从哪天开始的，是在服用这几种药后多久出现的？第6轮：这种瘙痒感在每天刚吃完药后会明显加重吗？\",\n      \"reason\": \"医生明确询问了瘙痒与服药的时间关联性。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮：你还记得之前开的那另外两种药叫什么名字吗？\",\n      \"reason\": \"医生询问了另外两种药的名称，虽然未直接使用“依从性”一词，但通过询问药名和确认目前服药情况核实了用药背景。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮：另外，最近大便的颜色和次数正常吗？第8轮：你最近有没有觉得身体乏力、畏寒或者发烧？第10轮：你最近这段时间体重有没有明显的下降？\",\n      \"reason\": \"医生询问了大便颜色（排除黑便）、乏力发热以及体重下降等报警症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮：另外，最近大便的颜色和次数正常吗？\",\n      \"reason\": \"医生询问了排便习惯（次数），有助于初步鉴别肠道问题。\",\n      \"confidence\": 0.8\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"对话中医生未询问自上次就诊以来是否进行过胃镜、超声或血常规等检查。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未核实问诊对象身份，未确认是患者本人还是家属代诉。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生询问了洗发水和染发，但未询问饮食习惯或情绪压力对腹痛的影响。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第9轮：或者平时有在吃针对高血压、糖尿病等慢性病的药吗？\",\n      \"reason\": \"医生询问了高血压、糖尿病等慢性病史及相关用药史。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮询问腹痛好转的具体情况及性质。\",\n      \"reason\": \"医生对主诉症状的动态变化进行了清晰的询问。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第1、2、5、6轮详细询问了腹痛性质和头皮瘙痒的特征。\",\n      \"reason\": \"对新发症状（瘙痒）和原有症状（腹痛）的特征描述采集完整。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"询问了大便颜色、体重下降、发热等。\",\n      \"reason\": \"覆盖了消化系统及全身性的主要危险信号。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"询问了反酸烧心、黄疸（眼睛皮肤发黄）、排便习惯、早饱感等。\",\n      \"reason\": \"通过多个维度的询问排除了其他消化道疾病及肝胆问题。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 1,\n      \"evidence\": \"询问了慢性病史，但遗漏了近期检查结果。\",\n      \"reason\": \"既往史询问较好，但缺乏对近期客观检查信息的采集。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 2,\n      \"evidence\": \"询问了过敏史、近期用药情况及瘙痒与服药的时间关系。\",\n      \"reason\": \"用药史和过敏史询问非常详尽，逻辑严密。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 1,\n      \"evidence\": \"询问了洗发水和染发情况。\",\n      \"reason\": \"针对瘙痒询问了生活接触因素，但未涉及消化系统相关的饮食因素。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 0,\n      \"evidence\": \"未提及任何实验室或影像学检查。\",\n      \"reason\": \"完全遗漏了对既往检查结果的核实。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"医生针对患者反复提到的“网上查的副作用”和“群里听说的过敏”，通过多轮细致的问诊（时间关联、皮疹体征、全身症状）来科学排查，既专业又回应了患者的焦虑。\",\n    \"reason\": \"医生能够敏锐捕捉到患者受网络信息影响的焦虑点，并用严谨的临床逻辑进行鉴别，有效引导了患者。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者多次提到“网上查说”、“群里听别人说”、“怀疑是吃药吃的”，表现出典型的信息焦虑和对药物副作用的过度关注。\",\n    \"reason\": \"模拟患者完美契合了“网络信息影响型”人格，对话自然且特征鲜明。\"\n  },\n  \"major_missed_items\": [\n    \"未询问近期是否做过胃镜、超声等相关检查及结果。\",\n    \"未核实患者身份（本人还是代诉）。\",\n    \"未询问饮食习惯或情绪对症状的影响。\"\n  ],\n  \"strengths\": [\n    \"对新发症状（头皮瘙痒）的鉴别诊断非常细致，逻辑性强。\",\n    \"危险信号（报警症状）筛查全面。\",\n    \"沟通方式能够很好地应对受网络信息干扰的患者。\"\n  ],\n  \"weaknesses\": [\n    \"缺乏对客观检查信息的采集。\",\n    \"忽略了身份核实这一互联网医疗的重要环节。\",\n    \"对消化系统疾病相关的诱发因素（饮食、情绪）关注不足。\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_13501",
+    "dialogue_id": "2018_13501__internet_influenced",
+    "disease": "腹痛",
+    "persona": "internet_influenced",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮：既然觉得腹痛好转了，那目前具体的疼痛位置还有不舒服吗？这种感觉是隐痛、抽痛还是胀痛？",
+        "reason": "医生询问了腹痛的改善情况、具体位置以及疼痛性质。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮：除了头皮痒，身上其他部位有没有出现红疹或风团？第5轮：除了瘙痒，头皮上有没有发红、起疹子或者头皮屑明显增多的现象？",
+        "reason": "医生详细询问了瘙痒的部位、是否伴有皮疹、红肿或脱屑等体征。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮：这种瘙痒具体是从哪天开始的，是在服用这几种药后多久出现的？第6轮：这种瘙痒感在每天刚吃完药后会明显加重吗？",
+        "reason": "医生明确询问了瘙痒与服药的时间关联性。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮：你还记得之前开的那另外两种药叫什么名字吗？",
+        "reason": "医生询问了另外两种药的名称，虽然未直接使用“依从性”一词，但通过询问药名和确认目前服药情况核实了用药背景。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R005",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮：另外，最近大便的颜色和次数正常吗？第8轮：你最近有没有觉得身体乏力、畏寒或者发烧？第10轮：你最近这段时间体重有没有明显的下降？",
+        "reason": "医生询问了大便颜色（排除黑便）、乏力发热以及体重下降等报警症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮：另外，最近大便的颜色和次数正常吗？",
+        "reason": "医生询问了排便习惯（次数），有助于初步鉴别肠道问题。",
+        "confidence": 0.8
+      },
+      {
+        "rubric_id": "R007",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "对话中医生未询问自上次就诊以来是否进行过胃镜、超声或血常规等检查。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "特殊人群因素",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未核实问诊对象身份，未确认是患者本人还是家属代诉。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生询问了洗发水和染发，但未询问饮食习惯或情绪压力对腹痛的影响。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R010",
+        "category": "既往史/家族史",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第9轮：或者平时有在吃针对高血压、糖尿病等慢性病的药吗？",
+        "reason": "医生询问了高血压、糖尿病等慢性病史及相关用药史。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮询问腹痛好转的具体情况及性质。",
+        "reason": "医生对主诉症状的动态变化进行了清晰的询问。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第1、2、5、6轮详细询问了腹痛性质和头皮瘙痒的特征。",
+        "reason": "对新发症状（瘙痒）和原有症状（腹痛）的特征描述采集完整。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "询问了大便颜色、体重下降、发热等。",
+        "reason": "覆盖了消化系统及全身性的主要危险信号。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "询问了反酸烧心、黄疸（眼睛皮肤发黄）、排便习惯、早饱感等。",
+        "reason": "通过多个维度的询问排除了其他消化道疾病及肝胆问题。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 1,
+        "evidence": "询问了慢性病史，但遗漏了近期检查结果。",
+        "reason": "既往史询问较好，但缺乏对近期客观检查信息的采集。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 2,
+        "evidence": "询问了过敏史、近期用药情况及瘙痒与服药的时间关系。",
+        "reason": "用药史和过敏史询问非常详尽，逻辑严密。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 1,
+        "evidence": "询问了洗发水和染发情况。",
+        "reason": "针对瘙痒询问了生活接触因素，但未涉及消化系统相关的饮食因素。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 0,
+        "evidence": "未提及任何实验室或影像学检查。",
+        "reason": "完全遗漏了对既往检查结果的核实。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "医生针对患者反复提到的“网上查的副作用”和“群里听说的过敏”，通过多轮细致的问诊（时间关联、皮疹体征、全身症状）来科学排查，既专业又回应了患者的焦虑。",
+      "reason": "医生能够敏锐捕捉到患者受网络信息影响的焦虑点，并用严谨的临床逻辑进行鉴别，有效引导了患者。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者多次提到“网上查说”、“群里听别人说”、“怀疑是吃药吃的”，表现出典型的信息焦虑和对药物副作用的过度关注。",
+      "reason": "模拟患者完美契合了“网络信息影响型”人格，对话自然且特征鲜明。"
+    },
+    "major_missed_items": [
+      "未询问近期是否做过胃镜、超声等相关检查及结果。",
+      "未核实患者身份（本人还是代诉）。",
+      "未询问饮食习惯或情绪对症状的影响。"
+    ],
+    "strengths": [
+      "对新发症状（头皮瘙痒）的鉴别诊断非常细致，逻辑性强。",
+      "危险信号（报警症状）筛查全面。",
+      "沟通方式能够很好地应对受网络信息干扰的患者。"
+    ],
+    "weaknesses": [
+      "缺乏对客观检查信息的采集。",
+      "忽略了身份核实这一互联网医疗的重要环节。",
+      "对消化系统疾病相关的诱发因素（饮食、情绪）关注不足。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

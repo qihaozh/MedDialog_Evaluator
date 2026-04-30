@@ -1,0 +1,186 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_3202\",\n  \"dialogue_id\": \"2018_3202__internet_influenced\",\n  \"disease\": \"高血压；慢性肾炎\",\n  \"persona\": \"internet_influenced\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮 医生：另外，这几天你在家量的血压大概是多少？患者：血压这几天在家量的高压130左右，低压在90。\",\n      \"reason\": \"医生询问了居家血压的具体数值，患者给出了收缩压和舒张压。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"对话中患者并未提到“生殖器疼”，医生也未就此进行询问。虽然第3轮询问了尿痛，但未涉及Rubric要求的其他细节。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮 医生：或者早晨起来有没有发现眼睑浮肿，或者双下肢按压后有凹陷性水肿的情况？\",\n      \"reason\": \"医生明确询问了眼睑和下肢水肿的情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮 医生：比如尿里的泡沫是不是增多了且长时间不消散。第7轮 医生：里面的尿蛋白（PRO）和潜血（BLD或ERY）分别是几个加号？\",\n      \"reason\": \"医生询问了泡沫尿及潜血情况，反映了肾炎活动度。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第8轮 医生：尿酸现在升到了480，你最近有没有觉得大脚趾、脚踝或者其他关节有红肿、疼痛的感觉？\",\n      \"reason\": \"医生通过询问关节症状来排查痛风这一继发因素。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮 医生：另外，你目前正在吃的厄贝沙坦、硝苯地平、非布司他这些药，剂量还是按上次说的没变吧？患者：药还是按您之前说的剂量吃的：厄贝沙坦早晚各一片，硝苯地平早中晚各半片，非布司他每天吃四分之一。\",\n      \"reason\": \"医生确认了多种关键药物的剂量和频次。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问患者是否服用过非甾体抗炎药或其他肾毒性药物。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第10轮 医生：你最近的饮食还是在严格坚持低盐和低蛋白（少吃肉类、豆制品）吗？\",\n      \"reason\": \"医生询问了低盐低蛋白饮食的执行情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮 医生：这次化验尿微量白蛋白是留取的24小时尿，还是只留了一次晨尿？第10轮 医生：但最准确的判断还是得靠“24小时尿蛋白定量”，建议你下次复查时一定要补上。\",\n      \"reason\": \"医生询问了尿检类型，并强调了24小时尿蛋白定量的重要性。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第6轮 医生：另外，再帮我找找有没有‘血钾’（或者简写成K）这一项，数值是多少？这对接下来调整用药的安全非常重要。\",\n      \"reason\": \"医生明确询问了血钾指标，并解释了其对用药安全的重要性。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"医生在第1轮和第2轮针对患者关注的尿微量白蛋白升高进行了深入询问，并澄清了患者的担忧。\",\n      \"reason\": \"医生不仅关注了化验单数值，还结合了患者的心理状态进行引导。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第1轮询问水肿、泡沫尿，第2轮询问疲劳、腰酸、食欲，第10轮询问夜尿次数。\",\n      \"reason\": \"对慢性肾炎相关症状进行了多维度的覆盖。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"第6轮询问血钾，第9轮询问贫血相关症状（心慌、气喘、头晕）。\",\n      \"reason\": \"识别了高钾血症风险和贫血症状，属于关键的病情评估。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"第3轮询问感冒发烧、尿急尿痛，第8轮询问关节红肿热痛。\",\n      \"reason\": \"排除了感染诱发因素及痛风等继发因素。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 1,\n      \"evidence\": \"第8轮询问了关节症状以排查痛风。\",\n      \"reason\": \"虽然排查了痛风，但未提及糖尿病、系统性红斑狼疮等其他常见继发性肾病病史。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 2,\n      \"evidence\": \"第4轮详细核对了厄贝沙坦、硝苯地平、非布司他的剂量，第8轮询问了护肝片的使用原因。\",\n      \"reason\": \"对当前复杂用药情况进行了细致核实。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"第10轮详细询问了低盐低蛋白饮食的执行细节。\",\n      \"reason\": \"准确评估了慢性肾病管理中的核心生活方式因素。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"医生分步骤询问了肌酐、尿酸、血红蛋白、尿微量白蛋白、血钾、尿常规（PRO/BLD）等关键指标。\",\n      \"reason\": \"对化验单信息的采集非常全面且具有逻辑性。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"医生多次使用“别太紧张”、“先别太担心”等语言安抚患者，并针对患者在网上看到的“3个加号说明肾功能漏得厉害”进行了专业解释，说明单次尿检受尿液浓缩影响。\",\n    \"reason\": \"医生敏锐察觉到患者受网络信息影响产生的焦虑，通过解释原理和安抚情绪，有效地引导了问诊过程。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者多次提到“看化验单数值高出这么多，我有点害怕”、“网上说这说明肾功能漏得厉害”、“单子上好多箭头向上向下的，我也看不大明白”。\",\n    \"reason\": \"患者表现出对化验单数值的高度敏感、对网络信息的盲从以及对病情的过度担忧，完全符合“网络信息影响型”人格。\"\n  },\n  \"major_missed_items\": [\n    \"未询问是否服用非甾体抗炎药（NSAIDs）等肾毒性药物。\",\n    \"未明确询问糖尿病、自身免疫性疾病等既往病史。\"\n  ],\n  \"strengths\": [\n    \"对化验单指标的核对非常细致且全面（肌酐、尿酸、血钾、HGB、尿常规等）。\",\n    \"用药核查清晰，明确了每种药物的具体频次和剂量。\",\n    \"沟通技巧优秀，成功安抚了焦虑的患者并纠正了其对尿蛋白加号的片面理解。\",\n    \"强调了24小时尿蛋白定量这一金标准的重要性。\"\n  ],\n  \"weaknesses\": [\n    \"遗漏了对潜在肾毒性药物接触史的询问。\",\n    \"对继发性肾病病史（如糖尿病）的排查不够全面。\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_3202",
+    "dialogue_id": "2018_3202__internet_influenced",
+    "disease": "高血压；慢性肾炎",
+    "persona": "internet_influenced",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮 医生：另外，这几天你在家量的血压大概是多少？患者：血压这几天在家量的高压130左右，低压在90。",
+        "reason": "医生询问了居家血压的具体数值，患者给出了收缩压和舒张压。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "对话中患者并未提到“生殖器疼”，医生也未就此进行询问。虽然第3轮询问了尿痛，但未涉及Rubric要求的其他细节。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮 医生：或者早晨起来有没有发现眼睑浮肿，或者双下肢按压后有凹陷性水肿的情况？",
+        "reason": "医生明确询问了眼睑和下肢水肿的情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮 医生：比如尿里的泡沫是不是增多了且长时间不消散。第7轮 医生：里面的尿蛋白（PRO）和潜血（BLD或ERY）分别是几个加号？",
+        "reason": "医生询问了泡沫尿及潜血情况，反映了肾炎活动度。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第8轮 医生：尿酸现在升到了480，你最近有没有觉得大脚趾、脚踝或者其他关节有红肿、疼痛的感觉？",
+        "reason": "医生通过询问关节症状来排查痛风这一继发因素。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R006",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮 医生：另外，你目前正在吃的厄贝沙坦、硝苯地平、非布司他这些药，剂量还是按上次说的没变吧？患者：药还是按您之前说的剂量吃的：厄贝沙坦早晚各一片，硝苯地平早中晚各半片，非布司他每天吃四分之一。",
+        "reason": "医生确认了多种关键药物的剂量和频次。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问患者是否服用过非甾体抗炎药或其他肾毒性药物。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "社会生活/暴露因素",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第10轮 医生：你最近的饮食还是在严格坚持低盐和低蛋白（少吃肉类、豆制品）吗？",
+        "reason": "医生询问了低盐低蛋白饮食的执行情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮 医生：这次化验尿微量白蛋白是留取的24小时尿，还是只留了一次晨尿？第10轮 医生：但最准确的判断还是得靠“24小时尿蛋白定量”，建议你下次复查时一定要补上。",
+        "reason": "医生询问了尿检类型，并强调了24小时尿蛋白定量的重要性。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "检查与就医信息",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第6轮 医生：另外，再帮我找找有没有‘血钾’（或者简写成K）这一项，数值是多少？这对接下来调整用药的安全非常重要。",
+        "reason": "医生明确询问了血钾指标，并解释了其对用药安全的重要性。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "医生在第1轮和第2轮针对患者关注的尿微量白蛋白升高进行了深入询问，并澄清了患者的担忧。",
+        "reason": "医生不仅关注了化验单数值，还结合了患者的心理状态进行引导。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第1轮询问水肿、泡沫尿，第2轮询问疲劳、腰酸、食欲，第10轮询问夜尿次数。",
+        "reason": "对慢性肾炎相关症状进行了多维度的覆盖。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "第6轮询问血钾，第9轮询问贫血相关症状（心慌、气喘、头晕）。",
+        "reason": "识别了高钾血症风险和贫血症状，属于关键的病情评估。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "第3轮询问感冒发烧、尿急尿痛，第8轮询问关节红肿热痛。",
+        "reason": "排除了感染诱发因素及痛风等继发因素。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 1,
+        "evidence": "第8轮询问了关节症状以排查痛风。",
+        "reason": "虽然排查了痛风，但未提及糖尿病、系统性红斑狼疮等其他常见继发性肾病病史。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 2,
+        "evidence": "第4轮详细核对了厄贝沙坦、硝苯地平、非布司他的剂量，第8轮询问了护肝片的使用原因。",
+        "reason": "对当前复杂用药情况进行了细致核实。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "第10轮详细询问了低盐低蛋白饮食的执行细节。",
+        "reason": "准确评估了慢性肾病管理中的核心生活方式因素。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "医生分步骤询问了肌酐、尿酸、血红蛋白、尿微量白蛋白、血钾、尿常规（PRO/BLD）等关键指标。",
+        "reason": "对化验单信息的采集非常全面且具有逻辑性。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "医生多次使用“别太紧张”、“先别太担心”等语言安抚患者，并针对患者在网上看到的“3个加号说明肾功能漏得厉害”进行了专业解释，说明单次尿检受尿液浓缩影响。",
+      "reason": "医生敏锐察觉到患者受网络信息影响产生的焦虑，通过解释原理和安抚情绪，有效地引导了问诊过程。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者多次提到“看化验单数值高出这么多，我有点害怕”、“网上说这说明肾功能漏得厉害”、“单子上好多箭头向上向下的，我也看不大明白”。",
+      "reason": "患者表现出对化验单数值的高度敏感、对网络信息的盲从以及对病情的过度担忧，完全符合“网络信息影响型”人格。"
+    },
+    "major_missed_items": [
+      "未询问是否服用非甾体抗炎药（NSAIDs）等肾毒性药物。",
+      "未明确询问糖尿病、自身免疫性疾病等既往病史。"
+    ],
+    "strengths": [
+      "对化验单指标的核对非常细致且全面（肌酐、尿酸、血钾、HGB、尿常规等）。",
+      "用药核查清晰，明确了每种药物的具体频次和剂量。",
+      "沟通技巧优秀，成功安抚了焦虑的患者并纠正了其对尿蛋白加号的片面理解。",
+      "强调了24小时尿蛋白定量这一金标准的重要性。"
+    ],
+    "weaknesses": [
+      "遗漏了对潜在肾毒性药物接触史的询问。",
+      "对继发性肾病病史（如糖尿病）的排查不够全面。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

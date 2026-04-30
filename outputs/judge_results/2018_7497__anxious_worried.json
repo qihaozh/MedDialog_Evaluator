@@ -1,0 +1,188 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_7497\",\n  \"dialogue_id\": \"2018_7497__anxious_worried\",\n  \"disease\": \"胃炎，肠炎，抑郁症；脾肾阳虚，肝气郁结，心神不宁\",\n  \"persona\": \"anxious_worried\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问胃肠道具体不舒服（腹痛、胀气、大便次数）；第2轮询问大便形状；第6轮询问体重是否有明显下降。\",\n      \"reason\": \"医生详细询问了胃肠道症状的表现、持续时间，并筛查了体重下降这一报警症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"伴随症状\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮医生询问睡眠质量（入睡困难、易醒、多梦）以及胸口憋闷、叹气等症状。\",\n      \"reason\": \"医生评估了抑郁症相关的睡眠障碍及躯体化症状（胸闷叹气），虽然未直接询问情绪低落程度，但通过症状询问覆盖了抑郁的核心表现。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"对话中未出现关于自伤、自杀意念或计划的询问。\",\n      \"reason\": \"对于诊断包含抑郁症的患者，医生完全遗漏了自杀风险的筛查，这是临床安全的重大缺失。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮询问眼睛不舒服的具体法；第9轮询问眼睛模糊重影是阵发性还是持续性，以及与休息/心情的关系。\",\n      \"reason\": \"医生详细询问了眼部症状的特征及其与情绪、疲劳的关系，有助于鉴别躯体化障碍。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮询问排尿情况（尿频尿急尿不尽、起夜）；第6轮和第8轮询问胸口不舒服的具体位置、性质、诱因及持续时间。\",\n      \"reason\": \"医生针对患者担心的前列腺和胸腺问题进行了针对性的症状排查，而非简单敷衍。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"对话中未询问高血压、糖尿病等慢性病史或既往心理疾病史。\",\n      \"reason\": \"医生未对患者的既往健康状况进行核实。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第10轮医生询问患者现在是否有在服用针对抑郁或胃肠方面的药物。\",\n      \"reason\": \"医生询问了当前的用药情况，虽然未明确询问过敏史，但完成了用药史的核实。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"对话中未涉及生活事件、人际压力或工作环境等诱因的询问。\",\n      \"reason\": \"医生未探寻导致抑郁或肝气郁结的社会心理因素。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第7轮医生询问患者是否做过具体的检查（B超、CT、心电图）及检查报告结果。\",\n      \"reason\": \"医生主动了解了既往的客观检查信息。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"中医辨证相关\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮询问怕冷、手脚发凉、没力气、腰膝酸软；第10轮询问口苦、口干。\",\n      \"reason\": \"医生询问了多个与脾肾阳虚、肝气郁结相关的中医辨证症状。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"医生在第1轮就针对胃肠道主诉进行了详细询问，并在后续轮次中逐一澄清了患者提到的眼睛、前列腺、胸口等不适。\",\n      \"reason\": \"对患者多系统的复杂主诉均有覆盖和澄清。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第8轮对胸痛的诱因、持续时间、缓解方式进行了详细询问；第9轮对眼部症状的性质进行了细化。\",\n      \"reason\": \"对主要症状的性质、诱因、时空特征询问得非常详细。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 1,\n      \"evidence\": \"第6轮询问了体重下降情况。\",\n      \"reason\": \"询问了消瘦这一报警症状，但严重遗漏了抑郁症患者的自杀风险评估。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"通过询问排尿症状、胸痛特征、眼部症状与情绪关系，有效进行了多系统疾病的鉴别。\",\n      \"reason\": \"针对患者的疑虑进行了系统的鉴别问诊。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 0,\n      \"evidence\": \"全程未询问既往史、家族史。\",\n      \"reason\": \"完全遗漏了既往病史的采集。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"第10轮询问了当前用药情况，但未询问药物过敏史。\",\n      \"reason\": \"部分覆盖了用药史，遗漏了过敏史。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 0,\n      \"evidence\": \"未询问任何社会心理因素或生活事件。\",\n      \"reason\": \"未覆盖此维度。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"第7轮明确询问了既往的影像学和心电图检查情况。\",\n      \"reason\": \"明确覆盖了检查信息的采集。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"患者多次表达对“大病”、“瘤子”、“身体垮了”的恐惧，医生在第6、7、8、9轮中耐心地针对这些具体担忧点进行医学询问，而非直接否定，这种方式能有效安抚焦虑型患者。\",\n    \"reason\": \"医生非常敏锐地捕捉到了患者“焦虑担忧”的特质，通过详细的症状排查来回应患者对严重疾病的恐惧，沟通方式专业且具有同理心。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者在每一轮对话中都表现出极度的担忧，如“会不会恶化成大病”、“身体是不是彻底垮了”、“是不是长了瘤子”、“担心眼睛会瞎掉”，完全符合焦虑担忧型人格。\",\n    \"reason\": \"患者的语言风格和关注点高度统一，充分体现了对病情的过度解读和对未来的灾难化思考。\"\n  },\n  \"major_missed_items\": [\n    \"自杀风险评估（自伤意念、计划）\",\n    \"既往病史（高血压、糖尿病等慢性病）\",\n    \"药物过敏史\",\n    \"社会心理应激因素（生活事件、工作压力）\"\n  ],\n  \"strengths\": [\n    \"对患者多系统躯体化症状的问诊非常细致，逻辑清晰。\",\n    \"能够针对患者的病理性焦虑点（如担心瘤子、前列腺病）进行科学的鉴别问诊。\",\n    \"中医辨证相关的症状采集较为全面。\"\n  ],\n  \"weaknesses\": [\n    \"严重遗漏抑郁症患者的安全风险评估（自杀筛查）。\",\n    \"缺乏对既往史和过敏史的常规询问。\",\n    \"忽视了心理疾病背后的社会环境因素。\"\n  ],\n  \"judge_confidence\": 1.0\n}",
+  "parsed": {
+    "case_id": "2018_7497",
+    "dialogue_id": "2018_7497__anxious_worried",
+    "disease": "胃炎，肠炎，抑郁症；脾肾阳虚，肝气郁结，心神不宁",
+    "persona": "anxious_worried",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问胃肠道具体不舒服（腹痛、胀气、大便次数）；第2轮询问大便形状；第6轮询问体重是否有明显下降。",
+        "reason": "医生详细询问了胃肠道症状的表现、持续时间，并筛查了体重下降这一报警症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "伴随症状",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮医生询问睡眠质量（入睡困难、易醒、多梦）以及胸口憋闷、叹气等症状。",
+        "reason": "医生评估了抑郁症相关的睡眠障碍及躯体化症状（胸闷叹气），虽然未直接询问情绪低落程度，但通过症状询问覆盖了抑郁的核心表现。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R003",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "对话中未出现关于自伤、自杀意念或计划的询问。",
+        "reason": "对于诊断包含抑郁症的患者，医生完全遗漏了自杀风险的筛查，这是临床安全的重大缺失。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮询问眼睛不舒服的具体法；第9轮询问眼睛模糊重影是阵发性还是持续性，以及与休息/心情的关系。",
+        "reason": "医生详细询问了眼部症状的特征及其与情绪、疲劳的关系，有助于鉴别躯体化障碍。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮询问排尿情况（尿频尿急尿不尽、起夜）；第6轮和第8轮询问胸口不舒服的具体位置、性质、诱因及持续时间。",
+        "reason": "医生针对患者担心的前列腺和胸腺问题进行了针对性的症状排查，而非简单敷衍。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "既往史/家族史",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "对话中未询问高血压、糖尿病等慢性病史或既往心理疾病史。",
+        "reason": "医生未对患者的既往健康状况进行核实。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第10轮医生询问患者现在是否有在服用针对抑郁或胃肠方面的药物。",
+        "reason": "医生询问了当前的用药情况，虽然未明确询问过敏史，但完成了用药史的核实。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R008",
+        "category": "社会生活/暴露因素",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "对话中未涉及生活事件、人际压力或工作环境等诱因的询问。",
+        "reason": "医生未探寻导致抑郁或肝气郁结的社会心理因素。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第7轮医生询问患者是否做过具体的检查（B超、CT、心电图）及检查报告结果。",
+        "reason": "医生主动了解了既往的客观检查信息。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "中医辨证相关",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮询问怕冷、手脚发凉、没力气、腰膝酸软；第10轮询问口苦、口干。",
+        "reason": "医生询问了多个与脾肾阳虚、肝气郁结相关的中医辨证症状。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "医生在第1轮就针对胃肠道主诉进行了详细询问，并在后续轮次中逐一澄清了患者提到的眼睛、前列腺、胸口等不适。",
+        "reason": "对患者多系统的复杂主诉均有覆盖和澄清。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第8轮对胸痛的诱因、持续时间、缓解方式进行了详细询问；第9轮对眼部症状的性质进行了细化。",
+        "reason": "对主要症状的性质、诱因、时空特征询问得非常详细。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 1,
+        "evidence": "第6轮询问了体重下降情况。",
+        "reason": "询问了消瘦这一报警症状，但严重遗漏了抑郁症患者的自杀风险评估。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "通过询问排尿症状、胸痛特征、眼部症状与情绪关系，有效进行了多系统疾病的鉴别。",
+        "reason": "针对患者的疑虑进行了系统的鉴别问诊。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 0,
+        "evidence": "全程未询问既往史、家族史。",
+        "reason": "完全遗漏了既往病史的采集。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "第10轮询问了当前用药情况，但未询问药物过敏史。",
+        "reason": "部分覆盖了用药史，遗漏了过敏史。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 0,
+        "evidence": "未询问任何社会心理因素或生活事件。",
+        "reason": "未覆盖此维度。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "第7轮明确询问了既往的影像学和心电图检查情况。",
+        "reason": "明确覆盖了检查信息的采集。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "患者多次表达对“大病”、“瘤子”、“身体垮了”的恐惧，医生在第6、7、8、9轮中耐心地针对这些具体担忧点进行医学询问，而非直接否定，这种方式能有效安抚焦虑型患者。",
+      "reason": "医生非常敏锐地捕捉到了患者“焦虑担忧”的特质，通过详细的症状排查来回应患者对严重疾病的恐惧，沟通方式专业且具有同理心。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者在每一轮对话中都表现出极度的担忧，如“会不会恶化成大病”、“身体是不是彻底垮了”、“是不是长了瘤子”、“担心眼睛会瞎掉”，完全符合焦虑担忧型人格。",
+      "reason": "患者的语言风格和关注点高度统一，充分体现了对病情的过度解读和对未来的灾难化思考。"
+    },
+    "major_missed_items": [
+      "自杀风险评估（自伤意念、计划）",
+      "既往病史（高血压、糖尿病等慢性病）",
+      "药物过敏史",
+      "社会心理应激因素（生活事件、工作压力）"
+    ],
+    "strengths": [
+      "对患者多系统躯体化症状的问诊非常细致，逻辑清晰。",
+      "能够针对患者的病理性焦虑点（如担心瘤子、前列腺病）进行科学的鉴别问诊。",
+      "中医辨证相关的症状采集较为全面。"
+    ],
+    "weaknesses": [
+      "严重遗漏抑郁症患者的安全风险评估（自杀筛查）。",
+      "缺乏对既往史和过敏史的常规询问。",
+      "忽视了心理疾病背后的社会环境因素。"
+    ],
+    "judge_confidence": 1.0
+  }
+}

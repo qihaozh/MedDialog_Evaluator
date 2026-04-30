@@ -1,0 +1,189 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_9537\",\n  \"dialogue_id\": \"2018_9537__poor_timeline_memory\",\n  \"disease\": \"病情稳定\",\n  \"persona\": \"poor_timeline_memory\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问：有没有出现过关节疼痛、新发的红斑皮疹；第3轮医生询问：这段时间有出现过发热、畏寒或者感冒咳嗽之类的情况吗？\",\n      \"reason\": \"医生在第1轮和第3轮明确询问了关节痛、皮疹和发热等SLE活动症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问：发现尿里泡沫增多这些情况？第9轮医生询问：最近有没有出现双下肢浮肿的情况？\",\n      \"reason\": \"医生询问了泡沫尿和下肢水肿，涵盖了狼疮肾炎活动的关键识别点。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮医生询问：你目前的这种稳定状态已经持续多久了？距离上一次病情波动（比如出现不适或化验指标异常）大约有多长时间？\",\n      \"reason\": \"医生明确询问了病情稳定的持续时长，这是评估备孕风险的核心信息。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮医生询问：你现在具体每天都在吃哪几种药，剂量分别是多少？\",\n      \"reason\": \"医生尝试核实具体的药物清单和剂量，尽管患者因记忆模糊未能详述，但医生已完成询问任务。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第6轮医生询问：另外，你以前有怀孕过吗？\",\n      \"reason\": \"医生询问了既往妊娠史，患者回答未怀孕，从而排除了既往不良妊娠史的风险。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮医生询问：有没有脱发、口腔溃疡之类的情况？第7轮医生询问：那你平时晒太阳后，皮肤会有明显的发红、刺痛或起皮疹的情况吗？\",\n      \"reason\": \"医生全面覆盖了脱发、口腔溃疡和光过敏等轻度活动体征的询问。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"对话中仅在第5轮提到“化验指标异常”和第6轮提到“尿蛋白阳性”的历史，未询问最近一次复查的具体实验室结果（如补体、抗dsDNA）。\",\n      \"reason\": \"医生未询问患者最近一次复查的具体客观指标结果，仅询问了既往病史。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第10轮医生询问：平时活动以后，比如爬楼梯或者走快路时，你会有胸闷、心慌或者气短的感觉吗？\",\n      \"reason\": \"医生询问了心肺受累相关的症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"对话中完全没有提及叶酸或营养补充相关内容。\",\n      \"reason\": \"医生未涉及备孕期叶酸补充的询问或建议。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"对话中未询问作息、压力等生活方式因素。\",\n      \"reason\": \"医生未询问患者的作息规律、情绪压力等诱发因素。\",\n      \"confidence\": 0.95\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"医生在开场和后续轮次中明确了患者目前处于稳定期并有备孕需求背景。\",\n      \"reason\": \"主诉及背景信息清晰。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"医生详细询问了关节痛、皮疹、发热、泡沫尿、水肿、脱发、溃疡、光过敏、雷诺现象（第8轮）等。\",\n      \"reason\": \"症状覆盖非常全面。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"询问了泡沫尿、水肿以及活动后胸闷气促。\",\n      \"reason\": \"涵盖了肾脏和心肺的危险信号。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"询问了雷诺现象（第8轮）、干燥症状（第8轮）以及家族史（第9轮）。\",\n      \"reason\": \"通过询问其他结缔组织病症状和家族史进行了鉴别。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"询问了既往妊娠史、肾炎病史、抗体阳性史及家族史。\",\n      \"reason\": \"既往史询问较为完整。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"询问了目前用药及剂量，但未询问药物过敏史。\",\n      \"reason\": \"用药史有覆盖，但缺失过敏史。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 0,\n      \"evidence\": \"未涉及作息、压力、具体防晒习惯等。\",\n      \"reason\": \"社会生活维度基本缺失。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 1,\n      \"evidence\": \"询问了家庭血压监测和既往化验异常史，但未询问近期具体的实验室复查指标。\",\n      \"reason\": \"检查信息覆盖不全。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"当患者在第3轮和第5轮表示记不清药名和具体日子时，医生在第4轮和第6轮表现出理解（“没关系”、“了解了”），并给出“下次带药盒”的务实建议。\",\n    \"reason\": \"医生对“时间线模糊型”患者表现出极高的耐心，没有反复纠结于患者记不清的细节，而是通过其他维度继续评估，沟通顺畅。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者多次使用“记不太清了”、“大概”、“好像”等词汇（第3、5、6、9轮），符合时间线模糊的设定。\",\n    \"reason\": \"患者人格特征表现一致且自然。\"\n  },\n  \"major_missed_items\": [\n    \"近期具体的实验室检查结果（补体、抗dsDNA、尿蛋白定量）\",\n    \"叶酸补充情况或建议\",\n    \"生活方式因素（作息、压力、防晒习惯）\",\n    \"药物过敏史\"\n  ],\n  \"strengths\": [\n    \"系统性红斑狼疮活动性症状筛查非常全面\",\n    \"关注了备孕相关的病情稳定时长和既往妊娠史\",\n    \"沟通技巧良好，有效应对了记忆模糊的患者\",\n    \"包含了雷诺现象、干燥症状等细致的鉴别诊断询问\"\n  ],\n  \"weaknesses\": [\n    \"缺乏对近期客观实验室指标的核实\",\n    \"未提供备孕相关的营养（叶酸）指导\",\n    \"忽略了生活方式对病情稳定的影响因素\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_9537",
+    "dialogue_id": "2018_9537__poor_timeline_memory",
+    "disease": "病情稳定",
+    "persona": "poor_timeline_memory",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问：有没有出现过关节疼痛、新发的红斑皮疹；第3轮医生询问：这段时间有出现过发热、畏寒或者感冒咳嗽之类的情况吗？",
+        "reason": "医生在第1轮和第3轮明确询问了关节痛、皮疹和发热等SLE活动症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问：发现尿里泡沫增多这些情况？第9轮医生询问：最近有没有出现双下肢浮肿的情况？",
+        "reason": "医生询问了泡沫尿和下肢水肿，涵盖了狼疮肾炎活动的关键识别点。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "特殊人群因素",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮医生询问：你目前的这种稳定状态已经持续多久了？距离上一次病情波动（比如出现不适或化验指标异常）大约有多长时间？",
+        "reason": "医生明确询问了病情稳定的持续时长，这是评估备孕风险的核心信息。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮医生询问：你现在具体每天都在吃哪几种药，剂量分别是多少？",
+        "reason": "医生尝试核实具体的药物清单和剂量，尽管患者因记忆模糊未能详述，但医生已完成询问任务。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第6轮医生询问：另外，你以前有怀孕过吗？",
+        "reason": "医生询问了既往妊娠史，患者回答未怀孕，从而排除了既往不良妊娠史的风险。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮医生询问：有没有脱发、口腔溃疡之类的情况？第7轮医生询问：那你平时晒太阳后，皮肤会有明显的发红、刺痛或起皮疹的情况吗？",
+        "reason": "医生全面覆盖了脱发、口腔溃疡和光过敏等轻度活动体征的询问。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "对话中仅在第5轮提到“化验指标异常”和第6轮提到“尿蛋白阳性”的历史，未询问最近一次复查的具体实验室结果（如补体、抗dsDNA）。",
+        "reason": "医生未询问患者最近一次复查的具体客观指标结果，仅询问了既往病史。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R008",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第10轮医生询问：平时活动以后，比如爬楼梯或者走快路时，你会有胸闷、心慌或者气短的感觉吗？",
+        "reason": "医生询问了心肺受累相关的症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "用药史/过敏史",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "对话中完全没有提及叶酸或营养补充相关内容。",
+        "reason": "医生未涉及备孕期叶酸补充的询问或建议。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "对话中未询问作息、压力等生活方式因素。",
+        "reason": "医生未询问患者的作息规律、情绪压力等诱发因素。",
+        "confidence": 0.95
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "医生在开场和后续轮次中明确了患者目前处于稳定期并有备孕需求背景。",
+        "reason": "主诉及背景信息清晰。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "医生详细询问了关节痛、皮疹、发热、泡沫尿、水肿、脱发、溃疡、光过敏、雷诺现象（第8轮）等。",
+        "reason": "症状覆盖非常全面。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "询问了泡沫尿、水肿以及活动后胸闷气促。",
+        "reason": "涵盖了肾脏和心肺的危险信号。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "询问了雷诺现象（第8轮）、干燥症状（第8轮）以及家族史（第9轮）。",
+        "reason": "通过询问其他结缔组织病症状和家族史进行了鉴别。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "询问了既往妊娠史、肾炎病史、抗体阳性史及家族史。",
+        "reason": "既往史询问较为完整。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "询问了目前用药及剂量，但未询问药物过敏史。",
+        "reason": "用药史有覆盖，但缺失过敏史。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 0,
+        "evidence": "未涉及作息、压力、具体防晒习惯等。",
+        "reason": "社会生活维度基本缺失。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 1,
+        "evidence": "询问了家庭血压监测和既往化验异常史，但未询问近期具体的实验室复查指标。",
+        "reason": "检查信息覆盖不全。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "当患者在第3轮和第5轮表示记不清药名和具体日子时，医生在第4轮和第6轮表现出理解（“没关系”、“了解了”），并给出“下次带药盒”的务实建议。",
+      "reason": "医生对“时间线模糊型”患者表现出极高的耐心，没有反复纠结于患者记不清的细节，而是通过其他维度继续评估，沟通顺畅。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者多次使用“记不太清了”、“大概”、“好像”等词汇（第3、5、6、9轮），符合时间线模糊的设定。",
+      "reason": "患者人格特征表现一致且自然。"
+    },
+    "major_missed_items": [
+      "近期具体的实验室检查结果（补体、抗dsDNA、尿蛋白定量）",
+      "叶酸补充情况或建议",
+      "生活方式因素（作息、压力、防晒习惯）",
+      "药物过敏史"
+    ],
+    "strengths": [
+      "系统性红斑狼疮活动性症状筛查非常全面",
+      "关注了备孕相关的病情稳定时长和既往妊娠史",
+      "沟通技巧良好，有效应对了记忆模糊的患者",
+      "包含了雷诺现象、干燥症状等细致的鉴别诊断询问"
+    ],
+    "weaknesses": [
+      "缺乏对近期客观实验室指标的核实",
+      "未提供备孕相关的营养（叶酸）指导",
+      "忽略了生活方式对病情稳定的影响因素"
+    ],
+    "judge_confidence": 0.95
+  }
+}

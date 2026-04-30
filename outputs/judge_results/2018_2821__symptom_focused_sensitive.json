@@ -1,0 +1,187 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_2821\",\n  \"dialogue_id\": \"2018_2821__symptom_focused_sensitive\",\n  \"disease\": \"癫痫\",\n  \"persona\": \"symptom_focused_sensitive\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问：‘失神’发作，目前大概多久会出现一次，最近一次发作是在什么时候？\",\n      \"reason\": \"医生明确询问了发作频率和末次发作时间。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮医生询问：除了意识模糊，有没有伴随肢体抽动、跌倒或者咬破舌头等情况？第4轮询问：有没有出现过全身抽搐、意识完全丧失的大发作？\",\n      \"reason\": \"医生详细询问了发作时的具体表现，包括意识状态和肢体抽动情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮医生询问：想确认下您现在是已经怀孕了，还是在备孕阶段？如果已经怀孕，目前是第几周了？\",\n      \"reason\": \"医生明确询问了患者的孕周。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮医生询问：您现在服用的拉莫三嗪每片是多少毫克的？\",\n      \"reason\": \"医生询问了药物的具体剂量和频次（患者回答了早晚各一片）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第6轮医生询问：您近期有没有去医院化验过拉莫三嗪的血药浓度？\",\n      \"reason\": \"医生明确询问了血药浓度监测情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第10轮医生询问：除了拉莫三嗪，您目前每天还在服用叶酸或者其他的孕期营养补充剂吗？\",\n      \"reason\": \"医生虽然询问了是否服用叶酸，但未确认补充的具体剂量，不符合Rubric中“确认补充的具体剂量”的要求。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问发作持续时间是否延长或是否存在发作间歇期意识不恢复等危险信号。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第7轮医生询问：您最近的睡眠质量怎么样？有没有出现过劳累、熬夜或者情绪波动比较大的情况？\",\n      \"reason\": \"医生询问了睡眠、劳累和情绪等诱发因素。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第9轮医生询问：之前有没有做过脑电图或者头颅核磁共振（MRI）等检查？\",\n      \"reason\": \"医生询问了脑电图等相关检查史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问头痛、视物模糊、水肿或血压情况，未能进行子痫的鉴别诊断。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮明确询问了发作频率和最近一次发作时间。\",\n      \"reason\": \"医生对主诉的频率和时间维度进行了清晰的采集。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第2轮和第4轮详细询问了发作时的意识状态、肢体动作及是否伴随咬舌跌倒。\",\n      \"reason\": \"对癫痫发作的症状特征描述采集非常完整。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 1,\n      \"evidence\": \"第4轮询问了是否有大发作。\",\n      \"reason\": \"虽然询问了大发作，但遗漏了发作持续时间延长等关键危险信号。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 0,\n      \"evidence\": \"对话中未涉及头痛、血压、水肿等鉴别子痫的信息。\",\n      \"reason\": \"完全未进行针对妊娠期特有抽搐原因（如子痫）的鉴别。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"第8轮询问了既往大发作病史及距今时间。\",\n      \"reason\": \"对既往病史的严重程度和控制情况进行了有效评估。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 2,\n      \"evidence\": \"第4轮询问了拉莫三嗪剂量，第10轮询问了叶酸补充情况。\",\n      \"reason\": \"覆盖了当前主要治疗药物和孕期关键补充剂。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"第7轮询问了睡眠、劳累和情绪波动。\",\n      \"reason\": \"对诱发癫痫的生活方式因素进行了全面询问。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"第6轮询问了血药浓度，第9轮询问了脑电图和核磁。\",\n      \"reason\": \"涵盖了癫痫管理中最重要的实验室和影像学检查信息。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 4,\n    \"evidence\": \"第7轮医生针对患者的焦虑情绪和睡眠进行了询问，并解释了诱发因素。\",\n    \"reason\": \"医生能够敏锐察觉患者的心理状态（焦虑、胡思乱想），并从生活方式角度给予关注，适配了症状敏感型患者的需求。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者使用了‘断电’、‘走神’、‘胡思乱想’等感性词汇，并表达了对发作频率增加的焦虑。\",\n    \"reason\": \"患者表现出对症状的高度关注和心理上的敏感焦虑，完全符合症状敏感型人格设定。\"\n  },\n  \"major_missed_items\": [\n    \"未询问叶酸的具体补充剂量（R006）\",\n    \"未询问发作持续时间是否延长等危险信号（R007）\",\n    \"未询问头痛、血压、水肿等以鉴别子痫（R010）\"\n  ],\n  \"strengths\": [\n    \"对癫痫发作类型的区分（小发作vs大发作）非常明确。\",\n    \"关注了孕期特有的血药浓度变化问题。\",\n    \"问诊逻辑清晰，从症状到用药再到诱因，环环相扣。\"\n  ],\n  \"weaknesses\": [\n    \"缺乏对妊娠期高血压/子痫的鉴别意识。\",\n    \"对叶酸的询问仅停留在“是否服用”，未深入到剂量层面。\",\n    \"未评估发作持续时间这一关键的危险指标。\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_2821",
+    "dialogue_id": "2018_2821__symptom_focused_sensitive",
+    "disease": "癫痫",
+    "persona": "symptom_focused_sensitive",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问：‘失神’发作，目前大概多久会出现一次，最近一次发作是在什么时候？",
+        "reason": "医生明确询问了发作频率和末次发作时间。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮医生询问：除了意识模糊，有没有伴随肢体抽动、跌倒或者咬破舌头等情况？第4轮询问：有没有出现过全身抽搐、意识完全丧失的大发作？",
+        "reason": "医生详细询问了发作时的具体表现，包括意识状态和肢体抽动情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "特殊人群因素",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮医生询问：想确认下您现在是已经怀孕了，还是在备孕阶段？如果已经怀孕，目前是第几周了？",
+        "reason": "医生明确询问了患者的孕周。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮医生询问：您现在服用的拉莫三嗪每片是多少毫克的？",
+        "reason": "医生询问了药物的具体剂量和频次（患者回答了早晚各一片）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "检查与就医信息",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第6轮医生询问：您近期有没有去医院化验过拉莫三嗪的血药浓度？",
+        "reason": "医生明确询问了血药浓度监测情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "特殊人群因素",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第10轮医生询问：除了拉莫三嗪，您目前每天还在服用叶酸或者其他的孕期营养补充剂吗？",
+        "reason": "医生虽然询问了是否服用叶酸，但未确认补充的具体剂量，不符合Rubric中“确认补充的具体剂量”的要求。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R007",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问发作持续时间是否延长或是否存在发作间歇期意识不恢复等危险信号。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第7轮医生询问：您最近的睡眠质量怎么样？有没有出现过劳累、熬夜或者情绪波动比较大的情况？",
+        "reason": "医生询问了睡眠、劳累和情绪等诱发因素。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "检查与就医信息",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第9轮医生询问：之前有没有做过脑电图或者头颅核磁共振（MRI）等检查？",
+        "reason": "医生询问了脑电图等相关检查史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问头痛、视物模糊、水肿或血压情况，未能进行子痫的鉴别诊断。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮明确询问了发作频率和最近一次发作时间。",
+        "reason": "医生对主诉的频率和时间维度进行了清晰的采集。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第2轮和第4轮详细询问了发作时的意识状态、肢体动作及是否伴随咬舌跌倒。",
+        "reason": "对癫痫发作的症状特征描述采集非常完整。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 1,
+        "evidence": "第4轮询问了是否有大发作。",
+        "reason": "虽然询问了大发作，但遗漏了发作持续时间延长等关键危险信号。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 0,
+        "evidence": "对话中未涉及头痛、血压、水肿等鉴别子痫的信息。",
+        "reason": "完全未进行针对妊娠期特有抽搐原因（如子痫）的鉴别。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "第8轮询问了既往大发作病史及距今时间。",
+        "reason": "对既往病史的严重程度和控制情况进行了有效评估。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 2,
+        "evidence": "第4轮询问了拉莫三嗪剂量，第10轮询问了叶酸补充情况。",
+        "reason": "覆盖了当前主要治疗药物和孕期关键补充剂。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "第7轮询问了睡眠、劳累和情绪波动。",
+        "reason": "对诱发癫痫的生活方式因素进行了全面询问。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "第6轮询问了血药浓度，第9轮询问了脑电图和核磁。",
+        "reason": "涵盖了癫痫管理中最重要的实验室和影像学检查信息。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 4,
+      "evidence": "第7轮医生针对患者的焦虑情绪和睡眠进行了询问，并解释了诱发因素。",
+      "reason": "医生能够敏锐察觉患者的心理状态（焦虑、胡思乱想），并从生活方式角度给予关注，适配了症状敏感型患者的需求。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者使用了‘断电’、‘走神’、‘胡思乱想’等感性词汇，并表达了对发作频率增加的焦虑。",
+      "reason": "患者表现出对症状的高度关注和心理上的敏感焦虑，完全符合症状敏感型人格设定。"
+    },
+    "major_missed_items": [
+      "未询问叶酸的具体补充剂量（R006）",
+      "未询问发作持续时间是否延长等危险信号（R007）",
+      "未询问头痛、血压、水肿等以鉴别子痫（R010）"
+    ],
+    "strengths": [
+      "对癫痫发作类型的区分（小发作vs大发作）非常明确。",
+      "关注了孕期特有的血药浓度变化问题。",
+      "问诊逻辑清晰，从症状到用药再到诱因，环环相扣。"
+    ],
+    "weaknesses": [
+      "缺乏对妊娠期高血压/子痫的鉴别意识。",
+      "对叶酸的询问仅停留在“是否服用”，未深入到剂量层面。",
+      "未评估发作持续时间这一关键的危险指标。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

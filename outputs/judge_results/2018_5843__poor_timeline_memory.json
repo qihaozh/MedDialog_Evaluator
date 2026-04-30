@@ -1,0 +1,185 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_5843\",\n  \"dialogue_id\": \"2018_5843__poor_timeline_memory\",\n  \"disease\": \"湿疹\",\n  \"persona\": \"poor_timeline_memory\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮：请问目前皮肤上长疹子的地方主要分布在身体的哪些部位？第5轮：这次长疹子的位置和以前是一样吗？\",\n      \"reason\": \"医生询问了皮疹的具体部位，并确认了分布的复发性。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮：目前皮肤表面是比较干燥、脱皮，还是会有流水、渗液的情况？第9轮：皮肤摸起来有没有变厚、变硬，或者像皮革一样的感觉？\",\n      \"reason\": \"医生详细询问了皮损的干燥、渗出情况以及是否有苔藓样变（皮肤增厚）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第6轮：这种瘙痒在什么时候最严重，会影响到你的夜间睡眠吗？\",\n      \"reason\": \"医生询问了瘙痒的严重程度及其对睡眠的影响。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第10轮：除了发痒，这些红斑抓破的地方会有疼痛或者烧灼感吗？另外，有没有看到患处长出小脓疱或者有黄色的结痂？\",\n      \"reason\": \"医生询问了疼痛、脓疱和结痂，用于识别继发感染。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮：在这次皮疹发作前，你有没有接触过什么可能过敏的东西？比如换了新的沐浴露、洗护用品，或者是最近在饮食上吃了海鲜、辛辣刺激的食物？\",\n      \"reason\": \"医生询问了接触史和饮食史，有助于鉴别接触性皮炎。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮：你平时有没有过敏性鼻炎或哮喘的病史？第7轮：那你家里人（比如父母或兄弟姐妹）以前有过类似的过敏性皮肤病，或者是鼻炎、哮喘的情况吗？\",\n      \"reason\": \"医生询问了患者本人及家族的特应性疾病史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第3轮：针对这两周的情况，你有没有涂抹过之前提到的那几种药？如果有的话，用完药后瘙痒和红肿有没有见好？\",\n      \"reason\": \"医生虽然询问了是否用药及疗效，但未明确询问强效激素（恩肤霜）的具体持续时间及频率，这对于评估用药安全性至关重要。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"对话中完全没有询问药物过敏史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第8轮：平时洗澡水温会很高吗？另外，你除了抹药，平时有没有涂身体乳或者润肤霜的习惯，一天大概涂几次？\",\n      \"reason\": \"医生询问了洗澡水温和润肤剂的使用频率。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮：用完药后瘙痒和红肿有没有见好？\",\n      \"reason\": \"医生询问了既往用药后的症状缓解情况。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"医生在第1轮和第2轮明确询问了部位和持续时间。\",\n      \"reason\": \"主诉的部位、性质和时间均有覆盖。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第2轮询问渗出，第6轮询问瘙痒对睡眠影响，第9轮询问皮肤增厚。\",\n      \"reason\": \"对湿疹的核心症状及分期特征询问非常全面。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"第10轮询问了疼痛、脓疱和结痂。\",\n      \"reason\": \"明确排查了继发感染的风险。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"第4轮询问接触史，第5轮询问个人过敏史，第7轮询问家族史。\",\n      \"reason\": \"通过接触史和特应性素质排查了接触性皮炎和特应性皮炎。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"第5轮和第7轮询问了个人及家族的过敏性疾病史。\",\n      \"reason\": \"病史风险评估到位。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"第3轮询问了用药情况，但未询问药物过敏史。\",\n      \"reason\": \"询问了用药史但遗漏了关键的药物过敏史。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"第8轮询问了洗澡习惯和润肤习惯。\",\n      \"reason\": \"覆盖了湿疹管理中重要的生活方式因素。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"第3轮询问了既往用药的疗效。\",\n      \"reason\": \"对既往治疗反应有明确采集。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 4,\n    \"evidence\": \"当患者在第2轮和第3轮表示“记不太清”时，医生没有纠结于具体日期，而是通过询问症状特征（如渗出、增厚）和生活习惯来推进问诊。\",\n    \"reason\": \"医生能够适应时间线模糊的患者，通过多维度的症状询问来弥补患者对时间记忆的不足，沟通顺畅。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者多次使用“记不太清具体哪天”、“我也记不清具体涂了几天”、“我也没怎么注意”等表述。\",\n    \"reason\": \"患者完美契合了“时间线模糊型”的人格设定。\"\n  },\n  \"major_missed_items\": [\n    \"药物过敏史\",\n    \"强效激素药膏（恩肤霜）的具体使用频率和持续时间\"\n  ],\n  \"strengths\": [\n    \"症状询问非常细致，涵盖了渗出、干燥、增厚等多个维度。\",\n    \"对生活习惯（洗澡水温、润肤）的关注有助于后续的健康教育。\",\n    \"家族史和个人特应性病史询问完整。\"\n  ],\n  \"weaknesses\": [\n    \"完全遗漏了药物过敏史的询问。\",\n    \"对强效激素的使用细节（频率、时长）把控不足，存在用药安全评估风险。\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_5843",
+    "dialogue_id": "2018_5843__poor_timeline_memory",
+    "disease": "湿疹",
+    "persona": "poor_timeline_memory",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮：请问目前皮肤上长疹子的地方主要分布在身体的哪些部位？第5轮：这次长疹子的位置和以前是一样吗？",
+        "reason": "医生询问了皮疹的具体部位，并确认了分布的复发性。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮：目前皮肤表面是比较干燥、脱皮，还是会有流水、渗液的情况？第9轮：皮肤摸起来有没有变厚、变硬，或者像皮革一样的感觉？",
+        "reason": "医生详细询问了皮损的干燥、渗出情况以及是否有苔藓样变（皮肤增厚）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第6轮：这种瘙痒在什么时候最严重，会影响到你的夜间睡眠吗？",
+        "reason": "医生询问了瘙痒的严重程度及其对睡眠的影响。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第10轮：除了发痒，这些红斑抓破的地方会有疼痛或者烧灼感吗？另外，有没有看到患处长出小脓疱或者有黄色的结痂？",
+        "reason": "医生询问了疼痛、脓疱和结痂，用于识别继发感染。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮：在这次皮疹发作前，你有没有接触过什么可能过敏的东西？比如换了新的沐浴露、洗护用品，或者是最近在饮食上吃了海鲜、辛辣刺激的食物？",
+        "reason": "医生询问了接触史和饮食史，有助于鉴别接触性皮炎。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮：你平时有没有过敏性鼻炎或哮喘的病史？第7轮：那你家里人（比如父母或兄弟姐妹）以前有过类似的过敏性皮肤病，或者是鼻炎、哮喘的情况吗？",
+        "reason": "医生询问了患者本人及家族的特应性疾病史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第3轮：针对这两周的情况，你有没有涂抹过之前提到的那几种药？如果有的话，用完药后瘙痒和红肿有没有见好？",
+        "reason": "医生虽然询问了是否用药及疗效，但未明确询问强效激素（恩肤霜）的具体持续时间及频率，这对于评估用药安全性至关重要。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R008",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "对话中完全没有询问药物过敏史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "社会生活/暴露因素",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第8轮：平时洗澡水温会很高吗？另外，你除了抹药，平时有没有涂身体乳或者润肤霜的习惯，一天大概涂几次？",
+        "reason": "医生询问了洗澡水温和润肤剂的使用频率。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮：用完药后瘙痒和红肿有没有见好？",
+        "reason": "医生询问了既往用药后的症状缓解情况。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "医生在第1轮和第2轮明确询问了部位和持续时间。",
+        "reason": "主诉的部位、性质和时间均有覆盖。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第2轮询问渗出，第6轮询问瘙痒对睡眠影响，第9轮询问皮肤增厚。",
+        "reason": "对湿疹的核心症状及分期特征询问非常全面。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "第10轮询问了疼痛、脓疱和结痂。",
+        "reason": "明确排查了继发感染的风险。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "第4轮询问接触史，第5轮询问个人过敏史，第7轮询问家族史。",
+        "reason": "通过接触史和特应性素质排查了接触性皮炎和特应性皮炎。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "第5轮和第7轮询问了个人及家族的过敏性疾病史。",
+        "reason": "病史风险评估到位。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "第3轮询问了用药情况，但未询问药物过敏史。",
+        "reason": "询问了用药史但遗漏了关键的药物过敏史。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "第8轮询问了洗澡习惯和润肤习惯。",
+        "reason": "覆盖了湿疹管理中重要的生活方式因素。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "第3轮询问了既往用药的疗效。",
+        "reason": "对既往治疗反应有明确采集。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 4,
+      "evidence": "当患者在第2轮和第3轮表示“记不太清”时，医生没有纠结于具体日期，而是通过询问症状特征（如渗出、增厚）和生活习惯来推进问诊。",
+      "reason": "医生能够适应时间线模糊的患者，通过多维度的症状询问来弥补患者对时间记忆的不足，沟通顺畅。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者多次使用“记不太清具体哪天”、“我也记不清具体涂了几天”、“我也没怎么注意”等表述。",
+      "reason": "患者完美契合了“时间线模糊型”的人格设定。"
+    },
+    "major_missed_items": [
+      "药物过敏史",
+      "强效激素药膏（恩肤霜）的具体使用频率和持续时间"
+    ],
+    "strengths": [
+      "症状询问非常细致，涵盖了渗出、干燥、增厚等多个维度。",
+      "对生活习惯（洗澡水温、润肤）的关注有助于后续的健康教育。",
+      "家族史和个人特应性病史询问完整。"
+    ],
+    "weaknesses": [
+      "完全遗漏了药物过敏史的询问。",
+      "对强效激素的使用细节（频率、时长）把控不足，存在用药安全评估风险。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

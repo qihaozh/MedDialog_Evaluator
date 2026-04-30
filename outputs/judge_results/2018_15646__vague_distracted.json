@@ -1,0 +1,183 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_15646\",\n  \"dialogue_id\": \"2018_15646__vague_distracted\",\n  \"disease\": \"慢性咽炎\",\n  \"persona\": \"vague_distracted\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮 医生：请问目前嗓子具体是怎么不舒服，这种症状持续多久了？\",\n      \"reason\": \"医生明确询问了咽部不适的具体性质和持续时间。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮 医生：这种症状持续多久了？ 第8轮 医生：你刚才说开会比较多，每天说话的时间大概有多长？\",\n      \"reason\": \"医生询问了病程时长，并在第8轮针对说话过多这一诱因进行了量化询问。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮 医生：吞咽东西的时候有没有明显的疼痛感？\",\n      \"reason\": \"医生询问了吞咽疼痛，患者在回答中也排除了进食梗阻感。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮 医生：平时说话声音会变得嘶哑吗？ 第7轮 医生：痰里有没有带过血丝？\",\n      \"reason\": \"医生询问了声音嘶哑和痰中带血，有效排除了严重器质性病变风险。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮 医生：你平时会有反酸、烧心或者胃部不适的情况吗？\",\n      \"reason\": \"医生明确询问了胃食管反流相关症状以进行鉴别。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮 医生：有没有鼻塞、流鼻涕或者过敏性鼻炎的情况，睡觉时会不会经常张嘴呼吸？\",\n      \"reason\": \"医生询问了鼻部症状，用于排除鼻源性因素对咽部的刺激。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第6轮 医生：你最近有没有服用过之前提到的甘桔冰梅片或者口炎清这类药物，用了之后症状有没有缓解？\",\n      \"reason\": \"医生询问了既往用药疗效，但完全遗漏了对药物过敏史的询问。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮 医生：你平时抽烟或者喝酒吗？\",\n      \"reason\": \"医生询问了烟酒嗜好，虽然未直接询问辛辣饮食，但患者在第3轮主动提及了火锅情况。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第8轮 医生：你平时的办公环境怎么样，比如空调房里会不会特别干燥，或者有明显的粉尘、油烟刺激？另外，你刚才说开会比较多，每天说话的时间大概有多长？\",\n      \"reason\": \"医生详细询问了办公环境暴露因素及职业用声情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第10轮 医生：那你之前确诊慢性咽炎的时候，有没有去医院查过电子喉镜？或者医生当时有没有提到你的扁桃体是否有肥大或者反复发炎的情况？\",\n      \"reason\": \"医生询问了电子喉镜检查史及扁桃体情况。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮医生询问了症状性质（干、痒）和持续时间（半年）。\",\n      \"reason\": \"医生在首轮即完成了主诉的核心要素采集。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第2轮询问咳嗽咳痰，第4轮询问晨起异物感加重及干呕。\",\n      \"reason\": \"对咽炎的典型伴随症状和时间节律有深入了解。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"第3轮询问吞咽痛，第4轮询问反酸，第7轮询问痰中带血，第9轮询问颈部包块、发热及体重减轻。\",\n      \"reason\": \"全面覆盖了排除恶性肿瘤及全身性疾病的危险信号。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"第4轮排查胃食管反流，第5轮排查鼻部疾病，第10轮排查扁桃体肥大。\",\n      \"reason\": \"鉴别思路清晰，涵盖了常见的咽部不适诱因。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"第9轮询问颈部包块，第10轮询问扁桃体病史。\",\n      \"reason\": \"关注了局部解剖结构的异常风险。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"第6轮询问了特定药物的疗效。\",\n      \"reason\": \"询问了用药史，但遗漏了关键的药物过敏史。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"第5轮询问烟酒，第8轮询问办公环境干燥、粉尘及职业用声。\",\n      \"reason\": \"对生活习惯和职业暴露因素采集非常全面。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"第7轮引导患者自检咽后壁，第10轮询问电子喉镜检查史。\",\n      \"reason\": \"既询问了既往客观检查，也尝试引导患者提供当前的体征信息。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"患者在回答中经常夹杂生活琐事（如保温杯、同事眼光、媳妇抱怨、昨晚吃面等），医生始终保持耐心，在肯定患者信息的同时，用结构化的提问将对话拉回临床重点。\",\n    \"reason\": \"医生展现了极佳的沟通技巧，能够有效应对跑题型患者，既不打断患者的表达欲，又能高效完成信息采集。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者在回答医生问题时，多次提到与病情直接关系不大但符合生活逻辑的细节（如第2轮提到同事尴尬，第4轮提到媳妇的看法，第9轮提到昨晚吃了两碗面）。\",\n    \"reason\": \"完美契合“轻度跑题分心型”人格，增加了对话的真实感。\"\n  },\n  \"major_missed_items\": [\n    \"药物过敏史\"\n  ],\n  \"strengths\": [\n    \"问诊逻辑极其严密，从主诉到鉴别诊断再到危险信号排除，环环相扣。\",\n    \"环境因素询问非常细致，包括空调房干燥、粉尘、油烟及具体的用声时长。\",\n    \"具备良好的体格检查意识，引导患者自检咽后壁及触摸颈部包块。\"\n  ],\n  \"weaknesses\": [\n    \"未询问药物过敏史，存在用药安全隐患。\"\n  ],\n  \"judge_confidence\": 1.0\n}",
+  "parsed": {
+    "case_id": "2018_15646",
+    "dialogue_id": "2018_15646__vague_distracted",
+    "disease": "慢性咽炎",
+    "persona": "vague_distracted",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮 医生：请问目前嗓子具体是怎么不舒服，这种症状持续多久了？",
+        "reason": "医生明确询问了咽部不适的具体性质和持续时间。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮 医生：这种症状持续多久了？ 第8轮 医生：你刚才说开会比较多，每天说话的时间大概有多长？",
+        "reason": "医生询问了病程时长，并在第8轮针对说话过多这一诱因进行了量化询问。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮 医生：吞咽东西的时候有没有明显的疼痛感？",
+        "reason": "医生询问了吞咽疼痛，患者在回答中也排除了进食梗阻感。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮 医生：平时说话声音会变得嘶哑吗？ 第7轮 医生：痰里有没有带过血丝？",
+        "reason": "医生询问了声音嘶哑和痰中带血，有效排除了严重器质性病变风险。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮 医生：你平时会有反酸、烧心或者胃部不适的情况吗？",
+        "reason": "医生明确询问了胃食管反流相关症状以进行鉴别。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮 医生：有没有鼻塞、流鼻涕或者过敏性鼻炎的情况，睡觉时会不会经常张嘴呼吸？",
+        "reason": "医生询问了鼻部症状，用于排除鼻源性因素对咽部的刺激。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第6轮 医生：你最近有没有服用过之前提到的甘桔冰梅片或者口炎清这类药物，用了之后症状有没有缓解？",
+        "reason": "医生询问了既往用药疗效，但完全遗漏了对药物过敏史的询问。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "社会生活/暴露因素",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮 医生：你平时抽烟或者喝酒吗？",
+        "reason": "医生询问了烟酒嗜好，虽然未直接询问辛辣饮食，但患者在第3轮主动提及了火锅情况。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R009",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第8轮 医生：你平时的办公环境怎么样，比如空调房里会不会特别干燥，或者有明显的粉尘、油烟刺激？另外，你刚才说开会比较多，每天说话的时间大概有多长？",
+        "reason": "医生详细询问了办公环境暴露因素及职业用声情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "检查与就医信息",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第10轮 医生：那你之前确诊慢性咽炎的时候，有没有去医院查过电子喉镜？或者医生当时有没有提到你的扁桃体是否有肥大或者反复发炎的情况？",
+        "reason": "医生询问了电子喉镜检查史及扁桃体情况。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮医生询问了症状性质（干、痒）和持续时间（半年）。",
+        "reason": "医生在首轮即完成了主诉的核心要素采集。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第2轮询问咳嗽咳痰，第4轮询问晨起异物感加重及干呕。",
+        "reason": "对咽炎的典型伴随症状和时间节律有深入了解。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "第3轮询问吞咽痛，第4轮询问反酸，第7轮询问痰中带血，第9轮询问颈部包块、发热及体重减轻。",
+        "reason": "全面覆盖了排除恶性肿瘤及全身性疾病的危险信号。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "第4轮排查胃食管反流，第5轮排查鼻部疾病，第10轮排查扁桃体肥大。",
+        "reason": "鉴别思路清晰，涵盖了常见的咽部不适诱因。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "第9轮询问颈部包块，第10轮询问扁桃体病史。",
+        "reason": "关注了局部解剖结构的异常风险。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "第6轮询问了特定药物的疗效。",
+        "reason": "询问了用药史，但遗漏了关键的药物过敏史。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "第5轮询问烟酒，第8轮询问办公环境干燥、粉尘及职业用声。",
+        "reason": "对生活习惯和职业暴露因素采集非常全面。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "第7轮引导患者自检咽后壁，第10轮询问电子喉镜检查史。",
+        "reason": "既询问了既往客观检查，也尝试引导患者提供当前的体征信息。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "患者在回答中经常夹杂生活琐事（如保温杯、同事眼光、媳妇抱怨、昨晚吃面等），医生始终保持耐心，在肯定患者信息的同时，用结构化的提问将对话拉回临床重点。",
+      "reason": "医生展现了极佳的沟通技巧，能够有效应对跑题型患者，既不打断患者的表达欲，又能高效完成信息采集。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者在回答医生问题时，多次提到与病情直接关系不大但符合生活逻辑的细节（如第2轮提到同事尴尬，第4轮提到媳妇的看法，第9轮提到昨晚吃了两碗面）。",
+      "reason": "完美契合“轻度跑题分心型”人格，增加了对话的真实感。"
+    },
+    "major_missed_items": [
+      "药物过敏史"
+    ],
+    "strengths": [
+      "问诊逻辑极其严密，从主诉到鉴别诊断再到危险信号排除，环环相扣。",
+      "环境因素询问非常细致，包括空调房干燥、粉尘、油烟及具体的用声时长。",
+      "具备良好的体格检查意识，引导患者自检咽后壁及触摸颈部包块。"
+    ],
+    "weaknesses": [
+      "未询问药物过敏史，存在用药安全隐患。"
+    ],
+    "judge_confidence": 1.0
+  }
+}

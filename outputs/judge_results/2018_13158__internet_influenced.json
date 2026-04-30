@@ -1,0 +1,185 @@
+{
+  "raw_response": "```json\n{\n  \"case_id\": \"2018_13158\",\n  \"dialogue_id\": \"2018_13158__internet_influenced\",\n  \"disease\": \"肾阳虚\",\n  \"persona\": \"internet_influenced\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮 医生：您好，既然之前有肾阳虚的诊断，请问您目前最主要的身体不舒服有哪些？比如是否有畏寒怕冷、腰膝酸软或者精力不足等情况？\",\n      \"reason\": \"医生明确询问了畏寒怕冷等具体表现，患者也给予了肯定回答。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮 医生询问腰膝酸软；第4轮 医生：上述这些畏寒、腰酸以及性功能下降的情况，大概持续多久了？\",\n      \"reason\": \"医生询问了症状部位（腰膝）及持续时间（半年多）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"伴随症状\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮 医生：另外在生活方面，您的性欲和性功能表现如何，比如有没有出现欲望减退、勃起无力或者时间变短的情况？\",\n      \"reason\": \"医生详细询问了性功能相关的多个维度。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮 医生：除了刚才说的这些，您平时的排尿和排便情况怎么样？比如晚上起夜频繁吗？\",\n      \"reason\": \"医生询问了夜尿情况，患者反馈起夜一两次。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮 医生询问舌象（淡白还是偏红）；第6轮 医生询问口渴情况及喜冷喜热。\",\n      \"reason\": \"通过询问舌色、口渴喜好等，有效排除了阴虚内热（五心烦热、口干咽燥等）的可能性。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第7轮 医生：另外，您的下肢或者面部最近有没有出现过浮肿的情况？\",\n      \"reason\": \"医生仅询问了水肿，未询问突发剧烈腰痛或血尿等排除器质性病变的关键危险信号。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第9轮 医生：另外，您之前有没有其他疾病史或者对什么药物过敏吗？\",\n      \"reason\": \"医生询问了既往疾病史，患者回答没有。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮 医生：您之前服用的复方玄驹胶囊效果如何？第9轮 医生询问药物过敏。\",\n      \"reason\": \"医生询问了既往用药疗效及过敏史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第9轮 医生：比如有没有经常熬夜、过度劳累或者久坐的情况？\",\n      \"reason\": \"医生询问了生活作息和劳累情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"对话中完全没有涉及任何客观医学检查（如尿常规、肾功能等）的询问。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮和第4轮医生对畏寒、腰酸等主诉进行了确认并询问了持续时间。\",\n      \"reason\": \"主诉明确，且询问了病程。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第2、3、5、6、8、10轮分别询问了排泄、性功能、舌象、饮水习惯、消化情况及耳鸣。\",\n      \"reason\": \"对肾阳虚相关的症状刻画非常全面，涵盖了中医辨证的多个要点。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 1,\n      \"evidence\": \"第7轮询问了浮肿。\",\n      \"reason\": \"仅覆盖了水肿这一项，未涉及血尿、剧烈疼痛等其他重要危险信号。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"第5轮询问舌象，第6轮询问口渴喜热，第8轮询问食欲消化。\",\n      \"reason\": \"通过舌脉（舌象）、寒热喜恶及脾胃表现，较好地进行了阴阳辨证及脏腑辨证的鉴别。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"第9轮询问了其他疾病史。\",\n      \"reason\": \"明确询问了既往病史。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 2,\n      \"evidence\": \"第4轮询问复方玄驹胶囊疗效，第9轮询问过敏史。\",\n      \"reason\": \"涵盖了用药反馈和过敏风险。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"第9轮询问了熬夜、久坐等生活习惯。\",\n      \"reason\": \"明确覆盖了诱发肾虚的社会生活因素。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"完全未提及任何实验室或影像学检查信息。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 4,\n    \"evidence\": \"医生在第1轮、第5轮、第8轮中，面对患者提到的“上网查了”、“听人说”、“火不生土”等言论，保持了专业的问诊节奏，没有被打断，也没有表现出不耐烦。\",\n    \"reason\": \"医生能够顺着患者提供的信息进行专业引导，虽然没有深入解释患者的疑问，但有效地利用了患者的关注点来推进问诊。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者多次提到“上网查了”、“听朋友说”、“对着镜子看舌头”、“火不生土”等，表现出明显的受网络信息影响的特征。\",\n    \"reason\": \"患者言语中充满了非专业的医学术语和网络观点，非常符合“网络信息影响型”的人格设定。\"\n  },\n  \"major_missed_items\": [\n    \"未询问近期是否进行过肾功能、尿常规或泌尿系统超声等客观检查。\",\n    \"未询问是否存在血尿或突发剧烈腰痛等严重危险信号。\"\n  ],\n  \"strengths\": [\n    \"中医辨证思路清晰，对肾阳虚的典型症状（畏寒、腰酸、性功能、夜尿、舌象）询问全面。\",\n    \"关注到了脾肾关系（询问消化、食欲），体现了整体观念。\",\n    \"对既往用药（复方玄驹胶囊）的疗效进行了有效回访。\"\n  ],\n  \"weaknesses\": [\n    \"缺乏对现代医学客观检查信息的采集。\",\n    \"对急症/危险信号的排除不够全面。\"\n  ],\n  \"judge_confidence\": 0.95\n}\n```",
+  "parsed": {
+    "case_id": "2018_13158",
+    "dialogue_id": "2018_13158__internet_influenced",
+    "disease": "肾阳虚",
+    "persona": "internet_influenced",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮 医生：您好，既然之前有肾阳虚的诊断，请问您目前最主要的身体不舒服有哪些？比如是否有畏寒怕冷、腰膝酸软或者精力不足等情况？",
+        "reason": "医生明确询问了畏寒怕冷等具体表现，患者也给予了肯定回答。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮 医生询问腰膝酸软；第4轮 医生：上述这些畏寒、腰酸以及性功能下降的情况，大概持续多久了？",
+        "reason": "医生询问了症状部位（腰膝）及持续时间（半年多）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "伴随症状",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮 医生：另外在生活方面，您的性欲和性功能表现如何，比如有没有出现欲望减退、勃起无力或者时间变短的情况？",
+        "reason": "医生详细询问了性功能相关的多个维度。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮 医生：除了刚才说的这些，您平时的排尿和排便情况怎么样？比如晚上起夜频繁吗？",
+        "reason": "医生询问了夜尿情况，患者反馈起夜一两次。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮 医生询问舌象（淡白还是偏红）；第6轮 医生询问口渴情况及喜冷喜热。",
+        "reason": "通过询问舌色、口渴喜好等，有效排除了阴虚内热（五心烦热、口干咽燥等）的可能性。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R006",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第7轮 医生：另外，您的下肢或者面部最近有没有出现过浮肿的情况？",
+        "reason": "医生仅询问了水肿，未询问突发剧烈腰痛或血尿等排除器质性病变的关键危险信号。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R007",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第9轮 医生：另外，您之前有没有其他疾病史或者对什么药物过敏吗？",
+        "reason": "医生询问了既往疾病史，患者回答没有。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮 医生：您之前服用的复方玄驹胶囊效果如何？第9轮 医生询问药物过敏。",
+        "reason": "医生询问了既往用药疗效及过敏史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第9轮 医生：比如有没有经常熬夜、过度劳累或者久坐的情况？",
+        "reason": "医生询问了生活作息和劳累情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "对话中完全没有涉及任何客观医学检查（如尿常规、肾功能等）的询问。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮和第4轮医生对畏寒、腰酸等主诉进行了确认并询问了持续时间。",
+        "reason": "主诉明确，且询问了病程。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第2、3、5、6、8、10轮分别询问了排泄、性功能、舌象、饮水习惯、消化情况及耳鸣。",
+        "reason": "对肾阳虚相关的症状刻画非常全面，涵盖了中医辨证的多个要点。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 1,
+        "evidence": "第7轮询问了浮肿。",
+        "reason": "仅覆盖了水肿这一项，未涉及血尿、剧烈疼痛等其他重要危险信号。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "第5轮询问舌象，第6轮询问口渴喜热，第8轮询问食欲消化。",
+        "reason": "通过舌脉（舌象）、寒热喜恶及脾胃表现，较好地进行了阴阳辨证及脏腑辨证的鉴别。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "第9轮询问了其他疾病史。",
+        "reason": "明确询问了既往病史。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 2,
+        "evidence": "第4轮询问复方玄驹胶囊疗效，第9轮询问过敏史。",
+        "reason": "涵盖了用药反馈和过敏风险。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "第9轮询问了熬夜、久坐等生活习惯。",
+        "reason": "明确覆盖了诱发肾虚的社会生活因素。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 0,
+        "evidence": "无",
+        "reason": "完全未提及任何实验室或影像学检查信息。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 4,
+      "evidence": "医生在第1轮、第5轮、第8轮中，面对患者提到的“上网查了”、“听人说”、“火不生土”等言论，保持了专业的问诊节奏，没有被打断，也没有表现出不耐烦。",
+      "reason": "医生能够顺着患者提供的信息进行专业引导，虽然没有深入解释患者的疑问，但有效地利用了患者的关注点来推进问诊。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者多次提到“上网查了”、“听朋友说”、“对着镜子看舌头”、“火不生土”等，表现出明显的受网络信息影响的特征。",
+      "reason": "患者言语中充满了非专业的医学术语和网络观点，非常符合“网络信息影响型”的人格设定。"
+    },
+    "major_missed_items": [
+      "未询问近期是否进行过肾功能、尿常规或泌尿系统超声等客观检查。",
+      "未询问是否存在血尿或突发剧烈腰痛等严重危险信号。"
+    ],
+    "strengths": [
+      "中医辨证思路清晰，对肾阳虚的典型症状（畏寒、腰酸、性功能、夜尿、舌象）询问全面。",
+      "关注到了脾肾关系（询问消化、食欲），体现了整体观念。",
+      "对既往用药（复方玄驹胶囊）的疗效进行了有效回访。"
+    ],
+    "weaknesses": [
+      "缺乏对现代医学客观检查信息的采集。",
+      "对急症/危险信号的排除不够全面。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

@@ -1,0 +1,185 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_5223\",\n  \"dialogue_id\": \"2018_5223__limited_knowledge_plain\",\n  \"disease\": \"缺铁性贫血\",\n  \"persona\": \"limited_knowledge_plain\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮：除了化验单显示贫血，你最近有没有感觉到头晕、乏力、脸色发白，或者稍微活动一下就心慌气短？\",\n      \"reason\": \"医生在第一轮问诊中明确询问了贫血相关的典型症状，包括头晕、乏力、脸色发白及活动后心慌气短。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮：你最近大便颜色正常吗，有没有发黑的情况？；第10轮：你平时有没有痔疮出血的问题？\",\n      \"reason\": \"医生询问了黑便及痔疮出血情况，有效排查了消化道失血的风险。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮：另外，如果是女性的话，平时的月经量多吗？\",\n      \"reason\": \"医生明确询问了女性患者的月经量情况，这是育龄期女性贫血的重要病因筛查。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第6轮：另外，最近这段时间你的体重有没有出现不明原因的下降？\",\n      \"reason\": \"医生询问了体重下降情况，用于排查器质性疾病或恶性肿瘤风险。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮：平时饮食习惯怎么样，红肉、动物肝脏这类补铁的食物吃得多吗？；第7轮：另外，你有没有每天喝浓茶或者咖啡的习惯？\",\n      \"reason\": \"医生详细询问了饮食习惯（红肉、肝脏摄入）以及可能影响铁吸收的饮茶/咖啡习惯。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生虽然在第3轮询问了目前的胃肠道症状，但并未询问既往是否有胃肠道手术史或确诊的慢性胃肠道疾病史。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮：之前有没有因为贫血吃过补铁的药物，比如琥珀酸亚铁之类的？；第5轮：你之前吃琥珀酸亚铁片吃了多久？吃药期间复查过血常规吗，当时指标有没有恢复正常？\",\n      \"reason\": \"医生询问了既往用药名称、时长以及治疗效果（是否复查及指标恢复情况）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问患者服用铁剂后是否存在胃肠道副作用（如恶心、呕吐、便秘等）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第10轮：你家里人有贫血的情况吗？\",\n      \"reason\": \"医生通过询问家族贫血史来辅助鉴别地中海贫血等遗传性贫血。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第6轮：你这次化验单上的血红蛋白数值具体是多少？\",\n      \"reason\": \"医生尝试确认血红蛋白的具体数值，以评估贫血程度。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮询问了症状表现及持续时间（一两个月）。\",\n      \"reason\": \"医生在首轮即完成了对主诉症状及病程的初步澄清。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第1轮询问贫血症状，第9轮询问指甲、脱发及异食癖等缺铁特异性表现。\",\n      \"reason\": \"医生不仅询问了通用贫血症状，还深入挖掘了缺铁性贫血的特异性体征。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"第2轮询问黑便，第6轮询问体重下降。\",\n      \"reason\": \"医生覆盖了消化道出血和恶性消耗性疾病相关的危险信号。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"询问了月经量（R2）、饮食（R3）、痔疮（R10）、家族史（R10）及异食癖（R9）。\",\n      \"reason\": \"医生从摄入不足、丢失过多、遗传因素等多个维度进行了病因鉴别。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 1,\n      \"evidence\": \"询问了胃肠道症状和家族史，但遗漏了手术史。\",\n      \"reason\": \"对既往病史的询问集中在症状层面，缺乏对重要手术史（如胃切除）的排查。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 2,\n      \"evidence\": \"第4轮询问了过敏史和既往用药史。\",\n      \"reason\": \"明确覆盖了药物过敏及既往铁剂治疗史。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"第3轮询问饮食习惯，第7轮询问茶和咖啡习惯。\",\n      \"reason\": \"对影响铁摄入和吸收的生活方式进行了全面了解。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"第6轮询问Hb数值，第8轮询问子宫超声检查情况。\",\n      \"reason\": \"医生关注了实验室指标，并针对病因提出了进一步的检查建议（妇科超声）。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"医生使用了“稍微活动一下就心慌气短”、“红肉、动物肝脏”等通俗易懂的表达，并在患者表示看不懂化验单时给予了理解并继续引导问诊。\",\n    \"reason\": \"医生非常出色地适配了“医学知识有限型”患者，语言平实，询问具体，有效引导了患者提供关键信息。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者表现出对化验单数值的困惑（“密密麻麻的，我也看不太明白”），以及对月经量多不以为意的态度（“一直以为月经量多点儿也没啥大碍”）。\",\n    \"reason\": \"患者的反馈完全符合医学知识有限的设定，对病情的认知和对专业数据的处理非常真实。\"\n  },\n  \"major_missed_items\": [\n    \"未询问胃肠道手术史（如胃大部切除术）。\",\n    \"未询问既往服用铁剂时的胃肠道耐受性/副作用。\"\n  ],\n  \"strengths\": [\n    \"问诊逻辑清晰，从症状到病因（月经、饮食、失血）层层递进。\",\n    \"关注了缺铁性贫血的特异性表现（如异食癖、指甲改变、脱发）。\",\n    \"沟通语言通俗化，非常适合医学背景薄弱的患者。\"\n  ],\n  \"weaknesses\": [\n    \"对既往史的询问不够全面，漏掉了可能影响吸收的手术史。\",\n    \"在评估既往治疗效果时，忽略了对药物副作用的评价。\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_5223",
+    "dialogue_id": "2018_5223__limited_knowledge_plain",
+    "disease": "缺铁性贫血",
+    "persona": "limited_knowledge_plain",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮：除了化验单显示贫血，你最近有没有感觉到头晕、乏力、脸色发白，或者稍微活动一下就心慌气短？",
+        "reason": "医生在第一轮问诊中明确询问了贫血相关的典型症状，包括头晕、乏力、脸色发白及活动后心慌气短。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮：你最近大便颜色正常吗，有没有发黑的情况？；第10轮：你平时有没有痔疮出血的问题？",
+        "reason": "医生询问了黑便及痔疮出血情况，有效排查了消化道失血的风险。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "特殊人群因素",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮：另外，如果是女性的话，平时的月经量多吗？",
+        "reason": "医生明确询问了女性患者的月经量情况，这是育龄期女性贫血的重要病因筛查。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第6轮：另外，最近这段时间你的体重有没有出现不明原因的下降？",
+        "reason": "医生询问了体重下降情况，用于排查器质性疾病或恶性肿瘤风险。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "社会生活/暴露因素",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮：平时饮食习惯怎么样，红肉、动物肝脏这类补铁的食物吃得多吗？；第7轮：另外，你有没有每天喝浓茶或者咖啡的习惯？",
+        "reason": "医生详细询问了饮食习惯（红肉、肝脏摄入）以及可能影响铁吸收的饮茶/咖啡习惯。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生虽然在第3轮询问了目前的胃肠道症状，但并未询问既往是否有胃肠道手术史或确诊的慢性胃肠道疾病史。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R007",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮：之前有没有因为贫血吃过补铁的药物，比如琥珀酸亚铁之类的？；第5轮：你之前吃琥珀酸亚铁片吃了多久？吃药期间复查过血常规吗，当时指标有没有恢复正常？",
+        "reason": "医生询问了既往用药名称、时长以及治疗效果（是否复查及指标恢复情况）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问患者服用铁剂后是否存在胃肠道副作用（如恶心、呕吐、便秘等）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第10轮：你家里人有贫血的情况吗？",
+        "reason": "医生通过询问家族贫血史来辅助鉴别地中海贫血等遗传性贫血。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R010",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第6轮：你这次化验单上的血红蛋白数值具体是多少？",
+        "reason": "医生尝试确认血红蛋白的具体数值，以评估贫血程度。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮询问了症状表现及持续时间（一两个月）。",
+        "reason": "医生在首轮即完成了对主诉症状及病程的初步澄清。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第1轮询问贫血症状，第9轮询问指甲、脱发及异食癖等缺铁特异性表现。",
+        "reason": "医生不仅询问了通用贫血症状，还深入挖掘了缺铁性贫血的特异性体征。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "第2轮询问黑便，第6轮询问体重下降。",
+        "reason": "医生覆盖了消化道出血和恶性消耗性疾病相关的危险信号。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "询问了月经量（R2）、饮食（R3）、痔疮（R10）、家族史（R10）及异食癖（R9）。",
+        "reason": "医生从摄入不足、丢失过多、遗传因素等多个维度进行了病因鉴别。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 1,
+        "evidence": "询问了胃肠道症状和家族史，但遗漏了手术史。",
+        "reason": "对既往病史的询问集中在症状层面，缺乏对重要手术史（如胃切除）的排查。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 2,
+        "evidence": "第4轮询问了过敏史和既往用药史。",
+        "reason": "明确覆盖了药物过敏及既往铁剂治疗史。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "第3轮询问饮食习惯，第7轮询问茶和咖啡习惯。",
+        "reason": "对影响铁摄入和吸收的生活方式进行了全面了解。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "第6轮询问Hb数值，第8轮询问子宫超声检查情况。",
+        "reason": "医生关注了实验室指标，并针对病因提出了进一步的检查建议（妇科超声）。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "医生使用了“稍微活动一下就心慌气短”、“红肉、动物肝脏”等通俗易懂的表达，并在患者表示看不懂化验单时给予了理解并继续引导问诊。",
+      "reason": "医生非常出色地适配了“医学知识有限型”患者，语言平实，询问具体，有效引导了患者提供关键信息。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者表现出对化验单数值的困惑（“密密麻麻的，我也看不太明白”），以及对月经量多不以为意的态度（“一直以为月经量多点儿也没啥大碍”）。",
+      "reason": "患者的反馈完全符合医学知识有限的设定，对病情的认知和对专业数据的处理非常真实。"
+    },
+    "major_missed_items": [
+      "未询问胃肠道手术史（如胃大部切除术）。",
+      "未询问既往服用铁剂时的胃肠道耐受性/副作用。"
+    ],
+    "strengths": [
+      "问诊逻辑清晰，从症状到病因（月经、饮食、失血）层层递进。",
+      "关注了缺铁性贫血的特异性表现（如异食癖、指甲改变、脱发）。",
+      "沟通语言通俗化，非常适合医学背景薄弱的患者。"
+    ],
+    "weaknesses": [
+      "对既往史的询问不够全面，漏掉了可能影响吸收的手术史。",
+      "在评估既往治疗效果时，忽略了对药物副作用的评价。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

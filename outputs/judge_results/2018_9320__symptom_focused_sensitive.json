@@ -1,0 +1,185 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_9320\",\n  \"dialogue_id\": \"2018_9320__symptom_focused_sensitive\",\n  \"disease\": \"生殖器疱疹\",\n  \"persona\": \"symptom_focused_sensitive\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第1轮：局部有没有明显的疼痛、烧灼感，或者排尿时的不适？\",\n      \"reason\": \"医生询问了自觉症状（疼痛、烧灼感），但完全遗漏了对皮损触感（如软硬度）的询问，而这是鉴别硬下疳的关键点。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第6轮：在水疱长出来之前，局部有没有先出现发麻、刺痛或者像触电一样的感觉？\",\n      \"reason\": \"医生明确询问了前驱症状，包括发麻、刺痛等感觉。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮：或者感觉到大腿根部（腹股沟）有肿大、疼痛的小疙瘩？\",\n      \"reason\": \"医生准确询问了腹股沟淋巴结的情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮：或者排尿时的不适？\",\n      \"reason\": \"医生在首轮问诊中就关注了尿路症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮：阴道分泌物（白带）最近有没有什么异常，比如颜色、气味或量方面的变化？\",\n      \"reason\": \"医生详细询问了白带的性状以排除合并感染。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第7轮：查过其他的免疫相关指标？第9轮：你平时有没有其他的基础疾病，比如贫血或者其他慢性病？\",\n      \"reason\": \"医生通过询问免疫指标和基础疾病，间接排查了免疫抑制情况。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第8轮：你男朋友最近有没有出现类似的皮疹、水疱或者是排尿时不舒服的情况？\",\n      \"reason\": \"医生询问了性伴侣的症状，符合性传播疾病的问诊要求。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第9轮：你近期是否有备孕计划，或者目前是否处于怀孕状态？\",\n      \"reason\": \"医生明确询问了妊娠及备孕情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第5轮：你之前几次复发用药时，盐酸伐昔洛韦一般连续吃几天症状会完全消失？\",\n      \"reason\": \"医生仅询问了用药天数和疗效，未询问具体的剂量和频次。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第7轮：有没有做过病毒分型检查（看是HSV-1型还是2型）\",\n      \"reason\": \"医生询问了病毒分型检查史。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"医生在第1轮询问了部位和自觉症状，第3轮询问了发病时间。\",\n      \"reason\": \"对主诉的部位、性质、时间均有覆盖。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第1轮问疼痛烧灼感，第4轮问破溃渗出，第6轮问前驱症状。\",\n      \"reason\": \"症状描述非常细致，符合皮肤科问诊要求。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"第1轮询问了排尿不适，第2轮询问了发热。\",\n      \"reason\": \"及时排查了全身症状和严重的局部并发症。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"第4轮问白带，第10轮问其他部位（口唇、肛门）是否有水疱。\",\n      \"reason\": \"通过询问分泌物和其他部位皮损，有效进行了鉴别。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"第3轮问复发规律，第10轮问发作频率，第9轮问基础病和妊娠。\",\n      \"reason\": \"全面覆盖了复发性疾病的风险评估。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"第6轮问过敏史，第5轮问既往用药疗效。\",\n      \"reason\": \"询问了过敏史和用药史，但对既往用药的具体剂量和频次缺失。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"第8轮询问了性伴侣情况。\",\n      \"reason\": \"符合性病科问诊的社会史要求。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"第7轮询问了病毒分型和免疫指标。\",\n      \"reason\": \"对既往检查信息有明确采集。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"医生在第6轮使用了“触电一样的感觉”、“小针在扎”等形象描述，并在第10轮关注了患者“崩溃”的情绪。\",\n    \"reason\": \"医生非常敏锐地捕捉到了症状敏感型患者对细节的关注，通过细致的症状描述引导和同理心表达，很好地适配了人格。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者描述“火辣辣的疼”、“湿漉漉”、“像小针在扎一样”，并表达了“心烦”、“崩溃”的情绪。\",\n    \"reason\": \"患者对症状的描述极其细腻且带有强烈的情绪色彩，完全符合症状敏感型的人格设定。\"\n  },\n  \"major_missed_items\": [\n    \"未询问皮损的触感（软硬度），不利于与硬下疳鉴别。\",\n    \"未询问既往用药的具体剂量和频次。\"\n  ],\n  \"strengths\": [\n    \"问诊逻辑清晰，覆盖了从症状到诱因、从既往史到社会史的全过程。\",\n    \"对前驱症状和复发规律的询问非常到位，有助于疾病管理。\",\n    \"沟通技巧优秀，能够使用患者易懂且形象的语言。\"\n  ],\n  \"weaknesses\": [\n    \"在鉴别诊断的体格检查描述（触感）上存在疏漏。\",\n    \"用药史采集不够精确，缺少剂量信息。\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_9320",
+    "dialogue_id": "2018_9320__symptom_focused_sensitive",
+    "disease": "生殖器疱疹",
+    "persona": "symptom_focused_sensitive",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第1轮：局部有没有明显的疼痛、烧灼感，或者排尿时的不适？",
+        "reason": "医生询问了自觉症状（疼痛、烧灼感），但完全遗漏了对皮损触感（如软硬度）的询问，而这是鉴别硬下疳的关键点。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R002",
+        "category": "主诉与症状特征",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第6轮：在水疱长出来之前，局部有没有先出现发麻、刺痛或者像触电一样的感觉？",
+        "reason": "医生明确询问了前驱症状，包括发麻、刺痛等感觉。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮：或者感觉到大腿根部（腹股沟）有肿大、疼痛的小疙瘩？",
+        "reason": "医生准确询问了腹股沟淋巴结的情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮：或者排尿时的不适？",
+        "reason": "医生在首轮问诊中就关注了尿路症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮：阴道分泌物（白带）最近有没有什么异常，比如颜色、气味或量方面的变化？",
+        "reason": "医生详细询问了白带的性状以排除合并感染。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第7轮：查过其他的免疫相关指标？第9轮：你平时有没有其他的基础疾病，比如贫血或者其他慢性病？",
+        "reason": "医生通过询问免疫指标和基础疾病，间接排查了免疫抑制情况。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R007",
+        "category": "社会生活/暴露因素",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第8轮：你男朋友最近有没有出现类似的皮疹、水疱或者是排尿时不舒服的情况？",
+        "reason": "医生询问了性伴侣的症状，符合性传播疾病的问诊要求。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "特殊人群因素",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第9轮：你近期是否有备孕计划，或者目前是否处于怀孕状态？",
+        "reason": "医生明确询问了妊娠及备孕情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第5轮：你之前几次复发用药时，盐酸伐昔洛韦一般连续吃几天症状会完全消失？",
+        "reason": "医生仅询问了用药天数和疗效，未询问具体的剂量和频次。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R010",
+        "category": "检查与就医信息",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第7轮：有没有做过病毒分型检查（看是HSV-1型还是2型）",
+        "reason": "医生询问了病毒分型检查史。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "医生在第1轮询问了部位和自觉症状，第3轮询问了发病时间。",
+        "reason": "对主诉的部位、性质、时间均有覆盖。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第1轮问疼痛烧灼感，第4轮问破溃渗出，第6轮问前驱症状。",
+        "reason": "症状描述非常细致，符合皮肤科问诊要求。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "第1轮询问了排尿不适，第2轮询问了发热。",
+        "reason": "及时排查了全身症状和严重的局部并发症。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "第4轮问白带，第10轮问其他部位（口唇、肛门）是否有水疱。",
+        "reason": "通过询问分泌物和其他部位皮损，有效进行了鉴别。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "第3轮问复发规律，第10轮问发作频率，第9轮问基础病和妊娠。",
+        "reason": "全面覆盖了复发性疾病的风险评估。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "第6轮问过敏史，第5轮问既往用药疗效。",
+        "reason": "询问了过敏史和用药史，但对既往用药的具体剂量和频次缺失。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "第8轮询问了性伴侣情况。",
+        "reason": "符合性病科问诊的社会史要求。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "第7轮询问了病毒分型和免疫指标。",
+        "reason": "对既往检查信息有明确采集。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "医生在第6轮使用了“触电一样的感觉”、“小针在扎”等形象描述，并在第10轮关注了患者“崩溃”的情绪。",
+      "reason": "医生非常敏锐地捕捉到了症状敏感型患者对细节的关注，通过细致的症状描述引导和同理心表达，很好地适配了人格。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者描述“火辣辣的疼”、“湿漉漉”、“像小针在扎一样”，并表达了“心烦”、“崩溃”的情绪。",
+      "reason": "患者对症状的描述极其细腻且带有强烈的情绪色彩，完全符合症状敏感型的人格设定。"
+    },
+    "major_missed_items": [
+      "未询问皮损的触感（软硬度），不利于与硬下疳鉴别。",
+      "未询问既往用药的具体剂量和频次。"
+    ],
+    "strengths": [
+      "问诊逻辑清晰，覆盖了从症状到诱因、从既往史到社会史的全过程。",
+      "对前驱症状和复发规律的询问非常到位，有助于疾病管理。",
+      "沟通技巧优秀，能够使用患者易懂且形象的语言。"
+    ],
+    "weaknesses": [
+      "在鉴别诊断的体格检查描述（触感）上存在疏漏。",
+      "用药史采集不够精确，缺少剂量信息。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

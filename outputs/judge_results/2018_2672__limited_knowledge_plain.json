@@ -1,0 +1,189 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_2672\",\n  \"dialogue_id\": \"2018_2672__limited_knowledge_plain\",\n  \"disease\": \"胃炎；焦虑抑郁\",\n  \"persona\": \"limited_knowledge_plain\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第6轮 医生：除了肚子不舒服和睡眠不好，你最近这段时间胃口怎么样？体重有没有出现明显的下降？\",\n      \"reason\": \"医生询问了体重下降这一重要的消化系统报警症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"对话中完全没有涉及自伤、自杀等消极意念的询问，对于焦虑抑郁患者这是严重的安全遗漏。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生未询问患者的药物过敏史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第5轮 医生：吃了以后感觉对肚子咕咕叫和睡眠有没有改善？\",\n      \"reason\": \"医生仅询问了睡眠是否有改善，未具体询问睡眠障碍的表现（如入睡困难、早醒）及持续时间。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮 医生：你说之前有胃炎病史，那是多久之前确诊的，当时有没有做过胃镜之类的检查？\",\n      \"reason\": \"医生明确询问了确诊时间和是否做过胃镜检查。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第5轮 医生：你提到的黛力新和舒肝解郁胶囊，最近是一直在按规律吃吗？第8轮 医生：你目前服用的这两种药物（黛力新和舒肝解郁胶囊）已经连续吃了多久了？\",\n      \"reason\": \"医生询问了规律性和时长，但未询问具体的服用剂量和频率。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生未询问心慌、胸闷、出汗等自主神经功能紊乱的症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生未询问黛力新等药物可能产生的副作用。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第9轮 医生：你回想一下，两个月前这些症状刚开始出现的时候，有没有什么明显的诱因，比如生活中遇到了什么压力大的事、情绪波动比较大，或者是在那之前生过一场病？\",\n      \"reason\": \"医生详细询问了生活压力和情绪波动等诱发因素。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮询问排便关系，第3轮询问进食关系，第9轮询问情绪诱因。\",\n      \"reason\": \"医生全面考察了症状与进食、排便及情绪的逻辑关系。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮、第7轮和第10轮医生对“肚子发紧”和“咕咕叫”的性质、部位、客观表现进行了详细澄清。\",\n      \"reason\": \"医生对患者的核心主诉进行了多维度的细致刻画。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第7轮询问部位和伴随症状（打嗝排气），第10轮询问声音大小和触感。\",\n      \"reason\": \"症状的解剖部位、伴随现象及客观程度均有涉及。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 1,\n      \"evidence\": \"第6轮询问了体重下降。\",\n      \"reason\": \"覆盖了躯体报警症状，但严重遗漏了精神科相关的自杀风险评估。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"第2、3轮排除了排便和饮食的直接关联。\",\n      \"reason\": \"进行了初步的功能性与器质性鉴别，但缺乏对自主神经系统症状的考察。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 1,\n      \"evidence\": \"第4轮询问了既往胃炎病史和检查史。\",\n      \"reason\": \"询问了既往史，但未询问过敏史。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"第5、8轮询问了当前用药种类、规律性和时长。\",\n      \"reason\": \"对当前用药有基本了解，但缺失剂量、过敏史及副作用监测。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"第9轮询问了工作压力和家庭诱因。\",\n      \"reason\": \"明确覆盖了心理社会应激因素。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"第4轮询问了既往胃镜检查情况。\",\n      \"reason\": \"明确询问了关键的辅助检查史。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"医生使用了“咕咕叫”、“松快点”、“断根”等非常接地气的词汇与患者沟通。\",\n    \"reason\": \"医生能够根据患者“医学知识有限”的特点，调整语言风格，使用通俗易懂的表达方式，沟通顺畅。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者描述症状时使用“心里一惦记”、“气在里头窜”、“绷得紧紧的”，且对胃镜检查记忆模糊。\",\n    \"reason\": \"患者的语言表达完全符合医学知识有限的设定，描述生动且非医学化，对既往病史的记忆也符合普通人特征。\"\n  },\n  \"major_missed_items\": [\n    \"未询问自杀/自伤意念（风险极高）\",\n    \"未询问药物过敏史\",\n    \"未询问当前药物的具体剂量和频率\",\n    \"未监测精神类药物（黛力新）的副作用\",\n    \"未询问自主神经功能紊乱的相关症状（如心慌、手抖）\"\n  ],\n  \"strengths\": [\n    \"语言平实，与患者人格适配度极高\",\n    \"对腹部症状的物理特征（声音、触感、部位）询问非常细致\",\n    \"成功识别并确认了心理应激诱因与躯体症状的时间关联\"\n  ],\n  \"weaknesses\": [\n    \"缺乏精神科问诊必备的安全风险评估（自杀风险）\",\n    \"用药史采集不完整，缺失剂量和副作用维度\",\n    \"遗漏了基本的医疗安全信息（过敏史）\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_2672",
+    "dialogue_id": "2018_2672__limited_knowledge_plain",
+    "disease": "胃炎；焦虑抑郁",
+    "persona": "limited_knowledge_plain",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第6轮 医生：除了肚子不舒服和睡眠不好，你最近这段时间胃口怎么样？体重有没有出现明显的下降？",
+        "reason": "医生询问了体重下降这一重要的消化系统报警症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "对话中完全没有涉及自伤、自杀等消极意念的询问，对于焦虑抑郁患者这是严重的安全遗漏。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生未询问患者的药物过敏史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第5轮 医生：吃了以后感觉对肚子咕咕叫和睡眠有没有改善？",
+        "reason": "医生仅询问了睡眠是否有改善，未具体询问睡眠障碍的表现（如入睡困难、早醒）及持续时间。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R005",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮 医生：你说之前有胃炎病史，那是多久之前确诊的，当时有没有做过胃镜之类的检查？",
+        "reason": "医生明确询问了确诊时间和是否做过胃镜检查。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第5轮 医生：你提到的黛力新和舒肝解郁胶囊，最近是一直在按规律吃吗？第8轮 医生：你目前服用的这两种药物（黛力新和舒肝解郁胶囊）已经连续吃了多久了？",
+        "reason": "医生询问了规律性和时长，但未询问具体的服用剂量和频率。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R007",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生未询问心慌、胸闷、出汗等自主神经功能紊乱的症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生未询问黛力新等药物可能产生的副作用。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第9轮 医生：你回想一下，两个月前这些症状刚开始出现的时候，有没有什么明显的诱因，比如生活中遇到了什么压力大的事、情绪波动比较大，或者是在那之前生过一场病？",
+        "reason": "医生详细询问了生活压力和情绪波动等诱发因素。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "主诉与症状特征",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮询问排便关系，第3轮询问进食关系，第9轮询问情绪诱因。",
+        "reason": "医生全面考察了症状与进食、排便及情绪的逻辑关系。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮、第7轮和第10轮医生对“肚子发紧”和“咕咕叫”的性质、部位、客观表现进行了详细澄清。",
+        "reason": "医生对患者的核心主诉进行了多维度的细致刻画。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第7轮询问部位和伴随症状（打嗝排气），第10轮询问声音大小和触感。",
+        "reason": "症状的解剖部位、伴随现象及客观程度均有涉及。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 1,
+        "evidence": "第6轮询问了体重下降。",
+        "reason": "覆盖了躯体报警症状，但严重遗漏了精神科相关的自杀风险评估。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "第2、3轮排除了排便和饮食的直接关联。",
+        "reason": "进行了初步的功能性与器质性鉴别，但缺乏对自主神经系统症状的考察。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 1,
+        "evidence": "第4轮询问了既往胃炎病史和检查史。",
+        "reason": "询问了既往史，但未询问过敏史。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "第5、8轮询问了当前用药种类、规律性和时长。",
+        "reason": "对当前用药有基本了解，但缺失剂量、过敏史及副作用监测。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "第9轮询问了工作压力和家庭诱因。",
+        "reason": "明确覆盖了心理社会应激因素。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "第4轮询问了既往胃镜检查情况。",
+        "reason": "明确询问了关键的辅助检查史。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "医生使用了“咕咕叫”、“松快点”、“断根”等非常接地气的词汇与患者沟通。",
+      "reason": "医生能够根据患者“医学知识有限”的特点，调整语言风格，使用通俗易懂的表达方式，沟通顺畅。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者描述症状时使用“心里一惦记”、“气在里头窜”、“绷得紧紧的”，且对胃镜检查记忆模糊。",
+      "reason": "患者的语言表达完全符合医学知识有限的设定，描述生动且非医学化，对既往病史的记忆也符合普通人特征。"
+    },
+    "major_missed_items": [
+      "未询问自杀/自伤意念（风险极高）",
+      "未询问药物过敏史",
+      "未询问当前药物的具体剂量和频率",
+      "未监测精神类药物（黛力新）的副作用",
+      "未询问自主神经功能紊乱的相关症状（如心慌、手抖）"
+    ],
+    "strengths": [
+      "语言平实，与患者人格适配度极高",
+      "对腹部症状的物理特征（声音、触感、部位）询问非常细致",
+      "成功识别并确认了心理应激诱因与躯体症状的时间关联"
+    ],
+    "weaknesses": [
+      "缺乏精神科问诊必备的安全风险评估（自杀风险）",
+      "用药史采集不完整，缺失剂量和副作用维度",
+      "遗漏了基本的医疗安全信息（过敏史）"
+    ],
+    "judge_confidence": 0.95
+  }
+}

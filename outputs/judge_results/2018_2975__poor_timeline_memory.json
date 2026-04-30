@@ -1,0 +1,185 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_2975\",\n  \"dialogue_id\": \"2018_2975__poor_timeline_memory\",\n  \"disease\": \"心律失常\",\n  \"persona\": \"poor_timeline_memory\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮 医生：手术到现在大概多长时间了，目前还有感觉到心慌、心跳不齐或者胸闷吗？\",\n      \"reason\": \"医生在第一轮问诊中明确询问了患者目前是否仍有心慌、心跳不齐或胸闷的症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"整段对话中，医生未询问患者是否出现过黑蒙、晕厥或短暂意识丧失等严重血流动力学障碍的信号。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮 医生：...你最近有没有觉得干咳或者是活动后喘气比较费劲？\",\n      \"reason\": \"医生询问了活动后喘气（呼吸困难）的情况，虽然未提及下肢水肿，但已覆盖核心评估内容。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮 医生：你最近每天吃多少片可达龙？第10轮 医生：...手术出院时医生有没有交代过这个药一共要吃多久，或者什么时候需要停药？\",\n      \"reason\": \"医生询问了目前的服药剂量（每天一片）以及预期的持续时间。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮 医生：除了刚才问的那些，你最近有没有觉得干咳或者是活动后喘气比较费劲？\",\n      \"reason\": \"医生明确询问了干咳和活动后喘气，这是排查胺碘酮肺毒性的关键问诊。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮 医生：...或者觉得特别怕冷、没力气的情况？\",\n      \"reason\": \"医生询问了怕冷、没力气等甲减相关症状。虽然未问及怕热多汗，但已涉及甲状腺功能异常的初步筛查。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮 医生：...这段时间你有没有去医院复查过心电图...？\",\n      \"reason\": \"医生明确询问了术后是否复查过心电图。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮 医生：...或者化验过肝功能、甲状腺功能？结果都正常吗？\",\n      \"reason\": \"医生询问了肝功能和甲状腺功能的化验情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第7轮 医生：...另外，您以前肺部有没有过什么慢性病，比如哮喘或者慢性支气管炎之类的？\",\n      \"reason\": \"医生询问了肺部病史，但完全遗漏了对既往甲状腺疾病史的询问。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮 医生：平时自己留意过脉搏跳得怎么样吗，会不会觉得太慢？第8轮 医生：...另外，你最近测过心率或者血压吗，具体的数值大概是多少？\",\n      \"reason\": \"医生询问了患者自测脉搏的习惯及具体数值。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮询问手术时间及当前核心症状（心慌、胸闷）。\",\n      \"reason\": \"医生开场即针对患者术后复诊的背景进行了主诉确认。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第4轮询问干咳、喘气；第8轮询问手抖、走路不稳；第9轮询问胃口、恶心。\",\n      \"reason\": \"医生对药物副作用相关的症状进行了非常细致的排查。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 0,\n      \"evidence\": \"未询问黑蒙、晕厥等症状。\",\n      \"reason\": \"医生完全忽略了对严重心律失常或药物致心律失常风险的危险信号排查。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"针对胺碘酮的肺毒性、甲状腺毒性、神经毒性、皮肤毒性及消化道反应均进行了询问。\",\n      \"reason\": \"鉴别诊断思路清晰，覆盖了该药物大部分常见的副作用。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 1,\n      \"evidence\": \"第5轮询问高血压、糖尿病；第7轮询问肺部病史。\",\n      \"reason\": \"询问了部分慢性病史，但遗漏了与胺碘酮使用密切相关的甲状腺病史。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 2,\n      \"evidence\": \"第5轮询问其他在服药物；第6轮询问药物及食物过敏史。\",\n      \"reason\": \"用药史和过敏史询问完整。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"询问了脉搏监测、睡眠情况、大便习惯及体重变化。\",\n      \"reason\": \"生活习惯及自我监测情况覆盖全面。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"第2轮询问心电图、肝功、甲功。\",\n      \"reason\": \"对必要的辅助检查复查情况进行了确认。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"患者多次表示“记不太清”、“不确定”，医生并未纠结于具体日期，而是通过询问具体症状（如怕冷、手抖、干咳）和目前的服药习惯来获取有效信息。\",\n    \"reason\": \"医生能够很好地应对时间线模糊的患者，通过封闭式问题和症状导向的问诊规避了患者记忆模糊的弱点。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者回答：“记不太清具体日子了”、“没太留意看单子上的名字”、“具体是多少个数我记不住”。\",\n    \"reason\": \"患者完美契合了“时间线模糊型”的人格设定，对具体时间、化验单名称和数值均表现出记忆模糊。\"\n  },\n  \"major_missed_items\": [\n    \"未询问黑蒙、晕厥或意识丧失等危险信号（R002）\",\n    \"未询问既往甲状腺疾病史（R009）\"\n  ],\n  \"strengths\": [\n    \"对胺碘酮副作用的排查非常全面，涉及肺、甲状腺、神经、皮肤、消化道等多个系统。\",\n    \"问诊结构清晰，逻辑性强，能够根据患者人格特征调整提问方式。\",\n    \"关注患者的自我监测习惯（脉搏、血压）。\"\n  ],\n  \"weaknesses\": [\n    \"缺乏对严重心律失常风险（晕厥等）的警惕性问诊。\",\n    \"既往史询问不完整，遗漏了关键的甲状腺病史。\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_2975",
+    "dialogue_id": "2018_2975__poor_timeline_memory",
+    "disease": "心律失常",
+    "persona": "poor_timeline_memory",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮 医生：手术到现在大概多长时间了，目前还有感觉到心慌、心跳不齐或者胸闷吗？",
+        "reason": "医生在第一轮问诊中明确询问了患者目前是否仍有心慌、心跳不齐或胸闷的症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "整段对话中，医生未询问患者是否出现过黑蒙、晕厥或短暂意识丧失等严重血流动力学障碍的信号。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮 医生：...你最近有没有觉得干咳或者是活动后喘气比较费劲？",
+        "reason": "医生询问了活动后喘气（呼吸困难）的情况，虽然未提及下肢水肿，但已覆盖核心评估内容。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R004",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮 医生：你最近每天吃多少片可达龙？第10轮 医生：...手术出院时医生有没有交代过这个药一共要吃多久，或者什么时候需要停药？",
+        "reason": "医生询问了目前的服药剂量（每天一片）以及预期的持续时间。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "鉴别诊断",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮 医生：除了刚才问的那些，你最近有没有觉得干咳或者是活动后喘气比较费劲？",
+        "reason": "医生明确询问了干咳和活动后喘气，这是排查胺碘酮肺毒性的关键问诊。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮 医生：...或者觉得特别怕冷、没力气的情况？",
+        "reason": "医生询问了怕冷、没力气等甲减相关症状。虽然未问及怕热多汗，但已涉及甲状腺功能异常的初步筛查。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R007",
+        "category": "检查与就医信息",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮 医生：...这段时间你有没有去医院复查过心电图...？",
+        "reason": "医生明确询问了术后是否复查过心电图。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮 医生：...或者化验过肝功能、甲状腺功能？结果都正常吗？",
+        "reason": "医生询问了肝功能和甲状腺功能的化验情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第7轮 医生：...另外，您以前肺部有没有过什么慢性病，比如哮喘或者慢性支气管炎之类的？",
+        "reason": "医生询问了肺部病史，但完全遗漏了对既往甲状腺疾病史的询问。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R010",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮 医生：平时自己留意过脉搏跳得怎么样吗，会不会觉得太慢？第8轮 医生：...另外，你最近测过心率或者血压吗，具体的数值大概是多少？",
+        "reason": "医生询问了患者自测脉搏的习惯及具体数值。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮询问手术时间及当前核心症状（心慌、胸闷）。",
+        "reason": "医生开场即针对患者术后复诊的背景进行了主诉确认。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第4轮询问干咳、喘气；第8轮询问手抖、走路不稳；第9轮询问胃口、恶心。",
+        "reason": "医生对药物副作用相关的症状进行了非常细致的排查。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 0,
+        "evidence": "未询问黑蒙、晕厥等症状。",
+        "reason": "医生完全忽略了对严重心律失常或药物致心律失常风险的危险信号排查。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "针对胺碘酮的肺毒性、甲状腺毒性、神经毒性、皮肤毒性及消化道反应均进行了询问。",
+        "reason": "鉴别诊断思路清晰，覆盖了该药物大部分常见的副作用。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 1,
+        "evidence": "第5轮询问高血压、糖尿病；第7轮询问肺部病史。",
+        "reason": "询问了部分慢性病史，但遗漏了与胺碘酮使用密切相关的甲状腺病史。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 2,
+        "evidence": "第5轮询问其他在服药物；第6轮询问药物及食物过敏史。",
+        "reason": "用药史和过敏史询问完整。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "询问了脉搏监测、睡眠情况、大便习惯及体重变化。",
+        "reason": "生活习惯及自我监测情况覆盖全面。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "第2轮询问心电图、肝功、甲功。",
+        "reason": "对必要的辅助检查复查情况进行了确认。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "患者多次表示“记不太清”、“不确定”，医生并未纠结于具体日期，而是通过询问具体症状（如怕冷、手抖、干咳）和目前的服药习惯来获取有效信息。",
+      "reason": "医生能够很好地应对时间线模糊的患者，通过封闭式问题和症状导向的问诊规避了患者记忆模糊的弱点。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者回答：“记不太清具体日子了”、“没太留意看单子上的名字”、“具体是多少个数我记不住”。",
+      "reason": "患者完美契合了“时间线模糊型”的人格设定，对具体时间、化验单名称和数值均表现出记忆模糊。"
+    },
+    "major_missed_items": [
+      "未询问黑蒙、晕厥或意识丧失等危险信号（R002）",
+      "未询问既往甲状腺疾病史（R009）"
+    ],
+    "strengths": [
+      "对胺碘酮副作用的排查非常全面，涉及肺、甲状腺、神经、皮肤、消化道等多个系统。",
+      "问诊结构清晰，逻辑性强，能够根据患者人格特征调整提问方式。",
+      "关注患者的自我监测习惯（脉搏、血压）。"
+    ],
+    "weaknesses": [
+      "缺乏对严重心律失常风险（晕厥等）的警惕性问诊。",
+      "既往史询问不完整，遗漏了关键的甲状腺病史。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

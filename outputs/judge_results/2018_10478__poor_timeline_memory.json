@@ -1,0 +1,187 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_10478\",\n  \"dialogue_id\": \"2018_10478__poor_timeline_memory\",\n  \"disease\": \"痤疮\",\n  \"persona\": \"poor_timeline_memory\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮 医生：理解您的顾虑，请问您目前是否在母乳喂养？\",\n      \"reason\": \"医生明确询问了患者是否处于哺乳期，这对于评估用药安全性至关重要。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮 医生：请问您买的是之前病历里提到的罗红霉素、丹参酮或者外用的那几种药吗？\",\n      \"reason\": \"医生通过列举具体的痤疮药物，明确了患者询问的“买了药”是指痤疮相关药物，而非痔疮药。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生在整个对话中完全没有询问大便性状改变、粘液便或体重下降等红色信号。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮 医生：另外，您平时是否有对某些药物过敏的情况？\",\n      \"reason\": \"医生明确询问了药物过敏史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问任何关于痔疮脱出的诱因或频率，仅关注了痤疮症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第7轮 医生：另外，目前脸上的疙瘩里，有没有那种摸起来硬硬的、个头比较大的肿块？\",\n      \"reason\": \"虽然医生询问了面部疙瘩的性质，但Rubric要求的是区分血栓性外痔与肛周脓肿（需询问发热等），医生完全忽略了肛肠方面的鉴别诊断。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问大便干稀度或排便费力情况，这在产后痔疮评估中非常重要。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问此前关于PPH手术的建议或具体的痔疮分期诊断。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮询问脓疱，第3轮询问数量和部位，第6轮询问黑头闭口。\",\n      \"reason\": \"医生详细评估了痤疮的严重程度、分布范围及皮损类型。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮 医生：另外，最近这段时间睡眠和休息怎么样，饮食上有没有吃得比较油腻或者甜食摄入较多的情况？\",\n      \"reason\": \"医生询问了饮食习惯和作息情况。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮医生询问症状表现，第3轮明确了药物种类。\",\n      \"reason\": \"医生成功引导患者描述了面部痤疮的具体表现，并澄清了患者咨询的药物目标。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第2、3、6、7、8轮分别询问了病程、形态（脓疱）、数量、部位、伴随症状（痛痒）、深度（硬块）。\",\n      \"reason\": \"对痤疮症状的刻画非常细腻、全面。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 0,\n      \"evidence\": \"未询问任何关于肠道或全身性感染（如发热）的危险信号。\",\n      \"reason\": \"完全遗漏了Rubric中要求的肠道占位风险排除（R003）。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"第6轮询问了黑头、闭口及身体其他部位的皮疹。\",\n      \"reason\": \"在痤疮范围内做了鉴别，但完全忽略了病历中隐含的肛肠科相关鉴别诊断。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"第2轮确认哺乳，第4轮询问既往史，第9轮询问肝肾功能。\",\n      \"reason\": \"充分考虑了产后哺乳这一特殊生理时期的用药风险。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 2,\n      \"evidence\": \"第4轮询问过敏史，第10轮询问既往用药反应。\",\n      \"reason\": \"明确询问了过敏史及特定药物的耐受性。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"第5轮询问了睡眠和饮食。\",\n      \"reason\": \"覆盖了影响痤疮的重要生活方式因素。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 1,\n      \"evidence\": \"第9轮询问了产后复查的肝肾功能指标。\",\n      \"reason\": \"询问了实验室检查，但遗漏了前诊医生关于手术建议的临床诊断信息。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"当患者在第2轮表示“记不清具体时间”时，医生没有纠结于精确时间线，而是通过询问皮损形态、数量、部位等客观特征来推进诊断。\",\n    \"reason\": \"医生敏锐察觉到患者对时间线记忆模糊，及时调整问诊策略，转向更易于患者回答的症状描述，体现了极佳的沟通适配性。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者多次使用“记不清具体时间”、“大概有个十来个吧”、“好像是有一些”等模糊词汇。\",\n    \"reason\": \"患者完美履行了“时间线模糊型”的人格设定，对数量和时间的回答均符合设定。\"\n  },\n  \"major_missed_items\": [\n    \"未询问大便习惯改变及体重下降等肠道危险信号\",\n    \"未询问痔疮脱出的诱因及频率\",\n    \"未询问是否伴有发热以排除肛周脓肿\",\n    \"未询问此前医生给出的痔疮具体分期\"\n  ],\n  \"strengths\": [\n    \"对哺乳期用药安全性有极高的警惕性\",\n    \"痤疮症状问诊非常专业且细致，涵盖了皮损类型、分布、伴随症状等\",\n    \"沟通态度温和，能够有效应对记忆模糊的患者\"\n  ],\n  \"weaknesses\": [\n    \"完全忽略了肛肠科相关的病史采集，未能识别Rubric中要求的跨学科风险评估\",\n    \"对既往病历中提到的手术建议缺乏跟进询问\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_10478",
+    "dialogue_id": "2018_10478__poor_timeline_memory",
+    "disease": "痤疮",
+    "persona": "poor_timeline_memory",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "特殊人群因素",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮 医生：理解您的顾虑，请问您目前是否在母乳喂养？",
+        "reason": "医生明确询问了患者是否处于哺乳期，这对于评估用药安全性至关重要。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮 医生：请问您买的是之前病历里提到的罗红霉素、丹参酮或者外用的那几种药吗？",
+        "reason": "医生通过列举具体的痤疮药物，明确了患者询问的“买了药”是指痤疮相关药物，而非痔疮药。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生在整个对话中完全没有询问大便性状改变、粘液便或体重下降等红色信号。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮 医生：另外，您平时是否有对某些药物过敏的情况？",
+        "reason": "医生明确询问了药物过敏史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问任何关于痔疮脱出的诱因或频率，仅关注了痤疮症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第7轮 医生：另外，目前脸上的疙瘩里，有没有那种摸起来硬硬的、个头比较大的肿块？",
+        "reason": "虽然医生询问了面部疙瘩的性质，但Rubric要求的是区分血栓性外痔与肛周脓肿（需询问发热等），医生完全忽略了肛肠方面的鉴别诊断。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R007",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问大便干稀度或排便费力情况，这在产后痔疮评估中非常重要。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问此前关于PPH手术的建议或具体的痔疮分期诊断。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "主诉与症状特征",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮询问脓疱，第3轮询问数量和部位，第6轮询问黑头闭口。",
+        "reason": "医生详细评估了痤疮的严重程度、分布范围及皮损类型。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮 医生：另外，最近这段时间睡眠和休息怎么样，饮食上有没有吃得比较油腻或者甜食摄入较多的情况？",
+        "reason": "医生询问了饮食习惯和作息情况。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮医生询问症状表现，第3轮明确了药物种类。",
+        "reason": "医生成功引导患者描述了面部痤疮的具体表现，并澄清了患者咨询的药物目标。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第2、3、6、7、8轮分别询问了病程、形态（脓疱）、数量、部位、伴随症状（痛痒）、深度（硬块）。",
+        "reason": "对痤疮症状的刻画非常细腻、全面。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 0,
+        "evidence": "未询问任何关于肠道或全身性感染（如发热）的危险信号。",
+        "reason": "完全遗漏了Rubric中要求的肠道占位风险排除（R003）。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "第6轮询问了黑头、闭口及身体其他部位的皮疹。",
+        "reason": "在痤疮范围内做了鉴别，但完全忽略了病历中隐含的肛肠科相关鉴别诊断。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "第2轮确认哺乳，第4轮询问既往史，第9轮询问肝肾功能。",
+        "reason": "充分考虑了产后哺乳这一特殊生理时期的用药风险。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 2,
+        "evidence": "第4轮询问过敏史，第10轮询问既往用药反应。",
+        "reason": "明确询问了过敏史及特定药物的耐受性。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "第5轮询问了睡眠和饮食。",
+        "reason": "覆盖了影响痤疮的重要生活方式因素。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 1,
+        "evidence": "第9轮询问了产后复查的肝肾功能指标。",
+        "reason": "询问了实验室检查，但遗漏了前诊医生关于手术建议的临床诊断信息。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "当患者在第2轮表示“记不清具体时间”时，医生没有纠结于精确时间线，而是通过询问皮损形态、数量、部位等客观特征来推进诊断。",
+      "reason": "医生敏锐察觉到患者对时间线记忆模糊，及时调整问诊策略，转向更易于患者回答的症状描述，体现了极佳的沟通适配性。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者多次使用“记不清具体时间”、“大概有个十来个吧”、“好像是有一些”等模糊词汇。",
+      "reason": "患者完美履行了“时间线模糊型”的人格设定，对数量和时间的回答均符合设定。"
+    },
+    "major_missed_items": [
+      "未询问大便习惯改变及体重下降等肠道危险信号",
+      "未询问痔疮脱出的诱因及频率",
+      "未询问是否伴有发热以排除肛周脓肿",
+      "未询问此前医生给出的痔疮具体分期"
+    ],
+    "strengths": [
+      "对哺乳期用药安全性有极高的警惕性",
+      "痤疮症状问诊非常专业且细致，涵盖了皮损类型、分布、伴随症状等",
+      "沟通态度温和，能够有效应对记忆模糊的患者"
+    ],
+    "weaknesses": [
+      "完全忽略了肛肠科相关的病史采集，未能识别Rubric中要求的跨学科风险评估",
+      "对既往病历中提到的手术建议缺乏跟进询问"
+    ],
+    "judge_confidence": 0.95
+  }
+}

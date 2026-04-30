@@ -1,0 +1,190 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_4309\",\n  \"dialogue_id\": \"2018_4309__limited_knowledge_plain\",\n  \"disease\": \"抑郁症\",\n  \"persona\": \"limited_knowledge_plain\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问：这些症状持续多长时间了？目前哪方面让您感觉更难受一些？第5轮询问：在服药的过程中，您觉得失眠和头痛的症状有没有减轻一些？\",\n      \"reason\": \"医生询问了失眠的持续时间及严重程度，并确认了治疗后的变化，虽然未细分入睡困难或早醒，但已覆盖核心信息。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮医生询问：这种‘一抽一抽’的头疼主要集中在头的什么位置？您说的‘好长一段时间’，具体是有几个月还是已经半年以上了？\",\n      \"reason\": \"医生明确询问了头痛的性质（抽痛）、部位（太阳穴）及持续时间（半年多）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮医生询问：您最近的情绪状态怎么样？会不会觉得经常高兴不起来、容易累，或者对以前感兴趣的事也提不起劲儿？\",\n      \"reason\": \"医生全面询问了抑郁症的核心症状：心境低落、兴趣减退和精力下降。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第6轮医生询问：在情绪特别低落的时候，有没有产生过觉得‘活着没意思’或者想伤害自己的念头？\",\n      \"reason\": \"医生明确筛查了自杀意念和自伤念头，履行了安全底线评估。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第7轮医生询问：这段时间您的胃口怎么样？吃东西香不香？体重跟以前相比有没有明显的减轻或者增加？\",\n      \"reason\": \"医生询问了食欲和体重变化，并在第3轮询问了疲劳感。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"对话中未见医生询问焦虑、紧张、担心或坐立不安等相关症状。\",\n      \"reason\": \"医生未对焦虑症状进行评估，这对于抑郁症的全面诊断和用药指导是缺失的。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"对话中未见医生询问躁狂或轻躁狂相关的症状（如情绪高涨、活动量增加等）。\",\n      \"reason\": \"医生未进行双相障碍的鉴别诊断，存在单用抗抑郁药诱发转躁的风险。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第4轮医生询问了药物名称，第5轮询问了服用时长，但未询问具体剂量、服用频率及依从性。\",\n      \"reason\": \"虽然确认了药物种类，但缺失剂量和频率等关键信息，无法准确评估现有治疗方案的充分性。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"对话中未见医生询问服药后的副作用。\",\n      \"reason\": \"医生完全遗漏了对药物不良反应的监测。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第9轮医生询问：您的生活或者工作中是不是遇到了什么特别的事情，或者是压力比较大的情况？\",\n      \"reason\": \"医生询问了心理社会诱因和生活压力。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"医生在第1、2轮中明确了失眠和头痛的持续时间、部位及性质。\",\n      \"reason\": \"主诉信息采集完整且清晰。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"医生询问了抑郁核心症状（第3轮）、晨重暮轻规律（第6轮）以及认知功能改变（第8轮）。\",\n      \"reason\": \"对抑郁症的症状群进行了较为深入的刻画。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"第6轮明确询问了自杀意念。\",\n      \"reason\": \"风险评估到位。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 0,\n      \"evidence\": \"未询问躁狂史或焦虑症状。\",\n      \"reason\": \"缺乏必要的鉴别诊断环节。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"第10轮询问了既往躯体疾病史（高血压、糖尿病等）和家族史。\",\n      \"reason\": \"背景病史采集全面。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"询问了当前用药名称和时长，但未问剂量、副作用及过敏史。\",\n      \"reason\": \"用药史采集不完整，且缺失过敏史询问。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"第9轮询问了生活事件和压力。\",\n      \"reason\": \"覆盖了社会心理因素评估。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 0,\n      \"evidence\": \"对话中未涉及任何体格检查或辅助检查的询问。\",\n      \"reason\": \"完全缺失检查相关信息。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"医生使用了“高兴不起来”、“提不起劲儿”、“心里沉甸甸”、“脑子转得慢”等通俗易懂的表达方式。\",\n    \"reason\": \"医生非常成功地适配了医学知识有限型患者，沟通语言平实，避免了生僻术语，有助于患者理解和准确回答。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者描述症状时使用“一抽一抽”、“塞了浆糊”、“干什么都没劲”等形象化语言，且对药物剂量不敏感。\",\n    \"reason\": \"患者表现完全符合医学知识有限的设定，回答真实自然。\"\n  },\n  \"major_missed_items\": [\n    \"未询问躁狂/轻躁狂症状以排除双相障碍\",\n    \"未询问药物的具体剂量和服用频率\",\n    \"未询问药物副作用\",\n    \"未询问药物过敏史\",\n    \"未询问焦虑相关症状\"\n  ],\n  \"strengths\": [\n    \"抑郁核心症状（心境、兴趣、精力）询问全面\",\n    \"风险评估（自杀意念）及时且明确\",\n    \"沟通语言通俗易懂，人格适配度极高\",\n    \"关注到了抑郁症的生物学特征（晨重暮轻、食欲、体重）\"\n  ],\n  \"weaknesses\": [\n    \"用药史采集不细致，缺失剂量和依从性评估\",\n    \"缺乏鉴别诊断意识，未排除双相障碍\",\n    \"忽视了药物副作用和过敏史的询问\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_4309",
+    "dialogue_id": "2018_4309__limited_knowledge_plain",
+    "disease": "抑郁症",
+    "persona": "limited_knowledge_plain",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问：这些症状持续多长时间了？目前哪方面让您感觉更难受一些？第5轮询问：在服药的过程中，您觉得失眠和头痛的症状有没有减轻一些？",
+        "reason": "医生询问了失眠的持续时间及严重程度，并确认了治疗后的变化，虽然未细分入睡困难或早醒，但已覆盖核心信息。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R002",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮医生询问：这种‘一抽一抽’的头疼主要集中在头的什么位置？您说的‘好长一段时间’，具体是有几个月还是已经半年以上了？",
+        "reason": "医生明确询问了头痛的性质（抽痛）、部位（太阳穴）及持续时间（半年多）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮医生询问：您最近的情绪状态怎么样？会不会觉得经常高兴不起来、容易累，或者对以前感兴趣的事也提不起劲儿？",
+        "reason": "医生全面询问了抑郁症的核心症状：心境低落、兴趣减退和精力下降。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第6轮医生询问：在情绪特别低落的时候，有没有产生过觉得‘活着没意思’或者想伤害自己的念头？",
+        "reason": "医生明确筛查了自杀意念和自伤念头，履行了安全底线评估。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第7轮医生询问：这段时间您的胃口怎么样？吃东西香不香？体重跟以前相比有没有明显的减轻或者增加？",
+        "reason": "医生询问了食欲和体重变化，并在第3轮询问了疲劳感。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "对话中未见医生询问焦虑、紧张、担心或坐立不安等相关症状。",
+        "reason": "医生未对焦虑症状进行评估，这对于抑郁症的全面诊断和用药指导是缺失的。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R007",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "对话中未见医生询问躁狂或轻躁狂相关的症状（如情绪高涨、活动量增加等）。",
+        "reason": "医生未进行双相障碍的鉴别诊断，存在单用抗抑郁药诱发转躁的风险。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第4轮医生询问了药物名称，第5轮询问了服用时长，但未询问具体剂量、服用频率及依从性。",
+        "reason": "虽然确认了药物种类，但缺失剂量和频率等关键信息，无法准确评估现有治疗方案的充分性。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R009",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "对话中未见医生询问服药后的副作用。",
+        "reason": "医生完全遗漏了对药物不良反应的监测。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "社会生活/暴露因素",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第9轮医生询问：您的生活或者工作中是不是遇到了什么特别的事情，或者是压力比较大的情况？",
+        "reason": "医生询问了心理社会诱因和生活压力。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "医生在第1、2轮中明确了失眠和头痛的持续时间、部位及性质。",
+        "reason": "主诉信息采集完整且清晰。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "医生询问了抑郁核心症状（第3轮）、晨重暮轻规律（第6轮）以及认知功能改变（第8轮）。",
+        "reason": "对抑郁症的症状群进行了较为深入的刻画。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "第6轮明确询问了自杀意念。",
+        "reason": "风险评估到位。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 0,
+        "evidence": "未询问躁狂史或焦虑症状。",
+        "reason": "缺乏必要的鉴别诊断环节。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "第10轮询问了既往躯体疾病史（高血压、糖尿病等）和家族史。",
+        "reason": "背景病史采集全面。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "询问了当前用药名称和时长，但未问剂量、副作用及过敏史。",
+        "reason": "用药史采集不完整，且缺失过敏史询问。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "第9轮询问了生活事件和压力。",
+        "reason": "覆盖了社会心理因素评估。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 0,
+        "evidence": "对话中未涉及任何体格检查或辅助检查的询问。",
+        "reason": "完全缺失检查相关信息。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "医生使用了“高兴不起来”、“提不起劲儿”、“心里沉甸甸”、“脑子转得慢”等通俗易懂的表达方式。",
+      "reason": "医生非常成功地适配了医学知识有限型患者，沟通语言平实，避免了生僻术语，有助于患者理解和准确回答。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者描述症状时使用“一抽一抽”、“塞了浆糊”、“干什么都没劲”等形象化语言，且对药物剂量不敏感。",
+      "reason": "患者表现完全符合医学知识有限的设定，回答真实自然。"
+    },
+    "major_missed_items": [
+      "未询问躁狂/轻躁狂症状以排除双相障碍",
+      "未询问药物的具体剂量和服用频率",
+      "未询问药物副作用",
+      "未询问药物过敏史",
+      "未询问焦虑相关症状"
+    ],
+    "strengths": [
+      "抑郁核心症状（心境、兴趣、精力）询问全面",
+      "风险评估（自杀意念）及时且明确",
+      "沟通语言通俗易懂，人格适配度极高",
+      "关注到了抑郁症的生物学特征（晨重暮轻、食欲、体重）"
+    ],
+    "weaknesses": [
+      "用药史采集不细致，缺失剂量和依从性评估",
+      "缺乏鉴别诊断意识，未排除双相障碍",
+      "忽视了药物副作用和过敏史的询问"
+    ],
+    "judge_confidence": 0.95
+  }
+}

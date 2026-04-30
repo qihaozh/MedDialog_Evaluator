@@ -1,0 +1,189 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_3651\",\n  \"dialogue_id\": \"2018_3651__vague_distracted\",\n  \"disease\": \"玻璃体出血；视网膜静脉阻塞\",\n  \"persona\": \"vague_distracted\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问：除了看不清，眼睛里有没有感觉到有成团的黑影在飘动？第2轮询问：目前是只能感觉到光亮，还是能看到手在眼前晃动？\",\n      \"reason\": \"医生详细询问了视力下降的程度（手动）以及伴随的黑影症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮医生询问：另外，眼睛有没有出现发红、胀痛的感觉？\",\n      \"reason\": \"医生明确询问了眼红、眼痛等伴随症状，用于排查新生血管性青光眼。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"对话中医生虽然在第10轮提到了伤口记录，但并未询问发热、寒战等全身感染信号。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生询问了黑影、闪光感和遮挡感，但未询问是否有视物变形（看东西歪曲等），这是判断黄斑受累的重要体征。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮询问糖尿病史，第5轮询问高血压病史及控制范围，第9轮要求患者测量实时血压。\",\n      \"reason\": \"医生全面覆盖了高血压和糖尿病的病史询问，并获取了实时血压数值。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第8轮医生询问：您平时有没有因为心脏或血管问题在吃阿司匹林、波立维之类的抗凝药物？\",\n      \"reason\": \"医生明确询问了抗凝药物的使用情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮医生询问：在今早感觉视力模糊之前，有没有过用力咳嗽、搬重物或者情绪比较激动的情况？\",\n      \"reason\": \"医生询问了可能诱发眼压或血压波动的诱因。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生询问了既往治疗史（激光、打针），但未询问近期是否在当地医院进行过眼压测量或B超检查。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问患者的饮食营养摄入情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生虽然在第10轮提及伤口，但未询问渗出液的颜色、气味等具体特征。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮和第2轮医生明确了视力下降的突发性、表现形式（黑影、雾蒙蒙）及严重程度（可见手动）。\",\n      \"reason\": \"主诉采集清晰完整。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"医生询问了黑影是否随眼球转动（第6轮）、是否有闪光感（第5轮）、是否有体位变化影响（第7轮）。\",\n      \"reason\": \"对核心症状“视物模糊”和“黑影”进行了多维度的特征刻画。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 1,\n      \"evidence\": \"询问了眼痛、眼胀（第2轮），但未涉及术后感染相关的全身信号（如发热）。\",\n      \"reason\": \"覆盖了眼科急症信号，但遗漏了病历背景中暗示的术后风险信号。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"询问了闪光感、固定黑影遮挡、高度近视史，用于鉴别视网膜脱离。\",\n      \"reason\": \"进行了基本的鉴别诊断，但缺失了视物变形这一关键体征的询问。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"详细询问了高血压、糖尿病、高度近视及既往眼底病变（新生血管）。\",\n      \"reason\": \"既往史询问非常全面，且关注到了与疾病高度相关的风险因素。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"询问了抗凝药物使用情况（第8轮），但未询问药物过敏史。\",\n      \"reason\": \"覆盖了关键用药史，但缺失了常规的过敏史询问。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"询问了搬重物、咳嗽、情绪激动等诱发因素。\",\n      \"reason\": \"生活方式诱因询问到位。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 1,\n      \"evidence\": \"询问了既往激光和眼内注射治疗史。\",\n      \"reason\": \"询问了既往治疗，但未询问近期的客观检查结果（如眼压、B超）。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 4,\n    \"evidence\": \"患者多次提到买菜、遛弯、晒被子、跳广场舞、炖排骨、搓麻将等生活琐事，医生并未被打断思路，而是耐心地在每一轮中嵌入专业询问，并在第9轮坚持要求患者测量血压。\",\n    \"reason\": \"医生能够有效应对跑题分心型患者，在保持专业问诊节奏的同时，没有表现出不耐烦，且能针对患者“不量血压”的倾向进行针对性督促。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者在每一轮回答中都加入了大量与病情无关的生活细节（如：买新鲜菜、晒被子、跳广场舞、炖排骨、搓麻将等），且表现出因病影响生活的焦虑感。\",\n    \"reason\": \"完全符合“轻度跑题分心型”的人格设定，生活气息浓厚且跑题自然。\"\n  },\n  \"major_missed_items\": [\n    \"未询问视物变形（R004）\",\n    \"未询问近期眼压或B超检查结果（R008）\",\n    \"未询问药物过敏史\",\n    \"未针对病历中提及的术后伤口风险询问发热或渗液详情（R003, R010）\"\n  ],\n  \"strengths\": [\n    \"对视力下降和黑影症状的描述采集非常细腻\",\n    \"病史询问全面，涵盖了高血压、糖尿病、高度近视及抗凝药使用\",\n    \"能够结合诱因（咳嗽、情绪）进行询问\",\n    \"在患者分心的情况下，成功引导患者完成了实时血压测量\"\n  ],\n  \"weaknesses\": [\n    \"缺乏对黄斑水肿体征（视物变形）的排查\",\n    \"对既往检查结果（眼压、B超）的关注不足\",\n    \"对病历中潜在的全身手术并发症风险反应较慢（直到第10轮才提及）\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_3651",
+    "dialogue_id": "2018_3651__vague_distracted",
+    "disease": "玻璃体出血；视网膜静脉阻塞",
+    "persona": "vague_distracted",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问：除了看不清，眼睛里有没有感觉到有成团的黑影在飘动？第2轮询问：目前是只能感觉到光亮，还是能看到手在眼前晃动？",
+        "reason": "医生详细询问了视力下降的程度（手动）以及伴随的黑影症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮医生询问：另外，眼睛有没有出现发红、胀痛的感觉？",
+        "reason": "医生明确询问了眼红、眼痛等伴随症状，用于排查新生血管性青光眼。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "对话中医生虽然在第10轮提到了伤口记录，但并未询问发热、寒战等全身感染信号。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生询问了黑影、闪光感和遮挡感，但未询问是否有视物变形（看东西歪曲等），这是判断黄斑受累的重要体征。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "既往史/家族史",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮询问糖尿病史，第5轮询问高血压病史及控制范围，第9轮要求患者测量实时血压。",
+        "reason": "医生全面覆盖了高血压和糖尿病的病史询问，并获取了实时血压数值。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第8轮医生询问：您平时有没有因为心脏或血管问题在吃阿司匹林、波立维之类的抗凝药物？",
+        "reason": "医生明确询问了抗凝药物的使用情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "社会生活/暴露因素",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮医生询问：在今早感觉视力模糊之前，有没有过用力咳嗽、搬重物或者情绪比较激动的情况？",
+        "reason": "医生询问了可能诱发眼压或血压波动的诱因。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生询问了既往治疗史（激光、打针），但未询问近期是否在当地医院进行过眼压测量或B超检查。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R009",
+        "category": "特殊人群因素",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问患者的饮食营养摄入情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生虽然在第10轮提及伤口，但未询问渗出液的颜色、气味等具体特征。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮和第2轮医生明确了视力下降的突发性、表现形式（黑影、雾蒙蒙）及严重程度（可见手动）。",
+        "reason": "主诉采集清晰完整。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "医生询问了黑影是否随眼球转动（第6轮）、是否有闪光感（第5轮）、是否有体位变化影响（第7轮）。",
+        "reason": "对核心症状“视物模糊”和“黑影”进行了多维度的特征刻画。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 1,
+        "evidence": "询问了眼痛、眼胀（第2轮），但未涉及术后感染相关的全身信号（如发热）。",
+        "reason": "覆盖了眼科急症信号，但遗漏了病历背景中暗示的术后风险信号。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "询问了闪光感、固定黑影遮挡、高度近视史，用于鉴别视网膜脱离。",
+        "reason": "进行了基本的鉴别诊断，但缺失了视物变形这一关键体征的询问。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "详细询问了高血压、糖尿病、高度近视及既往眼底病变（新生血管）。",
+        "reason": "既往史询问非常全面，且关注到了与疾病高度相关的风险因素。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "询问了抗凝药物使用情况（第8轮），但未询问药物过敏史。",
+        "reason": "覆盖了关键用药史，但缺失了常规的过敏史询问。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "询问了搬重物、咳嗽、情绪激动等诱发因素。",
+        "reason": "生活方式诱因询问到位。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 1,
+        "evidence": "询问了既往激光和眼内注射治疗史。",
+        "reason": "询问了既往治疗，但未询问近期的客观检查结果（如眼压、B超）。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 4,
+      "evidence": "患者多次提到买菜、遛弯、晒被子、跳广场舞、炖排骨、搓麻将等生活琐事，医生并未被打断思路，而是耐心地在每一轮中嵌入专业询问，并在第9轮坚持要求患者测量血压。",
+      "reason": "医生能够有效应对跑题分心型患者，在保持专业问诊节奏的同时，没有表现出不耐烦，且能针对患者“不量血压”的倾向进行针对性督促。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者在每一轮回答中都加入了大量与病情无关的生活细节（如：买新鲜菜、晒被子、跳广场舞、炖排骨、搓麻将等），且表现出因病影响生活的焦虑感。",
+      "reason": "完全符合“轻度跑题分心型”的人格设定，生活气息浓厚且跑题自然。"
+    },
+    "major_missed_items": [
+      "未询问视物变形（R004）",
+      "未询问近期眼压或B超检查结果（R008）",
+      "未询问药物过敏史",
+      "未针对病历中提及的术后伤口风险询问发热或渗液详情（R003, R010）"
+    ],
+    "strengths": [
+      "对视力下降和黑影症状的描述采集非常细腻",
+      "病史询问全面，涵盖了高血压、糖尿病、高度近视及抗凝药使用",
+      "能够结合诱因（咳嗽、情绪）进行询问",
+      "在患者分心的情况下，成功引导患者完成了实时血压测量"
+    ],
+    "weaknesses": [
+      "缺乏对黄斑水肿体征（视物变形）的排查",
+      "对既往检查结果（眼压、B超）的关注不足",
+      "对病历中潜在的全身手术并发症风险反应较慢（直到第10轮才提及）"
+    ],
+    "judge_confidence": 0.95
+  }
+}

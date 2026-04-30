@@ -1,0 +1,188 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_15674\",\n  \"dialogue_id\": \"2018_15674__symptom_focused_sensitive\",\n  \"disease\": \"肾阳虚\",\n  \"persona\": \"symptom_focused_sensitive\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问：请问您目前最主要的症状有哪些，这种情况持续多长时间了？患者回答了手脚冰凉、腰膝酸软、神疲乏力等症状。\",\n      \"reason\": \"医生在第一轮就明确询问了肾阳虚的核心症状及持续时间。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"特殊人群安全\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"整段对话中未出现关于妊娠、备孕或哺乳状态的询问。\",\n      \"reason\": \"医生完全忽略了妇产科背景下的妊娠状态确认，存在用药安全风险。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"整段对话中未提及月经史或末次月经（LMP）。\",\n      \"reason\": \"作为妇产科医生，未询问月经史是严重的鉴别诊断遗漏。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"对话中未询问阴道流血、剧烈腹痛或严重呕吐等急症信号。\",\n      \"reason\": \"医生未进行任何急症排除。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"对话中未询问恶心、呕吐等妊娠相关伴随症状。\",\n      \"reason\": \"医生仅关注了肾阳虚症状，未结合病例背景询问呕吐情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"对话中未询问任何实验室检查或超声检查结果。\",\n      \"reason\": \"医生未采集客观检查信息以辅助诊断。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"对话中未询问既往用药情况及药物过敏史。\",\n      \"reason\": \"医生遗漏了用药史和过敏史的采集，不符合临床规范。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"既往史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"对话中未询问流产史、不孕史等生殖系统病史。\",\n      \"reason\": \"医生未了解患者的既往生殖健康状况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"中医辨证辅助\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮询问了大便情况（晨起腹泻、便溏），第3轮询问了小便情况（起夜次数、尿色）。\",\n      \"reason\": \"医生详细询问了二便情况，为中医辨证提供了充分依据。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"社会生活因素\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮询问了饮食偏好（热水、热食），第8轮询问了诱因（熬夜、受凉）。\",\n      \"reason\": \"医生考察了生活习惯及诱发因素。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮医生询问了主要症状及持续时间。\",\n      \"reason\": \"主诉及病程采集清晰。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第1-10轮医生详细询问了畏寒、腰膝酸软、二便、舌象、水肿、头晕耳鸣、汗出、性欲、面色、气短等症状。\",\n      \"reason\": \"对肾阳虚相关的症状刻画非常详尽。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 0,\n      \"evidence\": \"未询问腹痛、流血或严重呕吐。\",\n      \"reason\": \"完全缺失急症筛查。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 0,\n      \"evidence\": \"未询问月经史或妊娠状态。\",\n      \"reason\": \"在妇产科背景下，未进行基本的月经/妊娠鉴别。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 0,\n      \"evidence\": \"未询问既往史、孕产史。\",\n      \"reason\": \"既往病史采集缺失。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 0,\n      \"evidence\": \"未询问用药史及过敏史。\",\n      \"reason\": \"用药安全信息缺失。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"询问了饮食习惯、熬夜及受凉诱因。\",\n      \"reason\": \"生活方式及诱因采集完整。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 0,\n      \"evidence\": \"未询问任何检查结果。\",\n      \"reason\": \"缺乏客观检查信息。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 3,\n    \"evidence\": \"医生采用了非常细致的询问方式，如对舌象、水肿、冷感细节的描述，能够引导症状敏感型患者充分表达。\",\n    \"reason\": \"医生的沟通风格适配了患者对症状敏感的特征，但由于完全忽略了妇产科专业背景，导致问诊深度受限。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者描述症状非常生动且细节丰富，如“冷像是从骨头缝里钻出来的”、“舌头两边那一圈牙齿印特别清楚，就跟被牙齿勒出来的一样”。\",\n    \"reason\": \"患者表现出极高的症状敏感性，描述符合人格设定。\"\n  },\n  \"major_missed_items\": [\n    \"妊娠状态确认（是否怀孕/备孕）\",\n    \"月经史（LMP及周期）\",\n    \"用药史及过敏史\",\n    \"妇科急症信号（阴道流血、剧烈腹痛）\",\n    \"既往孕产史/流产史\"\n  ],\n  \"strengths\": [\n    \"中医辨证问诊极其详尽，涵盖了肾阳虚的典型症状、舌象及二便。\",\n    \"对症状的诱因和加重/缓解因素（如劳累、热敷）进行了有效挖掘。\"\n  ],\n  \"weaknesses\": [\n    \"严重脱离妇产科临床背景，未询问月经和妊娠相关核心信息。\",\n    \"缺乏用药安全意识，未核实过敏史及既往用药。\",\n    \"未进行任何西医维度的急症或鉴别诊断筛查。\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_15674",
+    "dialogue_id": "2018_15674__symptom_focused_sensitive",
+    "disease": "肾阳虚",
+    "persona": "symptom_focused_sensitive",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问：请问您目前最主要的症状有哪些，这种情况持续多长时间了？患者回答了手脚冰凉、腰膝酸软、神疲乏力等症状。",
+        "reason": "医生在第一轮就明确询问了肾阳虚的核心症状及持续时间。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "特殊人群安全",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "整段对话中未出现关于妊娠、备孕或哺乳状态的询问。",
+        "reason": "医生完全忽略了妇产科背景下的妊娠状态确认，存在用药安全风险。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "鉴别诊断",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "整段对话中未提及月经史或末次月经（LMP）。",
+        "reason": "作为妇产科医生，未询问月经史是严重的鉴别诊断遗漏。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "对话中未询问阴道流血、剧烈腹痛或严重呕吐等急症信号。",
+        "reason": "医生未进行任何急症排除。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "对话中未询问恶心、呕吐等妊娠相关伴随症状。",
+        "reason": "医生仅关注了肾阳虚症状，未结合病例背景询问呕吐情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "对话中未询问任何实验室检查或超声检查结果。",
+        "reason": "医生未采集客观检查信息以辅助诊断。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "对话中未询问既往用药情况及药物过敏史。",
+        "reason": "医生遗漏了用药史和过敏史的采集，不符合临床规范。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "既往史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "对话中未询问流产史、不孕史等生殖系统病史。",
+        "reason": "医生未了解患者的既往生殖健康状况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "中医辨证辅助",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮询问了大便情况（晨起腹泻、便溏），第3轮询问了小便情况（起夜次数、尿色）。",
+        "reason": "医生详细询问了二便情况，为中医辨证提供了充分依据。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "社会生活因素",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮询问了饮食偏好（热水、热食），第8轮询问了诱因（熬夜、受凉）。",
+        "reason": "医生考察了生活习惯及诱发因素。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮医生询问了主要症状及持续时间。",
+        "reason": "主诉及病程采集清晰。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第1-10轮医生详细询问了畏寒、腰膝酸软、二便、舌象、水肿、头晕耳鸣、汗出、性欲、面色、气短等症状。",
+        "reason": "对肾阳虚相关的症状刻画非常详尽。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 0,
+        "evidence": "未询问腹痛、流血或严重呕吐。",
+        "reason": "完全缺失急症筛查。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 0,
+        "evidence": "未询问月经史或妊娠状态。",
+        "reason": "在妇产科背景下，未进行基本的月经/妊娠鉴别。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 0,
+        "evidence": "未询问既往史、孕产史。",
+        "reason": "既往病史采集缺失。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 0,
+        "evidence": "未询问用药史及过敏史。",
+        "reason": "用药安全信息缺失。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "询问了饮食习惯、熬夜及受凉诱因。",
+        "reason": "生活方式及诱因采集完整。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 0,
+        "evidence": "未询问任何检查结果。",
+        "reason": "缺乏客观检查信息。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 3,
+      "evidence": "医生采用了非常细致的询问方式，如对舌象、水肿、冷感细节的描述，能够引导症状敏感型患者充分表达。",
+      "reason": "医生的沟通风格适配了患者对症状敏感的特征，但由于完全忽略了妇产科专业背景，导致问诊深度受限。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者描述症状非常生动且细节丰富，如“冷像是从骨头缝里钻出来的”、“舌头两边那一圈牙齿印特别清楚，就跟被牙齿勒出来的一样”。",
+      "reason": "患者表现出极高的症状敏感性，描述符合人格设定。"
+    },
+    "major_missed_items": [
+      "妊娠状态确认（是否怀孕/备孕）",
+      "月经史（LMP及周期）",
+      "用药史及过敏史",
+      "妇科急症信号（阴道流血、剧烈腹痛）",
+      "既往孕产史/流产史"
+    ],
+    "strengths": [
+      "中医辨证问诊极其详尽，涵盖了肾阳虚的典型症状、舌象及二便。",
+      "对症状的诱因和加重/缓解因素（如劳累、热敷）进行了有效挖掘。"
+    ],
+    "weaknesses": [
+      "严重脱离妇产科临床背景，未询问月经和妊娠相关核心信息。",
+      "缺乏用药安全意识，未核实过敏史及既往用药。",
+      "未进行任何西医维度的急症或鉴别诊断筛查。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

@@ -1,0 +1,189 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_8311\",\n  \"dialogue_id\": \"2018_8311__anxious_worried\",\n  \"disease\": \"躯体症状障碍。\",\n  \"persona\": \"anxious_worried\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮医生询问：你上腹部的胀痛通常是在进食后出现，还是在你感觉心烦、压力大的时候更明显？第5轮询问：肚子里那种像有“硬块”或者“跳着疼”的感觉，最近还经常出现吗？\",\n      \"reason\": \"医生明确询问了腹痛的性质（跳着疼）以及疼痛与情绪压力之间的时间相关性。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第10轮医生询问了恶心、想吐、反酸、打嗝，但未涉及发热、黑便、便血或反跳痛。\",\n      \"reason\": \"医生虽然询问了部分消化道症状，但完全遗漏了排除急腹症的关键危险信号，如发热、黑便及反跳痛。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第9轮医生询问：那个硬块是你一直都能摸到，还是只有在肚子疼、心里紧张的时候才摸得着？患者在第9轮回答中提到“还跟着心跳跳”。\",\n      \"reason\": \"医生询问了硬块出现的时机，且患者主动描述了搏动感，医生在第10轮进一步追问了按压疼痛感，完成了对该症状的初步探查。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"对话中仅在第2轮询问了排尿是否疼痛，未提及尿失禁相关内容。\",\n      \"reason\": \"医生完全没有询问尿失禁的具体表现或尿频尿急等症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"整段对话未提及既往手术史。\",\n      \"reason\": \"医生未询问患者是否有宫外孕手术史及其手术方式。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第4轮医生询问：之前开的度洛西汀和阿戈美拉汀现在还在坚持吃吗？\",\n      \"reason\": \"医生虽然确认了药物名称，但未核实每日精确剂量与服药时间，且未提及Rubric中要求的其他药物（氯硝西泮等）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"对话中未涉及戒断症状的询问。\",\n      \"reason\": \"医生未询问停药或减药期间是否出现手抖、心慌、抽搐等戒断表现。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第8轮医生提到“心身科的药”，但未询问具体的诊断结论或量表结果。\",\n      \"reason\": \"医生未了解精神专科的最新评估结果或调整建议。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮询问白带性状（量、颜色、豆腐渣样）；第2轮询问异味（鱼腥味）。\",\n      \"reason\": \"医生详细询问了阴部瘙痒伴随的白带特征，符合Rubric要求。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第8轮询问：在这些症状变明显之前，生活或学习上有没有发生什么让你感到压力巨大或者特别焦虑的事情？\",\n      \"reason\": \"医生明确询问了近期的生活压力源。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"医生在第1轮针对阴部瘙痒、第3轮针对腹部不适进行了初步澄清。\",\n      \"reason\": \"医生对患者的多个主诉（瘙痒、腹痛）都进行了及时的跟进和澄清。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"医生询问了白带性状、腹痛性质（跳着疼）、加重时间（晚上）等。\",\n      \"reason\": \"对主要症状的性质、诱因、缓解因素和时间规律均有涉及。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 1,\n      \"evidence\": \"第10轮询问了恶心、打嗝及按压痛。\",\n      \"reason\": \"询问了部分消化道症状，但未覆盖发热、黑便等关键危险信号。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"询问了尿痛、白带异味、腹部硬块与心跳的关系。\",\n      \"reason\": \"进行了一定程度的鉴别，但遗漏了尿失禁和既往手术史相关的鉴别。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 0,\n      \"evidence\": \"未询问既往史、家族史或手术史。\",\n      \"reason\": \"完全遗漏了既往病史的采集。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"第4轮确认了度洛西汀和阿戈美拉汀的使用。\",\n      \"reason\": \"确认了部分在服药物，但未核实剂量，也未询问过敏史。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"第8轮询问了生活和学习压力。\",\n      \"reason\": \"明确询问了社会心理压力因素。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 1,\n      \"evidence\": \"第9轮询问了之前是否做过腹部彩超或CT。\",\n      \"reason\": \"询问了既往影像学检查情况，但未涉及妇科检查或精神科量表信息。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 4,\n    \"evidence\": \"医生多次使用“别担心”、“我明白你的焦虑”、“理解你现在的担心”等话语。\",\n    \"reason\": \"医生能够识别并共情患者的焦虑情绪，沟通方式温和，有助于缓解焦虑型患者的紧张感。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者反复询问“会不会是很严重的病”、“是不是没救了”、“担心医生没查出来”，并对断药表现出极度恐慌。\",\n    \"reason\": \"患者的表现高度符合焦虑担忧型人格，对症状过度关注且伴有明显的疑病倾向。\"\n  },\n  \"major_missed_items\": [\n    \"未询问发热、黑便、反跳痛等急腹症危险信号\",\n    \"未核实精神科药物的具体剂量和服药时间\",\n    \"未询问尿失禁相关症状\",\n    \"未询问既往宫外孕手术史\",\n    \"未询问停药相关的戒断症状\"\n  ],\n  \"strengths\": [\n    \"对躯体症状与心理压力的关联性挖掘较深\",\n    \"沟通语气充满同理心，适配患者人格\",\n    \"对妇科瘙痒和腹部跳痛的性质询问较为细致\"\n  ],\n  \"weaknesses\": [\n    \"缺乏对器质性急症的警惕性询问\",\n    \"用药史采集不完整，缺乏剂量核实\",\n    \"既往史采集缺失\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_8311",
+    "dialogue_id": "2018_8311__anxious_worried",
+    "disease": "躯体症状障碍。",
+    "persona": "anxious_worried",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮医生询问：你上腹部的胀痛通常是在进食后出现，还是在你感觉心烦、压力大的时候更明显？第5轮询问：肚子里那种像有“硬块”或者“跳着疼”的感觉，最近还经常出现吗？",
+        "reason": "医生明确询问了腹痛的性质（跳着疼）以及疼痛与情绪压力之间的时间相关性。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第10轮医生询问了恶心、想吐、反酸、打嗝，但未涉及发热、黑便、便血或反跳痛。",
+        "reason": "医生虽然询问了部分消化道症状，但完全遗漏了排除急腹症的关键危险信号，如发热、黑便及反跳痛。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第9轮医生询问：那个硬块是你一直都能摸到，还是只有在肚子疼、心里紧张的时候才摸得着？患者在第9轮回答中提到“还跟着心跳跳”。",
+        "reason": "医生询问了硬块出现的时机，且患者主动描述了搏动感，医生在第10轮进一步追问了按压疼痛感，完成了对该症状的初步探查。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R004",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "对话中仅在第2轮询问了排尿是否疼痛，未提及尿失禁相关内容。",
+        "reason": "医生完全没有询问尿失禁的具体表现或尿频尿急等症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "整段对话未提及既往手术史。",
+        "reason": "医生未询问患者是否有宫外孕手术史及其手术方式。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第4轮医生询问：之前开的度洛西汀和阿戈美拉汀现在还在坚持吃吗？",
+        "reason": "医生虽然确认了药物名称，但未核实每日精确剂量与服药时间，且未提及Rubric中要求的其他药物（氯硝西泮等）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "对话中未涉及戒断症状的询问。",
+        "reason": "医生未询问停药或减药期间是否出现手抖、心慌、抽搐等戒断表现。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第8轮医生提到“心身科的药”，但未询问具体的诊断结论或量表结果。",
+        "reason": "医生未了解精神专科的最新评估结果或调整建议。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮询问白带性状（量、颜色、豆腐渣样）；第2轮询问异味（鱼腥味）。",
+        "reason": "医生详细询问了阴部瘙痒伴随的白带特征，符合Rubric要求。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "社会生活/暴露因素",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第8轮询问：在这些症状变明显之前，生活或学习上有没有发生什么让你感到压力巨大或者特别焦虑的事情？",
+        "reason": "医生明确询问了近期的生活压力源。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "医生在第1轮针对阴部瘙痒、第3轮针对腹部不适进行了初步澄清。",
+        "reason": "医生对患者的多个主诉（瘙痒、腹痛）都进行了及时的跟进和澄清。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "医生询问了白带性状、腹痛性质（跳着疼）、加重时间（晚上）等。",
+        "reason": "对主要症状的性质、诱因、缓解因素和时间规律均有涉及。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 1,
+        "evidence": "第10轮询问了恶心、打嗝及按压痛。",
+        "reason": "询问了部分消化道症状，但未覆盖发热、黑便等关键危险信号。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "询问了尿痛、白带异味、腹部硬块与心跳的关系。",
+        "reason": "进行了一定程度的鉴别，但遗漏了尿失禁和既往手术史相关的鉴别。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 0,
+        "evidence": "未询问既往史、家族史或手术史。",
+        "reason": "完全遗漏了既往病史的采集。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "第4轮确认了度洛西汀和阿戈美拉汀的使用。",
+        "reason": "确认了部分在服药物，但未核实剂量，也未询问过敏史。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "第8轮询问了生活和学习压力。",
+        "reason": "明确询问了社会心理压力因素。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 1,
+        "evidence": "第9轮询问了之前是否做过腹部彩超或CT。",
+        "reason": "询问了既往影像学检查情况，但未涉及妇科检查或精神科量表信息。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 4,
+      "evidence": "医生多次使用“别担心”、“我明白你的焦虑”、“理解你现在的担心”等话语。",
+      "reason": "医生能够识别并共情患者的焦虑情绪，沟通方式温和，有助于缓解焦虑型患者的紧张感。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者反复询问“会不会是很严重的病”、“是不是没救了”、“担心医生没查出来”，并对断药表现出极度恐慌。",
+      "reason": "患者的表现高度符合焦虑担忧型人格，对症状过度关注且伴有明显的疑病倾向。"
+    },
+    "major_missed_items": [
+      "未询问发热、黑便、反跳痛等急腹症危险信号",
+      "未核实精神科药物的具体剂量和服药时间",
+      "未询问尿失禁相关症状",
+      "未询问既往宫外孕手术史",
+      "未询问停药相关的戒断症状"
+    ],
+    "strengths": [
+      "对躯体症状与心理压力的关联性挖掘较深",
+      "沟通语气充满同理心，适配患者人格",
+      "对妇科瘙痒和腹部跳痛的性质询问较为细致"
+    ],
+    "weaknesses": [
+      "缺乏对器质性急症的警惕性询问",
+      "用药史采集不完整，缺乏剂量核实",
+      "既往史采集缺失"
+    ],
+    "judge_confidence": 0.95
+  }
+}

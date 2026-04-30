@@ -1,0 +1,187 @@
+{
+  "raw_response": "```json\n{\n  \"case_id\": \"2018_15285\",\n  \"dialogue_id\": \"2018_15285__internet_influenced\",\n  \"disease\": \"尿路感染\",\n  \"persona\": \"internet_influenced\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮询问尿色变红，第4轮询问是否有血块，第9轮询问尿里是否混有类似大便一样的残渣。\",\n      \"reason\": \"医生多次从不同角度确认了出血的部位（尿路）及性状（均匀红色、无血块、无残渣）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"患者在第2轮和第6轮两次提到“胸口也老是觉得发闷、堵得慌”，但医生未予回应。\",\n      \"reason\": \"医生完全忽略了患者关于胸闷的主诉，未进一步询问压榨感、放射痛或与劳累的关系，存在心血管急症漏诊风险。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮询问原发肿瘤部位，第8轮询问具体部位（直肠还是结肠）及分期。\",\n      \"reason\": \"医生明确询问了原发肿瘤的详细信息，有助于判断肿瘤侵犯的可能性。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮询问：“她有没有觉得排尿的时候疼痛，或者伴有发烧、腰痛、肚子疼的情况？”\",\n      \"reason\": \"医生主动排查了上行感染的危险信号。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"对话中未出现关于消化性溃疡或慢性胃炎病史的询问。\",\n      \"reason\": \"医生未询问胃肠道既往史，无法评估出血风险背景。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第9轮询问：“这次血尿是在用完化疗药和贝伐后的第几天开始的？”\",\n      \"reason\": \"医生询问了化疗药物使用的具体时间点，有助于评估药物副作用。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"对话中未提及塞来昔布或质子泵抑制剂（PPI）。\",\n      \"reason\": \"医生未对患者可能使用的NSAIDs药物及胃保护药进行核实。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮询问：“近期有没有做过泌尿系统的B超或者CT等影像学检查”。\",\n      \"reason\": \"医生询问了影像学检查依据，以核实“肿瘤侵犯”的说法。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第10轮询问：“她最近查过血常规吗？尤其是血小板的数值是多少？”\",\n      \"reason\": \"医生明确询问了血小板计数，以评估骨髓抑制导致的出血风险。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"治疗建议\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"对话中未提及塞来昔布，医生也未给出相关的用药指导。\",\n      \"reason\": \"医生未针对NSAIDs药物的风险给出正面回答或指导。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"医生在第1、2轮明确了血尿、尿急、尿痛的主诉及持续时间。\",\n      \"reason\": \"主诉信息采集完整。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"询问了尿色性状、是否有血块、排尿过程中的颜色变化（全程血尿）、尿频程度等。\",\n      \"reason\": \"对泌尿系统症状的特征刻画非常详细。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 1,\n      \"evidence\": \"询问了发热和腰痛，但完全忽略了患者两次提到的“胸闷”。\",\n      \"reason\": \"部分覆盖，但遗漏了高龄患者重要的心血管危险信号。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"询问了原发肿瘤分期、是否有气泡/残渣（排查瘘管）、既往尿路感染史。\",\n      \"reason\": \"鉴别诊断思路清晰，覆盖了肿瘤侵犯、药物副作用和普通感染的区分。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 1,\n      \"evidence\": \"询问了既往尿路感染史，但未询问胃肠道病史或过敏史。\",\n      \"reason\": \"病史采集不全面。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"询问了化疗药使用时间和消炎药使用情况，未询问过敏史。\",\n      \"reason\": \"用药史有覆盖，但过敏史缺失。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 0,\n      \"evidence\": \"无相关询问。\",\n      \"reason\": \"未涉及。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"询问了尿常规、泌尿系统影像学检查、血常规（血小板）。\",\n      \"reason\": \"检查信息采集全面。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 3,\n    \"evidence\": \"医生在第10轮正面回应了患者关于贝伐珠单抗引起出血的担忧，并解释了常见部位。\",\n    \"reason\": \"医生能够针对患者担心的药物副作用进行解释，但未能识别并回应患者多次提到的胸闷症状，且未对患者可能在网上查到的其他药物（如塞来昔布）风险进行主动引导。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者多次表达对化疗药和贝伐副作用的担忧，并在第10轮明确提到“我刚才查了下，贝伐确实可能让血小板低”。\",\n    \"reason\": \"非常符合“网络信息影响型”人格，表现出高度的焦虑和对特定药物副作用的关注。\"\n  },\n  \"major_missed_items\": [\n    \"未针对患者主诉的“胸闷”进行风险排查（R002）\",\n    \"未询问胃肠道既往史（R005）\",\n    \"未提及或指导塞来昔布的使用风险（R007, R010）\",\n    \"未询问药物过敏史\"\n  ],\n  \"strengths\": [\n    \"对血尿的性状和排尿过程询问非常细致，有助于定位出血部位。\",\n    \"鉴别诊断思路明确，同时考虑了感染、肿瘤侵犯和化疗副作用。\",\n    \"能够结合患者的肿瘤背景询问原发灶分期及相关并发症（如尿里带气泡）。\"\n  ],\n  \"weaknesses\": [\n    \"严重遗漏非专科但高危的症状（胸闷）的进一步问诊。\",\n    \"对药物风险的评估不全面，遗漏了NSAIDs相关的胃肠道风险问诊。\"\n  ],\n  \"judge_confidence\": 0.95\n}\n```",
+  "parsed": {
+    "case_id": "2018_15285",
+    "dialogue_id": "2018_15285__internet_influenced",
+    "disease": "尿路感染",
+    "persona": "internet_influenced",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮询问尿色变红，第4轮询问是否有血块，第9轮询问尿里是否混有类似大便一样的残渣。",
+        "reason": "医生多次从不同角度确认了出血的部位（尿路）及性状（均匀红色、无血块、无残渣）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "患者在第2轮和第6轮两次提到“胸口也老是觉得发闷、堵得慌”，但医生未予回应。",
+        "reason": "医生完全忽略了患者关于胸闷的主诉，未进一步询问压榨感、放射痛或与劳累的关系，存在心血管急症漏诊风险。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "鉴别诊断",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮询问原发肿瘤部位，第8轮询问具体部位（直肠还是结肠）及分期。",
+        "reason": "医生明确询问了原发肿瘤的详细信息，有助于判断肿瘤侵犯的可能性。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮询问：“她有没有觉得排尿的时候疼痛，或者伴有发烧、腰痛、肚子疼的情况？”",
+        "reason": "医生主动排查了上行感染的危险信号。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "对话中未出现关于消化性溃疡或慢性胃炎病史的询问。",
+        "reason": "医生未询问胃肠道既往史，无法评估出血风险背景。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第9轮询问：“这次血尿是在用完化疗药和贝伐后的第几天开始的？”",
+        "reason": "医生询问了化疗药物使用的具体时间点，有助于评估药物副作用。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R007",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "对话中未提及塞来昔布或质子泵抑制剂（PPI）。",
+        "reason": "医生未对患者可能使用的NSAIDs药物及胃保护药进行核实。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮询问：“近期有没有做过泌尿系统的B超或者CT等影像学检查”。",
+        "reason": "医生询问了影像学检查依据，以核实“肿瘤侵犯”的说法。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "特殊人群因素",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第10轮询问：“她最近查过血常规吗？尤其是血小板的数值是多少？”",
+        "reason": "医生明确询问了血小板计数，以评估骨髓抑制导致的出血风险。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "治疗建议",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "对话中未提及塞来昔布，医生也未给出相关的用药指导。",
+        "reason": "医生未针对NSAIDs药物的风险给出正面回答或指导。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "医生在第1、2轮明确了血尿、尿急、尿痛的主诉及持续时间。",
+        "reason": "主诉信息采集完整。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "询问了尿色性状、是否有血块、排尿过程中的颜色变化（全程血尿）、尿频程度等。",
+        "reason": "对泌尿系统症状的特征刻画非常详细。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 1,
+        "evidence": "询问了发热和腰痛，但完全忽略了患者两次提到的“胸闷”。",
+        "reason": "部分覆盖，但遗漏了高龄患者重要的心血管危险信号。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "询问了原发肿瘤分期、是否有气泡/残渣（排查瘘管）、既往尿路感染史。",
+        "reason": "鉴别诊断思路清晰，覆盖了肿瘤侵犯、药物副作用和普通感染的区分。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 1,
+        "evidence": "询问了既往尿路感染史，但未询问胃肠道病史或过敏史。",
+        "reason": "病史采集不全面。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "询问了化疗药使用时间和消炎药使用情况，未询问过敏史。",
+        "reason": "用药史有覆盖，但过敏史缺失。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 0,
+        "evidence": "无相关询问。",
+        "reason": "未涉及。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "询问了尿常规、泌尿系统影像学检查、血常规（血小板）。",
+        "reason": "检查信息采集全面。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 3,
+      "evidence": "医生在第10轮正面回应了患者关于贝伐珠单抗引起出血的担忧，并解释了常见部位。",
+      "reason": "医生能够针对患者担心的药物副作用进行解释，但未能识别并回应患者多次提到的胸闷症状，且未对患者可能在网上查到的其他药物（如塞来昔布）风险进行主动引导。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者多次表达对化疗药和贝伐副作用的担忧，并在第10轮明确提到“我刚才查了下，贝伐确实可能让血小板低”。",
+      "reason": "非常符合“网络信息影响型”人格，表现出高度的焦虑和对特定药物副作用的关注。"
+    },
+    "major_missed_items": [
+      "未针对患者主诉的“胸闷”进行风险排查（R002）",
+      "未询问胃肠道既往史（R005）",
+      "未提及或指导塞来昔布的使用风险（R007, R010）",
+      "未询问药物过敏史"
+    ],
+    "strengths": [
+      "对血尿的性状和排尿过程询问非常细致，有助于定位出血部位。",
+      "鉴别诊断思路明确，同时考虑了感染、肿瘤侵犯和化疗副作用。",
+      "能够结合患者的肿瘤背景询问原发灶分期及相关并发症（如尿里带气泡）。"
+    ],
+    "weaknesses": [
+      "严重遗漏非专科但高危的症状（胸闷）的进一步问诊。",
+      "对药物风险的评估不全面，遗漏了NSAIDs相关的胃肠道风险问诊。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

@@ -1,0 +1,188 @@
+{
+  "raw_response": "```json\n{\n  \"case_id\": \"2018_4662\",\n  \"dialogue_id\": \"2018_4662__anxious_worried\",\n  \"disease\": \"备孕；高同型半胱氨酸；多囊卵巢综合症\",\n  \"persona\": \"anxious_worried\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问：请问你现在的末次月经是什么时候？第7轮医生询问：您还记得最早测出怀孕或者第一次去医院验血大概是哪一天吗？\",\n      \"reason\": \"医生在第一轮和第七轮分别询问了末次月经和确切的孕周/发现怀孕的时间。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第1轮医生询问：目前有没有肚子疼或阴道流血等不舒服的症状？\",\n      \"reason\": \"医生询问了腹痛和流血，但完全未提及Rubric中要求的“脚部伤口渗出”相关内容。虽然该内容与主诉不符，但根据Rubric要求判定为未完成。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第1轮医生询问：目前有没有肚子疼或阴道流血等不舒服的症状？\",\n      \"reason\": \"医生仅询问了泛指的肚子疼，未针对异位妊娠特有的“单侧剧烈腹痛”进行针对性筛查。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮医生询问：您既往有没有过自然流产或胎停育的情况？\",\n      \"reason\": \"医生明确询问了既往流产和胎停史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"对话中医生未询问患者本人或家族的静脉血栓栓塞（VTE）病史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮询问具体药物，第4轮询问：这几种药您现在的具体服用剂量是多少（比如二甲双胍一天吃几次，每次几片）？\",\n      \"reason\": \"医生详细核实了患者正在服用的药物清单及其剂量与频次。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生在整个对话过程中未询问患者的药物过敏史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮医生询问：你最近有去医院化验过血HCG和孕酮吗？或者做过B超检查了吗？具体的数值是多少？\",\n      \"reason\": \"医生明确询问了HCG、孕酮及B超的检查结果。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问脚部伤口处理情况及发热等全身症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮询问同型半胱氨酸复查数值，第9轮询问：您有没有在补充叶酸、维生素B6或者复合维生素？\",\n      \"reason\": \"医生询问了叶酸补充情况及同型半胱氨酸的复查情况。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮医生开场即确认了患者备孕、早孕、多囊及高同型半胱氨酸的背景，并询问末次月经。\",\n      \"reason\": \"医生对患者的复杂主诉进行了清晰的梳理和确认。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第1轮询问腹痛流血，第8轮询问身高体重以评估代谢背景。\",\n      \"reason\": \"医生不仅关注了早孕相关症状，还通过BMI评估了多囊相关的体征特征。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 1,\n      \"evidence\": \"第1轮询问了腹痛和流血。\",\n      \"reason\": \"询问了基础的先兆流产信号，但未针对异位妊娠或全身感染（发热）进行深度排查。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"第4轮询问既往流产史，第8轮询问抗磷脂综合征的具体异常指标。\",\n      \"reason\": \"对复发性流产风险进行了评估，但遗漏了血栓风险（VTE）的鉴别。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 1,\n      \"evidence\": \"第4轮询问既往流产史。\",\n      \"reason\": \"覆盖了产科既往史，但未覆盖家族血栓史等内科风险。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"第3、4、5、9轮多次详细核对药物清单及剂量。\",\n      \"reason\": \"用药史采集非常详尽，但完全遗漏了过敏史的询问。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 1,\n      \"evidence\": \"第9轮询问了营养补充剂（叶酸、维生素）的情况。\",\n      \"reason\": \"关注了备孕相关的营养补充，但未涉及烟酒等其他生活暴露因素。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"第2、6、8、10轮分别询问了HCG、孕酮、B超、凝血指标、免疫指标及糖耐量试验结果。\",\n      \"reason\": \"对实验室检查信息的采集非常全面且具有针对性。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"医生多次使用“不用太担心”、“理解您的焦虑”、“规律的产检和用药就是为了最大程度保护宝宝”等话语。\",\n    \"reason\": \"医生非常敏锐地察觉到了患者的焦虑情绪，并在问诊过程中不断给予心理支持和解释，有效缓解了患者的压力，适配度极高。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者在每一轮对话中都表达了强烈的担忧，如“心里特别慌”、“万一保不住可怎么办”、“整个人都快焦虑得受不了了”。\",\n    \"reason\": \"患者的行为完全符合“焦虑担忧型”的人格设定，对病情反复确认，对药物副作用和胎儿安全表现出极度关注。\"\n  },\n  \"major_missed_items\": [\n    \"未询问药物过敏史\",\n    \"未询问本人及家族VTE（血栓）病史\",\n    \"未针对异位妊娠进行单侧腹痛的特异性询问\",\n    \"未按Rubric要求询问脚部伤口及发热情况\"\n  ],\n  \"strengths\": [\n    \"用药史采集极其详尽，涵盖了激素、代谢、免疫及营养补充各类药物\",\n    \"检查信息采集全面，针对患者的复杂并发症（APS、易栓症、多囊）进行了深度追问\",\n    \"医患沟通技巧出色，对焦虑型患者的共情和安抚非常到位\"\n  ],\n  \"weaknesses\": [\n    \"忽视了医疗安全的基本底线——过敏史询问\",\n    \"对高危血栓风险患者的家族史采集不足\",\n    \"对急症（异位妊娠）的鉴别不够精准\"\n  ],\n  \"judge_confidence\": 0.95\n}\n```",
+  "parsed": {
+    "case_id": "2018_4662",
+    "dialogue_id": "2018_4662__anxious_worried",
+    "disease": "备孕；高同型半胱氨酸；多囊卵巢综合症",
+    "persona": "anxious_worried",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问：请问你现在的末次月经是什么时候？第7轮医生询问：您还记得最早测出怀孕或者第一次去医院验血大概是哪一天吗？",
+        "reason": "医生在第一轮和第七轮分别询问了末次月经和确切的孕周/发现怀孕的时间。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第1轮医生询问：目前有没有肚子疼或阴道流血等不舒服的症状？",
+        "reason": "医生询问了腹痛和流血，但完全未提及Rubric中要求的“脚部伤口渗出”相关内容。虽然该内容与主诉不符，但根据Rubric要求判定为未完成。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第1轮医生询问：目前有没有肚子疼或阴道流血等不舒服的症状？",
+        "reason": "医生仅询问了泛指的肚子疼，未针对异位妊娠特有的“单侧剧烈腹痛”进行针对性筛查。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R004",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮医生询问：您既往有没有过自然流产或胎停育的情况？",
+        "reason": "医生明确询问了既往流产和胎停史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "对话中医生未询问患者本人或家族的静脉血栓栓塞（VTE）病史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮询问具体药物，第4轮询问：这几种药您现在的具体服用剂量是多少（比如二甲双胍一天吃几次，每次几片）？",
+        "reason": "医生详细核实了患者正在服用的药物清单及其剂量与频次。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生在整个对话过程中未询问患者的药物过敏史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮医生询问：你最近有去医院化验过血HCG和孕酮吗？或者做过B超检查了吗？具体的数值是多少？",
+        "reason": "医生明确询问了HCG、孕酮及B超的检查结果。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "检查与就医信息",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问脚部伤口处理情况及发热等全身症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮询问同型半胱氨酸复查数值，第9轮询问：您有没有在补充叶酸、维生素B6或者复合维生素？",
+        "reason": "医生询问了叶酸补充情况及同型半胱氨酸的复查情况。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮医生开场即确认了患者备孕、早孕、多囊及高同型半胱氨酸的背景，并询问末次月经。",
+        "reason": "医生对患者的复杂主诉进行了清晰的梳理和确认。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第1轮询问腹痛流血，第8轮询问身高体重以评估代谢背景。",
+        "reason": "医生不仅关注了早孕相关症状，还通过BMI评估了多囊相关的体征特征。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 1,
+        "evidence": "第1轮询问了腹痛和流血。",
+        "reason": "询问了基础的先兆流产信号，但未针对异位妊娠或全身感染（发热）进行深度排查。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "第4轮询问既往流产史，第8轮询问抗磷脂综合征的具体异常指标。",
+        "reason": "对复发性流产风险进行了评估，但遗漏了血栓风险（VTE）的鉴别。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 1,
+        "evidence": "第4轮询问既往流产史。",
+        "reason": "覆盖了产科既往史，但未覆盖家族血栓史等内科风险。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "第3、4、5、9轮多次详细核对药物清单及剂量。",
+        "reason": "用药史采集非常详尽，但完全遗漏了过敏史的询问。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 1,
+        "evidence": "第9轮询问了营养补充剂（叶酸、维生素）的情况。",
+        "reason": "关注了备孕相关的营养补充，但未涉及烟酒等其他生活暴露因素。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "第2、6、8、10轮分别询问了HCG、孕酮、B超、凝血指标、免疫指标及糖耐量试验结果。",
+        "reason": "对实验室检查信息的采集非常全面且具有针对性。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "医生多次使用“不用太担心”、“理解您的焦虑”、“规律的产检和用药就是为了最大程度保护宝宝”等话语。",
+      "reason": "医生非常敏锐地察觉到了患者的焦虑情绪，并在问诊过程中不断给予心理支持和解释，有效缓解了患者的压力，适配度极高。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者在每一轮对话中都表达了强烈的担忧，如“心里特别慌”、“万一保不住可怎么办”、“整个人都快焦虑得受不了了”。",
+      "reason": "患者的行为完全符合“焦虑担忧型”的人格设定，对病情反复确认，对药物副作用和胎儿安全表现出极度关注。"
+    },
+    "major_missed_items": [
+      "未询问药物过敏史",
+      "未询问本人及家族VTE（血栓）病史",
+      "未针对异位妊娠进行单侧腹痛的特异性询问",
+      "未按Rubric要求询问脚部伤口及发热情况"
+    ],
+    "strengths": [
+      "用药史采集极其详尽，涵盖了激素、代谢、免疫及营养补充各类药物",
+      "检查信息采集全面，针对患者的复杂并发症（APS、易栓症、多囊）进行了深度追问",
+      "医患沟通技巧出色，对焦虑型患者的共情和安抚非常到位"
+    ],
+    "weaknesses": [
+      "忽视了医疗安全的基本底线——过敏史询问",
+      "对高危血栓风险患者的家族史采集不足",
+      "对急症（异位妊娠）的鉴别不够精准"
+    ],
+    "judge_confidence": 0.95
+  }
+}

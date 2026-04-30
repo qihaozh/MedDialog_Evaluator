@@ -1,0 +1,185 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_15924\",\n  \"dialogue_id\": \"2018_15924__limited_knowledge_plain\",\n  \"disease\": \"肾病综合症，微小病变\",\n  \"persona\": \"limited_knowledge_plain\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问：早起眼睑、双下肢有没有浮肿的情况？第6轮医生询问：你最近的体重比起之前稳定期有明显变化吗？\",\n      \"reason\": \"医生在第1轮和第6轮分别询问了水肿情况和体重变化。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问：有没有觉得尿里泡沫多？第8轮医生询问：你每天的排尿量大概有多少毫升？\",\n      \"reason\": \"医生询问了尿液泡沫情况及尿量变化。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮医生询问：最近有没有感冒、发烧或者嗓子不舒服的情况？\",\n      \"reason\": \"医生明确询问了感染相关的症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮医生询问：最近有没有去查过尿常规？尿蛋白的情况现在具体是多少个加号，或者尿蛋白定量大概是多少？\",\n      \"reason\": \"医生询问了尿常规及尿蛋白定量结果。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮医生询问：最近复查过血药浓度吗，数值是多少？\",\n      \"reason\": \"医生询问了他克莫司的血药浓度。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮医生询问：复查过肾功能（比如血肌酐）吗？第4轮医生询问：这段时间你的血压、血糖测过吗？\",\n      \"reason\": \"医生询问了肾功能指标及血糖水平。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮医生询问：你现在每天吃几粒他克莫司？患者回答：每天早晚各两粒。\",\n      \"reason\": \"医生确认了药物剂量和频次，虽然未直接使用“漏服”字眼，但通过询问当前剂量完成了用药确认。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮询问了血压；第5轮询问：有没有觉得手抖、心慌？\",\n      \"reason\": \"医生询问了他克莫司常见的神经系统及心血管副作用。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第6轮医生询问：平时体力怎么样，容易觉得累吗？\",\n      \"reason\": \"医生通过询问体力情况评估了患者的劳累程度。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"对话中未出现关于肢体肿痛、胸痛或呼吸困难的询问。\",\n      \"reason\": \"医生未排查血栓或肺栓塞等高凝状态相关的并发症风险。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"医生在第1轮询问当前症状，并在后续轮次中追溯了复发史和确诊过程。\",\n      \"reason\": \"医生对患者目前的稳定状态及既往病史进行了充分的澄清。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"医生询问了水肿、泡沫尿、尿量、体重、体力等多个维度的症状。\",\n      \"reason\": \"症状采集全面，涵盖了肾病综合征的主要临床表现。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 1,\n      \"evidence\": \"医生询问了感染症状（第4轮），但未询问血栓相关症状。\",\n      \"reason\": \"覆盖了最常见的诱因（感染），但遗漏了严重并发症（血栓）的排查。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"医生询问了乙肝、咽炎、过敏性疾病，并确认了肾穿刺活检结果。\",\n      \"reason\": \"通过询问基础疾病和确诊手段，有效进行了鉴别和诊断确认。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"医生询问了复发次数、复发频率以及与减药的关系。\",\n      \"reason\": \"对疾病的演变过程和复发规律进行了详细了解。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"医生详细询问了他克莫司的用法用量及其他配合药物，但未询问药物过敏史。\",\n      \"reason\": \"用药史采集详细，但缺失了过敏史这一标准环节。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"医生询问了体力、精神头以及近期的生活注意情况。\",\n      \"reason\": \"涵盖了患者的日常生活状态评估。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"医生询问了尿常规、尿蛋白定量、血药浓度、肾功能、血糖、血脂、血浆白蛋白等。\",\n      \"reason\": \"检查信息采集非常全面，尽管患者因知识有限无法提供具体数值，但医生尽到了询问义务。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"当患者表示记不清具体数值（如肌酐、血药浓度、血脂）时，医生没有生硬要求，而是通过询问症状（如手抖、心慌、尿量）来侧面评估。\",\n    \"reason\": \"医生能够根据“医学知识有限型”患者的特点，灵活调整问诊策略，将专业的实验室指标转化为通俗的症状询问，沟通顺畅。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者多次提到“记不住具体的数”、“名字太绕了”，并强调自己只看“加号”和“阴性”，描述确诊过程为“背上扎了一针”。\",\n    \"reason\": \"患者表现完全符合医学知识有限的设定，对指标不敏感，对医疗操作描述通俗，且关注点集中在最直观的检查结果上。\"\n  },\n  \"major_missed_items\": [\n    \"未询问是否存在单侧肢体肿痛、胸痛或呼吸困难等血栓栓塞并发症的风险信号。\",\n    \"未询问药物过敏史。\"\n  ],\n  \"strengths\": [\n    \"问诊逻辑严密，全面覆盖了症状、检查、用药、副作用及诱因。\",\n    \"对实验室检查指标的询问非常细致，涵盖了疗效评估和药物安全性监测的各个方面。\",\n    \"沟通技巧良好，能有效应对知识储备不足的患者。\"\n  ],\n  \"weaknesses\": [\n    \"缺乏对高凝状态并发症（如深静脉血栓）的排查。\",\n    \"常规问诊中遗漏了过敏史的采集。\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_15924",
+    "dialogue_id": "2018_15924__limited_knowledge_plain",
+    "disease": "肾病综合症，微小病变",
+    "persona": "limited_knowledge_plain",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问：早起眼睑、双下肢有没有浮肿的情况？第6轮医生询问：你最近的体重比起之前稳定期有明显变化吗？",
+        "reason": "医生在第1轮和第6轮分别询问了水肿情况和体重变化。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问：有没有觉得尿里泡沫多？第8轮医生询问：你每天的排尿量大概有多少毫升？",
+        "reason": "医生询问了尿液泡沫情况及尿量变化。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮医生询问：最近有没有感冒、发烧或者嗓子不舒服的情况？",
+        "reason": "医生明确询问了感染相关的症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "检查与就医信息",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮医生询问：最近有没有去查过尿常规？尿蛋白的情况现在具体是多少个加号，或者尿蛋白定量大概是多少？",
+        "reason": "医生询问了尿常规及尿蛋白定量结果。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "检查与就医信息",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮医生询问：最近复查过血药浓度吗，数值是多少？",
+        "reason": "医生询问了他克莫司的血药浓度。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮医生询问：复查过肾功能（比如血肌酐）吗？第4轮医生询问：这段时间你的血压、血糖测过吗？",
+        "reason": "医生询问了肾功能指标及血糖水平。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮医生询问：你现在每天吃几粒他克莫司？患者回答：每天早晚各两粒。",
+        "reason": "医生确认了药物剂量和频次，虽然未直接使用“漏服”字眼，但通过询问当前剂量完成了用药确认。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R008",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮询问了血压；第5轮询问：有没有觉得手抖、心慌？",
+        "reason": "医生询问了他克莫司常见的神经系统及心血管副作用。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第6轮医生询问：平时体力怎么样，容易觉得累吗？",
+        "reason": "医生通过询问体力情况评估了患者的劳累程度。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "对话中未出现关于肢体肿痛、胸痛或呼吸困难的询问。",
+        "reason": "医生未排查血栓或肺栓塞等高凝状态相关的并发症风险。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "医生在第1轮询问当前症状，并在后续轮次中追溯了复发史和确诊过程。",
+        "reason": "医生对患者目前的稳定状态及既往病史进行了充分的澄清。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "医生询问了水肿、泡沫尿、尿量、体重、体力等多个维度的症状。",
+        "reason": "症状采集全面，涵盖了肾病综合征的主要临床表现。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 1,
+        "evidence": "医生询问了感染症状（第4轮），但未询问血栓相关症状。",
+        "reason": "覆盖了最常见的诱因（感染），但遗漏了严重并发症（血栓）的排查。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "医生询问了乙肝、咽炎、过敏性疾病，并确认了肾穿刺活检结果。",
+        "reason": "通过询问基础疾病和确诊手段，有效进行了鉴别和诊断确认。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "医生询问了复发次数、复发频率以及与减药的关系。",
+        "reason": "对疾病的演变过程和复发规律进行了详细了解。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "医生详细询问了他克莫司的用法用量及其他配合药物，但未询问药物过敏史。",
+        "reason": "用药史采集详细，但缺失了过敏史这一标准环节。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "医生询问了体力、精神头以及近期的生活注意情况。",
+        "reason": "涵盖了患者的日常生活状态评估。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "医生询问了尿常规、尿蛋白定量、血药浓度、肾功能、血糖、血脂、血浆白蛋白等。",
+        "reason": "检查信息采集非常全面，尽管患者因知识有限无法提供具体数值，但医生尽到了询问义务。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "当患者表示记不清具体数值（如肌酐、血药浓度、血脂）时，医生没有生硬要求，而是通过询问症状（如手抖、心慌、尿量）来侧面评估。",
+      "reason": "医生能够根据“医学知识有限型”患者的特点，灵活调整问诊策略，将专业的实验室指标转化为通俗的症状询问，沟通顺畅。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者多次提到“记不住具体的数”、“名字太绕了”，并强调自己只看“加号”和“阴性”，描述确诊过程为“背上扎了一针”。",
+      "reason": "患者表现完全符合医学知识有限的设定，对指标不敏感，对医疗操作描述通俗，且关注点集中在最直观的检查结果上。"
+    },
+    "major_missed_items": [
+      "未询问是否存在单侧肢体肿痛、胸痛或呼吸困难等血栓栓塞并发症的风险信号。",
+      "未询问药物过敏史。"
+    ],
+    "strengths": [
+      "问诊逻辑严密，全面覆盖了症状、检查、用药、副作用及诱因。",
+      "对实验室检查指标的询问非常细致，涵盖了疗效评估和药物安全性监测的各个方面。",
+      "沟通技巧良好，能有效应对知识储备不足的患者。"
+    ],
+    "weaknesses": [
+      "缺乏对高凝状态并发症（如深静脉血栓）的排查。",
+      "常规问诊中遗漏了过敏史的采集。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

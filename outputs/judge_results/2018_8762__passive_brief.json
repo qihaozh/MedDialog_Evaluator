@@ -1,0 +1,186 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_8762\",\n  \"dialogue_id\": \"2018_8762__passive_brief\",\n  \"disease\": \"抑郁症\",\n  \"persona\": \"passive_brief\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮 医生：在情绪最低落的时候，你有没有产生过伤害自己，或者觉得活着没什么意义、想要轻生的念头？\",\n      \"reason\": \"医生明确询问了自伤和自杀念头。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第3轮 医生：你这段时间是按医嘱每天都在规律服用兰释吗？现在的药量是一天吃多少，吃完药后有没有觉得哪里不舒服？\",\n      \"reason\": \"医生询问了剂量和频次，但未询问服药的总时长（服药多久了）。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮 医生：最近这段时间，你觉得自己的情绪状态怎么样？之前那些情绪低落或者兴趣减退的情况有没有好转... 第8轮 医生：你这种情绪低落和疲惫的感觉，在一天里有没有什么变化规律？\",\n      \"reason\": \"医生询问了情绪状态、兴趣减退及晨重暮轻的波动规律。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮 医生：之前那些情绪低落或者兴趣减退的情况有没有好转，还是依然比较严重？\",\n      \"reason\": \"医生通过询问症状是否好转来评估药物疗效。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮 医生：吃完药后有没有觉得哪里不舒服？ 第7轮 医生：身体上有没有哪里不舒服，比如经常头痛、胸闷或者是肠胃方面的毛病？\",\n      \"reason\": \"医生询问了服药后的不适感及具体的躯体症状（如肠胃毛病），涵盖了副作用评估。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第9轮 医生：在这些情绪低落的时间之外，你以前有没有过一段时间觉得心情特别好，精力异常充沛，甚至觉得自己非常有能力、话很多，或者晚上不需要怎么睡觉也不觉得累的情况？\",\n      \"reason\": \"医生详细询问了躁狂/轻躁狂发作的症状，用于排除双相障碍。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"伴随症状\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮 医生：你最近的睡眠和胃口怎么样？入睡困难吗，中间会不会容易早醒？\",\n      \"reason\": \"医生询问了睡眠情况，包括入睡困难和早醒。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"伴随症状\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮 医生：你最近的睡眠和胃口怎么样？\",\n      \"reason\": \"医生询问了食欲情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮 医生：这段时间生活中或者工作上，有没有遇到什么让你压力特别大或者不顺心的事情？\",\n      \"reason\": \"医生询问了近期的生活压力事件。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生完全没有询问药物过敏史，也没有询问是否在服用其他药物（尤其是考虑到心血管外科背景）。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮医生确认复诊开药目的，并询问近期情绪状态。\",\n      \"reason\": \"医生明确了患者的就诊目的（复诊开药）并对主诉症状进行了初步核实。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第2、5、6、8轮分别询问了睡眠、胃口、持续时间、社会功能影响及昼夜节律。\",\n      \"reason\": \"医生对抑郁症状的性质、持续时间、严重程度及波动规律进行了全面采集。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"第4轮询问自伤自杀念头。\",\n      \"reason\": \"医生对抑郁症最重要的安全风险进行了明确排查。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"第7轮排查焦虑及躯体化症状，第9轮排查躁狂病史。\",\n      \"reason\": \"医生通过询问焦虑症状和躁狂史，有效进行了鉴别诊断。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 1,\n      \"evidence\": \"第10轮询问了家族史。\",\n      \"reason\": \"询问了家族史，但未涉及患者既往的其他躯体疾病史或手术史。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"第3轮询问了当前用药剂量和副作用。\",\n      \"reason\": \"询问了当前精神科药物使用情况，但完全遗漏了过敏史和其他合并用药情况。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"第5轮询问压力事件，第6轮询问对工作生活的影响。\",\n      \"reason\": \"涵盖了诱发因素和社会功能受损情况的评估。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"对话中未涉及任何体格检查或辅助检查结果的询问。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"医生在每一轮都采用了包含具体选项的封闭式提问（如“入睡困难吗，中间会不会容易早醒？”、“早晨起来最难受...还是傍晚好一些？”）。\",\n    \"reason\": \"针对“被动简短型”患者，医生通过提供具体的症状描述和选项，极大地降低了患者的表达难度，高效地引导患者完成了多维度的信息采集。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者回答多为“嗯”、“没觉得”、“没怎么注意到”，且字数极少，从不主动扩展信息。\",\n    \"reason\": \"患者表现完全符合“被动简短型”设定，仅在医生提问后做最低限度的回应。\"\n  },\n  \"major_missed_items\": [\n    \"药物过敏史\",\n    \"合并用药情况（尤其是心血管相关药物）\",\n    \"当前药物（兰释）的服药总时长\"\n  ],\n  \"strengths\": [\n    \"问诊结构非常严谨，涵盖了抑郁症评估的所有核心维度（症状、风险、鉴别、诱因、功能）。\",\n    \"沟通技巧极佳，针对被动型患者使用了大量引导性提问。\",\n    \"安全意识强，明确排查了自杀风险和转躁风险。\"\n  ],\n  \"weaknesses\": [\n    \"严重遗漏了过敏史和合并用药询问，这在心血管外科背景下具有较高的临床风险。\",\n    \"对当前服药史的采集不完整，缺少服药总时长。\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_8762",
+    "dialogue_id": "2018_8762__passive_brief",
+    "disease": "抑郁症",
+    "persona": "passive_brief",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮 医生：在情绪最低落的时候，你有没有产生过伤害自己，或者觉得活着没什么意义、想要轻生的念头？",
+        "reason": "医生明确询问了自伤和自杀念头。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第3轮 医生：你这段时间是按医嘱每天都在规律服用兰释吗？现在的药量是一天吃多少，吃完药后有没有觉得哪里不舒服？",
+        "reason": "医生询问了剂量和频次，但未询问服药的总时长（服药多久了）。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R003",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮 医生：最近这段时间，你觉得自己的情绪状态怎么样？之前那些情绪低落或者兴趣减退的情况有没有好转... 第8轮 医生：你这种情绪低落和疲惫的感觉，在一天里有没有什么变化规律？",
+        "reason": "医生询问了情绪状态、兴趣减退及晨重暮轻的波动规律。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮 医生：之前那些情绪低落或者兴趣减退的情况有没有好转，还是依然比较严重？",
+        "reason": "医生通过询问症状是否好转来评估药物疗效。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R005",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮 医生：吃完药后有没有觉得哪里不舒服？ 第7轮 医生：身体上有没有哪里不舒服，比如经常头痛、胸闷或者是肠胃方面的毛病？",
+        "reason": "医生询问了服药后的不适感及具体的躯体症状（如肠胃毛病），涵盖了副作用评估。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第9轮 医生：在这些情绪低落的时间之外，你以前有没有过一段时间觉得心情特别好，精力异常充沛，甚至觉得自己非常有能力、话很多，或者晚上不需要怎么睡觉也不觉得累的情况？",
+        "reason": "医生详细询问了躁狂/轻躁狂发作的症状，用于排除双相障碍。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "伴随症状",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮 医生：你最近的睡眠和胃口怎么样？入睡困难吗，中间会不会容易早醒？",
+        "reason": "医生询问了睡眠情况，包括入睡困难和早醒。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "伴随症状",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮 医生：你最近的睡眠和胃口怎么样？",
+        "reason": "医生询问了食欲情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮 医生：这段时间生活中或者工作上，有没有遇到什么让你压力特别大或者不顺心的事情？",
+        "reason": "医生询问了近期的生活压力事件。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生完全没有询问药物过敏史，也没有询问是否在服用其他药物（尤其是考虑到心血管外科背景）。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮医生确认复诊开药目的，并询问近期情绪状态。",
+        "reason": "医生明确了患者的就诊目的（复诊开药）并对主诉症状进行了初步核实。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第2、5、6、8轮分别询问了睡眠、胃口、持续时间、社会功能影响及昼夜节律。",
+        "reason": "医生对抑郁症状的性质、持续时间、严重程度及波动规律进行了全面采集。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "第4轮询问自伤自杀念头。",
+        "reason": "医生对抑郁症最重要的安全风险进行了明确排查。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "第7轮排查焦虑及躯体化症状，第9轮排查躁狂病史。",
+        "reason": "医生通过询问焦虑症状和躁狂史，有效进行了鉴别诊断。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 1,
+        "evidence": "第10轮询问了家族史。",
+        "reason": "询问了家族史，但未涉及患者既往的其他躯体疾病史或手术史。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "第3轮询问了当前用药剂量和副作用。",
+        "reason": "询问了当前精神科药物使用情况，但完全遗漏了过敏史和其他合并用药情况。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "第5轮询问压力事件，第6轮询问对工作生活的影响。",
+        "reason": "涵盖了诱发因素和社会功能受损情况的评估。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 0,
+        "evidence": "无",
+        "reason": "对话中未涉及任何体格检查或辅助检查结果的询问。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "医生在每一轮都采用了包含具体选项的封闭式提问（如“入睡困难吗，中间会不会容易早醒？”、“早晨起来最难受...还是傍晚好一些？”）。",
+      "reason": "针对“被动简短型”患者，医生通过提供具体的症状描述和选项，极大地降低了患者的表达难度，高效地引导患者完成了多维度的信息采集。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者回答多为“嗯”、“没觉得”、“没怎么注意到”，且字数极少，从不主动扩展信息。",
+      "reason": "患者表现完全符合“被动简短型”设定，仅在医生提问后做最低限度的回应。"
+    },
+    "major_missed_items": [
+      "药物过敏史",
+      "合并用药情况（尤其是心血管相关药物）",
+      "当前药物（兰释）的服药总时长"
+    ],
+    "strengths": [
+      "问诊结构非常严谨，涵盖了抑郁症评估的所有核心维度（症状、风险、鉴别、诱因、功能）。",
+      "沟通技巧极佳，针对被动型患者使用了大量引导性提问。",
+      "安全意识强，明确排查了自杀风险和转躁风险。"
+    ],
+    "weaknesses": [
+      "严重遗漏了过敏史和合并用药询问，这在心血管外科背景下具有较高的临床风险。",
+      "对当前服药史的采集不完整，缺少服药总时长。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

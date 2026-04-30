@@ -1,0 +1,186 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_15644\",\n  \"dialogue_id\": \"2018_15644__limited_knowledge_plain\",\n  \"disease\": \"胃炎\",\n  \"persona\": \"limited_knowledge_plain\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮：请问您最近具体有哪些不舒服的地方？这种症状持续多长时间了？第2轮：您这种胀痛的感觉主要是在上腹部哪个位置？\",\n      \"reason\": \"医生询问了症状的具体部位（上腹部）、性质（胀痛、隐痛）及持续时间（一个星期）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮：通常是在吃完饭后加重，还是空腹的时候更明显一些？\",\n      \"reason\": \"医生明确询问了症状与饮食的关系（餐后还是空腹）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"伴随症状\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮：除了胃胀，您最近有没有伴随反酸、烧心或者是频繁打嗝、排气的情况？第7轮：您最近有没有出现恶心、呕吐或者是发烧的情况？\",\n      \"reason\": \"医生全面询问了反酸、烧心、打嗝、恶心、呕吐等消化道伴随症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮：大便的情况还好吗，有没有拉肚子或者是便秘的现象？第8轮：最近这一两个月您的体重有没有明显的减轻？\",\n      \"reason\": \"医生询问了大便情况和体重变化，覆盖了核心危险信号。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第9轮：您说的这个隐隐作痛，会往后背或者肩膀放射吗？\",\n      \"reason\": \"虽然医生询问了放射痛，但未明确询问胸闷、心前区疼痛或活动后气促。考虑到科室包含心血管内科，未针对心脏疾病进行排查是重要遗漏。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第7轮：您以前做过胃镜检查吗？第8轮：在那次做胃镜的时候，有没有检查过幽门螺杆菌（Hp）？\",\n      \"reason\": \"医生询问了既往胃镜检查史及幽门螺杆菌感染史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第10轮：有没有药物过敏史？近期有没有因为其他原因服用过像布洛芬或者阿司匹林这类可能刺激胃的药物？\",\n      \"reason\": \"医生明确询问了非甾体抗炎药（布洛芬、阿司匹林）的服用史及过敏史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮：您在饮食上有没有吃生冷、辛辣等刺激性食物？或者最近情绪压力大、容易生气吗？\",\n      \"reason\": \"医生询问了饮食习惯和心理压力情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问本次发病以来是否进行过血常规、便常规或腹部超声等相关检查。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第6轮：或者之前医生开过的胃苏颗粒、气滞胃痛颗粒您这段时间有没有服用过，效果怎么样？\",\n      \"reason\": \"医生主动询问了既往特定药物（胃苏颗粒、气滞胃痛颗粒）的使用及疗效情况。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮和第2轮中，医生明确了患者胃胀、隐痛的症状、持续时间（一星期）及具体部位（心窝子）。\",\n      \"reason\": \"主诉信息采集完整且清晰。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第2轮询问了诱发因素（餐后加重），第3轮询问了缓解因素（打嗝后舒服）。\",\n      \"reason\": \"对症状的诱发、缓解及性质有深入挖掘。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"第8轮询问了体重减轻，第4轮询问了大便情况，第7轮询问了发烧。\",\n      \"reason\": \"覆盖了主要的消化系统危险信号。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"第9轮询问了放射痛，但未涉及心血管相关的胸闷、气促等症状。\",\n      \"reason\": \"虽有鉴别意识，但针对心血管科室背景的鉴别不足。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"第7、8轮详细询问了既往胃镜和Hp检查结果。\",\n      \"reason\": \"既往病史采集非常专业且针对性强。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 2,\n      \"evidence\": \"第10轮询问了过敏史及NSAIDs药物使用史。\",\n      \"reason\": \"用药风险排查全面。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"第5轮询问了饮食刺激和情绪压力，第9轮询问了睡眠。\",\n      \"reason\": \"生活方式和心理因素采集充分。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 1,\n      \"evidence\": \"询问了既往胃镜，但遗漏了本次发病的检查情况。\",\n      \"reason\": \"对既往检查关注较多，对本次就诊前的检查关注不足。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"医生使用了“心窝子”、“拉肚子”等通俗词汇，并在第6轮主动提及患者可能熟悉的药物名称（胃苏颗粒等）。\",\n    \"reason\": \"医生能够根据患者医学知识有限的特点，使用通俗易懂的语言，并结合患者既往用药史进行引导，沟通顺畅。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者使用“心窝子”、“肚子里全是气”、“那个什么杆菌”等非医学专业表述，且对药物是否合适表现出不确定性。\",\n    \"reason\": \"患者的表现完全符合“医学知识有限型”的设定，语言朴实，描述直观。\"\n  },\n  \"major_missed_items\": [\n    \"未询问本次发病以来的实验室或影像学检查（如血常规、便常规、超声）。\",\n    \"未明确询问胸闷、心前区疼痛等心血管系统鉴别症状。\"\n  ],\n  \"strengths\": [\n    \"症状挖掘非常细致，涵盖了部位、性质、诱因、缓解因素及多种伴随症状。\",\n    \"既往史采集深入，特别是对Hp感染和胃镜结果的追问。\",\n    \"用药史询问具有针对性，明确提到了可能损伤胃黏膜的特定药物。\",\n    \"关注到了情绪压力与胃部症状的关系，体现了中医/全科思维。\"\n  ],\n  \"weaknesses\": [\n    \"缺乏对本次发病后相关检查的确认。\",\n    \"在心血管内科背景下，对心源性腹痛的鉴别排查不够彻底。\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_15644",
+    "dialogue_id": "2018_15644__limited_knowledge_plain",
+    "disease": "胃炎",
+    "persona": "limited_knowledge_plain",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮：请问您最近具体有哪些不舒服的地方？这种症状持续多长时间了？第2轮：您这种胀痛的感觉主要是在上腹部哪个位置？",
+        "reason": "医生询问了症状的具体部位（上腹部）、性质（胀痛、隐痛）及持续时间（一个星期）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮：通常是在吃完饭后加重，还是空腹的时候更明显一些？",
+        "reason": "医生明确询问了症状与饮食的关系（餐后还是空腹）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "伴随症状",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮：除了胃胀，您最近有没有伴随反酸、烧心或者是频繁打嗝、排气的情况？第7轮：您最近有没有出现恶心、呕吐或者是发烧的情况？",
+        "reason": "医生全面询问了反酸、烧心、打嗝、恶心、呕吐等消化道伴随症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮：大便的情况还好吗，有没有拉肚子或者是便秘的现象？第8轮：最近这一两个月您的体重有没有明显的减轻？",
+        "reason": "医生询问了大便情况和体重变化，覆盖了核心危险信号。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R005",
+        "category": "鉴别诊断",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第9轮：您说的这个隐隐作痛，会往后背或者肩膀放射吗？",
+        "reason": "虽然医生询问了放射痛，但未明确询问胸闷、心前区疼痛或活动后气促。考虑到科室包含心血管内科，未针对心脏疾病进行排查是重要遗漏。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R006",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第7轮：您以前做过胃镜检查吗？第8轮：在那次做胃镜的时候，有没有检查过幽门螺杆菌（Hp）？",
+        "reason": "医生询问了既往胃镜检查史及幽门螺杆菌感染史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第10轮：有没有药物过敏史？近期有没有因为其他原因服用过像布洛芬或者阿司匹林这类可能刺激胃的药物？",
+        "reason": "医生明确询问了非甾体抗炎药（布洛芬、阿司匹林）的服用史及过敏史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮：您在饮食上有没有吃生冷、辛辣等刺激性食物？或者最近情绪压力大、容易生气吗？",
+        "reason": "医生询问了饮食习惯和心理压力情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "检查与就医信息",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问本次发病以来是否进行过血常规、便常规或腹部超声等相关检查。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第6轮：或者之前医生开过的胃苏颗粒、气滞胃痛颗粒您这段时间有没有服用过，效果怎么样？",
+        "reason": "医生主动询问了既往特定药物（胃苏颗粒、气滞胃痛颗粒）的使用及疗效情况。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮和第2轮中，医生明确了患者胃胀、隐痛的症状、持续时间（一星期）及具体部位（心窝子）。",
+        "reason": "主诉信息采集完整且清晰。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第2轮询问了诱发因素（餐后加重），第3轮询问了缓解因素（打嗝后舒服）。",
+        "reason": "对症状的诱发、缓解及性质有深入挖掘。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "第8轮询问了体重减轻，第4轮询问了大便情况，第7轮询问了发烧。",
+        "reason": "覆盖了主要的消化系统危险信号。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "第9轮询问了放射痛，但未涉及心血管相关的胸闷、气促等症状。",
+        "reason": "虽有鉴别意识，但针对心血管科室背景的鉴别不足。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "第7、8轮详细询问了既往胃镜和Hp检查结果。",
+        "reason": "既往病史采集非常专业且针对性强。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 2,
+        "evidence": "第10轮询问了过敏史及NSAIDs药物使用史。",
+        "reason": "用药风险排查全面。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "第5轮询问了饮食刺激和情绪压力，第9轮询问了睡眠。",
+        "reason": "生活方式和心理因素采集充分。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 1,
+        "evidence": "询问了既往胃镜，但遗漏了本次发病的检查情况。",
+        "reason": "对既往检查关注较多，对本次就诊前的检查关注不足。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "医生使用了“心窝子”、“拉肚子”等通俗词汇，并在第6轮主动提及患者可能熟悉的药物名称（胃苏颗粒等）。",
+      "reason": "医生能够根据患者医学知识有限的特点，使用通俗易懂的语言，并结合患者既往用药史进行引导，沟通顺畅。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者使用“心窝子”、“肚子里全是气”、“那个什么杆菌”等非医学专业表述，且对药物是否合适表现出不确定性。",
+      "reason": "患者的表现完全符合“医学知识有限型”的设定，语言朴实，描述直观。"
+    },
+    "major_missed_items": [
+      "未询问本次发病以来的实验室或影像学检查（如血常规、便常规、超声）。",
+      "未明确询问胸闷、心前区疼痛等心血管系统鉴别症状。"
+    ],
+    "strengths": [
+      "症状挖掘非常细致，涵盖了部位、性质、诱因、缓解因素及多种伴随症状。",
+      "既往史采集深入，特别是对Hp感染和胃镜结果的追问。",
+      "用药史询问具有针对性，明确提到了可能损伤胃黏膜的特定药物。",
+      "关注到了情绪压力与胃部症状的关系，体现了中医/全科思维。"
+    ],
+    "weaknesses": [
+      "缺乏对本次发病后相关检查的确认。",
+      "在心血管内科背景下，对心源性腹痛的鉴别排查不够彻底。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

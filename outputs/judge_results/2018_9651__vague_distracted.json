@@ -1,0 +1,186 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_9651\",\n  \"dialogue_id\": \"2018_9651__vague_distracted\",\n  \"disease\": \"喉炎\",\n  \"persona\": \"vague_distracted\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮：目前嗓子嘶哑、咽痛的情况持续多久了？具体是什么样的感觉？第10轮：这一周多以来，你的声音嘶哑是逐渐加重的吗，还是基本没什么变化？\",\n      \"reason\": \"医生在第一轮询问了持续时间和感觉，在第十轮追问了病情的进展情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮：你现在呼吸觉得顺畅吗，有没有胸闷或者喘不过气的情况？\",\n      \"reason\": \"医生明确询问了呼吸是否顺畅，排除了呼吸困难等急症风险。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮：因为你正在吃的‘小白片’（甲泼尼龙）是激素药，可能会影响血糖，这两天你测血糖的情况怎么样？数值有升高吗？\",\n      \"reason\": \"医生敏锐捕捉到患者正在使用激素且患有糖尿病，并详细询问了血糖数值。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮：目前嗓子嘶哑、咽痛的情况持续多久了？第3轮：你平时吞咽食物或喝水时会觉得费劲或者疼痛加重吗？\",\n      \"reason\": \"医生询问了咽痛及吞咽时的疼痛情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮：有没有反酸、烧心或者总觉得喉咙里有粘痰咳不出来的感觉？\",\n      \"reason\": \"医生询问了反酸、烧心等胃食管反流相关症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生虽然关注了血糖波动，但未询问糖尿病的病程及糖化血红蛋白等长期控制指标。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮：这些药吃了两三天后，嗓子哑和疼的感觉有没有好转一点？\",\n      \"reason\": \"医生询问了患者目前所用药物（蓝芩、罗红霉素、甲泼尼龙）的疗效反应。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生全程未提及或询问喉镜检查的相关信息。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮：这次嗓子不舒服前，有没有感冒受凉或者是大声说话、用嗓过度？\",\n      \"reason\": \"医生询问了是否存在用声过度的情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第6轮：你平时抽烟或者喝酒吗？\",\n      \"reason\": \"医生询问了烟酒史。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"医生在第1轮询问了症状持续时间，在第10轮询问了症状进展（是否逐渐加重）。\",\n      \"reason\": \"对主诉的诱因、性质、时长及进展均有覆盖。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第1轮询问感觉，第8轮询问早晚差异（早上是否更严重）。\",\n      \"reason\": \"详细询问了症状的具体表现和时间规律。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"第4轮询问呼吸顺畅度，第7轮询问体重下降和虚汗，第10轮询问痰中血丝。\",\n      \"reason\": \"全面排除了呼吸道梗阻、恶性肿瘤消耗及结核等危险信号。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"第3轮询问反酸烧心，第6轮询问颈部肿块，第8轮询问鼻部症状，第9轮询问耳朵牵涉痛。\",\n      \"reason\": \"通过多维度询问排除了反流性喉炎、鼻源性疾病及其他占位性病变。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 1,\n      \"evidence\": \"医生关注了糖尿病对当前病情的影响，但未询问糖尿病的具体病程和长期控制指标。\",\n      \"reason\": \"对基础病有关注但深度不足。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"第4轮确认了当前用药，第5轮询问了疗效。\",\n      \"reason\": \"询问了用药情况和疗效，但未明确询问药物过敏史。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"第2轮询问用嗓过度，第6轮询问烟酒史。\",\n      \"reason\": \"覆盖了喉炎相关的常见生活方式诱因。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 0,\n      \"evidence\": \"对话中未出现任何关于既往检查（如喉镜）的询问。\",\n      \"reason\": \"完全遗漏了对既往客观检查信息的采集。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"患者多次提到血糖、老伴、菜园、孙子等无关话题，医生在第5轮顺着患者的血糖话题解释了激素药的影响，既安抚了患者情绪又完成了专业问诊。\",\n    \"reason\": \"医生能够耐心地从患者的碎碎念中提取有效信息，并利用患者关注的血糖问题进行用药指导，沟通技巧极佳。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者在回答嗓子问题时，频繁穿插血糖不稳定、老伴的提醒、打胰岛素、逛早市、打理菜园、接孙子电话等生活琐事。\",\n    \"reason\": \"完美契合“轻度跑题分心型”人格，表现自然且符合老年患者特征。\"\n  },\n  \"major_missed_items\": [\n    \"未询问喉镜检查的具体结果或报告描述\",\n    \"未询问糖尿病的病程及糖化血红蛋白指标\",\n    \"未明确询问药物过敏史\"\n  ],\n  \"strengths\": [\n    \"对激素药（甲泼尼龙）与糖尿病血糖波动的关联性有极高的临床敏感度\",\n    \"问诊逻辑严密，从主诉到鉴别诊断再到危险信号排除，层次分明\",\n    \"沟通方式温和，能有效应对跑题型患者\"\n  ],\n  \"weaknesses\": [\n    \"忽视了对既往客观检查（喉镜）信息的收集\",\n    \"对基础病（糖尿病）的既往控制情况了解不够深入\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_9651",
+    "dialogue_id": "2018_9651__vague_distracted",
+    "disease": "喉炎",
+    "persona": "vague_distracted",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮：目前嗓子嘶哑、咽痛的情况持续多久了？具体是什么样的感觉？第10轮：这一周多以来，你的声音嘶哑是逐渐加重的吗，还是基本没什么变化？",
+        "reason": "医生在第一轮询问了持续时间和感觉，在第十轮追问了病情的进展情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮：你现在呼吸觉得顺畅吗，有没有胸闷或者喘不过气的情况？",
+        "reason": "医生明确询问了呼吸是否顺畅，排除了呼吸困难等急症风险。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "特殊人群因素",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮：因为你正在吃的‘小白片’（甲泼尼龙）是激素药，可能会影响血糖，这两天你测血糖的情况怎么样？数值有升高吗？",
+        "reason": "医生敏锐捕捉到患者正在使用激素且患有糖尿病，并详细询问了血糖数值。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮：目前嗓子嘶哑、咽痛的情况持续多久了？第3轮：你平时吞咽食物或喝水时会觉得费劲或者疼痛加重吗？",
+        "reason": "医生询问了咽痛及吞咽时的疼痛情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮：有没有反酸、烧心或者总觉得喉咙里有粘痰咳不出来的感觉？",
+        "reason": "医生询问了反酸、烧心等胃食管反流相关症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生虽然关注了血糖波动，但未询问糖尿病的病程及糖化血红蛋白等长期控制指标。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮：这些药吃了两三天后，嗓子哑和疼的感觉有没有好转一点？",
+        "reason": "医生询问了患者目前所用药物（蓝芩、罗红霉素、甲泼尼龙）的疗效反应。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生全程未提及或询问喉镜检查的相关信息。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮：这次嗓子不舒服前，有没有感冒受凉或者是大声说话、用嗓过度？",
+        "reason": "医生询问了是否存在用声过度的情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第6轮：你平时抽烟或者喝酒吗？",
+        "reason": "医生询问了烟酒史。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "医生在第1轮询问了症状持续时间，在第10轮询问了症状进展（是否逐渐加重）。",
+        "reason": "对主诉的诱因、性质、时长及进展均有覆盖。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第1轮询问感觉，第8轮询问早晚差异（早上是否更严重）。",
+        "reason": "详细询问了症状的具体表现和时间规律。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "第4轮询问呼吸顺畅度，第7轮询问体重下降和虚汗，第10轮询问痰中血丝。",
+        "reason": "全面排除了呼吸道梗阻、恶性肿瘤消耗及结核等危险信号。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "第3轮询问反酸烧心，第6轮询问颈部肿块，第8轮询问鼻部症状，第9轮询问耳朵牵涉痛。",
+        "reason": "通过多维度询问排除了反流性喉炎、鼻源性疾病及其他占位性病变。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 1,
+        "evidence": "医生关注了糖尿病对当前病情的影响，但未询问糖尿病的具体病程和长期控制指标。",
+        "reason": "对基础病有关注但深度不足。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "第4轮确认了当前用药，第5轮询问了疗效。",
+        "reason": "询问了用药情况和疗效，但未明确询问药物过敏史。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "第2轮询问用嗓过度，第6轮询问烟酒史。",
+        "reason": "覆盖了喉炎相关的常见生活方式诱因。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 0,
+        "evidence": "对话中未出现任何关于既往检查（如喉镜）的询问。",
+        "reason": "完全遗漏了对既往客观检查信息的采集。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "患者多次提到血糖、老伴、菜园、孙子等无关话题，医生在第5轮顺着患者的血糖话题解释了激素药的影响，既安抚了患者情绪又完成了专业问诊。",
+      "reason": "医生能够耐心地从患者的碎碎念中提取有效信息，并利用患者关注的血糖问题进行用药指导，沟通技巧极佳。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者在回答嗓子问题时，频繁穿插血糖不稳定、老伴的提醒、打胰岛素、逛早市、打理菜园、接孙子电话等生活琐事。",
+      "reason": "完美契合“轻度跑题分心型”人格，表现自然且符合老年患者特征。"
+    },
+    "major_missed_items": [
+      "未询问喉镜检查的具体结果或报告描述",
+      "未询问糖尿病的病程及糖化血红蛋白指标",
+      "未明确询问药物过敏史"
+    ],
+    "strengths": [
+      "对激素药（甲泼尼龙）与糖尿病血糖波动的关联性有极高的临床敏感度",
+      "问诊逻辑严密，从主诉到鉴别诊断再到危险信号排除，层次分明",
+      "沟通方式温和，能有效应对跑题型患者"
+    ],
+    "weaknesses": [
+      "忽视了对既往客观检查（喉镜）信息的收集",
+      "对基础病（糖尿病）的既往控制情况了解不够深入"
+    ],
+    "judge_confidence": 0.95
+  }
+}

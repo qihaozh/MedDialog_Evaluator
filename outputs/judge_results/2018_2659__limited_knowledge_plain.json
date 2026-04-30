@@ -1,0 +1,187 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_2659\",\n  \"dialogue_id\": \"2018_2659__limited_knowledge_plain\",\n  \"disease\": \"泌尿系统感染\",\n  \"persona\": \"limited_knowledge_plain\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮 医生：你好，针对你之前的泌尿系统感染，目前除了服药后的不适，尿频、尿急、尿痛这些症状有没有好转？\",\n      \"reason\": \"医生在第一轮明确询问了原发尿路症状的缓解情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"伴随症状\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮 医生：除了你提到的这些不适，目前有没有发烧的情况？\",\n      \"reason\": \"医生在第二轮询问了是否有发烧，以评估全身感染情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮 医生：你之前说的腰痛现在感觉怎么样，是持续的胀痛吗？第3轮 医生：腰部酸胀是单侧还是双侧都有？第6轮 医生：你试着轻微叩击一下两边的后腰位置，会有明显的疼感吗？\",\n      \"reason\": \"医生通过多轮询问，详细确认了腰痛的部位、性质及叩击痛，有助于鉴别肾盂肾炎。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"对话中完全没有询问患者是否处于妊娠期或哺乳期，而医生建议的药物（多西环素、左氧氟沙星）在此类人群中属于禁用或慎用。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮 医生：在准备更换新药之前，我需要确认一下，你以前有没有药物过敏史，特别是对左氧氟沙星或者多西环素这类药物？\",\n      \"reason\": \"医生在建议换药前明确询问了相关药物的过敏史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问泌尿系统结石、畸形、糖尿病等可能导致复杂性尿路感染的既往病史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第9轮 医生：另外，你这次去医院有没有复查过尿常规，或者查过血看看电解质的情况？\",\n      \"reason\": \"医生询问了尿常规及电解质的复查情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问阴道分泌物或外阴瘙痒等生殖道症状，缺乏与妇科炎症的鉴别。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮 医生：另外，你既往有心脏疾病或者胃溃疡之类的病史吗？第9轮 医生：你这种心慌是感觉心跳得特别快，还是有那种跳停了一下的感觉？有没有伴随胸闷或者气短？\",\n      \"reason\": \"医生询问了心脏病史并详细刻画了心慌的症状，这对于评估左氧氟沙星的使用风险至关重要。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问性生活、饮水习惯等诱发因素。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"医生在第1轮确认了尿路症状缓解情况，并在后续轮次中对患者新出现的“心慌”、“想吐”、“拉肚子”等主诉进行了详细追踪。\",\n      \"reason\": \"主诉及其变化情况得到了充分澄清。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"对腰痛的部位（第3轮）、性质（第2轮）、叩击痛（第6轮）以及腹泻的频次和性状（第7轮）都有详细询问。\",\n      \"reason\": \"症状刻画非常细致，有助于临床判断。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"询问了发热（第2轮）、脱水/直立性低血压迹象（第8轮：口渴、头晕眼花）以及心脏症状（第9轮）。\",\n      \"reason\": \"医生敏锐地捕捉到了患者因严重腹泻可能导致的脱水和电解质紊乱风险。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"通过询问腰痛和叩击痛来鉴别上尿路感染，但遗漏了妇科相关症状的鉴别。\",\n      \"reason\": \"部分覆盖了泌尿系统内部的鉴别，但缺乏跨系统的鉴别。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 1,\n      \"evidence\": \"询问了心脏和胃病史，但未询问妊娠状态及糖尿病等复杂因素病史。\",\n      \"reason\": \"部分覆盖，但遗漏了关键的妊娠筛查（针对拟用药物）。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 2,\n      \"evidence\": \"第5轮明确询问了拟更换药物（左氧氟沙星、多西环素）的过敏史。\",\n      \"reason\": \"用药安全意识强，询问明确。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 0,\n      \"evidence\": \"对话中未涉及任何生活方式、诱因或暴露史的询问。\",\n      \"reason\": \"完全未覆盖。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"第9轮询问了尿常规和电解质检查情况。\",\n      \"reason\": \"明确询问了相关实验室检查。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"医生使用了“拉稀”、“拍了拍后腰”、“咚咚响”等通俗易懂的词汇，并指导患者进行自我体检（叩击痛），非常适合医学知识有限的患者。\",\n    \"reason\": \"沟通语言平实，指导性强，有效引导了患者提供关键信息。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者描述症状时使用“尿尿”、“心口慌”、“老是跑厕所”、“没彻底好利索”等非医学术语，符合设定。\",\n    \"reason\": \"患者表现出对药物副作用的极度担忧且医学知识储备较低，符合人格设定。\"\n  },\n  \"major_missed_items\": [\n    \"未询问妊娠/哺乳状态（针对喹诺酮和四环素类药物的关键禁忌筛查）\",\n    \"未询问糖尿病、结石等既往病史（评估是否为复杂性尿感）\",\n    \"未询问妇科相关鉴别症状（如阴道分泌物异常）\"\n  ],\n  \"strengths\": [\n    \"对药物副作用（腹泻、心慌）的评估非常全面，关注到了脱水风险和心脏风险。\",\n    \"体格检查指导（腰部叩击痛）非常到位，有助于定位感染部位。\",\n    \"问诊逻辑清晰，在处理新症状的同时不忘追踪原发病情的进展。\"\n  ],\n  \"weaknesses\": [\n    \"严重遗漏了育龄期女性使用致畸风险药物前的妊娠筛查。\",\n    \"缺乏对复杂性尿路感染背景因素的探查。\",\n    \"缺乏对生活方式诱因的宣教或询问。\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_2659",
+    "dialogue_id": "2018_2659__limited_knowledge_plain",
+    "disease": "泌尿系统感染",
+    "persona": "limited_knowledge_plain",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮 医生：你好，针对你之前的泌尿系统感染，目前除了服药后的不适，尿频、尿急、尿痛这些症状有没有好转？",
+        "reason": "医生在第一轮明确询问了原发尿路症状的缓解情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "伴随症状",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮 医生：除了你提到的这些不适，目前有没有发烧的情况？",
+        "reason": "医生在第二轮询问了是否有发烧，以评估全身感染情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮 医生：你之前说的腰痛现在感觉怎么样，是持续的胀痛吗？第3轮 医生：腰部酸胀是单侧还是双侧都有？第6轮 医生：你试着轻微叩击一下两边的后腰位置，会有明显的疼感吗？",
+        "reason": "医生通过多轮询问，详细确认了腰痛的部位、性质及叩击痛，有助于鉴别肾盂肾炎。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "特殊人群因素",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "对话中完全没有询问患者是否处于妊娠期或哺乳期，而医生建议的药物（多西环素、左氧氟沙星）在此类人群中属于禁用或慎用。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮 医生：在准备更换新药之前，我需要确认一下，你以前有没有药物过敏史，特别是对左氧氟沙星或者多西环素这类药物？",
+        "reason": "医生在建议换药前明确询问了相关药物的过敏史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问泌尿系统结石、畸形、糖尿病等可能导致复杂性尿路感染的既往病史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第9轮 医生：另外，你这次去医院有没有复查过尿常规，或者查过血看看电解质的情况？",
+        "reason": "医生询问了尿常规及电解质的复查情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问阴道分泌物或外阴瘙痒等生殖道症状，缺乏与妇科炎症的鉴别。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮 医生：另外，你既往有心脏疾病或者胃溃疡之类的病史吗？第9轮 医生：你这种心慌是感觉心跳得特别快，还是有那种跳停了一下的感觉？有没有伴随胸闷或者气短？",
+        "reason": "医生询问了心脏病史并详细刻画了心慌的症状，这对于评估左氧氟沙星的使用风险至关重要。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问性生活、饮水习惯等诱发因素。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "医生在第1轮确认了尿路症状缓解情况，并在后续轮次中对患者新出现的“心慌”、“想吐”、“拉肚子”等主诉进行了详细追踪。",
+        "reason": "主诉及其变化情况得到了充分澄清。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "对腰痛的部位（第3轮）、性质（第2轮）、叩击痛（第6轮）以及腹泻的频次和性状（第7轮）都有详细询问。",
+        "reason": "症状刻画非常细致，有助于临床判断。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "询问了发热（第2轮）、脱水/直立性低血压迹象（第8轮：口渴、头晕眼花）以及心脏症状（第9轮）。",
+        "reason": "医生敏锐地捕捉到了患者因严重腹泻可能导致的脱水和电解质紊乱风险。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "通过询问腰痛和叩击痛来鉴别上尿路感染，但遗漏了妇科相关症状的鉴别。",
+        "reason": "部分覆盖了泌尿系统内部的鉴别，但缺乏跨系统的鉴别。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 1,
+        "evidence": "询问了心脏和胃病史，但未询问妊娠状态及糖尿病等复杂因素病史。",
+        "reason": "部分覆盖，但遗漏了关键的妊娠筛查（针对拟用药物）。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 2,
+        "evidence": "第5轮明确询问了拟更换药物（左氧氟沙星、多西环素）的过敏史。",
+        "reason": "用药安全意识强，询问明确。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 0,
+        "evidence": "对话中未涉及任何生活方式、诱因或暴露史的询问。",
+        "reason": "完全未覆盖。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "第9轮询问了尿常规和电解质检查情况。",
+        "reason": "明确询问了相关实验室检查。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "医生使用了“拉稀”、“拍了拍后腰”、“咚咚响”等通俗易懂的词汇，并指导患者进行自我体检（叩击痛），非常适合医学知识有限的患者。",
+      "reason": "沟通语言平实，指导性强，有效引导了患者提供关键信息。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者描述症状时使用“尿尿”、“心口慌”、“老是跑厕所”、“没彻底好利索”等非医学术语，符合设定。",
+      "reason": "患者表现出对药物副作用的极度担忧且医学知识储备较低，符合人格设定。"
+    },
+    "major_missed_items": [
+      "未询问妊娠/哺乳状态（针对喹诺酮和四环素类药物的关键禁忌筛查）",
+      "未询问糖尿病、结石等既往病史（评估是否为复杂性尿感）",
+      "未询问妇科相关鉴别症状（如阴道分泌物异常）"
+    ],
+    "strengths": [
+      "对药物副作用（腹泻、心慌）的评估非常全面，关注到了脱水风险和心脏风险。",
+      "体格检查指导（腰部叩击痛）非常到位，有助于定位感染部位。",
+      "问诊逻辑清晰，在处理新症状的同时不忘追踪原发病情的进展。"
+    ],
+    "weaknesses": [
+      "严重遗漏了育龄期女性使用致畸风险药物前的妊娠筛查。",
+      "缺乏对复杂性尿路感染背景因素的探查。",
+      "缺乏对生活方式诱因的宣教或询问。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

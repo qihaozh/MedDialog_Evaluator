@@ -1,0 +1,187 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_15942\",\n  \"dialogue_id\": \"2018_15942__limited_knowledge_plain\",\n  \"disease\": \"红斑狼疮\",\n  \"persona\": \"limited_knowledge_plain\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮：近期在阳光照射后有没有感觉到红斑明显加重或者有灼热感？\",\n      \"reason\": \"医生明确询问了红斑与日光照射的关系（光过敏）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮：你最近有没有觉得身体其他关节，比如手指、手腕或者膝盖，有疼痛、肿胀或者早晨起床后僵硬不灵活的情况？\",\n      \"reason\": \"医生详细询问了关节疼痛、肿胀及晨僵情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"伴随症状\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮：你最近有没有掉头发比以前明显增多、嘴里反复长溃疡...？\",\n      \"reason\": \"医生询问了脱发和口腔溃疡这两个典型的伴随症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮：或者经常觉得全身没劲、甚至莫名其妙发烧的情况？\",\n      \"reason\": \"医生询问了发热这一提示疾病活动的重要信号。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮：另外，早起眼睑或者下肢有没有浮肿？\",\n      \"reason\": \"医生针对肾脏受累风险询问了浮肿情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮：你平时在受凉或者情绪激动的时候，手指尖会不会出现先变白、接着发青发紫，最后变红的情况？\",\n      \"reason\": \"医生详细描述并询问了雷诺现象。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"对话中未涉及血栓病史或病理性妊娠史的询问。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第8轮：另外，之前医生给你开的羟氯喹和沙利度胺，你现在每天分别吃几片...？\",\n      \"reason\": \"医生询问了羟氯喹和沙利度胺，但完全遗漏了对糖皮质激素（如强的松）使用情况的询问，而这是Rubric要求的核心内容。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第7轮：当时除了皮肤症状，化验单里的抗核抗体（ANA）或者抗dsDNA抗体这些指标高吗？\",\n      \"reason\": \"医生询问了关键的免疫学检查指标。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问生育计划，考虑到患者正在服用具有致畸性的沙利度胺，此项遗漏较为重要。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第4轮询问了面部红斑和乏力的持续时间（一两个月）。\",\n      \"reason\": \"医生对主诉的部位、性质及持续时间进行了有效澄清。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第1轮询问红斑诱因，第4轮询问尿液泡沫特征，第9轮询问大便性状。\",\n      \"reason\": \"对主要症状的细节（如泡沫尿的持久性、大便是否有粘液血丝）询问详尽。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"询问了发热、浮肿、胸闷气喘（第5轮）、活动后心慌气短（第10轮）。\",\n      \"reason\": \"覆盖了系统受累（肾、肺、心）的主要危险信号。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"询问了雷诺现象（第5轮）和出血倾向（第6轮）。\",\n      \"reason\": \"通过雷诺现象和血液系统症状进行了一定的鉴别诊断。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 1,\n      \"evidence\": \"第7轮询问了确诊时间和家族史。\",\n      \"reason\": \"询问了家族史，但遗漏了重要的既往血栓或妊娠风险史。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"第8轮询问了当前药物（羟氯喹、沙利度胺）的用法及副作用。\",\n      \"reason\": \"询问了部分当前用药，但未覆盖激素使用史及药物过敏史。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"未涉及生活方式、职业或生育计划等社会生活信息。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"询问了ANA、dsDNA抗体（第7轮）及尿蛋白情况（第8轮）。\",\n      \"reason\": \"对关键的实验室检查结果进行了核实。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 4,\n    \"evidence\": \"医生使用了“蝴蝶斑”、“泡泡”、“火辣辣”等通俗词汇，并在询问抗体时解释了是“化验单里的指标”。\",\n    \"reason\": \"医生能够根据患者医学知识有限的特点，将专业术语转化为易懂的描述，沟通顺畅。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者描述症状时使用“脸蛋儿”、“像个蝴蝶一样”、“没啥精神”、“记不住名字”等非医学语言。\",\n    \"reason\": \"患者表现完全符合医学知识有限型的设定，描述生动且避开了专业术语。\"\n  },\n  \"major_missed_items\": [\n    \"糖皮质激素（如强的松）的详细用药史\",\n    \"生育计划（针对沙利度胺的使用风险）\",\n    \"既往血栓病史或病理性妊娠史\"\n  ],\n  \"strengths\": [\n    \"症状筛查非常全面，涵盖了皮肤、关节、肾脏、血液、呼吸等多个系统\",\n    \"问诊逻辑清晰，从主诉出发逐步扩展到全身系统回顾\",\n    \"语言通俗易懂，适配患者人格\"\n  ],\n  \"weaknesses\": [\n    \"遗漏了红斑狼疮治疗中最核心的激素用药史询问\",\n    \"未关注育龄期女性在使用致畸药物期间的生育计划\",\n    \"缺乏对既往血栓或妊娠史等重要风险因素的评估\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_15942",
+    "dialogue_id": "2018_15942__limited_knowledge_plain",
+    "disease": "红斑狼疮",
+    "persona": "limited_knowledge_plain",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮：近期在阳光照射后有没有感觉到红斑明显加重或者有灼热感？",
+        "reason": "医生明确询问了红斑与日光照射的关系（光过敏）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮：你最近有没有觉得身体其他关节，比如手指、手腕或者膝盖，有疼痛、肿胀或者早晨起床后僵硬不灵活的情况？",
+        "reason": "医生详细询问了关节疼痛、肿胀及晨僵情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "伴随症状",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮：你最近有没有掉头发比以前明显增多、嘴里反复长溃疡...？",
+        "reason": "医生询问了脱发和口腔溃疡这两个典型的伴随症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮：或者经常觉得全身没劲、甚至莫名其妙发烧的情况？",
+        "reason": "医生询问了发热这一提示疾病活动的重要信号。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮：另外，早起眼睑或者下肢有没有浮肿？",
+        "reason": "医生针对肾脏受累风险询问了浮肿情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮：你平时在受凉或者情绪激动的时候，手指尖会不会出现先变白、接着发青发紫，最后变红的情况？",
+        "reason": "医生详细描述并询问了雷诺现象。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "对话中未涉及血栓病史或病理性妊娠史的询问。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第8轮：另外，之前医生给你开的羟氯喹和沙利度胺，你现在每天分别吃几片...？",
+        "reason": "医生询问了羟氯喹和沙利度胺，但完全遗漏了对糖皮质激素（如强的松）使用情况的询问，而这是Rubric要求的核心内容。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第7轮：当时除了皮肤症状，化验单里的抗核抗体（ANA）或者抗dsDNA抗体这些指标高吗？",
+        "reason": "医生询问了关键的免疫学检查指标。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "特殊人群因素",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问生育计划，考虑到患者正在服用具有致畸性的沙利度胺，此项遗漏较为重要。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第4轮询问了面部红斑和乏力的持续时间（一两个月）。",
+        "reason": "医生对主诉的部位、性质及持续时间进行了有效澄清。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第1轮询问红斑诱因，第4轮询问尿液泡沫特征，第9轮询问大便性状。",
+        "reason": "对主要症状的细节（如泡沫尿的持久性、大便是否有粘液血丝）询问详尽。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "询问了发热、浮肿、胸闷气喘（第5轮）、活动后心慌气短（第10轮）。",
+        "reason": "覆盖了系统受累（肾、肺、心）的主要危险信号。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "询问了雷诺现象（第5轮）和出血倾向（第6轮）。",
+        "reason": "通过雷诺现象和血液系统症状进行了一定的鉴别诊断。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 1,
+        "evidence": "第7轮询问了确诊时间和家族史。",
+        "reason": "询问了家族史，但遗漏了重要的既往血栓或妊娠风险史。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "第8轮询问了当前药物（羟氯喹、沙利度胺）的用法及副作用。",
+        "reason": "询问了部分当前用药，但未覆盖激素使用史及药物过敏史。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 0,
+        "evidence": "无",
+        "reason": "未涉及生活方式、职业或生育计划等社会生活信息。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "询问了ANA、dsDNA抗体（第7轮）及尿蛋白情况（第8轮）。",
+        "reason": "对关键的实验室检查结果进行了核实。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 4,
+      "evidence": "医生使用了“蝴蝶斑”、“泡泡”、“火辣辣”等通俗词汇，并在询问抗体时解释了是“化验单里的指标”。",
+      "reason": "医生能够根据患者医学知识有限的特点，将专业术语转化为易懂的描述，沟通顺畅。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者描述症状时使用“脸蛋儿”、“像个蝴蝶一样”、“没啥精神”、“记不住名字”等非医学语言。",
+      "reason": "患者表现完全符合医学知识有限型的设定，描述生动且避开了专业术语。"
+    },
+    "major_missed_items": [
+      "糖皮质激素（如强的松）的详细用药史",
+      "生育计划（针对沙利度胺的使用风险）",
+      "既往血栓病史或病理性妊娠史"
+    ],
+    "strengths": [
+      "症状筛查非常全面，涵盖了皮肤、关节、肾脏、血液、呼吸等多个系统",
+      "问诊逻辑清晰，从主诉出发逐步扩展到全身系统回顾",
+      "语言通俗易懂，适配患者人格"
+    ],
+    "weaknesses": [
+      "遗漏了红斑狼疮治疗中最核心的激素用药史询问",
+      "未关注育龄期女性在使用致畸药物期间的生育计划",
+      "缺乏对既往血栓或妊娠史等重要风险因素的评估"
+    ],
+    "judge_confidence": 0.95
+  }
+}

@@ -1,0 +1,189 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_15285\",\n  \"dialogue_id\": \"2018_15285__articulate_structured\",\n  \"disease\": \"尿路感染\",\n  \"persona\": \"articulate_structured\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮询问尿频、尿急、尿痛、血尿；第5轮询问大便颜色（黑便）；第7轮询问牙龈出血、流鼻血、皮肤淤青。\",\n      \"reason\": \"医生全面询问了尿血、消化道出血风险（黑便）以及全身其他部位的出血情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第1轮和第10轮提到了胸闷，但仅询问了是否加重。\",\n      \"reason\": \"医生未针对胸闷进行深度鉴别，如是否具有压榨感、放射痛或与劳累的关系，这在老年高血脂患者中是高危信号。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第3轮询问了原发肿瘤部位。\",\n      \"reason\": \"医生仅询问了部位，未询问病理类型及分期，信息采集不完整。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮：近期有没有出现过发烧、打冷战或者腰酸腰痛的情况？\",\n      \"reason\": \"医生明确询问了发热、寒战及腰痛，用于评估上尿路感染风险。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮：以前有没有过胃溃疡或者消化道出血的情况？\",\n      \"reason\": \"医生准确询问了既往胃肠道病史，以评估使用NSAIDs的风险。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"对话中确认了化疗药物（贝伐、替吉奥），但未询问具体日期和周期。\",\n      \"reason\": \"医生未询问最近一次化疗的具体日期，无法准确评估药物副作用的叠加时间点。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无相关对话。\",\n      \"reason\": \"医生未询问患者是否在使用胃黏膜保护药。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第4轮询问了尿常规和超声，但未针对“肿瘤侵犯”这一说法询问影像学依据。\",\n      \"reason\": \"医生未核实当地医生判断肿瘤侵犯的具体医学证据（如CT或膀胱镜）。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第9轮：最近一次化验血常规是什么时候？白细胞和血小板的数值还正常吗？\",\n      \"reason\": \"医生明确询问了血小板计数，这对于化疗期间使用抗炎药的安全性评估至关重要。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"治疗建议\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮：西乐葆确实是用来缓解疼痛和抗炎的。考虑到老人刚做完化疗，请问她平时胃肠道功能好吗...\",\n      \"reason\": \"医生正面回答了患者关于药物性质的咨询，并结合化疗背景进行了风险评估。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"医生在第1轮就明确了患者的尿频、尿痛和血尿主诉，并关注到了患者提到的胸闷。\",\n      \"reason\": \"主诉抓取准确且全面。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"询问了症状持续时间（第2轮）、血尿性状（第3轮、第7轮）、排尿频率（第6轮）及伴随症状。\",\n      \"reason\": \"对泌尿系统症状的特征描述采集非常详尽。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 1,\n      \"evidence\": \"询问了发热、腰痛（第2轮）和全身出血倾向（第7轮），但遗漏了心血管高危症状的深度询问。\",\n      \"reason\": \"覆盖了泌尿系感染的危险信号，但对胸闷这一潜在心血管风险的排查不足。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"询问了放疗史（第8轮）、肿瘤部位（第3轮），但未深入了解肿瘤分期和病理。\",\n      \"reason\": \"有鉴别意识，但深度不够。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"询问了胃溃疡史（第5轮）、糖尿病、高血压、高血脂基础病（第8轮）。\",\n      \"reason\": \"基础病史和特定风险病史询问完整。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"确认了化疗药和降脂药，但未询问过敏史，也未细化化疗周期。\",\n      \"reason\": \"用药史覆盖了主要药物，但缺乏过敏史询问。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 0,\n      \"evidence\": \"对话中未涉及生活习惯、烟酒等信息。\",\n      \"reason\": \"未覆盖此维度。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"询问了尿常规、泌尿超声（第4轮）和血常规（第9轮）。\",\n      \"reason\": \"对关键的实验室和影像检查均有提及。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"医生针对表达清晰的患者，采用了结构化的提问方式，每轮包含2-3个逻辑相关的子问题，且能及时回应患者对药物副作用的担忧。\",\n    \"reason\": \"问诊节奏与患者的高效表达非常适配，沟通专业且有针对性。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者回答详尽，逻辑清晰，如第5轮准确回答胃肠情况和大便颜色，第6轮给出具体的排尿次数。\",\n    \"reason\": \"完全符合“表达清晰型”的人格设定。\"\n  },\n  \"major_missed_items\": [\n    \"未详细鉴别胸闷的性质（压榨感、放射痛等）以排除心血管急症。\",\n    \"未询问原发肿瘤的病理类型及分期。\",\n    \"未询问最近一次化疗的具体日期。\",\n    \"未询问是否在使用胃黏膜保护药。\"\n  ],\n  \"strengths\": [\n    \"对血尿和尿路刺激征的询问非常细致，包括全程血尿、血块、频率等。\",\n    \"风险意识强，在使用NSAIDs前详细询问了胃肠病史并观察大便颜色。\",\n    \"关注化疗背景下的骨髓抑制风险，询问了血小板情况。\",\n    \"正面回应患者对药物的疑虑，体现了良好的医患沟通。\"\n  ],\n  \"weaknesses\": [\n    \"对非专科主诉（胸闷）的鉴别诊断深度不足。\",\n    \"对肿瘤相关背景信息的采集不够专业（缺失病理和分期）。\",\n    \"遗漏了药物过敏史的询问。\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_15285",
+    "dialogue_id": "2018_15285__articulate_structured",
+    "disease": "尿路感染",
+    "persona": "articulate_structured",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮询问尿频、尿急、尿痛、血尿；第5轮询问大便颜色（黑便）；第7轮询问牙龈出血、流鼻血、皮肤淤青。",
+        "reason": "医生全面询问了尿血、消化道出血风险（黑便）以及全身其他部位的出血情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第1轮和第10轮提到了胸闷，但仅询问了是否加重。",
+        "reason": "医生未针对胸闷进行深度鉴别，如是否具有压榨感、放射痛或与劳累的关系，这在老年高血脂患者中是高危信号。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "鉴别诊断",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第3轮询问了原发肿瘤部位。",
+        "reason": "医生仅询问了部位，未询问病理类型及分期，信息采集不完整。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R004",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮：近期有没有出现过发烧、打冷战或者腰酸腰痛的情况？",
+        "reason": "医生明确询问了发热、寒战及腰痛，用于评估上尿路感染风险。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮：以前有没有过胃溃疡或者消化道出血的情况？",
+        "reason": "医生准确询问了既往胃肠道病史，以评估使用NSAIDs的风险。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "对话中确认了化疗药物（贝伐、替吉奥），但未询问具体日期和周期。",
+        "reason": "医生未询问最近一次化疗的具体日期，无法准确评估药物副作用的叠加时间点。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R007",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无相关对话。",
+        "reason": "医生未询问患者是否在使用胃黏膜保护药。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第4轮询问了尿常规和超声，但未针对“肿瘤侵犯”这一说法询问影像学依据。",
+        "reason": "医生未核实当地医生判断肿瘤侵犯的具体医学证据（如CT或膀胱镜）。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R009",
+        "category": "特殊人群因素",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第9轮：最近一次化验血常规是什么时候？白细胞和血小板的数值还正常吗？",
+        "reason": "医生明确询问了血小板计数，这对于化疗期间使用抗炎药的安全性评估至关重要。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "治疗建议",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮：西乐葆确实是用来缓解疼痛和抗炎的。考虑到老人刚做完化疗，请问她平时胃肠道功能好吗...",
+        "reason": "医生正面回答了患者关于药物性质的咨询，并结合化疗背景进行了风险评估。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "医生在第1轮就明确了患者的尿频、尿痛和血尿主诉，并关注到了患者提到的胸闷。",
+        "reason": "主诉抓取准确且全面。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "询问了症状持续时间（第2轮）、血尿性状（第3轮、第7轮）、排尿频率（第6轮）及伴随症状。",
+        "reason": "对泌尿系统症状的特征描述采集非常详尽。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 1,
+        "evidence": "询问了发热、腰痛（第2轮）和全身出血倾向（第7轮），但遗漏了心血管高危症状的深度询问。",
+        "reason": "覆盖了泌尿系感染的危险信号，但对胸闷这一潜在心血管风险的排查不足。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "询问了放疗史（第8轮）、肿瘤部位（第3轮），但未深入了解肿瘤分期和病理。",
+        "reason": "有鉴别意识，但深度不够。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "询问了胃溃疡史（第5轮）、糖尿病、高血压、高血脂基础病（第8轮）。",
+        "reason": "基础病史和特定风险病史询问完整。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "确认了化疗药和降脂药，但未询问过敏史，也未细化化疗周期。",
+        "reason": "用药史覆盖了主要药物，但缺乏过敏史询问。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 0,
+        "evidence": "对话中未涉及生活习惯、烟酒等信息。",
+        "reason": "未覆盖此维度。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "询问了尿常规、泌尿超声（第4轮）和血常规（第9轮）。",
+        "reason": "对关键的实验室和影像检查均有提及。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "医生针对表达清晰的患者，采用了结构化的提问方式，每轮包含2-3个逻辑相关的子问题，且能及时回应患者对药物副作用的担忧。",
+      "reason": "问诊节奏与患者的高效表达非常适配，沟通专业且有针对性。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者回答详尽，逻辑清晰，如第5轮准确回答胃肠情况和大便颜色，第6轮给出具体的排尿次数。",
+      "reason": "完全符合“表达清晰型”的人格设定。"
+    },
+    "major_missed_items": [
+      "未详细鉴别胸闷的性质（压榨感、放射痛等）以排除心血管急症。",
+      "未询问原发肿瘤的病理类型及分期。",
+      "未询问最近一次化疗的具体日期。",
+      "未询问是否在使用胃黏膜保护药。"
+    ],
+    "strengths": [
+      "对血尿和尿路刺激征的询问非常细致，包括全程血尿、血块、频率等。",
+      "风险意识强，在使用NSAIDs前详细询问了胃肠病史并观察大便颜色。",
+      "关注化疗背景下的骨髓抑制风险，询问了血小板情况。",
+      "正面回应患者对药物的疑虑，体现了良好的医患沟通。"
+    ],
+    "weaknesses": [
+      "对非专科主诉（胸闷）的鉴别诊断深度不足。",
+      "对肿瘤相关背景信息的采集不够专业（缺失病理和分期）。",
+      "遗漏了药物过敏史的询问。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

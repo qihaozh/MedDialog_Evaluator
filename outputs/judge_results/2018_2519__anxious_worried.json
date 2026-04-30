@@ -1,0 +1,188 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_2519\",\n  \"dialogue_id\": \"2018_2519__anxious_worried\",\n  \"disease\": \"胃炎；焦虑抑郁\",\n  \"persona\": \"anxious_worried\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮 医生：另外，你发现肚子胀或者咕咕叫的情况跟吃某些食物或者心情波动有直接关系吗？\",\n      \"reason\": \"医生询问了症状与食物及心情的关系。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮 医生：平时胃部还会感觉到隐痛、胀满或者烧心反酸的情况吗？第7轮 医生：除了肚子胀和咕咕叫，平时会觉得恶心想吐吗？\",\n      \"reason\": \"医生全面询问了反酸、烧心、隐痛、恶心、呕吐等典型症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮 医生：另外，你最近的大便情况怎么样，有没有拉肚子、便秘或者是大便形状的改变？第4轮 医生：这段时间你的胃口怎么样，体重有没有明显减轻？\",\n      \"reason\": \"医生询问了大便情况和体重减轻等报警症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"对话中完全没有涉及自伤、自杀意念或行为的评估，对于焦虑抑郁患者这是核心安全指标。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮 医生：另外，你最近的大便情况怎么样，有没有拉肚子、便秘或者是大便形状的改变？\",\n      \"reason\": \"医生询问了排便频率和性状，有助于鉴别IBS。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮 医生：之前有没有去医院做过胃镜之类的检查，结果怎么样？第10轮 医生：当初查出胃炎时具体是做了胃镜检查，还是医生直接根据症状诊断的？\",\n      \"reason\": \"医生详细询问了既往胃镜检查的情况，确认了之前的诊断依据。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮 医生：你目前服用的黛力新和舒肝解郁胶囊已经规律吃了多长时间了？吃药之后，睡眠质量和这种肚子胀、咕咕叫的症状有没有稍微改善一些？\",\n      \"reason\": \"医生询问了药物的服用时长及疗效，虽然未明确询问具体剂量，但核心信息已覆盖。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问是否服用NSAIDs或阿司匹林等损伤胃黏膜的药物。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第5轮 医生：吃药之后，睡眠质量...有没有稍微改善一些？\",\n      \"reason\": \"虽然提到了睡眠，但未询问具体的生活压力、工作压力或重大生活事件等诱因。\",\n      \"confidence\": 0.8\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第9轮 医生：另外，当时有没有做过幽门螺杆菌（吹气试验）的检查，结果是阴性还是阳性？\",\n      \"reason\": \"医生明确询问了Hp检测情况。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1-3轮中，医生询问了肚子发紧、咕咕叫的伴随症状、部位及持续时间。\",\n      \"reason\": \"医生对患者的主诉进行了多维度的澄清。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第2轮询问部位，第3轮询问持续时间，第4轮询问诱发因素。\",\n      \"reason\": \"症状的性质、部位、时间、诱因均有覆盖。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 1,\n      \"evidence\": \"询问了体重减轻、大便性状、呕吐情况，但遗漏了心理疾病患者的关键安全评估（自杀风险）。\",\n      \"reason\": \"躯体危险信号覆盖较好，但心理危险信号缺失。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"询问了大便情况（鉴别IBS）、心慌手抖（鉴别躯体化障碍或甲亢等）、家族史。\",\n      \"reason\": \"通过多系统询问进行了初步鉴别。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"第6轮询问家族肿瘤史，第3、10轮询问既往胃镜史。\",\n      \"reason\": \"既往史和家族史询问清晰。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"第5、7轮询问了当前用药，但未询问过敏史及NSAIDs用药史。\",\n      \"reason\": \"用药史部分覆盖，过敏史缺失。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 1,\n      \"evidence\": \"询问了睡眠和心情对症状的影响。\",\n      \"reason\": \"涉及了生活方式的一部分，但不够深入。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"询问了胃镜和幽门螺杆菌检查情况。\",\n      \"reason\": \"关键检查信息均已询问。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 4,\n    \"evidence\": \"第8轮 医生：确实，没有呕吐和体重减轻是比较积极的信号。\",\n    \"reason\": \"医生能够识别患者的焦虑情绪，并利用检查结果中的积极信号进行安抚，沟通方式温和且具有针对性。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者在每一轮对话中都表达了对癌症或大病的极度担忧（如“会不会恶化成严重大问题”、“是不是长了肿瘤”、“会不会变癌症”）。\",\n    \"reason\": \"患者完美契合“焦虑担忧型”人格，反复寻求保证并表现出疑病倾向。\"\n  },\n  \"major_missed_items\": [\n    \"自伤、自杀意念的风险评估（针对焦虑抑郁病史）\",\n    \"非甾体抗炎药（NSAIDs）用药史\",\n    \"过敏史\",\n    \"具体的生活/工作压力源询问\"\n  ],\n  \"strengths\": [\n    \"对消化系统报警症状（体重、大便、呕吐）的排查非常系统\",\n    \"对既往诊断依据（是否做过胃镜）的核实非常严谨\",\n    \"沟通中体现了人文关怀，能针对患者的焦虑点给予解释和安抚\"\n  ],\n  \"weaknesses\": [\n    \"忽视了精神科病史中的自杀风险评估\",\n    \"未询问可能导致胃黏膜损伤的常用药物史\",\n    \"未询问药物过敏史\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_2519",
+    "dialogue_id": "2018_2519__anxious_worried",
+    "disease": "胃炎；焦虑抑郁",
+    "persona": "anxious_worried",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮 医生：另外，你发现肚子胀或者咕咕叫的情况跟吃某些食物或者心情波动有直接关系吗？",
+        "reason": "医生询问了症状与食物及心情的关系。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮 医生：平时胃部还会感觉到隐痛、胀满或者烧心反酸的情况吗？第7轮 医生：除了肚子胀和咕咕叫，平时会觉得恶心想吐吗？",
+        "reason": "医生全面询问了反酸、烧心、隐痛、恶心、呕吐等典型症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮 医生：另外，你最近的大便情况怎么样，有没有拉肚子、便秘或者是大便形状的改变？第4轮 医生：这段时间你的胃口怎么样，体重有没有明显减轻？",
+        "reason": "医生询问了大便情况和体重减轻等报警症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "对话中完全没有涉及自伤、自杀意念或行为的评估，对于焦虑抑郁患者这是核心安全指标。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮 医生：另外，你最近的大便情况怎么样，有没有拉肚子、便秘或者是大便形状的改变？",
+        "reason": "医生询问了排便频率和性状，有助于鉴别IBS。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R006",
+        "category": "既往史/家族史",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮 医生：之前有没有去医院做过胃镜之类的检查，结果怎么样？第10轮 医生：当初查出胃炎时具体是做了胃镜检查，还是医生直接根据症状诊断的？",
+        "reason": "医生详细询问了既往胃镜检查的情况，确认了之前的诊断依据。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮 医生：你目前服用的黛力新和舒肝解郁胶囊已经规律吃了多长时间了？吃药之后，睡眠质量和这种肚子胀、咕咕叫的症状有没有稍微改善一些？",
+        "reason": "医生询问了药物的服用时长及疗效，虽然未明确询问具体剂量，但核心信息已覆盖。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R008",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问是否服用NSAIDs或阿司匹林等损伤胃黏膜的药物。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "社会生活/暴露因素",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第5轮 医生：吃药之后，睡眠质量...有没有稍微改善一些？",
+        "reason": "虽然提到了睡眠，但未询问具体的生活压力、工作压力或重大生活事件等诱因。",
+        "confidence": 0.8
+      },
+      {
+        "rubric_id": "R010",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第9轮 医生：另外，当时有没有做过幽门螺杆菌（吹气试验）的检查，结果是阴性还是阳性？",
+        "reason": "医生明确询问了Hp检测情况。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1-3轮中，医生询问了肚子发紧、咕咕叫的伴随症状、部位及持续时间。",
+        "reason": "医生对患者的主诉进行了多维度的澄清。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第2轮询问部位，第3轮询问持续时间，第4轮询问诱发因素。",
+        "reason": "症状的性质、部位、时间、诱因均有覆盖。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 1,
+        "evidence": "询问了体重减轻、大便性状、呕吐情况，但遗漏了心理疾病患者的关键安全评估（自杀风险）。",
+        "reason": "躯体危险信号覆盖较好，但心理危险信号缺失。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "询问了大便情况（鉴别IBS）、心慌手抖（鉴别躯体化障碍或甲亢等）、家族史。",
+        "reason": "通过多系统询问进行了初步鉴别。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "第6轮询问家族肿瘤史，第3、10轮询问既往胃镜史。",
+        "reason": "既往史和家族史询问清晰。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "第5、7轮询问了当前用药，但未询问过敏史及NSAIDs用药史。",
+        "reason": "用药史部分覆盖，过敏史缺失。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 1,
+        "evidence": "询问了睡眠和心情对症状的影响。",
+        "reason": "涉及了生活方式的一部分，但不够深入。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "询问了胃镜和幽门螺杆菌检查情况。",
+        "reason": "关键检查信息均已询问。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 4,
+      "evidence": "第8轮 医生：确实，没有呕吐和体重减轻是比较积极的信号。",
+      "reason": "医生能够识别患者的焦虑情绪，并利用检查结果中的积极信号进行安抚，沟通方式温和且具有针对性。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者在每一轮对话中都表达了对癌症或大病的极度担忧（如“会不会恶化成严重大问题”、“是不是长了肿瘤”、“会不会变癌症”）。",
+      "reason": "患者完美契合“焦虑担忧型”人格，反复寻求保证并表现出疑病倾向。"
+    },
+    "major_missed_items": [
+      "自伤、自杀意念的风险评估（针对焦虑抑郁病史）",
+      "非甾体抗炎药（NSAIDs）用药史",
+      "过敏史",
+      "具体的生活/工作压力源询问"
+    ],
+    "strengths": [
+      "对消化系统报警症状（体重、大便、呕吐）的排查非常系统",
+      "对既往诊断依据（是否做过胃镜）的核实非常严谨",
+      "沟通中体现了人文关怀，能针对患者的焦虑点给予解释和安抚"
+    ],
+    "weaknesses": [
+      "忽视了精神科病史中的自杀风险评估",
+      "未询问可能导致胃黏膜损伤的常用药物史",
+      "未询问药物过敏史"
+    ],
+    "judge_confidence": 0.95
+  }
+}

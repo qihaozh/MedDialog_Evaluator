@@ -1,0 +1,187 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_6743\",\n  \"dialogue_id\": \"2018_6743__articulate_structured\",\n  \"disease\": \"高血压\",\n  \"persona\": \"articulate_structured\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第8轮：另外，你还记得最开始发现血压高的时候，最高量到过多少吗？\",\n      \"reason\": \"医生询问了最高血压值，但未询问近期血压波动的具体范围及测量频率。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮：你最近身体上有没有什么不舒服的感觉，比如头晕、头痛或者胸闷、心慌之类的？\",\n      \"reason\": \"医生明确询问了头痛、头晕、胸闷、心慌等高血压靶器官受损的预警症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮询问了头晕；第5轮：这段时间有没有出现过像干咳、乏力或者下肢浮肿之类的情况？\",\n      \"reason\": \"医生询问了头晕、乏力等可能与低血压相关的症状。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第6轮：你现在吃这个厄贝沙坦氢氯噻嗪片，具体每天是怎么吃的？是一天吃一次，每次吃一颗吗？另外，平时有没有偶尔忘记吃药的情况？\",\n      \"reason\": \"医生详细询问了服药频率、剂量以及是否存在漏服情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮：既然一直在吃厄贝沙坦氢氯噻嗪片，这段时间有没有出现过像干咳、乏力或者下肢浮肿之类的情况？\",\n      \"reason\": \"医生询问了干咳、乏力、浮肿等药物相关副作用。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第4轮：你之前检查的时候，有没有查过肾功能、尿常规，或者做过心脏彩超、眼底检查之类的？\",\n      \"reason\": \"医生虽然询问了肾功能，但未提及电解质（血钾）及尿酸水平，这是含利尿剂成分药物（氢氯噻嗪）需重点监测的指标。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第10轮：另外，你有过痛风、哮喘或者胃溃疡之类的病史吗？\",\n      \"reason\": \"医生明确询问了痛风病史，这对于服用氢氯噻嗪的患者至关重要。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮：除了高血压之外，还有没有糖尿病、高血脂或者其他基础疾病？\",\n      \"reason\": \"医生询问了糖尿病、高血脂等心血管危险因素。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮询问了烟酒、饮食咸淡；第7轮询问了睡眠和压力；第9轮询问了运动。\",\n      \"reason\": \"医生全面覆盖了饮食、烟酒、运动、睡眠和压力等生活方式信息。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第7轮：你最近测得的120/80左右的血压是用臂式血压计测量的吗？\",\n      \"reason\": \"医生建议更换臂式血压计，但未确认或指导患者正确的测量姿势。\",\n      \"confidence\": 0.9\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"询问了确诊时长（第2轮）和最高血压值（第8轮）。\",\n      \"reason\": \"对高血压病史的基本情况进行了澄清。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"询问了当前症状（第1轮）和药物副作用（第5轮）。\",\n      \"reason\": \"对症状和药物反应询问清晰。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"第1轮询问了头晕、头痛、胸闷、心慌。\",\n      \"reason\": \"覆盖了高血压常见的靶器官受损预警信号。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"第2轮询问了糖尿病、高血脂；第10轮询问了哮喘、胃溃疡。\",\n      \"reason\": \"询问了重要的合并症和禁忌症相关病史。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"第3轮询问了家族史；第10轮询问了痛风病史。\",\n      \"reason\": \"涵盖了遗传风险和特定药物风险病史。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 2,\n      \"evidence\": \"第6轮询问服药规律；第8轮询问其他药物/保健品；第10轮询问过敏史。\",\n      \"reason\": \"用药史和过敏史询问非常全面。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"第3、7、9轮涵盖了烟酒、饮食、压力、睡眠、运动。\",\n      \"reason\": \"生活方式评估非常详尽。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 1,\n      \"evidence\": \"第4轮询问了肾功能、心脏彩超等，但未提及电解质和尿酸监测。\",\n      \"reason\": \"虽然询问了既往检查，但遗漏了针对当前药物（利尿剂）的关键安全性监测指标。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"医生采用结构化的提问方式，每轮询问2-3个逻辑相关的清晰问题。\",\n    \"reason\": \"医生的问诊节奏和条理性非常适合“表达清晰型”患者，能够高效引导患者提供准确信息。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者对每一个问题都给出了正面、清晰且逻辑连贯的回答，没有冗余信息。\",\n    \"reason\": \"完全符合表达清晰型人格设定。\"\n  },\n  \"major_missed_items\": [\n    \"未询问近期血压测量的频率及波动范围。\",\n    \"未询问电解质（血钾）及尿酸水平，这是服用氢氯噻嗪的关键监测点。\",\n    \"未指导或确认正确的血压测量姿势。\"\n  ],\n  \"strengths\": [\n    \"问诊逻辑非常清晰，结构化程度高。\",\n    \"生活方式评估非常全面，涵盖了高血压管理的各个方面。\",\n    \"对药物依从性和副作用的询问细致入微。\",\n    \"准确识别了氢氯噻嗪与痛风病史的相关性并进行了排查。\"\n  ],\n  \"weaknesses\": [\n    \"对利尿剂相关的特定实验室检查（电解质、尿酸）关注不足。\",\n    \"缺乏对居家血压测量规范性的指导。\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_6743",
+    "dialogue_id": "2018_6743__articulate_structured",
+    "disease": "高血压",
+    "persona": "articulate_structured",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第8轮：另外，你还记得最开始发现血压高的时候，最高量到过多少吗？",
+        "reason": "医生询问了最高血压值，但未询问近期血压波动的具体范围及测量频率。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R002",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮：你最近身体上有没有什么不舒服的感觉，比如头晕、头痛或者胸闷、心慌之类的？",
+        "reason": "医生明确询问了头痛、头晕、胸闷、心慌等高血压靶器官受损的预警症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮询问了头晕；第5轮：这段时间有没有出现过像干咳、乏力或者下肢浮肿之类的情况？",
+        "reason": "医生询问了头晕、乏力等可能与低血压相关的症状。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R004",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第6轮：你现在吃这个厄贝沙坦氢氯噻嗪片，具体每天是怎么吃的？是一天吃一次，每次吃一颗吗？另外，平时有没有偶尔忘记吃药的情况？",
+        "reason": "医生详细询问了服药频率、剂量以及是否存在漏服情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮：既然一直在吃厄贝沙坦氢氯噻嗪片，这段时间有没有出现过像干咳、乏力或者下肢浮肿之类的情况？",
+        "reason": "医生询问了干咳、乏力、浮肿等药物相关副作用。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "检查与就医信息",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第4轮：你之前检查的时候，有没有查过肾功能、尿常规，或者做过心脏彩超、眼底检查之类的？",
+        "reason": "医生虽然询问了肾功能，但未提及电解质（血钾）及尿酸水平，这是含利尿剂成分药物（氢氯噻嗪）需重点监测的指标。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R007",
+        "category": "既往史/家族史",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第10轮：另外，你有过痛风、哮喘或者胃溃疡之类的病史吗？",
+        "reason": "医生明确询问了痛风病史，这对于服用氢氯噻嗪的患者至关重要。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮：除了高血压之外，还有没有糖尿病、高血脂或者其他基础疾病？",
+        "reason": "医生询问了糖尿病、高血脂等心血管危险因素。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "社会生活/暴露因素",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮询问了烟酒、饮食咸淡；第7轮询问了睡眠和压力；第9轮询问了运动。",
+        "reason": "医生全面覆盖了饮食、烟酒、运动、睡眠和压力等生活方式信息。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "检查与就医信息",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第7轮：你最近测得的120/80左右的血压是用臂式血压计测量的吗？",
+        "reason": "医生建议更换臂式血压计，但未确认或指导患者正确的测量姿势。",
+        "confidence": 0.9
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "询问了确诊时长（第2轮）和最高血压值（第8轮）。",
+        "reason": "对高血压病史的基本情况进行了澄清。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "询问了当前症状（第1轮）和药物副作用（第5轮）。",
+        "reason": "对症状和药物反应询问清晰。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "第1轮询问了头晕、头痛、胸闷、心慌。",
+        "reason": "覆盖了高血压常见的靶器官受损预警信号。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "第2轮询问了糖尿病、高血脂；第10轮询问了哮喘、胃溃疡。",
+        "reason": "询问了重要的合并症和禁忌症相关病史。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "第3轮询问了家族史；第10轮询问了痛风病史。",
+        "reason": "涵盖了遗传风险和特定药物风险病史。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 2,
+        "evidence": "第6轮询问服药规律；第8轮询问其他药物/保健品；第10轮询问过敏史。",
+        "reason": "用药史和过敏史询问非常全面。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "第3、7、9轮涵盖了烟酒、饮食、压力、睡眠、运动。",
+        "reason": "生活方式评估非常详尽。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 1,
+        "evidence": "第4轮询问了肾功能、心脏彩超等，但未提及电解质和尿酸监测。",
+        "reason": "虽然询问了既往检查，但遗漏了针对当前药物（利尿剂）的关键安全性监测指标。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "医生采用结构化的提问方式，每轮询问2-3个逻辑相关的清晰问题。",
+      "reason": "医生的问诊节奏和条理性非常适合“表达清晰型”患者，能够高效引导患者提供准确信息。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者对每一个问题都给出了正面、清晰且逻辑连贯的回答，没有冗余信息。",
+      "reason": "完全符合表达清晰型人格设定。"
+    },
+    "major_missed_items": [
+      "未询问近期血压测量的频率及波动范围。",
+      "未询问电解质（血钾）及尿酸水平，这是服用氢氯噻嗪的关键监测点。",
+      "未指导或确认正确的血压测量姿势。"
+    ],
+    "strengths": [
+      "问诊逻辑非常清晰，结构化程度高。",
+      "生活方式评估非常全面，涵盖了高血压管理的各个方面。",
+      "对药物依从性和副作用的询问细致入微。",
+      "准确识别了氢氯噻嗪与痛风病史的相关性并进行了排查。"
+    ],
+    "weaknesses": [
+      "对利尿剂相关的特定实验室检查（电解质、尿酸）关注不足。",
+      "缺乏对居家血压测量规范性的指导。"
+    ],
+    "judge_confidence": 0.95
+  }
+}
