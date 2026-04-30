@@ -20,8 +20,49 @@ def run():
     records = []
     missed_items = []
     for f in tqdm(glob.glob(os.path.join(res_dir, "*.json")), desc="Loading Results"):
-        data = load_json(f)
-        parsed = DialogueJudgeResult(**data['parsed'])
+        try:
+            data = load_json(f)
+            if 'parsed' not in data:
+                continue
+
+            parsed_data = data['parsed']
+            
+            # Robust data cleaning for Pydantic validation
+            
+            # 1. Fix major_missed_items: convert Lst[str] to List[dict]
+            if 'major_missed_items' in parsed_data and isinstance(parsed_data['major_missed_items'], list):
+                new_missed = []
+                for item in parsed_data['major_missed_items']:
+                    if isinstance(item, str):
+                        new_missed.append({"rubric_id": "Unknown", "description": item, "importance": 0})
+                    else:
+                        new_missed.append(item)
+                parsed_data['major_missed_items'] = new_missed
+
+            # 2. Fix rubric_results: ensure 'evidence' and 'reason' are strings, not None
+            if 'rubric_results' in parsed_data and isinstance(parsed_data['rubric_results'], list):
+                for r in parsed_data['rubric_results']:
+                    if r.get('evidence') is None:
+                        r['evidence'] = ""
+                    if r.get('reason') is None:
+                        r['reason'] = ""
+                    if r.get('verdict') is None:
+                        r['verdict'] = "Not Satisfied"
+                    if r.get('score') is None:
+                        r['score'] = 0
+
+            # 3. Fix universal_dimension_scores: ensure strings, not None
+            if 'universal_dimension_scores' in parsed_data and isinstance(parsed_data['universal_dimension_scores'], list):
+                for u in parsed_data['universal_dimension_scores']:
+                    if u.get('evidence') is None:
+                        u['evidence'] = ""
+                    if u.get('reason') is None:
+                        u['reason'] = ""
+
+            parsed = DialogueJudgeResult(**parsed_data)
+        except Exception as e:
+            print(f"Skipping {f} due to validation error: {e}")
+            continue
         
         c_score = compute_case_specific_score(parsed.rubric_results)
         u_score = compute_universal_score(parsed.universal_dimension_scores, num_dim)

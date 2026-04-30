@@ -13,10 +13,15 @@ class LLMClient:
         self.model = config.get("model", "gpt-3.5-turbo")
         self.temperature = config.get("temperature", 0.0)
         self.max_tokens = config.get("max_tokens", 4096)
+        self.timeout = config.get("timeout", 120)
         
-        self.client = OpenAI(api_key=self.api_key, base_url=self.base_url)
+        self.client = OpenAI(
+            api_key=self.api_key, 
+            base_url=self.base_url,
+            timeout=self.timeout
+        )
     
-    @retry(wait=wait_exponential(multiplier=1, min=2, max=10), stop=stop_after_attempt(3))
+    @retry(wait=wait_exponential(multiplier=1, min=4, max=20), stop=stop_after_attempt(5))
     def call_llm(self, prompt: str) -> str:
         response = self.client.chat.completions.create(
             model=self.model,
