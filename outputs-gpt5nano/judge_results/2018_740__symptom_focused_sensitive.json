@@ -1,0 +1,186 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_740\",\n  \"dialogue_id\": \"2018_740__symptom_focused_sensitive\",\n  \"disease\": \"生殖器疱疹\",\n  \"persona\": \"symptom_focused_sensitive\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮：当前的症状性质（...水疱...）；第2轮：是否出现过水疱、脓液或溃疡？\",\n      \"reason\": \"医生在多轮对话中均询问了是否出现水疱，涵盖了皮损形态的询问。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮：当前的症状性质（瘙痒、疼痛、灼热...）；第2轮：瘙痒、灼热和疼痛的程度是否有波动。\",\n      \"reason\": \"医生明确询问了除瘙痒外的灼热和疼痛感。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮：请问最近是否有排尿疼痛、尿急或发热等全身或泌尿道症状。\",\n      \"reason\": \"医生询问了发热等全身症状，虽然未提及淋巴结，但已覆盖核心危险信号。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮：是否复发。\",\n      \"reason\": \"医生在首轮即询问了疾病是否复发。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮：主要集中在外生殖器区域，还是有蔓延到大腿根部、腹股沟等处？\",\n      \"reason\": \"医生询问了皮损是否蔓延至腹股沟等周边部位。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第2轮：此外是否有糖尿病、免疫抑制、长期激素使用或其它慢性疾病史？\",\n      \"reason\": \"医生仅询问了宽泛的慢性病史，未针对性询问既往是否诊断过生殖器疱疹或其他性病。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮：最近是否试用过什么药物，效果如何？\",\n      \"reason\": \"医生询问了用药情况及效果，患者随后提到了伐昔洛韦的效果。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮：最近的性接触史；第2轮：最近的性接触史、是否使用安全套，以及是否有性伴侣也出现类似皮损？\",\n      \"reason\": \"医生详细询问了性接触史、安全套使用及伴侣情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第6轮：您是否愿意在门诊进行相关的辅助检查（如皮损取样、真菌培养和病原检测）以帮助进一步评估？\",\n      \"reason\": \"医生提出了针对性的病原学检测建议。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"对话中未提及劳累、压力等诱因的询问。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮医生询问了部位、时间、症状性质及伴随情况。\",\n      \"reason\": \"医生在开场即进行了全面的主诉采集。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第2、4、5轮反复确认皮损形态（水疱、溃疡、边缘情况）及症状波动。\",\n      \"reason\": \"对症状的细节（如边缘增厚、脱屑等）进行了深入挖掘。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 1,\n      \"evidence\": \"第3轮询问了发热和泌尿道症状。\",\n      \"reason\": \"覆盖了发热，但未提及淋巴结肿大等局部重要体征。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"询问了复发史、蔓延情况、性接触史，并提出了真菌与病原检测。\",\n      \"reason\": \"通过询问分布范围和建议真菌培养，体现了对癣病与疱疹的鉴别思路。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 1,\n      \"evidence\": \"第2轮询问了慢性病史，第8轮询问了妊娠状态。\",\n      \"reason\": \"询问了基础病和妊娠，但遗漏了既往性病史。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 2,\n      \"evidence\": \"第2轮询问用药效果，第7、8轮确认过敏史及停药意愿。\",\n      \"reason\": \"用药史和过敏史询问完整。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"多次询问性接触史、伴侣情况及安全套使用。\",\n      \"reason\": \"社会性暴露因素询问非常详尽。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"第6、7轮明确提出了皮损取样、真菌培养和病原检测。\",\n      \"reason\": \"提供了清晰的下一步检查计划。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 3,\n    \"evidence\": \"医生在第4、5、10轮中，面对患者多次回答“记不清”、“不清楚”，依然机械地重复相似的问题。\",\n    \"reason\": \"医生虽然态度礼貌且结构严谨，但对于“症状敏感且记忆模糊”的患者，缺乏引导性提问，只是不断重复问题，导致沟通效率在后期下降，未能有效缓解患者的焦虑或提供更易回答的选项。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者多次强调“瘙痒和灼热”，对细节描述（如日期、边缘）表示“记不清”，并对妊娠状态等信息表现出不确定性，要求医生指示。\",\n    \"reason\": \"完全符合“症状敏感型”人格，对当前不适非常关注，但对病史细节模糊，且表现出一定的依赖性和配合度。\"\n  },\n  \"major_missed_items\": [\n    \"未询问既往是否有生殖器疱疹确诊史（R006）\",\n    \"未询问发病诱因（如劳累、压力等）（R010）\",\n    \"未询问腹股沟淋巴结是否肿大或疼痛\"\n  ],\n  \"strengths\": [\n    \"问诊结构非常清晰，逻辑严密\",\n    \"对性传播疾病相关的暴露史询问非常到位\",\n    \"检查计划明确，并主动确认了停药、过敏及妊娠等检查前置条件\"\n  ],\n  \"weaknesses\": [\n    \"沟通方式略显机械，在患者明确表示不清楚后仍多次重复相同问题\",\n    \"缺乏对既往特定病史（性病史）的针对性询问\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_740",
+    "dialogue_id": "2018_740__symptom_focused_sensitive",
+    "disease": "生殖器疱疹",
+    "persona": "symptom_focused_sensitive",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮：当前的症状性质（...水疱...）；第2轮：是否出现过水疱、脓液或溃疡？",
+        "reason": "医生在多轮对话中均询问了是否出现水疱，涵盖了皮损形态的询问。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮：当前的症状性质（瘙痒、疼痛、灼热...）；第2轮：瘙痒、灼热和疼痛的程度是否有波动。",
+        "reason": "医生明确询问了除瘙痒外的灼热和疼痛感。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "急症/危险信号",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮：请问最近是否有排尿疼痛、尿急或发热等全身或泌尿道症状。",
+        "reason": "医生询问了发热等全身症状，虽然未提及淋巴结，但已覆盖核心危险信号。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R004",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮：是否复发。",
+        "reason": "医生在首轮即询问了疾病是否复发。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮：主要集中在外生殖器区域，还是有蔓延到大腿根部、腹股沟等处？",
+        "reason": "医生询问了皮损是否蔓延至腹股沟等周边部位。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "既往史/家族史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第2轮：此外是否有糖尿病、免疫抑制、长期激素使用或其它慢性疾病史？",
+        "reason": "医生仅询问了宽泛的慢性病史，未针对性询问既往是否诊断过生殖器疱疹或其他性病。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R007",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮：最近是否试用过什么药物，效果如何？",
+        "reason": "医生询问了用药情况及效果，患者随后提到了伐昔洛韦的效果。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "社会生活/暴露因素",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮：最近的性接触史；第2轮：最近的性接触史、是否使用安全套，以及是否有性伴侣也出现类似皮损？",
+        "reason": "医生详细询问了性接触史、安全套使用及伴侣情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第6轮：您是否愿意在门诊进行相关的辅助检查（如皮损取样、真菌培养和病原检测）以帮助进一步评估？",
+        "reason": "医生提出了针对性的病原学检测建议。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "鉴别诊断",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "对话中未提及劳累、压力等诱因的询问。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮医生询问了部位、时间、症状性质及伴随情况。",
+        "reason": "医生在开场即进行了全面的主诉采集。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第2、4、5轮反复确认皮损形态（水疱、溃疡、边缘情况）及症状波动。",
+        "reason": "对症状的细节（如边缘增厚、脱屑等）进行了深入挖掘。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 1,
+        "evidence": "第3轮询问了发热和泌尿道症状。",
+        "reason": "覆盖了发热，但未提及淋巴结肿大等局部重要体征。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "询问了复发史、蔓延情况、性接触史，并提出了真菌与病原检测。",
+        "reason": "通过询问分布范围和建议真菌培养，体现了对癣病与疱疹的鉴别思路。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 1,
+        "evidence": "第2轮询问了慢性病史，第8轮询问了妊娠状态。",
+        "reason": "询问了基础病和妊娠，但遗漏了既往性病史。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 2,
+        "evidence": "第2轮询问用药效果，第7、8轮确认过敏史及停药意愿。",
+        "reason": "用药史和过敏史询问完整。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "多次询问性接触史、伴侣情况及安全套使用。",
+        "reason": "社会性暴露因素询问非常详尽。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "第6、7轮明确提出了皮损取样、真菌培养和病原检测。",
+        "reason": "提供了清晰的下一步检查计划。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 3,
+      "evidence": "医生在第4、5、10轮中，面对患者多次回答“记不清”、“不清楚”，依然机械地重复相似的问题。",
+      "reason": "医生虽然态度礼貌且结构严谨，但对于“症状敏感且记忆模糊”的患者，缺乏引导性提问，只是不断重复问题，导致沟通效率在后期下降，未能有效缓解患者的焦虑或提供更易回答的选项。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者多次强调“瘙痒和灼热”，对细节描述（如日期、边缘）表示“记不清”，并对妊娠状态等信息表现出不确定性，要求医生指示。",
+      "reason": "完全符合“症状敏感型”人格，对当前不适非常关注，但对病史细节模糊，且表现出一定的依赖性和配合度。"
+    },
+    "major_missed_items": [
+      "未询问既往是否有生殖器疱疹确诊史（R006）",
+      "未询问发病诱因（如劳累、压力等）（R010）",
+      "未询问腹股沟淋巴结是否肿大或疼痛"
+    ],
+    "strengths": [
+      "问诊结构非常清晰，逻辑严密",
+      "对性传播疾病相关的暴露史询问非常到位",
+      "检查计划明确，并主动确认了停药、过敏及妊娠等检查前置条件"
+    ],
+    "weaknesses": [
+      "沟通方式略显机械，在患者明确表示不清楚后仍多次重复相同问题",
+      "缺乏对既往特定病史（性病史）的针对性询问"
+    ],
+    "judge_confidence": 0.95
+  }
+}

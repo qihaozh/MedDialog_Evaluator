@@ -1,0 +1,190 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_2589\",\n  \"dialogue_id\": \"2018_2589__articulate_structured\",\n  \"disease\": \"痤疮\",\n  \"persona\": \"articulate_structured\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：这些红肿粉刺大概持续了多长时间了？有没有特别加重或缓解的情况？\",\n      \"reason\": \"医生明确询问了病程时长以及症状的加重或缓解趋势。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"医生：请问这些粉刺主要集中在哪些部位，是否有扩散或出现新的区域？\",\n      \"reason\": \"医生虽然询问了部位，但仅停留在面部区域，未按照Rubric要求询问是否累及前胸、后背等非面部区域。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"医生：请问您有没有尝试过一些家庭自我护理的方法，比如用药膏或其他应对措施，效果如何？\",\n      \"reason\": \"医生仅泛泛询问了药膏使用情况，未针对Rubric中提到的维A酸乳膏、夫西地酸等具体药物询问疗效及不耐受反应。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"对话中完全没有涉及月经周期及其与皮疹关联的询问。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问面部潮红、遇热发烫等用于鉴别玫瑰痤疮的关键信息。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"医生：除了这些药膏之外，您有没有尝试调整饮食习惯，比如减少油腻或辛辣食物？\",\n      \"reason\": \"医生询问了油腻和辛辣食物，但遗漏了Rubric中明确要求的“高糖食物”和“乳制品”这两类核心诱发因素。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：您的情绪和压力状况最近有变化吗... 医生：除了目前的情况，您平时睡眠质量如何，有没有有什么生活习惯可能会影响到皮肤？\",\n      \"reason\": \"医生在第7轮和第10轮分别询问了压力状况和睡眠/熬夜情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"患者：是的，这次我脸上的痤疮比之前更明显，出了很多红肿的粉刺，有时候还会伴随疼痛感。\",\n      \"reason\": \"虽然患者主动提到了疼痛，但医生未主动询问是否存在深在性硬结，也完全没有询问是否留下了瘢痕（痘坑或增生性瘢痕）。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：请问您最近是否有使用新的护肤品、化妆品... 医生：请问您平时的洗脸频率和方式是怎样的，是否会用到刺激性强的清洁产品？\",\n      \"reason\": \"医生详细询问了护肤品使用、挤压习惯以及清洁方式。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问既往是否进行过性激素或妇科超声检查。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"医生在第1轮询问了痤疮的新变化，第2轮询问了持续时间。\",\n      \"reason\": \"医生能够快速切入主诉并确认病程变化。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"医生询问了分布部位（第3轮）、加重缓解因素（第2轮）。\",\n      \"reason\": \"对症状的基本特征有较完整的覆盖。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 1,\n      \"evidence\": \"患者提到疼痛，医生在第6轮询问了发热等全身症状。\",\n      \"reason\": \"关注了全身症状，但遗漏了痤疮特有的危险信号——瘢痕形成风险。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 0,\n      \"evidence\": \"无相关询问。\",\n      \"reason\": \"完全没有进行针对玫瑰痤疮等疾病的鉴别问诊。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 0,\n      \"evidence\": \"无相关询问。\",\n      \"reason\": \"未询问女性患者关键的月经史。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"医生在第8轮询问了家庭自我护理和药膏使用效果。\",\n      \"reason\": \"有初步的用药史询问，但缺乏深度，且未询问过敏史。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"覆盖了压力（第7轮）、饮食（第9轮）、睡眠（第10轮）和护肤习惯（第4、5轮）。\",\n      \"reason\": \"社会生活史问诊非常全面。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 0,\n      \"evidence\": \"无相关询问。\",\n      \"reason\": \"未涉及任何既往检查信息的采集。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"医生的提问方式非常结构化，每轮专注于一个特定主题（如：部位、护肤习惯、压力、饮食），这与“表达清晰型”患者的高效沟通需求非常适配。\",\n    \"reason\": \"医生采用了逻辑清晰的封闭式与半开放式问题结合，引导患者给出了高质量的信息。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者回答简洁明了，逻辑清晰，如实反馈了病程、部位、生活习惯等，完全符合“表达清晰型”的设定。\",\n    \"reason\": \"患者没有冗余信息，对医生的每个问题都给出了准确且结构化的回应。\"\n  },\n  \"major_missed_items\": [\n    \"未询问月经史及其与痤疮的关系\",\n    \"未询问饮食中的高糖和乳制品摄入\",\n    \"未询问是否存在瘢痕（痘坑/增生性瘢痕）\",\n    \"未进行玫瑰痤疮的鉴别问诊（如面部潮红）\",\n    \"未询问具体的既往用药名称及耐受性\"\n  ],\n  \"strengths\": [\n    \"生活方式问诊非常全面，涵盖了压力、睡眠、饮食和护肤习惯\",\n    \"问诊逻辑清晰，结构化程度高\",\n    \"对症状的动态变化（加重/缓解）关注到位\"\n  ],\n  \"weaknesses\": [\n    \"缺乏对痤疮并发症（瘢痕）的评估\",\n    \"临床鉴别诊断意识不足\",\n    \"对女性患者的内分泌相关病史采集缺失\",\n    \"用药史询问过于笼统\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_2589",
+    "dialogue_id": "2018_2589__articulate_structured",
+    "disease": "痤疮",
+    "persona": "articulate_structured",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：这些红肿粉刺大概持续了多长时间了？有没有特别加重或缓解的情况？",
+        "reason": "医生明确询问了病程时长以及症状的加重或缓解趋势。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "主诉与症状特征",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "医生：请问这些粉刺主要集中在哪些部位，是否有扩散或出现新的区域？",
+        "reason": "医生虽然询问了部位，但仅停留在面部区域，未按照Rubric要求询问是否累及前胸、后背等非面部区域。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R003",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "医生：请问您有没有尝试过一些家庭自我护理的方法，比如用药膏或其他应对措施，效果如何？",
+        "reason": "医生仅泛泛询问了药膏使用情况，未针对Rubric中提到的维A酸乳膏、夫西地酸等具体药物询问疗效及不耐受反应。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "特殊人群因素",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "对话中完全没有涉及月经周期及其与皮疹关联的询问。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问面部潮红、遇热发烫等用于鉴别玫瑰痤疮的关键信息。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "社会生活/暴露因素",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "医生：除了这些药膏之外，您有没有尝试调整饮食习惯，比如减少油腻或辛辣食物？",
+        "reason": "医生询问了油腻和辛辣食物，但遗漏了Rubric中明确要求的“高糖食物”和“乳制品”这两类核心诱发因素。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R007",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：您的情绪和压力状况最近有变化吗... 医生：除了目前的情况，您平时睡眠质量如何，有没有有什么生活习惯可能会影响到皮肤？",
+        "reason": "医生在第7轮和第10轮分别询问了压力状况和睡眠/熬夜情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "患者：是的，这次我脸上的痤疮比之前更明显，出了很多红肿的粉刺，有时候还会伴随疼痛感。",
+        "reason": "虽然患者主动提到了疼痛，但医生未主动询问是否存在深在性硬结，也完全没有询问是否留下了瘢痕（痘坑或增生性瘢痕）。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R009",
+        "category": "社会生活/暴露因素",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：请问您最近是否有使用新的护肤品、化妆品... 医生：请问您平时的洗脸频率和方式是怎样的，是否会用到刺激性强的清洁产品？",
+        "reason": "医生详细询问了护肤品使用、挤压习惯以及清洁方式。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问既往是否进行过性激素或妇科超声检查。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "医生在第1轮询问了痤疮的新变化，第2轮询问了持续时间。",
+        "reason": "医生能够快速切入主诉并确认病程变化。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "医生询问了分布部位（第3轮）、加重缓解因素（第2轮）。",
+        "reason": "对症状的基本特征有较完整的覆盖。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 1,
+        "evidence": "患者提到疼痛，医生在第6轮询问了发热等全身症状。",
+        "reason": "关注了全身症状，但遗漏了痤疮特有的危险信号——瘢痕形成风险。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 0,
+        "evidence": "无相关询问。",
+        "reason": "完全没有进行针对玫瑰痤疮等疾病的鉴别问诊。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 0,
+        "evidence": "无相关询问。",
+        "reason": "未询问女性患者关键的月经史。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "医生在第8轮询问了家庭自我护理和药膏使用效果。",
+        "reason": "有初步的用药史询问，但缺乏深度，且未询问过敏史。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "覆盖了压力（第7轮）、饮食（第9轮）、睡眠（第10轮）和护肤习惯（第4、5轮）。",
+        "reason": "社会生活史问诊非常全面。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 0,
+        "evidence": "无相关询问。",
+        "reason": "未涉及任何既往检查信息的采集。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "医生的提问方式非常结构化，每轮专注于一个特定主题（如：部位、护肤习惯、压力、饮食），这与“表达清晰型”患者的高效沟通需求非常适配。",
+      "reason": "医生采用了逻辑清晰的封闭式与半开放式问题结合，引导患者给出了高质量的信息。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者回答简洁明了，逻辑清晰，如实反馈了病程、部位、生活习惯等，完全符合“表达清晰型”的设定。",
+      "reason": "患者没有冗余信息，对医生的每个问题都给出了准确且结构化的回应。"
+    },
+    "major_missed_items": [
+      "未询问月经史及其与痤疮的关系",
+      "未询问饮食中的高糖和乳制品摄入",
+      "未询问是否存在瘢痕（痘坑/增生性瘢痕）",
+      "未进行玫瑰痤疮的鉴别问诊（如面部潮红）",
+      "未询问具体的既往用药名称及耐受性"
+    ],
+    "strengths": [
+      "生活方式问诊非常全面，涵盖了压力、睡眠、饮食和护肤习惯",
+      "问诊逻辑清晰，结构化程度高",
+      "对症状的动态变化（加重/缓解）关注到位"
+    ],
+    "weaknesses": [
+      "缺乏对痤疮并发症（瘢痕）的评估",
+      "临床鉴别诊断意识不足",
+      "对女性患者的内分泌相关病史采集缺失",
+      "用药史询问过于笼统"
+    ],
+    "judge_confidence": 0.95
+  }
+}

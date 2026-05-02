@@ -1,0 +1,187 @@
+{
+  "raw_response": "```json\n{\n  \"case_id\": \"2018_717\",\n  \"dialogue_id\": \"2018_717__poor_timeline_memory\",\n  \"disease\": \"肛裂\",\n  \"persona\": \"poor_timeline_memory\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问：主要疼痛出现在排便时还是持续性；第2轮询问：排便后疼痛是持续还是有缓解。\",\n      \"reason\": \"医生明确询问了疼痛与排便的时间关系，试图确认周期性疼痛特征。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第1、2、3轮医生均只询问了“是否伴随便血”或“是否伴随出血”。\",\n      \"reason\": \"医生仅询问了出血的有无，未询问出血的具体特征（如颜色是否鲜红、滴血还是纸擦带血、与粪便的关系）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮医生询问：是否出现发热、肛周肿痛；第7轮询问：肛门周围肿痛。\",\n      \"reason\": \"医生询问了发热和局部肿痛，覆盖了感染性急症的筛查。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"整个对话中未出现关于“肿物脱出”或“内痔脱出”的询问。\",\n      \"reason\": \"医生完全遗漏了对肛门肿物脱出及回纳情况的询问，不利于与内痔鉴别。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮询问：体重下降；第5轮询问：过去是否有长期便秘、排便困难或腹泻史；第7轮询问：排便习惯是否有明显变化。\",\n      \"reason\": \"医生询问了排便习惯改变和消瘦等高危信号。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮询问：症状是何时开始的；第3轮询问：这次发作大概持续多久。\",\n      \"reason\": \"医生询问了病程时长，有助于判断急性或慢性。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"患者多次提到正在使用麻仁润肠丸和苯扎氯铵溶液，但医生未询问疗效或不良反应。\",\n      \"reason\": \"医生未对患者正在使用的药物进行疗效评估或副作用询问。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第8轮医生询问：对任何药物（如止痛药、NSAIDs、抗生素或局部药物）是否有过敏史？\",\n      \"reason\": \"医生明确询问了药物过敏史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮医生询问：平时的饮食纤维摄入、每天水分摄入量和运动情况。\",\n      \"reason\": \"医生询问了饮食和生活习惯等诱发因素。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第8轮医生询问：过去是否有肛肠相关的检查史。\",\n      \"reason\": \"医生询问了既往检查情况。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮医生询问了症状开始时间、疼痛性质、程度及与排便的关系。\",\n      \"reason\": \"医生在首轮即对主诉进行了较为全面的初步澄清。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 1,\n      \"evidence\": \"医生询问了疼痛的周期性，但未深入询问便血的具体特征。\",\n      \"reason\": \"对疼痛特征把握较好，但对便血这一重要症状的描述性采集不足。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"询问了发热、消瘦、肛周肿痛等症状。\",\n      \"reason\": \"覆盖了感染和恶性病变的常见危险信号。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"询问了排便习惯改变，但未询问肿物脱出。\",\n      \"reason\": \"虽然考虑了肠道系统性疾病，但对肛周常见病（如痔疮）的鉴别问诊不完整。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"第6轮询问了慢性病史、长期用药史及手术史。\",\n      \"reason\": \"病史采集较为系统全面。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"询问了过敏史，但未评估当前用药的疗效。\",\n      \"reason\": \"过敏史询问到位，但对现有治疗方案的反馈关注不足。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"询问了饮食、饮水、运动及烟酒习惯。\",\n      \"reason\": \"生活方式相关因素采集完整。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"询问了既往检查史，并主动提出并解释了肛门指诊。\",\n      \"reason\": \"检查信息采集完整，且有良好的检查前沟通。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 2,\n    \"evidence\": \"医生在每一轮都抛出大量并列问题（如第1轮包含约8个问题，第3轮包含约7个问题）。\",\n    \"reason\": \"面对“时间线模糊型”且表达不确定的患者，医生依然采用“轰炸式”提问，每轮问题过多，没有根据患者“记不清”的反馈调整提问策略（如拆分问题或提供参照物），沟通效率较低。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者在10轮对话中反复使用“记不清”、“没注意”、“不清楚”、“未被告知”等词汇。\",\n    \"reason\": \"患者完美履行了“时间线模糊型”的人格设定，对细节表现出极高的不确定性。\"\n  },\n  \"major_missed_items\": [\n    \"未询问便血的具体特征（颜色、方式、与粪便关系）\",\n    \"未询问是否有肛门肿物脱出\",\n    \"未评估当前使用药物（麻仁润肠丸等）的疗效和副作用\"\n  ],\n  \"strengths\": [\n    \"问诊结构完整，覆盖了从主诉到既往史、生活习惯的多个维度\",\n    \"危险信号筛查意识强，询问了发热和消瘦\",\n    \"检查前沟通到位，对指诊流程有讲解意向\"\n  ],\n  \"weaknesses\": [\n    \"提问方式过于密集，不适合记忆力或认知模糊的患者\",\n    \"对便血和肿物脱出等关键鉴别症状的细节采集缺失\",\n    \"对患者已提供的用药信息缺乏进一步的疗效追踪\"\n  ],\n  \"judge_confidence\": 0.95\n}\n```",
+  "parsed": {
+    "case_id": "2018_717",
+    "dialogue_id": "2018_717__poor_timeline_memory",
+    "disease": "肛裂",
+    "persona": "poor_timeline_memory",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问：主要疼痛出现在排便时还是持续性；第2轮询问：排便后疼痛是持续还是有缓解。",
+        "reason": "医生明确询问了疼痛与排便的时间关系，试图确认周期性疼痛特征。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第1、2、3轮医生均只询问了“是否伴随便血”或“是否伴随出血”。",
+        "reason": "医生仅询问了出血的有无，未询问出血的具体特征（如颜色是否鲜红、滴血还是纸擦带血、与粪便的关系）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮医生询问：是否出现发热、肛周肿痛；第7轮询问：肛门周围肿痛。",
+        "reason": "医生询问了发热和局部肿痛，覆盖了感染性急症的筛查。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "整个对话中未出现关于“肿物脱出”或“内痔脱出”的询问。",
+        "reason": "医生完全遗漏了对肛门肿物脱出及回纳情况的询问，不利于与内痔鉴别。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "鉴别诊断",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮询问：体重下降；第5轮询问：过去是否有长期便秘、排便困难或腹泻史；第7轮询问：排便习惯是否有明显变化。",
+        "reason": "医生询问了排便习惯改变和消瘦等高危信号。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮询问：症状是何时开始的；第3轮询问：这次发作大概持续多久。",
+        "reason": "医生询问了病程时长，有助于判断急性或慢性。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "患者多次提到正在使用麻仁润肠丸和苯扎氯铵溶液，但医生未询问疗效或不良反应。",
+        "reason": "医生未对患者正在使用的药物进行疗效评估或副作用询问。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第8轮医生询问：对任何药物（如止痛药、NSAIDs、抗生素或局部药物）是否有过敏史？",
+        "reason": "医生明确询问了药物过敏史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "社会生活/暴露因素",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮医生询问：平时的饮食纤维摄入、每天水分摄入量和运动情况。",
+        "reason": "医生询问了饮食和生活习惯等诱发因素。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "检查与就医信息",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第8轮医生询问：过去是否有肛肠相关的检查史。",
+        "reason": "医生询问了既往检查情况。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮医生询问了症状开始时间、疼痛性质、程度及与排便的关系。",
+        "reason": "医生在首轮即对主诉进行了较为全面的初步澄清。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 1,
+        "evidence": "医生询问了疼痛的周期性，但未深入询问便血的具体特征。",
+        "reason": "对疼痛特征把握较好，但对便血这一重要症状的描述性采集不足。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "询问了发热、消瘦、肛周肿痛等症状。",
+        "reason": "覆盖了感染和恶性病变的常见危险信号。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "询问了排便习惯改变，但未询问肿物脱出。",
+        "reason": "虽然考虑了肠道系统性疾病，但对肛周常见病（如痔疮）的鉴别问诊不完整。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "第6轮询问了慢性病史、长期用药史及手术史。",
+        "reason": "病史采集较为系统全面。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "询问了过敏史，但未评估当前用药的疗效。",
+        "reason": "过敏史询问到位，但对现有治疗方案的反馈关注不足。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "询问了饮食、饮水、运动及烟酒习惯。",
+        "reason": "生活方式相关因素采集完整。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "询问了既往检查史，并主动提出并解释了肛门指诊。",
+        "reason": "检查信息采集完整，且有良好的检查前沟通。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 2,
+      "evidence": "医生在每一轮都抛出大量并列问题（如第1轮包含约8个问题，第3轮包含约7个问题）。",
+      "reason": "面对“时间线模糊型”且表达不确定的患者，医生依然采用“轰炸式”提问，每轮问题过多，没有根据患者“记不清”的反馈调整提问策略（如拆分问题或提供参照物），沟通效率较低。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者在10轮对话中反复使用“记不清”、“没注意”、“不清楚”、“未被告知”等词汇。",
+      "reason": "患者完美履行了“时间线模糊型”的人格设定，对细节表现出极高的不确定性。"
+    },
+    "major_missed_items": [
+      "未询问便血的具体特征（颜色、方式、与粪便关系）",
+      "未询问是否有肛门肿物脱出",
+      "未评估当前使用药物（麻仁润肠丸等）的疗效和副作用"
+    ],
+    "strengths": [
+      "问诊结构完整，覆盖了从主诉到既往史、生活习惯的多个维度",
+      "危险信号筛查意识强，询问了发热和消瘦",
+      "检查前沟通到位，对指诊流程有讲解意向"
+    ],
+    "weaknesses": [
+      "提问方式过于密集，不适合记忆力或认知模糊的患者",
+      "对便血和肿物脱出等关键鉴别症状的细节采集缺失",
+      "对患者已提供的用药信息缺乏进一步的疗效追踪"
+    ],
+    "judge_confidence": 0.95
+  }
+}

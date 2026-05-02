@@ -11,7 +11,8 @@ def process_dialogue(d, config, client, out_dir, err_path):
     if os.path.exists(out_path) and not config['judge'].get('overwrite', False):
         return "skipped"
         
-    rubrics_path = os.path.join(config['output_dir'], 'rubrics', f"{d.case_id}.json")
+    # 从配置中读取独立的 rubric_dir
+    rubrics_path = os.path.join(config.get('rubric_dir', 'outputs/rubrics'), f"{d.case_id}.json")
     if not os.path.exists(rubrics_path):
         return f"fail: Rubrics not found for {d.case_id}"
         
@@ -31,16 +32,6 @@ def process_dialogue(d, config, client, out_dir, err_path):
         raw = client.call_llm(prompt)
         parsed = extract_json_from_text(raw)
         parsed = validate_judge_result(parsed, rubrics)
-
-        # Fix major_missed_items if they are strings instead of objects
-        if "major_missed_items" in parsed and isinstance(parsed["major_missed_items"], list):
-            new_missed = []
-            for item in parsed["major_missed_items"]:
-                if isinstance(item, str):
-                    new_missed.append({"rubric_id": "Unknown", "description": item, "importance": 0})
-                else:
-                    new_missed.append(item)
-            parsed["major_missed_items"] = new_missed
 
         save_json({"raw_response": raw, "parsed": parsed}, out_path)
         return "success"
@@ -71,9 +62,14 @@ def run():
     
     dialogues = load_dialogues(config['input_path'])
     client = LLMClient(config['llm'])
-    out_dir = os.path.join(config['output_dir'], 'judge_results')
-    err_path = os.path.join(config['output_dir'], 'reports', 'errors.json')
+    
+    # 获取输出配置，支持新的 judge_result_dir 和 report_dir
+    out_dir = config.get('judge_result_dir', os.path.join(config.get('output_dir', 'outputs'), 'judge_results'))
+    rep_dir = config.get('report_dir', os.path.join(config.get('output_dir', 'outputs'), 'reports'))
+    
+    err_path = os.path.join(rep_dir, 'errors.json')
     os.makedirs(out_dir, exist_ok=True)
+    os.makedirs(rep_dir, exist_ok=True)
     
     max_dialogues = args.max_dialogues
     if max_dialogues is not None:

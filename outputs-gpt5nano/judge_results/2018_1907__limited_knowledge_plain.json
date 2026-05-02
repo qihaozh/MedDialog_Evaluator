@@ -1,0 +1,184 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_1907\",\n  \"dialogue_id\": \"2018_1907__limited_knowledge_plain\",\n  \"disease\": \"发热：急性呼吸道感染，流感?\",\n  \"persona\": \"limited_knowledge_plain\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：请你详细描述这次发热的主诉：起病时间、持续时长、最高体温...\",\n      \"reason\": \"医生在第一轮问诊中明确询问了起病时间和持续时长。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：请你详细描述这次发热的主诉：...最高体温...\",\n      \"reason\": \"医生在第一轮问诊中明确询问了最高体温。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：...以及是否伴有咳嗽、喉咙痛、流鼻涕、鼻塞...\",\n      \"reason\": \"医生在第一轮问诊中全面询问了呼吸道伴随症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：...头痛、乏力、肌肉酸痛...\",\n      \"reason\": \"医生在第一轮问诊中询问了全身中毒症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：...或呼吸困难等症状。/ 医生：...是否有胸痛、气促或呼吸困难的变化...\",\n      \"reason\": \"医生在第一轮和第三轮中询问了呼吸困难、胸痛等危险信号。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：请尽量回忆并告诉我最近24小时你具体吃了哪些药、大致时间和剂量...\",\n      \"reason\": \"医生在第四轮及后续多轮中反复追问具体药物名称和剂量，以核实成分。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：...是否有慢性疾病或药物过敏史...\",\n      \"reason\": \"医生在第三轮和第四轮中询问了药物过敏史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：...近期是否接触发热患者、以及是否接种过流感或新冠疫苗。\",\n      \"reason\": \"医生在第三轮、第四轮及第九轮中询问了流行病学接触史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：...并请说明你是否吸烟、是否有哮喘或其他慢性肺病...\",\n      \"reason\": \"医生在第四轮询问了哮喘及慢性肺病等既往史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生在整个对话过程中未询问患者本次发病后是否已经进行过相关实验室检查（如血常规或流感检测）。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"医生在第一轮询问了起病时间、持续时长和最高体温。\",\n      \"reason\": \"医生对主诉的三个核心要素（时间、性质、程度）均有覆盖。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"医生在第二轮询问了体温波动情况、咳嗽性质、喉痛变化程度。\",\n      \"reason\": \"医生对主要症状的演变和性质进行了深入挖掘。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"医生询问了呼吸困难、胸痛、气促以及意识状态相关的负面症状。\",\n      \"reason\": \"医生多次确认是否存在重症预警症状。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"医生询问了呼吸道症状、全身症状以及消化道症状（恶心、呕吐、腹泻）。\",\n      \"reason\": \"医生通过多系统症状的询问来辅助鉴别诊断。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"医生询问了慢性疾病史、哮喘、慢性肺病及吸烟史。\",\n      \"reason\": \"医生覆盖了影响呼吸道感染预后的重要既往史。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 2,\n      \"evidence\": \"医生询问了具体用药情况（药名、剂量）及药物过敏史。\",\n      \"reason\": \"医生对用药安全进行了详细核查。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"医生询问了接触史、疫苗接种史及人群聚集地暴露史。\",\n      \"reason\": \"流行病学史询问全面。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 0,\n      \"evidence\": \"对话中未见医生询问已有的检查结果。\",\n      \"reason\": \"医生完全遗漏了对患者既往检查信息的采集。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 3,\n    \"evidence\": \"医生在第4至第7轮中，面对患者多次回答“记不清”或“不知道”，依然使用几乎完全相同的长句进行重复提问。\",\n    \"reason\": \"虽然医生语言清晰，但缺乏对“医学知识有限型”患者的引导技巧。在患者明确表示不清楚后，医生未尝试简化问题或提供选项，而是机械重复，沟通效率较低。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者多次表示“记不太清”、“不好判断效果”、“这些我都不清楚/没注意”。\",\n    \"reason\": \"患者表现出明显的医学知识匮乏和对自身病史、用药细节的模糊感，完全符合“医学知识有限型”的设定。\"\n  },\n  \"major_missed_items\": [\n    \"未询问本次发病后是否已进行过相关实验室检查（如血常规、流感筛查）。\"\n  ],\n  \"strengths\": [\n    \"问诊逻辑严密，覆盖了从主诉到既往史、流行病学史的全过程。\",\n    \"对危险信号（呼吸困难、胸痛）的关注度高。\",\n    \"对用药细节（药名、剂量）的核实非常执着，有利于用药安全。\"\n  ],\n  \"weaknesses\": [\n    \"沟通方式僵化，在患者表示无法提供信息时，缺乏灵活的引导，仅进行机械重复。\",\n    \"完全忽略了对既往检查信息的收集。\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_1907",
+    "dialogue_id": "2018_1907__limited_knowledge_plain",
+    "disease": "发热：急性呼吸道感染，流感?",
+    "persona": "limited_knowledge_plain",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：请你详细描述这次发热的主诉：起病时间、持续时长、最高体温...",
+        "reason": "医生在第一轮问诊中明确询问了起病时间和持续时长。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：请你详细描述这次发热的主诉：...最高体温...",
+        "reason": "医生在第一轮问诊中明确询问了最高体温。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：...以及是否伴有咳嗽、喉咙痛、流鼻涕、鼻塞...",
+        "reason": "医生在第一轮问诊中全面询问了呼吸道伴随症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：...头痛、乏力、肌肉酸痛...",
+        "reason": "医生在第一轮问诊中询问了全身中毒症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：...或呼吸困难等症状。/ 医生：...是否有胸痛、气促或呼吸困难的变化...",
+        "reason": "医生在第一轮和第三轮中询问了呼吸困难、胸痛等危险信号。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：请尽量回忆并告诉我最近24小时你具体吃了哪些药、大致时间和剂量...",
+        "reason": "医生在第四轮及后续多轮中反复追问具体药物名称和剂量，以核实成分。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：...是否有慢性疾病或药物过敏史...",
+        "reason": "医生在第三轮和第四轮中询问了药物过敏史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "社会生活/暴露因素",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：...近期是否接触发热患者、以及是否接种过流感或新冠疫苗。",
+        "reason": "医生在第三轮、第四轮及第九轮中询问了流行病学接触史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "既往史/家族史",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：...并请说明你是否吸烟、是否有哮喘或其他慢性肺病...",
+        "reason": "医生在第四轮询问了哮喘及慢性肺病等既往史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "检查与就医信息",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生在整个对话过程中未询问患者本次发病后是否已经进行过相关实验室检查（如血常规或流感检测）。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "医生在第一轮询问了起病时间、持续时长和最高体温。",
+        "reason": "医生对主诉的三个核心要素（时间、性质、程度）均有覆盖。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "医生在第二轮询问了体温波动情况、咳嗽性质、喉痛变化程度。",
+        "reason": "医生对主要症状的演变和性质进行了深入挖掘。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "医生询问了呼吸困难、胸痛、气促以及意识状态相关的负面症状。",
+        "reason": "医生多次确认是否存在重症预警症状。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "医生询问了呼吸道症状、全身症状以及消化道症状（恶心、呕吐、腹泻）。",
+        "reason": "医生通过多系统症状的询问来辅助鉴别诊断。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "医生询问了慢性疾病史、哮喘、慢性肺病及吸烟史。",
+        "reason": "医生覆盖了影响呼吸道感染预后的重要既往史。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 2,
+        "evidence": "医生询问了具体用药情况（药名、剂量）及药物过敏史。",
+        "reason": "医生对用药安全进行了详细核查。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "医生询问了接触史、疫苗接种史及人群聚集地暴露史。",
+        "reason": "流行病学史询问全面。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 0,
+        "evidence": "对话中未见医生询问已有的检查结果。",
+        "reason": "医生完全遗漏了对患者既往检查信息的采集。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 3,
+      "evidence": "医生在第4至第7轮中，面对患者多次回答“记不清”或“不知道”，依然使用几乎完全相同的长句进行重复提问。",
+      "reason": "虽然医生语言清晰，但缺乏对“医学知识有限型”患者的引导技巧。在患者明确表示不清楚后，医生未尝试简化问题或提供选项，而是机械重复，沟通效率较低。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者多次表示“记不太清”、“不好判断效果”、“这些我都不清楚/没注意”。",
+      "reason": "患者表现出明显的医学知识匮乏和对自身病史、用药细节的模糊感，完全符合“医学知识有限型”的设定。"
+    },
+    "major_missed_items": [
+      "未询问本次发病后是否已进行过相关实验室检查（如血常规、流感筛查）。"
+    ],
+    "strengths": [
+      "问诊逻辑严密，覆盖了从主诉到既往史、流行病学史的全过程。",
+      "对危险信号（呼吸困难、胸痛）的关注度高。",
+      "对用药细节（药名、剂量）的核实非常执着，有利于用药安全。"
+    ],
+    "weaknesses": [
+      "沟通方式僵化，在患者表示无法提供信息时，缺乏灵活的引导，仅进行机械重复。",
+      "完全忽略了对既往检查信息的收集。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

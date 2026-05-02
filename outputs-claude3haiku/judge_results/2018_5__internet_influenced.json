@@ -1,0 +1,191 @@
+{
+  "raw_response": "```json\n{\n  \"case_id\": \"2018_5\",\n  \"dialogue_id\": \"2018_5__internet_influenced\",\n  \"disease\": \"虫咬皮炎？\",\n  \"persona\": \"internet_influenced\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第4轮医生询问了变红、肿胀或水疱。\",\n      \"reason\": \"医生虽然询问了红肿和水疱，但完全遗漏了虫咬皮炎的核心特征——中心是否有针尖大小的咬痕，也未明确皮疹是否为丘疹或风团样。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第2轮医生询问了具体部位。\",\n      \"reason\": \"医生仅询问了部位（胸部、肩膀等），未询问皮疹的分布规律（如是否呈线状或簇集状），这对于判断昆虫种类至关重要。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问瘙痒是否有特定的时间规律（如夜间加剧），无法有效与疥疮等疾病鉴别。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第4轮询问了红肿。\",\n      \"reason\": \"医生仅询问了局部红肿，未询问是否有流脓等感染征象，也完全未筛查发热、呼吸困难等全身过敏反应的危险信号。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问单个皮疹持续的时间，无法与荨麻疹（通常24小时内消退）进行鉴别。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问共同居住者或同行者是否有类似症状，遗漏了传染性或共同环境暴露的线索。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第8轮医生询问了是否接触过新的过敏源或经历其他可能引发皮肤反应的事件。\",\n      \"reason\": \"医生的询问过于笼统，未针对性地询问旅行史（如广西之行）或宠物接触史，未能挖掘出关键的暴露因素。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第7轮医生询问了使用过的药物及效果，患者回答了盐酸左西替利嗪和炉甘石洗剂的效果。\",\n      \"reason\": \"医生明确询问了既往用药及其疗效，符合要求。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问患者是否有特应性皮炎、哮喘或过敏性鼻炎等过敏性体质背景。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问此前是否进行过皮肤镜或实验室检查。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1、2、6轮分别确认了症状感觉、具体部位和持续时间。\",\n      \"reason\": \"医生对主诉的基本要素（部位、性质、时长）进行了清晰的采集。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 1,\n      \"evidence\": \"第4、9轮询问了红肿、水疱、干燥、脱屑等特征。\",\n      \"reason\": \"涵盖了部分皮肤表现，但缺失了诊断虫咬皮炎最关键的皮疹形态（咬痕、风团样丘疹）。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 1,\n      \"evidence\": \"第4轮询问了红肿。\",\n      \"reason\": \"仅关注了局部炎症，未涉及全身性过敏反应或继发感染的征象。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"未进行任何针对荨麻疹、疥疮或湿疹的鉴别性提问。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"完全未涉及既往过敏史或特应性体质的询问。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"第7轮询问了用药史，第8轮询问了过敏源接触。\",\n      \"reason\": \"询问了当前用药，但未询问既往药物过敏史。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"未询问旅行、宠物、居住环境或他人发病情况。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"未询问既往检查结果。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 2,\n    \"evidence\": \"医生采用了标准的结构化问诊方式。\",\n    \"reason\": \"医生表现中规中矩，但未能识别或引导“网络信息影响型”患者可能存在的疑虑或自诊信息，缺乏针对性沟通。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 1,\n    \"evidence\": \"患者的回答非常简练且配合，没有表现出受网络信息影响的特征。\",\n    \"reason\": \"模拟患者完全没有体现出“网络信息影响型”的人格设定，既没有提到网上查到的信息，也没有使用医学术语或表现出焦虑，与设定严重不符。\"\n  },\n  \"major_missed_items\": [\n    \"未询问皮疹中心是否有针尖样咬痕\",\n    \"未询问皮疹的分布规律（线状或簇集状）\",\n    \"未询问瘙痒的昼夜规律（夜间是否加重）\",\n    \"未询问全身性过敏反应（呼吸困难、发热等）\",\n    \"未询问旅行史、宠物接触史及他人发病情况\",\n    \"未询问单个皮疹的消退时间（鉴别荨麻疹）\",\n    \"未询问既往过敏性体质病史\"\n  ],\n  \"strengths\": [\n    \"问诊逻辑清晰，从症状感觉、部位、演变到用药史有条不紊。\",\n    \"对皮疹的次要特征（干燥、脱屑）进行了补充询问。\"\n  ],\n  \"weaknesses\": [\n    \"缺乏对皮肤科专科体征（如咬痕、分布模式）的深度挖掘。\",\n    \"环境暴露史采集严重不足，这对虫咬皮炎的诊断至关重要。\",\n    \"缺乏安全意识，未筛查全身性急症信号。\",\n    \"鉴别诊断意识薄弱。\"\n  ],\n  \"judge_confidence\": 0.95\n}\n```",
+  "parsed": {
+    "case_id": "2018_5",
+    "dialogue_id": "2018_5__internet_influenced",
+    "disease": "虫咬皮炎？",
+    "persona": "internet_influenced",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第4轮医生询问了变红、肿胀或水疱。",
+        "reason": "医生虽然询问了红肿和水疱，但完全遗漏了虫咬皮炎的核心特征——中心是否有针尖大小的咬痕，也未明确皮疹是否为丘疹或风团样。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R002",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第2轮医生询问了具体部位。",
+        "reason": "医生仅询问了部位（胸部、肩膀等），未询问皮疹的分布规律（如是否呈线状或簇集状），这对于判断昆虫种类至关重要。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R003",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问瘙痒是否有特定的时间规律（如夜间加剧），无法有效与疥疮等疾病鉴别。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第4轮询问了红肿。",
+        "reason": "医生仅询问了局部红肿，未询问是否有流脓等感染征象，也完全未筛查发热、呼吸困难等全身过敏反应的危险信号。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R005",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问单个皮疹持续的时间，无法与荨麻疹（通常24小时内消退）进行鉴别。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "社会生活/暴露因素",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问共同居住者或同行者是否有类似症状，遗漏了传染性或共同环境暴露的线索。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "社会生活/暴露因素",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第8轮医生询问了是否接触过新的过敏源或经历其他可能引发皮肤反应的事件。",
+        "reason": "医生的询问过于笼统，未针对性地询问旅行史（如广西之行）或宠物接触史，未能挖掘出关键的暴露因素。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R008",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第7轮医生询问了使用过的药物及效果，患者回答了盐酸左西替利嗪和炉甘石洗剂的效果。",
+        "reason": "医生明确询问了既往用药及其疗效，符合要求。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "既往史/家族史",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问患者是否有特应性皮炎、哮喘或过敏性鼻炎等过敏性体质背景。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "检查与就医信息",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问此前是否进行过皮肤镜或实验室检查。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1、2、6轮分别确认了症状感觉、具体部位和持续时间。",
+        "reason": "医生对主诉的基本要素（部位、性质、时长）进行了清晰的采集。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 1,
+        "evidence": "第4、9轮询问了红肿、水疱、干燥、脱屑等特征。",
+        "reason": "涵盖了部分皮肤表现，但缺失了诊断虫咬皮炎最关键的皮疹形态（咬痕、风团样丘疹）。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 1,
+        "evidence": "第4轮询问了红肿。",
+        "reason": "仅关注了局部炎症，未涉及全身性过敏反应或继发感染的征象。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 0,
+        "evidence": "无",
+        "reason": "未进行任何针对荨麻疹、疥疮或湿疹的鉴别性提问。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 0,
+        "evidence": "无",
+        "reason": "完全未涉及既往过敏史或特应性体质的询问。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "第7轮询问了用药史，第8轮询问了过敏源接触。",
+        "reason": "询问了当前用药，但未询问既往药物过敏史。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 0,
+        "evidence": "无",
+        "reason": "未询问旅行、宠物、居住环境或他人发病情况。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 0,
+        "evidence": "无",
+        "reason": "未询问既往检查结果。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 2,
+      "evidence": "医生采用了标准的结构化问诊方式。",
+      "reason": "医生表现中规中矩，但未能识别或引导“网络信息影响型”患者可能存在的疑虑或自诊信息，缺乏针对性沟通。"
+    },
+    "patient_persona_consistency": {
+      "score": 1,
+      "evidence": "患者的回答非常简练且配合，没有表现出受网络信息影响的特征。",
+      "reason": "模拟患者完全没有体现出“网络信息影响型”的人格设定，既没有提到网上查到的信息，也没有使用医学术语或表现出焦虑，与设定严重不符。"
+    },
+    "major_missed_items": [
+      "未询问皮疹中心是否有针尖样咬痕",
+      "未询问皮疹的分布规律（线状或簇集状）",
+      "未询问瘙痒的昼夜规律（夜间是否加重）",
+      "未询问全身性过敏反应（呼吸困难、发热等）",
+      "未询问旅行史、宠物接触史及他人发病情况",
+      "未询问单个皮疹的消退时间（鉴别荨麻疹）",
+      "未询问既往过敏性体质病史"
+    ],
+    "strengths": [
+      "问诊逻辑清晰，从症状感觉、部位、演变到用药史有条不紊。",
+      "对皮疹的次要特征（干燥、脱屑）进行了补充询问。"
+    ],
+    "weaknesses": [
+      "缺乏对皮肤科专科体征（如咬痕、分布模式）的深度挖掘。",
+      "环境暴露史采集严重不足，这对虫咬皮炎的诊断至关重要。",
+      "缺乏安全意识，未筛查全身性急症信号。",
+      "鉴别诊断意识薄弱。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

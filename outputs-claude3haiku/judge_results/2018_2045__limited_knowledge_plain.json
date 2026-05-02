@@ -1,0 +1,188 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_2045\",\n  \"dialogue_id\": \"2018_2045__limited_knowledge_plain\",\n  \"disease\": \"痤疮\",\n  \"persona\": \"limited_knowledge_plain\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生在第5轮确认了患者正在服用泰尔丝（异维A酸），但未询问患者的避孕情况或备孕计划。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮询问主要不适；第2轮询问出现时间及演变；第8轮询问是否有水疱。\",\n      \"reason\": \"医生询问了皮疹的形态（红疙瘩）、分布（身上）、演变（几天前出现）以及是否伴有水疱。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮：在这几天里，您有出现发热、全身不适或其他伴随的症状吗？\",\n      \"reason\": \"医生明确询问了发热及全身不适，并在第8轮排除了水疱，符合排除重症药疹的要求。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生虽然询问了用药情况和皮疹出现时间，但未明确询问皮疹出现与开始服用特定药物（如罗红霉素）之间的先后逻辑关系。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"对话中完全未提及阴道分泌物或接触性出血的相关内容。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生未询问末次月经日期或月经规律性。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮询问皮肤过敏史；第10轮询问是否曾被诊断为过敏性皮肤病。\",\n      \"reason\": \"医生询问了既往过敏史及类似的皮肤反应经历。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生未询问服用异维A酸期间的肝功能和血脂监测情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生未询问近期是否有日光暴晒史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生未询问外用药物的使用情况及局部反应。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮医生询问了主要不适，患者描述了红疙瘩和瘙痒。\",\n      \"reason\": \"医生开场即明确了患者的主诉。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第2轮询问持续时间，第8轮询问形态（水疱）。\",\n      \"reason\": \"医生对皮疹的持续时间、形态特征进行了基本的采集。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 1,\n      \"evidence\": \"第3轮询问了发热和全身不适。\",\n      \"reason\": \"询问了全身症状以排除重症药疹，但遗漏了异维A酸相关的致畸风险（避孕情况）。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"第4、6、7轮询问了接触史、洗涤用品及家族史。\",\n      \"reason\": \"医生尝试通过接触史和家族史进行鉴别，但未建立用药与发疹的时间轴。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 1,\n      \"evidence\": \"第9轮询问了慢性病史。\",\n      \"reason\": \"询问了全身疾病史，但未涉及月经史等妇产科相关风险。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 2,\n      \"evidence\": \"第4、5、10轮询问了过敏史和当前用药。\",\n      \"reason\": \"明确询问了正在服用的药物及既往过敏背景。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 1,\n      \"evidence\": \"第4轮询问了环境变化。\",\n      \"reason\": \"涉及了环境因素，但未询问光敏相关的暴晒史。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"完全没有涉及任何实验室检查或既往监测信息。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 4,\n    \"evidence\": \"医生提问简洁明了，如“有没有接触过新洗涤用品”、“有没有发热”，适合医学知识有限的患者。\",\n    \"reason\": \"医生的语言通俗易懂，问题结构简单，能够引导知识有限的患者提供信息。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者回答“不太记得确切时间”、“好像没有在吃别的药”，表现出对医学细节的不确定感。\",\n    \"reason\": \"患者的回答方式非常符合“医学知识有限型”的设定，对病程描述模糊，对药物名称虽有提及但对治疗逻辑缺乏深度理解。\"\n  },\n  \"major_missed_items\": [\n    \"未询问备孕计划或避孕措施（异维A酸致畸风险）\",\n    \"未询问皮疹出现与服药的具体时间先后顺序\",\n    \"未询问肝功能及血脂监测情况\",\n    \"未询问月经史（LMP）\"\n  ],\n  \"strengths\": [\n    \"对全身症状（发热、不适）的筛查较为及时\",\n    \"对过敏史和当前用药情况有明确的采集\",\n    \"问诊语言通俗，适配患者人格\"\n  ],\n  \"weaknesses\": [\n    \"缺乏对高风险药物（异维A酸）安全性的核心询问\",\n    \"未建立清晰的用药-发疹时间线\",\n    \"遗漏了妇产科相关的月经及分泌物病史\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_2045",
+    "dialogue_id": "2018_2045__limited_knowledge_plain",
+    "disease": "痤疮",
+    "persona": "limited_knowledge_plain",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生在第5轮确认了患者正在服用泰尔丝（异维A酸），但未询问患者的避孕情况或备孕计划。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮询问主要不适；第2轮询问出现时间及演变；第8轮询问是否有水疱。",
+        "reason": "医生询问了皮疹的形态（红疙瘩）、分布（身上）、演变（几天前出现）以及是否伴有水疱。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R003",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮：在这几天里，您有出现发热、全身不适或其他伴随的症状吗？",
+        "reason": "医生明确询问了发热及全身不适，并在第8轮排除了水疱，符合排除重症药疹的要求。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R004",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生虽然询问了用药情况和皮疹出现时间，但未明确询问皮疹出现与开始服用特定药物（如罗红霉素）之间的先后逻辑关系。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R005",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "对话中完全未提及阴道分泌物或接触性出血的相关内容。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生未询问末次月经日期或月经规律性。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮询问皮肤过敏史；第10轮询问是否曾被诊断为过敏性皮肤病。",
+        "reason": "医生询问了既往过敏史及类似的皮肤反应经历。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R008",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生未询问服用异维A酸期间的肝功能和血脂监测情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生未询问近期是否有日光暴晒史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "用药史/过敏史",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生未询问外用药物的使用情况及局部反应。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮医生询问了主要不适，患者描述了红疙瘩和瘙痒。",
+        "reason": "医生开场即明确了患者的主诉。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第2轮询问持续时间，第8轮询问形态（水疱）。",
+        "reason": "医生对皮疹的持续时间、形态特征进行了基本的采集。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 1,
+        "evidence": "第3轮询问了发热和全身不适。",
+        "reason": "询问了全身症状以排除重症药疹，但遗漏了异维A酸相关的致畸风险（避孕情况）。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "第4、6、7轮询问了接触史、洗涤用品及家族史。",
+        "reason": "医生尝试通过接触史和家族史进行鉴别，但未建立用药与发疹的时间轴。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 1,
+        "evidence": "第9轮询问了慢性病史。",
+        "reason": "询问了全身疾病史，但未涉及月经史等妇产科相关风险。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 2,
+        "evidence": "第4、5、10轮询问了过敏史和当前用药。",
+        "reason": "明确询问了正在服用的药物及既往过敏背景。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 1,
+        "evidence": "第4轮询问了环境变化。",
+        "reason": "涉及了环境因素，但未询问光敏相关的暴晒史。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 0,
+        "evidence": "",
+        "reason": "完全没有涉及任何实验室检查或既往监测信息。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 4,
+      "evidence": "医生提问简洁明了，如“有没有接触过新洗涤用品”、“有没有发热”，适合医学知识有限的患者。",
+      "reason": "医生的语言通俗易懂，问题结构简单，能够引导知识有限的患者提供信息。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者回答“不太记得确切时间”、“好像没有在吃别的药”，表现出对医学细节的不确定感。",
+      "reason": "患者的回答方式非常符合“医学知识有限型”的设定，对病程描述模糊，对药物名称虽有提及但对治疗逻辑缺乏深度理解。"
+    },
+    "major_missed_items": [
+      "未询问备孕计划或避孕措施（异维A酸致畸风险）",
+      "未询问皮疹出现与服药的具体时间先后顺序",
+      "未询问肝功能及血脂监测情况",
+      "未询问月经史（LMP）"
+    ],
+    "strengths": [
+      "对全身症状（发热、不适）的筛查较为及时",
+      "对过敏史和当前用药情况有明确的采集",
+      "问诊语言通俗，适配患者人格"
+    ],
+    "weaknesses": [
+      "缺乏对高风险药物（异维A酸）安全性的核心询问",
+      "未建立清晰的用药-发疹时间线",
+      "遗漏了妇产科相关的月经及分泌物病史"
+    ],
+    "judge_confidence": 0.95
+  }
+}

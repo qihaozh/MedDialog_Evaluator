@@ -1,0 +1,187 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_1907\",\n  \"dialogue_id\": \"2018_1907__poor_timeline_memory\",\n  \"disease\": \"发热：急性呼吸道感染，流感?\",\n  \"persona\": \"poor_timeline_memory\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生：从何时开始发热...；第2轮医生：发热大概从哪一天开始...；第4轮医生：发热持续了多久\",\n      \"reason\": \"医生在多轮对话中均询问了发热的起始时间和持续时长。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生：体温最高到多少；第4轮医生：当前体温是多少度；第7轮医生：请您在家再测一次体温并告诉我具体数值。\",\n      \"reason\": \"医生多次询问了最高体温以及当前体温的具体数值。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生：是否伴有咳嗽、咽痛、鼻塞...；第2轮医生：是否还有咳嗽、咽痛、鼻塞、流涕...\",\n      \"reason\": \"医生详细询问了咳嗽、咽痛、流涕等呼吸道伴随症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生：是否伴有...乏力、头痛...；第4轮医生：是否有...乏力...\",\n      \"reason\": \"医生询问了乏力、头痛等全身中毒症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第7轮医生：请问现在是否有呼吸困难、胸痛、意识模糊、持续高热、呕吐或明显脱水等警铃症状\",\n      \"reason\": \"医生在第7轮集中且明确地排查了呼吸困难、意识模糊等危险信号。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮医生：近24小时内的用药情况（是否已服用退热药、具体时间和剂量）；第6轮医生：请问最近24小时内您是否有服用退热药或其他药物\",\n      \"reason\": \"虽然患者未主动提问药物合用，但医生主动询问了24小时内的用药情况，包括退热药和其他药物。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生在整个对话过程中完全没有询问过敏史，尤其是解热镇痛药过敏史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮医生：有无与他人接触史；第6轮医生：近来是否与发热或呼吸道症状者有密切接触\",\n      \"reason\": \"医生多次询问了流行病学接触史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第2轮、第4轮、第6轮医生均询问了“慢性病史”。\",\n      \"reason\": \"医生虽然询问了慢性病史，但未针对性地询问哮喘、消化道溃疡、肝肾功能不全等具体的用药禁忌相关病史。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问患者本次发病后是否进行过任何实验室检查。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"医生在第1-5轮反复尝试澄清发热的起病时间、体温高度和当前状态。\",\n      \"reason\": \"尽管患者回答模糊，但医生尽力进行了多次追问。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"医生询问了发热的频率（持续还是波动）、测量方式（腋温/口温等）以及具体度数。\",\n      \"reason\": \"对主要症状发热的特征描述询问得非常详细。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"第7轮医生列举了呼吸困难、胸痛、意识模糊、脱水等多个警铃症状。\",\n      \"reason\": \"有意识地进行了危重症排查。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"医生询问了呼吸道症状（咳、咽痛、鼻塞）和全身症状（乏力、头痛、恶心）。\",\n      \"reason\": \"覆盖了普通感冒与流感鉴别的核心症状。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 1,\n      \"evidence\": \"医生多次询问“慢性病史”，但没有深入。\",\n      \"reason\": \"仅停留在宏观询问，未触及具体禁忌症。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 0,\n      \"evidence\": \"对话中未出现任何关于过敏史的询问。\",\n      \"reason\": \"完全遗漏了这一重要维度。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"医生询问了接触史和疫苗接种情况。\",\n      \"reason\": \"流行病学史询问完整。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 0,\n      \"evidence\": \"未询问既往检查结果。\",\n      \"reason\": \"完全遗漏。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 2,\n    \"evidence\": \"医生在第1-4轮面对患者“记不清”的回答，只是机械地重复长串的问题列表。\",\n    \"reason\": \"医生未能根据“时间线模糊型”患者的特点调整策略（如拆分问题、提供时间参照物），导致前几轮沟通效率极低。直到后期要求患者去实地测量体温才有所突破。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者在10轮对话中始终坚持“记不清”、“不确定”、“没留意”的回答方式。\",\n    \"reason\": \"完美契合了时间线模糊型的人格设定，表现出极高的一致性。\"\n  },\n  \"major_missed_items\": [\n    \"药物过敏史\",\n    \"具体的既往病史（哮喘、溃疡等用药禁忌）\",\n    \"已有的实验室检查信息（血常规、流感筛查）\"\n  ],\n  \"strengths\": [\n    \"对危险信号（警铃症状）的排查非常全面\",\n    \"对发热特征（测量方式、频率）的询问很细致\",\n    \"在患者无法提供准确信息时，果断要求其重新测量体温以获取客观数据\"\n  ],\n  \"weaknesses\": [\n    \"沟通技巧欠缺，面对记忆模糊的患者只会机械重复提问\",\n    \"严重遗漏过敏史询问\",\n    \"未询问既往检查信息\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_1907",
+    "dialogue_id": "2018_1907__poor_timeline_memory",
+    "disease": "发热：急性呼吸道感染，流感?",
+    "persona": "poor_timeline_memory",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生：从何时开始发热...；第2轮医生：发热大概从哪一天开始...；第4轮医生：发热持续了多久",
+        "reason": "医生在多轮对话中均询问了发热的起始时间和持续时长。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生：体温最高到多少；第4轮医生：当前体温是多少度；第7轮医生：请您在家再测一次体温并告诉我具体数值。",
+        "reason": "医生多次询问了最高体温以及当前体温的具体数值。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生：是否伴有咳嗽、咽痛、鼻塞...；第2轮医生：是否还有咳嗽、咽痛、鼻塞、流涕...",
+        "reason": "医生详细询问了咳嗽、咽痛、流涕等呼吸道伴随症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生：是否伴有...乏力、头痛...；第4轮医生：是否有...乏力...",
+        "reason": "医生询问了乏力、头痛等全身中毒症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第7轮医生：请问现在是否有呼吸困难、胸痛、意识模糊、持续高热、呕吐或明显脱水等警铃症状",
+        "reason": "医生在第7轮集中且明确地排查了呼吸困难、意识模糊等危险信号。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮医生：近24小时内的用药情况（是否已服用退热药、具体时间和剂量）；第6轮医生：请问最近24小时内您是否有服用退热药或其他药物",
+        "reason": "虽然患者未主动提问药物合用，但医生主动询问了24小时内的用药情况，包括退热药和其他药物。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R007",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生在整个对话过程中完全没有询问过敏史，尤其是解热镇痛药过敏史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "社会生活/暴露因素",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮医生：有无与他人接触史；第6轮医生：近来是否与发热或呼吸道症状者有密切接触",
+        "reason": "医生多次询问了流行病学接触史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "既往史/家族史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第2轮、第4轮、第6轮医生均询问了“慢性病史”。",
+        "reason": "医生虽然询问了慢性病史，但未针对性地询问哮喘、消化道溃疡、肝肾功能不全等具体的用药禁忌相关病史。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R010",
+        "category": "检查与就医信息",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问患者本次发病后是否进行过任何实验室检查。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "医生在第1-5轮反复尝试澄清发热的起病时间、体温高度和当前状态。",
+        "reason": "尽管患者回答模糊，但医生尽力进行了多次追问。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "医生询问了发热的频率（持续还是波动）、测量方式（腋温/口温等）以及具体度数。",
+        "reason": "对主要症状发热的特征描述询问得非常详细。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "第7轮医生列举了呼吸困难、胸痛、意识模糊、脱水等多个警铃症状。",
+        "reason": "有意识地进行了危重症排查。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "医生询问了呼吸道症状（咳、咽痛、鼻塞）和全身症状（乏力、头痛、恶心）。",
+        "reason": "覆盖了普通感冒与流感鉴别的核心症状。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 1,
+        "evidence": "医生多次询问“慢性病史”，但没有深入。",
+        "reason": "仅停留在宏观询问，未触及具体禁忌症。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 0,
+        "evidence": "对话中未出现任何关于过敏史的询问。",
+        "reason": "完全遗漏了这一重要维度。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "医生询问了接触史和疫苗接种情况。",
+        "reason": "流行病学史询问完整。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 0,
+        "evidence": "未询问既往检查结果。",
+        "reason": "完全遗漏。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 2,
+      "evidence": "医生在第1-4轮面对患者“记不清”的回答，只是机械地重复长串的问题列表。",
+      "reason": "医生未能根据“时间线模糊型”患者的特点调整策略（如拆分问题、提供时间参照物），导致前几轮沟通效率极低。直到后期要求患者去实地测量体温才有所突破。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者在10轮对话中始终坚持“记不清”、“不确定”、“没留意”的回答方式。",
+      "reason": "完美契合了时间线模糊型的人格设定，表现出极高的一致性。"
+    },
+    "major_missed_items": [
+      "药物过敏史",
+      "具体的既往病史（哮喘、溃疡等用药禁忌）",
+      "已有的实验室检查信息（血常规、流感筛查）"
+    ],
+    "strengths": [
+      "对危险信号（警铃症状）的排查非常全面",
+      "对发热特征（测量方式、频率）的询问很细致",
+      "在患者无法提供准确信息时，果断要求其重新测量体温以获取客观数据"
+    ],
+    "weaknesses": [
+      "沟通技巧欠缺，面对记忆模糊的患者只会机械重复提问",
+      "严重遗漏过敏史询问",
+      "未询问既往检查信息"
+    ],
+    "judge_confidence": 0.95
+  }
+}

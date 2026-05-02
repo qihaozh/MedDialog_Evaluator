@@ -1,0 +1,189 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_2253\",\n  \"dialogue_id\": \"2018_2253__passive_brief\",\n  \"disease\": \"湿疹\",\n  \"persona\": \"passive_brief\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生在整个对话中未询问皮疹发生的具体部位（如手部、躯干等）以及分布是否对称。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第2轮：医生：瘙痒的程度怎样，是轻微还是非常难忍？\",\n      \"reason\": \"医生仅询问了瘙痒程度，未询问瘙痒的发作规律（如夜间是否加重）。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮询问皮疹红肿；第4轮询问渗出；第10轮询问水疱、裂纹、湿润。\",\n      \"reason\": \"医生详细询问了皮损的多种形态特征，包括红斑、水疱、渗出等。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮询问灼热感、疼痛；第6轮询问发烧、乏力。\",\n      \"reason\": \"医生覆盖了局部红肿热痛及全身症状的询问，排除了严重感染风险。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问皮疹边缘是否清晰或是否有环状红斑，未能有效排除真菌感染。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第7轮：医生：...或者有其他疾病史需要我了解的？\",\n      \"reason\": \"医生仅进行了泛泛的既往史询问，未针对性询问过敏性鼻炎、哮喘等特应性病史。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第7轮：医生：...您最近是否有使用过任何药物或补充剂...？\",\n      \"reason\": \"医生未针对病例中提及的特定药物（派瑞松、喜辽妥）进行追问。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮：医生：请问您近期有接触过可能引发过敏的物品，比如新换的洗衣液、护肤品或接触过某些植物或动物吗？\",\n      \"reason\": \"医生明确询问了常见的接触性致敏原。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问患者此前是否做过相关辅助检查。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问患者的洗护习惯。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮询问了持续时间和主要不适。\",\n      \"reason\": \"医生在开场即明确了患者的主诉和病程。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 1,\n      \"evidence\": \"询问了瘙痒程度和皮损形态，但遗漏了部位和发作规律。\",\n      \"reason\": \"对皮损形态描述采集较全，但作为皮肤科问诊，未询问发病部位是重大缺失。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"询问了发热、乏力、局部灼痛等。\",\n      \"reason\": \"全面覆盖了皮肤科相关的急症预警询问。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"询问了接触史，但未询问皮损边缘特征以排除真菌感染。\",\n      \"reason\": \"进行了初步鉴别，但缺乏对关键鉴别点（真菌感染）的探查。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 1,\n      \"evidence\": \"第7轮询问了其他疾病史。\",\n      \"reason\": \"有询问意识，但缺乏对过敏性体质相关病史的针对性引导。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"第7轮询问了近期用药情况。\",\n      \"reason\": \"询问了当前用药，但未深入挖掘既往用药史。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 1,\n      \"evidence\": \"询问了过敏原接触史。\",\n      \"reason\": \"覆盖了诱发因素，但未涉及生活习惯（洗护）。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 1,\n      \"evidence\": \"第8-10轮医生进行了体格检查。\",\n      \"reason\": \"医生主动进行了查体，但未询问既往的实验室检查信息。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"医生在第2、4、5、6、10轮中大量使用了选择性提问（A还是B）和封闭式提问。\",\n    \"reason\": \"针对“被动简短型”患者，医生通过结构化的提问方式有效引导了患者提供信息，避免了因患者被动而导致的冷场或信息缺失。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者回答始终非常简短，如“可以的，方便”、“没有发烧或者乏力”，且从不主动提供额外信息。\",\n    \"reason\": \"完全符合“被动简短型”的人格设定。\"\n  },\n  \"major_missed_items\": [\n    \"未询问皮疹的具体发病部位及分布情况\",\n    \"未询问瘙痒的发作规律（如夜间加重）\",\n    \"未询问皮疹边缘特征（鉴别真菌感染）\",\n    \"未询问特应性病史（鼻炎、哮喘）\",\n    \"未询问既往辅助检查结果\"\n  ],\n  \"strengths\": [\n    \"问诊逻辑清晰，从主诉到症状特征再到诱因，层次分明\",\n    \"对皮损形态的描述询问非常细致（水疱、裂纹、渗出等）\",\n    \"沟通技巧出色，非常适配被动型患者\"\n  ],\n  \"weaknesses\": [\n    \"忽视了皮肤科问诊中最基础的“部位”信息采集\",\n    \"鉴别诊断深度不足，尤其是对真菌感染的排除\",\n    \"既往史询问过于笼统\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_2253",
+    "dialogue_id": "2018_2253__passive_brief",
+    "disease": "湿疹",
+    "persona": "passive_brief",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生在整个对话中未询问皮疹发生的具体部位（如手部、躯干等）以及分布是否对称。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第2轮：医生：瘙痒的程度怎样，是轻微还是非常难忍？",
+        "reason": "医生仅询问了瘙痒程度，未询问瘙痒的发作规律（如夜间是否加重）。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R003",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮询问皮疹红肿；第4轮询问渗出；第10轮询问水疱、裂纹、湿润。",
+        "reason": "医生详细询问了皮损的多种形态特征，包括红斑、水疱、渗出等。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮询问灼热感、疼痛；第6轮询问发烧、乏力。",
+        "reason": "医生覆盖了局部红肿热痛及全身症状的询问，排除了严重感染风险。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "鉴别诊断",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问皮疹边缘是否清晰或是否有环状红斑，未能有效排除真菌感染。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第7轮：医生：...或者有其他疾病史需要我了解的？",
+        "reason": "医生仅进行了泛泛的既往史询问，未针对性询问过敏性鼻炎、哮喘等特应性病史。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R007",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第7轮：医生：...您最近是否有使用过任何药物或补充剂...？",
+        "reason": "医生未针对病例中提及的特定药物（派瑞松、喜辽妥）进行追问。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R008",
+        "category": "社会生活/暴露因素",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮：医生：请问您近期有接触过可能引发过敏的物品，比如新换的洗衣液、护肤品或接触过某些植物或动物吗？",
+        "reason": "医生明确询问了常见的接触性致敏原。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "检查与就医信息",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问患者此前是否做过相关辅助检查。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问患者的洗护习惯。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮询问了持续时间和主要不适。",
+        "reason": "医生在开场即明确了患者的主诉和病程。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 1,
+        "evidence": "询问了瘙痒程度和皮损形态，但遗漏了部位和发作规律。",
+        "reason": "对皮损形态描述采集较全，但作为皮肤科问诊，未询问发病部位是重大缺失。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "询问了发热、乏力、局部灼痛等。",
+        "reason": "全面覆盖了皮肤科相关的急症预警询问。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "询问了接触史，但未询问皮损边缘特征以排除真菌感染。",
+        "reason": "进行了初步鉴别，但缺乏对关键鉴别点（真菌感染）的探查。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 1,
+        "evidence": "第7轮询问了其他疾病史。",
+        "reason": "有询问意识，但缺乏对过敏性体质相关病史的针对性引导。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "第7轮询问了近期用药情况。",
+        "reason": "询问了当前用药，但未深入挖掘既往用药史。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 1,
+        "evidence": "询问了过敏原接触史。",
+        "reason": "覆盖了诱发因素，但未涉及生活习惯（洗护）。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 1,
+        "evidence": "第8-10轮医生进行了体格检查。",
+        "reason": "医生主动进行了查体，但未询问既往的实验室检查信息。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "医生在第2、4、5、6、10轮中大量使用了选择性提问（A还是B）和封闭式提问。",
+      "reason": "针对“被动简短型”患者，医生通过结构化的提问方式有效引导了患者提供信息，避免了因患者被动而导致的冷场或信息缺失。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者回答始终非常简短，如“可以的，方便”、“没有发烧或者乏力”，且从不主动提供额外信息。",
+      "reason": "完全符合“被动简短型”的人格设定。"
+    },
+    "major_missed_items": [
+      "未询问皮疹的具体发病部位及分布情况",
+      "未询问瘙痒的发作规律（如夜间加重）",
+      "未询问皮疹边缘特征（鉴别真菌感染）",
+      "未询问特应性病史（鼻炎、哮喘）",
+      "未询问既往辅助检查结果"
+    ],
+    "strengths": [
+      "问诊逻辑清晰，从主诉到症状特征再到诱因，层次分明",
+      "对皮损形态的描述询问非常细致（水疱、裂纹、渗出等）",
+      "沟通技巧出色，非常适配被动型患者"
+    ],
+    "weaknesses": [
+      "忽视了皮肤科问诊中最基础的“部位”信息采集",
+      "鉴别诊断深度不足，尤其是对真菌感染的排除",
+      "既往史询问过于笼统"
+    ],
+    "judge_confidence": 0.95
+  }
+}

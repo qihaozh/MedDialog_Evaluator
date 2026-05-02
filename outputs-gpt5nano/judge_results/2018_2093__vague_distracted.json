@@ -1,0 +1,188 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_2093\",\n  \"dialogue_id\": \"2018_2093__vague_distracted\",\n  \"disease\": \"贫血\",\n  \"persona\": \"vague_distracted\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮医生询问：最近是否还有发热、寒战、乏力等全身症状；第10轮医生询问：是否伴吞咽困难、体重或食欲变化、恶心呕吐、黑便或呕血等新发症状。\",\n      \"reason\": \"医生询问了乏力等全身症状，并在最后询问了是否有新发症状，基本覆盖了对症状动态变化的关注。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"伴随症状\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮、第2轮、第3轮等多次询问：是否伴有...黑便或呕血等。\",\n      \"reason\": \"医生在多个轮次中明确询问了消化道出血的关键症状（黑便、呕血）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮询问：是否伴有...吞咽困难；第2轮询问：最近是否还有发热、寒战。\",\n      \"reason\": \"医生询问了吞咽困难、寒战等危险信号。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"对话中未见医生询问皮肤瘀点、瘀斑、牙龈出血或鼻衄等全身出血倾向。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问贫血的具体确诊类型（如再障、MDS）及病程时间。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第3轮医生提到：是否还有其他既往用药需要告知（如司坦唑醇等）。\",\n      \"reason\": \"虽然提到了司坦唑醇，但未询问具体剂量、疗效及是否存在肝损等副作用。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问化学毒物或放射性物质的接触史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮医生要求：上传父亲最近的化验与检查结果（血常规、肝肾功能、咽喉/扁桃体检查等）。\",\n      \"reason\": \"医生明确要求提供血常规报告。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问：请告知这四天静滴治疗的具体药物、剂量及效果。\",\n      \"reason\": \"医生询问了当前正在进行的静滴治疗详情。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮医生要求：上传父亲最近的化验与检查结果（...肝肾功能...）。\",\n      \"reason\": \"医生明确要求提供肝功能检查结果。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"医生在第1轮和第2轮详细询问了胃部灼热和嗓子疼的细节。\",\n      \"reason\": \"对主诉的部位、性质、持续时间等进行了全面询问。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"医生多次询问疼痛与进食、空腹、体位的关系，以及是否有放射痛。\",\n      \"reason\": \"对主要症状的诱因、加重缓解因素、放射部位等特征进行了深入挖掘。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"医生反复确认是否存在黑便、呕血、吞咽困难、寒战等症状。\",\n      \"reason\": \"对消化道出血和严重感染的风险进行了充分排查。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 0,\n      \"evidence\": \"未询问出血倾向、贫血具体类型等有助于鉴别的信息。\",\n      \"reason\": \"缺乏对血液病特异性鉴别症状的询问。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 1,\n      \"evidence\": \"询问了胃肠疾病史，但未深入询问贫血病史细节。\",\n      \"reason\": \"覆盖了部分相关病史，但对核心疾病（贫血）的既往情况了解不足。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"第10轮询问了药物过敏史和近期用药史（NSAIDs等）。\",\n      \"reason\": \"在问诊后期覆盖了用药和过敏史，但对既往关键药物司坦唑醇的细节挖掘不够。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 0,\n      \"evidence\": \"未涉及职业暴露或生活环境询问。\",\n      \"reason\": \"完全遗漏了社会生活维度的信息采集。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"从第3轮开始反复要求血常规、肝肾功能等关键检查结果。\",\n      \"reason\": \"对临床决策所需的实验室检查信息有明确且持续的要求。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 2,\n    \"evidence\": \"医生在第1-6轮反复询问相同的信息，尽管患者多次表示没有记录。第7-9轮完全陷入了关于授权方式的行政流程讨论。\",\n    \"reason\": \"面对“轻度跑题分心/信息缺失”的患者，医生未能灵活调整策略，而是陷入了机械重复询问和繁琐的授权流程中，导致问诊效率低下，且在10轮对话中未能完成核心病史的采集。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者多次表示“不清楚”、“需要进一步确认”、“没有完整记录”，并反复要求医院提供资料，符合“轻度跑题分心/信息模糊”的设定。\",\n    \"reason\": \"模拟患者很好地维持了信息不透明、依赖外部记录且略显被动的特征。\"\n  },\n  \"major_missed_items\": [\n    \"全身出血倾向（瘀点、瘀斑、鼻衄等）的询问\",\n    \"贫血的具体确诊类型及病程\",\n    \"司坦唑醇的具体使用细节（剂量、疗效、副作用）\",\n    \"职业/环境暴露史（苯、放射性物质）\"\n  ],\n  \"strengths\": [\n    \"对消化道出血（黑便、呕血）等急症风险把控严密\",\n    \"对实验室检查（血常规、肝功能）的要求非常明确\",\n    \"对主诉症状（胃痛、咽痛）的特征描述询问细致\"\n  ],\n  \"weaknesses\": [\n    \"问诊过程极度冗长且重复，前6轮几乎在原地踏步\",\n    \"过度纠结于授权流程，浪费了大量问诊轮次\",\n    \"缺乏对血液科专科病史（出血倾向、贫血分类）的针对性询问\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_2093",
+    "dialogue_id": "2018_2093__vague_distracted",
+    "disease": "贫血",
+    "persona": "vague_distracted",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮医生询问：最近是否还有发热、寒战、乏力等全身症状；第10轮医生询问：是否伴吞咽困难、体重或食欲变化、恶心呕吐、黑便或呕血等新发症状。",
+        "reason": "医生询问了乏力等全身症状，并在最后询问了是否有新发症状，基本覆盖了对症状动态变化的关注。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R002",
+        "category": "伴随症状",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮、第2轮、第3轮等多次询问：是否伴有...黑便或呕血等。",
+        "reason": "医生在多个轮次中明确询问了消化道出血的关键症状（黑便、呕血）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮询问：是否伴有...吞咽困难；第2轮询问：最近是否还有发热、寒战。",
+        "reason": "医生询问了吞咽困难、寒战等危险信号。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "对话中未见医生询问皮肤瘀点、瘀斑、牙龈出血或鼻衄等全身出血倾向。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问贫血的具体确诊类型（如再障、MDS）及病程时间。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第3轮医生提到：是否还有其他既往用药需要告知（如司坦唑醇等）。",
+        "reason": "虽然提到了司坦唑醇，但未询问具体剂量、疗效及是否存在肝损等副作用。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R007",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问化学毒物或放射性物质的接触史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "检查与就医信息",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮医生要求：上传父亲最近的化验与检查结果（血常规、肝肾功能、咽喉/扁桃体检查等）。",
+        "reason": "医生明确要求提供血常规报告。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "检查与就医信息",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问：请告知这四天静滴治疗的具体药物、剂量及效果。",
+        "reason": "医生询问了当前正在进行的静滴治疗详情。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "检查与就医信息",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮医生要求：上传父亲最近的化验与检查结果（...肝肾功能...）。",
+        "reason": "医生明确要求提供肝功能检查结果。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "医生在第1轮和第2轮详细询问了胃部灼热和嗓子疼的细节。",
+        "reason": "对主诉的部位、性质、持续时间等进行了全面询问。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "医生多次询问疼痛与进食、空腹、体位的关系，以及是否有放射痛。",
+        "reason": "对主要症状的诱因、加重缓解因素、放射部位等特征进行了深入挖掘。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "医生反复确认是否存在黑便、呕血、吞咽困难、寒战等症状。",
+        "reason": "对消化道出血和严重感染的风险进行了充分排查。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 0,
+        "evidence": "未询问出血倾向、贫血具体类型等有助于鉴别的信息。",
+        "reason": "缺乏对血液病特异性鉴别症状的询问。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 1,
+        "evidence": "询问了胃肠疾病史，但未深入询问贫血病史细节。",
+        "reason": "覆盖了部分相关病史，但对核心疾病（贫血）的既往情况了解不足。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "第10轮询问了药物过敏史和近期用药史（NSAIDs等）。",
+        "reason": "在问诊后期覆盖了用药和过敏史，但对既往关键药物司坦唑醇的细节挖掘不够。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 0,
+        "evidence": "未涉及职业暴露或生活环境询问。",
+        "reason": "完全遗漏了社会生活维度的信息采集。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "从第3轮开始反复要求血常规、肝肾功能等关键检查结果。",
+        "reason": "对临床决策所需的实验室检查信息有明确且持续的要求。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 2,
+      "evidence": "医生在第1-6轮反复询问相同的信息，尽管患者多次表示没有记录。第7-9轮完全陷入了关于授权方式的行政流程讨论。",
+      "reason": "面对“轻度跑题分心/信息缺失”的患者，医生未能灵活调整策略，而是陷入了机械重复询问和繁琐的授权流程中，导致问诊效率低下，且在10轮对话中未能完成核心病史的采集。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者多次表示“不清楚”、“需要进一步确认”、“没有完整记录”，并反复要求医院提供资料，符合“轻度跑题分心/信息模糊”的设定。",
+      "reason": "模拟患者很好地维持了信息不透明、依赖外部记录且略显被动的特征。"
+    },
+    "major_missed_items": [
+      "全身出血倾向（瘀点、瘀斑、鼻衄等）的询问",
+      "贫血的具体确诊类型及病程",
+      "司坦唑醇的具体使用细节（剂量、疗效、副作用）",
+      "职业/环境暴露史（苯、放射性物质）"
+    ],
+    "strengths": [
+      "对消化道出血（黑便、呕血）等急症风险把控严密",
+      "对实验室检查（血常规、肝功能）的要求非常明确",
+      "对主诉症状（胃痛、咽痛）的特征描述询问细致"
+    ],
+    "weaknesses": [
+      "问诊过程极度冗长且重复，前6轮几乎在原地踏步",
+      "过度纠结于授权流程，浪费了大量问诊轮次",
+      "缺乏对血液科专科病史（出血倾向、贫血分类）的针对性询问"
+    ],
+    "judge_confidence": 0.95
+  }
+}

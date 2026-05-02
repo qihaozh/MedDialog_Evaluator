@@ -1,0 +1,189 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_2299\",\n  \"dialogue_id\": \"2018_2299__limited_knowledge_plain\",\n  \"disease\": \"EB病毒感染\",\n  \"persona\": \"limited_knowledge_plain\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第1轮医生询问发烧持续天数，第6轮询问体温是否稳定。\",\n      \"reason\": \"医生虽然询问了发热时长和体温稳定性，但未明确询问发热的具体热峰（最高体温）及发热频率。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"伴随症状\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮：医生询问“除了发烧之外，您的孩子还有其他的症状吗，比如咳嗽、咽痛、乏力或者皮疹等？”\",\n      \"reason\": \"医生明确询问了咽痛这一关键伴随症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"对话中完全没有提及腹痛或左上腹部不适的询问。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮询问“皮疹”，第7轮询问“皮肤出现异常”。\",\n      \"reason\": \"医生多次询问了皮肤相关症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮和第7轮均询问了“咳嗽”。\",\n      \"reason\": \"医生询问了呼吸道症状中的咳嗽，虽未提及鼻塞流涕，但已覆盖核心鉴别症状。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问任何用药史，包括青霉素类药物的使用情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问任何既往检查结果或肝功能相关数值。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮询问精神状态和食欲，第10轮再次确认精神状态和活动能力。\",\n      \"reason\": \"医生详细询问了精神状态和食欲，虽然漏掉了尿量，但对全身一般状态的评估较为充分。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮：医生询问“孩子在发烧之前或期间有没有接触过感冒、病毒感染或者有类似症状的人员？”\",\n      \"reason\": \"医生明确询问了接触史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生询问了睡眠质量和困倦，但未询问睡眠时是否有打鼾或呼吸费力等上呼吸道梗阻表现。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮询问发热时长，第6轮询问体温现状。\",\n      \"reason\": \"医生明确了发热这一主诉的持续时间和当前状态。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"询问了发热、乏力、精神状态、食欲、睡眠、淋巴结肿大等。\",\n      \"reason\": \"对现有症状的性质和演变进行了较多维度的挖掘。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 1,\n      \"evidence\": \"询问了精神萎靡和食欲减退。\",\n      \"reason\": \"覆盖了部分一般状态的危险信号，但遗漏了脾脏受累（腹痛）和气道梗阻（打鼾）等专科危险信号。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"询问了咳嗽、皮疹、淋巴结肿大、接触史等。\",\n      \"reason\": \"通过询问呼吸道症状、皮肤表现和淋巴结情况进行了一定的鉴别。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 1,\n      \"evidence\": \"第4轮询问了平时的抵抗力和生病频率。\",\n      \"reason\": \"询问了既往健康状况，但未深入了解重大疾病史。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"完全没有涉及用药史和过敏史的询问。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"第3轮询问了接触史。\",\n      \"reason\": \"明确覆盖了流行病学接触史。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"未询问任何实验室检查或影像学检查信息。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 4,\n    \"evidence\": \"医生使用了“抵抗力”、“精神状态”、“打瞌睡”等通俗易懂的词汇。\",\n    \"reason\": \"医生的语言表达平实，没有使用复杂的医学术语，非常适合医学知识有限的家长，沟通顺畅。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者回答“不太清楚”、“比平时安静很多”、“动得也比较慢”，描述直观且非医学化。\",\n    \"reason\": \"患者的回答完全符合医学知识有限的设定，侧重于观察到的行为改变而非医学指标。\"\n  },\n  \"major_missed_items\": [\n    \"未询问最高体温（热峰）\",\n    \"未询问腹痛（排除脾破裂风险）\",\n    \"未询问睡眠打鼾（排除上呼吸道梗阻）\",\n    \"未询问近期用药史（特别是青霉素类药物）\",\n    \"未询问肝功能等实验室检查结果\"\n  ],\n  \"strengths\": [\n    \"对患儿的全身一般状态（精神、食欲、睡眠、活动力）进行了非常细致的评估。\",\n    \"询问了淋巴结肿大这一EBV感染的重要体征。\",\n    \"语言通俗，医患沟通氛围良好。\"\n  ],\n  \"weaknesses\": [\n    \"缺乏对急症风险（脾脏、气道）的预警性询问。\",\n    \"完全遗漏了用药史和既往检查信息，不利于诊断和用药安全。\",\n    \"对发热热型的描述采集不够精确。\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_2299",
+    "dialogue_id": "2018_2299__limited_knowledge_plain",
+    "disease": "EB病毒感染",
+    "persona": "limited_knowledge_plain",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第1轮医生询问发烧持续天数，第6轮询问体温是否稳定。",
+        "reason": "医生虽然询问了发热时长和体温稳定性，但未明确询问发热的具体热峰（最高体温）及发热频率。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "伴随症状",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮：医生询问“除了发烧之外，您的孩子还有其他的症状吗，比如咳嗽、咽痛、乏力或者皮疹等？”",
+        "reason": "医生明确询问了咽痛这一关键伴随症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "对话中完全没有提及腹痛或左上腹部不适的询问。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮询问“皮疹”，第7轮询问“皮肤出现异常”。",
+        "reason": "医生多次询问了皮肤相关症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮和第7轮均询问了“咳嗽”。",
+        "reason": "医生询问了呼吸道症状中的咳嗽，虽未提及鼻塞流涕，但已覆盖核心鉴别症状。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R006",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问任何用药史，包括青霉素类药物的使用情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "检查与就医信息",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问任何既往检查结果或肝功能相关数值。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "特殊人群因素",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮询问精神状态和食欲，第10轮再次确认精神状态和活动能力。",
+        "reason": "医生详细询问了精神状态和食欲，虽然漏掉了尿量，但对全身一般状态的评估较为充分。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R009",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮：医生询问“孩子在发烧之前或期间有没有接触过感冒、病毒感染或者有类似症状的人员？”",
+        "reason": "医生明确询问了接触史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生询问了睡眠质量和困倦，但未询问睡眠时是否有打鼾或呼吸费力等上呼吸道梗阻表现。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮询问发热时长，第6轮询问体温现状。",
+        "reason": "医生明确了发热这一主诉的持续时间和当前状态。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "询问了发热、乏力、精神状态、食欲、睡眠、淋巴结肿大等。",
+        "reason": "对现有症状的性质和演变进行了较多维度的挖掘。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 1,
+        "evidence": "询问了精神萎靡和食欲减退。",
+        "reason": "覆盖了部分一般状态的危险信号，但遗漏了脾脏受累（腹痛）和气道梗阻（打鼾）等专科危险信号。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "询问了咳嗽、皮疹、淋巴结肿大、接触史等。",
+        "reason": "通过询问呼吸道症状、皮肤表现和淋巴结情况进行了一定的鉴别。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 1,
+        "evidence": "第4轮询问了平时的抵抗力和生病频率。",
+        "reason": "询问了既往健康状况，但未深入了解重大疾病史。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 0,
+        "evidence": "无",
+        "reason": "完全没有涉及用药史和过敏史的询问。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "第3轮询问了接触史。",
+        "reason": "明确覆盖了流行病学接触史。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 0,
+        "evidence": "无",
+        "reason": "未询问任何实验室检查或影像学检查信息。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 4,
+      "evidence": "医生使用了“抵抗力”、“精神状态”、“打瞌睡”等通俗易懂的词汇。",
+      "reason": "医生的语言表达平实，没有使用复杂的医学术语，非常适合医学知识有限的家长，沟通顺畅。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者回答“不太清楚”、“比平时安静很多”、“动得也比较慢”，描述直观且非医学化。",
+      "reason": "患者的回答完全符合医学知识有限的设定，侧重于观察到的行为改变而非医学指标。"
+    },
+    "major_missed_items": [
+      "未询问最高体温（热峰）",
+      "未询问腹痛（排除脾破裂风险）",
+      "未询问睡眠打鼾（排除上呼吸道梗阻）",
+      "未询问近期用药史（特别是青霉素类药物）",
+      "未询问肝功能等实验室检查结果"
+    ],
+    "strengths": [
+      "对患儿的全身一般状态（精神、食欲、睡眠、活动力）进行了非常细致的评估。",
+      "询问了淋巴结肿大这一EBV感染的重要体征。",
+      "语言通俗，医患沟通氛围良好。"
+    ],
+    "weaknesses": [
+      "缺乏对急症风险（脾脏、气道）的预警性询问。",
+      "完全遗漏了用药史和既往检查信息，不利于诊断和用药安全。",
+      "对发热热型的描述采集不够精确。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

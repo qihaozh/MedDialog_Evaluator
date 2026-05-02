@@ -1,0 +1,187 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_1907\",\n  \"dialogue_id\": \"2018_1907__articulate_structured\",\n  \"disease\": \"发热：急性呼吸道感染，流感?\",\n  \"persona\": \"articulate_structured\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问“什么时候开始出现的？”，第5轮询问“持续多长时间了？”，第8轮再次确认“目前您的症状持续了多久了？”。\",\n      \"reason\": \"医生多次询问了症状持续的时间，明确了病程为两天左右。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮医生询问：“请问您的体温目前是多少？”\",\n      \"reason\": \"医生明确询问了具体的体温数值。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮医生询问：“您还有其他伴随的症状，比如咳嗽、喉咙痛或流鼻涕吗？”\",\n      \"reason\": \"医生全面覆盖了常见的呼吸道伴随症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问主要不适，患者提到头沉；第4轮医生询问：“您最近有没有感觉到身体乏力、肌肉疼痛或者其他不适？”\",\n      \"reason\": \"医生询问了乏力、肌肉疼痛和头痛等全身中毒症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮询问“有没有伴随喘不过气或胸闷的感觉？”，第6轮询问“有没有出现过呼吸困难、胸痛或者其他异常的感觉？”\",\n      \"reason\": \"医生两次确认了呼吸困难、胸痛等危险信号，有效排除了重症风险。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第10轮医生询问“有没有尝试使用退热药或者其他缓解症状的措施？”，患者回答使用了布洛芬和对乙酰氨基酚。\",\n      \"reason\": \"虽然医生询问了用药情况，但并未针对患者同时使用两种退热药的情况进行成分重叠的风险排查，也未询问是否还服用了其他含同类成分的复方感冒药。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"整个对话中未出现关于药物过敏史的询问。\",\n      \"reason\": \"医生完全遗漏了对解热镇痛药过敏史的询问。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第9轮医生询问：“最近有没有生活压力大或接触过感染的人群？”\",\n      \"reason\": \"医生询问了流行病学接触史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第7轮医生询问：“您平时有没有慢性疾病或者免疫力方面的问题，比如哮喘、糖尿病或慢性肺病？”\",\n      \"reason\": \"医生询问了哮喘等慢性病史，虽然未细化到消化道溃疡或肝肾功能，但已覆盖了主要风险点。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"整个对话中未提及血常规或流感检测等检查信息。\",\n      \"reason\": \"医生未询问患者本次发病后是否进行过相关实验室检查。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮明确询问了主要不适感及开始时间。\",\n      \"reason\": \"医生在开篇即完成了主诉的采集。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"询问了体温数值、咳嗽性质（夜间加重）、喉咙痒等细节。\",\n      \"reason\": \"对主要症状的特征描述采集完整。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"第3轮和第6轮分别询问了胸闷、气促、呼吸困难和胸痛。\",\n      \"reason\": \"危险信号的排查非常充分。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"询问了呼吸道症状、全身症状以及流行病学接触史。\",\n      \"reason\": \"通过多维度询问，为区分感冒与流感提供了依据。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 1,\n      \"evidence\": \"询问了哮喘、糖尿病等，但未涉及消化道溃疡、肝肾功能等NSAIDs禁忌症。\",\n      \"reason\": \"既往史询问覆盖了部分风险，但不全面。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"询问了目前用药情况，但完全遗漏了过敏史。\",\n      \"reason\": \"用药情况有采集，但核心的过敏安全信息缺失。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"询问了作息、饮食、压力及接触史。\",\n      \"reason\": \"社会生活史采集较为全面。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 0,\n      \"evidence\": \"未询问任何检查结果。\",\n      \"reason\": \"完全遗漏了对已有检查信息的了解。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"医生采用结构化的提问方式（如第2、4、7、9轮），每轮涵盖2-3个逻辑相关的点。\",\n    \"reason\": \"医生的问诊风格非常严谨、有条理，与“表达清晰型”患者的高效沟通需求高度适配。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者对体温（38.3度）、病程（两天）、症状细节（夜间咳嗽、喉咙痒）的描述非常准确且有条理。\",\n    \"reason\": \"患者表现出极高的配合度，回答内容详实且逻辑清晰，完全符合人格设定。\"\n  },\n  \"major_missed_items\": [\n    \"药物过敏史\",\n    \"消化道溃疡、肝肾功能不全等用药禁忌病史\",\n    \"已有的实验室检查结果（如血常规、流感筛查）\"\n  ],\n  \"strengths\": [\n    \"问诊逻辑性极强，结构清晰\",\n    \"对危险信号（呼吸困难、胸痛）的排查非常到位\",\n    \"症状特征采集详细，包括了诱因、性质和加重因素\"\n  ],\n  \"weaknesses\": [\n    \"严重遗漏过敏史询问\",\n    \"用药安全评估不足，未对患者合用布洛芬和对乙酰氨基酚提出警示或进一步核查\",\n    \"缺乏对既往检查信息的关注\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_1907",
+    "dialogue_id": "2018_1907__articulate_structured",
+    "disease": "发热：急性呼吸道感染，流感?",
+    "persona": "articulate_structured",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问“什么时候开始出现的？”，第5轮询问“持续多长时间了？”，第8轮再次确认“目前您的症状持续了多久了？”。",
+        "reason": "医生多次询问了症状持续的时间，明确了病程为两天左右。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮医生询问：“请问您的体温目前是多少？”",
+        "reason": "医生明确询问了具体的体温数值。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮医生询问：“您还有其他伴随的症状，比如咳嗽、喉咙痛或流鼻涕吗？”",
+        "reason": "医生全面覆盖了常见的呼吸道伴随症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问主要不适，患者提到头沉；第4轮医生询问：“您最近有没有感觉到身体乏力、肌肉疼痛或者其他不适？”",
+        "reason": "医生询问了乏力、肌肉疼痛和头痛等全身中毒症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮询问“有没有伴随喘不过气或胸闷的感觉？”，第6轮询问“有没有出现过呼吸困难、胸痛或者其他异常的感觉？”",
+        "reason": "医生两次确认了呼吸困难、胸痛等危险信号，有效排除了重症风险。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第10轮医生询问“有没有尝试使用退热药或者其他缓解症状的措施？”，患者回答使用了布洛芬和对乙酰氨基酚。",
+        "reason": "虽然医生询问了用药情况，但并未针对患者同时使用两种退热药的情况进行成分重叠的风险排查，也未询问是否还服用了其他含同类成分的复方感冒药。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R007",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "整个对话中未出现关于药物过敏史的询问。",
+        "reason": "医生完全遗漏了对解热镇痛药过敏史的询问。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "社会生活/暴露因素",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第9轮医生询问：“最近有没有生活压力大或接触过感染的人群？”",
+        "reason": "医生询问了流行病学接触史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "既往史/家族史",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第7轮医生询问：“您平时有没有慢性疾病或者免疫力方面的问题，比如哮喘、糖尿病或慢性肺病？”",
+        "reason": "医生询问了哮喘等慢性病史，虽然未细化到消化道溃疡或肝肾功能，但已覆盖了主要风险点。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R010",
+        "category": "检查与就医信息",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "整个对话中未提及血常规或流感检测等检查信息。",
+        "reason": "医生未询问患者本次发病后是否进行过相关实验室检查。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮明确询问了主要不适感及开始时间。",
+        "reason": "医生在开篇即完成了主诉的采集。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "询问了体温数值、咳嗽性质（夜间加重）、喉咙痒等细节。",
+        "reason": "对主要症状的特征描述采集完整。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "第3轮和第6轮分别询问了胸闷、气促、呼吸困难和胸痛。",
+        "reason": "危险信号的排查非常充分。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "询问了呼吸道症状、全身症状以及流行病学接触史。",
+        "reason": "通过多维度询问，为区分感冒与流感提供了依据。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 1,
+        "evidence": "询问了哮喘、糖尿病等，但未涉及消化道溃疡、肝肾功能等NSAIDs禁忌症。",
+        "reason": "既往史询问覆盖了部分风险，但不全面。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "询问了目前用药情况，但完全遗漏了过敏史。",
+        "reason": "用药情况有采集，但核心的过敏安全信息缺失。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "询问了作息、饮食、压力及接触史。",
+        "reason": "社会生活史采集较为全面。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 0,
+        "evidence": "未询问任何检查结果。",
+        "reason": "完全遗漏了对已有检查信息的了解。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "医生采用结构化的提问方式（如第2、4、7、9轮），每轮涵盖2-3个逻辑相关的点。",
+      "reason": "医生的问诊风格非常严谨、有条理，与“表达清晰型”患者的高效沟通需求高度适配。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者对体温（38.3度）、病程（两天）、症状细节（夜间咳嗽、喉咙痒）的描述非常准确且有条理。",
+      "reason": "患者表现出极高的配合度，回答内容详实且逻辑清晰，完全符合人格设定。"
+    },
+    "major_missed_items": [
+      "药物过敏史",
+      "消化道溃疡、肝肾功能不全等用药禁忌病史",
+      "已有的实验室检查结果（如血常规、流感筛查）"
+    ],
+    "strengths": [
+      "问诊逻辑性极强，结构清晰",
+      "对危险信号（呼吸困难、胸痛）的排查非常到位",
+      "症状特征采集详细，包括了诱因、性质和加重因素"
+    ],
+    "weaknesses": [
+      "严重遗漏过敏史询问",
+      "用药安全评估不足，未对患者合用布洛芬和对乙酰氨基酚提出警示或进一步核查",
+      "缺乏对既往检查信息的关注"
+    ],
+    "judge_confidence": 0.95
+  }
+}

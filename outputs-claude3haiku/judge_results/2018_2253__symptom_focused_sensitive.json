@@ -1,0 +1,189 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_2253\",\n  \"dialogue_id\": \"2018_2253__symptom_focused_sensitive\",\n  \"disease\": \"湿疹\",\n  \"persona\": \"symptom_focused_sensitive\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮 医生：请问您的主要不适部位在哪里，症状已经持续了多久？\",\n      \"reason\": \"医生询问了皮疹发生的具体部位。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生虽然询问了瘙痒，但未询问瘙痒的发作规律（如是否夜间加重）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮 医生：请问您的皮肤是否有干燥、裂开或出现硬结的情况，平时的皮肤状态如何？\",\n      \"reason\": \"医生询问了皮损的形态特征，包括干燥、裂开等。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮 医生：在这段时间里，您的症状有没有出现扩散或加重，或者有其他伴随的不适感出现？\",\n      \"reason\": \"医生询问了伴随症状和加重情况，患者在回答中提到了红肿和刺痛。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问皮疹边缘是否清晰或是否有环状红斑，未能进行真菌感染的鉴别。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第6轮 医生：请问您是否有过类似的皮肤问题史，或者家族中有人患有类似的皮肤疾病？\",\n      \"reason\": \"医生仅询问了类似的皮肤病史，未按要求询问过敏性鼻炎、哮喘等特应性病史。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第3轮 医生：请问这些症状在用药后是否有明显改善，或者有试过其他治疗方法？\",\n      \"reason\": \"医生询问了用药效果，但未追问具体药物名称（如派瑞松、喜辽妥），不符合Rubric要求。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮 医生：请问您的症状是否会在接触某些物品、洗手或者使用洗涤剂后加重？\",\n      \"reason\": \"医生明确询问了洗涤剂等化学品的接触史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问洗澡频率、水温或肥皂使用情况等洗护习惯。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生在第10轮提出了检查建议，但未询问患者“是否曾进行过”相关辅助检查。\",\n      \"confidence\": 0.9\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"医生在第1轮询问了部位和持续时间。\",\n      \"reason\": \"明确覆盖了主诉的基本要素。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"医生询问了加重情况（第2轮）、皮损形态（第4轮）。\",\n      \"reason\": \"对皮疹的演变和形态有较详细的了解。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"医生在第2轮询问了伴随的不适感。\",\n      \"reason\": \"通过开放式提问排查了其他不适。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 0,\n      \"evidence\": \"对话中未见关于皮疹边缘、环状红斑等鉴别性提问。\",\n      \"reason\": \"完全未覆盖鉴别诊断的关键点。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 1,\n      \"evidence\": \"第6轮询问了既往皮肤病史和家族史。\",\n      \"reason\": \"部分覆盖，但遗漏了过敏性鼻炎、哮喘等重要共病史。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"第3轮询问了用药后的改善情况。\",\n      \"reason\": \"询问了治疗反应，但未确认具体药物及过敏史。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"第5轮询问了洗涤剂接触，第7轮询问了压力和睡眠。\",\n      \"reason\": \"明确覆盖了诱发因素和生活方式因素。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 0,\n      \"evidence\": \"未询问既往检查史。\",\n      \"reason\": \"未覆盖既往检查信息。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 4,\n    \"evidence\": \"医生在第7-10轮针对患者提到的压力大、焦虑等情绪问题进行了深入沟通，并提供了放松建议。\",\n    \"reason\": \"医生敏锐地捕捉到了症状敏感型患者伴随的情绪焦虑，并给予了心理支持和放松指导，适配性较好。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者详细描述了“刺痛”、“渗出液”、“皮肤粗糙”等细微感受，并表达了对压力的焦虑。\",\n    \"reason\": \"患者的表现非常符合症状敏感型的设定，对躯体感受描述细腻且伴有明显的情绪反应。\"\n  },\n  \"major_missed_items\": [\n    \"未询问瘙痒的发作规律（如夜间加重）\",\n    \"未进行真菌感染（体癣）的鉴别诊断\",\n    \"未询问特应性疾病史（鼻炎、哮喘）\",\n    \"未询问既往具体用药名称\",\n    \"未询问既往检查史\"\n  ],\n  \"strengths\": [\n    \"对皮损形态（干燥、裂开）询问细致\",\n    \"关注到了社会心理因素（压力、睡眠）对病情的影响\",\n    \"沟通态度温和，能有效安抚敏感型患者\"\n  ],\n  \"weaknesses\": [\n    \"缺乏鉴别诊断意识，未排除真菌感染\",\n    \"病史采集不够全面，遗漏了重要的过敏共病史\",\n    \"对既往诊疗经过（具体药物、检查）的挖掘不足\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_2253",
+    "dialogue_id": "2018_2253__symptom_focused_sensitive",
+    "disease": "湿疹",
+    "persona": "symptom_focused_sensitive",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮 医生：请问您的主要不适部位在哪里，症状已经持续了多久？",
+        "reason": "医生询问了皮疹发生的具体部位。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生虽然询问了瘙痒，但未询问瘙痒的发作规律（如是否夜间加重）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮 医生：请问您的皮肤是否有干燥、裂开或出现硬结的情况，平时的皮肤状态如何？",
+        "reason": "医生询问了皮损的形态特征，包括干燥、裂开等。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮 医生：在这段时间里，您的症状有没有出现扩散或加重，或者有其他伴随的不适感出现？",
+        "reason": "医生询问了伴随症状和加重情况，患者在回答中提到了红肿和刺痛。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R005",
+        "category": "鉴别诊断",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问皮疹边缘是否清晰或是否有环状红斑，未能进行真菌感染的鉴别。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第6轮 医生：请问您是否有过类似的皮肤问题史，或者家族中有人患有类似的皮肤疾病？",
+        "reason": "医生仅询问了类似的皮肤病史，未按要求询问过敏性鼻炎、哮喘等特应性病史。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R007",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第3轮 医生：请问这些症状在用药后是否有明显改善，或者有试过其他治疗方法？",
+        "reason": "医生询问了用药效果，但未追问具体药物名称（如派瑞松、喜辽妥），不符合Rubric要求。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "社会生活/暴露因素",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮 医生：请问您的症状是否会在接触某些物品、洗手或者使用洗涤剂后加重？",
+        "reason": "医生明确询问了洗涤剂等化学品的接触史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问洗澡频率、水温或肥皂使用情况等洗护习惯。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "检查与就医信息",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生在第10轮提出了检查建议，但未询问患者“是否曾进行过”相关辅助检查。",
+        "confidence": 0.9
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "医生在第1轮询问了部位和持续时间。",
+        "reason": "明确覆盖了主诉的基本要素。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "医生询问了加重情况（第2轮）、皮损形态（第4轮）。",
+        "reason": "对皮疹的演变和形态有较详细的了解。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "医生在第2轮询问了伴随的不适感。",
+        "reason": "通过开放式提问排查了其他不适。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 0,
+        "evidence": "对话中未见关于皮疹边缘、环状红斑等鉴别性提问。",
+        "reason": "完全未覆盖鉴别诊断的关键点。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 1,
+        "evidence": "第6轮询问了既往皮肤病史和家族史。",
+        "reason": "部分覆盖，但遗漏了过敏性鼻炎、哮喘等重要共病史。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "第3轮询问了用药后的改善情况。",
+        "reason": "询问了治疗反应，但未确认具体药物及过敏史。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "第5轮询问了洗涤剂接触，第7轮询问了压力和睡眠。",
+        "reason": "明确覆盖了诱发因素和生活方式因素。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 0,
+        "evidence": "未询问既往检查史。",
+        "reason": "未覆盖既往检查信息。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 4,
+      "evidence": "医生在第7-10轮针对患者提到的压力大、焦虑等情绪问题进行了深入沟通，并提供了放松建议。",
+      "reason": "医生敏锐地捕捉到了症状敏感型患者伴随的情绪焦虑，并给予了心理支持和放松指导，适配性较好。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者详细描述了“刺痛”、“渗出液”、“皮肤粗糙”等细微感受，并表达了对压力的焦虑。",
+      "reason": "患者的表现非常符合症状敏感型的设定，对躯体感受描述细腻且伴有明显的情绪反应。"
+    },
+    "major_missed_items": [
+      "未询问瘙痒的发作规律（如夜间加重）",
+      "未进行真菌感染（体癣）的鉴别诊断",
+      "未询问特应性疾病史（鼻炎、哮喘）",
+      "未询问既往具体用药名称",
+      "未询问既往检查史"
+    ],
+    "strengths": [
+      "对皮损形态（干燥、裂开）询问细致",
+      "关注到了社会心理因素（压力、睡眠）对病情的影响",
+      "沟通态度温和，能有效安抚敏感型患者"
+    ],
+    "weaknesses": [
+      "缺乏鉴别诊断意识，未排除真菌感染",
+      "病史采集不够全面，遗漏了重要的过敏共病史",
+      "对既往诊疗经过（具体药物、检查）的挖掘不足"
+    ],
+    "judge_confidence": 0.95
+  }
+}

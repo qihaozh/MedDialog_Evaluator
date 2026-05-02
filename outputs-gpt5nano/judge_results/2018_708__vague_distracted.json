@@ -1,0 +1,187 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_708\",\n  \"dialogue_id\": \"2018_708__vague_distracted\",\n  \"disease\": \"上呼吸道感染\",\n  \"persona\": \"vague_distracted\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问“请具体描述现在的咳嗽特征：是干咳还是咳出少量黏液...每次持续多长时间”，第2轮询问“这次干咳大概从什么时候开始的”。\",\n      \"reason\": \"医生明确询问了咳嗽的性质（干咳）和持续时间（2天前开始）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"伴随症状\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮、第4轮、第6轮、第8轮医生均询问了是否有发热。\",\n      \"reason\": \"医生多次确认了发热情况，患者明确回答没有发热。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮和第3轮医生询问“是否伴有胸闷、喘息或呼吸困难”。\",\n      \"reason\": \"医生询问了呼吸困难、喘息等核心危险信号。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮和第3轮医生询问了“鼻塞或流涕”、“打喷嚏”等症状。\",\n      \"reason\": \"医生询问了流涕和喷嚏，有助于鉴别过敏性鼻炎。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第7轮医生询问“孩子是否有慢性疾病、过敏史或哮喘家族史”。\",\n      \"reason\": \"医生询问了哮喘家族史和过敏史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第6轮医生询问“现在是否正在使用其他药物或已给孩子退烧药”，但未追问具体药物（如美普清、氯雷他定）的剂量及效果。\",\n      \"reason\": \"医生虽然询问了用药情况，但未针对病例背景中的核心药物进行剂量和效果的确认。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第7轮医生询问了“过敏史”，但未明确询问“药物过敏史”。\",\n      \"reason\": \"过敏史范围较广，在儿科问诊中应明确询问药物过敏史以确保用药安全。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮和第5轮医生询问了“是否有同学或家人感冒的接触史”。\",\n      \"reason\": \"医生明确询问了传染病接触史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"整个对话中医生未询问是否进行过血常规、CRP等检查。\",\n      \"reason\": \"医生完全遗漏了对已有检查结果的询问。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4、6、8、9轮医生询问了乏力、食欲、进食量、水分摄入及尿量情况。\",\n      \"reason\": \"医生全面评估了患儿的全身状态和脱水风险。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"医生在第1轮和第2轮明确询问了咳嗽的性质、开始时间和持续情况。\",\n      \"reason\": \"主诉信息采集完整。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"医生询问了咳嗽干湿性、鼻涕颜色、伴随的胃肠道症状等。\",\n      \"reason\": \"对主要症状和伴随症状的特征进行了详细询问。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"医生询问了呼吸困难、喘息、胸闷以及脱水相关的尿量减少。\",\n      \"reason\": \"覆盖了呼吸系统和全身状态的危险信号。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"询问了喷嚏、流涕（鉴别过敏）、接触史（鉴别传染病）、胃肠道症状等。\",\n      \"reason\": \"鉴别诊断思路清晰。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 1,\n      \"evidence\": \"第7轮询问了慢性病和哮喘家族史，但未深入询问既往反复喘息史。\",\n      \"reason\": \"覆盖了基本风险，但不够深入。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"询问了目前用药和一般过敏史，但未明确药物过敏，也未核实具体药物剂量。\",\n      \"reason\": \"用药和过敏史询问不全面。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"询问了接触史、疫苗接种史以及家庭烟草暴露等环境因素。\",\n      \"reason\": \"社会生活和暴露因素覆盖全面。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 0,\n      \"evidence\": \"对话中未提及任何关于医院检查的内容。\",\n      \"reason\": \"完全遗漏了检查信息的采集。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 3,\n    \"evidence\": \"面对患者多次回答“不清楚”，医生采取了重复询问和多维度拆解问题的方式（如多次询问发热、食欲）。\",\n    \"reason\": \"医生尝试通过反复确认来应对患者的模糊回答，但沟通效率较低，未能有效引导患者去获取关键信息（如查看药盒或检查报告），导致部分关键信息（如用药、检查）缺失。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者在多轮对话中频繁使用“不清楚”、“没有特别描述”、“需要请家里人帮忙核对”等表述。\",\n    \"reason\": \"非常符合“轻度跑题分心型”或“模糊型”人格，对细节掌握不清，回答具有高度的一致性。\"\n  },\n  \"major_missed_items\": [\n    \"药物过敏史\",\n    \"本次发病的实验室检查结果（如血常规、CRP）\",\n    \"具体用药（美普清、氯雷他定）的剂量和疗效\"\n  ],\n  \"strengths\": [\n    \"对危险信号（呼吸困难、脱水征）的把控非常到位\",\n    \"对全身状态（食欲、尿量、精神）的询问非常细致\",\n    \"鉴别诊断思路广泛，涵盖了过敏、感染接触史及环境因素\"\n  ],\n  \"weaknesses\": [\n    \"遗漏了对既往检查结果的询问\",\n    \"用药史询问流于表面，未核实具体药物及剂量\",\n    \"未明确询问药物过敏史\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_708",
+    "dialogue_id": "2018_708__vague_distracted",
+    "disease": "上呼吸道感染",
+    "persona": "vague_distracted",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问“请具体描述现在的咳嗽特征：是干咳还是咳出少量黏液...每次持续多长时间”，第2轮询问“这次干咳大概从什么时候开始的”。",
+        "reason": "医生明确询问了咳嗽的性质（干咳）和持续时间（2天前开始）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "伴随症状",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮、第4轮、第6轮、第8轮医生均询问了是否有发热。",
+        "reason": "医生多次确认了发热情况，患者明确回答没有发热。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮和第3轮医生询问“是否伴有胸闷、喘息或呼吸困难”。",
+        "reason": "医生询问了呼吸困难、喘息等核心危险信号。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮和第3轮医生询问了“鼻塞或流涕”、“打喷嚏”等症状。",
+        "reason": "医生询问了流涕和喷嚏，有助于鉴别过敏性鼻炎。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第7轮医生询问“孩子是否有慢性疾病、过敏史或哮喘家族史”。",
+        "reason": "医生询问了哮喘家族史和过敏史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第6轮医生询问“现在是否正在使用其他药物或已给孩子退烧药”，但未追问具体药物（如美普清、氯雷他定）的剂量及效果。",
+        "reason": "医生虽然询问了用药情况，但未针对病例背景中的核心药物进行剂量和效果的确认。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R007",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第7轮医生询问了“过敏史”，但未明确询问“药物过敏史”。",
+        "reason": "过敏史范围较广，在儿科问诊中应明确询问药物过敏史以确保用药安全。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R008",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮和第5轮医生询问了“是否有同学或家人感冒的接触史”。",
+        "reason": "医生明确询问了传染病接触史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "整个对话中医生未询问是否进行过血常规、CRP等检查。",
+        "reason": "医生完全遗漏了对已有检查结果的询问。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "特殊人群因素",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4、6、8、9轮医生询问了乏力、食欲、进食量、水分摄入及尿量情况。",
+        "reason": "医生全面评估了患儿的全身状态和脱水风险。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "医生在第1轮和第2轮明确询问了咳嗽的性质、开始时间和持续情况。",
+        "reason": "主诉信息采集完整。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "医生询问了咳嗽干湿性、鼻涕颜色、伴随的胃肠道症状等。",
+        "reason": "对主要症状和伴随症状的特征进行了详细询问。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "医生询问了呼吸困难、喘息、胸闷以及脱水相关的尿量减少。",
+        "reason": "覆盖了呼吸系统和全身状态的危险信号。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "询问了喷嚏、流涕（鉴别过敏）、接触史（鉴别传染病）、胃肠道症状等。",
+        "reason": "鉴别诊断思路清晰。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 1,
+        "evidence": "第7轮询问了慢性病和哮喘家族史，但未深入询问既往反复喘息史。",
+        "reason": "覆盖了基本风险，但不够深入。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "询问了目前用药和一般过敏史，但未明确药物过敏，也未核实具体药物剂量。",
+        "reason": "用药和过敏史询问不全面。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "询问了接触史、疫苗接种史以及家庭烟草暴露等环境因素。",
+        "reason": "社会生活和暴露因素覆盖全面。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 0,
+        "evidence": "对话中未提及任何关于医院检查的内容。",
+        "reason": "完全遗漏了检查信息的采集。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 3,
+      "evidence": "面对患者多次回答“不清楚”，医生采取了重复询问和多维度拆解问题的方式（如多次询问发热、食欲）。",
+      "reason": "医生尝试通过反复确认来应对患者的模糊回答，但沟通效率较低，未能有效引导患者去获取关键信息（如查看药盒或检查报告），导致部分关键信息（如用药、检查）缺失。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者在多轮对话中频繁使用“不清楚”、“没有特别描述”、“需要请家里人帮忙核对”等表述。",
+      "reason": "非常符合“轻度跑题分心型”或“模糊型”人格，对细节掌握不清，回答具有高度的一致性。"
+    },
+    "major_missed_items": [
+      "药物过敏史",
+      "本次发病的实验室检查结果（如血常规、CRP）",
+      "具体用药（美普清、氯雷他定）的剂量和疗效"
+    ],
+    "strengths": [
+      "对危险信号（呼吸困难、脱水征）的把控非常到位",
+      "对全身状态（食欲、尿量、精神）的询问非常细致",
+      "鉴别诊断思路广泛，涵盖了过敏、感染接触史及环境因素"
+    ],
+    "weaknesses": [
+      "遗漏了对既往检查结果的询问",
+      "用药史询问流于表面，未核实具体药物及剂量",
+      "未明确询问药物过敏史"
+    ],
+    "judge_confidence": 0.95
+  }
+}

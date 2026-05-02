@@ -1,0 +1,188 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_1404\",\n  \"dialogue_id\": \"2018_1404__poor_timeline_memory\",\n  \"disease\": \"肋间神经痛\",\n  \"persona\": \"poor_timeline_memory\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问：请用一个句子描述这次疼痛的位置、性质（尖锐/灼烧/钝痛等）...以及起始时间、持续时长。第2轮医生再次询问起始时间、性质、部位。\",\n      \"reason\": \"医生在多轮对话中详细询问了疼痛的部位、性质和起病时间。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"伴随症状\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮医生询问：是否出现胸部皮疹等全身性或局部异常。第6轮医生询问：最近是否出现皮疹或新水疱沿胸背分布？\",\n      \"reason\": \"医生明确询问了皮疹和水疱情况，以排除带状疱疹。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮、第5轮、第6轮和第9轮医生多次询问是否伴随呼吸困难、胸闷、发热、出汗、心悸等症状。\",\n      \"reason\": \"医生多次排查了心血管及呼吸系统的危险信号。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮、第2轮、第3轮、第4轮、第6轮和第10轮医生均询问了呼吸、咳嗽、翻身或运动是否加重疼痛。\",\n      \"reason\": \"医生反复确认了诱发因素，有助于鉴别诊断。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮医生询问：是否有以往类似发作或确诊为肋间神经痛、带状疱疹等病史，以及胸部外伤史。第10轮再次询问胸部外伤史。\",\n      \"reason\": \"医生询问了既往病史和外伤史，虽然未提及结核或肿瘤，但覆盖了核心内容。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第8轮医生询问：最近是否使用过止痛药或其他药物及其效果如何。第10轮询问是否尝试过使用止痛药等自我处理措施。\",\n      \"reason\": \"医生询问了用药情况及效果，尽管患者无法提供细节。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"整段对话中，医生未询问患者是否做过胸部影像学检查（如X线、CT）或心电图。\",\n      \"reason\": \"医生完全遗漏了对既往检查结果的询问。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"整段对话中，医生未询问劳累、熬夜、压力或受凉感冒史。\",\n      \"reason\": \"医生未覆盖诱发因素中的社会生活维度。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮询问是否有麻木或刺痛，第4轮询问是否有麻木，第8轮询问是否伴随麻木、刺痛、皮肤发热等异常感觉。\",\n      \"reason\": \"医生询问了感觉异常相关症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"整段对话中，医生未询问药物过敏史。\",\n      \"reason\": \"医生完全遗漏了用药安全的核心环节——过敏史询问。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"医生在第1轮和第2轮明确询问了疼痛的部位、性质、起始时间和持续时间。\",\n      \"reason\": \"主诉信息采集全面。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"医生多次询问疼痛的性质（灼烧感）、放射情况以及与呼吸运动的关系。\",\n      \"reason\": \"对症状的细节刻画非常深入。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"医生在第2、5、6、9轮多次排查心肺急症相关的危险信号。\",\n      \"reason\": \"危险信号排查充分且具有重复确认意识。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"医生询问了皮疹（排除带状疱疹）、外伤史、以及与呼吸咳嗽的关系。\",\n      \"reason\": \"鉴别诊断思路清晰。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 1,\n      \"evidence\": \"询问了既往肋间神经痛病史和外伤史，但未涉及脊柱肿瘤、结核等更深层次的继发原因。\",\n      \"reason\": \"既往史询问尚可，但不够全面。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"询问了近期用药情况，但完全没有询问药物过敏史。\",\n      \"reason\": \"遗漏了极其重要的过敏史。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 0,\n      \"evidence\": \"未询问任何关于生活习惯、压力或受凉的情况。\",\n      \"reason\": \"该维度完全缺失。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 0,\n      \"evidence\": \"未询问任何影像学或心电图检查经历。\",\n      \"reason\": \"该维度完全缺失。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 2,\n    \"evidence\": \"患者在第1轮到第4轮反复表达“记不清楚”、“不知道”，但医生在第2、3、4轮依然使用几乎相同的长句和多重提问方式询问相同的信息。\",\n    \"reason\": \"医生面对“时间线模糊型”患者，未能调整策略（如使用封闭式问题、锚点法或简化提问），而是机械地重复复杂提问，导致问诊效率低下且未能获取有效信息。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者在所有轮次中均表现出对时间、诱因、用药细节的极度模糊，多次使用“记不清楚”、“没记录”、“不清楚”等表述。\",\n    \"reason\": \"患者完美契合了“时间线模糊型”的人格设定，表现始终如一。\"\n  },\n  \"major_missed_items\": [\n    \"药物过敏史\",\n    \"既往影像学检查（CT/X线）及心电图结果\",\n    \"社会生活因素（劳累、受凉等）\",\n    \"脊柱相关病史（肿瘤、结核、手术史）\"\n  ],\n  \"strengths\": [\n    \"对疼痛性质和部位的询问非常细致\",\n    \"具有极强的风险防范意识，多次排查心血管危险信号\",\n    \"对鉴别诊断（如带状疱疹）的意识较强\"\n  ],\n  \"weaknesses\": [\n    \"沟通方式僵化，未能根据患者记忆力差的特点调整问诊技巧\",\n    \"严重遗漏药物过敏史，存在医疗安全隐患\",\n    \"忽视了既往辅助检查信息的收集\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_1404",
+    "dialogue_id": "2018_1404__poor_timeline_memory",
+    "disease": "肋间神经痛",
+    "persona": "poor_timeline_memory",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问：请用一个句子描述这次疼痛的位置、性质（尖锐/灼烧/钝痛等）...以及起始时间、持续时长。第2轮医生再次询问起始时间、性质、部位。",
+        "reason": "医生在多轮对话中详细询问了疼痛的部位、性质和起病时间。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "伴随症状",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮医生询问：是否出现胸部皮疹等全身性或局部异常。第6轮医生询问：最近是否出现皮疹或新水疱沿胸背分布？",
+        "reason": "医生明确询问了皮疹和水疱情况，以排除带状疱疹。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮、第5轮、第6轮和第9轮医生多次询问是否伴随呼吸困难、胸闷、发热、出汗、心悸等症状。",
+        "reason": "医生多次排查了心血管及呼吸系统的危险信号。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮、第2轮、第3轮、第4轮、第6轮和第10轮医生均询问了呼吸、咳嗽、翻身或运动是否加重疼痛。",
+        "reason": "医生反复确认了诱发因素，有助于鉴别诊断。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮医生询问：是否有以往类似发作或确诊为肋间神经痛、带状疱疹等病史，以及胸部外伤史。第10轮再次询问胸部外伤史。",
+        "reason": "医生询问了既往病史和外伤史，虽然未提及结核或肿瘤，但覆盖了核心内容。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R006",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第8轮医生询问：最近是否使用过止痛药或其他药物及其效果如何。第10轮询问是否尝试过使用止痛药等自我处理措施。",
+        "reason": "医生询问了用药情况及效果，尽管患者无法提供细节。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R007",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "整段对话中，医生未询问患者是否做过胸部影像学检查（如X线、CT）或心电图。",
+        "reason": "医生完全遗漏了对既往检查结果的询问。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "整段对话中，医生未询问劳累、熬夜、压力或受凉感冒史。",
+        "reason": "医生未覆盖诱发因素中的社会生活维度。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮询问是否有麻木或刺痛，第4轮询问是否有麻木，第8轮询问是否伴随麻木、刺痛、皮肤发热等异常感觉。",
+        "reason": "医生询问了感觉异常相关症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "整段对话中，医生未询问药物过敏史。",
+        "reason": "医生完全遗漏了用药安全的核心环节——过敏史询问。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "医生在第1轮和第2轮明确询问了疼痛的部位、性质、起始时间和持续时间。",
+        "reason": "主诉信息采集全面。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "医生多次询问疼痛的性质（灼烧感）、放射情况以及与呼吸运动的关系。",
+        "reason": "对症状的细节刻画非常深入。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "医生在第2、5、6、9轮多次排查心肺急症相关的危险信号。",
+        "reason": "危险信号排查充分且具有重复确认意识。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "医生询问了皮疹（排除带状疱疹）、外伤史、以及与呼吸咳嗽的关系。",
+        "reason": "鉴别诊断思路清晰。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 1,
+        "evidence": "询问了既往肋间神经痛病史和外伤史，但未涉及脊柱肿瘤、结核等更深层次的继发原因。",
+        "reason": "既往史询问尚可，但不够全面。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "询问了近期用药情况，但完全没有询问药物过敏史。",
+        "reason": "遗漏了极其重要的过敏史。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 0,
+        "evidence": "未询问任何关于生活习惯、压力或受凉的情况。",
+        "reason": "该维度完全缺失。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 0,
+        "evidence": "未询问任何影像学或心电图检查经历。",
+        "reason": "该维度完全缺失。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 2,
+      "evidence": "患者在第1轮到第4轮反复表达“记不清楚”、“不知道”，但医生在第2、3、4轮依然使用几乎相同的长句和多重提问方式询问相同的信息。",
+      "reason": "医生面对“时间线模糊型”患者，未能调整策略（如使用封闭式问题、锚点法或简化提问），而是机械地重复复杂提问，导致问诊效率低下且未能获取有效信息。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者在所有轮次中均表现出对时间、诱因、用药细节的极度模糊，多次使用“记不清楚”、“没记录”、“不清楚”等表述。",
+      "reason": "患者完美契合了“时间线模糊型”的人格设定，表现始终如一。"
+    },
+    "major_missed_items": [
+      "药物过敏史",
+      "既往影像学检查（CT/X线）及心电图结果",
+      "社会生活因素（劳累、受凉等）",
+      "脊柱相关病史（肿瘤、结核、手术史）"
+    ],
+    "strengths": [
+      "对疼痛性质和部位的询问非常细致",
+      "具有极强的风险防范意识，多次排查心血管危险信号",
+      "对鉴别诊断（如带状疱疹）的意识较强"
+    ],
+    "weaknesses": [
+      "沟通方式僵化，未能根据患者记忆力差的特点调整问诊技巧",
+      "严重遗漏药物过敏史，存在医疗安全隐患",
+      "忽视了既往辅助检查信息的收集"
+    ],
+    "judge_confidence": 0.95
+  }
+}

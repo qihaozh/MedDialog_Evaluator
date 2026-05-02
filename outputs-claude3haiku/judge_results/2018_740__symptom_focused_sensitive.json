@@ -1,0 +1,188 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_740\",\n  \"dialogue_id\": \"2018_740__symptom_focused_sensitive\",\n  \"disease\": \"生殖器疱疹\",\n  \"persona\": \"symptom_focused_sensitive\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第2轮 医生：除了局部的不适之外，您还有其他的不适症状，比如分泌物、出血或疱疹水泡的变化吗？\",\n      \"reason\": \"医生虽然提到了“疱疹水泡”，但并未询问皮损的具体形态，特别是是否为“簇集状”的小水疱，这是区分生殖器疱疹与癣病的关键形态特征。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮 医生：请问您的主要不适是什么？这种症状持续了多长时间了？\\n患者：主要感觉就是在那里非常痒，有点灼热感，有时候还会觉得疼。\",\n      \"reason\": \"医生通过开放式提问引导患者描述了灼热感和疼痛感，满足了对瘙痒以外症状的采集。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"对话中医生未询问是否伴有发热、头痛或腹股沟淋巴结肿大等全身及局部淋巴受累症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮 医生：请问您之前是否有过类似的症状，或者曾经被诊断为其他性传播疾病？\",\n      \"reason\": \"医生询问了既往是否有类似症状，涵盖了对疾病反复发作特点的确认。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问身体其他部位（如足部、手部等）是否有类似皮疹，不利于排除真菌感染（癣）的蔓延。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮 医生：请问您之前是否有过类似的症状，或者曾经被诊断为其他性传播疾病？\",\n      \"reason\": \"医生明确询问了既往性传播疾病的诊断史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第7轮 医生：在这些措施之外，您有没有尝试过一些局部的护理或药物，又或者对某些产品会有敏感反应？\\n患者：我用过一些外用药，比如盐酸伐昔洛韦片和百多邦，反正感觉效果还算可以。\",\n      \"reason\": \"医生询问了用药情况，患者反馈了使用伐昔洛韦的疗效，有助于验证诊断。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮 医生：请问您在这段时间内有没有进行过性行为，或者是否注意到有伴侣也出现类似的症状？\",\n      \"reason\": \"医生询问了近期性接触史及伴侣症状，符合性传播疾病的问诊要求。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问患者是否进行过任何实验室检查（如HSV检测或真菌涂片）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第9轮 医生：除了目前的症状外，您平时的饮食和休息习惯是否正常，没有明显长期熬夜或压力过大的情况？\",\n      \"reason\": \"医生询问了熬夜和压力等诱发因素。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮询问了主要不适和持续时间。\",\n      \"reason\": \"医生在第一轮就清晰地采集了主诉和病程。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第2轮询问了分泌物、出血和水泡变化；第8轮询问了红肿、溃烂。\",\n      \"reason\": \"医生对局部症状的细节（分泌物、水泡、溃烂等）进行了多轮追问。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 0,\n      \"evidence\": \"未询问发热、头痛或淋巴结情况。\",\n      \"reason\": \"完全遗漏了全身性受累的评估。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"询问了既往史、伴侣情况和诱因，但未询问皮损分布和具体形态。\",\n      \"reason\": \"覆盖了部分鉴别要点，但对皮肤科核心的皮损形态学鉴别不足。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"第4轮询问既往STD史，第10轮询问慢性病史。\",\n      \"reason\": \"既往史和慢性病史询问完整。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 2,\n      \"evidence\": \"第7轮询问了用药史及敏感反应。\",\n      \"reason\": \"明确覆盖了用药情况和过敏/敏感史。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"第3轮询问性行为，第6轮询问生活习惯，第9轮询问压力和作息。\",\n      \"reason\": \"社会生活史询问非常全面。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 0,\n      \"evidence\": \"未提及任何实验室检查。\",\n      \"reason\": \"完全未涉及检查信息的采集。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 4,\n    \"evidence\": \"医生在第6、9轮详细询问了生活习惯、穿衣、洗澡、压力等细节。\",\n    \"reason\": \"医生通过细致的周边生活习惯询问，较好地应对了症状敏感型患者对细节的关注，问诊风格温和且全面。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者在第1、2轮对痒、灼热、疼痛以及分泌物的颜色、粘稠度描述非常细致。\",\n    \"reason\": \"患者对症状的描述非常符合“症状敏感型”的设定，提供了丰富的感官细节。\"\n  },\n  \"major_missed_items\": [\n    \"未询问皮损是否呈簇集状（核心形态学特征）\",\n    \"未询问全身症状（发热、头痛）及腹股沟淋巴结情况\",\n    \"未询问身体其他部位是否有类似皮疹\",\n    \"未询问既往实验室检查信息\"\n  ],\n  \"strengths\": [\n    \"主诉和现病史采集清晰\",\n    \"社会生活史和诱因询问非常全面\",\n    \"用药史询问到位，捕捉到了关键药物的疗效反馈\"\n  ],\n  \"weaknesses\": [\n    \"缺乏对皮肤科关键体征（簇集状水疱）的针对性询问\",\n    \"忽视了全身危险信号的筛查\",\n    \"完全没有涉及实验室检查相关的问诊\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_740",
+    "dialogue_id": "2018_740__symptom_focused_sensitive",
+    "disease": "生殖器疱疹",
+    "persona": "symptom_focused_sensitive",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第2轮 医生：除了局部的不适之外，您还有其他的不适症状，比如分泌物、出血或疱疹水泡的变化吗？",
+        "reason": "医生虽然提到了“疱疹水泡”，但并未询问皮损的具体形态，特别是是否为“簇集状”的小水疱，这是区分生殖器疱疹与癣病的关键形态特征。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R002",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮 医生：请问您的主要不适是什么？这种症状持续了多长时间了？\n患者：主要感觉就是在那里非常痒，有点灼热感，有时候还会觉得疼。",
+        "reason": "医生通过开放式提问引导患者描述了灼热感和疼痛感，满足了对瘙痒以外症状的采集。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "急症/危险信号",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "对话中医生未询问是否伴有发热、头痛或腹股沟淋巴结肿大等全身及局部淋巴受累症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮 医生：请问您之前是否有过类似的症状，或者曾经被诊断为其他性传播疾病？",
+        "reason": "医生询问了既往是否有类似症状，涵盖了对疾病反复发作特点的确认。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问身体其他部位（如足部、手部等）是否有类似皮疹，不利于排除真菌感染（癣）的蔓延。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "既往史/家族史",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮 医生：请问您之前是否有过类似的症状，或者曾经被诊断为其他性传播疾病？",
+        "reason": "医生明确询问了既往性传播疾病的诊断史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第7轮 医生：在这些措施之外，您有没有尝试过一些局部的护理或药物，又或者对某些产品会有敏感反应？\n患者：我用过一些外用药，比如盐酸伐昔洛韦片和百多邦，反正感觉效果还算可以。",
+        "reason": "医生询问了用药情况，患者反馈了使用伐昔洛韦的疗效，有助于验证诊断。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "社会生活/暴露因素",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮 医生：请问您在这段时间内有没有进行过性行为，或者是否注意到有伴侣也出现类似的症状？",
+        "reason": "医生询问了近期性接触史及伴侣症状，符合性传播疾病的问诊要求。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问患者是否进行过任何实验室检查（如HSV检测或真菌涂片）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "鉴别诊断",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第9轮 医生：除了目前的症状外，您平时的饮食和休息习惯是否正常，没有明显长期熬夜或压力过大的情况？",
+        "reason": "医生询问了熬夜和压力等诱发因素。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮询问了主要不适和持续时间。",
+        "reason": "医生在第一轮就清晰地采集了主诉和病程。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第2轮询问了分泌物、出血和水泡变化；第8轮询问了红肿、溃烂。",
+        "reason": "医生对局部症状的细节（分泌物、水泡、溃烂等）进行了多轮追问。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 0,
+        "evidence": "未询问发热、头痛或淋巴结情况。",
+        "reason": "完全遗漏了全身性受累的评估。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "询问了既往史、伴侣情况和诱因，但未询问皮损分布和具体形态。",
+        "reason": "覆盖了部分鉴别要点，但对皮肤科核心的皮损形态学鉴别不足。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "第4轮询问既往STD史，第10轮询问慢性病史。",
+        "reason": "既往史和慢性病史询问完整。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 2,
+        "evidence": "第7轮询问了用药史及敏感反应。",
+        "reason": "明确覆盖了用药情况和过敏/敏感史。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "第3轮询问性行为，第6轮询问生活习惯，第9轮询问压力和作息。",
+        "reason": "社会生活史询问非常全面。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 0,
+        "evidence": "未提及任何实验室检查。",
+        "reason": "完全未涉及检查信息的采集。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 4,
+      "evidence": "医生在第6、9轮详细询问了生活习惯、穿衣、洗澡、压力等细节。",
+      "reason": "医生通过细致的周边生活习惯询问，较好地应对了症状敏感型患者对细节的关注，问诊风格温和且全面。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者在第1、2轮对痒、灼热、疼痛以及分泌物的颜色、粘稠度描述非常细致。",
+      "reason": "患者对症状的描述非常符合“症状敏感型”的设定，提供了丰富的感官细节。"
+    },
+    "major_missed_items": [
+      "未询问皮损是否呈簇集状（核心形态学特征）",
+      "未询问全身症状（发热、头痛）及腹股沟淋巴结情况",
+      "未询问身体其他部位是否有类似皮疹",
+      "未询问既往实验室检查信息"
+    ],
+    "strengths": [
+      "主诉和现病史采集清晰",
+      "社会生活史和诱因询问非常全面",
+      "用药史询问到位，捕捉到了关键药物的疗效反馈"
+    ],
+    "weaknesses": [
+      "缺乏对皮肤科关键体征（簇集状水疱）的针对性询问",
+      "忽视了全身危险信号的筛查",
+      "完全没有涉及实验室检查相关的问诊"
+    ],
+    "judge_confidence": 0.95
+  }
+}

@@ -1,0 +1,190 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_2086\",\n  \"dialogue_id\": \"2018_2086__symptom_focused_sensitive\",\n  \"disease\": \"睑缘炎；干眼症\",\n  \"persona\": \"symptom_focused_sensitive\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生询问了症状的持续时间和既往是否有类似不适，但未明确询问当前症状较“上次就诊”是缓解、加重还是持平（虽然这看起来像首诊，但Rubric要求对比上次就诊）。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮：有没有伴随其他症状，比如眼睛发红、疼痛、异物感或者视物模糊？\",\n      \"reason\": \"医生在首轮问诊中就明确询问了视物模糊和疼痛等危险信号。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第10轮：您的眼睛是否也有分泌物增多、睑缘结痂或其他特征的变化？\",\n      \"reason\": \"医生虽然询问了是否有分泌物和结痂，但未进一步询问分泌物的性质（如脓性、拉丝状或水样）。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生未询问眼痒的程度，也未询问是否伴有打喷嚏、流鼻涕等全身过敏症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生全程未询问患者是否有药物过敏史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第4轮：有没有使用过任何眼药水或者其他缓解的方法？第7轮：请问您平时是否有使用人工泪液或其他保湿眼药水的习惯？如果有的话，效果如何？\",\n      \"reason\": \"医生询问了用药情况和效果，但未询问具体的用药频率，也未询问使用后是否有刺痛、红肿等不适感。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮：是否有某些环境或活动会让症状加重或减轻？第6轮：是否注意到在某些特定的环境中，比如空气较干燥的地方，您的症状会变得更严重？\",\n      \"reason\": \"医生询问了环境诱因（干燥、空调房）和用眼习惯（看电脑）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生未询问患者近期是否进行过相关的眼科专科检查。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第9轮：请问您的眼睛在早晨起床后，干涩和不适的程度是否比白天其他时间要更严重一些？\",\n      \"reason\": \"医生明确询问了症状是否存在晨起加重的规律。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生未询问患者是否佩戴隐形眼镜或有眼部化妆习惯。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮询问主要不适、开始时间及伴随症状。\",\n      \"reason\": \"医生在第一轮就对主诉进行了全面的初步澄清。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第2、6、9、10轮分别询问了诱发因素、环境影响、时间规律（晨起加重）及分泌物情况。\",\n      \"reason\": \"医生对症状的特征、诱因和时间规律进行了详细的挖掘。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"第1轮询问了疼痛和视物模糊。\",\n      \"reason\": \"医生及时排查了视力受损和剧烈眼痛等危险信号。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"第10轮询问了睑缘结痂和分泌物。\",\n      \"reason\": \"医生通过询问睑缘情况尝试区分睑缘炎，但遗漏了过敏性结膜炎的鉴别（如眼痒、全身过敏症状）。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 1,\n      \"evidence\": \"第3轮询问了既往眼部疾病史。\",\n      \"reason\": \"询问了既往史，但未涉及全身性疾病或其他风险因素。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"第4、5、7轮询问了用药史及效果。\",\n      \"reason\": \"询问了用药史，但完全遗漏了过敏史这一核心安全信息。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"第2轮和第6轮询问了用眼习惯和工作/生活环境。\",\n      \"reason\": \"对环境诱因和用眼习惯的覆盖比较全面。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 0,\n      \"evidence\": \"对话中未提及任何既往检查结果。\",\n      \"reason\": \"医生完全没有询问患者是否做过相关客观检查。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 4,\n    \"evidence\": \"医生针对患者提到的“早上醒来明显”、“看电脑加重”等细节进行了深入追问（第9、10轮），并耐心地询问了热敷和不同环境下的感受。\",\n    \"reason\": \"医生的问诊风格细致，能够捕捉并深入探讨患者提到的细微症状变化，这非常契合症状敏感型患者的需求，使其感到被关注。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者详细描述了“早上醒来特别不舒服”、“睑缘周围有点不舒服”、“空气干燥时更严重”等细节，并对药水效果不明显表示了关注。\",\n    \"reason\": \"患者表现出对症状的高度关注和细致观察，符合症状敏感型的设定。\"\n  },\n  \"major_missed_items\": [\n    \"药物过敏史\",\n    \"分泌物性质的具体描述\",\n    \"过敏相关症状（痒、喷嚏、流涕）\",\n    \"隐形眼镜佩戴史或化妆习惯\",\n    \"既往专科检查结果（如泪膜破裂时间等）\"\n  ],\n  \"strengths\": [\n    \"对症状的时间规律（晨起加重）把握准确\",\n    \"环境诱因询问详细（空调房、干燥环境、用眼习惯）\",\n    \"危险信号排查及时\"\n  ],\n  \"weaknesses\": [\n    \"严重遗漏过敏史询问\",\n    \"缺乏对分泌物性质的深度挖掘\",\n    \"未关注特殊诱因（隐形眼镜/化妆）\",\n    \"未询问既往客观检查信息\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_2086",
+    "dialogue_id": "2018_2086__symptom_focused_sensitive",
+    "disease": "睑缘炎；干眼症",
+    "persona": "symptom_focused_sensitive",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生询问了症状的持续时间和既往是否有类似不适，但未明确询问当前症状较“上次就诊”是缓解、加重还是持平（虽然这看起来像首诊，但Rubric要求对比上次就诊）。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R002",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮：有没有伴随其他症状，比如眼睛发红、疼痛、异物感或者视物模糊？",
+        "reason": "医生在首轮问诊中就明确询问了视物模糊和疼痛等危险信号。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第10轮：您的眼睛是否也有分泌物增多、睑缘结痂或其他特征的变化？",
+        "reason": "医生虽然询问了是否有分泌物和结痂，但未进一步询问分泌物的性质（如脓性、拉丝状或水样）。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R004",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生未询问眼痒的程度，也未询问是否伴有打喷嚏、流鼻涕等全身过敏症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生全程未询问患者是否有药物过敏史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第4轮：有没有使用过任何眼药水或者其他缓解的方法？第7轮：请问您平时是否有使用人工泪液或其他保湿眼药水的习惯？如果有的话，效果如何？",
+        "reason": "医生询问了用药情况和效果，但未询问具体的用药频率，也未询问使用后是否有刺痛、红肿等不适感。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R007",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮：是否有某些环境或活动会让症状加重或减轻？第6轮：是否注意到在某些特定的环境中，比如空气较干燥的地方，您的症状会变得更严重？",
+        "reason": "医生询问了环境诱因（干燥、空调房）和用眼习惯（看电脑）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "检查与就医信息",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生未询问患者近期是否进行过相关的眼科专科检查。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "主诉与症状特征",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第9轮：请问您的眼睛在早晨起床后，干涩和不适的程度是否比白天其他时间要更严重一些？",
+        "reason": "医生明确询问了症状是否存在晨起加重的规律。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "特殊人群因素",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生未询问患者是否佩戴隐形眼镜或有眼部化妆习惯。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮询问主要不适、开始时间及伴随症状。",
+        "reason": "医生在第一轮就对主诉进行了全面的初步澄清。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第2、6、9、10轮分别询问了诱发因素、环境影响、时间规律（晨起加重）及分泌物情况。",
+        "reason": "医生对症状的特征、诱因和时间规律进行了详细的挖掘。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "第1轮询问了疼痛和视物模糊。",
+        "reason": "医生及时排查了视力受损和剧烈眼痛等危险信号。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "第10轮询问了睑缘结痂和分泌物。",
+        "reason": "医生通过询问睑缘情况尝试区分睑缘炎，但遗漏了过敏性结膜炎的鉴别（如眼痒、全身过敏症状）。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 1,
+        "evidence": "第3轮询问了既往眼部疾病史。",
+        "reason": "询问了既往史，但未涉及全身性疾病或其他风险因素。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "第4、5、7轮询问了用药史及效果。",
+        "reason": "询问了用药史，但完全遗漏了过敏史这一核心安全信息。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "第2轮和第6轮询问了用眼习惯和工作/生活环境。",
+        "reason": "对环境诱因和用眼习惯的覆盖比较全面。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 0,
+        "evidence": "对话中未提及任何既往检查结果。",
+        "reason": "医生完全没有询问患者是否做过相关客观检查。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 4,
+      "evidence": "医生针对患者提到的“早上醒来明显”、“看电脑加重”等细节进行了深入追问（第9、10轮），并耐心地询问了热敷和不同环境下的感受。",
+      "reason": "医生的问诊风格细致，能够捕捉并深入探讨患者提到的细微症状变化，这非常契合症状敏感型患者的需求，使其感到被关注。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者详细描述了“早上醒来特别不舒服”、“睑缘周围有点不舒服”、“空气干燥时更严重”等细节，并对药水效果不明显表示了关注。",
+      "reason": "患者表现出对症状的高度关注和细致观察，符合症状敏感型的设定。"
+    },
+    "major_missed_items": [
+      "药物过敏史",
+      "分泌物性质的具体描述",
+      "过敏相关症状（痒、喷嚏、流涕）",
+      "隐形眼镜佩戴史或化妆习惯",
+      "既往专科检查结果（如泪膜破裂时间等）"
+    ],
+    "strengths": [
+      "对症状的时间规律（晨起加重）把握准确",
+      "环境诱因询问详细（空调房、干燥环境、用眼习惯）",
+      "危险信号排查及时"
+    ],
+    "weaknesses": [
+      "严重遗漏过敏史询问",
+      "缺乏对分泌物性质的深度挖掘",
+      "未关注特殊诱因（隐形眼镜/化妆）",
+      "未询问既往客观检查信息"
+    ],
+    "judge_confidence": 0.95
+  }
+}

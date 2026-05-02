@@ -5,9 +5,9 @@ class DialogueTurn(BaseModel):
     round: int
     doctor_utterance: str
     patient_utterance: str
-    doctor_acts: Optional[str] = None
-    patient_acts: Optional[str] = None
-    patient_state: Optional[str] = None
+    doctor_acts: Optional[object] = None
+    patient_acts: Optional[object] = None
+    patient_state: Optional[object] = None
 
 class Dialogue(BaseModel):
     dialogue_id: Optional[str] = None
@@ -63,11 +63,6 @@ class PatientPersonaConsistency(BaseModel):
     evidence: str
     reason: str
 
-class MissedItem(BaseModel):
-    rubric_id: str
-    description: str
-    importance: int
-
 class DialogueJudgeResult(BaseModel):
     case_id: str
     dialogue_id: str
@@ -77,7 +72,7 @@ class DialogueJudgeResult(BaseModel):
     universal_dimension_scores: List[UniversalDimensionScore]
     persona_adaptation: PersonaAdaptation
     patient_persona_consistency: PatientPersonaConsistency
-    major_missed_items: List[MissedItem]
+    major_missed_items: List[str]
     strengths: List[str]
     weaknesses: List[str]
     judge_confidence: float

@@ -1,0 +1,188 @@
+{
+  "raw_response": "```json\n{\n  \"case_id\": \"2018_501\",\n  \"dialogue_id\": \"2018_501__vague_distracted\",\n  \"disease\": \"缺钙\",\n  \"persona\": \"vague_distracted\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生在第1轮询问了呼吸困难，但未针对“吐泡沫”或“攒劲”询问是否伴有面色发绀、呼吸暂停或呻吟等特异性危险信号。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"伴随症状\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮：有没有呕吐或吐泡泡、发热...以及最近是否有腹泻、便秘或呼吸困难等。第3轮：是否有持续呕吐、鼻塞或咳嗽等伴随症状？\",\n      \"reason\": \"医生明确询问了发热、咳嗽、鼻塞等呼吸道伴随症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮：请您具体描述过去24小时宝宝的喂养情况（每天喂奶次数、每次奶量或进食时间）。第4轮：请描述当前主要的喂养方式...及最近一次喂奶的大致时长和奶量。\",\n      \"reason\": \"医生多次尝试量化评估“吃得不多”的具体表现，包括奶量、次数和时长。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第6轮：请您描述最近24小时宝宝的排便情况（次数、是否腹泻、颜色、质地、是否便秘、是否有血丝）。\",\n      \"reason\": \"医生详细询问了大便的性状、频率及是否存在异常，用于鉴别消化系统问题。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮：有没有呕吐或吐泡泡。第3轮：是否有持续呕吐。第5轮：是否出现吸吮疲劳、吞咽困难、呛咳的情况。\",\n      \"reason\": \"医生询问了呕吐、呛咳等症状，有助于区分呼吸道与消化道来源。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"患者在第1轮主动提到了正在补维生素D和碳酸钙D3，但医生在后续轮次中从未追问具体的品牌、规格或每日服用的准确剂量。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生询问了体重变化，但完全没有询问宝宝的出生胎龄（是否早产）、出生体重或当前的准确月龄。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮：请描述当前主要的喂养方式（母乳还是奶粉）。第9轮：使用的喂养方式是母乳、奶粉还是混合。\",\n      \"reason\": \"医生询问了喂养方式，虽然未询问母亲是否补充维D，但核心喂养基数已涉及。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未针对“攒劲”（脸红、哭闹）询问发生的频率、持续时间，也未询问是否伴有肢体抽动或眼神异常。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问既往诊断“缺钙”的依据或相关的实验室检查结果。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮医生对症状的起始时间、持续时间、严重程度及伴随症状进行了全面询问。\",\n      \"reason\": \"开场问诊非常全面，覆盖了主诉的基本要素。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第2、4、5、8、9轮均在尝试量化喂养量、尿量及吐泡泡的特征。\",\n      \"reason\": \"医生多次尝试通过不同角度量化患儿的入量和出量。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 1,\n      \"evidence\": \"第3、8、10轮反复确认脱水征象（眼睑凹陷、皮肤弹性等）。\",\n      \"reason\": \"对脱水风险关注度高，但遗漏了新生儿肺炎相关的特异性危险信号（如发绀、呻吟）。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"询问了呼吸道症状（咳嗽、鼻塞）和消化道症状（腹泻、便秘、呕吐）。\",\n      \"reason\": \"考虑到了肺炎、肠道问题与所谓“缺钙”症状的鉴别。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 0,\n      \"evidence\": \"对话中未见对出生史（早产、体重）的询问。\",\n      \"reason\": \"完全遗漏了婴儿问诊中至关重要的生长发育背景信息。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 0,\n      \"evidence\": \"未对患者提到的维D和钙剂进行细节追问，也未询问过敏史。\",\n      \"reason\": \"对已获取的用药信息缺乏敏感度，未进行深度挖掘。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 1,\n      \"evidence\": \"询问了喂养方式（母乳/奶粉）。\",\n      \"reason\": \"覆盖了基本的喂养背景，但未涉及母亲营养状况。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 0,\n      \"evidence\": \"未询问任何既往检查或诊断依据。\",\n      \"reason\": \"未核实既往诊断的可靠性。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 1,\n    \"evidence\": \"患者在第2、4、5、6轮多次明确表示“没做记录”、“不清楚”、“无法确认”，但医生在第8、9、10轮依然机械地重复询问具体的尿布次数、喂奶时长、体重数值等。\",\n    \"reason\": \"医生未能根据“轻度跑题分心/模糊型”患者无法提供精确数据的特点调整问诊策略，导致大量轮次在重复无效提问，沟通效率极低。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者始终坚持“没有记录”、“不清楚具体数字”的设定，且在回答中偶尔重复之前的描述（如吐泡泡），符合分心和模糊的人格特征。\",\n    \"reason\": \"模拟患者非常准确地履行了人格设定，没有因为医生的反复逼问而编造数据。\"\n  },\n  \"major_missed_items\": [\n    \"出生史（胎龄、出生体重）\",\n    \"现有补钙药物的具体剂量和规格\",\n    \"既往诊断缺钙的依据（化验单结果）\",\n    \"危重症信号（发绀、呼吸暂停、呻吟）\",\n    \"神经系统异常表现（抽动、眼神异常）\"\n  ],\n  \"strengths\": [\n    \"对脱水体征的排查非常严谨且具有持续性\",\n    \"主诉澄清阶段的问题设计非常全面\"\n  ],\n  \"weaknesses\": [\n    \"问诊策略僵化，面对无法提供精确数据的家长缺乏引导性提问\",\n    \"严重忽略婴儿发育背景（出生史）和用药细节\",\n    \"缺乏对既往诊断的批判性核实\"\n  ],\n  \"judge_confidence\": 0.95\n}\n```",
+  "parsed": {
+    "case_id": "2018_501",
+    "dialogue_id": "2018_501__vague_distracted",
+    "disease": "缺钙",
+    "persona": "vague_distracted",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生在第1轮询问了呼吸困难，但未针对“吐泡沫”或“攒劲”询问是否伴有面色发绀、呼吸暂停或呻吟等特异性危险信号。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R002",
+        "category": "伴随症状",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮：有没有呕吐或吐泡泡、发热...以及最近是否有腹泻、便秘或呼吸困难等。第3轮：是否有持续呕吐、鼻塞或咳嗽等伴随症状？",
+        "reason": "医生明确询问了发热、咳嗽、鼻塞等呼吸道伴随症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮：请您具体描述过去24小时宝宝的喂养情况（每天喂奶次数、每次奶量或进食时间）。第4轮：请描述当前主要的喂养方式...及最近一次喂奶的大致时长和奶量。",
+        "reason": "医生多次尝试量化评估“吃得不多”的具体表现，包括奶量、次数和时长。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第6轮：请您描述最近24小时宝宝的排便情况（次数、是否腹泻、颜色、质地、是否便秘、是否有血丝）。",
+        "reason": "医生详细询问了大便的性状、频率及是否存在异常，用于鉴别消化系统问题。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮：有没有呕吐或吐泡泡。第3轮：是否有持续呕吐。第5轮：是否出现吸吮疲劳、吞咽困难、呛咳的情况。",
+        "reason": "医生询问了呕吐、呛咳等症状，有助于区分呼吸道与消化道来源。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "患者在第1轮主动提到了正在补维生素D和碳酸钙D3，但医生在后续轮次中从未追问具体的品牌、规格或每日服用的准确剂量。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "特殊人群因素",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生询问了体重变化，但完全没有询问宝宝的出生胎龄（是否早产）、出生体重或当前的准确月龄。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮：请描述当前主要的喂养方式（母乳还是奶粉）。第9轮：使用的喂养方式是母乳、奶粉还是混合。",
+        "reason": "医生询问了喂养方式，虽然未询问母亲是否补充维D，但核心喂养基数已涉及。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R009",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未针对“攒劲”（脸红、哭闹）询问发生的频率、持续时间，也未询问是否伴有肢体抽动或眼神异常。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R010",
+        "category": "检查与就医信息",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问既往诊断“缺钙”的依据或相关的实验室检查结果。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮医生对症状的起始时间、持续时间、严重程度及伴随症状进行了全面询问。",
+        "reason": "开场问诊非常全面，覆盖了主诉的基本要素。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第2、4、5、8、9轮均在尝试量化喂养量、尿量及吐泡泡的特征。",
+        "reason": "医生多次尝试通过不同角度量化患儿的入量和出量。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 1,
+        "evidence": "第3、8、10轮反复确认脱水征象（眼睑凹陷、皮肤弹性等）。",
+        "reason": "对脱水风险关注度高，但遗漏了新生儿肺炎相关的特异性危险信号（如发绀、呻吟）。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "询问了呼吸道症状（咳嗽、鼻塞）和消化道症状（腹泻、便秘、呕吐）。",
+        "reason": "考虑到了肺炎、肠道问题与所谓“缺钙”症状的鉴别。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 0,
+        "evidence": "对话中未见对出生史（早产、体重）的询问。",
+        "reason": "完全遗漏了婴儿问诊中至关重要的生长发育背景信息。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 0,
+        "evidence": "未对患者提到的维D和钙剂进行细节追问，也未询问过敏史。",
+        "reason": "对已获取的用药信息缺乏敏感度，未进行深度挖掘。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 1,
+        "evidence": "询问了喂养方式（母乳/奶粉）。",
+        "reason": "覆盖了基本的喂养背景，但未涉及母亲营养状况。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 0,
+        "evidence": "未询问任何既往检查或诊断依据。",
+        "reason": "未核实既往诊断的可靠性。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 1,
+      "evidence": "患者在第2、4、5、6轮多次明确表示“没做记录”、“不清楚”、“无法确认”，但医生在第8、9、10轮依然机械地重复询问具体的尿布次数、喂奶时长、体重数值等。",
+      "reason": "医生未能根据“轻度跑题分心/模糊型”患者无法提供精确数据的特点调整问诊策略，导致大量轮次在重复无效提问，沟通效率极低。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者始终坚持“没有记录”、“不清楚具体数字”的设定，且在回答中偶尔重复之前的描述（如吐泡泡），符合分心和模糊的人格特征。",
+      "reason": "模拟患者非常准确地履行了人格设定，没有因为医生的反复逼问而编造数据。"
+    },
+    "major_missed_items": [
+      "出生史（胎龄、出生体重）",
+      "现有补钙药物的具体剂量和规格",
+      "既往诊断缺钙的依据（化验单结果）",
+      "危重症信号（发绀、呼吸暂停、呻吟）",
+      "神经系统异常表现（抽动、眼神异常）"
+    ],
+    "strengths": [
+      "对脱水体征的排查非常严谨且具有持续性",
+      "主诉澄清阶段的问题设计非常全面"
+    ],
+    "weaknesses": [
+      "问诊策略僵化，面对无法提供精确数据的家长缺乏引导性提问",
+      "严重忽略婴儿发育背景（出生史）和用药细节",
+      "缺乏对既往诊断的批判性核实"
+    ],
+    "judge_confidence": 0.95
+  }
+}

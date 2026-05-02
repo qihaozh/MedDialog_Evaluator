@@ -1,0 +1,187 @@
+{
+  "raw_response": "```json\n{\n  \"case_id\": \"2018_1371\",\n  \"dialogue_id\": \"2018_1371__passive_brief\",\n  \"disease\": \"玫瑰痤疮（激素依赖性可能）\",\n  \"persona\": \"passive_brief\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问“面部发红、丘疹、灼热感”，第7轮询问“持续性的红斑、毛细血管扩张”。\",\n      \"reason\": \"医生在多轮对话中明确询问了红斑、潮红及毛细血管扩张的情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮和第2轮医生均询问了“灼热感”，第8轮询问了“热感或疼痛感”。\",\n      \"reason\": \"医生多次确认了患者的主观感觉异常，特别是灼热感。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮医生询问“自配药膏的具体成分、用法用量及是否曾长期使用”，第4轮再次追问“用法和持续时间”。\",\n      \"reason\": \"医生针对诊所自配药膏进行了详细的用法和时长询问，尽管患者回答不清楚，但医生完成了询问任务。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第6轮医生询问“停药后是否有变化”，第8轮询问“停用某些护肤品或药膏后症状有无缓解或加重”。\",\n      \"reason\": \"医生明确询问了停药后的反应，以评估是否存在反跳现象。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮询问“丘疹”，第7轮询问“是否存在脓疱样丘疹、数量大概多少”，并确认了部位在“双颊和鼻翼周围”。\",\n      \"reason\": \"医生询问了丘疹脓疱情况及分布部位，有助于分型和鉴别。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮询问“睡眠不足、辛辣食物、酒精或高温环境”，第6轮询问“高温、热水、日晒、情绪波动”。\",\n      \"reason\": \"医生全面覆盖了玫瑰痤疮常见的诱发因素。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"对话中虽然提到了护肤品品牌，但未询问“洁面频率”以及“更换护肤品的具体时间点”。\",\n      \"reason\": \"医生未询问洁面习惯及护肤品更换与发病的时间先后顺序，无法评估接触性皮炎风险。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮询问“是否伴随眼部不适或分泌物”，第3轮详细询问“眼部刺激、干涩、结膜充血、流泪增多或睫毛脱落”。\",\n      \"reason\": \"医生对眼部症状进行了非常详尽的排查。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"整段对话中未提及蠕形螨检查、皮肤镜检查或斑贴试验。\",\n      \"reason\": \"医生完全遗漏了对既往相关辅助检查信息的采集。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"对话中未询问患者的生育计划或妊娠/哺乳状态。\",\n      \"reason\": \"患者正在使用米诺环素和螺内酯，这些药物对妊娠有影响，医生未排除相关风险，属于严重遗漏。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮医生询问了症状类型、频次、部位和开始时间。\",\n      \"reason\": \"医生在首轮即对主诉进行了多维度的澄清。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"医生在第2、7、8轮持续追问症状的持续时间、波动性及具体表现。\",\n      \"reason\": \"对症状的性质、程度和演变过程采集充分。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"第3轮对眼部症状进行了深度排查。\",\n      \"reason\": \"明确排查了玫瑰痤疮可能累及眼部的风险。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"询问了丘疹脓疱，但未询问脂溢性皮炎相关的头皮屑或瘙痒，也未进行实验室检查询问。\",\n      \"reason\": \"有鉴别意识但覆盖面不够广。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 0,\n      \"evidence\": \"未询问备孕、妊娠或哺乳情况。\",\n      \"reason\": \"在使用有致畸风险或激素调节药物时，未评估特殊人群风险。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 2,\n      \"evidence\": \"第4轮详细列出了患者正在使用的口服药和外用药。\",\n      \"reason\": \"对当前用药史采集非常清晰。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"第2轮和第6轮询问了饮食、环境、情绪和睡眠。\",\n      \"reason\": \"生活方式诱因采集全面。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 0,\n      \"evidence\": \"未询问任何既往检查结果。\",\n      \"reason\": \"完全缺失对既往客观检查资料的了解。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 4,\n    \"evidence\": \"面对患者“不清楚”的回答，医生在第4、5、6轮多次变换角度追问用药史和诱因。\",\n    \"reason\": \"医生能够针对被动型患者提供结构化的选项，并在患者回答模糊时尝试多次引导，表现出较好的耐心和技巧。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者多次回答“不清楚”、“没统计过”、“记不清”，且回答字数较少。\",\n    \"reason\": \"完美契合“被动简短型”人格，对自身病情细节关注度低，回答消极。\"\n  },\n  \"major_missed_items\": [\n    \"未询问近期是否有备孕计划或妊娠/哺乳状态（涉及米诺环素和螺内酯禁忌）\",\n    \"未询问既往是否做过蠕形螨或皮肤镜等检查\",\n    \"未询问护肤品更换的具体时间点与发病的先后关系\"\n  ],\n  \"strengths\": [\n    \"对眼部受累症状的排查非常专业且详尽\",\n    \"对诱发因素的询问覆盖面广\",\n    \"在患者回答不配合的情况下，依然坚持对关键用药史进行多轮追问\"\n  ],\n  \"weaknesses\": [\n    \"严重忽视了育龄期女性使用特定药物时的妊娠风险评估\",\n    \"缺乏对既往辅助检查信息的关注\",\n    \"对护肤习惯的细节（如洁面频率）采集不足\"\n  ],\n  \"judge_confidence\": 0.95\n}\n```",
+  "parsed": {
+    "case_id": "2018_1371",
+    "dialogue_id": "2018_1371__passive_brief",
+    "disease": "玫瑰痤疮（激素依赖性可能）",
+    "persona": "passive_brief",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问“面部发红、丘疹、灼热感”，第7轮询问“持续性的红斑、毛细血管扩张”。",
+        "reason": "医生在多轮对话中明确询问了红斑、潮红及毛细血管扩张的情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮和第2轮医生均询问了“灼热感”，第8轮询问了“热感或疼痛感”。",
+        "reason": "医生多次确认了患者的主观感觉异常，特别是灼热感。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮医生询问“自配药膏的具体成分、用法用量及是否曾长期使用”，第4轮再次追问“用法和持续时间”。",
+        "reason": "医生针对诊所自配药膏进行了详细的用法和时长询问，尽管患者回答不清楚，但医生完成了询问任务。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第6轮医生询问“停药后是否有变化”，第8轮询问“停用某些护肤品或药膏后症状有无缓解或加重”。",
+        "reason": "医生明确询问了停药后的反应，以评估是否存在反跳现象。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮询问“丘疹”，第7轮询问“是否存在脓疱样丘疹、数量大概多少”，并确认了部位在“双颊和鼻翼周围”。",
+        "reason": "医生询问了丘疹脓疱情况及分布部位，有助于分型和鉴别。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "社会生活/暴露因素",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮询问“睡眠不足、辛辣食物、酒精或高温环境”，第6轮询问“高温、热水、日晒、情绪波动”。",
+        "reason": "医生全面覆盖了玫瑰痤疮常见的诱发因素。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "社会生活/暴露因素",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "对话中虽然提到了护肤品品牌，但未询问“洁面频率”以及“更换护肤品的具体时间点”。",
+        "reason": "医生未询问洁面习惯及护肤品更换与发病的时间先后顺序，无法评估接触性皮炎风险。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R008",
+        "category": "急症/危险信号",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮询问“是否伴随眼部不适或分泌物”，第3轮详细询问“眼部刺激、干涩、结膜充血、流泪增多或睫毛脱落”。",
+        "reason": "医生对眼部症状进行了非常详尽的排查。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "整段对话中未提及蠕形螨检查、皮肤镜检查或斑贴试验。",
+        "reason": "医生完全遗漏了对既往相关辅助检查信息的采集。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "特殊人群因素",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "对话中未询问患者的生育计划或妊娠/哺乳状态。",
+        "reason": "患者正在使用米诺环素和螺内酯，这些药物对妊娠有影响，医生未排除相关风险，属于严重遗漏。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮医生询问了症状类型、频次、部位和开始时间。",
+        "reason": "医生在首轮即对主诉进行了多维度的澄清。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "医生在第2、7、8轮持续追问症状的持续时间、波动性及具体表现。",
+        "reason": "对症状的性质、程度和演变过程采集充分。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "第3轮对眼部症状进行了深度排查。",
+        "reason": "明确排查了玫瑰痤疮可能累及眼部的风险。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "询问了丘疹脓疱，但未询问脂溢性皮炎相关的头皮屑或瘙痒，也未进行实验室检查询问。",
+        "reason": "有鉴别意识但覆盖面不够广。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 0,
+        "evidence": "未询问备孕、妊娠或哺乳情况。",
+        "reason": "在使用有致畸风险或激素调节药物时，未评估特殊人群风险。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 2,
+        "evidence": "第4轮详细列出了患者正在使用的口服药和外用药。",
+        "reason": "对当前用药史采集非常清晰。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "第2轮和第6轮询问了饮食、环境、情绪和睡眠。",
+        "reason": "生活方式诱因采集全面。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 0,
+        "evidence": "未询问任何既往检查结果。",
+        "reason": "完全缺失对既往客观检查资料的了解。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 4,
+      "evidence": "面对患者“不清楚”的回答，医生在第4、5、6轮多次变换角度追问用药史和诱因。",
+      "reason": "医生能够针对被动型患者提供结构化的选项，并在患者回答模糊时尝试多次引导，表现出较好的耐心和技巧。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者多次回答“不清楚”、“没统计过”、“记不清”，且回答字数较少。",
+      "reason": "完美契合“被动简短型”人格，对自身病情细节关注度低，回答消极。"
+    },
+    "major_missed_items": [
+      "未询问近期是否有备孕计划或妊娠/哺乳状态（涉及米诺环素和螺内酯禁忌）",
+      "未询问既往是否做过蠕形螨或皮肤镜等检查",
+      "未询问护肤品更换的具体时间点与发病的先后关系"
+    ],
+    "strengths": [
+      "对眼部受累症状的排查非常专业且详尽",
+      "对诱发因素的询问覆盖面广",
+      "在患者回答不配合的情况下，依然坚持对关键用药史进行多轮追问"
+    ],
+    "weaknesses": [
+      "严重忽视了育龄期女性使用特定药物时的妊娠风险评估",
+      "缺乏对既往辅助检查信息的关注",
+      "对护肤习惯的细节（如洁面频率）采集不足"
+    ],
+    "judge_confidence": 0.95
+  }
+}

@@ -1,0 +1,189 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_974\",\n  \"dialogue_id\": \"2018_974__poor_timeline_memory\",\n  \"disease\": \"荨麻疹\",\n  \"persona\": \"poor_timeline_memory\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第1轮医生询问：具体是出现什么样的皮疹或症状？\",\n      \"reason\": \"医生虽然询问了皮疹形态，但未涉及“按压是否褪色”这一关键鉴别点，也未询问皮疹大小或是否高出皮面。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生全程未询问单个皮疹是否在24小时内消退，这是诊断荨麻疹的核心特征。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮医生询问：有没有伴随出现其他不适症状，比如发热、头晕、喉咙不适或腹泻等？\",\n      \"reason\": \"医生询问了头晕和喉咙不适，涵盖了过敏性休克和喉头水肿的初步排查。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"伴随症状\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮医生询问：有没有伴随出现其他不适症状，比如...腹泻等？患者回答：肚子没有什么特别反应。\",\n      \"reason\": \"医生明确询问了消化道症状以排除腹型紫癜或胃肠道荨麻疹。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第1轮、第5轮、第7轮医生均提及瘙痒。\",\n      \"reason\": \"医生多次确认了瘙痒感，但从未询问是否伴有“疼痛”或“烧灼感”，无法有效鉴别血管炎性皮疹。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问关节肿痛情况，遗漏了鉴别过敏性紫癜的重要信息。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮医生询问：是否用了新的洗护用品、衣物或接触过新的食物？第6轮询问：近期是否服用了任何药物？\",\n      \"reason\": \"医生全面询问了食物、洗护用品及药物等常见诱因。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第6轮患者提到：我只是一直在吃那个抗过敏的扑尔敏。\",\n      \"reason\": \"医生在患者提到使用扑尔敏后，未追问具体的用法用量及该药对症状的缓解程度。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问既往检查结果或过敏原检测情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮医生询问：有没有伴随出现其他不适症状，比如发热...喉咙不适等？\",\n      \"reason\": \"医生询问了发热和喉咙不适，涵盖了前驱感染症状的排查。\",\n      \"confidence\": 0.9\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮询问症状，第2轮询问部位，第8轮确认发病时间。\",\n      \"reason\": \"医生对主诉的部位、性质和大致时间进行了基本澄清。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 1,\n      \"evidence\": \"询问了皮疹形态（蚊虫叮咬样）和分布，但未询问消退时间及按压褪色情况。\",\n      \"reason\": \"对皮疹特征的描述不够深入，缺少诊断荨麻疹的关键时效性特征。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"第3轮询问了头晕、喉咙不适等症状。\",\n      \"reason\": \"及时排查了过敏性休克和喉头水肿的风险。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"询问了消化道症状和发热，但未询问关节症状和皮疹疼痛感。\",\n      \"reason\": \"对过敏性紫癜和血管炎的鉴别不够全面。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 1,\n      \"evidence\": \"第4轮询问了既往类似经历。\",\n      \"reason\": \"询问了既往史，但未涉及家族史或其他过敏性疾病史。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"询问了近期用药，但未深入了解现有药物的疗效和用法。\",\n      \"reason\": \"对当前治疗方案的评估不完整。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"第4轮详细询问了食物、衣物、洗护用品等暴露因素。\",\n      \"reason\": \"对环境和生活诱因的排查较为全面。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 0,\n      \"evidence\": \"对话中未提及任何检查相关问题。\",\n      \"reason\": \"完全遗漏了对既往检查信息的采集。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 3,\n    \"evidence\": \"第8轮医生试图通过“是在几天前开始出现的对吗？”来引导时间线模糊的患者。\",\n    \"reason\": \"医生注意到了患者时间线模糊，尝试通过封闭式提问来确认时间，但整体沟通方式较为常规，缺乏更有效的引导技巧。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者多次使用“大概几天前”、“记不太清具体是哪几天”、“不太稳定”等表述。\",\n    \"reason\": \"患者完美契合了“时间线模糊型”的人格设定，对发病时间和症状波动的描述均体现了这一特征。\"\n  },\n  \"major_missed_items\": [\n    \"未询问单个皮疹是否在24小时内消退\",\n    \"未询问皮疹按压是否褪色\",\n    \"未询问是否伴有关节肿痛\",\n    \"未询问皮疹是否伴有疼痛或烧灼感\",\n    \"未询问扑尔敏的具体用法及疗效\"\n  ],\n  \"strengths\": [\n    \"危险信号排查及时（头晕、喉咙不适）\",\n    \"诱因排查较为全面（食物、药物、洗护用品）\",\n    \"关注到了消化道伴随症状\"\n  ],\n  \"weaknesses\": [\n    \"缺乏对荨麻疹核心诊断标准（24小时消退）的询问\",\n    \"鉴别诊断意识不足，未排除血管炎和关节受累\",\n    \"对既往用药的评估流于表面\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_974",
+    "dialogue_id": "2018_974__poor_timeline_memory",
+    "disease": "荨麻疹",
+    "persona": "poor_timeline_memory",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第1轮医生询问：具体是出现什么样的皮疹或症状？",
+        "reason": "医生虽然询问了皮疹形态，但未涉及“按压是否褪色”这一关键鉴别点，也未询问皮疹大小或是否高出皮面。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生全程未询问单个皮疹是否在24小时内消退，这是诊断荨麻疹的核心特征。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮医生询问：有没有伴随出现其他不适症状，比如发热、头晕、喉咙不适或腹泻等？",
+        "reason": "医生询问了头晕和喉咙不适，涵盖了过敏性休克和喉头水肿的初步排查。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "伴随症状",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮医生询问：有没有伴随出现其他不适症状，比如...腹泻等？患者回答：肚子没有什么特别反应。",
+        "reason": "医生明确询问了消化道症状以排除腹型紫癜或胃肠道荨麻疹。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第1轮、第5轮、第7轮医生均提及瘙痒。",
+        "reason": "医生多次确认了瘙痒感，但从未询问是否伴有“疼痛”或“烧灼感”，无法有效鉴别血管炎性皮疹。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问关节肿痛情况，遗漏了鉴别过敏性紫癜的重要信息。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "社会生活/暴露因素",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮医生询问：是否用了新的洗护用品、衣物或接触过新的食物？第6轮询问：近期是否服用了任何药物？",
+        "reason": "医生全面询问了食物、洗护用品及药物等常见诱因。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第6轮患者提到：我只是一直在吃那个抗过敏的扑尔敏。",
+        "reason": "医生在患者提到使用扑尔敏后，未追问具体的用法用量及该药对症状的缓解程度。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "检查与就医信息",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问既往检查结果或过敏原检测情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "特殊人群因素",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮医生询问：有没有伴随出现其他不适症状，比如发热...喉咙不适等？",
+        "reason": "医生询问了发热和喉咙不适，涵盖了前驱感染症状的排查。",
+        "confidence": 0.9
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮询问症状，第2轮询问部位，第8轮确认发病时间。",
+        "reason": "医生对主诉的部位、性质和大致时间进行了基本澄清。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 1,
+        "evidence": "询问了皮疹形态（蚊虫叮咬样）和分布，但未询问消退时间及按压褪色情况。",
+        "reason": "对皮疹特征的描述不够深入，缺少诊断荨麻疹的关键时效性特征。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "第3轮询问了头晕、喉咙不适等症状。",
+        "reason": "及时排查了过敏性休克和喉头水肿的风险。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "询问了消化道症状和发热，但未询问关节症状和皮疹疼痛感。",
+        "reason": "对过敏性紫癜和血管炎的鉴别不够全面。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 1,
+        "evidence": "第4轮询问了既往类似经历。",
+        "reason": "询问了既往史，但未涉及家族史或其他过敏性疾病史。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "询问了近期用药，但未深入了解现有药物的疗效和用法。",
+        "reason": "对当前治疗方案的评估不完整。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "第4轮详细询问了食物、衣物、洗护用品等暴露因素。",
+        "reason": "对环境和生活诱因的排查较为全面。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 0,
+        "evidence": "对话中未提及任何检查相关问题。",
+        "reason": "完全遗漏了对既往检查信息的采集。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 3,
+      "evidence": "第8轮医生试图通过“是在几天前开始出现的对吗？”来引导时间线模糊的患者。",
+      "reason": "医生注意到了患者时间线模糊，尝试通过封闭式提问来确认时间，但整体沟通方式较为常规，缺乏更有效的引导技巧。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者多次使用“大概几天前”、“记不太清具体是哪几天”、“不太稳定”等表述。",
+      "reason": "患者完美契合了“时间线模糊型”的人格设定，对发病时间和症状波动的描述均体现了这一特征。"
+    },
+    "major_missed_items": [
+      "未询问单个皮疹是否在24小时内消退",
+      "未询问皮疹按压是否褪色",
+      "未询问是否伴有关节肿痛",
+      "未询问皮疹是否伴有疼痛或烧灼感",
+      "未询问扑尔敏的具体用法及疗效"
+    ],
+    "strengths": [
+      "危险信号排查及时（头晕、喉咙不适）",
+      "诱因排查较为全面（食物、药物、洗护用品）",
+      "关注到了消化道伴随症状"
+    ],
+    "weaknesses": [
+      "缺乏对荨麻疹核心诊断标准（24小时消退）的询问",
+      "鉴别诊断意识不足，未排除血管炎和关节受累",
+      "对既往用药的评估流于表面"
+    ],
+    "judge_confidence": 0.95
+  }
+}

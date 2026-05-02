@@ -1,0 +1,188 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_733\",\n  \"dialogue_id\": \"2018_733__vague_distracted\",\n  \"disease\": \"多汗症\",\n  \"persona\": \"vague_distracted\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮 医生：请问您的主要症状是在什么时间、什么情况下开始出现的呢？\",\n      \"reason\": \"医生询问了症状出现的时间，患者回答主要在白天。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮 医生：请问您的主要症状是在什么时间、什么情况下开始出现的呢？\",\n      \"reason\": \"医生询问了诱发情况，患者明确回答“白天动的时候会出汗”。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未主动询问出汗的具体部位。虽然患者在第1轮主动提到了手脚，但医生未对此进行进一步确认或询问是否有其他部位出汗。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮 医生：除了出汗和手脚冰冷之外，您还有没有其他伴随的症状...\",\n      \"reason\": \"医生在第2轮问诊中结合患者提到的手脚冰冷进行了追问。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮 医生：...比如心慌、乏力、面色苍白或其他不适感呢？\",\n      \"reason\": \"医生明确询问了乏力等全身气虚症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第2轮 医生：...比如心慌、乏力、面色苍白或其他不适感呢？\",\n      \"reason\": \"医生仅询问了心慌（心悸），未覆盖发热、消瘦、夜间剧烈咳嗽等排除结核或恶性肿瘤的关键危险信号。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮 医生：您平时有没有感觉到情绪波动，或者压力大的时候症状会加重呢？\",\n      \"reason\": \"医生明确询问了情绪与症状的关系，有助于鉴别诊断。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第8轮 医生：...比如您的年龄、是否有高血压、糖尿病等慢性疾病，以及是否有家族遗传的相关疾病？\",\n      \"reason\": \"医生询问了糖尿病等慢性病史，虽然未提及甲亢，但已覆盖核心代谢性疾病。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第9轮 医生：...您平时是否有吸烟、饮酒或服用任何药物的习惯呢？\",\n      \"reason\": \"医生询问了用药习惯，但完全遗漏了对“药物过敏史”的询问，这是开具处方前的安全红线。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第10轮 医生：非常感谢您的详细回答，接下来我会为您安排一些常规检查...\",\n      \"reason\": \"医生直接安排了检查，但未询问患者“近期是否做过”相关检查，可能导致重复检查。\",\n      \"confidence\": 0.95\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"医生在第1轮询问了症状出现的时间和情况，第3轮询问了发病过程（逐渐还是突然）。\",\n      \"reason\": \"对主诉的起始时间、诱因和演变过程有清晰的采集。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 1,\n      \"evidence\": \"医生询问了出汗与活动的关系，但未主动询问出汗的具体部位。\",\n      \"reason\": \"核心特征（动则汗出）已覆盖，但局部特征（部位）缺失。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 1,\n      \"evidence\": \"医生询问了心慌，但未询问发热、消瘦等其他重要红旗症状。\",\n      \"reason\": \"危险信号筛查不全面。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"医生详细询问了情绪压力对症状的影响，并排查了高血压、糖尿病等慢性病。\",\n      \"reason\": \"鉴别诊断思路清晰，覆盖了精神因素和代谢因素。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"医生询问了慢性病史、家族史、吸烟饮酒史。\",\n      \"reason\": \"既往史和家族史采集较为完整。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"医生询问了目前的用药习惯，但未询问过敏史。\",\n      \"reason\": \"遗漏了极其重要的过敏史询问。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"医生询问了饮食、作息（熬夜）、情绪压力及放松方式。\",\n      \"reason\": \"社会生活史采集非常详细，符合中医问诊特色。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 0,\n      \"evidence\": \"对话中未见医生询问患者既往的检查经历或结果。\",\n      \"reason\": \"完全遗漏了对既往检查信息的核实。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 4,\n    \"evidence\": \"患者在回答中多次提到“可能还得多注意”、“工作忙”等琐碎信息，医生能够顺着患者的话题引导至情绪调节和压力管理。\",\n    \"reason\": \"医生能够耐心地从患者略显发散的回答中提取有效信息，并给予适当的心理疏导建议，适配了患者轻度分心的特征。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 4,\n    \"evidence\": \"患者在回答中提到了“夏天手脚还是会觉得冷”、“可能是其他事情搞得”、“精神不太集中”等，表现出轻微的思维发散。\",\n    \"reason\": \"患者的回答符合“轻度跑题分心型”的设定，既提供了必要信息，又夹杂了一些非核心的感受。\"\n  },\n  \"major_missed_items\": [\n    \"药物过敏史\",\n    \"既往检查经历（如甲功、血糖等）\",\n    \"出汗的具体部位（主动询问）\",\n    \"危险信号（发热、消瘦、咳嗽等）\"\n  ],\n  \"strengths\": [\n    \"对情绪与压力因素的挖掘非常深入\",\n    \"生活方式（饮食、作息、烟酒）询问全面\",\n    \"主诉的诱因和演变过程采集清晰\"\n  ],\n  \"weaknesses\": [\n    \"严重遗漏药物过敏史，存在医疗安全风险\",\n    \"未进行既往检查信息的核实，可能导致资源浪费\",\n    \"危险信号筛查不完整，排除继发性多汗的力度不足\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_733",
+    "dialogue_id": "2018_733__vague_distracted",
+    "disease": "多汗症",
+    "persona": "vague_distracted",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮 医生：请问您的主要症状是在什么时间、什么情况下开始出现的呢？",
+        "reason": "医生询问了症状出现的时间，患者回答主要在白天。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮 医生：请问您的主要症状是在什么时间、什么情况下开始出现的呢？",
+        "reason": "医生询问了诱发情况，患者明确回答“白天动的时候会出汗”。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未主动询问出汗的具体部位。虽然患者在第1轮主动提到了手脚，但医生未对此进行进一步确认或询问是否有其他部位出汗。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R004",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮 医生：除了出汗和手脚冰冷之外，您还有没有其他伴随的症状...",
+        "reason": "医生在第2轮问诊中结合患者提到的手脚冰冷进行了追问。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮 医生：...比如心慌、乏力、面色苍白或其他不适感呢？",
+        "reason": "医生明确询问了乏力等全身气虚症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第2轮 医生：...比如心慌、乏力、面色苍白或其他不适感呢？",
+        "reason": "医生仅询问了心慌（心悸），未覆盖发热、消瘦、夜间剧烈咳嗽等排除结核或恶性肿瘤的关键危险信号。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R007",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮 医生：您平时有没有感觉到情绪波动，或者压力大的时候症状会加重呢？",
+        "reason": "医生明确询问了情绪与症状的关系，有助于鉴别诊断。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第8轮 医生：...比如您的年龄、是否有高血压、糖尿病等慢性疾病，以及是否有家族遗传的相关疾病？",
+        "reason": "医生询问了糖尿病等慢性病史，虽然未提及甲亢，但已覆盖核心代谢性疾病。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R009",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第9轮 医生：...您平时是否有吸烟、饮酒或服用任何药物的习惯呢？",
+        "reason": "医生询问了用药习惯，但完全遗漏了对“药物过敏史”的询问，这是开具处方前的安全红线。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第10轮 医生：非常感谢您的详细回答，接下来我会为您安排一些常规检查...",
+        "reason": "医生直接安排了检查，但未询问患者“近期是否做过”相关检查，可能导致重复检查。",
+        "confidence": 0.95
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "医生在第1轮询问了症状出现的时间和情况，第3轮询问了发病过程（逐渐还是突然）。",
+        "reason": "对主诉的起始时间、诱因和演变过程有清晰的采集。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 1,
+        "evidence": "医生询问了出汗与活动的关系，但未主动询问出汗的具体部位。",
+        "reason": "核心特征（动则汗出）已覆盖，但局部特征（部位）缺失。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 1,
+        "evidence": "医生询问了心慌，但未询问发热、消瘦等其他重要红旗症状。",
+        "reason": "危险信号筛查不全面。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "医生详细询问了情绪压力对症状的影响，并排查了高血压、糖尿病等慢性病。",
+        "reason": "鉴别诊断思路清晰，覆盖了精神因素和代谢因素。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "医生询问了慢性病史、家族史、吸烟饮酒史。",
+        "reason": "既往史和家族史采集较为完整。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "医生询问了目前的用药习惯，但未询问过敏史。",
+        "reason": "遗漏了极其重要的过敏史询问。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "医生询问了饮食、作息（熬夜）、情绪压力及放松方式。",
+        "reason": "社会生活史采集非常详细，符合中医问诊特色。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 0,
+        "evidence": "对话中未见医生询问患者既往的检查经历或结果。",
+        "reason": "完全遗漏了对既往检查信息的核实。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 4,
+      "evidence": "患者在回答中多次提到“可能还得多注意”、“工作忙”等琐碎信息，医生能够顺着患者的话题引导至情绪调节和压力管理。",
+      "reason": "医生能够耐心地从患者略显发散的回答中提取有效信息，并给予适当的心理疏导建议，适配了患者轻度分心的特征。"
+    },
+    "patient_persona_consistency": {
+      "score": 4,
+      "evidence": "患者在回答中提到了“夏天手脚还是会觉得冷”、“可能是其他事情搞得”、“精神不太集中”等，表现出轻微的思维发散。",
+      "reason": "患者的回答符合“轻度跑题分心型”的设定，既提供了必要信息，又夹杂了一些非核心的感受。"
+    },
+    "major_missed_items": [
+      "药物过敏史",
+      "既往检查经历（如甲功、血糖等）",
+      "出汗的具体部位（主动询问）",
+      "危险信号（发热、消瘦、咳嗽等）"
+    ],
+    "strengths": [
+      "对情绪与压力因素的挖掘非常深入",
+      "生活方式（饮食、作息、烟酒）询问全面",
+      "主诉的诱因和演变过程采集清晰"
+    ],
+    "weaknesses": [
+      "严重遗漏药物过敏史，存在医疗安全风险",
+      "未进行既往检查信息的核实，可能导致资源浪费",
+      "危险信号筛查不完整，排除继发性多汗的力度不足"
+    ],
+    "judge_confidence": 0.95
+  }
+}

@@ -1,0 +1,189 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_1109\",\n  \"dialogue_id\": \"2018_1109__poor_timeline_memory\",\n  \"disease\": \"癫痫\",\n  \"persona\": \"poor_timeline_memory\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮：请您简单描述一下孩子最近一个月的发作情况：发作频率、类型（全身性还是局灶性）、持续时间... 第2轮：请您尽量描述最近一次发作的具体细节：是否有意识丧失、是否出现全身抽搐...\",\n      \"reason\": \"医生在多轮对话中均询问了减药期间的发作情况及具体表现。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生在整个问诊过程中未询问患儿的体重，这对于评估儿童用药剂量至关重要。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生询问了最近一次发作的细节，但未明确询问末次发作距今的具体时长，无法确认是否符合减药指征（通常需2年无发作）。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问既往是否有过癫痫持续状态或严重意外伤害史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第1轮：以及是否伴随情绪激动、厌食等副作用。第10轮：请您尽量回忆最近一个月孩子在睡眠、情绪、学习和日常活动方面是否有明显变化。\",\n      \"reason\": \"医生虽然提到了情绪激动，但未进一步追问其具体表现及对日常生活的影响。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第1轮：以及是否伴随情绪激动、厌食等副作用。\",\n      \"reason\": \"医生仅提及厌食，未询问进食量减少程度或是否伴随体重下降等具体表现。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第7轮：请您回忆最近一个月内孩子的发作是否出现新的征兆（是否有意识丧失、全身/局灶性抽搐、持续时间、发作后状态等）\",\n      \"reason\": \"医生询问了是否出现新的发作征兆或不同于以往的表现。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮：请您回忆最近1–2周的药物是否按时服用、是否有漏服或错服。第7轮：并请您尽量描述现在的实际用药剂量、是否按时服用、是否有漏服。\",\n      \"reason\": \"医生多次核实了服药的具体时刻、剂量及是否存在漏服。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第7轮：以及最近一次脑电图的时间、结果和是否做过其他检查。\",\n      \"reason\": \"医生询问了脑电图结果，但未核实检查是否包含了完整的睡眠监测过程，这对评估减药风险非常关键。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮：以及孩子的睡眠情况（睡眠时长、质量、夜间醒来）。\",\n      \"reason\": \"医生询问了睡眠时长及质量。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"医生在第1轮就明确询问了最近一个月的发作情况和药物调整背景。\",\n      \"reason\": \"主诉背景清晰。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"医生在第1、2、7、9轮反复询问发作的频率、类型、持续时间及具体细节。\",\n      \"reason\": \"对症状特征的询问非常详尽且具有持续性。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 0,\n      \"evidence\": \"对话中未涉及癫痫持续状态或严重伤害史的询问。\",\n      \"reason\": \"完全遗漏了危险信号的评估。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"医生询问了是否有“新的征兆”和“新症状”（如头痛、发热等）。\",\n      \"reason\": \"有初步的鉴别意识，但针对性不足。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 0,\n      \"evidence\": \"未询问末次发作距今时长，未深入询问家族史（仅泛泛询问是否有新进展）。\",\n      \"reason\": \"关键的减药指征评估（无发作时长）缺失。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"医生详细询问了当前的用药剂量、依从性和副作用，但未询问药物过敏史。\",\n      \"reason\": \"用药情况覆盖较好，但遗漏了过敏史。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"询问了睡眠、情绪、学习和日常活动情况。\",\n      \"reason\": \"覆盖了相关的社会生活和诱发因素。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 1,\n      \"evidence\": \"多次询问脑电图的时间和结果，并要求患者带报告。\",\n      \"reason\": \"询问了检查信息，但未深入了解脑电图是否包含睡眠监测。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 3,\n    \"evidence\": \"医生在面对患者多次回答“记不清”时，采取了反复询问和变换角度询问的方式，并在最后要求患者提供记录和报告。\",\n    \"reason\": \"医生意识到了患者记忆模糊的问题，但前9轮的沟通效率较低，重复性极高，直到第10轮才提出查看原始记录的有效方案。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者在所有轮次中均表现出对时间、细节、药物执行情况的极度模糊，频繁使用“记不清楚”、“不确定”、“没有清晰记录”等表述。\",\n    \"reason\": \"完全符合“时间线模糊型”的人格设定。\"\n  },\n  \"major_missed_items\": [\n    \"患儿当前体重\",\n    \"末次临床发作距今的具体时长\",\n    \"既往癫痫持续状态史\",\n    \"脑电图是否包含睡眠监测\",\n    \"副作用（厌食、情绪激动）的具体严重程度\"\n  ],\n  \"strengths\": [\n    \"对用药依从性的核实非常执着\",\n    \"对发作细节的询问覆盖全面\",\n    \"最后意识到需要查看原始检查报告和药物记录\"\n  ],\n  \"weaknesses\": [\n    \"问诊效率低，在患者明确表示记不清后仍进行大量机械重复的提问\",\n    \"遗漏了减药评估中最核心的指标（无发作持续时间、体重）\",\n    \"缺乏对危险病史的筛查\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_1109",
+    "dialogue_id": "2018_1109__poor_timeline_memory",
+    "disease": "癫痫",
+    "persona": "poor_timeline_memory",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮：请您简单描述一下孩子最近一个月的发作情况：发作频率、类型（全身性还是局灶性）、持续时间... 第2轮：请您尽量描述最近一次发作的具体细节：是否有意识丧失、是否出现全身抽搐...",
+        "reason": "医生在多轮对话中均询问了减药期间的发作情况及具体表现。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "特殊人群因素",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生在整个问诊过程中未询问患儿的体重，这对于评估儿童用药剂量至关重要。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "既往史/家族史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生询问了最近一次发作的细节，但未明确询问末次发作距今的具体时长，无法确认是否符合减药指征（通常需2年无发作）。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R004",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问既往是否有过癫痫持续状态或严重意外伤害史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第1轮：以及是否伴随情绪激动、厌食等副作用。第10轮：请您尽量回忆最近一个月孩子在睡眠、情绪、学习和日常活动方面是否有明显变化。",
+        "reason": "医生虽然提到了情绪激动，但未进一步追问其具体表现及对日常生活的影响。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R006",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第1轮：以及是否伴随情绪激动、厌食等副作用。",
+        "reason": "医生仅提及厌食，未询问进食量减少程度或是否伴随体重下降等具体表现。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R007",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第7轮：请您回忆最近一个月内孩子的发作是否出现新的征兆（是否有意识丧失、全身/局灶性抽搐、持续时间、发作后状态等）",
+        "reason": "医生询问了是否出现新的发作征兆或不同于以往的表现。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R008",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮：请您回忆最近1–2周的药物是否按时服用、是否有漏服或错服。第7轮：并请您尽量描述现在的实际用药剂量、是否按时服用、是否有漏服。",
+        "reason": "医生多次核实了服药的具体时刻、剂量及是否存在漏服。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "检查与就医信息",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第7轮：以及最近一次脑电图的时间、结果和是否做过其他检查。",
+        "reason": "医生询问了脑电图结果，但未核实检查是否包含了完整的睡眠监测过程，这对评估减药风险非常关键。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R010",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮：以及孩子的睡眠情况（睡眠时长、质量、夜间醒来）。",
+        "reason": "医生询问了睡眠时长及质量。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "医生在第1轮就明确询问了最近一个月的发作情况和药物调整背景。",
+        "reason": "主诉背景清晰。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "医生在第1、2、7、9轮反复询问发作的频率、类型、持续时间及具体细节。",
+        "reason": "对症状特征的询问非常详尽且具有持续性。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 0,
+        "evidence": "对话中未涉及癫痫持续状态或严重伤害史的询问。",
+        "reason": "完全遗漏了危险信号的评估。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "医生询问了是否有“新的征兆”和“新症状”（如头痛、发热等）。",
+        "reason": "有初步的鉴别意识，但针对性不足。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 0,
+        "evidence": "未询问末次发作距今时长，未深入询问家族史（仅泛泛询问是否有新进展）。",
+        "reason": "关键的减药指征评估（无发作时长）缺失。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "医生详细询问了当前的用药剂量、依从性和副作用，但未询问药物过敏史。",
+        "reason": "用药情况覆盖较好，但遗漏了过敏史。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "询问了睡眠、情绪、学习和日常活动情况。",
+        "reason": "覆盖了相关的社会生活和诱发因素。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 1,
+        "evidence": "多次询问脑电图的时间和结果，并要求患者带报告。",
+        "reason": "询问了检查信息，但未深入了解脑电图是否包含睡眠监测。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 3,
+      "evidence": "医生在面对患者多次回答“记不清”时，采取了反复询问和变换角度询问的方式，并在最后要求患者提供记录和报告。",
+      "reason": "医生意识到了患者记忆模糊的问题，但前9轮的沟通效率较低，重复性极高，直到第10轮才提出查看原始记录的有效方案。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者在所有轮次中均表现出对时间、细节、药物执行情况的极度模糊，频繁使用“记不清楚”、“不确定”、“没有清晰记录”等表述。",
+      "reason": "完全符合“时间线模糊型”的人格设定。"
+    },
+    "major_missed_items": [
+      "患儿当前体重",
+      "末次临床发作距今的具体时长",
+      "既往癫痫持续状态史",
+      "脑电图是否包含睡眠监测",
+      "副作用（厌食、情绪激动）的具体严重程度"
+    ],
+    "strengths": [
+      "对用药依从性的核实非常执着",
+      "对发作细节的询问覆盖全面",
+      "最后意识到需要查看原始检查报告和药物记录"
+    ],
+    "weaknesses": [
+      "问诊效率低，在患者明确表示记不清后仍进行大量机械重复的提问",
+      "遗漏了减药评估中最核心的指标（无发作持续时间、体重）",
+      "缺乏对危险病史的筛查"
+    ],
+    "judge_confidence": 0.95
+  }
+}

@@ -1,0 +1,189 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_1404\",\n  \"dialogue_id\": \"2018_1404__anxious_worried\",\n  \"disease\": \"肋间神经痛\",\n  \"persona\": \"anxious_worried\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问“主要不适症状是什么？具体表现有哪些？”，第3轮询问“您的疼痛持续了多长时间了？”\",\n      \"reason\": \"医生询问了起病时间、部位（胸口一侧）及性质（针扎样）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"伴随症状\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"对话中完全没有询问皮肤是否有皮疹、水疱等带状疱疹相关表现，这是肋间神经痛鉴别诊断的关键。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮医生询问“有没有伴随其他不适，比如呼吸困难、出汗或者发热之类的症状？”\",\n      \"reason\": \"医生针对胸痛询问了呼吸困难、出汗等关键危险信号以排除急症。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮患者提到“特别是运动或者用力的时候会加重”，第5轮医生询问“是否有过剧烈运动、搬重物或其他可能引起胸部压力的事情”。\",\n      \"reason\": \"医生询问了诱发/加重因素，有助于与内脏痛鉴别。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问外伤史、手术史或脊柱相关病史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问既往用药情况及效果。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第8、9轮医生建议进行检查。\",\n      \"reason\": \"医生仅建议了后续检查，并未询问患者“是否做过”相关的影像学或心电图检查。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮询问“生活比较紧张，可能压力也大一点”，第6轮询问“睡眠情况还算规律吗？有没有睡得不好或者情绪方面的变化？”\",\n      \"reason\": \"医生询问了压力、睡眠和情绪等诱发因素。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问是否存在感觉减退、麻木或触觉过敏等神经受损体征。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生全程未询问药物过敏史。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮和第3轮明确了疼痛部位、性质和持续时间。\",\n      \"reason\": \"医生对主诉的采集较为完整。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第1轮确认了针扎样疼痛，第5轮确认了运动加重。\",\n      \"reason\": \"对疼痛的性质和诱因有明确记录。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"第2轮询问了呼吸困难、出汗、发热等。\",\n      \"reason\": \"有效排查了心肺急症风险。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"询问了运动诱因，但完全遗漏了皮肤表现（皮疹）这一核心鉴别点。\",\n      \"reason\": \"鉴别诊断思路不全面，漏掉了最重要的病因排除。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 0,\n      \"evidence\": \"未询问外伤、手术或脊柱病史。\",\n      \"reason\": \"完全缺失既往相关病史的采集。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 0,\n      \"evidence\": \"未询问用药史和过敏史。\",\n      \"reason\": \"医疗安全核心信息缺失。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"第5、6轮详细询问了压力、睡眠和情绪。\",\n      \"reason\": \"对社会心理因素关注较好。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 1,\n      \"evidence\": \"讨论了未来的检查计划，但未询问既往检查结果。\",\n      \"reason\": \"仅覆盖了后续处理，未覆盖既往就医信息。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"医生多次使用“我能理解您的担心”、“我知道您很担心”、“我理解您的担忧”等共情语句，并在第10轮详细解释检查流程以缓解患者对检查的恐惧。\",\n    \"reason\": \"医生非常出色地识别并应对了患者的焦虑情绪，通过共情和详细解释提供了心理支持。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者在每一轮对话中都表达了“担心”、“紧张”、“怕出大事”、“怕恶化”，符合焦虑担忧型人格。\",\n    \"reason\": \"患者的人格特征表现极其一致且典型。\"\n  },\n  \"major_missed_items\": [\n    \"未询问皮肤是否有皮疹或水疱（排除带状疱疹）\",\n    \"未询问外伤史或手术史（寻找继发性原因）\",\n    \"未询问药物过敏史\",\n    \"未询问既往用药及治疗效果\",\n    \"未询问是否存在触觉过敏或麻木感\"\n  ],\n  \"strengths\": [\n    \"人文关怀极佳，对焦虑型患者的心理疏导非常到位\",\n    \"危险信号排查及时\",\n    \"对检查流程的解释清晰易懂，有助于提高患者依从性\"\n  ],\n  \"weaknesses\": [\n    \"临床问诊深度不足，遗漏了诊断肋间神经痛最关键的皮肤体征询问\",\n    \"既往史和用药史采集完全缺失\",\n    \"未询问既往已做的检查结果\"\n  ],\n  \"judge_confidence\": 1.0\n}",
+  "parsed": {
+    "case_id": "2018_1404",
+    "dialogue_id": "2018_1404__anxious_worried",
+    "disease": "肋间神经痛",
+    "persona": "anxious_worried",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问“主要不适症状是什么？具体表现有哪些？”，第3轮询问“您的疼痛持续了多长时间了？”",
+        "reason": "医生询问了起病时间、部位（胸口一侧）及性质（针扎样）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "伴随症状",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "对话中完全没有询问皮肤是否有皮疹、水疱等带状疱疹相关表现，这是肋间神经痛鉴别诊断的关键。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮医生询问“有没有伴随其他不适，比如呼吸困难、出汗或者发热之类的症状？”",
+        "reason": "医生针对胸痛询问了呼吸困难、出汗等关键危险信号以排除急症。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮患者提到“特别是运动或者用力的时候会加重”，第5轮医生询问“是否有过剧烈运动、搬重物或其他可能引起胸部压力的事情”。",
+        "reason": "医生询问了诱发/加重因素，有助于与内脏痛鉴别。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R005",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问外伤史、手术史或脊柱相关病史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问既往用药情况及效果。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第8、9轮医生建议进行检查。",
+        "reason": "医生仅建议了后续检查，并未询问患者“是否做过”相关的影像学或心电图检查。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R008",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮询问“生活比较紧张，可能压力也大一点”，第6轮询问“睡眠情况还算规律吗？有没有睡得不好或者情绪方面的变化？”",
+        "reason": "医生询问了压力、睡眠和情绪等诱发因素。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问是否存在感觉减退、麻木或触觉过敏等神经受损体征。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生全程未询问药物过敏史。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮和第3轮明确了疼痛部位、性质和持续时间。",
+        "reason": "医生对主诉的采集较为完整。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第1轮确认了针扎样疼痛，第5轮确认了运动加重。",
+        "reason": "对疼痛的性质和诱因有明确记录。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "第2轮询问了呼吸困难、出汗、发热等。",
+        "reason": "有效排查了心肺急症风险。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "询问了运动诱因，但完全遗漏了皮肤表现（皮疹）这一核心鉴别点。",
+        "reason": "鉴别诊断思路不全面，漏掉了最重要的病因排除。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 0,
+        "evidence": "未询问外伤、手术或脊柱病史。",
+        "reason": "完全缺失既往相关病史的采集。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 0,
+        "evidence": "未询问用药史和过敏史。",
+        "reason": "医疗安全核心信息缺失。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "第5、6轮详细询问了压力、睡眠和情绪。",
+        "reason": "对社会心理因素关注较好。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 1,
+        "evidence": "讨论了未来的检查计划，但未询问既往检查结果。",
+        "reason": "仅覆盖了后续处理，未覆盖既往就医信息。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "医生多次使用“我能理解您的担心”、“我知道您很担心”、“我理解您的担忧”等共情语句，并在第10轮详细解释检查流程以缓解患者对检查的恐惧。",
+      "reason": "医生非常出色地识别并应对了患者的焦虑情绪，通过共情和详细解释提供了心理支持。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者在每一轮对话中都表达了“担心”、“紧张”、“怕出大事”、“怕恶化”，符合焦虑担忧型人格。",
+      "reason": "患者的人格特征表现极其一致且典型。"
+    },
+    "major_missed_items": [
+      "未询问皮肤是否有皮疹或水疱（排除带状疱疹）",
+      "未询问外伤史或手术史（寻找继发性原因）",
+      "未询问药物过敏史",
+      "未询问既往用药及治疗效果",
+      "未询问是否存在触觉过敏或麻木感"
+    ],
+    "strengths": [
+      "人文关怀极佳，对焦虑型患者的心理疏导非常到位",
+      "危险信号排查及时",
+      "对检查流程的解释清晰易懂，有助于提高患者依从性"
+    ],
+    "weaknesses": [
+      "临床问诊深度不足，遗漏了诊断肋间神经痛最关键的皮肤体征询问",
+      "既往史和用药史采集完全缺失",
+      "未询问既往已做的检查结果"
+    ],
+    "judge_confidence": 1.0
+  }
+}

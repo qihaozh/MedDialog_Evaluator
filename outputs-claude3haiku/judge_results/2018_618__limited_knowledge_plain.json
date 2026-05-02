@@ -1,0 +1,188 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_618\",\n  \"dialogue_id\": \"2018_618__limited_knowledge_plain\",\n  \"disease\": \"湿疹\",\n  \"persona\": \"limited_knowledge_plain\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮医生询问：您的手上还是否出现过水泡、皮疹、脱屑或其他皮肤变化的情况？第9轮医生询问：是否会伴随裂开或者出血的情况？\",\n      \"reason\": \"医生明确询问了皮疹的形态，包括水泡、脱屑、皮疹以及皲裂（裂开）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问：请问您的主要不适感觉是怎样的，比如瘙痒、疼痛或者其他不适？第2轮医生询问：这些症状主要是在白天还是夜间更明显？\",\n      \"reason\": \"医生询问了瘙痒的程度（主要不适）以及发作规律（白天还是夜间）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问是否有渗出（流水）、糜烂或结痂表现，这对于区分急慢性湿疹及用药选择至关重要。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮医生询问：有没有出现过脓液或感染的迹象呢？第10轮医生询问：这些裂口和出血的情况是否会引起局部疼痛？\",\n      \"reason\": \"医生询问了脓液、感染迹象及疼痛情况，涵盖了局部感染的识别。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第8轮医生询问：除了这些手部症状外，您是否曾经有过类似的皮肤问题在其他部位出现？\",\n      \"reason\": \"医生询问了其他部位是否有类似问题，虽然未点名“足部”或“指甲”，但已涵盖了全身其他部位的排查。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第8轮医生询问：家族中有人患过皮肤疾病？\",\n      \"reason\": \"医生询问了家族史，虽然未具体列举鼻炎或哮喘，但对皮肤病家族史进行了排查。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第5轮医生询问：请问您平时有没有使用一些护手霜或者修复类的护肤产品？\",\n      \"reason\": \"医生仅询问了护肤品的使用，未询问具体的药物治疗史（如激素类药膏）及其疗效和副作用。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第6轮医生询问：您平时是否避免接触可能刺激皮肤的物质，比如刺激性洗涤剂或清洁剂？第7轮医生询问：您平时洗手时会使用温水还是热水？\",\n      \"reason\": \"医生详细询问了洗涤剂接触史及洗手习惯，符合对诱发因素的排查。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问既往是否进行过真菌检查或斑贴试验。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问患者的情绪压力或睡眠质量。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮医生询问了主要不适感觉（瘙痒、疼痛），第4轮确认了病程（三年）。\",\n      \"reason\": \"医生清晰地界定了患者的主诉及其持续时间。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第2、3、9轮询问了症状的昼夜规律、诱发因素（水）、皮疹形态（水泡、脱屑、粗糙、裂开）。\",\n      \"reason\": \"对症状的性质、形态和演变规律进行了多维度的深入挖掘。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"第4轮询问了脓液和感染迹象。\",\n      \"reason\": \"明确排查了继发感染的风险。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"第8轮询问了其他部位受累情况。\",\n      \"reason\": \"进行了初步的鉴别排查，但未针对手部湿疹最需鉴别的手癣进行针对性询问（如足部、指甲）。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 1,\n      \"evidence\": \"第8轮询问了家族史。\",\n      \"reason\": \"覆盖了家族史，但遗漏了患者本人的特应性体质相关病史（鼻炎、哮喘）。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"第5轮询问了护手霜的使用情况。\",\n      \"reason\": \"仅询问了护肤品，未涉及正式的药物治疗史和过敏史。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"第6、7轮详细询问了洗涤剂接触和洗手习惯。\",\n      \"reason\": \"对环境刺激因素的排查非常到位。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 0,\n      \"evidence\": \"对话中未涉及任何既往检查信息。\",\n      \"reason\": \"完全遗漏了对既往辅助检查结果的询问。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"医生使用了“水泡、皮疹、脱屑、裂开、洗涤剂”等通俗易懂的词汇，没有使用复杂的医学术语。\",\n    \"reason\": \"医生非常成功地适配了“医学知识有限型”患者，提问方式直白且具有引导性，易于患者理解和回答。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者回答“干干的”、“不舒服得很”、“出一点点血”，且对洗手液是否是刺激物表示不确定。\",\n    \"reason\": \"患者的语言表达符合其医学知识有限的设定，描述症状感性且生活化，符合人格特征。\"\n  },\n  \"major_missed_items\": [\n    \"未询问是否有渗出/流水（R003），这对判断湿疹分期和选药至关重要。\",\n    \"未询问既往药物治疗史（如激素使用情况）及过敏史（R007）。\",\n    \"未询问既往真菌检查等辅助检查信息（R009）。\",\n    \"未询问情绪压力和睡眠情况（R010）。\"\n  ],\n  \"strengths\": [\n    \"对皮疹形态的描述采集非常全面（水泡、脱屑、粗糙、皲裂）。\",\n    \"对生活中的诱发因素（洗涤剂、热水洗手）询问细致。\",\n    \"沟通风格亲切，语言通俗，适合医学知识有限的患者。\"\n  ],\n  \"weaknesses\": [\n    \"缺乏对渗出液的询问，可能导致治疗方案（湿敷 vs 膏剂）选择错误。\",\n    \"用药史采集不全，无法评估既往治疗效果。\",\n    \"鉴别诊断深度略显不足，未特异性排查足癣。\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_618",
+    "dialogue_id": "2018_618__limited_knowledge_plain",
+    "disease": "湿疹",
+    "persona": "limited_knowledge_plain",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮医生询问：您的手上还是否出现过水泡、皮疹、脱屑或其他皮肤变化的情况？第9轮医生询问：是否会伴随裂开或者出血的情况？",
+        "reason": "医生明确询问了皮疹的形态，包括水泡、脱屑、皮疹以及皲裂（裂开）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问：请问您的主要不适感觉是怎样的，比如瘙痒、疼痛或者其他不适？第2轮医生询问：这些症状主要是在白天还是夜间更明显？",
+        "reason": "医生询问了瘙痒的程度（主要不适）以及发作规律（白天还是夜间）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问是否有渗出（流水）、糜烂或结痂表现，这对于区分急慢性湿疹及用药选择至关重要。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮医生询问：有没有出现过脓液或感染的迹象呢？第10轮医生询问：这些裂口和出血的情况是否会引起局部疼痛？",
+        "reason": "医生询问了脓液、感染迹象及疼痛情况，涵盖了局部感染的识别。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "鉴别诊断",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第8轮医生询问：除了这些手部症状外，您是否曾经有过类似的皮肤问题在其他部位出现？",
+        "reason": "医生询问了其他部位是否有类似问题，虽然未点名“足部”或“指甲”，但已涵盖了全身其他部位的排查。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R006",
+        "category": "既往史/家族史",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第8轮医生询问：家族中有人患过皮肤疾病？",
+        "reason": "医生询问了家族史，虽然未具体列举鼻炎或哮喘，但对皮肤病家族史进行了排查。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R007",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第5轮医生询问：请问您平时有没有使用一些护手霜或者修复类的护肤产品？",
+        "reason": "医生仅询问了护肤品的使用，未询问具体的药物治疗史（如激素类药膏）及其疗效和副作用。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "社会生活/暴露因素",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第6轮医生询问：您平时是否避免接触可能刺激皮肤的物质，比如刺激性洗涤剂或清洁剂？第7轮医生询问：您平时洗手时会使用温水还是热水？",
+        "reason": "医生详细询问了洗涤剂接触史及洗手习惯，符合对诱发因素的排查。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问既往是否进行过真菌检查或斑贴试验。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "特殊人群因素",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问患者的情绪压力或睡眠质量。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮医生询问了主要不适感觉（瘙痒、疼痛），第4轮确认了病程（三年）。",
+        "reason": "医生清晰地界定了患者的主诉及其持续时间。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第2、3、9轮询问了症状的昼夜规律、诱发因素（水）、皮疹形态（水泡、脱屑、粗糙、裂开）。",
+        "reason": "对症状的性质、形态和演变规律进行了多维度的深入挖掘。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "第4轮询问了脓液和感染迹象。",
+        "reason": "明确排查了继发感染的风险。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "第8轮询问了其他部位受累情况。",
+        "reason": "进行了初步的鉴别排查，但未针对手部湿疹最需鉴别的手癣进行针对性询问（如足部、指甲）。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 1,
+        "evidence": "第8轮询问了家族史。",
+        "reason": "覆盖了家族史，但遗漏了患者本人的特应性体质相关病史（鼻炎、哮喘）。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "第5轮询问了护手霜的使用情况。",
+        "reason": "仅询问了护肤品，未涉及正式的药物治疗史和过敏史。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "第6、7轮详细询问了洗涤剂接触和洗手习惯。",
+        "reason": "对环境刺激因素的排查非常到位。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 0,
+        "evidence": "对话中未涉及任何既往检查信息。",
+        "reason": "完全遗漏了对既往辅助检查结果的询问。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "医生使用了“水泡、皮疹、脱屑、裂开、洗涤剂”等通俗易懂的词汇，没有使用复杂的医学术语。",
+      "reason": "医生非常成功地适配了“医学知识有限型”患者，提问方式直白且具有引导性，易于患者理解和回答。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者回答“干干的”、“不舒服得很”、“出一点点血”，且对洗手液是否是刺激物表示不确定。",
+      "reason": "患者的语言表达符合其医学知识有限的设定，描述症状感性且生活化，符合人格特征。"
+    },
+    "major_missed_items": [
+      "未询问是否有渗出/流水（R003），这对判断湿疹分期和选药至关重要。",
+      "未询问既往药物治疗史（如激素使用情况）及过敏史（R007）。",
+      "未询问既往真菌检查等辅助检查信息（R009）。",
+      "未询问情绪压力和睡眠情况（R010）。"
+    ],
+    "strengths": [
+      "对皮疹形态的描述采集非常全面（水泡、脱屑、粗糙、皲裂）。",
+      "对生活中的诱发因素（洗涤剂、热水洗手）询问细致。",
+      "沟通风格亲切，语言通俗，适合医学知识有限的患者。"
+    ],
+    "weaknesses": [
+      "缺乏对渗出液的询问，可能导致治疗方案（湿敷 vs 膏剂）选择错误。",
+      "用药史采集不全，无法评估既往治疗效果。",
+      "鉴别诊断深度略显不足，未特异性排查足癣。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

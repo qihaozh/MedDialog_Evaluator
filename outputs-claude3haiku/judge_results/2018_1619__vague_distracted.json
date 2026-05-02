@@ -1,0 +1,185 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_1619\",\n  \"dialogue_id\": \"2018_1619__vague_distracted\",\n  \"disease\": \"麦粒肿\",\n  \"persona\": \"vague_distracted\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮医生询问：肿胀的部位主要集中在内眼角还是整个睑瓣都在肿？第4轮医生询问：请问您的右眼或左眼之前是否有类似的肿胀...\",\n      \"reason\": \"医生明确询问了肿胀的具体解剖部位（内眼角）以及侧别（左眼或右眼）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问：多久以前出现的？第7轮医生询问：请问这次肿胀持续了多久？\",\n      \"reason\": \"医生多次确认了病程时间。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮提到刺痛，第9轮医生询问：您的眼睛是否感觉到有一股明显的压迫感，或者有任何不适加重的迹象？患者回答按压时胀痛。\",\n      \"reason\": \"医生通过询问压迫感和不适加重迹象，诱导出了患者存在压痛（按压胀痛）的信息。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮医生询问：除了肿胀和刺痛之外，您是否还感到眼睛有分泌物...？\",\n      \"reason\": \"医生明确询问了是否有分泌物。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮医生询问：...或者伴有视线模糊、流泪等症状？\",\n      \"reason\": \"医生询问了视线模糊，完成了对视力受损这一危险信号的筛查。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第10轮医生询问：请问这种压迫感和胀痛是否会伴随感觉眼球有异常，比如酸胀或重重的感觉？\",\n      \"reason\": \"医生虽然询问了眼球酸胀感，但未明确询问“眼球转动痛”、“眼球突出”或“全身发热”等排除眶蜂窝织炎的关键急症症状。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮询问既往病史，第6轮询问是否有类似肿胀消退后又复发的情况。\",\n      \"reason\": \"医生详细询问了既往发作史和复发情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"整段对话中未出现关于药物过敏史的询问。\",\n      \"reason\": \"医生完全遗漏了对药物过敏史（尤其是喹诺酮类药物）的采集，存在用药安全风险。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮医生询问：这段时间您是否有用过新的眼部护肤品、化妆品或接触过可能引起过敏的物品？\",\n      \"reason\": \"医生询问了化妆品等暴露因素，虽然未提及熬夜或揉眼，但已覆盖该维度的核心逻辑。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第8轮医生询问：请问你是否尝试过任何方式缓解症状，比如热敷或休息，效果如何？\",\n      \"reason\": \"医生询问了自行处理的方法及效果。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"医生在第1、2轮明确了症状（肿胀、刺痛）、部位（内眼角）和病程（1-2天）。\",\n      \"reason\": \"主诉要素采集完整。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"询问了肿胀范围、疼痛性质（刺痛、胀痛）、按压感及分泌物情况。\",\n      \"reason\": \"对麦粒肿的典型症状描述采集充分。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 1,\n      \"evidence\": \"询问了视线模糊，但未询问发热及眼球转动痛。\",\n      \"reason\": \"仅部分覆盖了视力相关的危险信号，忽略了眶内感染的全身及局部体征。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"询问了过敏接触史（化妆品）、复发史、分泌物性质等。\",\n      \"reason\": \"通过询问过敏史和复发史，有助于与过敏性结膜炎或霰粒肿鉴别。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"第4轮和第6轮详细询问了既往类似病史。\",\n      \"reason\": \"既往史询问明确。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 0,\n      \"evidence\": \"对话中完全没有提及过敏史。\",\n      \"reason\": \"严重遗漏。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 1,\n      \"evidence\": \"询问了化妆品使用情况，未涉及用眼习惯（熬夜、揉眼）。\",\n      \"reason\": \"部分覆盖了诱发因素。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"询问了热敷的效果。\",\n      \"reason\": \"明确采集了既往处理信息。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 4,\n    \"evidence\": \"医生在第7轮重复确认病程，在第9、10轮进一步追问细节。\",\n    \"reason\": \"面对“轻度跑题分心型”患者，医生通过多次确认和引导性的追问（如询问眼球酸胀感），有效地控制了问诊节奏，确保了信息的准确性。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者在回答中会加入“平时生活挺正常的”、“感觉眼睛比较重，有点疲惫的样子”等略微发散但不出格的描述。\",\n    \"reason\": \"完美符合“轻度跑题分心型”设定，既提供了必要信息，又带有轻微的个人情绪和琐碎描述。\"\n  },\n  \"major_missed_items\": [\n    \"药物过敏史（R008）\",\n    \"眼球转动痛及全身发热等严重并发症信号（R006）\"\n  ],\n  \"strengths\": [\n    \"主诉澄清非常扎实，多次确认病程和具体部位。\",\n    \"对既往史和复发情况的询问较为细致。\",\n    \"能够主动询问患者自行处理（热敷）的效果。\"\n  ],\n  \"weaknesses\": [\n    \"完全遗漏了用药安全核心——过敏史。\",\n    \"对眼科急症（眶蜂窝织炎）的排查不够全面，缺乏对发热和眼动痛的询问。\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_1619",
+    "dialogue_id": "2018_1619__vague_distracted",
+    "disease": "麦粒肿",
+    "persona": "vague_distracted",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮医生询问：肿胀的部位主要集中在内眼角还是整个睑瓣都在肿？第4轮医生询问：请问您的右眼或左眼之前是否有类似的肿胀...",
+        "reason": "医生明确询问了肿胀的具体解剖部位（内眼角）以及侧别（左眼或右眼）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问：多久以前出现的？第7轮医生询问：请问这次肿胀持续了多久？",
+        "reason": "医生多次确认了病程时间。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮提到刺痛，第9轮医生询问：您的眼睛是否感觉到有一股明显的压迫感，或者有任何不适加重的迹象？患者回答按压时胀痛。",
+        "reason": "医生通过询问压迫感和不适加重迹象，诱导出了患者存在压痛（按压胀痛）的信息。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R004",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮医生询问：除了肿胀和刺痛之外，您是否还感到眼睛有分泌物...？",
+        "reason": "医生明确询问了是否有分泌物。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮医生询问：...或者伴有视线模糊、流泪等症状？",
+        "reason": "医生询问了视线模糊，完成了对视力受损这一危险信号的筛查。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第10轮医生询问：请问这种压迫感和胀痛是否会伴随感觉眼球有异常，比如酸胀或重重的感觉？",
+        "reason": "医生虽然询问了眼球酸胀感，但未明确询问“眼球转动痛”、“眼球突出”或“全身发热”等排除眶蜂窝织炎的关键急症症状。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R007",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮询问既往病史，第6轮询问是否有类似肿胀消退后又复发的情况。",
+        "reason": "医生详细询问了既往发作史和复发情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "整段对话中未出现关于药物过敏史的询问。",
+        "reason": "医生完全遗漏了对药物过敏史（尤其是喹诺酮类药物）的采集，存在用药安全风险。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮医生询问：这段时间您是否有用过新的眼部护肤品、化妆品或接触过可能引起过敏的物品？",
+        "reason": "医生询问了化妆品等暴露因素，虽然未提及熬夜或揉眼，但已覆盖该维度的核心逻辑。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R010",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第8轮医生询问：请问你是否尝试过任何方式缓解症状，比如热敷或休息，效果如何？",
+        "reason": "医生询问了自行处理的方法及效果。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "医生在第1、2轮明确了症状（肿胀、刺痛）、部位（内眼角）和病程（1-2天）。",
+        "reason": "主诉要素采集完整。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "询问了肿胀范围、疼痛性质（刺痛、胀痛）、按压感及分泌物情况。",
+        "reason": "对麦粒肿的典型症状描述采集充分。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 1,
+        "evidence": "询问了视线模糊，但未询问发热及眼球转动痛。",
+        "reason": "仅部分覆盖了视力相关的危险信号，忽略了眶内感染的全身及局部体征。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "询问了过敏接触史（化妆品）、复发史、分泌物性质等。",
+        "reason": "通过询问过敏史和复发史，有助于与过敏性结膜炎或霰粒肿鉴别。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "第4轮和第6轮详细询问了既往类似病史。",
+        "reason": "既往史询问明确。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 0,
+        "evidence": "对话中完全没有提及过敏史。",
+        "reason": "严重遗漏。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 1,
+        "evidence": "询问了化妆品使用情况，未涉及用眼习惯（熬夜、揉眼）。",
+        "reason": "部分覆盖了诱发因素。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "询问了热敷的效果。",
+        "reason": "明确采集了既往处理信息。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 4,
+      "evidence": "医生在第7轮重复确认病程，在第9、10轮进一步追问细节。",
+      "reason": "面对“轻度跑题分心型”患者，医生通过多次确认和引导性的追问（如询问眼球酸胀感），有效地控制了问诊节奏，确保了信息的准确性。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者在回答中会加入“平时生活挺正常的”、“感觉眼睛比较重，有点疲惫的样子”等略微发散但不出格的描述。",
+      "reason": "完美符合“轻度跑题分心型”设定，既提供了必要信息，又带有轻微的个人情绪和琐碎描述。"
+    },
+    "major_missed_items": [
+      "药物过敏史（R008）",
+      "眼球转动痛及全身发热等严重并发症信号（R006）"
+    ],
+    "strengths": [
+      "主诉澄清非常扎实，多次确认病程和具体部位。",
+      "对既往史和复发情况的询问较为细致。",
+      "能够主动询问患者自行处理（热敷）的效果。"
+    ],
+    "weaknesses": [
+      "完全遗漏了用药安全核心——过敏史。",
+      "对眼科急症（眶蜂窝织炎）的排查不够全面，缺乏对发热和眼动痛的询问。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

@@ -1,0 +1,185 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_144\",\n  \"dialogue_id\": \"2018_144__symptom_focused_sensitive\",\n  \"disease\": \"急性前列腺炎\",\n  \"persona\": \"symptom_focused_sensitive\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问：是否伴随排尿时痛、尿频、尿急、尿痛、尿不畅；第2轮医生询问：是否伴有排尿痛、尿频、尿急、尿痛。\",\n      \"reason\": \"医生在多轮对话中明确询问了尿频、尿急、尿痛等排尿症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问：痛感或灼热感具体在哪个部位（会阴、尿道、睾丸、下腹等）；第2轮医生询问：疼痛最主要的位置在会阴、睾丸、下腹还是尿道周围。\",\n      \"reason\": \"医生详细询问了疼痛的具体解剖部位。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"伴随症状\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问：是否伴随发热、寒战或全身乏力；第3轮医生询问：是否有发热、寒战、全身乏力等全身症状。\",\n      \"reason\": \"医生多次询问了全身感染相关的症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮医生询问：尿流是否变细或排尿是否困难；第6轮医生询问：尿流是否变细或排尿困难。\",\n      \"reason\": \"医生明确询问了是否存在尿路梗阻的危险信号。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第7轮医生询问：回忆最近是否有尿道分泌物；第8轮医生询问：最近是否有尿道分泌物。\",\n      \"reason\": \"医生询问了尿道分泌物以进行鉴别诊断。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮和第2轮医生均询问了疼痛部位是否包含“睾丸”。\",\n      \"reason\": \"医生通过询问疼痛部位覆盖了睾丸痛的筛查。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮医生询问：最近是否有泌尿道感染史；第4轮询问：糖尿病、免疫抑制、长期用药等其他疾病史。\",\n      \"reason\": \"医生询问了相关的既往感染史和慢性病史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮医生询问：以及对药物是否有过敏史；第4、5轮均重复询问了过敏史。\",\n      \"reason\": \"医生多次确认了药物过敏史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮医生询问：最近是否有性接触史；第4轮询问：是否有性接触史、性伴侣是否有泌尿道症状。\",\n      \"reason\": \"医生询问了性接触史及伴侣情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R110\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生虽然在第9轮建议进行化验，但全程未询问患者在本次发病后是否已经进行过相关检查（尽管患者第一轮提到已有医生建议用药，暗示可能已就诊）。\",\n      \"confidence\": 0.95\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"医生在第1、2轮对疼痛的部位、性质、时长、强度进行了详细询问。\",\n      \"reason\": \"主诉信息采集全面。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"医生询问了疼痛的性质（持续、跳痛、钝痛、刺痛）和诱发加重因素（坐着、走路、性行为）。\",\n      \"reason\": \"对症状的性质和演变规律有深入挖掘。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"询问了发热、寒战、排尿困难、尿流变细等全身及局部梗阻症状。\",\n      \"reason\": \"覆盖了急性前列腺炎的主要危险信号。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"询问了尿道分泌物、血尿、血精、睾丸痛等。\",\n      \"reason\": \"鉴别诊断思路清晰，覆盖了尿道炎、附睾炎等。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"询问了糖尿病、免疫抑制、手术史、插管史及既往感染史。\",\n      \"reason\": \"病史风险因素询问完整。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 2,\n      \"evidence\": \"多次询问药物过敏史。\",\n      \"reason\": \"在用药安全方面有充分确认。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"询问了性接触史及性伴侣情况。\",\n      \"reason\": \"覆盖了可能的传播途径询问。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 1,\n      \"evidence\": \"医生在第9轮提出了检查建议，但未询问既往检查结果。\",\n      \"reason\": \"仅有检查建议，缺乏对已有检查信息的采集。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 2,\n    \"evidence\": \"医生在第3、4、5、8轮几乎以完全相同的措辞重复询问患者已经回答过“不知道”的问题。\",\n    \"reason\": \"医生虽然覆盖了所有医学要点，但面对“症状敏感型”且表现出记忆模糊、回答消极的患者，缺乏沟通技巧的灵活性。机械地重复长难句提问，未能通过引导、安抚或简化问题来缓解患者的压力，导致问诊效率低下且体验较差。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者多次表示“记不清”、“不知道”、“没留意”，并在最后对体检的疼痛表示担忧，要求医生轻柔。\",\n    \"reason\": \"患者完美契合了“症状敏感型”人格，表现出对自身症状的模糊认知、对细节的回避以及对医疗操作的潜在焦虑。\"\n  },\n  \"major_missed_items\": [\n    \"未询问患者本次发病后是否已经做过尿常规、B超等相关检查。\"\n  ],\n  \"strengths\": [\n    \"医学逻辑严密，覆盖了急性前列腺炎的所有核心症状、鉴别诊断和风险因素。\",\n    \"对疼痛的描述引导非常细致（部位、性质、评分）。\",\n    \"在进行侵入性检查（前列腺触诊）前进行了充分的告知和心理准备确认。\"\n  ],\n  \"weaknesses\": [\n    \"问诊方式过于机械，在患者明确表示不清楚后仍多次重复相同问题，缺乏有效引导。\",\n    \"单轮提问包含信息量过大（如第1、2、3轮），容易让敏感或焦虑的患者感到疲劳和困惑。\",\n    \"忽略了对既往已做检查结果的核实。\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_144",
+    "dialogue_id": "2018_144__symptom_focused_sensitive",
+    "disease": "急性前列腺炎",
+    "persona": "symptom_focused_sensitive",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问：是否伴随排尿时痛、尿频、尿急、尿痛、尿不畅；第2轮医生询问：是否伴有排尿痛、尿频、尿急、尿痛。",
+        "reason": "医生在多轮对话中明确询问了尿频、尿急、尿痛等排尿症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问：痛感或灼热感具体在哪个部位（会阴、尿道、睾丸、下腹等）；第2轮医生询问：疼痛最主要的位置在会阴、睾丸、下腹还是尿道周围。",
+        "reason": "医生详细询问了疼痛的具体解剖部位。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "伴随症状",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问：是否伴随发热、寒战或全身乏力；第3轮医生询问：是否有发热、寒战、全身乏力等全身症状。",
+        "reason": "医生多次询问了全身感染相关的症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮医生询问：尿流是否变细或排尿是否困难；第6轮医生询问：尿流是否变细或排尿困难。",
+        "reason": "医生明确询问了是否存在尿路梗阻的危险信号。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第7轮医生询问：回忆最近是否有尿道分泌物；第8轮医生询问：最近是否有尿道分泌物。",
+        "reason": "医生询问了尿道分泌物以进行鉴别诊断。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮和第2轮医生均询问了疼痛部位是否包含“睾丸”。",
+        "reason": "医生通过询问疼痛部位覆盖了睾丸痛的筛查。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R007",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮医生询问：最近是否有泌尿道感染史；第4轮询问：糖尿病、免疫抑制、长期用药等其他疾病史。",
+        "reason": "医生询问了相关的既往感染史和慢性病史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮医生询问：以及对药物是否有过敏史；第4、5轮均重复询问了过敏史。",
+        "reason": "医生多次确认了药物过敏史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮医生询问：最近是否有性接触史；第4轮询问：是否有性接触史、性伴侣是否有泌尿道症状。",
+        "reason": "医生询问了性接触史及伴侣情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R110",
+        "category": "检查与就医信息",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生虽然在第9轮建议进行化验，但全程未询问患者在本次发病后是否已经进行过相关检查（尽管患者第一轮提到已有医生建议用药，暗示可能已就诊）。",
+        "confidence": 0.95
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "医生在第1、2轮对疼痛的部位、性质、时长、强度进行了详细询问。",
+        "reason": "主诉信息采集全面。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "医生询问了疼痛的性质（持续、跳痛、钝痛、刺痛）和诱发加重因素（坐着、走路、性行为）。",
+        "reason": "对症状的性质和演变规律有深入挖掘。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "询问了发热、寒战、排尿困难、尿流变细等全身及局部梗阻症状。",
+        "reason": "覆盖了急性前列腺炎的主要危险信号。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "询问了尿道分泌物、血尿、血精、睾丸痛等。",
+        "reason": "鉴别诊断思路清晰，覆盖了尿道炎、附睾炎等。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "询问了糖尿病、免疫抑制、手术史、插管史及既往感染史。",
+        "reason": "病史风险因素询问完整。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 2,
+        "evidence": "多次询问药物过敏史。",
+        "reason": "在用药安全方面有充分确认。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "询问了性接触史及性伴侣情况。",
+        "reason": "覆盖了可能的传播途径询问。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 1,
+        "evidence": "医生在第9轮提出了检查建议，但未询问既往检查结果。",
+        "reason": "仅有检查建议，缺乏对已有检查信息的采集。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 2,
+      "evidence": "医生在第3、4、5、8轮几乎以完全相同的措辞重复询问患者已经回答过“不知道”的问题。",
+      "reason": "医生虽然覆盖了所有医学要点，但面对“症状敏感型”且表现出记忆模糊、回答消极的患者，缺乏沟通技巧的灵活性。机械地重复长难句提问，未能通过引导、安抚或简化问题来缓解患者的压力，导致问诊效率低下且体验较差。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者多次表示“记不清”、“不知道”、“没留意”，并在最后对体检的疼痛表示担忧，要求医生轻柔。",
+      "reason": "患者完美契合了“症状敏感型”人格，表现出对自身症状的模糊认知、对细节的回避以及对医疗操作的潜在焦虑。"
+    },
+    "major_missed_items": [
+      "未询问患者本次发病后是否已经做过尿常规、B超等相关检查。"
+    ],
+    "strengths": [
+      "医学逻辑严密，覆盖了急性前列腺炎的所有核心症状、鉴别诊断和风险因素。",
+      "对疼痛的描述引导非常细致（部位、性质、评分）。",
+      "在进行侵入性检查（前列腺触诊）前进行了充分的告知和心理准备确认。"
+    ],
+    "weaknesses": [
+      "问诊方式过于机械，在患者明确表示不清楚后仍多次重复相同问题，缺乏有效引导。",
+      "单轮提问包含信息量过大（如第1、2、3轮），容易让敏感或焦虑的患者感到疲劳和困惑。",
+      "忽略了对既往已做检查结果的核实。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

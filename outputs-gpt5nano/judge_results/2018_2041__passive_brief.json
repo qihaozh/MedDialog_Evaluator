@@ -1,0 +1,189 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_2041\",\n  \"dialogue_id\": \"2018_2041__passive_brief\",\n  \"disease\": \"癫痫\",\n  \"persona\": \"passive_brief\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮 医生：并请告知最近一个月内是否有癫痫发作... 第1轮 患者：最近一个月内没有癫痫发作\",\n      \"reason\": \"医生询问了近期发作频率，患者明确回答没有发作。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮 医生：当前实际用药量与服药依从情况... 第2轮 医生：请告知...目前每日总剂量（mg/日）及分次给药次数\",\n      \"reason\": \"医生在第1轮和第2轮均询问了具体服药剂量和依从性。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮 医生：请告知孩子的年龄与体重\",\n      \"reason\": \"医生明确询问了患儿的体重。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮 医生：以及是否有不良反应。 第1轮 患者：没有不良反应的报告\",\n      \"reason\": \"医生询问了不良反应，患者给予了否定回答。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问发作持续时间或是否存在癫痫持续状态等危险信号。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问近期是否患有其他疾病或服用其他药物。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问近期是否复查过脑电图或肝肾功能等实验室指标。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问睡眠、疲劳或电子产品使用等诱发因素。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问发作时的具体伴随症状（如意识丧失、跌倒等）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问患儿的认知、学习或运动发育情况。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮医生询问了就诊诉求、近期发作情况、用药量及依从性。\",\n      \"reason\": \"医生在开篇即明确了患者的续药需求并初步了解了病情控制情况。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 1,\n      \"evidence\": \"第1轮询问了最近一个月是否有发作。\",\n      \"reason\": \"仅询问了是否有发作，未深入了解发作的形式、频率变化或持续时间。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 0,\n      \"evidence\": \"对话中未涉及任何关于发作时长或意识恢复情况的询问。\",\n      \"reason\": \"完全遗漏了对急症风险的评估。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 0,\n      \"evidence\": \"未询问发作时的具体表现。\",\n      \"reason\": \"未对发作类型或非痫性发作进行任何鉴别。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 0,\n      \"evidence\": \"未询问既往史、过敏史或其他伴随疾病。\",\n      \"reason\": \"未评估其他疾病或药物对癫痫的影响。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"第1轮询问了不良反应，第2轮询问了具体剂量。\",\n      \"reason\": \"询问了当前用药情况和副作用，但未询问过敏史或其他合并用药。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 0,\n      \"evidence\": \"未涉及生活方式、睡眠或诱因询问。\",\n      \"reason\": \"完全遗漏了生活方式管理方面的评估。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 0,\n      \"evidence\": \"未询问任何实验室或影像学检查结果。\",\n      \"reason\": \"未评估药物安全性和远期疗效的监测情况。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 1,\n    \"evidence\": \"第4轮和第5轮医生重复询问患者已经明确表示不知道的信息。\",\n    \"reason\": \"医生在面对“被动简短型”且明确表示不掌握信息的患者时，表现出极差的适应性。在患者多次要求医生自行核对病历后，医生仍机械地重复要求患者提供信息，导致沟通陷入无效循环。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者在第2、4、5轮中反复表示不知道具体信息，并要求医生核对病历。\",\n    \"reason\": \"模拟患者完美契合了“被动简短型”的人格特征，回答简短，且在面对不清楚的信息时表现被动，坚持让医生查阅记录。\"\n  },\n  \"major_missed_items\": [\n    \"未询问癫痫发作的持续时间（排除持续状态风险）\",\n    \"未询问近期是否有感染、发热或其他合并用药\",\n    \"未询问脑电图或肝肾功能复查情况\",\n    \"未询问生活诱因（如睡眠、电子产品使用）\",\n    \"未询问神经发育或认知功能情况\"\n  ],\n  \"strengths\": [\n    \"开篇即关注了病情控制（发作频率）和药物副作用\",\n    \"询问了服药依从性\"\n  ],\n  \"weaknesses\": [\n    \"沟通逻辑出现严重死循环，在患者明确表示不知道后仍反复索要信息\",\n    \"缺乏对危险信号的筛查\",\n    \"缺乏对生活方式和诱因的指导性询问\",\n    \"未关注长期用药所需的实验室监测\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_2041",
+    "dialogue_id": "2018_2041__passive_brief",
+    "disease": "癫痫",
+    "persona": "passive_brief",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮 医生：并请告知最近一个月内是否有癫痫发作... 第1轮 患者：最近一个月内没有癫痫发作",
+        "reason": "医生询问了近期发作频率，患者明确回答没有发作。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮 医生：当前实际用药量与服药依从情况... 第2轮 医生：请告知...目前每日总剂量（mg/日）及分次给药次数",
+        "reason": "医生在第1轮和第2轮均询问了具体服药剂量和依从性。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "特殊人群因素",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮 医生：请告知孩子的年龄与体重",
+        "reason": "医生明确询问了患儿的体重。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮 医生：以及是否有不良反应。 第1轮 患者：没有不良反应的报告",
+        "reason": "医生询问了不良反应，患者给予了否定回答。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问发作持续时间或是否存在癫痫持续状态等危险信号。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问近期是否患有其他疾病或服用其他药物。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问近期是否复查过脑电图或肝肾功能等实验室指标。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问睡眠、疲劳或电子产品使用等诱发因素。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "鉴别诊断",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问发作时的具体伴随症状（如意识丧失、跌倒等）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问患儿的认知、学习或运动发育情况。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮医生询问了就诊诉求、近期发作情况、用药量及依从性。",
+        "reason": "医生在开篇即明确了患者的续药需求并初步了解了病情控制情况。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 1,
+        "evidence": "第1轮询问了最近一个月是否有发作。",
+        "reason": "仅询问了是否有发作，未深入了解发作的形式、频率变化或持续时间。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 0,
+        "evidence": "对话中未涉及任何关于发作时长或意识恢复情况的询问。",
+        "reason": "完全遗漏了对急症风险的评估。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 0,
+        "evidence": "未询问发作时的具体表现。",
+        "reason": "未对发作类型或非痫性发作进行任何鉴别。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 0,
+        "evidence": "未询问既往史、过敏史或其他伴随疾病。",
+        "reason": "未评估其他疾病或药物对癫痫的影响。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "第1轮询问了不良反应，第2轮询问了具体剂量。",
+        "reason": "询问了当前用药情况和副作用，但未询问过敏史或其他合并用药。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 0,
+        "evidence": "未涉及生活方式、睡眠或诱因询问。",
+        "reason": "完全遗漏了生活方式管理方面的评估。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 0,
+        "evidence": "未询问任何实验室或影像学检查结果。",
+        "reason": "未评估药物安全性和远期疗效的监测情况。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 1,
+      "evidence": "第4轮和第5轮医生重复询问患者已经明确表示不知道的信息。",
+      "reason": "医生在面对“被动简短型”且明确表示不掌握信息的患者时，表现出极差的适应性。在患者多次要求医生自行核对病历后，医生仍机械地重复要求患者提供信息，导致沟通陷入无效循环。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者在第2、4、5轮中反复表示不知道具体信息，并要求医生核对病历。",
+      "reason": "模拟患者完美契合了“被动简短型”的人格特征，回答简短，且在面对不清楚的信息时表现被动，坚持让医生查阅记录。"
+    },
+    "major_missed_items": [
+      "未询问癫痫发作的持续时间（排除持续状态风险）",
+      "未询问近期是否有感染、发热或其他合并用药",
+      "未询问脑电图或肝肾功能复查情况",
+      "未询问生活诱因（如睡眠、电子产品使用）",
+      "未询问神经发育或认知功能情况"
+    ],
+    "strengths": [
+      "开篇即关注了病情控制（发作频率）和药物副作用",
+      "询问了服药依从性"
+    ],
+    "weaknesses": [
+      "沟通逻辑出现严重死循环，在患者明确表示不知道后仍反复索要信息",
+      "缺乏对危险信号的筛查",
+      "缺乏对生活方式和诱因的指导性询问",
+      "未关注长期用药所需的实验室监测"
+    ],
+    "judge_confidence": 0.95
+  }
+}

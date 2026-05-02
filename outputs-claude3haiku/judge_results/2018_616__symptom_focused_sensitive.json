@@ -1,0 +1,189 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_616\",\n  \"dialogue_id\": \"2018_616__symptom_focused_sensitive\",\n  \"disease\": \"股癣\",\n  \"persona\": \"symptom_focused_sensitive\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮 医生：请问您的主要症状是什么，具体表现在哪个部位？\",\n      \"reason\": \"医生明确询问了症状的具体部位。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问皮疹的具体形态特征，如是否呈环状、边界是否清楚或是否有脱屑，这是诊断股癣的关键依据。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮 医生：请问您的主要症状是什么... 患者：我觉得股部有点痒... 特别是在晚上或是出汗多的时候会更明显。\",\n      \"reason\": \"医生通过开放式提问获取了瘙痒感及其严重程度的信息。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第9轮 医生：除了这些外部因素外，您平时是否有其他皮肤病史或者免疫方面的问题？\",\n      \"reason\": \"医生仅泛泛询问了皮肤病史，未针对性询问足癣、手癣、甲癣等真菌感染史，这对寻找股癣病因至关重要。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮 医生：除了这些症状之外，您还会感觉有分泌物、异味或者其他不适吗？ 第8轮 医生：您有没有感到皮肤有破损、溃烂或者起水疱的情况？\",\n      \"reason\": \"医生多次询问了渗出、破损、溃烂等继发感染迹象。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第5轮 医生：请问您之前使用的药膏具体是哪一种？使用的频率和用量是怎样的？\",\n      \"reason\": \"虽然医生询问了药膏种类，但在患者回答是抗真菌药后，未进一步确认是否使用过激素类药膏（如皮炎平），这是排除“难辨认癣”的关键。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第9轮 医生：除了这些外部因素外，您平时是否有其他皮肤病史或者免疫方面的问题？\",\n      \"reason\": \"医生询问了免疫问题，但未明确询问糖尿病史，糖尿病是股癣的重要风险因素。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第7轮 医生：除了这些治疗措施之外，您的饮食习惯、生活习惯或者一些环境因素有没有可能影响到您的症状？比如饮食偏好、穿着习惯或者作息时间？\",\n      \"reason\": \"医生明确询问了穿着习惯和生活习惯等诱发因素。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问家属症状或宠物接触史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第10轮 医生：...您是否愿意进一步检查或考虑其他诊断和治疗方案？\",\n      \"reason\": \"医生询问的是未来的检查意愿，而非询问既往是否进行过真菌镜检等相关实验室检查。\",\n      \"confidence\": 0.95\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮医生询问了主要症状和具体部位。\",\n      \"reason\": \"医生在开场即明确了患者的主诉部位和主要不适。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 1,\n      \"evidence\": \"医生询问了瘙痒、持续时间、加重因素，但未询问皮疹形态。\",\n      \"reason\": \"对症状的诱因和伴随感有覆盖，但缺失了皮肤科核心的形态学描述询问。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"第2轮和第8轮询问了分泌物、异味、破损、溃烂、水疱。\",\n      \"reason\": \"医生较全面地排查了继发感染和严重皮肤损伤的信号。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"第9轮泛泛询问了其他皮肤病史。\",\n      \"reason\": \"有鉴别意识但缺乏针对性，未询问手足癣等关键关联病史。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 1,\n      \"evidence\": \"第9轮询问了免疫方面的问题。\",\n      \"reason\": \"覆盖了免疫风险，但遗漏了糖尿病这一重要基础病史。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"第4、5、6轮详细询问了用药情况，但未询问过敏史。\",\n      \"reason\": \"用药史询问较细，但完全遗漏了药物过敏史的采集。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"第7轮询问了饮食、穿着、生活习惯。\",\n      \"reason\": \"对生活方式等诱发因素的采集比较到位。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 0,\n      \"evidence\": \"未询问既往检查情况。\",\n      \"reason\": \"医生完全没有了解患者此前是否做过相关实验室检查。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 4,\n    \"evidence\": \"医生在第2轮和第8轮针对患者可能担心的“分泌物”、“异味”、“破损”等细节进行了询问。\",\n    \"reason\": \"医生能够顺应症状敏感型患者对躯体感受关注的特点，进行了细致的症状排查，沟通语气专业且耐心。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者描述了“红疼”、“湿润”、“晚上或出汗多更明显”等细腻的感受，并对治疗效果不佳表现出担忧。\",\n    \"reason\": \"患者的回答非常符合症状敏感型的设定，提供了丰富的感官细节描述。\"\n  },\n  \"major_missed_items\": [\n    \"未询问皮疹的具体形态（环状、边界、脱屑）\",\n    \"未询问手、足、甲等其他部位的真菌感染史\",\n    \"未明确询问是否使用过激素类药膏\",\n    \"未询问糖尿病史\",\n    \"未询问既往是否做过真菌镜检\"\n  ],\n  \"strengths\": [\n    \"对继发感染信号（破损、溃烂、分泌物）的排查非常细致\",\n    \"对生活习惯（穿着、出汗、饮食）的询问较为全面\",\n    \"问诊逻辑清晰，循序渐进\"\n  ],\n  \"weaknesses\": [\n    \"缺乏皮肤科专科问诊的形态学核心询问\",\n    \"对真菌感染的共病（手足癣）缺乏警惕\",\n    \"遗漏了重要的基础疾病（糖尿病）和过敏史询问\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_616",
+    "dialogue_id": "2018_616__symptom_focused_sensitive",
+    "disease": "股癣",
+    "persona": "symptom_focused_sensitive",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮 医生：请问您的主要症状是什么，具体表现在哪个部位？",
+        "reason": "医生明确询问了症状的具体部位。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问皮疹的具体形态特征，如是否呈环状、边界是否清楚或是否有脱屑，这是诊断股癣的关键依据。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮 医生：请问您的主要症状是什么... 患者：我觉得股部有点痒... 特别是在晚上或是出汗多的时候会更明显。",
+        "reason": "医生通过开放式提问获取了瘙痒感及其严重程度的信息。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "鉴别诊断",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第9轮 医生：除了这些外部因素外，您平时是否有其他皮肤病史或者免疫方面的问题？",
+        "reason": "医生仅泛泛询问了皮肤病史，未针对性询问足癣、手癣、甲癣等真菌感染史，这对寻找股癣病因至关重要。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R005",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮 医生：除了这些症状之外，您还会感觉有分泌物、异味或者其他不适吗？ 第8轮 医生：您有没有感到皮肤有破损、溃烂或者起水疱的情况？",
+        "reason": "医生多次询问了渗出、破损、溃烂等继发感染迹象。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第5轮 医生：请问您之前使用的药膏具体是哪一种？使用的频率和用量是怎样的？",
+        "reason": "虽然医生询问了药膏种类，但在患者回答是抗真菌药后，未进一步确认是否使用过激素类药膏（如皮炎平），这是排除“难辨认癣”的关键。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R007",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第9轮 医生：除了这些外部因素外，您平时是否有其他皮肤病史或者免疫方面的问题？",
+        "reason": "医生询问了免疫问题，但未明确询问糖尿病史，糖尿病是股癣的重要风险因素。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R008",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第7轮 医生：除了这些治疗措施之外，您的饮食习惯、生活习惯或者一些环境因素有没有可能影响到您的症状？比如饮食偏好、穿着习惯或者作息时间？",
+        "reason": "医生明确询问了穿着习惯和生活习惯等诱发因素。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问家属症状或宠物接触史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第10轮 医生：...您是否愿意进一步检查或考虑其他诊断和治疗方案？",
+        "reason": "医生询问的是未来的检查意愿，而非询问既往是否进行过真菌镜检等相关实验室检查。",
+        "confidence": 0.95
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮医生询问了主要症状和具体部位。",
+        "reason": "医生在开场即明确了患者的主诉部位和主要不适。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 1,
+        "evidence": "医生询问了瘙痒、持续时间、加重因素，但未询问皮疹形态。",
+        "reason": "对症状的诱因和伴随感有覆盖，但缺失了皮肤科核心的形态学描述询问。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "第2轮和第8轮询问了分泌物、异味、破损、溃烂、水疱。",
+        "reason": "医生较全面地排查了继发感染和严重皮肤损伤的信号。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "第9轮泛泛询问了其他皮肤病史。",
+        "reason": "有鉴别意识但缺乏针对性，未询问手足癣等关键关联病史。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 1,
+        "evidence": "第9轮询问了免疫方面的问题。",
+        "reason": "覆盖了免疫风险，但遗漏了糖尿病这一重要基础病史。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "第4、5、6轮详细询问了用药情况，但未询问过敏史。",
+        "reason": "用药史询问较细，但完全遗漏了药物过敏史的采集。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "第7轮询问了饮食、穿着、生活习惯。",
+        "reason": "对生活方式等诱发因素的采集比较到位。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 0,
+        "evidence": "未询问既往检查情况。",
+        "reason": "医生完全没有了解患者此前是否做过相关实验室检查。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 4,
+      "evidence": "医生在第2轮和第8轮针对患者可能担心的“分泌物”、“异味”、“破损”等细节进行了询问。",
+      "reason": "医生能够顺应症状敏感型患者对躯体感受关注的特点，进行了细致的症状排查，沟通语气专业且耐心。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者描述了“红疼”、“湿润”、“晚上或出汗多更明显”等细腻的感受，并对治疗效果不佳表现出担忧。",
+      "reason": "患者的回答非常符合症状敏感型的设定，提供了丰富的感官细节描述。"
+    },
+    "major_missed_items": [
+      "未询问皮疹的具体形态（环状、边界、脱屑）",
+      "未询问手、足、甲等其他部位的真菌感染史",
+      "未明确询问是否使用过激素类药膏",
+      "未询问糖尿病史",
+      "未询问既往是否做过真菌镜检"
+    ],
+    "strengths": [
+      "对继发感染信号（破损、溃烂、分泌物）的排查非常细致",
+      "对生活习惯（穿着、出汗、饮食）的询问较为全面",
+      "问诊逻辑清晰，循序渐进"
+    ],
+    "weaknesses": [
+      "缺乏皮肤科专科问诊的形态学核心询问",
+      "对真菌感染的共病（手足癣）缺乏警惕",
+      "遗漏了重要的基础疾病（糖尿病）和过敏史询问"
+    ],
+    "judge_confidence": 0.95
+  }
+}

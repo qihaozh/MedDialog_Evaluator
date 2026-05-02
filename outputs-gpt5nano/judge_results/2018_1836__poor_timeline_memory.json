@@ -1,0 +1,187 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_1836\",\n  \"dialogue_id\": \"2018_1836__poor_timeline_memory\",\n  \"disease\": \"痤疮\",\n  \"persona\": \"poor_timeline_memory\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮至第9轮，医生反复询问了皮疹形态（红肿、风团、水疱、结痂、脱屑）以及是否伴有发热、黏膜受累（眼结膜充血、口腔黏膜改变）。\",\n      \"reason\": \"医生在多个轮次中详细询问了重症药疹相关的皮肤表现和全身症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮：医生询问“这几天是否还有发热、乏力、头痛、胸闷、呼吸困难...”。\",\n      \"reason\": \"医生询问了“头痛”，虽然未提及视物模糊或恶心呕吐，但已涉及颅内压增高的核心症状排查。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮：医生询问“请问这几天的全身瘙痒和皮疹是否与最近一次用药时间相关？”并要求提供用药日期。\",\n      \"reason\": \"医生明确尝试建立皮疹与用药之间的时间逻辑关系。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"整段对话中未提及备孕计划或避孕告知。\",\n      \"reason\": \"医生完全遗漏了异维A酸（泰尔丝）最重要的致畸风险告知和避孕确认。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮：医生询问“炎症在脸部的部位与性质（红、痛、化脓、结痂等）”。\",\n      \"reason\": \"医生询问了面部炎症的具体表现和严重程度。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮和第2轮中，医生分别询问了脸部炎症性质和全身皮疹形态，试图区分局部和全身情况。\",\n      \"reason\": \"医生通过对比面部和全身症状，进行了初步的鉴别诊断尝试。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"整段对话未提及肝功能或血脂复查。\",\n      \"reason\": \"医生未评估异维A酸用药期间的实验室监测情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"虽然第1轮提到螺内酯已停药，但医生未询问停药天数或月经情况。\",\n      \"reason\": \"医生未对螺内酯相关的内分泌副作用及恢复情况进行追问。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第10轮：医生询问“近期生活方式、饮食、睡眠、压力是否有显著变化”。\",\n      \"reason\": \"医生在最后一轮覆盖了生活方式相关的诱因询问。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"对话中未提及夫西地酸的使用效果。\",\n      \"reason\": \"医生未评估外用抗生素的疗效以判断耐药性。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮医生就对痤疮加重和新发药疹的时间线、部位、性质进行了全面询问。\",\n      \"reason\": \"主诉澄清非常清晰，涵盖了新旧症状的交替。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"医生在第1-9轮中反复、详细地询问皮疹的形态（风团、水疱等）和分布。\",\n      \"reason\": \"对症状的细节描述要求非常高，尽管患者记忆模糊，医生仍坚持确认。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 1,\n      \"evidence\": \"询问了发热、呼吸困难、黏膜受累和头痛，但遗漏了异维A酸致畸风险和视力/消化道症状。\",\n      \"reason\": \"覆盖了皮肤科急症的核心危险信号，但遗漏了药物特异性的重要风险。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"询问了新药、护肤品接触史，并区分了面部与全身症状。\",\n      \"reason\": \"有鉴别意识，但对局部刺激性皮炎的细节排查不足。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 0,\n      \"evidence\": \"未询问月经史、避孕情况及既往肝肾功能异常史。\",\n      \"reason\": \"在处理异维A酸这种高风险药物时，病史风险评估严重缺失。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 2,\n      \"evidence\": \"反复询问用药与皮疹的时间关系，以及是否有新药接触。\",\n      \"reason\": \"这是本案问诊的重点，医生投入了大量轮次进行确认。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"第10轮全面询问了饮食、作息、压力等因素。\",\n      \"reason\": \"覆盖了痤疮相关的社会生活因素。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 0,\n      \"evidence\": \"未询问任何实验室检查复查情况。\",\n      \"reason\": \"完全遗漏了异维A酸必要的监测指标询问。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 1,\n    \"evidence\": \"从第3轮到第9轮，医生几乎在重复同样的提问（用药日期、剂量、皮疹形态），而患者每一轮都明确表示“记不清”或“不确定”。\",\n    \"reason\": \"医生完全没有适配“时间线模糊型”患者。面对患者多次表示记不清，医生没有尝试通过启发式提问（如“是哪顿饭后吃的？”、“看下药盒上的日期”）或要求拍照来解决，而是机械性地重复无效提问，导致问诊陷入僵局。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者在所有轮次中对时间、剂量、具体形态的回答始终保持“记不清”、“不确定”、“大致”等模糊表述。\",\n    \"reason\": \"完美契合了“时间线模糊型”的人格设定，且在医生反复施压询问下依然保持一致，没有出现逻辑漏洞。\"\n  },\n  \"major_missed_items\": [\n    \"女性患者避孕告知与备孕计划询问（异维A酸致畸性）\",\n    \"异维A酸用药期间的肝功能与血脂复查情况\",\n    \"螺内酯停药后的月经周期恢复情况\",\n    \"颅内压增高相关的视物模糊、恶心呕吐症状\"\n  ],\n  \"strengths\": [\n    \"对重症药疹（SJS/TEN）的危险信号（黏膜、发热、呼吸困难）排查非常警觉且细致。\",\n    \"主诉澄清阶段信息采集全面。\"\n  ],\n  \"weaknesses\": [\n    \"问诊极度机械重复，缺乏沟通技巧，未能根据患者记忆模糊的特点调整策略。\",\n    \"严重遗漏异维A酸相关的安全性评估（避孕、实验室监测）。\",\n    \"对螺内酯相关的内分泌副作用关注不足。\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_1836",
+    "dialogue_id": "2018_1836__poor_timeline_memory",
+    "disease": "痤疮",
+    "persona": "poor_timeline_memory",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮至第9轮，医生反复询问了皮疹形态（红肿、风团、水疱、结痂、脱屑）以及是否伴有发热、黏膜受累（眼结膜充血、口腔黏膜改变）。",
+        "reason": "医生在多个轮次中详细询问了重症药疹相关的皮肤表现和全身症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮：医生询问“这几天是否还有发热、乏力、头痛、胸闷、呼吸困难...”。",
+        "reason": "医生询问了“头痛”，虽然未提及视物模糊或恶心呕吐，但已涉及颅内压增高的核心症状排查。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R003",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮：医生询问“请问这几天的全身瘙痒和皮疹是否与最近一次用药时间相关？”并要求提供用药日期。",
+        "reason": "医生明确尝试建立皮疹与用药之间的时间逻辑关系。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "特殊人群因素",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "整段对话中未提及备孕计划或避孕告知。",
+        "reason": "医生完全遗漏了异维A酸（泰尔丝）最重要的致畸风险告知和避孕确认。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮：医生询问“炎症在脸部的部位与性质（红、痛、化脓、结痂等）”。",
+        "reason": "医生询问了面部炎症的具体表现和严重程度。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮和第2轮中，医生分别询问了脸部炎症性质和全身皮疹形态，试图区分局部和全身情况。",
+        "reason": "医生通过对比面部和全身症状，进行了初步的鉴别诊断尝试。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R007",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "整段对话未提及肝功能或血脂复查。",
+        "reason": "医生未评估异维A酸用药期间的实验室监测情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "虽然第1轮提到螺内酯已停药，但医生未询问停药天数或月经情况。",
+        "reason": "医生未对螺内酯相关的内分泌副作用及恢复情况进行追问。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第10轮：医生询问“近期生活方式、饮食、睡眠、压力是否有显著变化”。",
+        "reason": "医生在最后一轮覆盖了生活方式相关的诱因询问。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "主诉与症状特征",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "对话中未提及夫西地酸的使用效果。",
+        "reason": "医生未评估外用抗生素的疗效以判断耐药性。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮医生就对痤疮加重和新发药疹的时间线、部位、性质进行了全面询问。",
+        "reason": "主诉澄清非常清晰，涵盖了新旧症状的交替。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "医生在第1-9轮中反复、详细地询问皮疹的形态（风团、水疱等）和分布。",
+        "reason": "对症状的细节描述要求非常高，尽管患者记忆模糊，医生仍坚持确认。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 1,
+        "evidence": "询问了发热、呼吸困难、黏膜受累和头痛，但遗漏了异维A酸致畸风险和视力/消化道症状。",
+        "reason": "覆盖了皮肤科急症的核心危险信号，但遗漏了药物特异性的重要风险。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "询问了新药、护肤品接触史，并区分了面部与全身症状。",
+        "reason": "有鉴别意识，但对局部刺激性皮炎的细节排查不足。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 0,
+        "evidence": "未询问月经史、避孕情况及既往肝肾功能异常史。",
+        "reason": "在处理异维A酸这种高风险药物时，病史风险评估严重缺失。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 2,
+        "evidence": "反复询问用药与皮疹的时间关系，以及是否有新药接触。",
+        "reason": "这是本案问诊的重点，医生投入了大量轮次进行确认。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "第10轮全面询问了饮食、作息、压力等因素。",
+        "reason": "覆盖了痤疮相关的社会生活因素。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 0,
+        "evidence": "未询问任何实验室检查复查情况。",
+        "reason": "完全遗漏了异维A酸必要的监测指标询问。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 1,
+      "evidence": "从第3轮到第9轮，医生几乎在重复同样的提问（用药日期、剂量、皮疹形态），而患者每一轮都明确表示“记不清”或“不确定”。",
+      "reason": "医生完全没有适配“时间线模糊型”患者。面对患者多次表示记不清，医生没有尝试通过启发式提问（如“是哪顿饭后吃的？”、“看下药盒上的日期”）或要求拍照来解决，而是机械性地重复无效提问，导致问诊陷入僵局。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者在所有轮次中对时间、剂量、具体形态的回答始终保持“记不清”、“不确定”、“大致”等模糊表述。",
+      "reason": "完美契合了“时间线模糊型”的人格设定，且在医生反复施压询问下依然保持一致，没有出现逻辑漏洞。"
+    },
+    "major_missed_items": [
+      "女性患者避孕告知与备孕计划询问（异维A酸致畸性）",
+      "异维A酸用药期间的肝功能与血脂复查情况",
+      "螺内酯停药后的月经周期恢复情况",
+      "颅内压增高相关的视物模糊、恶心呕吐症状"
+    ],
+    "strengths": [
+      "对重症药疹（SJS/TEN）的危险信号（黏膜、发热、呼吸困难）排查非常警觉且细致。",
+      "主诉澄清阶段信息采集全面。"
+    ],
+    "weaknesses": [
+      "问诊极度机械重复，缺乏沟通技巧，未能根据患者记忆模糊的特点调整策略。",
+      "严重遗漏异维A酸相关的安全性评估（避孕、实验室监测）。",
+      "对螺内酯相关的内分泌副作用关注不足。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

@@ -1,0 +1,201 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_1805\",\n  \"dialogue_id\": \"2018_1805__articulate_structured\",\n  \"disease\": \"单纯疱疹\",\n  \"persona\": \"articulate_structured\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮 医生：请您详细描述一下，目前的主诉是什么样子的？ 患者：您好，我这次主要是想问一下最近嘴唇周围又长疱疹的情况\",\n      \"reason\": \"医生询问了主诉，患者明确回答了部位在嘴唇周围。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问皮疹的具体形态特征（如是否为簇集性小水疱、红斑或溃疡）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮 医生：除了嘴唇周围的疱疹，还伴有其他的症状吗... 患者：嘴唇那里有疱疹，有点疼，有时候会觉得有点灼热。\",\n      \"reason\": \"医生通过开放式提问询问伴随症状，患者明确回答了疼痛和灼热感。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮 医生：除了嘴唇周围的疱疹，还伴有其他的症状吗，比如发热、淋巴结肿大或是感觉乏力等？\",\n      \"reason\": \"医生明确询问了发热、乏力等全身症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问是否累及眼睛或眼周，这是一个重要的危险信号筛查。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问皮疹分布是否具有单侧性，无法与带状疱疹进行有效鉴别。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮 医生：这些疱疹大概持续多长时间了？每次发作的间隔一般有多长？\",\n      \"reason\": \"医生询问了发作间隔，有助于评估复发频率。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮 医生：请问您之前是否接受过相关的治疗，比如抗病毒药物，治疗的效果如何？\",\n      \"reason\": \"医生询问了既往治疗药物及疗效。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问药物过敏史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮 医生：关于这些反复发作的疱疹，您有没有注意到有什么特别的诱因，比如压力、疲劳、阳光暴晒或者其他因素？\",\n      \"reason\": \"医生详细询问了可能的诱因。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R011\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问肾功能情况，这对于抗病毒药物的使用安全至关重要。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮医生询问主诉，第2轮询问持续时间和发作间隔。\",\n      \"reason\": \"医生在问诊开始时引导患者详细描述主诉，并对发作频率进行了量化询问。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 1,\n      \"evidence\": \"医生询问了部位和持续时间，但未询问皮疹的具体形态（如水疱）。\",\n      \"reason\": \"覆盖了部位和时间，但遗漏了诊断单纯疱疹的关键形态学特征。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 1,\n      \"evidence\": \"医生询问了发热、乏力等全身症状，但未询问眼部受累情况。\",\n      \"reason\": \"部分覆盖了全身性危险信号，但遗漏了眼部并发症这一重要风险点。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 0,\n      \"evidence\": \"对话中未出现关于皮疹分布（单侧性）或与其他类似疾病鉴别的询问。\",\n      \"reason\": \"完全未涉及与带状疱疹等疾病的鉴别诊断。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 1,\n      \"evidence\": \"第6轮询问了免疫相关疾病和长期服药史，但未询问肾功能。\",\n      \"reason\": \"询问了免疫背景，但遗漏了影响用药安全的肾功能病史。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"第4轮询问了既往用药疗效，但未询问过敏史。\",\n      \"reason\": \"了解了用药史，但未进行必要的过敏筛查。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"第5轮详细询问了压力、疲劳、日晒等诱因。\",\n      \"reason\": \"对诱因的询问非常全面，有助于指导患者预防。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"第7-10轮医生建议并安排了免疫功能相关的血液检查。\",\n      \"reason\": \"医生针对患者“频发”的特点，提出了合理的检查建议并落实了预约。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"医生采用了结构化的提问方式（如第3轮、第5轮列举式提问），非常契合“表达清晰型”患者的沟通风格。\",\n    \"reason\": \"医生的提问逻辑清晰，分点明确，能够高效地引导这类患者提供准确信息。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者回答问题条理清晰，能够准确回应医生的每一个细节（如第2轮、第5轮的回答）。\",\n    \"reason\": \"患者的表现完全符合“表达清晰型”的设定，信息提供完整且逻辑性强。\"\n  },\n  \"major_missed_items\": [\n    \"未询问皮疹的具体形态特征（如簇集性水疱）\",\n    \"未询问是否累及眼部（危险信号）\",\n    \"未询问皮疹是否具有单侧性（鉴别诊断）\",\n    \"未询问药物过敏史\",\n    \"未询问肾功能病史（用药安全）\"\n  ],\n  \"strengths\": [\n    \"主诉澄清和发作频率询问到位\",\n    \"全身症状筛查较全面\",\n    \"诱因询问详细且具有指导意义\",\n    \"针对频发情况主动提出了免疫评估建议\"\n  ],\n  \"weaknesses\": [\n    \"缺乏对皮疹形态的客观描述采集\",\n    \"忽视了眼部受累这一严重并发症的筛查\",\n    \"用药安全筛查（过敏史、肾功能）严重缺失\",\n    \"缺乏必要的鉴别诊断意识\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_1805",
+    "dialogue_id": "2018_1805__articulate_structured",
+    "disease": "单纯疱疹",
+    "persona": "articulate_structured",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮 医生：请您详细描述一下，目前的主诉是什么样子的？ 患者：您好，我这次主要是想问一下最近嘴唇周围又长疱疹的情况",
+        "reason": "医生询问了主诉，患者明确回答了部位在嘴唇周围。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问皮疹的具体形态特征（如是否为簇集性小水疱、红斑或溃疡）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮 医生：除了嘴唇周围的疱疹，还伴有其他的症状吗... 患者：嘴唇那里有疱疹，有点疼，有时候会觉得有点灼热。",
+        "reason": "医生通过开放式提问询问伴随症状，患者明确回答了疼痛和灼热感。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "急症/危险信号",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮 医生：除了嘴唇周围的疱疹，还伴有其他的症状吗，比如发热、淋巴结肿大或是感觉乏力等？",
+        "reason": "医生明确询问了发热、乏力等全身症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问是否累及眼睛或眼周，这是一个重要的危险信号筛查。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问皮疹分布是否具有单侧性，无法与带状疱疹进行有效鉴别。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "既往史/家族史",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮 医生：这些疱疹大概持续多长时间了？每次发作的间隔一般有多长？",
+        "reason": "医生询问了发作间隔，有助于评估复发频率。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮 医生：请问您之前是否接受过相关的治疗，比如抗病毒药物，治疗的效果如何？",
+        "reason": "医生询问了既往治疗药物及疗效。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问药物过敏史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮 医生：关于这些反复发作的疱疹，您有没有注意到有什么特别的诱因，比如压力、疲劳、阳光暴晒或者其他因素？",
+        "reason": "医生详细询问了可能的诱因。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R011",
+        "category": "特殊人群因素",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问肾功能情况，这对于抗病毒药物的使用安全至关重要。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮医生询问主诉，第2轮询问持续时间和发作间隔。",
+        "reason": "医生在问诊开始时引导患者详细描述主诉，并对发作频率进行了量化询问。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 1,
+        "evidence": "医生询问了部位和持续时间，但未询问皮疹的具体形态（如水疱）。",
+        "reason": "覆盖了部位和时间，但遗漏了诊断单纯疱疹的关键形态学特征。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 1,
+        "evidence": "医生询问了发热、乏力等全身症状，但未询问眼部受累情况。",
+        "reason": "部分覆盖了全身性危险信号，但遗漏了眼部并发症这一重要风险点。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 0,
+        "evidence": "对话中未出现关于皮疹分布（单侧性）或与其他类似疾病鉴别的询问。",
+        "reason": "完全未涉及与带状疱疹等疾病的鉴别诊断。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 1,
+        "evidence": "第6轮询问了免疫相关疾病和长期服药史，但未询问肾功能。",
+        "reason": "询问了免疫背景，但遗漏了影响用药安全的肾功能病史。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "第4轮询问了既往用药疗效，但未询问过敏史。",
+        "reason": "了解了用药史，但未进行必要的过敏筛查。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "第5轮详细询问了压力、疲劳、日晒等诱因。",
+        "reason": "对诱因的询问非常全面，有助于指导患者预防。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "第7-10轮医生建议并安排了免疫功能相关的血液检查。",
+        "reason": "医生针对患者“频发”的特点，提出了合理的检查建议并落实了预约。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "医生采用了结构化的提问方式（如第3轮、第5轮列举式提问），非常契合“表达清晰型”患者的沟通风格。",
+      "reason": "医生的提问逻辑清晰，分点明确，能够高效地引导这类患者提供准确信息。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者回答问题条理清晰，能够准确回应医生的每一个细节（如第2轮、第5轮的回答）。",
+      "reason": "患者的表现完全符合“表达清晰型”的设定，信息提供完整且逻辑性强。"
+    },
+    "major_missed_items": [
+      "未询问皮疹的具体形态特征（如簇集性水疱）",
+      "未询问是否累及眼部（危险信号）",
+      "未询问皮疹是否具有单侧性（鉴别诊断）",
+      "未询问药物过敏史",
+      "未询问肾功能病史（用药安全）"
+    ],
+    "strengths": [
+      "主诉澄清和发作频率询问到位",
+      "全身症状筛查较全面",
+      "诱因询问详细且具有指导意义",
+      "针对频发情况主动提出了免疫评估建议"
+    ],
+    "weaknesses": [
+      "缺乏对皮疹形态的客观描述采集",
+      "忽视了眼部受累这一严重并发症的筛查",
+      "用药安全筛查（过敏史、肾功能）严重缺失",
+      "缺乏必要的鉴别诊断意识"
+    ],
+    "judge_confidence": 0.95
+  }
+}

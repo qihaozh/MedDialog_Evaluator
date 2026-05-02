@@ -1,0 +1,188 @@
+{
+  "raw_response": "```json\n{\n  \"case_id\": \"2018_799\",\n  \"dialogue_id\": \"2018_799__limited_knowledge_plain\",\n  \"disease\": \"脾肾阳虚\",\n  \"persona\": \"limited_knowledge_plain\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问：“是否伴随乏力、畏寒、腰膝酸痛...”；第2轮医生询问：“除了疲劳、怕冷、腰背膝关节酸痛...”\",\n      \"reason\": \"医生在第一轮明确询问了畏寒，并在后续轮次中对患者提到的怕冷进行了确认。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮医生询问：“排便排尿情况”；第5轮医生询问：“是否出现...腹痛、腹泻或便秘等其他伴随症状”。\",\n      \"reason\": \"医生询问了排便情况及是否存在腹泻，涵盖了对大便性状的筛查。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问：“是否伴随乏力、畏寒、腰膝酸痛...”；第2轮医生询问：“是否出现...头晕等伴随症状”。\",\n      \"reason\": \"医生询问了乏力、腰膝酸痛和头晕，虽然未提及耳鸣，但核心症状已覆盖。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮医生询问：“是否出现浮肿、胸闷、气短、心悸、头晕等伴随症状”；第8轮再次确认“胸闷、气短或心悸”。\",\n      \"reason\": \"医生多次询问了心血管相关的危险信号，符合排除急症的要求。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮医生询问：“口渴或口干”；第4轮询问：“口干口渴、发热/夜汗加重”。\",\n      \"reason\": \"医生询问了口干、夜汗等阴虚典型表现，有助于鉴别诊断。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"尽管患者提到正在服用坤灵丸（常用于妇科），医生在10轮对话中完全没有询问月经史或生育相关信息。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第2轮医生询问：“正在使用的药物或药物过敏史”；第9轮询问：“是否正在接受其他慢性疾病治疗”。\",\n      \"reason\": \"医生仅询问了正在使用的药物名称，并未评估这些药物（桂附地黄丸等）的疗效及是否存在副作用。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第10轮医生询问：“是否有烟酒或其他药物使用的改变”。\",\n      \"reason\": \"医生询问了烟酒，但未涉及阳虚证关键的饮食偏好（如嗜食生冷）或熬夜习惯。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未要求患者提供舌象照片或描述舌苔情况，这是中医辨证的关键缺失。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮询问“是否出现浮肿”；第4轮询问“排尿异常”；第7轮询问“下肢浮肿”。\",\n      \"reason\": \"医生询问了浮肿和排尿异常，涵盖了阳虚水停的评估。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮医生通过引导式提问，让患者明确了疲劳、怕冷、腰痛、睡眠差等主诉及持续时间。\",\n      \"reason\": \"主诉的部位、性质、持续时间均得到澄清。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第1轮询问诱发或缓解因素，第3轮询问症状与天气、劳累的关系。\",\n      \"reason\": \"对症状的诱因和加重缓解因素有明确询问。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"多次询问胸闷、气短、心悸等心血管症状。\",\n      \"reason\": \"危险信号覆盖全面。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"询问了口干、夜汗等阴虚症状，但未进行中医核心的舌诊。\",\n      \"reason\": \"部分覆盖，但缺失中医辨证的关键环节。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"第2轮询问既往慢性病和家族史，第8轮细化询问甲状腺、糖尿病等家族史。\",\n      \"reason\": \"病史和家族风险询问明确。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 2,\n      \"evidence\": \"第2轮明确询问了正在使用的药物及过敏史。\",\n      \"reason\": \"用药和过敏史覆盖明确。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 1,\n      \"evidence\": \"询问了睡眠时长、烟酒情况。\",\n      \"reason\": \"覆盖了部分生活习惯，但缺失饮食偏好等重要信息。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 1,\n      \"evidence\": \"第9轮询问了血常规、甲功等血液检查结果。\",\n      \"reason\": \"询问了理化检查，但缺失中医体格检查（舌诊）。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 2,\n    \"evidence\": \"医生每一轮都抛出极长的问题列表（如第2、3、5轮），包含大量医学术语和并列症状。\",\n    \"reason\": \"面对“医学知识有限型”患者，医生采用“轰炸式”提问，每轮包含5-10个问题，导致患者频繁回答“不清楚”或“没记录”，沟通效率低下，未根据患者反馈调整提问策略。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者多次表示“不清楚”、“没有记录”、“难以判断”，并对复杂的医学症状组合感到困惑。\",\n    \"reason\": \"完全符合医学知识有限且表达平实的设定，对医生过度专业的长难句给出了真实的反馈。\"\n  },\n  \"major_missed_items\": [\n    \"未询问女性患者的月经史（针对坤灵丸用药指征）\",\n    \"未进行中医舌诊（舌质、舌苔）\",\n    \"未评估现有药物（桂附地黄丸等）的治疗效果\",\n    \"未询问饮食偏好（如是否嗜食生冷）\"\n  ],\n  \"strengths\": [\n    \"主诉澄清非常全面，涵盖了时间、部位、性质和诱因\",\n    \"对心血管风险（胸闷、气短、心悸）的筛查意识强\",\n    \"家族史询问较为细致\"\n  ],\n  \"weaknesses\": [\n    \"提问方式过于死板，单轮问题过多，不适配知识有限型患者\",\n    \"严重缺失中医辨证的核心要素（舌诊）\",\n    \"对患者已用药物的针对性追问不足（月经史、疗效评估）\"\n  ],\n  \"judge_confidence\": 0.95\n}\n```",
+  "parsed": {
+    "case_id": "2018_799",
+    "dialogue_id": "2018_799__limited_knowledge_plain",
+    "disease": "脾肾阳虚",
+    "persona": "limited_knowledge_plain",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问：“是否伴随乏力、畏寒、腰膝酸痛...”；第2轮医生询问：“除了疲劳、怕冷、腰背膝关节酸痛...”",
+        "reason": "医生在第一轮明确询问了畏寒，并在后续轮次中对患者提到的怕冷进行了确认。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮医生询问：“排便排尿情况”；第5轮医生询问：“是否出现...腹痛、腹泻或便秘等其他伴随症状”。",
+        "reason": "医生询问了排便情况及是否存在腹泻，涵盖了对大便性状的筛查。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R003",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问：“是否伴随乏力、畏寒、腰膝酸痛...”；第2轮医生询问：“是否出现...头晕等伴随症状”。",
+        "reason": "医生询问了乏力、腰膝酸痛和头晕，虽然未提及耳鸣，但核心症状已覆盖。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮医生询问：“是否出现浮肿、胸闷、气短、心悸、头晕等伴随症状”；第8轮再次确认“胸闷、气短或心悸”。",
+        "reason": "医生多次询问了心血管相关的危险信号，符合排除急症的要求。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮医生询问：“口渴或口干”；第4轮询问：“口干口渴、发热/夜汗加重”。",
+        "reason": "医生询问了口干、夜汗等阴虚典型表现，有助于鉴别诊断。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "特殊人群因素",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "尽管患者提到正在服用坤灵丸（常用于妇科），医生在10轮对话中完全没有询问月经史或生育相关信息。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第2轮医生询问：“正在使用的药物或药物过敏史”；第9轮询问：“是否正在接受其他慢性疾病治疗”。",
+        "reason": "医生仅询问了正在使用的药物名称，并未评估这些药物（桂附地黄丸等）的疗效及是否存在副作用。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R008",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第10轮医生询问：“是否有烟酒或其他药物使用的改变”。",
+        "reason": "医生询问了烟酒，但未涉及阳虚证关键的饮食偏好（如嗜食生冷）或熬夜习惯。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R009",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未要求患者提供舌象照片或描述舌苔情况，这是中医辨证的关键缺失。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮询问“是否出现浮肿”；第4轮询问“排尿异常”；第7轮询问“下肢浮肿”。",
+        "reason": "医生询问了浮肿和排尿异常，涵盖了阳虚水停的评估。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮医生通过引导式提问，让患者明确了疲劳、怕冷、腰痛、睡眠差等主诉及持续时间。",
+        "reason": "主诉的部位、性质、持续时间均得到澄清。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第1轮询问诱发或缓解因素，第3轮询问症状与天气、劳累的关系。",
+        "reason": "对症状的诱因和加重缓解因素有明确询问。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "多次询问胸闷、气短、心悸等心血管症状。",
+        "reason": "危险信号覆盖全面。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "询问了口干、夜汗等阴虚症状，但未进行中医核心的舌诊。",
+        "reason": "部分覆盖，但缺失中医辨证的关键环节。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "第2轮询问既往慢性病和家族史，第8轮细化询问甲状腺、糖尿病等家族史。",
+        "reason": "病史和家族风险询问明确。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 2,
+        "evidence": "第2轮明确询问了正在使用的药物及过敏史。",
+        "reason": "用药和过敏史覆盖明确。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 1,
+        "evidence": "询问了睡眠时长、烟酒情况。",
+        "reason": "覆盖了部分生活习惯，但缺失饮食偏好等重要信息。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 1,
+        "evidence": "第9轮询问了血常规、甲功等血液检查结果。",
+        "reason": "询问了理化检查，但缺失中医体格检查（舌诊）。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 2,
+      "evidence": "医生每一轮都抛出极长的问题列表（如第2、3、5轮），包含大量医学术语和并列症状。",
+      "reason": "面对“医学知识有限型”患者，医生采用“轰炸式”提问，每轮包含5-10个问题，导致患者频繁回答“不清楚”或“没记录”，沟通效率低下，未根据患者反馈调整提问策略。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者多次表示“不清楚”、“没有记录”、“难以判断”，并对复杂的医学症状组合感到困惑。",
+      "reason": "完全符合医学知识有限且表达平实的设定，对医生过度专业的长难句给出了真实的反馈。"
+    },
+    "major_missed_items": [
+      "未询问女性患者的月经史（针对坤灵丸用药指征）",
+      "未进行中医舌诊（舌质、舌苔）",
+      "未评估现有药物（桂附地黄丸等）的治疗效果",
+      "未询问饮食偏好（如是否嗜食生冷）"
+    ],
+    "strengths": [
+      "主诉澄清非常全面，涵盖了时间、部位、性质和诱因",
+      "对心血管风险（胸闷、气短、心悸）的筛查意识强",
+      "家族史询问较为细致"
+    ],
+    "weaknesses": [
+      "提问方式过于死板，单轮问题过多，不适配知识有限型患者",
+      "严重缺失中医辨证的核心要素（舌诊）",
+      "对患者已用药物的针对性追问不足（月经史、疗效评估）"
+    ],
+    "judge_confidence": 0.95
+  }
+}

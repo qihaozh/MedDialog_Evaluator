@@ -1,0 +1,199 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_1805\",\n  \"dialogue_id\": \"2018_1805__articulate_structured\",\n  \"disease\": \"单纯疱疹\",\n  \"persona\": \"articulate_structured\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问：请问这次就诊的主诉具体表现在哪个部位；第2轮医生询问：请问这次不适的部位大致在生殖器区域还是口腔/脸部等。\",\n      \"reason\": \"医生在多轮对话中明确询问了皮疹发生的具体解剖部位。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问：是否伴随...水疱或溃疡；第3轮医生询问：描述当前可疑病变的位置和外观。\",\n      \"reason\": \"医生询问了皮疹的形态特征，包括水疱和溃疡。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问：是否伴随疼痛、灼热、瘙痒。\",\n      \"reason\": \"医生明确询问了局部的主观感觉症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问：是否伴随...发热或乏力等症状。\",\n      \"reason\": \"医生询问了全身感染相关的症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问是否累及眼睛或眼周等关键危险信号。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问皮疹分布是否具有单侧性，无法与带状疱疹进行有效鉴别。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第3轮医生询问：并请告知过去是否有类似发作的记录。\",\n      \"reason\": \"医生虽然提到了既往发作记录，但未具体询问复发的频率（如一年内发作次数），这对于判断是否需要抑制疗法至关重要。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问：最近是否仍在使用盐酸伐昔洛韦治疗并是否有剂量调整。\",\n      \"reason\": \"医生询问了伐昔洛韦的使用情况及剂量调整。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问药物过敏史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问：是否有诱因或缓解因素。\",\n      \"reason\": \"医生询问了发作的诱因。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R011\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问肾功能不全病史，这在使用伐昔洛韦时是重要的安全筛查。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"医生在第1-3轮中反复尝试澄清患者的部位、起始时间和病程进展。\",\n      \"reason\": \"尽管患者表示不清楚，但医生尽到了询问和引导的责任。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"医生询问了皮疹的部位、外观（水疱、溃疡）以及伴随的感觉（疼痛、灼热、瘙痒）。\",\n      \"reason\": \"覆盖了皮肤科问诊的核心症状特征。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 1,\n      \"evidence\": \"医生询问了发热和乏力，但完全遗漏了眼部受累的询问。\",\n      \"reason\": \"部分覆盖，但缺失了该病种最重要的并发症风险评估。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 0,\n      \"evidence\": \"对话中未体现任何关于单侧性分布或与其他类似疾病鉴别的提问。\",\n      \"reason\": \"未覆盖鉴别诊断维度。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 1,\n      \"evidence\": \"医生询问了慢性病和免疫状态变化。\",\n      \"reason\": \"覆盖了部分背景风险，但未涉及特异性的肾功能风险。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"医生详细询问了伐昔洛韦的使用情况，但未询问过敏史。\",\n      \"reason\": \"用药史询问较细，但过敏史缺失。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 1,\n      \"evidence\": \"医生询问了诱因。\",\n      \"reason\": \"简单提及了诱因询问。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 0,\n      \"evidence\": \"对话主要集中在授权查阅病历的流程上，未涉及具体的体格检查或实验室检查建议。\",\n      \"reason\": \"未覆盖。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 3,\n    \"evidence\": \"医生在面对患者多次表示“不清楚”时，能够灵活转而寻求查阅病历的授权。但在前三轮中，医生重复使用极长且相似的排比句式提问，未根据患者“记不清”的反馈及时精简或调整策略。\",\n    \"reason\": \"医生虽然在后期展现了解决问题的灵活性，但前期的沟通效率较低，且提问方式过于机械，未能充分利用“表达清晰型”患者配合度高的特点进行更有效的引导。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 4,\n    \"evidence\": \"患者虽然对病情细节一问三不知（这与“表达清晰”略有冲突，但在设定中可能指其表达方式而非记忆力），但其在讨论授权流程时逻辑非常清晰，对授权方式、时间段、步骤等细节要求明确。\",\n    \"reason\": \"患者在处理行政/流程事务时展现了极强的条理性和清晰的表达能力，符合人格设定。\"\n  },\n  \"major_missed_items\": [\n    \"未询问眼部受累情况（R005）\",\n    \"未询问皮疹是否单侧分布（R006）\",\n    \"未询问药物过敏史（R009）\",\n    \"未询问肾功能情况（R011）\",\n    \"未明确询问复发频率（R007）\"\n  ],\n  \"strengths\": [\n    \"在患者无法提供病史时，能够主动提出查阅病历的替代方案。\",\n    \"对当前用药（伐昔洛韦）的细节询问较为关注。\",\n    \"问诊覆盖了基本的症状特征和诱因。\"\n  ],\n  \"weaknesses\": [\n    \"沟通方式机械，前三轮提问高度重复，未根据患者反馈调整。\",\n    \"遗漏了多个高权重的安全性询问（眼部、肾功能、过敏史）。\",\n    \"缺乏鉴别诊断意识。\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_1805",
+    "dialogue_id": "2018_1805__articulate_structured",
+    "disease": "单纯疱疹",
+    "persona": "articulate_structured",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问：请问这次就诊的主诉具体表现在哪个部位；第2轮医生询问：请问这次不适的部位大致在生殖器区域还是口腔/脸部等。",
+        "reason": "医生在多轮对话中明确询问了皮疹发生的具体解剖部位。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问：是否伴随...水疱或溃疡；第3轮医生询问：描述当前可疑病变的位置和外观。",
+        "reason": "医生询问了皮疹的形态特征，包括水疱和溃疡。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问：是否伴随疼痛、灼热、瘙痒。",
+        "reason": "医生明确询问了局部的主观感觉症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "急症/危险信号",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问：是否伴随...发热或乏力等症状。",
+        "reason": "医生询问了全身感染相关的症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问是否累及眼睛或眼周等关键危险信号。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问皮疹分布是否具有单侧性，无法与带状疱疹进行有效鉴别。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "既往史/家族史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第3轮医生询问：并请告知过去是否有类似发作的记录。",
+        "reason": "医生虽然提到了既往发作记录，但未具体询问复发的频率（如一年内发作次数），这对于判断是否需要抑制疗法至关重要。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R008",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问：最近是否仍在使用盐酸伐昔洛韦治疗并是否有剂量调整。",
+        "reason": "医生询问了伐昔洛韦的使用情况及剂量调整。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问药物过敏史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问：是否有诱因或缓解因素。",
+        "reason": "医生询问了发作的诱因。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R011",
+        "category": "特殊人群因素",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问肾功能不全病史，这在使用伐昔洛韦时是重要的安全筛查。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "医生在第1-3轮中反复尝试澄清患者的部位、起始时间和病程进展。",
+        "reason": "尽管患者表示不清楚，但医生尽到了询问和引导的责任。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "医生询问了皮疹的部位、外观（水疱、溃疡）以及伴随的感觉（疼痛、灼热、瘙痒）。",
+        "reason": "覆盖了皮肤科问诊的核心症状特征。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 1,
+        "evidence": "医生询问了发热和乏力，但完全遗漏了眼部受累的询问。",
+        "reason": "部分覆盖，但缺失了该病种最重要的并发症风险评估。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 0,
+        "evidence": "对话中未体现任何关于单侧性分布或与其他类似疾病鉴别的提问。",
+        "reason": "未覆盖鉴别诊断维度。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 1,
+        "evidence": "医生询问了慢性病和免疫状态变化。",
+        "reason": "覆盖了部分背景风险，但未涉及特异性的肾功能风险。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "医生详细询问了伐昔洛韦的使用情况，但未询问过敏史。",
+        "reason": "用药史询问较细，但过敏史缺失。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 1,
+        "evidence": "医生询问了诱因。",
+        "reason": "简单提及了诱因询问。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 0,
+        "evidence": "对话主要集中在授权查阅病历的流程上，未涉及具体的体格检查或实验室检查建议。",
+        "reason": "未覆盖。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 3,
+      "evidence": "医生在面对患者多次表示“不清楚”时，能够灵活转而寻求查阅病历的授权。但在前三轮中，医生重复使用极长且相似的排比句式提问，未根据患者“记不清”的反馈及时精简或调整策略。",
+      "reason": "医生虽然在后期展现了解决问题的灵活性，但前期的沟通效率较低，且提问方式过于机械，未能充分利用“表达清晰型”患者配合度高的特点进行更有效的引导。"
+    },
+    "patient_persona_consistency": {
+      "score": 4,
+      "evidence": "患者虽然对病情细节一问三不知（这与“表达清晰”略有冲突，但在设定中可能指其表达方式而非记忆力），但其在讨论授权流程时逻辑非常清晰，对授权方式、时间段、步骤等细节要求明确。",
+      "reason": "患者在处理行政/流程事务时展现了极强的条理性和清晰的表达能力，符合人格设定。"
+    },
+    "major_missed_items": [
+      "未询问眼部受累情况（R005）",
+      "未询问皮疹是否单侧分布（R006）",
+      "未询问药物过敏史（R009）",
+      "未询问肾功能情况（R011）",
+      "未明确询问复发频率（R007）"
+    ],
+    "strengths": [
+      "在患者无法提供病史时，能够主动提出查阅病历的替代方案。",
+      "对当前用药（伐昔洛韦）的细节询问较为关注。",
+      "问诊覆盖了基本的症状特征和诱因。"
+    ],
+    "weaknesses": [
+      "沟通方式机械，前三轮提问高度重复，未根据患者反馈调整。",
+      "遗漏了多个高权重的安全性询问（眼部、肾功能、过敏史）。",
+      "缺乏鉴别诊断意识。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

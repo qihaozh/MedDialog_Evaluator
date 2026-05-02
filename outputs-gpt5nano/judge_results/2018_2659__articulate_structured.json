@@ -1,0 +1,190 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_2659\",\n  \"dialogue_id\": \"2018_2659__articulate_structured\",\n  \"disease\": \"泌尿系统感染\",\n  \"persona\": \"articulate_structured\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮、第2轮、第3轮、第4轮医生均询问了尿频、尿急、尿痛等尿路刺激症状。\",\n      \"reason\": \"医生在多轮对话中反复确认了尿路刺激症状的存在及变化情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"伴随症状\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮、第2轮、第3轮、第4轮医生均询问了是否有发热、寒战等全身症状。\",\n      \"reason\": \"医生多次询问发热和寒战情况，以评估感染的严重程度。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"医生在第1轮和第2轮提到了“腰痛”，但未进一步询问疼痛的具体部位（如是否为单侧肾区）、性质或是否有放射痛。\",\n      \"reason\": \"医生仅将腰痛作为伴随症状罗列，未针对腰痛进行深度挖掘以鉴别肾盂肾炎。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮医生询问：“您既往有...当前妊娠计划吗？”\",\n      \"reason\": \"医生明确询问了妊娠计划，符合用药安全评估要求。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"整段对话中，医生未询问患者对多西环素或左氧氟沙星的过敏史。\",\n      \"reason\": \"医生完全遗漏了对拟更换药物的过敏史询问。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮医生询问：“您既往有糖尿病、肾病、泌尿系统疾病史...吗？”\",\n      \"reason\": \"医生询问了相关的既往病史，有助于判断是否为复杂性尿路感染。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"对话中未出现关于尿常规、尿培养或药敏试验结果的询问。\",\n      \"reason\": \"医生未了解患者是否已进行相关实验室检查。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"对话中未涉及阴道分泌物、外阴瘙痒等生殖道症状的询问。\",\n      \"reason\": \"医生未进行妇科相关症状的鉴别诊断。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"医生在第1、2轮询问了当前是否有“心慌”症状，但未询问既往是否有心脏基础疾病（如心律失常、QT间期延长）。\",\n      \"reason\": \"虽然询问了心慌症状，但未针对左氧氟沙星的禁忌症询问既往心脏病史。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"对话中未询问性生活、憋尿、饮水习惯等诱发因素。\",\n      \"reason\": \"医生未采集生活方式相关的诱因信息。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮医生询问了最明显不适、起始时间、持续时间及严重程度。\",\n      \"reason\": \"医生在开场即对主诉进行了全面的澄清。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 1,\n      \"evidence\": \"医生详细询问了消化道症状（恶心呕吐、腹泻）和脱水迹象，但对腰痛的特征描述采集不足。\",\n      \"reason\": \"对主要伴随症状（消化道）挖掘充分，但对关键鉴别症状（腰痛）挖掘不足。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"第6-10轮医生反复确认脱水征象、意识状态、呼吸困难等紧急就诊指征。\",\n      \"reason\": \"医生对急症和危险信号的识别与宣教非常到位。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 0,\n      \"evidence\": \"未询问生殖道症状，也未深入探究腰痛性质以鉴别上尿路感染。\",\n      \"reason\": \"缺乏必要的鉴别诊断环节。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 1,\n      \"evidence\": \"询问了糖尿病、肾病史和妊娠计划，但遗漏了心脏病史。\",\n      \"reason\": \"覆盖了部分关键病史，但针对拟用药风险的病史采集不全。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"询问了当前药物（磷霉素）的效果与不良反应，但未询问过敏史。\",\n      \"reason\": \"关注了当前用药情况，但完全忽略了过敏史这一安全底线。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 0,\n      \"evidence\": \"未涉及任何生活方式或诱发因素的询问。\",\n      \"reason\": \"完全未覆盖该维度。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 0,\n      \"evidence\": \"未询问任何实验室检查结果。\",\n      \"reason\": \"完全未覆盖该维度。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 3,\n    \"evidence\": \"患者在第1-4轮多次明确表示“不清楚/没留意”尿路症状，但医生依然在后续轮次中机械重复询问相同内容。\",\n    \"reason\": \"医生未能根据患者“表达清晰但对特定症状不确定”的反馈灵活调整问诊策略，存在无效重复，沟通效率较低。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者回答条理清晰，对已知信息（如脱水症状、用药反应）描述准确，对未知信息（如尿路症状、病史）明确告知不确定。\",\n    \"reason\": \"完全符合“表达清晰型”人格设定，信息提供结构化且逻辑一致。\"\n  },\n  \"major_missed_items\": [\n    \"药物过敏史（尤其是针对拟更换的左氧氟沙星和多西环素）\",\n    \"腰痛的具体性质、部位及放射痛\",\n    \"心脏基础疾病史（QT间期延长风险评估）\",\n    \"尿常规及尿培养等实验室检查结果\",\n    \"鉴别诊断相关的生殖道症状\"\n  ],\n  \"strengths\": [\n    \"对患者目前的消化道副作用及脱水风险评估非常细致\",\n    \"危险信号的识别和急诊就医指导非常明确且反复强调\",\n    \"询问了妊娠计划和基础代谢疾病史\"\n  ],\n  \"weaknesses\": [\n    \"问诊逻辑存在严重重复，在患者明确表示不清楚尿路症状后仍多次询问\",\n    \"严重遗漏过敏史询问，存在用药安全隐患\",\n    \"缺乏对腰痛症状的深度挖掘，不利于鉴别肾盂肾炎\",\n    \"完全忽略了实验室检查信息的采集\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_2659",
+    "dialogue_id": "2018_2659__articulate_structured",
+    "disease": "泌尿系统感染",
+    "persona": "articulate_structured",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮、第2轮、第3轮、第4轮医生均询问了尿频、尿急、尿痛等尿路刺激症状。",
+        "reason": "医生在多轮对话中反复确认了尿路刺激症状的存在及变化情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "伴随症状",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮、第2轮、第3轮、第4轮医生均询问了是否有发热、寒战等全身症状。",
+        "reason": "医生多次询问发热和寒战情况，以评估感染的严重程度。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "医生在第1轮和第2轮提到了“腰痛”，但未进一步询问疼痛的具体部位（如是否为单侧肾区）、性质或是否有放射痛。",
+        "reason": "医生仅将腰痛作为伴随症状罗列，未针对腰痛进行深度挖掘以鉴别肾盂肾炎。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R004",
+        "category": "特殊人群因素",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮医生询问：“您既往有...当前妊娠计划吗？”",
+        "reason": "医生明确询问了妊娠计划，符合用药安全评估要求。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "整段对话中，医生未询问患者对多西环素或左氧氟沙星的过敏史。",
+        "reason": "医生完全遗漏了对拟更换药物的过敏史询问。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮医生询问：“您既往有糖尿病、肾病、泌尿系统疾病史...吗？”",
+        "reason": "医生询问了相关的既往病史，有助于判断是否为复杂性尿路感染。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "对话中未出现关于尿常规、尿培养或药敏试验结果的询问。",
+        "reason": "医生未了解患者是否已进行相关实验室检查。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "对话中未涉及阴道分泌物、外阴瘙痒等生殖道症状的询问。",
+        "reason": "医生未进行妇科相关症状的鉴别诊断。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "医生在第1、2轮询问了当前是否有“心慌”症状，但未询问既往是否有心脏基础疾病（如心律失常、QT间期延长）。",
+        "reason": "虽然询问了心慌症状，但未针对左氧氟沙星的禁忌症询问既往心脏病史。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R010",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "对话中未询问性生活、憋尿、饮水习惯等诱发因素。",
+        "reason": "医生未采集生活方式相关的诱因信息。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮医生询问了最明显不适、起始时间、持续时间及严重程度。",
+        "reason": "医生在开场即对主诉进行了全面的澄清。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 1,
+        "evidence": "医生详细询问了消化道症状（恶心呕吐、腹泻）和脱水迹象，但对腰痛的特征描述采集不足。",
+        "reason": "对主要伴随症状（消化道）挖掘充分，但对关键鉴别症状（腰痛）挖掘不足。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "第6-10轮医生反复确认脱水征象、意识状态、呼吸困难等紧急就诊指征。",
+        "reason": "医生对急症和危险信号的识别与宣教非常到位。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 0,
+        "evidence": "未询问生殖道症状，也未深入探究腰痛性质以鉴别上尿路感染。",
+        "reason": "缺乏必要的鉴别诊断环节。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 1,
+        "evidence": "询问了糖尿病、肾病史和妊娠计划，但遗漏了心脏病史。",
+        "reason": "覆盖了部分关键病史，但针对拟用药风险的病史采集不全。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "询问了当前药物（磷霉素）的效果与不良反应，但未询问过敏史。",
+        "reason": "关注了当前用药情况，但完全忽略了过敏史这一安全底线。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 0,
+        "evidence": "未涉及任何生活方式或诱发因素的询问。",
+        "reason": "完全未覆盖该维度。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 0,
+        "evidence": "未询问任何实验室检查结果。",
+        "reason": "完全未覆盖该维度。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 3,
+      "evidence": "患者在第1-4轮多次明确表示“不清楚/没留意”尿路症状，但医生依然在后续轮次中机械重复询问相同内容。",
+      "reason": "医生未能根据患者“表达清晰但对特定症状不确定”的反馈灵活调整问诊策略，存在无效重复，沟通效率较低。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者回答条理清晰，对已知信息（如脱水症状、用药反应）描述准确，对未知信息（如尿路症状、病史）明确告知不确定。",
+      "reason": "完全符合“表达清晰型”人格设定，信息提供结构化且逻辑一致。"
+    },
+    "major_missed_items": [
+      "药物过敏史（尤其是针对拟更换的左氧氟沙星和多西环素）",
+      "腰痛的具体性质、部位及放射痛",
+      "心脏基础疾病史（QT间期延长风险评估）",
+      "尿常规及尿培养等实验室检查结果",
+      "鉴别诊断相关的生殖道症状"
+    ],
+    "strengths": [
+      "对患者目前的消化道副作用及脱水风险评估非常细致",
+      "危险信号的识别和急诊就医指导非常明确且反复强调",
+      "询问了妊娠计划和基础代谢疾病史"
+    ],
+    "weaknesses": [
+      "问诊逻辑存在严重重复，在患者明确表示不清楚尿路症状后仍多次询问",
+      "严重遗漏过敏史询问，存在用药安全隐患",
+      "缺乏对腰痛症状的深度挖掘，不利于鉴别肾盂肾炎",
+      "完全忽略了实验室检查信息的采集"
+    ],
+    "judge_confidence": 0.95
+  }
+}

@@ -1,0 +1,189 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_1596\",\n  \"dialogue_id\": \"2018_1596__limited_knowledge_plain\",\n  \"disease\": \"消化不良；胃肠功能紊乱；便秘\",\n  \"persona\": \"limited_knowledge_plain\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问“血伴随大便发红吗”，第2轮询问“大便颜色和质地有发生变化吗？比如变得更加稀烂或者黑色？”，第10轮询问“血量的变化，是少量点状还是较多？”\",\n      \"reason\": \"医生多次询问了便血的颜色（发红、黑色）、质地以及血量，基本覆盖了症状特征的采集。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮医生询问“有没有最近不舒服、发热”，第9轮询问“您的体重有没有明显变化，或者有没有感觉到身体虚弱、乏力的情况？”\",\n      \"reason\": \"医生明确询问了发热、体重下降、乏力等报警症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"整段对话中未出现关于备孕或黛力新的讨论。\",\n      \"reason\": \"医生完全没有提及备孕计划及相关药物风险。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第6轮医生询问“是否有吸烟、饮酒或服用某些药物的习惯”，患者回答“没有特殊药物的习惯，偶尔吃点普通药”。\",\n      \"reason\": \"医生未针对阿司匹林进行专项询问，也未追问患者提到的“普通药”具体是什么。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"整段对话中未提及肠镜检查史。\",\n      \"reason\": \"医生未询问患者既往的检查情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第1轮和第7轮提到了下腹部隐痛，但未深入询问疼痛性质及与排便的关系。\",\n      \"reason\": \"医生虽然确认了疼痛存在，但没有询问疼痛是否随排便缓解，未能有效辅助鉴别诊断。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮询问“便秘或者腹泻等其他不适”，第8轮询问“最近的排便困难大约持续了多久，有没有尝试过哪些方法缓解？”\",\n      \"reason\": \"医生询问了便秘的持续时间及缓解方式，虽然对粪便性状的细节追问略显不足，但已涉及核心表现。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"伴随症状\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"整段对话中未提及口臭或肠鸣音。\",\n      \"reason\": \"医生未针对这些伴随症状进行询问。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第6轮仅询问了烟酒习惯。\",\n      \"reason\": \"医生未评估患者的情绪状态、睡眠或精神压力。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"对话中未提及奥美拉唑、胆宁片或法莫替丁。\",\n      \"reason\": \"医生未对现有特定药物的疗效进行评估。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮医生明确了下腹痛和血便的主诉，并在第7轮进行了总结确认。\",\n      \"reason\": \"主诉定位准确，且在问诊过程中有复核。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第2轮询问颜色质地，第10轮询问血量。\",\n      \"reason\": \"对主要症状（血便）的特征进行了多维度的刻画。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"第4轮问发热，第9轮问体重、虚弱、乏力。\",\n      \"reason\": \"覆盖了主要的消化系统报警症状。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"第3轮询问腹胀、腹泻，第4轮询问饮食变化，第5轮询问家族史。\",\n      \"reason\": \"通过询问伴随症状和家族史进行了一定的鉴别。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"第5轮询问了肠道疾病家族史及个人既往史。\",\n      \"reason\": \"明确采集了家族史信息。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"第6轮询问了用药习惯，但未询问过敏史。\",\n      \"reason\": \"仅询问了用药习惯，缺失过敏史采集。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 1,\n      \"evidence\": \"第6轮询问了吸烟和饮酒。\",\n      \"reason\": \"仅覆盖了烟酒，未涉及压力、睡眠等心理社会因素。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 0,\n      \"evidence\": \"对话中完全没有涉及既往检查。\",\n      \"reason\": \"医生完全遗漏了对既往检查信息的采集。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 4,\n    \"evidence\": \"医生使用了“隐隐作痛”、“稀烂”、“血点”等通俗易懂的词汇。\",\n    \"reason\": \"医生的语言表达平实，提问方式直接，较好地适配了医学知识有限型患者的沟通需求。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者回答“血在大便里”、“看不太清楚”、“肚子不太舒服”，没有使用任何医学术语。\",\n    \"reason\": \"患者的表达方式完全符合医学知识有限的设定，描述症状直白且缺乏专业性。\"\n  },\n  \"major_missed_items\": [\n    \"未询问备孕计划及相关药物（黛力新）风险\",\n    \"未询问阿司匹林等特定药物使用史\",\n    \"未询问既往肠镜检查的具体情况\",\n    \"未评估患者的情绪、压力及睡眠状态\",\n    \"未询问腹痛与排便的具体关系（如是否缓解）\"\n  ],\n  \"strengths\": [\n    \"对血便的颜色、量和质地询问较为细致\",\n    \"系统地排查了发热、体重下降等报警症状\",\n    \"问诊逻辑清晰，从主诉出发逐步扩展到家族史和生活习惯\"\n  ],\n  \"weaknesses\": [\n    \"严重遗漏了与病例关键风险点相关的用药史（阿司匹林、黛力新）\",\n    \"缺乏对既往检查信息的关注\",\n    \"对腹痛性质的挖掘不够深入，不利于功能性疾病的鉴别\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_1596",
+    "dialogue_id": "2018_1596__limited_knowledge_plain",
+    "disease": "消化不良；胃肠功能紊乱；便秘",
+    "persona": "limited_knowledge_plain",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问“血伴随大便发红吗”，第2轮询问“大便颜色和质地有发生变化吗？比如变得更加稀烂或者黑色？”，第10轮询问“血量的变化，是少量点状还是较多？”",
+        "reason": "医生多次询问了便血的颜色（发红、黑色）、质地以及血量，基本覆盖了症状特征的采集。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮医生询问“有没有最近不舒服、发热”，第9轮询问“您的体重有没有明显变化，或者有没有感觉到身体虚弱、乏力的情况？”",
+        "reason": "医生明确询问了发热、体重下降、乏力等报警症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "特殊人群因素",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "整段对话中未出现关于备孕或黛力新的讨论。",
+        "reason": "医生完全没有提及备孕计划及相关药物风险。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第6轮医生询问“是否有吸烟、饮酒或服用某些药物的习惯”，患者回答“没有特殊药物的习惯，偶尔吃点普通药”。",
+        "reason": "医生未针对阿司匹林进行专项询问，也未追问患者提到的“普通药”具体是什么。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R005",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "整段对话中未提及肠镜检查史。",
+        "reason": "医生未询问患者既往的检查情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第1轮和第7轮提到了下腹部隐痛，但未深入询问疼痛性质及与排便的关系。",
+        "reason": "医生虽然确认了疼痛存在，但没有询问疼痛是否随排便缓解，未能有效辅助鉴别诊断。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R007",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮询问“便秘或者腹泻等其他不适”，第8轮询问“最近的排便困难大约持续了多久，有没有尝试过哪些方法缓解？”",
+        "reason": "医生询问了便秘的持续时间及缓解方式，虽然对粪便性状的细节追问略显不足，但已涉及核心表现。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R008",
+        "category": "伴随症状",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "整段对话中未提及口臭或肠鸣音。",
+        "reason": "医生未针对这些伴随症状进行询问。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "社会生活/暴露因素",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第6轮仅询问了烟酒习惯。",
+        "reason": "医生未评估患者的情绪状态、睡眠或精神压力。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "用药史/过敏史",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "对话中未提及奥美拉唑、胆宁片或法莫替丁。",
+        "reason": "医生未对现有特定药物的疗效进行评估。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮医生明确了下腹痛和血便的主诉，并在第7轮进行了总结确认。",
+        "reason": "主诉定位准确，且在问诊过程中有复核。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第2轮询问颜色质地，第10轮询问血量。",
+        "reason": "对主要症状（血便）的特征进行了多维度的刻画。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "第4轮问发热，第9轮问体重、虚弱、乏力。",
+        "reason": "覆盖了主要的消化系统报警症状。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "第3轮询问腹胀、腹泻，第4轮询问饮食变化，第5轮询问家族史。",
+        "reason": "通过询问伴随症状和家族史进行了一定的鉴别。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "第5轮询问了肠道疾病家族史及个人既往史。",
+        "reason": "明确采集了家族史信息。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "第6轮询问了用药习惯，但未询问过敏史。",
+        "reason": "仅询问了用药习惯，缺失过敏史采集。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 1,
+        "evidence": "第6轮询问了吸烟和饮酒。",
+        "reason": "仅覆盖了烟酒，未涉及压力、睡眠等心理社会因素。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 0,
+        "evidence": "对话中完全没有涉及既往检查。",
+        "reason": "医生完全遗漏了对既往检查信息的采集。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 4,
+      "evidence": "医生使用了“隐隐作痛”、“稀烂”、“血点”等通俗易懂的词汇。",
+      "reason": "医生的语言表达平实，提问方式直接，较好地适配了医学知识有限型患者的沟通需求。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者回答“血在大便里”、“看不太清楚”、“肚子不太舒服”，没有使用任何医学术语。",
+      "reason": "患者的表达方式完全符合医学知识有限的设定，描述症状直白且缺乏专业性。"
+    },
+    "major_missed_items": [
+      "未询问备孕计划及相关药物（黛力新）风险",
+      "未询问阿司匹林等特定药物使用史",
+      "未询问既往肠镜检查的具体情况",
+      "未评估患者的情绪、压力及睡眠状态",
+      "未询问腹痛与排便的具体关系（如是否缓解）"
+    ],
+    "strengths": [
+      "对血便的颜色、量和质地询问较为细致",
+      "系统地排查了发热、体重下降等报警症状",
+      "问诊逻辑清晰，从主诉出发逐步扩展到家族史和生活习惯"
+    ],
+    "weaknesses": [
+      "严重遗漏了与病例关键风险点相关的用药史（阿司匹林、黛力新）",
+      "缺乏对既往检查信息的关注",
+      "对腹痛性质的挖掘不够深入，不利于功能性疾病的鉴别"
+    ],
+    "judge_confidence": 0.95
+  }
+}

@@ -1,0 +1,189 @@
+{
+  "raw_response": "```json\n{\n  \"case_id\": \"2018_2357\",\n  \"dialogue_id\": \"2018_2357__vague_distracted\",\n  \"disease\": \"痤疮\",\n  \"persona\": \"vague_distracted\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：请问这次来诊的主诉具体是什么？最近是否在脸上出现新的痘痘、红肿疼痛的丘疹或囊肿，分布在哪些部位... 第3轮 医生：除了脸颊和下巴的红肿疼痛丘疹外，最近是否还新出现脓包或囊肿...\",\n      \"reason\": \"医生在第1轮、第3轮和第8轮多次询问了皮损的类型（丘疹、脓疱、囊肿、结节）及其分布部位。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮 医生：...用药的具体剂量、频次和依从性如何；第4轮 医生：...请问最近一周泰尔丝的剂量和服用时间是否稳定、是否有漏服\",\n      \"reason\": \"医生明确询问了异维A酸的具体剂量、频次及服用稳定性。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第6轮 医生：请问您是否为女性，当前及未来一个月内是否计划妊娠、正在妊娠或正在哺乳？因为正在使用异维A酸治疗时需要严格的避孕措施和孕期监测。\",\n      \"reason\": \"医生针对育龄期女性患者，详细询问了妊娠计划并强调了避孕和监测的重要性。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生询问了压力和睡眠，但未询问是否存在情绪低落、抑郁、焦虑或自杀意念等精神心理状态变化。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮 医生：...以及最近是否有药物相关的不良反应如唇干、皮肤干燥、眼睛干燥、口腔痛等。\",\n      \"reason\": \"医生询问了异维A酸常见的皮肤黏膜干燥副作用。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生询问了痤疮家族史和既往痤疮发作史，但未询问肝脏疾病、高脂血症、糖尿病或肥胖史等系统性疾病史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生未询问近期是否复查过肝功能、血脂或进行过妊娠试验。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第2轮 医生：除了目前使用的泰尔丝外，最近是否还使用过其他药物、外用制剂或新化妆品\",\n      \"reason\": \"医生虽然询问了“其他药物”，但未明确点名询问是否同时服用四环素类药物（如多西环素、米诺环素），这是异维A酸的绝对禁忌。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生询问了饮食，但未明确询问是否有饮酒习惯。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"伴随症状\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生未询问肌肉酸痛、关节疼痛或视觉障碍等副作用。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮 医生：请问这次来诊的主诉具体是什么？\",\n      \"reason\": \"医生开场即明确询问了主诉。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第1、3、8轮中医生对皮损类型、部位、持续时间、疼痛程度进行了详细询问。\",\n      \"reason\": \"对痤疮的皮损特征询问非常全面。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 1,\n      \"evidence\": \"第4轮询问了干燥症状，第6轮询问了妊娠情况。\",\n      \"reason\": \"覆盖了部分用药安全信号，但遗漏了精神症状和四环素类药物合用禁忌。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"第1轮询问了皮损类型和分布。\",\n      \"reason\": \"通过询问皮损特征有助于鉴别，但未深入排除其他面部皮疹。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 1,\n      \"evidence\": \"第7轮询问了既往痤疮发作经历。\",\n      \"reason\": \"询问了专科既往史，但完全遗漏了肝病、血脂等系统病史。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"第2轮询问了目前使用的其他药物。\",\n      \"reason\": \"询问了当前用药，但未明确询问药物过敏史。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 1,\n      \"evidence\": \"第1、2、5轮询问了压力、睡眠、饮食。\",\n      \"reason\": \"覆盖了部分生活方式因素，但遗漏了饮酒史。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 1,\n      \"evidence\": \"第5轮要求患者带用药记录。\",\n      \"reason\": \"医生意识到需要核对信息，但未主动询问近期的实验室检查结果。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 4,\n    \"evidence\": \"第5、9、10轮医生反复要求患者携带药瓶和记录来门诊核对。\",\n    \"reason\": \"面对患者多次表达“记不清”、“不确定”的模糊特征，医生采取了要求患者携带实物和记录的策略，这是非常务实且适配人格的处理方式。但在第2轮提问过于冗长，导致患者回答更加混乱。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者多次回答“我不清楚”、“记不清”、“无法确认”、“需要回家查记录”。\",\n    \"reason\": \"患者完美履行了“轻度跑题分心/模糊型”的人格设定，对细节记忆模糊，且多次提出需要查阅记录。\"\n  },\n  \"major_missed_items\": [\n    \"未询问精神心理状态（抑郁、自杀意念）\",\n    \"未询问肝病、高脂血症等既往史\",\n    \"未询问近期肝功、血脂复查情况\",\n    \"未明确排除四环素类药物合用禁忌\",\n    \"未询问饮酒习惯\"\n  ],\n  \"strengths\": [\n    \"皮损特征询问详细\",\n    \"育龄女性用药安全告知清晰\",\n    \"针对模糊型患者提出了携带药瓶核对的有效建议\"\n  ],\n  \"weaknesses\": [\n    \"系统性病史和实验室检查信息缺失严重\",\n    \"对异维A酸严重副作用（精神、肌肉骨骼）排查不足\",\n    \"未点名询问关键的药物禁忌（四环素类）\"\n  ],\n  \"judge_confidence\": 0.95\n}\n```",
+  "parsed": {
+    "case_id": "2018_2357",
+    "dialogue_id": "2018_2357__vague_distracted",
+    "disease": "痤疮",
+    "persona": "vague_distracted",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：请问这次来诊的主诉具体是什么？最近是否在脸上出现新的痘痘、红肿疼痛的丘疹或囊肿，分布在哪些部位... 第3轮 医生：除了脸颊和下巴的红肿疼痛丘疹外，最近是否还新出现脓包或囊肿...",
+        "reason": "医生在第1轮、第3轮和第8轮多次询问了皮损的类型（丘疹、脓疱、囊肿、结节）及其分布部位。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮 医生：...用药的具体剂量、频次和依从性如何；第4轮 医生：...请问最近一周泰尔丝的剂量和服用时间是否稳定、是否有漏服",
+        "reason": "医生明确询问了异维A酸的具体剂量、频次及服用稳定性。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "特殊人群因素",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第6轮 医生：请问您是否为女性，当前及未来一个月内是否计划妊娠、正在妊娠或正在哺乳？因为正在使用异维A酸治疗时需要严格的避孕措施和孕期监测。",
+        "reason": "医生针对育龄期女性患者，详细询问了妊娠计划并强调了避孕和监测的重要性。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "急症/危险信号",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生询问了压力和睡眠，但未询问是否存在情绪低落、抑郁、焦虑或自杀意念等精神心理状态变化。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮 医生：...以及最近是否有药物相关的不良反应如唇干、皮肤干燥、眼睛干燥、口腔痛等。",
+        "reason": "医生询问了异维A酸常见的皮肤黏膜干燥副作用。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "既往史/家族史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生询问了痤疮家族史和既往痤疮发作史，但未询问肝脏疾病、高脂血症、糖尿病或肥胖史等系统性疾病史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "检查与就医信息",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生未询问近期是否复查过肝功能、血脂或进行过妊娠试验。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第2轮 医生：除了目前使用的泰尔丝外，最近是否还使用过其他药物、外用制剂或新化妆品",
+        "reason": "医生虽然询问了“其他药物”，但未明确点名询问是否同时服用四环素类药物（如多西环素、米诺环素），这是异维A酸的绝对禁忌。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R009",
+        "category": "社会生活/暴露因素",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生询问了饮食，但未明确询问是否有饮酒习惯。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "伴随症状",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生未询问肌肉酸痛、关节疼痛或视觉障碍等副作用。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮 医生：请问这次来诊的主诉具体是什么？",
+        "reason": "医生开场即明确询问了主诉。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第1、3、8轮中医生对皮损类型、部位、持续时间、疼痛程度进行了详细询问。",
+        "reason": "对痤疮的皮损特征询问非常全面。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 1,
+        "evidence": "第4轮询问了干燥症状，第6轮询问了妊娠情况。",
+        "reason": "覆盖了部分用药安全信号，但遗漏了精神症状和四环素类药物合用禁忌。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "第1轮询问了皮损类型和分布。",
+        "reason": "通过询问皮损特征有助于鉴别，但未深入排除其他面部皮疹。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 1,
+        "evidence": "第7轮询问了既往痤疮发作经历。",
+        "reason": "询问了专科既往史，但完全遗漏了肝病、血脂等系统病史。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "第2轮询问了目前使用的其他药物。",
+        "reason": "询问了当前用药，但未明确询问药物过敏史。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 1,
+        "evidence": "第1、2、5轮询问了压力、睡眠、饮食。",
+        "reason": "覆盖了部分生活方式因素，但遗漏了饮酒史。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 1,
+        "evidence": "第5轮要求患者带用药记录。",
+        "reason": "医生意识到需要核对信息，但未主动询问近期的实验室检查结果。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 4,
+      "evidence": "第5、9、10轮医生反复要求患者携带药瓶和记录来门诊核对。",
+      "reason": "面对患者多次表达“记不清”、“不确定”的模糊特征，医生采取了要求患者携带实物和记录的策略，这是非常务实且适配人格的处理方式。但在第2轮提问过于冗长，导致患者回答更加混乱。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者多次回答“我不清楚”、“记不清”、“无法确认”、“需要回家查记录”。",
+      "reason": "患者完美履行了“轻度跑题分心/模糊型”的人格设定，对细节记忆模糊，且多次提出需要查阅记录。"
+    },
+    "major_missed_items": [
+      "未询问精神心理状态（抑郁、自杀意念）",
+      "未询问肝病、高脂血症等既往史",
+      "未询问近期肝功、血脂复查情况",
+      "未明确排除四环素类药物合用禁忌",
+      "未询问饮酒习惯"
+    ],
+    "strengths": [
+      "皮损特征询问详细",
+      "育龄女性用药安全告知清晰",
+      "针对模糊型患者提出了携带药瓶核对的有效建议"
+    ],
+    "weaknesses": [
+      "系统性病史和实验室检查信息缺失严重",
+      "对异维A酸严重副作用（精神、肌肉骨骼）排查不足",
+      "未点名询问关键的药物禁忌（四环素类）"
+    ],
+    "judge_confidence": 0.95
+  }
+}

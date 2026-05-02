@@ -1,0 +1,196 @@
+{
+  "raw_response": "```json\n{\n  \"case_id\": \"2018_766\",\n  \"dialogue_id\": \"2018_766__limited_knowledge_plain\",\n  \"disease\": \"过敏性鼻炎\",\n  \"persona\": \"limited_knowledge_plain\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问：哪些症状最明显（鼻塞、流涕、打喷嚏、瘙痒等），持续多久、发作频率；第2轮医生询问：鼻塞的严重程度（用0-10分来描述）。\",\n      \"reason\": \"医生在第一轮和第二轮中明确询问了核心症状的持续时间、频率以及VAS评分。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生询问了鼻塞的严重程度，但未询问鼻塞是否为持续性，也未区分单侧或双侧。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问：是否伴嗅觉下降；第2轮医生询问：是否有嗅觉下降。\",\n      \"reason\": \"医生在多轮中均询问了嗅觉相关症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"伴随症状\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮医生询问：是否有眼部瘙痒、流泪等眼部症状。\",\n      \"reason\": \"医生在第二轮明确询问了眼部过敏症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问：面部压痛或头痛；第2轮医生询问：面部或额头痛、鼻分泌物的颜色和量。\",\n      \"reason\": \"医生询问了头痛、面部痛及鼻涕性状，符合鉴别诊断要求。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问涕中带血、鼻出血或面部麻木等危险信号。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问：对现有药物的反应如何；第2轮医生询问：对现用药的使用情况和反应、依从性和副作用；第3、4轮追问具体用法。\",\n      \"reason\": \"医生多次详细询问了糠酸莫米松和氯雷他定的使用情况及疗效。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮医生询问：既往有无哮喘或皮肤过敏史。\",\n      \"reason\": \"医生询问了哮喘及过敏史，符合要求。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问：是否与季节、环境或暴露于过敏原有关；第2轮询问：是否有季节性或接触过敏原的线索。\",\n      \"reason\": \"医生询问了环境诱发因素和过敏原线索。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问：您之前是否做过耳鼻喉检查、鼻咽镜/CT等影像；第2轮重复询问。\",\n      \"reason\": \"医生明确询问了既往检查情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R011\",\n      \"category\": \"治疗意愿与预期\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生虽然安排了检查，但未针对患者可能的费用顾虑或对保守治疗与手术的预期进行深入沟通。\",\n      \"confidence\": 0.9\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮医生询问了鼻塞、流涕、打喷嚏、瘙痒等核心症状。\",\n      \"reason\": \"医生在首轮即对主诉进行了全面的初步采集。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第2轮医生询问了症状的持续时间、加重缓解因素、VAS评分及对生活的影响。\",\n      \"reason\": \"医生对症状的量化和特征描述有明确的询问。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 0,\n      \"evidence\": \"对话中未出现关于鼻出血、涕中带血或面部麻木的询问。\",\n      \"reason\": \"完全遗漏了排除恶性肿瘤的关键危险信号询问。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"询问了头痛、面部压痛、鼻涕颜色（脓涕）等以鉴别鼻窦炎。\",\n      \"reason\": \"涵盖了过敏性鼻炎与鼻窦炎鉴别的核心症状。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"询问了哮喘和皮肤过敏史。\",\n      \"reason\": \"明确询问了与过敏性鼻炎高度相关的既往病史。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 2,\n      \"evidence\": \"详细询问了糠酸莫米松和氯雷他定的用法、用量、疗效及副作用。\",\n      \"reason\": \"对当前用药史的采集非常详尽。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"询问了环境/季节诱因以及症状对睡眠、白天疲劳的影响。\",\n      \"reason\": \"涵盖了环境暴露因素和生活质量评估。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"询问了既往鼻咽镜和CT检查史。\",\n      \"reason\": \"明确了解了患者的既往就医检查背景。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 2,\n    \"evidence\": \"第1轮和第2轮医生给出了极长的列表式提问，包含十余个问题。\",\n    \"reason\": \"面对“医学知识有限型”患者，医生在初期给出了信息量巨大的复合提问，这容易导致患者漏答或感到困惑（事实证明患者确实多次回答“不清楚”）。此外，后半段（7-10轮）陷入了极其琐碎的日期确认，沟通效率低下，未体现出对该人格的引导技巧。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者多次回答“具体多久记不太清”、“不清楚”、“没仔细记下来”，并对复杂的医学术语反应平淡。\",\n    \"reason\": \"患者完美履行了“医学知识有限”且“平淡”的人格设定，对医生抛出的大量专业问题表现出真实的认知局限和记忆模糊。\"\n  },\n  \"major_missed_items\": [\n    \"未询问鼻塞是否为单侧或双侧（R002）\",\n    \"未询问危险信号如涕中带血（R006）\",\n    \"未深入探讨治疗预期与费用顾虑（R011）\"\n  ],\n  \"strengths\": [\n    \"初期问诊覆盖面广，几乎涵盖了所有核心症状和病史要点。\",\n    \"对现有药物的使用细节（用法、频次、依从性）询问非常仔细。\"\n  ],\n  \"weaknesses\": [\n    \"单轮提问过多，不符合面对知识有限型患者的沟通原则。\",\n    \"遗漏了排除恶性病变的危险信号询问。\",\n    \"在预约环节过于机械，浪费了大量轮次确认日期，缺乏高效的沟通组织。\"\n  ],\n  \"judge_confidence\": 0.95\n}\n```",
+  "parsed": {
+    "case_id": "2018_766",
+    "dialogue_id": "2018_766__limited_knowledge_plain",
+    "disease": "过敏性鼻炎",
+    "persona": "limited_knowledge_plain",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问：哪些症状最明显（鼻塞、流涕、打喷嚏、瘙痒等），持续多久、发作频率；第2轮医生询问：鼻塞的严重程度（用0-10分来描述）。",
+        "reason": "医生在第一轮和第二轮中明确询问了核心症状的持续时间、频率以及VAS评分。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生询问了鼻塞的严重程度，但未询问鼻塞是否为持续性，也未区分单侧或双侧。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问：是否伴嗅觉下降；第2轮医生询问：是否有嗅觉下降。",
+        "reason": "医生在多轮中均询问了嗅觉相关症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "伴随症状",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮医生询问：是否有眼部瘙痒、流泪等眼部症状。",
+        "reason": "医生在第二轮明确询问了眼部过敏症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问：面部压痛或头痛；第2轮医生询问：面部或额头痛、鼻分泌物的颜色和量。",
+        "reason": "医生询问了头痛、面部痛及鼻涕性状，符合鉴别诊断要求。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问涕中带血、鼻出血或面部麻木等危险信号。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问：对现有药物的反应如何；第2轮医生询问：对现用药的使用情况和反应、依从性和副作用；第3、4轮追问具体用法。",
+        "reason": "医生多次详细询问了糠酸莫米松和氯雷他定的使用情况及疗效。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "既往史/家族史",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮医生询问：既往有无哮喘或皮肤过敏史。",
+        "reason": "医生询问了哮喘及过敏史，符合要求。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "社会生活/暴露因素",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问：是否与季节、环境或暴露于过敏原有关；第2轮询问：是否有季节性或接触过敏原的线索。",
+        "reason": "医生询问了环境诱发因素和过敏原线索。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问：您之前是否做过耳鼻喉检查、鼻咽镜/CT等影像；第2轮重复询问。",
+        "reason": "医生明确询问了既往检查情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R011",
+        "category": "治疗意愿与预期",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生虽然安排了检查，但未针对患者可能的费用顾虑或对保守治疗与手术的预期进行深入沟通。",
+        "confidence": 0.9
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮医生询问了鼻塞、流涕、打喷嚏、瘙痒等核心症状。",
+        "reason": "医生在首轮即对主诉进行了全面的初步采集。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第2轮医生询问了症状的持续时间、加重缓解因素、VAS评分及对生活的影响。",
+        "reason": "医生对症状的量化和特征描述有明确的询问。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 0,
+        "evidence": "对话中未出现关于鼻出血、涕中带血或面部麻木的询问。",
+        "reason": "完全遗漏了排除恶性肿瘤的关键危险信号询问。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "询问了头痛、面部压痛、鼻涕颜色（脓涕）等以鉴别鼻窦炎。",
+        "reason": "涵盖了过敏性鼻炎与鼻窦炎鉴别的核心症状。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "询问了哮喘和皮肤过敏史。",
+        "reason": "明确询问了与过敏性鼻炎高度相关的既往病史。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 2,
+        "evidence": "详细询问了糠酸莫米松和氯雷他定的用法、用量、疗效及副作用。",
+        "reason": "对当前用药史的采集非常详尽。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "询问了环境/季节诱因以及症状对睡眠、白天疲劳的影响。",
+        "reason": "涵盖了环境暴露因素和生活质量评估。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "询问了既往鼻咽镜和CT检查史。",
+        "reason": "明确了解了患者的既往就医检查背景。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 2,
+      "evidence": "第1轮和第2轮医生给出了极长的列表式提问，包含十余个问题。",
+      "reason": "面对“医学知识有限型”患者，医生在初期给出了信息量巨大的复合提问，这容易导致患者漏答或感到困惑（事实证明患者确实多次回答“不清楚”）。此外，后半段（7-10轮）陷入了极其琐碎的日期确认，沟通效率低下，未体现出对该人格的引导技巧。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者多次回答“具体多久记不太清”、“不清楚”、“没仔细记下来”，并对复杂的医学术语反应平淡。",
+      "reason": "患者完美履行了“医学知识有限”且“平淡”的人格设定，对医生抛出的大量专业问题表现出真实的认知局限和记忆模糊。"
+    },
+    "major_missed_items": [
+      "未询问鼻塞是否为单侧或双侧（R002）",
+      "未询问危险信号如涕中带血（R006）",
+      "未深入探讨治疗预期与费用顾虑（R011）"
+    ],
+    "strengths": [
+      "初期问诊覆盖面广，几乎涵盖了所有核心症状和病史要点。",
+      "对现有药物的使用细节（用法、频次、依从性）询问非常仔细。"
+    ],
+    "weaknesses": [
+      "单轮提问过多，不符合面对知识有限型患者的沟通原则。",
+      "遗漏了排除恶性病变的危险信号询问。",
+      "在预约环节过于机械，浪费了大量轮次确认日期，缺乏高效的沟通组织。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

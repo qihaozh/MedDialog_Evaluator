@@ -1,0 +1,188 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_2299\",\n  \"dialogue_id\": \"2018_2299__vague_distracted\",\n  \"disease\": \"EB病毒感染\",\n  \"persona\": \"vague_distracted\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问：“体温峰值和持续时间大概多久”；第9轮医生询问：“最高体温、持续时间”。\",\n      \"reason\": \"医生在首轮及后续轮次中明确询问了体温峰值。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"伴随症状\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮医生询问：“咽痛/吞咽痛”；第3轮及后续轮次重复询问“咽痛”。\",\n      \"reason\": \"医生明确询问了咽痛和吞咽痛，符合传染性单核细胞增多症的特征询问。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问：“是否...腹痛”；后续多轮（第2、3、4、6、8轮）均重复询问“腹痛”。\",\n      \"reason\": \"医生多次询问腹痛情况，虽然未特指左上腹，但已覆盖腹痛这一关键症状。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问：“是否...皮疹”；后续多轮均重复询问“皮疹”。\",\n      \"reason\": \"医生在多轮对话中均询问了皮疹情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问：“是否...咳嗽”。\",\n      \"reason\": \"医生询问了咳嗽这一呼吸道症状，有助于鉴别诊断。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"医生在第1轮询问“最近有无用药”，第6轮询问“药名、剂量”，但未提及阿莫西林或氨苄西林等青霉素类药物。\",\n      \"reason\": \"医生仅进行了泛泛的用药询问，未针对EBV感染中具有诊断意义的特定药物（阿莫西林/氨苄西林）进行排查。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮医生询问：“肝功、血常规等化验结果具体数值如何”；第3轮要求提供“具体数值、单位、参考范围”。\",\n      \"reason\": \"医生多次强烈要求患者提供肝功能等检查的具体数值。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮医生询问：“食欲下降”；第1轮询问“乏力”。\",\n      \"reason\": \"医生询问了食欲和乏力情况，虽然未询问尿量，但已覆盖全身一般状态的核心指标。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"整段对话中未出现关于接触史或流行病学暴露的询问。\",\n      \"reason\": \"医生完全遗漏了对传染源接触史的询问。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"整段对话中未出现关于睡眠打鼾或呼吸费力的询问。\",\n      \"reason\": \"医生未评估上呼吸道梗阻的风险，这是EBV感染导致扁桃体肿大时的重要安全指标。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"医生在第1轮就针对发热和淋巴结肿大这两个核心主诉进行了详细询问。\",\n      \"reason\": \"主诉相关信息采集及时且全面。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"医生询问了体温峰值、持续时间、淋巴结部位、大小、痛感等。\",\n      \"reason\": \"对主要症状的性质、程度、部位均有涉及。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 1,\n      \"evidence\": \"询问了腹痛，但未询问呼吸困难或打鼾（R010）。\",\n      \"reason\": \"覆盖了部分危险信号，但遗漏了气道梗阻风险评估。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"询问了咳嗽、皮疹、咽痛，但未询问鼻塞流涕及接触史。\",\n      \"reason\": \"鉴别诊断的广度不足。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 0,\n      \"evidence\": \"未询问既往史、家族史或传染病接触史。\",\n      \"reason\": \"病史风险维度基本缺失。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"询问了最近用药及退热药使用情况，但未询问过敏史。\",\n      \"reason\": \"仅部分覆盖用药情况，缺失过敏史询问。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 0,\n      \"evidence\": \"未询问接触史或生活环境。\",\n      \"reason\": \"完全未覆盖。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"从第2轮到第10轮，医生反复且详细地追问各项化验单的具体数值。\",\n      \"reason\": \"对检查信息的关注度极高，要求非常明确。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 3,\n    \"evidence\": \"面对患者多次表示“不清楚”、“没记录”，医生采取了反复罗列清单的方式进行追问，并在第7轮提出协助整理要点。\",\n    \"reason\": \"医生意识到了患者的模糊和分心，试图通过重复和结构化建议来引导，但前期的机械重复略显低效，后期提供工具（整理要点）的意识较好。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者在每一轮中都表现出对细节的模糊（“还没记录清楚”、“暂时不清楚”），并且反复强调报告还没拿到，符合轻度跑题和分心的特征。\",\n    \"reason\": \"模拟患者非常稳定地维持了设定的人格特征，没有因为医生的多次追问而突然变得专业或细致。\"\n  },\n  \"major_missed_items\": [\n    \"未询问睡眠打鼾或呼吸费力（气道梗阻风险）\",\n    \"未询问特定药物（阿莫西林/氨苄西林）使用史\",\n    \"未询问传染病接触史\",\n    \"未询问过敏史\"\n  ],\n  \"strengths\": [\n    \"对化验单数值的要求非常具体且专业（数值、单位、参考范围）\",\n    \"对淋巴结的局部体征询问全面（部位、大小、触痛）\",\n    \"在患者信息缺失时，主动提出协助整理随诊要点\"\n  ],\n  \"weaknesses\": [\n    \"问诊过程过于机械重复，前6轮存在大量雷同的提问清单\",\n    \"缺乏对儿科重症风险（如气道安全）的警惕性询问\",\n    \"未进行流行病学史的采集\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_2299",
+    "dialogue_id": "2018_2299__vague_distracted",
+    "disease": "EB病毒感染",
+    "persona": "vague_distracted",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问：“体温峰值和持续时间大概多久”；第9轮医生询问：“最高体温、持续时间”。",
+        "reason": "医生在首轮及后续轮次中明确询问了体温峰值。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "伴随症状",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮医生询问：“咽痛/吞咽痛”；第3轮及后续轮次重复询问“咽痛”。",
+        "reason": "医生明确询问了咽痛和吞咽痛，符合传染性单核细胞增多症的特征询问。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问：“是否...腹痛”；后续多轮（第2、3、4、6、8轮）均重复询问“腹痛”。",
+        "reason": "医生多次询问腹痛情况，虽然未特指左上腹，但已覆盖腹痛这一关键症状。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R004",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问：“是否...皮疹”；后续多轮均重复询问“皮疹”。",
+        "reason": "医生在多轮对话中均询问了皮疹情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问：“是否...咳嗽”。",
+        "reason": "医生询问了咳嗽这一呼吸道症状，有助于鉴别诊断。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R006",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "医生在第1轮询问“最近有无用药”，第6轮询问“药名、剂量”，但未提及阿莫西林或氨苄西林等青霉素类药物。",
+        "reason": "医生仅进行了泛泛的用药询问，未针对EBV感染中具有诊断意义的特定药物（阿莫西林/氨苄西林）进行排查。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "检查与就医信息",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮医生询问：“肝功、血常规等化验结果具体数值如何”；第3轮要求提供“具体数值、单位、参考范围”。",
+        "reason": "医生多次强烈要求患者提供肝功能等检查的具体数值。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "特殊人群因素",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮医生询问：“食欲下降”；第1轮询问“乏力”。",
+        "reason": "医生询问了食欲和乏力情况，虽然未询问尿量，但已覆盖全身一般状态的核心指标。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R009",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "整段对话中未出现关于接触史或流行病学暴露的询问。",
+        "reason": "医生完全遗漏了对传染源接触史的询问。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "整段对话中未出现关于睡眠打鼾或呼吸费力的询问。",
+        "reason": "医生未评估上呼吸道梗阻的风险，这是EBV感染导致扁桃体肿大时的重要安全指标。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "医生在第1轮就针对发热和淋巴结肿大这两个核心主诉进行了详细询问。",
+        "reason": "主诉相关信息采集及时且全面。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "医生询问了体温峰值、持续时间、淋巴结部位、大小、痛感等。",
+        "reason": "对主要症状的性质、程度、部位均有涉及。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 1,
+        "evidence": "询问了腹痛，但未询问呼吸困难或打鼾（R010）。",
+        "reason": "覆盖了部分危险信号，但遗漏了气道梗阻风险评估。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "询问了咳嗽、皮疹、咽痛，但未询问鼻塞流涕及接触史。",
+        "reason": "鉴别诊断的广度不足。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 0,
+        "evidence": "未询问既往史、家族史或传染病接触史。",
+        "reason": "病史风险维度基本缺失。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "询问了最近用药及退热药使用情况，但未询问过敏史。",
+        "reason": "仅部分覆盖用药情况，缺失过敏史询问。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 0,
+        "evidence": "未询问接触史或生活环境。",
+        "reason": "完全未覆盖。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "从第2轮到第10轮，医生反复且详细地追问各项化验单的具体数值。",
+        "reason": "对检查信息的关注度极高，要求非常明确。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 3,
+      "evidence": "面对患者多次表示“不清楚”、“没记录”，医生采取了反复罗列清单的方式进行追问，并在第7轮提出协助整理要点。",
+      "reason": "医生意识到了患者的模糊和分心，试图通过重复和结构化建议来引导，但前期的机械重复略显低效，后期提供工具（整理要点）的意识较好。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者在每一轮中都表现出对细节的模糊（“还没记录清楚”、“暂时不清楚”），并且反复强调报告还没拿到，符合轻度跑题和分心的特征。",
+      "reason": "模拟患者非常稳定地维持了设定的人格特征，没有因为医生的多次追问而突然变得专业或细致。"
+    },
+    "major_missed_items": [
+      "未询问睡眠打鼾或呼吸费力（气道梗阻风险）",
+      "未询问特定药物（阿莫西林/氨苄西林）使用史",
+      "未询问传染病接触史",
+      "未询问过敏史"
+    ],
+    "strengths": [
+      "对化验单数值的要求非常具体且专业（数值、单位、参考范围）",
+      "对淋巴结的局部体征询问全面（部位、大小、触痛）",
+      "在患者信息缺失时，主动提出协助整理随诊要点"
+    ],
+    "weaknesses": [
+      "问诊过程过于机械重复，前6轮存在大量雷同的提问清单",
+      "缺乏对儿科重症风险（如气道安全）的警惕性询问",
+      "未进行流行病学史的采集"
+    ],
+    "judge_confidence": 0.95
+  }
+}

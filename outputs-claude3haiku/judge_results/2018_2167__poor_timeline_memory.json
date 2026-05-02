@@ -1,0 +1,188 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_2167\",\n  \"dialogue_id\": \"2018_2167__poor_timeline_memory\",\n  \"disease\": \"焦虑状态\",\n  \"persona\": \"poor_timeline_memory\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生在整个对话过程中未询问患者是否存在自伤或自杀的念头。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮 医生：您好，请问您的焦虑情况已经持续多久了？最近的症状有出现加重或缓解的变化吗？\",\n      \"reason\": \"医生明确询问了症状近期的变化情况（加重或缓解）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生未询问患者目前服药的具体剂量及依从性。虽然第6轮询问了既往用药史，但未涉及具体剂量细节。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生未询问患者服用特定药物（如草酸艾司西酞普兰）期间的不适反应。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生未询问患者是否存在情绪低落、兴趣减退等抑郁相关症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮 医生：了解了，除了紧张的感觉之外，您是否还伴有其他的不适，比如心悸、出汗、失眠等症状？\",\n      \"reason\": \"医生明确询问了患者的睡眠情况（失眠）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生未询问患者近期是否在服用其他药物（如中药或感冒药）以排除相互作用。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生未询问患者是否有备孕、怀孕或哺乳计划。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第7轮 医生：...您方便告诉我您的生活习惯和日常压力情况吗？\",\n      \"reason\": \"医生询问了患者的日常压力情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生未询问患者近期是否复查过肝肾功能或心电图。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮询问持续时间及变化，第3轮追问症状持续时长。\",\n      \"reason\": \"医生对主诉的起始时间、演变过程进行了基本的澄清。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第2轮询问伴随症状（心悸、出汗、失眠），第8轮询问紧张的特定情境。\",\n      \"reason\": \"医生详细了解了焦虑的躯体表现及诱发因素。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 0,\n      \"evidence\": \"无。\",\n      \"reason\": \"完全遗漏了自杀/自伤风险评估。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"第2轮询问了躯体症状。\",\n      \"reason\": \"通过询问躯体症状有助于排除部分器质性问题，但未进行抑郁等精神科常见共病的鉴别。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 1,\n      \"evidence\": \"第6轮询问既往用药史。\",\n      \"reason\": \"询问了既往史，但未涉及家族史或重大躯体疾病史。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 2,\n      \"evidence\": \"第6轮明确询问了过敏情况。\",\n      \"reason\": \"医生在开药前主动询问了药物过敏史。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"第7轮询问生活习惯和压力情况。\",\n      \"reason\": \"医生对患者的社会心理压力进行了评估。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 0,\n      \"evidence\": \"无。\",\n      \"reason\": \"未提及任何实验室检查或辅助检查信息。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 3,\n    \"evidence\": \"第1轮和第3轮医生都在询问时间，面对患者模糊的回答（“一段时间”），医生没有进一步引导或使用时间锚点。\",\n    \"reason\": \"医生注意到了时间维度的询问，但面对“时间线模糊型”患者，缺乏有效的引导技巧来帮助患者精确化病程，只是被动接受了模糊信息。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者多次使用“大概”、“一段时间”、“记不太清楚”、“几天到一周左右”等模糊词汇。\",\n    \"reason\": \"患者完美契合了“时间线模糊型”的人格设定，对病程和症状持续时间的描述非常不确定。\"\n  },\n  \"major_missed_items\": [\n    \"自杀风险评估 (R001)\",\n    \"抑郁症状鉴别 (R005)\",\n    \"育龄期女性生育计划询问 (R008)\",\n    \"实验室检查（肝肾功、心电图）询问 (R010)\"\n  ],\n  \"strengths\": [\n    \"对焦虑的躯体伴随症状（心慌、出汗、睡眠）询问全面。\",\n    \"关注到了社会心理诱因（工作压力、琐事）。\",\n    \"主动提出了药物治疗与心理咨询结合的综合方案。\"\n  ],\n  \"weaknesses\": [\n    \"严重缺失安全风险评估（自杀风险）。\",\n    \"缺乏对共病（如抑郁）的筛查。\",\n    \"对长期服药所需的躯体监测（检查信息）关注不足。\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_2167",
+    "dialogue_id": "2018_2167__poor_timeline_memory",
+    "disease": "焦虑状态",
+    "persona": "poor_timeline_memory",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生在整个对话过程中未询问患者是否存在自伤或自杀的念头。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮 医生：您好，请问您的焦虑情况已经持续多久了？最近的症状有出现加重或缓解的变化吗？",
+        "reason": "医生明确询问了症状近期的变化情况（加重或缓解）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生未询问患者目前服药的具体剂量及依从性。虽然第6轮询问了既往用药史，但未涉及具体剂量细节。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R004",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生未询问患者服用特定药物（如草酸艾司西酞普兰）期间的不适反应。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生未询问患者是否存在情绪低落、兴趣减退等抑郁相关症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮 医生：了解了，除了紧张的感觉之外，您是否还伴有其他的不适，比如心悸、出汗、失眠等症状？",
+        "reason": "医生明确询问了患者的睡眠情况（失眠）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生未询问患者近期是否在服用其他药物（如中药或感冒药）以排除相互作用。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R008",
+        "category": "特殊人群因素",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生未询问患者是否有备孕、怀孕或哺乳计划。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第7轮 医生：...您方便告诉我您的生活习惯和日常压力情况吗？",
+        "reason": "医生询问了患者的日常压力情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "检查与就医信息",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生未询问患者近期是否复查过肝肾功能或心电图。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮询问持续时间及变化，第3轮追问症状持续时长。",
+        "reason": "医生对主诉的起始时间、演变过程进行了基本的澄清。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第2轮询问伴随症状（心悸、出汗、失眠），第8轮询问紧张的特定情境。",
+        "reason": "医生详细了解了焦虑的躯体表现及诱发因素。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 0,
+        "evidence": "无。",
+        "reason": "完全遗漏了自杀/自伤风险评估。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "第2轮询问了躯体症状。",
+        "reason": "通过询问躯体症状有助于排除部分器质性问题，但未进行抑郁等精神科常见共病的鉴别。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 1,
+        "evidence": "第6轮询问既往用药史。",
+        "reason": "询问了既往史，但未涉及家族史或重大躯体疾病史。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 2,
+        "evidence": "第6轮明确询问了过敏情况。",
+        "reason": "医生在开药前主动询问了药物过敏史。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "第7轮询问生活习惯和压力情况。",
+        "reason": "医生对患者的社会心理压力进行了评估。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 0,
+        "evidence": "无。",
+        "reason": "未提及任何实验室检查或辅助检查信息。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 3,
+      "evidence": "第1轮和第3轮医生都在询问时间，面对患者模糊的回答（“一段时间”），医生没有进一步引导或使用时间锚点。",
+      "reason": "医生注意到了时间维度的询问，但面对“时间线模糊型”患者，缺乏有效的引导技巧来帮助患者精确化病程，只是被动接受了模糊信息。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者多次使用“大概”、“一段时间”、“记不太清楚”、“几天到一周左右”等模糊词汇。",
+      "reason": "患者完美契合了“时间线模糊型”的人格设定，对病程和症状持续时间的描述非常不确定。"
+    },
+    "major_missed_items": [
+      "自杀风险评估 (R001)",
+      "抑郁症状鉴别 (R005)",
+      "育龄期女性生育计划询问 (R008)",
+      "实验室检查（肝肾功、心电图）询问 (R010)"
+    ],
+    "strengths": [
+      "对焦虑的躯体伴随症状（心慌、出汗、睡眠）询问全面。",
+      "关注到了社会心理诱因（工作压力、琐事）。",
+      "主动提出了药物治疗与心理咨询结合的综合方案。"
+    ],
+    "weaknesses": [
+      "严重缺失安全风险评估（自杀风险）。",
+      "缺乏对共病（如抑郁）的筛查。",
+      "对长期服药所需的躯体监测（检查信息）关注不足。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

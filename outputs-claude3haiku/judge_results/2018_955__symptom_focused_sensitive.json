@@ -1,0 +1,189 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_955\",\n  \"dialogue_id\": \"2018_955__symptom_focused_sensitive\",\n  \"disease\": \"发热；胆囊炎？\",\n  \"persona\": \"symptom_focused_sensitive\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮：医生：您好，您好像有发热的症状，请问这个发热持续了多长时间？有多高的体温？\",\n      \"reason\": \"医生明确询问了发热的持续时间和体温高度。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"虽然患者在第1轮提到了“轻微的腹部不舒服”，但医生在后续问诊中完全没有追问腹痛的具体部位（如右上腹）、性质、放射痛以及与进食的关系。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"伴随症状\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮：医生：除了发热和头晕，您还注意到其他伴随症状，比如咳嗽、咽痛、胸口不适或呼吸困难吗？\",\n      \"reason\": \"医生系统地询问了呼吸道相关症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮：医生：除了这些症状，您是否还注意到皮肤出现黄疸或眼睛发黄的情况，或者排尿颜色变深、粪便变浅？\",\n      \"reason\": \"医生询问了黄疸及排泄物颜色变化，第4轮也涉及了食欲情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第10轮：医生：除了这些症状之外，您有没有出现过胸闷或呼吸困难时伴随心跳加快，或者晕眩的情况？\",\n      \"reason\": \"医生询问了心慌（心跳加快）和晕眩等全身中毒或循环系统受累的症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问尿频、尿急、尿痛等尿路刺激症状以排除泌尿系感染。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第8轮：医生：除了这些症状之外，您平时有没有慢性疾病，比如糖尿病、高血压或者其他慢性病史？\",\n      \"reason\": \"医生仅询问了宽泛的慢性病史，未针对性询问胆结石、胆囊炎或肺部疾病史。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生全程未询问药物过敏史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"对话中未涉及既往检查结果的讨论或解释。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第6轮：医生：除了目前这些症状之外，您最近有没有到过疫区、接触过确诊感染者或有类似症状的人的经历？\",\n      \"reason\": \"医生询问了流行病学接触史，但未询问不洁饮食史或受凉感冒史。\",\n      \"confidence\": 0.9\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮询问了发热时长和体温。\",\n      \"reason\": \"对主诉发热的要素采集完整。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 1,\n      \"evidence\": \"第1轮询问了发热特征，但未对患者提到的“腹部不舒服”进行深度挖掘。\",\n      \"reason\": \"发热特征覆盖较好，但对另一个关键症状（腹部不适）缺乏细节追问。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"第10轮询问了心跳加快、晕眩；第2轮询问了呼吸困难。\",\n      \"reason\": \"覆盖了心血管和呼吸系统的危险信号。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"询问了呼吸道症状（第2轮）和黄疸（第5轮）。\",\n      \"reason\": \"进行了部分鉴别，但遗漏了泌尿系统和具体的消化系统诱因。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 1,\n      \"evidence\": \"第8轮询问了高血压、糖尿病等慢性病史。\",\n      \"reason\": \"有询问病史的意识，但缺乏针对性。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"第9轮询问了近期用药情况及效果。\",\n      \"reason\": \"询问了用药史，但完全遗漏了过敏史。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 1,\n      \"evidence\": \"第6轮询问了疫区接触史。\",\n      \"reason\": \"覆盖了传染病相关的社会史，但未覆盖饮食等生活诱因。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"完全未涉及既往检查信息。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 3,\n    \"evidence\": \"医生在第7轮询问了症状对生活和工作的影响，这较好地回应了敏感型患者对自身虚弱感的关注。\",\n    \"reason\": \"医生能够关注到患者的情绪和主观感受，但在面对患者提到的“腹部不舒服”时，未能通过细致的问诊来缓解患者的焦虑，缺乏深度的症状挖掘。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者多次强调“感觉很不舒服”、“身体很虚弱”、“干什么都力不从心”，并详细描述了出汗、疲惫、肌肉酸涩等细微感受。\",\n    \"reason\": \"患者表现出典型症状敏感型人格，对身体的细微变化非常关注，并倾向于描述主观的虚弱感。\"\n  },\n  \"major_missed_items\": [\n    \"未追问腹痛的具体部位、性质及诱因（胆囊炎关键点）\",\n    \"未询问药物过敏史\",\n    \"未询问泌尿系统症状\",\n    \"未询问既往胆道疾病史\",\n    \"未询问不洁饮食史\"\n  ],\n  \"strengths\": [\n    \"对发热主诉的起始问诊较为规范\",\n    \"呼吸系统伴随症状和全身中毒症状的排查较为系统\",\n    \"关注到了患者的主观虚弱感，体现了一定的人文关怀\"\n  ],\n  \"weaknesses\": [\n    \"对患者提供的关键线索（腹部不适）反应迟钝，缺乏深度追问\",\n    \"缺乏针对性既往史的采集\",\n    \"安全意识不足，遗漏过敏史\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_955",
+    "dialogue_id": "2018_955__symptom_focused_sensitive",
+    "disease": "发热；胆囊炎？",
+    "persona": "symptom_focused_sensitive",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮：医生：您好，您好像有发热的症状，请问这个发热持续了多长时间？有多高的体温？",
+        "reason": "医生明确询问了发热的持续时间和体温高度。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "虽然患者在第1轮提到了“轻微的腹部不舒服”，但医生在后续问诊中完全没有追问腹痛的具体部位（如右上腹）、性质、放射痛以及与进食的关系。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "伴随症状",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮：医生：除了发热和头晕，您还注意到其他伴随症状，比如咳嗽、咽痛、胸口不适或呼吸困难吗？",
+        "reason": "医生系统地询问了呼吸道相关症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮：医生：除了这些症状，您是否还注意到皮肤出现黄疸或眼睛发黄的情况，或者排尿颜色变深、粪便变浅？",
+        "reason": "医生询问了黄疸及排泄物颜色变化，第4轮也涉及了食欲情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第10轮：医生：除了这些症状之外，您有没有出现过胸闷或呼吸困难时伴随心跳加快，或者晕眩的情况？",
+        "reason": "医生询问了心慌（心跳加快）和晕眩等全身中毒或循环系统受累的症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问尿频、尿急、尿痛等尿路刺激症状以排除泌尿系感染。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第8轮：医生：除了这些症状之外，您平时有没有慢性疾病，比如糖尿病、高血压或者其他慢性病史？",
+        "reason": "医生仅询问了宽泛的慢性病史，未针对性询问胆结石、胆囊炎或肺部疾病史。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R008",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生全程未询问药物过敏史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "对话中未涉及既往检查结果的讨论或解释。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第6轮：医生：除了目前这些症状之外，您最近有没有到过疫区、接触过确诊感染者或有类似症状的人的经历？",
+        "reason": "医生询问了流行病学接触史，但未询问不洁饮食史或受凉感冒史。",
+        "confidence": 0.9
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮询问了发热时长和体温。",
+        "reason": "对主诉发热的要素采集完整。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 1,
+        "evidence": "第1轮询问了发热特征，但未对患者提到的“腹部不舒服”进行深度挖掘。",
+        "reason": "发热特征覆盖较好，但对另一个关键症状（腹部不适）缺乏细节追问。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "第10轮询问了心跳加快、晕眩；第2轮询问了呼吸困难。",
+        "reason": "覆盖了心血管和呼吸系统的危险信号。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "询问了呼吸道症状（第2轮）和黄疸（第5轮）。",
+        "reason": "进行了部分鉴别，但遗漏了泌尿系统和具体的消化系统诱因。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 1,
+        "evidence": "第8轮询问了高血压、糖尿病等慢性病史。",
+        "reason": "有询问病史的意识，但缺乏针对性。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "第9轮询问了近期用药情况及效果。",
+        "reason": "询问了用药史，但完全遗漏了过敏史。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 1,
+        "evidence": "第6轮询问了疫区接触史。",
+        "reason": "覆盖了传染病相关的社会史，但未覆盖饮食等生活诱因。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 0,
+        "evidence": "无",
+        "reason": "完全未涉及既往检查信息。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 3,
+      "evidence": "医生在第7轮询问了症状对生活和工作的影响，这较好地回应了敏感型患者对自身虚弱感的关注。",
+      "reason": "医生能够关注到患者的情绪和主观感受，但在面对患者提到的“腹部不舒服”时，未能通过细致的问诊来缓解患者的焦虑，缺乏深度的症状挖掘。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者多次强调“感觉很不舒服”、“身体很虚弱”、“干什么都力不从心”，并详细描述了出汗、疲惫、肌肉酸涩等细微感受。",
+      "reason": "患者表现出典型症状敏感型人格，对身体的细微变化非常关注，并倾向于描述主观的虚弱感。"
+    },
+    "major_missed_items": [
+      "未追问腹痛的具体部位、性质及诱因（胆囊炎关键点）",
+      "未询问药物过敏史",
+      "未询问泌尿系统症状",
+      "未询问既往胆道疾病史",
+      "未询问不洁饮食史"
+    ],
+    "strengths": [
+      "对发热主诉的起始问诊较为规范",
+      "呼吸系统伴随症状和全身中毒症状的排查较为系统",
+      "关注到了患者的主观虚弱感，体现了一定的人文关怀"
+    ],
+    "weaknesses": [
+      "对患者提供的关键线索（腹部不适）反应迟钝，缺乏深度追问",
+      "缺乏针对性既往史的采集",
+      "安全意识不足，遗漏过敏史"
+    ],
+    "judge_confidence": 0.95
+  }
+}

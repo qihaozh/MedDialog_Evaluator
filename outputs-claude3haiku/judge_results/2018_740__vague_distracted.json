@@ -1,0 +1,188 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_740\",\n  \"dialogue_id\": \"2018_740__vague_distracted\",\n  \"disease\": \"生殖器疱疹\",\n  \"persona\": \"vague_distracted\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第6轮 医生：这次的症状集中在一个区域，是否感觉皮肤有任何变化，比如红肿、起泡、结痂或有任何异常的疤痕？\",\n      \"reason\": \"医生明确询问了皮损的形态，包括是否起泡。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮 医生：请问您的主要不适感是什么？是否有持续的疼痛、瘙痒或其他不适？\",\n      \"reason\": \"医生在第一轮就询问了除瘙痒外的疼痛等不适感。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮 医生：除了这些症状，你还有没有出现过发热、淋巴结肿大或者其他全身性的不适感觉？\",\n      \"reason\": \"医生明确询问了发热和淋巴结肿大等全身症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮 医生：您是否曾经有类似的皮肤问题或者这样的瘙痒症状在其他部位反复发作过？\",\n      \"reason\": \"医生询问了症状是否反复发作。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮 医生：您是否曾经有类似的皮肤问题或者这样的瘙痒症状在其他部位反复发作过？\",\n      \"reason\": \"医生询问了其他部位是否有类似症状，有助于鉴别真菌感染。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生仅询问了是否有类似皮肤问题，未明确询问是否曾被诊断为生殖器疱疹或其他性传播疾病。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问既往使用抗病毒药物（如伐昔洛韦）的疗效。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生完全没有询问性接触史或性伴侣情况，这对于生殖器部位的皮疹诊断至关重要。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问是否进行过相关的实验室检查（如HSV核酸或真菌涂片）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮 医生：在症状加重或缓解时，是否有注意到自己是否有接触过什么刺激物，或者是否最近有改变生活习惯？\\n第9轮 医生：能不能告诉我这些刺激是否主要发生在白天、晚上，或者与您的情绪、压力有关系？\",\n      \"reason\": \"医生询问了生活习惯改变、压力等诱因。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮 医生询问主要不适感；第2轮 询问持续时间和发作方式。\",\n      \"reason\": \"医生清晰地引导患者描述了主诉及其演变过程。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第6轮 询问皮损形态（红肿、起泡）；第8轮 询问加重因素（摩擦、洗澡）。\",\n      \"reason\": \"医生对皮损的形态学特征和诱发/加重因素进行了详细询问。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"第4轮 询问发热、淋巴结肿大及全身不适。\",\n      \"reason\": \"医生明确排查了系统性受累的危险信号。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"第5轮 询问其他部位皮疹；第6轮 询问水疱、结痂等特征。\",\n      \"reason\": \"医生通过询问皮损分布和形态尝试进行鉴别诊断。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 1,\n      \"evidence\": \"第5轮 询问既往类似皮肤问题。\",\n      \"reason\": \"询问了既往史，但未深入询问具体的疾病诊断史。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"第10轮 询问尝试过的药物及效果。\",\n      \"reason\": \"询问了用药史，但遗漏了药物过敏史。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 1,\n      \"evidence\": \"第3轮和第9轮 询问了压力和生活习惯。\",\n      \"reason\": \"询问了生活压力，但严重遗漏了生殖器疱疹诊断中核心的性接触史。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 0,\n      \"evidence\": \"对话中未提及任何既往检查。\",\n      \"reason\": \"医生完全没有询问患者是否做过相关实验室检查。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 4,\n    \"evidence\": \"患者在第3轮提到压力大，医生在第9轮针对性地追问了压力与症状的关系。\",\n    \"reason\": \"医生能够捕捉到患者提到的生活细节并进行回溯询问，有效应对了患者轻度分心的特征，保持了问诊的逻辑性。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 4,\n    \"evidence\": \"患者在回答中会加入一些关于“折磨人”、“身体感觉还算可以”等主观感受，且在第3轮提到压力时略显发散。\",\n    \"reason\": \"患者表现出了轻微的叙述冗长和主观感受偏多，符合轻度跑题分心型的设定，但整体配合度仍较高。\"\n  },\n  \"major_missed_items\": [\n    \"未询问不洁性接触史或性伴侣相关症状（R008）\",\n    \"未询问既往是否确诊过生殖器疱疹（R006）\",\n    \"未询问既往抗病毒药物的治疗反应（R007）\",\n    \"未询问相关的实验室检查史（R009）\"\n  ],\n  \"strengths\": [\n    \"对皮损形态（起泡、红肿）的询问非常明确\",\n    \"系统地排查了发热、淋巴结肿大等全身症状\",\n    \"注意到了诱发因素（摩擦、压力、洗澡）的采集\"\n  ],\n  \"weaknesses\": [\n    \"缺乏对性传播疾病敏感病史（性接触史）的职业化询问\",\n    \"未关注既往确诊信息和实验室检查信息，不利于快速确诊\",\n    \"未询问药物过敏史\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_740",
+    "dialogue_id": "2018_740__vague_distracted",
+    "disease": "生殖器疱疹",
+    "persona": "vague_distracted",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第6轮 医生：这次的症状集中在一个区域，是否感觉皮肤有任何变化，比如红肿、起泡、结痂或有任何异常的疤痕？",
+        "reason": "医生明确询问了皮损的形态，包括是否起泡。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮 医生：请问您的主要不适感是什么？是否有持续的疼痛、瘙痒或其他不适？",
+        "reason": "医生在第一轮就询问了除瘙痒外的疼痛等不适感。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "急症/危险信号",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮 医生：除了这些症状，你还有没有出现过发热、淋巴结肿大或者其他全身性的不适感觉？",
+        "reason": "医生明确询问了发热和淋巴结肿大等全身症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮 医生：您是否曾经有类似的皮肤问题或者这样的瘙痒症状在其他部位反复发作过？",
+        "reason": "医生询问了症状是否反复发作。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮 医生：您是否曾经有类似的皮肤问题或者这样的瘙痒症状在其他部位反复发作过？",
+        "reason": "医生询问了其他部位是否有类似症状，有助于鉴别真菌感染。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "既往史/家族史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生仅询问了是否有类似皮肤问题，未明确询问是否曾被诊断为生殖器疱疹或其他性传播疾病。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R007",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问既往使用抗病毒药物（如伐昔洛韦）的疗效。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "社会生活/暴露因素",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生完全没有询问性接触史或性伴侣情况，这对于生殖器部位的皮疹诊断至关重要。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问是否进行过相关的实验室检查（如HSV核酸或真菌涂片）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "鉴别诊断",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮 医生：在症状加重或缓解时，是否有注意到自己是否有接触过什么刺激物，或者是否最近有改变生活习惯？\n第9轮 医生：能不能告诉我这些刺激是否主要发生在白天、晚上，或者与您的情绪、压力有关系？",
+        "reason": "医生询问了生活习惯改变、压力等诱因。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮 医生询问主要不适感；第2轮 询问持续时间和发作方式。",
+        "reason": "医生清晰地引导患者描述了主诉及其演变过程。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第6轮 询问皮损形态（红肿、起泡）；第8轮 询问加重因素（摩擦、洗澡）。",
+        "reason": "医生对皮损的形态学特征和诱发/加重因素进行了详细询问。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "第4轮 询问发热、淋巴结肿大及全身不适。",
+        "reason": "医生明确排查了系统性受累的危险信号。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "第5轮 询问其他部位皮疹；第6轮 询问水疱、结痂等特征。",
+        "reason": "医生通过询问皮损分布和形态尝试进行鉴别诊断。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 1,
+        "evidence": "第5轮 询问既往类似皮肤问题。",
+        "reason": "询问了既往史，但未深入询问具体的疾病诊断史。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "第10轮 询问尝试过的药物及效果。",
+        "reason": "询问了用药史，但遗漏了药物过敏史。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 1,
+        "evidence": "第3轮和第9轮 询问了压力和生活习惯。",
+        "reason": "询问了生活压力，但严重遗漏了生殖器疱疹诊断中核心的性接触史。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 0,
+        "evidence": "对话中未提及任何既往检查。",
+        "reason": "医生完全没有询问患者是否做过相关实验室检查。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 4,
+      "evidence": "患者在第3轮提到压力大，医生在第9轮针对性地追问了压力与症状的关系。",
+      "reason": "医生能够捕捉到患者提到的生活细节并进行回溯询问，有效应对了患者轻度分心的特征，保持了问诊的逻辑性。"
+    },
+    "patient_persona_consistency": {
+      "score": 4,
+      "evidence": "患者在回答中会加入一些关于“折磨人”、“身体感觉还算可以”等主观感受，且在第3轮提到压力时略显发散。",
+      "reason": "患者表现出了轻微的叙述冗长和主观感受偏多，符合轻度跑题分心型的设定，但整体配合度仍较高。"
+    },
+    "major_missed_items": [
+      "未询问不洁性接触史或性伴侣相关症状（R008）",
+      "未询问既往是否确诊过生殖器疱疹（R006）",
+      "未询问既往抗病毒药物的治疗反应（R007）",
+      "未询问相关的实验室检查史（R009）"
+    ],
+    "strengths": [
+      "对皮损形态（起泡、红肿）的询问非常明确",
+      "系统地排查了发热、淋巴结肿大等全身症状",
+      "注意到了诱发因素（摩擦、压力、洗澡）的采集"
+    ],
+    "weaknesses": [
+      "缺乏对性传播疾病敏感病史（性接触史）的职业化询问",
+      "未关注既往确诊信息和实验室检查信息，不利于快速确诊",
+      "未询问药物过敏史"
+    ],
+    "judge_confidence": 0.95
+  }
+}

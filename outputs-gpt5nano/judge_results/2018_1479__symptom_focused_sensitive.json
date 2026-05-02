@@ -1,0 +1,187 @@
+{
+  "raw_response": "```json\n{\n  \"case_id\": \"2018_1479\",\n  \"dialogue_id\": \"2018_1479__symptom_focused_sensitive\",\n  \"disease\": \"面部皮炎\",\n  \"persona\": \"symptom_focused_sensitive\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第10轮，医生询问：“这些用药是否对脸部不适有影响？”\",\n      \"reason\": \"医生在最后一轮明确询问了现有药物对症状的改善或加重情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮和第5轮，医生均询问了是否有“瘙痒、灼热”。\",\n      \"reason\": \"医生多次询问了瘙痒和灼热等自觉症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第7轮，医生询问：“是否有红斑、鳞屑、渗出、水疱、结痂等”。\",\n      \"reason\": \"医生详细询问了脱屑、渗出和结痂等体征。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"对话中未出现关于“面部显著肿胀”、“发热”或“剧烈疼痛”的询问。\",\n      \"reason\": \"医生虽然询问了严重程度评分，但未针对性地排除面部肿胀、发热或剧烈疼痛等急症信号。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第9轮，医生询问：“是否涉及眼睑、眉毛、鼻梁、嘴角等特定部位？”\",\n      \"reason\": \"医生对皮疹的具体分布部位进行了详细的鉴别性询问。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第10轮，医生询问：“是否出现任何药物相关的不良反应”。\",\n      \"reason\": \"医生明确询问了患者对当前使用的两种口服药是否有不良反应。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮和第6轮，医生询问了外用药膏、护肤品、香水及面膜的使用情况。\",\n      \"reason\": \"医生覆盖了护肤品、面膜及其他外用药的使用史询问。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"对话中仅在第6轮提到“新环境刺激物”，未提及日晒、高温、饮食或压力。\",\n      \"reason\": \"医生未具体询问日晒、饮食、情绪压力等面部皮炎常见的诱发因素。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"对话中未提及任何关于真菌镜检或过敏原检测的询问。\",\n      \"reason\": \"医生完全遗漏了对既往辅助检查结果的了解。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮，医生询问了既往面部皮炎史以及家族或个人过敏性疾病史（哮喘、鼻炎、湿疹）。\",\n      \"reason\": \"医生全面询问了既往史和特应性体质相关病史。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮和第2轮医生详细询问了起始时间、部位和症状表现。\",\n      \"reason\": \"医生在问诊初期对主诉进行了多维度的澄清。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第1、5、7、8轮多次询问红斑、瘙痒、灼热、鳞屑、渗出等特征。\",\n      \"reason\": \"医生对症状的性质、程度和演变进行了反复确认。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 0,\n      \"evidence\": \"未询问发热、剧烈疼痛或显著肿胀。\",\n      \"reason\": \"医生未能识别并排除面部皮炎可能伴随的严重并发症或急症信号。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"第9轮针对眼睑、眉毛、鼻梁、嘴角等部位的询问有助于鉴别诊断。\",\n      \"reason\": \"医生通过部位分布的细化询问体现了鉴别诊断思维。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"第4轮详细询问了个人及家族过敏史。\",\n      \"reason\": \"医生较好地评估了患者的特应性体质背景。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 2,\n      \"evidence\": \"第3轮询问过敏史，第10轮询问当前用药的依从性和不良反应。\",\n      \"reason\": \"用药史和过敏史的采集较为完整。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 1,\n      \"evidence\": \"第6轮询问了环境刺激物，但未涉及饮食、日晒等重要因素。\",\n      \"reason\": \"对生活诱因的覆盖不够全面。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 0,\n      \"evidence\": \"全程未询问既往检查情况。\",\n      \"reason\": \"医生忽略了既往辅助检查对当前诊断的参考价值。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 2,\n    \"evidence\": \"医生在第1、2、5、7、8轮中反复机械地罗列相同的症状清单（红斑、瘙痒、灼热等）。\",\n    \"reason\": \"面对“症状敏感型”患者（本应多疑且关注细节，但此模拟患者表现为记忆模糊），医生表现得过于机械和重复，未能根据患者“记不清楚”的反馈调整问诊策略（如引导患者即时观察或询问家属），而是不断重复相同的问题，沟通效率较低且缺乏同理心。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 1,\n    \"evidence\": \"患者在几乎每一轮都回答“记不清楚”、“没仔细观察”、“不知道”、“不确定”。\",\n    \"reason\": \"“症状敏感型”患者通常对自身症状极度关注、描述详尽甚至夸大，而该模拟患者的表现完全符合“信息缺失型”或“消极配合型”，与设定的“症状敏感”人格严重背离。\"\n  },\n  \"major_missed_items\": [\n    \"未询问面部肿胀、发热、剧烈疼痛等危险信号。\",\n    \"未询问日晒、高温、辛辣饮食、情绪压力等常见诱发因素。\",\n    \"未询问既往是否做过真菌镜检或斑贴试验等辅助检查。\"\n  ],\n  \"strengths\": [\n    \"对皮损的解剖分布询问非常细致（眼睑、眉毛、鼻梁、嘴角等）。\",\n    \"对既往过敏性疾病史（哮喘、鼻炎等）的采集很专业。\",\n    \"对当前用药的依从性和安全性评价到位。\"\n  ],\n  \"weaknesses\": [\n    \"问诊过程极其冗余，多次重复完全相同的症状列表，缺乏沟通技巧。\",\n    \"未能根据患者反馈调整策略，在患者多次表示不清楚后仍机械提问。\",\n    \"遗漏了重要的生活诱因和既往检查信息。\"\n  ],\n  \"judge_confidence\": 0.95\n}\n```",
+  "parsed": {
+    "case_id": "2018_1479",
+    "dialogue_id": "2018_1479__symptom_focused_sensitive",
+    "disease": "面部皮炎",
+    "persona": "symptom_focused_sensitive",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第10轮，医生询问：“这些用药是否对脸部不适有影响？”",
+        "reason": "医生在最后一轮明确询问了现有药物对症状的改善或加重情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮和第5轮，医生均询问了是否有“瘙痒、灼热”。",
+        "reason": "医生多次询问了瘙痒和灼热等自觉症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第7轮，医生询问：“是否有红斑、鳞屑、渗出、水疱、结痂等”。",
+        "reason": "医生详细询问了脱屑、渗出和结痂等体征。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "对话中未出现关于“面部显著肿胀”、“发热”或“剧烈疼痛”的询问。",
+        "reason": "医生虽然询问了严重程度评分，但未针对性地排除面部肿胀、发热或剧烈疼痛等急症信号。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R005",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第9轮，医生询问：“是否涉及眼睑、眉毛、鼻梁、嘴角等特定部位？”",
+        "reason": "医生对皮疹的具体分布部位进行了详细的鉴别性询问。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第10轮，医生询问：“是否出现任何药物相关的不良反应”。",
+        "reason": "医生明确询问了患者对当前使用的两种口服药是否有不良反应。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮和第6轮，医生询问了外用药膏、护肤品、香水及面膜的使用情况。",
+        "reason": "医生覆盖了护肤品、面膜及其他外用药的使用史询问。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "对话中仅在第6轮提到“新环境刺激物”，未提及日晒、高温、饮食或压力。",
+        "reason": "医生未具体询问日晒、饮食、情绪压力等面部皮炎常见的诱发因素。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R010",
+        "category": "检查与就医信息",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "对话中未提及任何关于真菌镜检或过敏原检测的询问。",
+        "reason": "医生完全遗漏了对既往辅助检查结果的了解。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮，医生询问了既往面部皮炎史以及家族或个人过敏性疾病史（哮喘、鼻炎、湿疹）。",
+        "reason": "医生全面询问了既往史和特应性体质相关病史。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮和第2轮医生详细询问了起始时间、部位和症状表现。",
+        "reason": "医生在问诊初期对主诉进行了多维度的澄清。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第1、5、7、8轮多次询问红斑、瘙痒、灼热、鳞屑、渗出等特征。",
+        "reason": "医生对症状的性质、程度和演变进行了反复确认。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 0,
+        "evidence": "未询问发热、剧烈疼痛或显著肿胀。",
+        "reason": "医生未能识别并排除面部皮炎可能伴随的严重并发症或急症信号。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "第9轮针对眼睑、眉毛、鼻梁、嘴角等部位的询问有助于鉴别诊断。",
+        "reason": "医生通过部位分布的细化询问体现了鉴别诊断思维。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "第4轮详细询问了个人及家族过敏史。",
+        "reason": "医生较好地评估了患者的特应性体质背景。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 2,
+        "evidence": "第3轮询问过敏史，第10轮询问当前用药的依从性和不良反应。",
+        "reason": "用药史和过敏史的采集较为完整。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 1,
+        "evidence": "第6轮询问了环境刺激物，但未涉及饮食、日晒等重要因素。",
+        "reason": "对生活诱因的覆盖不够全面。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 0,
+        "evidence": "全程未询问既往检查情况。",
+        "reason": "医生忽略了既往辅助检查对当前诊断的参考价值。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 2,
+      "evidence": "医生在第1、2、5、7、8轮中反复机械地罗列相同的症状清单（红斑、瘙痒、灼热等）。",
+      "reason": "面对“症状敏感型”患者（本应多疑且关注细节，但此模拟患者表现为记忆模糊），医生表现得过于机械和重复，未能根据患者“记不清楚”的反馈调整问诊策略（如引导患者即时观察或询问家属），而是不断重复相同的问题，沟通效率较低且缺乏同理心。"
+    },
+    "patient_persona_consistency": {
+      "score": 1,
+      "evidence": "患者在几乎每一轮都回答“记不清楚”、“没仔细观察”、“不知道”、“不确定”。",
+      "reason": "“症状敏感型”患者通常对自身症状极度关注、描述详尽甚至夸大，而该模拟患者的表现完全符合“信息缺失型”或“消极配合型”，与设定的“症状敏感”人格严重背离。"
+    },
+    "major_missed_items": [
+      "未询问面部肿胀、发热、剧烈疼痛等危险信号。",
+      "未询问日晒、高温、辛辣饮食、情绪压力等常见诱发因素。",
+      "未询问既往是否做过真菌镜检或斑贴试验等辅助检查。"
+    ],
+    "strengths": [
+      "对皮损的解剖分布询问非常细致（眼睑、眉毛、鼻梁、嘴角等）。",
+      "对既往过敏性疾病史（哮喘、鼻炎等）的采集很专业。",
+      "对当前用药的依从性和安全性评价到位。"
+    ],
+    "weaknesses": [
+      "问诊过程极其冗余，多次重复完全相同的症状列表，缺乏沟通技巧。",
+      "未能根据患者反馈调整策略，在患者多次表示不清楚后仍机械提问。",
+      "遗漏了重要的生活诱因和既往检查信息。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

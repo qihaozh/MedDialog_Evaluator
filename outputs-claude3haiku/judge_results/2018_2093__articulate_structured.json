@@ -1,0 +1,189 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_2093\",\n  \"dialogue_id\": \"2018_2093__articulate_structured\",\n  \"disease\": \"贫血\",\n  \"persona\": \"articulate_structured\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮：请问，您这次来门诊最主要的症状或不适感是什么？它们持续了多长时间？\",\n      \"reason\": \"医生询问了主要症状及持续时间，并在后续轮次中通过询问伴随症状评估了病情。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"伴随症状\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生完全没有询问是否存在胃部症状或消化道出血表现（如黑便）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问咽痛、发热、寒战等感染相关的危险信号。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问皮肤瘀点、瘀斑、牙龈出血等全身出血倾向。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第4轮：请问，您平时有没有既往的疾病史，比如贫血、血压异常、心脏疾病或其他慢性疾病？\",\n      \"reason\": \"虽然问到了贫血史，但未进一步追问贫血的具体确诊类型（如再障、MDS等）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第6轮：请问，您平时是否有按时服用治疗贫血的药物，或最近有没有停药或漏药的情况？\",\n      \"reason\": \"仅泛泛询问了贫血药物，未涉及司坦唑醇的具体剂量、疗效及副作用。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"未询问化学毒物或放射性物质接触史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第7轮：请问，您平常做过血液检查或其他相关的检查吗？这些检查结果如何？\",\n      \"reason\": \"医生询问了既往检查，但未明确要求患者提供近期（一周内）包含白细胞分类和血小板计数的完整血常规报告。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"未询问关于“治胃”药物的具体信息。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"未询问或要求提供肝功能检查结果。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮医生询问了主要症状和持续时间。\",\n      \"reason\": \"医生在开场即明确了患者的主诉（头晕、乏力）及其持续时间（一周）。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第2、5、8轮医生询问了心悸、出汗、耳鸣、视物模糊、头痛、手脚发麻、月经、食欲等。\",\n      \"reason\": \"医生对贫血相关的全身症状进行了较为全面的排查。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生完全遗漏了对出血倾向、高热、黑便等血液科关键危险信号的询问。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"第2、8轮询问了心悸、月经等。\",\n      \"reason\": \"虽然询问了一些伴随症状，但缺乏对血液系统疾病（如全血细胞减少）具有鉴别意义的体征询问。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 1,\n      \"evidence\": \"第4轮询问了既往贫血史。\",\n      \"reason\": \"确认了既往史，但未深入了解贫血的具体诊断和病程。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"第6轮询问了贫血药物服用情况，第9轮询问了新药服用。\",\n      \"reason\": \"询问了用药依从性，但未询问药物过敏史及具体药物疗效。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"未涉及任何职业暴露或生活环境相关的诱因询问。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 1,\n      \"evidence\": \"第7轮询问了既往血液检查结果。\",\n      \"reason\": \"询问了检查史，但未要求查看具体报告，也未提及肝功能等关键指标。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 4,\n    \"evidence\": \"医生提问方式规范、结构清晰，每轮询问1-2个明确问题。\",\n    \"reason\": \"医生的问诊风格非常职业且有条理，能够很好地引导“表达清晰型”患者提供信息，但深度不足。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者回答简洁明了，逻辑清晰，如第2轮和第8轮的回答。\",\n    \"reason\": \"患者完全符合“表达清晰型”的人格设定，对医生的提问给出了准确且结构化的反馈。\"\n  },\n  \"major_missed_items\": [\n    \"未询问出血倾向（瘀点、瘀斑、牙龈出血等）\",\n    \"未询问消化道出血相关症状（黑便、柏油样便）\",\n    \"未明确贫血的具体诊断类型\",\n    \"未要求提供近期完整的血常规和肝功能报告\",\n    \"未询问既往具体药物（如司坦唑醇）的疗效与副作用\"\n  ],\n  \"strengths\": [\n    \"问诊流程规范，主诉澄清迅速\",\n    \"对贫血的一般伴随症状（头晕、乏力、心悸等）覆盖较广\",\n    \"沟通语气专业，逻辑性强\"\n  ],\n  \"weaknesses\": [\n    \"缺乏对血液专科核心风险（出血、感染）的警惕性\",\n    \"病史采集流于表面，未深入挖掘既往诊断和用药细节\",\n    \"对实验室检查结果的要求不够具体，不利于临床决策\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_2093",
+    "dialogue_id": "2018_2093__articulate_structured",
+    "disease": "贫血",
+    "persona": "articulate_structured",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮：请问，您这次来门诊最主要的症状或不适感是什么？它们持续了多长时间？",
+        "reason": "医生询问了主要症状及持续时间，并在后续轮次中通过询问伴随症状评估了病情。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "伴随症状",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生完全没有询问是否存在胃部症状或消化道出血表现（如黑便）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问咽痛、发热、寒战等感染相关的危险信号。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问皮肤瘀点、瘀斑、牙龈出血等全身出血倾向。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第4轮：请问，您平时有没有既往的疾病史，比如贫血、血压异常、心脏疾病或其他慢性疾病？",
+        "reason": "虽然问到了贫血史，但未进一步追问贫血的具体确诊类型（如再障、MDS等）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第6轮：请问，您平时是否有按时服用治疗贫血的药物，或最近有没有停药或漏药的情况？",
+        "reason": "仅泛泛询问了贫血药物，未涉及司坦唑醇的具体剂量、疗效及副作用。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "未询问化学毒物或放射性物质接触史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "检查与就医信息",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第7轮：请问，您平常做过血液检查或其他相关的检查吗？这些检查结果如何？",
+        "reason": "医生询问了既往检查，但未明确要求患者提供近期（一周内）包含白细胞分类和血小板计数的完整血常规报告。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "检查与就医信息",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "未询问关于“治胃”药物的具体信息。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "检查与就医信息",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "未询问或要求提供肝功能检查结果。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮医生询问了主要症状和持续时间。",
+        "reason": "医生在开场即明确了患者的主诉（头晕、乏力）及其持续时间（一周）。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第2、5、8轮医生询问了心悸、出汗、耳鸣、视物模糊、头痛、手脚发麻、月经、食欲等。",
+        "reason": "医生对贫血相关的全身症状进行了较为全面的排查。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生完全遗漏了对出血倾向、高热、黑便等血液科关键危险信号的询问。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "第2、8轮询问了心悸、月经等。",
+        "reason": "虽然询问了一些伴随症状，但缺乏对血液系统疾病（如全血细胞减少）具有鉴别意义的体征询问。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 1,
+        "evidence": "第4轮询问了既往贫血史。",
+        "reason": "确认了既往史，但未深入了解贫血的具体诊断和病程。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "第6轮询问了贫血药物服用情况，第9轮询问了新药服用。",
+        "reason": "询问了用药依从性，但未询问药物过敏史及具体药物疗效。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 0,
+        "evidence": "无",
+        "reason": "未涉及任何职业暴露或生活环境相关的诱因询问。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 1,
+        "evidence": "第7轮询问了既往血液检查结果。",
+        "reason": "询问了检查史，但未要求查看具体报告，也未提及肝功能等关键指标。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 4,
+      "evidence": "医生提问方式规范、结构清晰，每轮询问1-2个明确问题。",
+      "reason": "医生的问诊风格非常职业且有条理，能够很好地引导“表达清晰型”患者提供信息，但深度不足。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者回答简洁明了，逻辑清晰，如第2轮和第8轮的回答。",
+      "reason": "患者完全符合“表达清晰型”的人格设定，对医生的提问给出了准确且结构化的反馈。"
+    },
+    "major_missed_items": [
+      "未询问出血倾向（瘀点、瘀斑、牙龈出血等）",
+      "未询问消化道出血相关症状（黑便、柏油样便）",
+      "未明确贫血的具体诊断类型",
+      "未要求提供近期完整的血常规和肝功能报告",
+      "未询问既往具体药物（如司坦唑醇）的疗效与副作用"
+    ],
+    "strengths": [
+      "问诊流程规范，主诉澄清迅速",
+      "对贫血的一般伴随症状（头晕、乏力、心悸等）覆盖较广",
+      "沟通语气专业，逻辑性强"
+    ],
+    "weaknesses": [
+      "缺乏对血液专科核心风险（出血、感染）的警惕性",
+      "病史采集流于表面，未深入挖掘既往诊断和用药细节",
+      "对实验室检查结果的要求不够具体，不利于临床决策"
+    ],
+    "judge_confidence": 0.95
+  }
+}

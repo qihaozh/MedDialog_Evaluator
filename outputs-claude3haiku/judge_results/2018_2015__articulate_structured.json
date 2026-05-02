@@ -1,0 +1,190 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_2015\",\n  \"dialogue_id\": \"2018_2015__articulate_structured\",\n  \"disease\": \"白癜风\",\n  \"persona\": \"articulate_structured\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮 医生：这块白斑出现了多久了？之前有没有类似的皮肤变化？ 患者：大概有几个月了... 起初只是一小块，后来慢慢变大了一点。\",\n      \"reason\": \"医生明确询问了白斑出现的时长以及是否有扩大情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第1轮 医生：请问您的主要不适部位在哪里？\",\n      \"reason\": \"医生虽然询问了部位，但未询问是否对称分布，也未全面排查其他部位（如面部、躯干）是否有类似皮损。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮 医生：除了白斑之外，您还有其他皮肤方面的不适或者相关的症状吗？ 患者：除了白斑，没有感觉到瘙痒或者疼痛。\",\n      \"reason\": \"医生明确询问了是否有瘙痒、疼痛等伴随症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第6轮 医生：请问你平时是否有暴露在强烈阳光下或者接触化学物质的情况？\",\n      \"reason\": \"医生询问了化学物质接触，但完全遗漏了询问白斑发生前局部是否有过外伤、烧伤或严重皮炎病史。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮 医生：您的家族中有人曾经出现过类似的皮肤变化或其他皮肤疾病吗？\",\n      \"reason\": \"医生询问了家族史，虽然未具体点名甲状腺疾病等，但涵盖了皮肤病家族史。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第7轮 医生：你是否尝试过使用过任何局部的药物或者治疗方法？效果如何？\",\n      \"reason\": \"医生仅泛泛询问了用药效果，未针对复方卡力孜然酊等特定药物询问疗效细节（如色素岛出现）。\",\n      \"confidence\": 0.8\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第7轮 医生：你是否尝试过使用过任何局部的药物或者治疗方法？效果如何？\",\n      \"reason\": \"医生未询问用药后是否出现红肿、水疱等过敏或刺激反应。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问精神压力、劳累、熬夜等诱发因素。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第6轮 医生：请问你平时是否有暴露在强烈阳光下或者接触化学物质的情况？\",\n      \"reason\": \"医生明确询问了日光曝晒和化学物质接触史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第8轮 医生：请问您之前是否进行过皮肤科的相关检查或确诊？是否有过相关的组织学或者影像学检查？\",\n      \"reason\": \"医生询问了检查史，但未具体提及伍德灯、皮肤镜或皮肤CT等白癜风关键辅助检查。\",\n      \"confidence\": 0.9\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮和第2轮医生询问了部位、症状表现、持续时间及变化过程。\",\n      \"reason\": \"医生对主诉的部位和时间维度进行了清晰的采集。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第3轮询问边界及周围皮肤变化，第4轮询问伴随症状。\",\n      \"reason\": \"对皮损的形态特征（边界）和自觉症状进行了有效采集。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 1,\n      \"evidence\": \"第2轮询问了白斑是否增加。\",\n      \"reason\": \"关注了疾病的进展情况，但未深入探究系统性受累的可能。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"第3轮询问边界和周围皮肤红肿情况，第6轮询问化学物质接触。\",\n      \"reason\": \"有一定的鉴别意识，但遗漏了外伤史等关键鉴别点。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 1,\n      \"evidence\": \"第5轮询问了家族史。\",\n      \"reason\": \"覆盖了遗传风险，但未涉及患者自身的其他自身免疫病史。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"第7轮询问了用药史及效果。\",\n      \"reason\": \"询问了既往治疗，但未涉及药物副作用及过敏史。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 1,\n      \"evidence\": \"第6轮询问了阳光暴露和化学物质接触。\",\n      \"reason\": \"覆盖了物理化学诱因，但缺失了精神心理因素的评估。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 1,\n      \"evidence\": \"第8轮询问了既往检查情况。\",\n      \"reason\": \"询问了检查史，但缺乏对专科检查（如伍德灯）的针对性询问。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 4,\n    \"evidence\": \"医生提问简洁明了，逻辑性强，与表达清晰型的患者配合良好。\",\n    \"reason\": \"医生的问诊节奏稳健，问题具有结构性，能够引导患者高效提供信息。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者回答非常详尽，如第1轮主动说明无痛痒感，第2轮描述了白斑从小变大的过程。\",\n    \"reason\": \"患者完全符合“表达清晰型”设定，提供的信息准确且具有逻辑性。\"\n  },\n  \"major_missed_items\": [\n    \"未询问白斑是否对称分布\",\n    \"未询问外伤、烧伤等诱发因素\",\n    \"未询问精神压力、熬夜等生活方式因素\",\n    \"未询问特定药物的副作用（如红肿、水疱）\",\n    \"未具体询问伍德灯或皮肤镜检查结果\"\n  ],\n  \"strengths\": [\n    \"主诉采集完整，涵盖了部位、时长和进展情况\",\n    \"对皮损的形态特征（边界、周围皮肤变化）询问细致\",\n    \"家族史和环境暴露因素（阳光、化学品）有所覆盖\"\n  ],\n  \"weaknesses\": [\n    \"鉴别诊断思路不够全面，遗漏了外伤史\",\n    \"用药史询问流于表面，未关注安全性评价\",\n    \"缺乏对白癜风特异性辅助检查的了解\",\n    \"忽视了精神心理因素这一重要诱因\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_2015",
+    "dialogue_id": "2018_2015__articulate_structured",
+    "disease": "白癜风",
+    "persona": "articulate_structured",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮 医生：这块白斑出现了多久了？之前有没有类似的皮肤变化？ 患者：大概有几个月了... 起初只是一小块，后来慢慢变大了一点。",
+        "reason": "医生明确询问了白斑出现的时长以及是否有扩大情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第1轮 医生：请问您的主要不适部位在哪里？",
+        "reason": "医生虽然询问了部位，但未询问是否对称分布，也未全面排查其他部位（如面部、躯干）是否有类似皮损。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R003",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮 医生：除了白斑之外，您还有其他皮肤方面的不适或者相关的症状吗？ 患者：除了白斑，没有感觉到瘙痒或者疼痛。",
+        "reason": "医生明确询问了是否有瘙痒、疼痛等伴随症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第6轮 医生：请问你平时是否有暴露在强烈阳光下或者接触化学物质的情况？",
+        "reason": "医生询问了化学物质接触，但完全遗漏了询问白斑发生前局部是否有过外伤、烧伤或严重皮炎病史。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R005",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮 医生：您的家族中有人曾经出现过类似的皮肤变化或其他皮肤疾病吗？",
+        "reason": "医生询问了家族史，虽然未具体点名甲状腺疾病等，但涵盖了皮肤病家族史。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R006",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第7轮 医生：你是否尝试过使用过任何局部的药物或者治疗方法？效果如何？",
+        "reason": "医生仅泛泛询问了用药效果，未针对复方卡力孜然酊等特定药物询问疗效细节（如色素岛出现）。",
+        "confidence": 0.8
+      },
+      {
+        "rubric_id": "R007",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第7轮 医生：你是否尝试过使用过任何局部的药物或者治疗方法？效果如何？",
+        "reason": "医生未询问用药后是否出现红肿、水疱等过敏或刺激反应。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R008",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问精神压力、劳累、熬夜等诱发因素。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第6轮 医生：请问你平时是否有暴露在强烈阳光下或者接触化学物质的情况？",
+        "reason": "医生明确询问了日光曝晒和化学物质接触史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第8轮 医生：请问您之前是否进行过皮肤科的相关检查或确诊？是否有过相关的组织学或者影像学检查？",
+        "reason": "医生询问了检查史，但未具体提及伍德灯、皮肤镜或皮肤CT等白癜风关键辅助检查。",
+        "confidence": 0.9
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮和第2轮医生询问了部位、症状表现、持续时间及变化过程。",
+        "reason": "医生对主诉的部位和时间维度进行了清晰的采集。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第3轮询问边界及周围皮肤变化，第4轮询问伴随症状。",
+        "reason": "对皮损的形态特征（边界）和自觉症状进行了有效采集。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 1,
+        "evidence": "第2轮询问了白斑是否增加。",
+        "reason": "关注了疾病的进展情况，但未深入探究系统性受累的可能。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "第3轮询问边界和周围皮肤红肿情况，第6轮询问化学物质接触。",
+        "reason": "有一定的鉴别意识，但遗漏了外伤史等关键鉴别点。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 1,
+        "evidence": "第5轮询问了家族史。",
+        "reason": "覆盖了遗传风险，但未涉及患者自身的其他自身免疫病史。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "第7轮询问了用药史及效果。",
+        "reason": "询问了既往治疗，但未涉及药物副作用及过敏史。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 1,
+        "evidence": "第6轮询问了阳光暴露和化学物质接触。",
+        "reason": "覆盖了物理化学诱因，但缺失了精神心理因素的评估。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 1,
+        "evidence": "第8轮询问了既往检查情况。",
+        "reason": "询问了检查史，但缺乏对专科检查（如伍德灯）的针对性询问。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 4,
+      "evidence": "医生提问简洁明了，逻辑性强，与表达清晰型的患者配合良好。",
+      "reason": "医生的问诊节奏稳健，问题具有结构性，能够引导患者高效提供信息。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者回答非常详尽，如第1轮主动说明无痛痒感，第2轮描述了白斑从小变大的过程。",
+      "reason": "患者完全符合“表达清晰型”设定，提供的信息准确且具有逻辑性。"
+    },
+    "major_missed_items": [
+      "未询问白斑是否对称分布",
+      "未询问外伤、烧伤等诱发因素",
+      "未询问精神压力、熬夜等生活方式因素",
+      "未询问特定药物的副作用（如红肿、水疱）",
+      "未具体询问伍德灯或皮肤镜检查结果"
+    ],
+    "strengths": [
+      "主诉采集完整，涵盖了部位、时长和进展情况",
+      "对皮损的形态特征（边界、周围皮肤变化）询问细致",
+      "家族史和环境暴露因素（阳光、化学品）有所覆盖"
+    ],
+    "weaknesses": [
+      "鉴别诊断思路不够全面，遗漏了外伤史",
+      "用药史询问流于表面，未关注安全性评价",
+      "缺乏对白癜风特异性辅助检查的了解",
+      "忽视了精神心理因素这一重要诱因"
+    ],
+    "judge_confidence": 0.95
+  }
+}

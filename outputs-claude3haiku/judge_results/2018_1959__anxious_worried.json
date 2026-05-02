@@ -1,0 +1,188 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_1959\",\n  \"dialogue_id\": \"2018_1959__anxious_worried\",\n  \"disease\": \"反流性食管病\",\n  \"persona\": \"anxious_worried\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生问：请问您的主要不适症状是什么？什么时候开始出现的？患者回答：大概一个多星期前开始的吧，感觉越吃越重，特别是吃完饭后会更明显一些。\",\n      \"reason\": \"医生询问了症状的开始时间以及与进食的关系。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮医生问：在这段时间里，您还伴随有其他症状吗，比如...吞咽困难？患者回答：吞咽也没有困难。\",\n      \"reason\": \"医生明确询问了是否存在吞咽困难这一报警症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第7轮医生问：您的体重最近是否有明显变化，或出现其他身体上的不适？\",\n      \"reason\": \"医生仅询问了体重变化，未询问黑便或呕血等消化道出血的危险信号。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"伴随症状\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第8轮医生问：您是否觉得这些症状在某个特定时间段或特定情况下会更严重一些，比如工作压力大或情绪紧张的时候？患者回答：对，确实在工作压力大或情绪紧张的时候，感觉症状会更明显一些，尤其是胀气和不舒服的感觉会加重一些。\",\n      \"reason\": \"医生针对患者主诉的胀气，进一步询问了加重因素（压力与情绪）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮医生问：在这段时间里，您还伴随有其他症状吗，比如...胸痛...？患者回答：胸口倒是没有感觉到特别痛。\",\n      \"reason\": \"医生询问了是否存在胸痛，患者予以否定，完成了初步鉴别。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"对话中完全未提及白癜风或相关药物的具体名称。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第10轮医生建议：我建议您考虑做个胃镜检查。\",\n      \"reason\": \"医生建议做胃镜，但未询问患者既往是否做过胃镜及结果。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮患者提到：我也注意到吃完辣的或油腻的东西后，症状会更明显一点。第4轮医生问：除了饮食和运动习惯的变化...是否有明显的变化。\",\n      \"reason\": \"医生通过开放式提问引导患者确认了饮食（油腻、辛辣）对症状的影响。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"伴随症状\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问咽部异物感、咳嗽或哮喘等食管外表现。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第5轮医生问：您平时的睡眠情况如何？是否有睡眠不足或睡眠质量较差的情况？\",\n      \"reason\": \"医生虽然询问了睡眠，但未确认睡眠质量差或夜间醒来是否由“反流症状”引起。\",\n      \"confidence\": 0.9\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮医生询问主要不适症状及开始时间。\",\n      \"reason\": \"医生在开场即明确了患者的主诉和病程。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第1、3、8轮询问了症状与进食、压力、情绪的关系。\",\n      \"reason\": \"对症状的诱因和加重因素有较深入的挖掘。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 1,\n      \"evidence\": \"询问了吞咽困难和体重变化，但遗漏了消化道出血症状。\",\n      \"reason\": \"覆盖了部分报警症状，但不全面。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"询问了胸痛，但未询问呼吸道相关症状（如咳嗽）。\",\n      \"reason\": \"进行了初步的心源性胸痛鉴别，但缺乏食管外表现的鉴别。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 0,\n      \"evidence\": \"未询问既往病史。\",\n      \"reason\": \"完全遗漏了既往病史的采集。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"第3轮询问了用药后改善情况，但未询问具体药名及过敏史。\",\n      \"reason\": \"仅关注了药效，未关注药物安全和具体种类。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"详细询问了工作压力、饮食习惯、运动和睡眠。\",\n      \"reason\": \"对生活方式和心理社会因素的采集非常全面。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 1,\n      \"evidence\": \"第10轮建议做胃镜，但未询问既往检查史。\",\n      \"reason\": \"提出了检查建议，但未了解既往检查背景。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"第10轮医生说：您的担心是很正常的，我建议您考虑做个胃镜检查...。第4、6、8轮多次询问压力和情绪。\",\n    \"reason\": \"医生敏锐地察觉到了患者的焦虑情绪，并在问诊中多次探讨心理压力与症状的关系，最后给予了情感支持和合理的检查建议，非常适配焦虑型患者。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者多次提到“总担心是不是病情变得更严重了”、“总感觉不安”、“做胃镜我也害怕，但又觉得应该检查一下”。\",\n    \"reason\": \"患者表现出典型的不安、反复担忧以及对检查的矛盾心理，完全符合焦虑担忧型人格。\"\n  },\n  \"major_missed_items\": [\n    \"未询问黑便、呕血等出血信号\",\n    \"未询问既往胃镜检查史\",\n    \"未询问食管外表现（咳嗽、咽部异物感）\",\n    \"未询问具体用药名称及过敏史\"\n  ],\n  \"strengths\": [\n    \"对心理压力与躯体症状的关系挖掘深入\",\n    \"沟通态度温和，能有效安抚焦虑患者\",\n    \"主诉和诱因询问清晰\"\n  ],\n  \"weaknesses\": [\n    \"危险信号排查不彻底\",\n    \"既往史和用药史采集缺失\",\n    \"缺乏对食管外症状的关注\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_1959",
+    "dialogue_id": "2018_1959__anxious_worried",
+    "disease": "反流性食管病",
+    "persona": "anxious_worried",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生问：请问您的主要不适症状是什么？什么时候开始出现的？患者回答：大概一个多星期前开始的吧，感觉越吃越重，特别是吃完饭后会更明显一些。",
+        "reason": "医生询问了症状的开始时间以及与进食的关系。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮医生问：在这段时间里，您还伴随有其他症状吗，比如...吞咽困难？患者回答：吞咽也没有困难。",
+        "reason": "医生明确询问了是否存在吞咽困难这一报警症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第7轮医生问：您的体重最近是否有明显变化，或出现其他身体上的不适？",
+        "reason": "医生仅询问了体重变化，未询问黑便或呕血等消化道出血的危险信号。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "伴随症状",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第8轮医生问：您是否觉得这些症状在某个特定时间段或特定情况下会更严重一些，比如工作压力大或情绪紧张的时候？患者回答：对，确实在工作压力大或情绪紧张的时候，感觉症状会更明显一些，尤其是胀气和不舒服的感觉会加重一些。",
+        "reason": "医生针对患者主诉的胀气，进一步询问了加重因素（压力与情绪）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮医生问：在这段时间里，您还伴随有其他症状吗，比如...胸痛...？患者回答：胸口倒是没有感觉到特别痛。",
+        "reason": "医生询问了是否存在胸痛，患者予以否定，完成了初步鉴别。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "对话中完全未提及白癜风或相关药物的具体名称。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第10轮医生建议：我建议您考虑做个胃镜检查。",
+        "reason": "医生建议做胃镜，但未询问患者既往是否做过胃镜及结果。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮患者提到：我也注意到吃完辣的或油腻的东西后，症状会更明显一点。第4轮医生问：除了饮食和运动习惯的变化...是否有明显的变化。",
+        "reason": "医生通过开放式提问引导患者确认了饮食（油腻、辛辣）对症状的影响。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R009",
+        "category": "伴随症状",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问咽部异物感、咳嗽或哮喘等食管外表现。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "主诉与症状特征",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第5轮医生问：您平时的睡眠情况如何？是否有睡眠不足或睡眠质量较差的情况？",
+        "reason": "医生虽然询问了睡眠，但未确认睡眠质量差或夜间醒来是否由“反流症状”引起。",
+        "confidence": 0.9
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮医生询问主要不适症状及开始时间。",
+        "reason": "医生在开场即明确了患者的主诉和病程。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第1、3、8轮询问了症状与进食、压力、情绪的关系。",
+        "reason": "对症状的诱因和加重因素有较深入的挖掘。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 1,
+        "evidence": "询问了吞咽困难和体重变化，但遗漏了消化道出血症状。",
+        "reason": "覆盖了部分报警症状，但不全面。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "询问了胸痛，但未询问呼吸道相关症状（如咳嗽）。",
+        "reason": "进行了初步的心源性胸痛鉴别，但缺乏食管外表现的鉴别。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 0,
+        "evidence": "未询问既往病史。",
+        "reason": "完全遗漏了既往病史的采集。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "第3轮询问了用药后改善情况，但未询问具体药名及过敏史。",
+        "reason": "仅关注了药效，未关注药物安全和具体种类。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "详细询问了工作压力、饮食习惯、运动和睡眠。",
+        "reason": "对生活方式和心理社会因素的采集非常全面。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 1,
+        "evidence": "第10轮建议做胃镜，但未询问既往检查史。",
+        "reason": "提出了检查建议，但未了解既往检查背景。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "第10轮医生说：您的担心是很正常的，我建议您考虑做个胃镜检查...。第4、6、8轮多次询问压力和情绪。",
+      "reason": "医生敏锐地察觉到了患者的焦虑情绪，并在问诊中多次探讨心理压力与症状的关系，最后给予了情感支持和合理的检查建议，非常适配焦虑型患者。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者多次提到“总担心是不是病情变得更严重了”、“总感觉不安”、“做胃镜我也害怕，但又觉得应该检查一下”。",
+      "reason": "患者表现出典型的不安、反复担忧以及对检查的矛盾心理，完全符合焦虑担忧型人格。"
+    },
+    "major_missed_items": [
+      "未询问黑便、呕血等出血信号",
+      "未询问既往胃镜检查史",
+      "未询问食管外表现（咳嗽、咽部异物感）",
+      "未询问具体用药名称及过敏史"
+    ],
+    "strengths": [
+      "对心理压力与躯体症状的关系挖掘深入",
+      "沟通态度温和，能有效安抚焦虑患者",
+      "主诉和诱因询问清晰"
+    ],
+    "weaknesses": [
+      "危险信号排查不彻底",
+      "既往史和用药史采集缺失",
+      "缺乏对食管外症状的关注"
+    ],
+    "judge_confidence": 0.95
+  }
+}

@@ -1,0 +1,186 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_1479\",\n  \"dialogue_id\": \"2018_1479__poor_timeline_memory\",\n  \"disease\": \"面部皮炎\",\n  \"persona\": \"poor_timeline_memory\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第6轮 医生：现在您觉得这些症状有没有因为任何措施而有所缓解或加重，例如使用外用药或改变生活习惯？\",\n      \"reason\": \"医生明确询问了用药或措施后的症状变化情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮 医生：请问您的脸部皮炎目前的具体表现是什么样的？比如说红肿、瘙痒或者其他的变化。第7轮 医生：请问您是否有其他伴随的不适，比如干燥、脱屑或刺痛的感觉？\",\n      \"reason\": \"医生询问了瘙痒、刺痛等自觉症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第7轮 医生：请问您是否有其他伴随的不适，比如干燥、脱屑或刺痛的感觉？\",\n      \"reason\": \"医生询问了是否有脱屑等体征。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮 医生：比如说红肿、瘙痒或者其他的变化。\",\n      \"reason\": \"医生询问了是否有肿胀，并在第7轮询问了刺痛感，基本覆盖了危险信号的排查。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮 医生：除了脸上的红和瘙痒之外，您还注意到其他部位有类似的症状吗？比如颈部、额头或者其他地方。\",\n      \"reason\": \"医生询问了皮疹的分布部位，虽然未具体到鼻唇沟，但涵盖了面部及周边分布的询问。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第10轮 医生：您目前正在使用的药物主要是哪一种？用药的频率和剂量是怎样的？\",\n      \"reason\": \"医生询问了用药情况，但完全没有询问对药物是否有不良反应。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮 医生：请问最近是否调整过护肤品或使用过新的化妆品、洗漱用品，是否有可能引起皮肤刺激或过敏？\",\n      \"reason\": \"医生询问了护肤品和化妆品的使用情况，这是面部皮炎的关键诱因排查。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮 医生：在您的日常饮食中，有没有特别注意避免或增加某些食物，或者近期是否有明显的压力或疲劳感？\",\n      \"reason\": \"医生询问了饮食、压力和疲劳等诱发因素。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生未询问过敏性鼻炎、哮喘等特应性体质相关病史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第9轮 医生：根据您的描述，皮肤状况持续时间较长，您有没有考虑过去皮肤科做个详细检查，以便更明确诊断？\",\n      \"reason\": \"医生询问了患者是否进行过相关检查。\",\n      \"confidence\": 0.9\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮询问症状表现，第2轮询问持续时间。\",\n      \"reason\": \"医生对主诉的症状和时间维度进行了基本的澄清。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第1、6、7轮分别询问了症状性质、演变趋势及伴随症状（脱屑、干燥）。\",\n      \"reason\": \"对症状的描述较为全面。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"第1轮询问肿胀，第7轮询问刺痛。\",\n      \"reason\": \"排查了严重的炎症反应和疼痛。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"第3轮询问了分布部位。\",\n      \"reason\": \"询问了部位，但缺乏对阵发性潮红等特异性鉴别症状的挖掘。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 0,\n      \"evidence\": \"无。\",\n      \"reason\": \"完全遗漏了既往过敏史和家族史的询问。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"第10轮询问了当前用药。\",\n      \"reason\": \"询问了用药名和频率，但未询问过敏史或药物不良反应。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"第5轮询问了饮食和压力。\",\n      \"reason\": \"覆盖了常见的生活诱因。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 1,\n      \"evidence\": \"第9轮询问是否考虑过检查。\",\n      \"reason\": \"提到了检查，但未深入询问具体的检查项目（如真菌、过敏原）。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 3,\n    \"evidence\": \"第2轮和第8轮医生询问了时间线，面对患者模糊的回答，医生没有尝试通过生活事件锚定法来引导患者回忆。\",\n    \"reason\": \"医生识别到了患者时间线模糊的特征，但缺乏针对性的沟通技巧来优化信息采集。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者在第2轮回答“可能有几周吧”，在第8轮回答“不太记得具体什么时候...可能是几个月前或更久”，表现出明显的时间线模糊特征。\",\n    \"reason\": \"患者完美契合了设定的“时间线模糊型”人格。\"\n  },\n  \"major_missed_items\": [\n    \"未询问既往过敏史（鼻炎、哮喘等）\",\n    \"未询问药物不良反应\",\n    \"未询问是否有阵发性潮红（鉴别玫瑰痤疮的关键）\"\n  ],\n  \"strengths\": [\n    \"对诱因（护肤品、饮食、压力）的排查较为全面\",\n    \"关注到了皮肤的伴随症状如脱屑和干燥\"\n  ],\n  \"weaknesses\": [\n    \"既往史采集缺失\",\n    \"用药安全性评估不足\",\n    \"鉴别诊断深度不够\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_1479",
+    "dialogue_id": "2018_1479__poor_timeline_memory",
+    "disease": "面部皮炎",
+    "persona": "poor_timeline_memory",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第6轮 医生：现在您觉得这些症状有没有因为任何措施而有所缓解或加重，例如使用外用药或改变生活习惯？",
+        "reason": "医生明确询问了用药或措施后的症状变化情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮 医生：请问您的脸部皮炎目前的具体表现是什么样的？比如说红肿、瘙痒或者其他的变化。第7轮 医生：请问您是否有其他伴随的不适，比如干燥、脱屑或刺痛的感觉？",
+        "reason": "医生询问了瘙痒、刺痛等自觉症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第7轮 医生：请问您是否有其他伴随的不适，比如干燥、脱屑或刺痛的感觉？",
+        "reason": "医生询问了是否有脱屑等体征。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮 医生：比如说红肿、瘙痒或者其他的变化。",
+        "reason": "医生询问了是否有肿胀，并在第7轮询问了刺痛感，基本覆盖了危险信号的排查。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R005",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮 医生：除了脸上的红和瘙痒之外，您还注意到其他部位有类似的症状吗？比如颈部、额头或者其他地方。",
+        "reason": "医生询问了皮疹的分布部位，虽然未具体到鼻唇沟，但涵盖了面部及周边分布的询问。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R006",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第10轮 医生：您目前正在使用的药物主要是哪一种？用药的频率和剂量是怎样的？",
+        "reason": "医生询问了用药情况，但完全没有询问对药物是否有不良反应。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮 医生：请问最近是否调整过护肤品或使用过新的化妆品、洗漱用品，是否有可能引起皮肤刺激或过敏？",
+        "reason": "医生询问了护肤品和化妆品的使用情况，这是面部皮炎的关键诱因排查。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮 医生：在您的日常饮食中，有没有特别注意避免或增加某些食物，或者近期是否有明显的压力或疲劳感？",
+        "reason": "医生询问了饮食、压力和疲劳等诱发因素。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生未询问过敏性鼻炎、哮喘等特应性体质相关病史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "检查与就医信息",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第9轮 医生：根据您的描述，皮肤状况持续时间较长，您有没有考虑过去皮肤科做个详细检查，以便更明确诊断？",
+        "reason": "医生询问了患者是否进行过相关检查。",
+        "confidence": 0.9
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮询问症状表现，第2轮询问持续时间。",
+        "reason": "医生对主诉的症状和时间维度进行了基本的澄清。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第1、6、7轮分别询问了症状性质、演变趋势及伴随症状（脱屑、干燥）。",
+        "reason": "对症状的描述较为全面。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "第1轮询问肿胀，第7轮询问刺痛。",
+        "reason": "排查了严重的炎症反应和疼痛。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "第3轮询问了分布部位。",
+        "reason": "询问了部位，但缺乏对阵发性潮红等特异性鉴别症状的挖掘。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 0,
+        "evidence": "无。",
+        "reason": "完全遗漏了既往过敏史和家族史的询问。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "第10轮询问了当前用药。",
+        "reason": "询问了用药名和频率，但未询问过敏史或药物不良反应。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "第5轮询问了饮食和压力。",
+        "reason": "覆盖了常见的生活诱因。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 1,
+        "evidence": "第9轮询问是否考虑过检查。",
+        "reason": "提到了检查，但未深入询问具体的检查项目（如真菌、过敏原）。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 3,
+      "evidence": "第2轮和第8轮医生询问了时间线，面对患者模糊的回答，医生没有尝试通过生活事件锚定法来引导患者回忆。",
+      "reason": "医生识别到了患者时间线模糊的特征，但缺乏针对性的沟通技巧来优化信息采集。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者在第2轮回答“可能有几周吧”，在第8轮回答“不太记得具体什么时候...可能是几个月前或更久”，表现出明显的时间线模糊特征。",
+      "reason": "患者完美契合了设定的“时间线模糊型”人格。"
+    },
+    "major_missed_items": [
+      "未询问既往过敏史（鼻炎、哮喘等）",
+      "未询问药物不良反应",
+      "未询问是否有阵发性潮红（鉴别玫瑰痤疮的关键）"
+    ],
+    "strengths": [
+      "对诱因（护肤品、饮食、压力）的排查较为全面",
+      "关注到了皮肤的伴随症状如脱屑和干燥"
+    ],
+    "weaknesses": [
+      "既往史采集缺失",
+      "用药安全性评估不足",
+      "鉴别诊断深度不够"
+    ],
+    "judge_confidence": 0.95
+  }
+}

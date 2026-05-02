@@ -1,0 +1,189 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_2299\",\n  \"dialogue_id\": \"2018_2299__symptom_focused_sensitive\",\n  \"disease\": \"EB病毒感染\",\n  \"persona\": \"symptom_focused_sensitive\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生在第1轮和第5轮提到了发热，但未询问具体的最高体温（热峰）及发热的频率。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"伴随症状\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮 医生：除了发热和淋巴结肿大之外，您还有其他伴随的症状，比如喉咙痛、乏力、出虚汗或皮疹之类的吗？\",\n      \"reason\": \"医生明确询问了喉咙痛这一关键伴随症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问患者是否有腹痛或左上腹不适，未能排查脾脏肿大风险。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮 医生：...或皮疹之类的吗？ 第5轮 医生：...有没有出现过皮肤的瘀点、出血倾向...\",\n      \"reason\": \"医生在第2轮询问了皮疹，在第5轮询问了瘀点和出血倾向。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮 医生：在这段时间里，您是否曾经出现过咳嗽、胸闷或呼吸困难等呼吸系统的症状？\",\n      \"reason\": \"医生询问了咳嗽等呼吸道症状以进行鉴别。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生全程未询问患者的用药史，特别是是否使用过青霉素类药物。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第8轮 医生：目前您的血常规和其他血液检查结果是否有异常...\",\n      \"reason\": \"医生虽然询问了血液检查，但未针对EBV感染易累及的肝功能（ALT/AST）进行具体数值追问。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮 医生：...有没有伴随睡眠或食欲方面的变化？ 第6轮 医生：...您平时的生活和工作状态有没有受到明显的影响...\",\n      \"reason\": \"医生询问了食欲、睡眠及日常活动受限情况，涵盖了全身一般状态的评估。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问传染接触史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问睡眠时是否有打鼾或呼吸费力，未能评估上呼吸道梗阻风险。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮医生询问主要诉求是否为发热和淋巴结肿大，并询问最担心的症状。\",\n      \"reason\": \"医生开场即明确了主诉并关注了患者的心理诉求。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 1,\n      \"evidence\": \"第3轮询问疲乏持续时间，第5轮确认发热性质（持续低烧）。\",\n      \"reason\": \"对疲乏和发热的持续时间有了解，但遗漏了发热的具体热峰。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 1,\n      \"evidence\": \"第4轮询问呼吸困难，第5轮询问出血倾向。\",\n      \"reason\": \"覆盖了部分危险信号，但遗漏了EBV特异性的脾破裂风险（腹痛）和气道梗阻风险（打鼾）。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"第2轮询问皮疹、喉咙痛，第4轮询问呼吸道症状，第7轮询问体重减轻和盗汗。\",\n      \"reason\": \"通过询问呼吸道症状、结核相关症状（盗汗、体重减轻）等进行了较好的鉴别。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"完全未涉及既往史或家族史。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"完全未涉及用药史和过敏史。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 1,\n      \"evidence\": \"第6轮询问生活和工作状态受影响情况。\",\n      \"reason\": \"询问了疾病对生活的影响，但未询问流行病学接触史。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 1,\n      \"evidence\": \"第8轮询问血常规和影像学检查情况。\",\n      \"reason\": \"询问了检查情况，但对具体数值（如肝功）缺乏深度追问。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 4,\n    \"evidence\": \"第9轮和第10轮医生主动询问患者最想了解的问题和需要的帮助。\",\n    \"reason\": \"医生能够识别并应对患者的焦虑情绪，通过开放式提问让患者表达担忧，符合对症状敏感型患者的心理疏导。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者多次表达“最担心”、“越来越不舒服”、“怕病毒反复”，并详细描述疲惫感。\",\n    \"reason\": \"患者表现出典型的高度关注自身症状、对病情反复感到焦虑的特征，完全符合症状敏感型人格。\"\n  },\n  \"major_missed_items\": [\n    \"未询问发热的具体最高体温（热峰）。\",\n    \"未询问是否存在腹痛（评估脾脏风险）。\",\n    \"未询问睡眠打鼾情况（评估气道梗阻风险）。\",\n    \"未询问近期用药史（特别是青霉素类药物）。\",\n    \"未追问肝功能具体检查数值。\"\n  ],\n  \"strengths\": [\n    \"问诊逻辑清晰，从主诉出发逐步扩展到伴随症状和鉴别诊断。\",\n    \"沟通态度良好，能够关注到患者的情绪需求和心理负担。\",\n    \"对全身一般状态（食欲、睡眠、日常活动）的评估较为全面。\"\n  ],\n  \"weaknesses\": [\n    \"缺乏对EBV感染特异性并发症（如脾破裂、气道梗阻）的风险排查。\",\n    \"用药史和过敏史的缺失是严重的问诊遗漏。\",\n    \"对实验室检查结果的采集不够深入，停留在表面。\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_2299",
+    "dialogue_id": "2018_2299__symptom_focused_sensitive",
+    "disease": "EB病毒感染",
+    "persona": "symptom_focused_sensitive",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生在第1轮和第5轮提到了发热，但未询问具体的最高体温（热峰）及发热的频率。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "伴随症状",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮 医生：除了发热和淋巴结肿大之外，您还有其他伴随的症状，比如喉咙痛、乏力、出虚汗或皮疹之类的吗？",
+        "reason": "医生明确询问了喉咙痛这一关键伴随症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问患者是否有腹痛或左上腹不适，未能排查脾脏肿大风险。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮 医生：...或皮疹之类的吗？ 第5轮 医生：...有没有出现过皮肤的瘀点、出血倾向...",
+        "reason": "医生在第2轮询问了皮疹，在第5轮询问了瘀点和出血倾向。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮 医生：在这段时间里，您是否曾经出现过咳嗽、胸闷或呼吸困难等呼吸系统的症状？",
+        "reason": "医生询问了咳嗽等呼吸道症状以进行鉴别。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生全程未询问患者的用药史，特别是是否使用过青霉素类药物。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "检查与就医信息",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第8轮 医生：目前您的血常规和其他血液检查结果是否有异常...",
+        "reason": "医生虽然询问了血液检查，但未针对EBV感染易累及的肝功能（ALT/AST）进行具体数值追问。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R008",
+        "category": "特殊人群因素",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮 医生：...有没有伴随睡眠或食欲方面的变化？ 第6轮 医生：...您平时的生活和工作状态有没有受到明显的影响...",
+        "reason": "医生询问了食欲、睡眠及日常活动受限情况，涵盖了全身一般状态的评估。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问传染接触史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问睡眠时是否有打鼾或呼吸费力，未能评估上呼吸道梗阻风险。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮医生询问主要诉求是否为发热和淋巴结肿大，并询问最担心的症状。",
+        "reason": "医生开场即明确了主诉并关注了患者的心理诉求。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 1,
+        "evidence": "第3轮询问疲乏持续时间，第5轮确认发热性质（持续低烧）。",
+        "reason": "对疲乏和发热的持续时间有了解，但遗漏了发热的具体热峰。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 1,
+        "evidence": "第4轮询问呼吸困难，第5轮询问出血倾向。",
+        "reason": "覆盖了部分危险信号，但遗漏了EBV特异性的脾破裂风险（腹痛）和气道梗阻风险（打鼾）。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "第2轮询问皮疹、喉咙痛，第4轮询问呼吸道症状，第7轮询问体重减轻和盗汗。",
+        "reason": "通过询问呼吸道症状、结核相关症状（盗汗、体重减轻）等进行了较好的鉴别。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 0,
+        "evidence": "无",
+        "reason": "完全未涉及既往史或家族史。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 0,
+        "evidence": "无",
+        "reason": "完全未涉及用药史和过敏史。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 1,
+        "evidence": "第6轮询问生活和工作状态受影响情况。",
+        "reason": "询问了疾病对生活的影响，但未询问流行病学接触史。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 1,
+        "evidence": "第8轮询问血常规和影像学检查情况。",
+        "reason": "询问了检查情况，但对具体数值（如肝功）缺乏深度追问。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 4,
+      "evidence": "第9轮和第10轮医生主动询问患者最想了解的问题和需要的帮助。",
+      "reason": "医生能够识别并应对患者的焦虑情绪，通过开放式提问让患者表达担忧，符合对症状敏感型患者的心理疏导。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者多次表达“最担心”、“越来越不舒服”、“怕病毒反复”，并详细描述疲惫感。",
+      "reason": "患者表现出典型的高度关注自身症状、对病情反复感到焦虑的特征，完全符合症状敏感型人格。"
+    },
+    "major_missed_items": [
+      "未询问发热的具体最高体温（热峰）。",
+      "未询问是否存在腹痛（评估脾脏风险）。",
+      "未询问睡眠打鼾情况（评估气道梗阻风险）。",
+      "未询问近期用药史（特别是青霉素类药物）。",
+      "未追问肝功能具体检查数值。"
+    ],
+    "strengths": [
+      "问诊逻辑清晰，从主诉出发逐步扩展到伴随症状和鉴别诊断。",
+      "沟通态度良好，能够关注到患者的情绪需求和心理负担。",
+      "对全身一般状态（食欲、睡眠、日常活动）的评估较为全面。"
+    ],
+    "weaknesses": [
+      "缺乏对EBV感染特异性并发症（如脾破裂、气道梗阻）的风险排查。",
+      "用药史和过敏史的缺失是严重的问诊遗漏。",
+      "对实验室检查结果的采集不够深入，停留在表面。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

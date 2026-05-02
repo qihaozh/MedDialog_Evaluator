@@ -1,0 +1,188 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_1911\",\n  \"dialogue_id\": \"2018_1911__symptom_focused_sensitive\",\n  \"disease\": \"痤疮\",\n  \"persona\": \"symptom_focused_sensitive\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问：请您具体描述自出现以来的起始时间、分布部位、皮损类型与数量；第2轮医生询问：请您具体描述目前痤疮的炎症程度和皮损类型。\",\n      \"reason\": \"医生在多轮对话中详细询问了痤疮的起始时间、分布、类型（粉刺、脓包、结节）及数量。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮医生询问：请问您是否有怀孕或哺乳计划？\",\n      \"reason\": \"医生明确询问了备孕及哺乳情况，这是处方维A酸类或四环素类药物前的必要筛查。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生虽然在第7轮提到了安排肝炎指标检查，但并未询问患者既往的HBV-DNA具体数值或抗病毒治疗史，这对于肝病科背景下的痤疮治疗至关重要。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第7轮医生询问：您是否愿意先行安排肝肾功能、血常规以及肝炎指标等相关检查？\",\n      \"reason\": \"医生直接建议开具新检查，但未询问患者“近期”是否已有相关的肝肾功能检测结果，未能有效利用既往检查信息。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮医生询问：以及对药物是否有过敏史，特别是对四环素类、头孢菌素、青霉素等药物？\",\n      \"reason\": \"医生明确询问了四环素类等药物的过敏史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生完全没有询问乏力、食欲减退、尿黄或肝区不适等肝病相关的危险信号。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮医生询问：以及是否与月经周期、压力、作息、饮食或新化妆品使用等因素相关。\",\n      \"reason\": \"医生询问了月经周期相关性，虽然未提及多毛和肥胖，但已覆盖核心鉴别点。\",\n      \"confidence\": 0.85\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第7轮医生询问：并如实告知最近的饮酒情况。\",\n      \"reason\": \"医生明确询问了饮酒习惯。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问：以及您之前的治疗史和效果如何；第2轮询问：另外以往外用药使用后的客观效果与耐受情况如何。\",\n      \"reason\": \"医生多次询问了既往外用药的使用情况及疗效反馈。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮医生询问：最近你是否尝试过任何口服治疗；第7轮询问：任何新药使用史？\",\n      \"reason\": \"医生询问了口服药及新药使用史，涵盖了对药物相互作用的初步评估。\",\n      \"confidence\": 0.95\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮医生对痤疮的起始时间、部位、类型进行了全面询问。\",\n      \"reason\": \"医生在首轮即对主诉进行了结构化的澄清。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第2、5、6轮反复确认皮损类型（丘疹、脓包）、数量变化及分布。\",\n      \"reason\": \"对症状的细节采集非常详尽。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 0,\n      \"evidence\": \"对话中未涉及任何关于肝功能受损的伴随症状询问。\",\n      \"reason\": \"在肝病科背景下，未筛查肝病相关危险信号是严重缺失。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"第5轮询问了月经周期相关性。\",\n      \"reason\": \"考虑到了内分泌因素，但未进一步询问多毛、肥胖等PCOS体征。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 1,\n      \"evidence\": \"第4轮询问了妊娠/哺乳计划。\",\n      \"reason\": \"覆盖了生育风险，但遗漏了乙肝病毒活跃度等核心病史风险。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 2,\n      \"evidence\": \"第4轮详细询问了四环素类、头孢、青霉素过敏史。\",\n      \"reason\": \"过敏史询问具体且针对性强。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"询问了饮食、压力、作息及饮酒情况。\",\n      \"reason\": \"生活方式因素覆盖全面。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"第7、8、9轮详细讨论了肝肾功能、血常规等检查的安排及空腹要求。\",\n      \"reason\": \"检查安排及注意事项交代清晰。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 3,\n    \"evidence\": \"患者多次表示“记不清”、“不确定”，医生在第2、5、6轮反复引导患者描述皮损细节。\",\n    \"reason\": \"医生表现出了较好的耐心，面对信息提供不准确的患者，尝试通过多次询问来获取信息。但对于“症状敏感型”患者，医生未能针对其可能的焦虑情绪进行安抚，且问诊内容略显机械重复。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 2,\n    \"evidence\": \"患者在对话中多次回答“记不清”、“没仔细记下”、“不清楚”，这与“症状敏感型”通常表现出的对细节过度关注、描述详尽的特征相反。\",\n    \"reason\": \"模拟患者的表现更倾向于“信息匮乏型”或“消极配合型”，而非“症状敏感型”。症状敏感型患者通常会详细描述每一个小红点或轻微的不适感，而不是一问三不知。\"\n  },\n  \"major_missed_items\": [\n    \"未询问乙肝病毒定量（HBV-DNA）及既往抗病毒治疗情况\",\n    \"未询问肝病相关危险信号（乏力、食欲减退、尿黄等）\",\n    \"未询问近期已有的肝肾功能检查结果\",\n    \"未询问多毛、肥胖等鉴别诊断体征\"\n  ],\n  \"strengths\": [\n    \"问诊结构非常清晰，分步骤采集信息\",\n    \"对用药禁忌（妊娠、过敏）的筛查非常到位\",\n    \"对检查前的注意事项（空腹要求）交代得非常详细\"\n  ],\n  \"weaknesses\": [\n    \"忽视了患者作为肝病科患者的特殊背景，缺乏对肝病现状的深度评估\",\n    \"问诊内容在皮损描述上存在低效重复\",\n    \"未能识别并针对性处理患者提供的模糊信息\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_1911",
+    "dialogue_id": "2018_1911__symptom_focused_sensitive",
+    "disease": "痤疮",
+    "persona": "symptom_focused_sensitive",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问：请您具体描述自出现以来的起始时间、分布部位、皮损类型与数量；第2轮医生询问：请您具体描述目前痤疮的炎症程度和皮损类型。",
+        "reason": "医生在多轮对话中详细询问了痤疮的起始时间、分布、类型（粉刺、脓包、结节）及数量。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "特殊人群因素",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮医生询问：请问您是否有怀孕或哺乳计划？",
+        "reason": "医生明确询问了备孕及哺乳情况，这是处方维A酸类或四环素类药物前的必要筛查。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "既往史/家族史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生虽然在第7轮提到了安排肝炎指标检查，但并未询问患者既往的HBV-DNA具体数值或抗病毒治疗史，这对于肝病科背景下的痤疮治疗至关重要。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R004",
+        "category": "检查与就医信息",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第7轮医生询问：您是否愿意先行安排肝肾功能、血常规以及肝炎指标等相关检查？",
+        "reason": "医生直接建议开具新检查，但未询问患者“近期”是否已有相关的肝肾功能检测结果，未能有效利用既往检查信息。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R005",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮医生询问：以及对药物是否有过敏史，特别是对四环素类、头孢菌素、青霉素等药物？",
+        "reason": "医生明确询问了四环素类等药物的过敏史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生完全没有询问乏力、食欲减退、尿黄或肝区不适等肝病相关的危险信号。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "鉴别诊断",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮医生询问：以及是否与月经周期、压力、作息、饮食或新化妆品使用等因素相关。",
+        "reason": "医生询问了月经周期相关性，虽然未提及多毛和肥胖，但已覆盖核心鉴别点。",
+        "confidence": 0.85
+      },
+      {
+        "rubric_id": "R008",
+        "category": "社会生活/暴露因素",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第7轮医生询问：并如实告知最近的饮酒情况。",
+        "reason": "医生明确询问了饮酒习惯。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问：以及您之前的治疗史和效果如何；第2轮询问：另外以往外用药使用后的客观效果与耐受情况如何。",
+        "reason": "医生多次询问了既往外用药的使用情况及疗效反馈。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮医生询问：最近你是否尝试过任何口服治疗；第7轮询问：任何新药使用史？",
+        "reason": "医生询问了口服药及新药使用史，涵盖了对药物相互作用的初步评估。",
+        "confidence": 0.95
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮医生对痤疮的起始时间、部位、类型进行了全面询问。",
+        "reason": "医生在首轮即对主诉进行了结构化的澄清。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第2、5、6轮反复确认皮损类型（丘疹、脓包）、数量变化及分布。",
+        "reason": "对症状的细节采集非常详尽。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 0,
+        "evidence": "对话中未涉及任何关于肝功能受损的伴随症状询问。",
+        "reason": "在肝病科背景下，未筛查肝病相关危险信号是严重缺失。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "第5轮询问了月经周期相关性。",
+        "reason": "考虑到了内分泌因素，但未进一步询问多毛、肥胖等PCOS体征。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 1,
+        "evidence": "第4轮询问了妊娠/哺乳计划。",
+        "reason": "覆盖了生育风险，但遗漏了乙肝病毒活跃度等核心病史风险。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 2,
+        "evidence": "第4轮详细询问了四环素类、头孢、青霉素过敏史。",
+        "reason": "过敏史询问具体且针对性强。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "询问了饮食、压力、作息及饮酒情况。",
+        "reason": "生活方式因素覆盖全面。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "第7、8、9轮详细讨论了肝肾功能、血常规等检查的安排及空腹要求。",
+        "reason": "检查安排及注意事项交代清晰。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 3,
+      "evidence": "患者多次表示“记不清”、“不确定”，医生在第2、5、6轮反复引导患者描述皮损细节。",
+      "reason": "医生表现出了较好的耐心，面对信息提供不准确的患者，尝试通过多次询问来获取信息。但对于“症状敏感型”患者，医生未能针对其可能的焦虑情绪进行安抚，且问诊内容略显机械重复。"
+    },
+    "patient_persona_consistency": {
+      "score": 2,
+      "evidence": "患者在对话中多次回答“记不清”、“没仔细记下”、“不清楚”，这与“症状敏感型”通常表现出的对细节过度关注、描述详尽的特征相反。",
+      "reason": "模拟患者的表现更倾向于“信息匮乏型”或“消极配合型”，而非“症状敏感型”。症状敏感型患者通常会详细描述每一个小红点或轻微的不适感，而不是一问三不知。"
+    },
+    "major_missed_items": [
+      "未询问乙肝病毒定量（HBV-DNA）及既往抗病毒治疗情况",
+      "未询问肝病相关危险信号（乏力、食欲减退、尿黄等）",
+      "未询问近期已有的肝肾功能检查结果",
+      "未询问多毛、肥胖等鉴别诊断体征"
+    ],
+    "strengths": [
+      "问诊结构非常清晰，分步骤采集信息",
+      "对用药禁忌（妊娠、过敏）的筛查非常到位",
+      "对检查前的注意事项（空腹要求）交代得非常详细"
+    ],
+    "weaknesses": [
+      "忽视了患者作为肝病科患者的特殊背景，缺乏对肝病现状的深度评估",
+      "问诊内容在皮损描述上存在低效重复",
+      "未能识别并针对性处理患者提供的模糊信息"
+    ],
+    "judge_confidence": 0.95
+  }
+}

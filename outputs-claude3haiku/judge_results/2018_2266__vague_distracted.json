@@ -1,0 +1,188 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_2266\",\n  \"dialogue_id\": \"2018_2266__vague_distracted\",\n  \"disease\": \"荨麻疹\",\n  \"persona\": \"vague_distracted\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问皮疹单次发作是否在24小时内消退，这是诊断荨麻疹的核心特征。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮 医生：请问您的荨麻疹主要是从什么时候开始出现的？患者：我大概是在两周前开始...\",\n      \"reason\": \"医生询问了起病时间，明确了总病程为两周。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮 医生：这些发疹伴随其他不适吗，比如肿胀、呼吸困难或喉咙异物感？\",\n      \"reason\": \"医生明确询问了是否伴有肿胀，涵盖了血管性水肿的筛查。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮询问了呼吸困难；第5轮询问了胃肠不适。\",\n      \"reason\": \"医生全面覆盖了呼吸系统和消化系统的全身症状筛查。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮 医生：这些包块通常在哪里出现？是全身性，还是局限在某个部位？\",\n      \"reason\": \"医生询问了皮疹的分布情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第4轮 医生：...之前也没有过敏史？\",\n      \"reason\": \"医生仅泛泛询问了过敏史，未针对性询问过敏性鼻炎、哮喘或特应性皮炎等特应性体质病史。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮 医生：请问您是否近期接触过某些新食物、药物，或者有过其他可能引发过敏的经历？\",\n      \"reason\": \"医生明确询问了近期新药使用史及过敏史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第9轮 医生：这些皮疹或者瘙痒的感觉会在特定的时间或环境下变得更明显吗，比如暴露在某些物质、温度变化或压力大时？\",\n      \"reason\": \"医生询问了温度变化、压力等物理诱发因素。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问患者是否进行过相关实验室检查。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问高血压、糖尿病等基础病史，也未提及复方甘草酸苷的使用。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮询问发病时间，第2轮询问部位。\",\n      \"reason\": \"医生对主诉的起病时间和部位进行了明确澄清。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 1,\n      \"evidence\": \"询问了瘙痒、发热感、加重时间，但遗漏了皮疹是否在24小时内消退这一关键特征。\",\n      \"reason\": \"对症状的描述性特征采集不全。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"第3轮和第5轮分别排除了呼吸道和消化道症状。\",\n      \"reason\": \"危险信号筛查非常全面。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"询问了分布和诱因，但未深入询问皮疹形态（如风团）或特应性病史。\",\n      \"reason\": \"鉴别诊断的深度略显不足。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 1,\n      \"evidence\": \"询问了过敏史，但未询问基础疾病史。\",\n      \"reason\": \"仅覆盖了过敏风险，未覆盖用药禁忌相关的基础病风险。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 2,\n      \"evidence\": \"第4轮明确询问了新药使用和过敏史。\",\n      \"reason\": \"用药史和过敏史询问清晰。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"第6轮询问环境变化，第9轮询问物理诱因。\",\n      \"reason\": \"对生活环境和物理诱因的采集较为详尽。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 0,\n      \"evidence\": \"对话中未提及任何既往检查。\",\n      \"reason\": \"完全遗漏了对既往检查信息的采集。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 4,\n    \"evidence\": \"第7轮医生针对患者提到的“新家具”进行了追问，试图确认诱因。\",\n    \"reason\": \"医生能够捕捉到轻度跑题患者提供的琐碎信息（新家具）并将其引回临床逻辑，表现出较好的引导能力。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 4,\n    \"evidence\": \"患者在第6轮提到了新家具但又不确定，在第9轮提到了洗澡、穿衣、压力等多个因素。\",\n    \"reason\": \"患者表现出了轻微的分心和提供非核心信息的特征，符合“轻度跑题分心型”的设定。\"\n  },\n  \"major_missed_items\": [\n    \"皮疹是否在24小时内消退（R001）\",\n    \"既往检查信息（R009）\",\n    \"基础疾病史（高血压、糖尿病等）（R010）\",\n    \"特应性体质病史（R006）\"\n  ],\n  \"strengths\": [\n    \"危险信号筛查全面（呼吸、消化系统均有覆盖）\",\n    \"对物理诱因和环境因素的询问较为细致\",\n    \"沟通引导能力较强，能有效应对分心型患者\"\n  ],\n  \"weaknesses\": [\n    \"遗漏了荨麻疹诊断最关键的症状特征（24小时消退）\",\n    \"缺乏对既往检查结果的了解\",\n    \"未进行用药前的基础病风险评估\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_2266",
+    "dialogue_id": "2018_2266__vague_distracted",
+    "disease": "荨麻疹",
+    "persona": "vague_distracted",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问皮疹单次发作是否在24小时内消退，这是诊断荨麻疹的核心特征。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮 医生：请问您的荨麻疹主要是从什么时候开始出现的？患者：我大概是在两周前开始...",
+        "reason": "医生询问了起病时间，明确了总病程为两周。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮 医生：这些发疹伴随其他不适吗，比如肿胀、呼吸困难或喉咙异物感？",
+        "reason": "医生明确询问了是否伴有肿胀，涵盖了血管性水肿的筛查。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮询问了呼吸困难；第5轮询问了胃肠不适。",
+        "reason": "医生全面覆盖了呼吸系统和消化系统的全身症状筛查。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮 医生：这些包块通常在哪里出现？是全身性，还是局限在某个部位？",
+        "reason": "医生询问了皮疹的分布情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "既往史/家族史",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第4轮 医生：...之前也没有过敏史？",
+        "reason": "医生仅泛泛询问了过敏史，未针对性询问过敏性鼻炎、哮喘或特应性皮炎等特应性体质病史。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R007",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮 医生：请问您是否近期接触过某些新食物、药物，或者有过其他可能引发过敏的经历？",
+        "reason": "医生明确询问了近期新药使用史及过敏史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "社会生活/暴露因素",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第9轮 医生：这些皮疹或者瘙痒的感觉会在特定的时间或环境下变得更明显吗，比如暴露在某些物质、温度变化或压力大时？",
+        "reason": "医生询问了温度变化、压力等物理诱发因素。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "检查与就医信息",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问患者是否进行过相关实验室检查。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "特殊人群因素",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问高血压、糖尿病等基础病史，也未提及复方甘草酸苷的使用。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮询问发病时间，第2轮询问部位。",
+        "reason": "医生对主诉的起病时间和部位进行了明确澄清。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 1,
+        "evidence": "询问了瘙痒、发热感、加重时间，但遗漏了皮疹是否在24小时内消退这一关键特征。",
+        "reason": "对症状的描述性特征采集不全。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "第3轮和第5轮分别排除了呼吸道和消化道症状。",
+        "reason": "危险信号筛查非常全面。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "询问了分布和诱因，但未深入询问皮疹形态（如风团）或特应性病史。",
+        "reason": "鉴别诊断的深度略显不足。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 1,
+        "evidence": "询问了过敏史，但未询问基础疾病史。",
+        "reason": "仅覆盖了过敏风险，未覆盖用药禁忌相关的基础病风险。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 2,
+        "evidence": "第4轮明确询问了新药使用和过敏史。",
+        "reason": "用药史和过敏史询问清晰。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "第6轮询问环境变化，第9轮询问物理诱因。",
+        "reason": "对生活环境和物理诱因的采集较为详尽。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 0,
+        "evidence": "对话中未提及任何既往检查。",
+        "reason": "完全遗漏了对既往检查信息的采集。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 4,
+      "evidence": "第7轮医生针对患者提到的“新家具”进行了追问，试图确认诱因。",
+      "reason": "医生能够捕捉到轻度跑题患者提供的琐碎信息（新家具）并将其引回临床逻辑，表现出较好的引导能力。"
+    },
+    "patient_persona_consistency": {
+      "score": 4,
+      "evidence": "患者在第6轮提到了新家具但又不确定，在第9轮提到了洗澡、穿衣、压力等多个因素。",
+      "reason": "患者表现出了轻微的分心和提供非核心信息的特征，符合“轻度跑题分心型”的设定。"
+    },
+    "major_missed_items": [
+      "皮疹是否在24小时内消退（R001）",
+      "既往检查信息（R009）",
+      "基础疾病史（高血压、糖尿病等）（R010）",
+      "特应性体质病史（R006）"
+    ],
+    "strengths": [
+      "危险信号筛查全面（呼吸、消化系统均有覆盖）",
+      "对物理诱因和环境因素的询问较为细致",
+      "沟通引导能力较强，能有效应对分心型患者"
+    ],
+    "weaknesses": [
+      "遗漏了荨麻疹诊断最关键的症状特征（24小时消退）",
+      "缺乏对既往检查结果的了解",
+      "未进行用药前的基础病风险评估"
+    ],
+    "judge_confidence": 0.95
+  }
+}

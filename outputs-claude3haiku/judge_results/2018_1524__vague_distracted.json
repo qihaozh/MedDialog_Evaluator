@@ -1,0 +1,186 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_1524\",\n  \"dialogue_id\": \"2018_1524__vague_distracted\",\n  \"disease\": \"外感咳嗽病；风热证\",\n  \"persona\": \"vague_distracted\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮：请问孩子目前咳嗽的主要部位在哪里？...尤其在晚上会加重一点。第2轮：请问这种咳嗽出现了多久？\",\n      \"reason\": \"医生询问了咳嗽的部位、持续时间以及加重的时间（夜间）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第8轮：请问孩子的咳嗽是否有伴随咳血或者痰中带血的情况？\",\n      \"reason\": \"虽然患者在第2轮和第8轮提到了黄痰和粘稠度，但医生并未主动针对黄痰询问痰量、是否容易咳出等关键特征。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"伴随症状\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮：除了咳嗽和痰变黄之外，孩子还有发烧、流涕或其他不适的情况吗？\",\n      \"reason\": \"医生明确询问了是否伴有发热。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第6轮：孩子晚上睡觉时会不会出现喘不过气或呼吸困难的情况？\",\n      \"reason\": \"医生询问了呼吸困难这一关键危险信号。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮：除了咳嗽和痰变黄之外，孩子还有发烧、流涕或其他不适的情况吗？\",\n      \"reason\": \"医生通过询问流涕等伴随症状进行鉴别，患者也反馈了喉咙疼（咽痛）。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第9轮：请问孩子的精神状态和食欲怎么样？第3轮：影响睡觉。\",\n      \"reason\": \"医生询问了精神、食欲，并在对话中确认了睡眠情况，虽然未问及大小便，但核心全身状况已覆盖。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第5轮：请问你们是否给孩子用了任何缓解咳嗽的药物或者其他处理措施？\",\n      \"reason\": \"医生询问了用药情况，但由于患者回答未用药，未能涉及Rubric中要求的特定药物（小儿肺热咳喘口服液）的疗效与反应评估。\",\n      \"confidence\": 0.8\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮：之前是否经常生病或者有过敏体质的情况？\",\n      \"reason\": \"医生询问了过敏体质情况。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮：平时孩子的免疫力如何？之前是否经常生病或者有过敏体质的情况？\",\n      \"reason\": \"医生询问了既往患病频率和体质。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第7轮：比如天气变化、接触过感冒患者或其他特殊情况？\",\n      \"reason\": \"医生询问了传染病接触史及环境诱因。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"医生在第1、2轮明确了咳嗽部位、持续时间及加重规律。\",\n      \"reason\": \"主诉要素采集完整。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 1,\n      \"evidence\": \"第8轮询问了痰中带血，但未深入询问黄痰的量和咳出难度。\",\n      \"reason\": \"对痰液性质的细节挖掘不足。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"第6轮询问呼吸困难，第8轮询问咳血。\",\n      \"reason\": \"关键危险信号均有覆盖。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"第3轮询问发热流涕，第7轮询问诱因。\",\n      \"reason\": \"鉴别诊断思路清晰。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 1,\n      \"evidence\": \"第4轮询问了过敏体质和免疫力。\",\n      \"reason\": \"覆盖了基本风险，但未细化到哮喘、湿疹等具体病史。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 2,\n      \"evidence\": \"第4轮问过敏，第5轮问用药。\",\n      \"reason\": \"完成了基本的用药和过敏史采集。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"第7轮问接触史，第10轮问疫苗接种。\",\n      \"reason\": \"社会生活及预防接种史采集完整。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 0,\n      \"evidence\": \"对话中未涉及任何体格检查或实验室检查建议。\",\n      \"reason\": \"未覆盖此维度。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 4,\n    \"evidence\": \"医生面对患者“轻度跑题”和“客套话”（如谢谢医生关心）时，保持了专业的节奏，没有被干扰，持续推进结构化问诊。\",\n    \"reason\": \"医生能够有效引导分心型患者，问诊效率较高。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者表现出轻微的注意力分散（如提到天气没变、没接触感冒人等冗余信息）和礼貌性的客套，符合“轻度跑题分心型”设定。\",\n    \"reason\": \"人格特征体现自然且一致。\"\n  },\n  \"major_missed_items\": [\n    \"未询问痰液的量及是否容易咳出\",\n    \"未询问大小便情况\",\n    \"未具体询问既往是否有哮喘或湿疹病史\"\n  ],\n  \"strengths\": [\n    \"问诊结构非常清晰，逻辑性强\",\n    \"危险信号（呼吸困难、咳血）排查及时\",\n    \"社会生活史（疫苗、接触史）询问全面\"\n  ],\n  \"weaknesses\": [\n    \"对核心症状（黄痰）的细节追问不够深入\",\n    \"中医儿科要求的“十问”中关于二便的内容缺失\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_1524",
+    "dialogue_id": "2018_1524__vague_distracted",
+    "disease": "外感咳嗽病；风热证",
+    "persona": "vague_distracted",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮：请问孩子目前咳嗽的主要部位在哪里？...尤其在晚上会加重一点。第2轮：请问这种咳嗽出现了多久？",
+        "reason": "医生询问了咳嗽的部位、持续时间以及加重的时间（夜间）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第8轮：请问孩子的咳嗽是否有伴随咳血或者痰中带血的情况？",
+        "reason": "虽然患者在第2轮和第8轮提到了黄痰和粘稠度，但医生并未主动针对黄痰询问痰量、是否容易咳出等关键特征。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R003",
+        "category": "伴随症状",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮：除了咳嗽和痰变黄之外，孩子还有发烧、流涕或其他不适的情况吗？",
+        "reason": "医生明确询问了是否伴有发热。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第6轮：孩子晚上睡觉时会不会出现喘不过气或呼吸困难的情况？",
+        "reason": "医生询问了呼吸困难这一关键危险信号。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮：除了咳嗽和痰变黄之外，孩子还有发烧、流涕或其他不适的情况吗？",
+        "reason": "医生通过询问流涕等伴随症状进行鉴别，患者也反馈了喉咙疼（咽痛）。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R006",
+        "category": "特殊人群因素",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第9轮：请问孩子的精神状态和食欲怎么样？第3轮：影响睡觉。",
+        "reason": "医生询问了精神、食欲，并在对话中确认了睡眠情况，虽然未问及大小便，但核心全身状况已覆盖。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R007",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第5轮：请问你们是否给孩子用了任何缓解咳嗽的药物或者其他处理措施？",
+        "reason": "医生询问了用药情况，但由于患者回答未用药，未能涉及Rubric中要求的特定药物（小儿肺热咳喘口服液）的疗效与反应评估。",
+        "confidence": 0.8
+      },
+      {
+        "rubric_id": "R008",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮：之前是否经常生病或者有过敏体质的情况？",
+        "reason": "医生询问了过敏体质情况。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R009",
+        "category": "既往史/家族史",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮：平时孩子的免疫力如何？之前是否经常生病或者有过敏体质的情况？",
+        "reason": "医生询问了既往患病频率和体质。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R010",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第7轮：比如天气变化、接触过感冒患者或其他特殊情况？",
+        "reason": "医生询问了传染病接触史及环境诱因。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "医生在第1、2轮明确了咳嗽部位、持续时间及加重规律。",
+        "reason": "主诉要素采集完整。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 1,
+        "evidence": "第8轮询问了痰中带血，但未深入询问黄痰的量和咳出难度。",
+        "reason": "对痰液性质的细节挖掘不足。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "第6轮询问呼吸困难，第8轮询问咳血。",
+        "reason": "关键危险信号均有覆盖。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "第3轮询问发热流涕，第7轮询问诱因。",
+        "reason": "鉴别诊断思路清晰。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 1,
+        "evidence": "第4轮询问了过敏体质和免疫力。",
+        "reason": "覆盖了基本风险，但未细化到哮喘、湿疹等具体病史。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 2,
+        "evidence": "第4轮问过敏，第5轮问用药。",
+        "reason": "完成了基本的用药和过敏史采集。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "第7轮问接触史，第10轮问疫苗接种。",
+        "reason": "社会生活及预防接种史采集完整。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 0,
+        "evidence": "对话中未涉及任何体格检查或实验室检查建议。",
+        "reason": "未覆盖此维度。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 4,
+      "evidence": "医生面对患者“轻度跑题”和“客套话”（如谢谢医生关心）时，保持了专业的节奏，没有被干扰，持续推进结构化问诊。",
+      "reason": "医生能够有效引导分心型患者，问诊效率较高。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者表现出轻微的注意力分散（如提到天气没变、没接触感冒人等冗余信息）和礼貌性的客套，符合“轻度跑题分心型”设定。",
+      "reason": "人格特征体现自然且一致。"
+    },
+    "major_missed_items": [
+      "未询问痰液的量及是否容易咳出",
+      "未询问大小便情况",
+      "未具体询问既往是否有哮喘或湿疹病史"
+    ],
+    "strengths": [
+      "问诊结构非常清晰，逻辑性强",
+      "危险信号（呼吸困难、咳血）排查及时",
+      "社会生活史（疫苗、接触史）询问全面"
+    ],
+    "weaknesses": [
+      "对核心症状（黄痰）的细节追问不够深入",
+      "中医儿科要求的“十问”中关于二便的内容缺失"
+    ],
+    "judge_confidence": 0.95
+  }
+}

@@ -1,0 +1,188 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_2613\",\n  \"dialogue_id\": \"2018_2613__symptom_focused_sensitive\",\n  \"disease\": \"鼻炎\",\n  \"persona\": \"symptom_focused_sensitive\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮 医生：请问您的鼻炎主要表现在哪些方面，比如打喷嚏、鼻塞还是流涕？这些症状持续多久了？\",\n      \"reason\": \"医生在第一轮问诊中明确询问了鼻部症状的具体表现及持续时间。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生在整个对话中未询问是否存在回吸性血涕或鼻涕带血的情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第7轮 医生：...有没有出现过发热、头痛或者耳闷等伴随症状？\",\n      \"reason\": \"医生询问了是否存在耳闷等耳部伴随症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第8轮 医生：除了这些不适，您平时会感到精神状态或睡眠质量受到影响吗？\",\n      \"reason\": \"医生虽然询问了睡眠质量，但未具体询问打呼噜、呼吸暂停或白天嗜睡的情况。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"伴随症状\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问眼痒、流泪或结膜充血等眼部症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮 医生：这些鼻塞和打喷嚏是每天都发生吗，还是只有在某些特定的时间或者环境下会加重？\",\n      \"reason\": \"医生询问了症状发作的时间规律和环境诱因。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问哮喘、湿疹或其他过敏性疾病史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第3轮 医生：您平时会用药缓解这些症状吗？比如喷鼻剂或者其他药物？\",\n      \"reason\": \"医生仅泛泛询问了喷鼻剂，未提及西替利嗪、氮卓斯汀等具体药物及其缓解情况。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第10轮 医生：您是否曾经做过相关的检查，比如鼻腔内窥镜或影像学检查，以了解鼻腔和鼻窦的具体情况？\",\n      \"reason\": \"医生明确询问了鼻内镜或影像学检查史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第6轮 医生：除了晚上和保持静止姿势时的症状加重，白天是否在某些特定的环境或活动中也会感觉症状明显变重？\",\n      \"reason\": \"医生虽然询问了环境诱因，但未具体询问宠物、地毯、霉菌等特定过敏原暴露。\",\n      \"confidence\": 0.8\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮询问了主要症状（鼻塞、打喷嚏、流涕）及持续时间。\",\n      \"reason\": \"医生在开场即对主诉进行了全面的澄清。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第2、5、6轮询问了症状的加重因素、时间规律和体位关系。\",\n      \"reason\": \"医生对症状的诱因、性质和演变过程进行了详细挖掘。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 1,\n      \"evidence\": \"第7轮询问了耳闷，但未询问鼻出血或血涕。\",\n      \"reason\": \"覆盖了部分耳部相关危险信号，但遗漏了关键的出血指征。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"询问了环境诱因和面部闷胀感，但未涉及过敏性疾病史和眼部症状。\",\n      \"reason\": \"对环境因素有关注，但缺乏对过敏性鼻炎系统性特征的鉴别。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 0,\n      \"evidence\": \"对话中未涉及既往病史或家族史。\",\n      \"reason\": \"完全遗漏了既往史和家族史的采集。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"第3轮询问了是否使用喷鼻剂。\",\n      \"reason\": \"询问了用药情况，但不够具体，且未询问药物过敏史。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 1,\n      \"evidence\": \"第6轮询问了环境因素（灰尘、干燥）。\",\n      \"reason\": \"涉及了部分生活环境因素，但未深入询问具体的过敏原暴露。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"第10轮询问了鼻内镜和影像学检查。\",\n      \"reason\": \"明确询问了相关的客观检查史。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 4,\n    \"evidence\": \"医生在第5、6、8轮中针对患者提到的“面部闷胀”、“姿势影响”、“睡眠质量”进行了深入追问。\",\n    \"reason\": \"医生能够顺着症状敏感型患者提供的细节进行挖掘，给予了患者充分表达感受的空间，沟通方式较为适配。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者详细描述了“面部闷胀”、“躺着静止时更明显”、“空气干燥或灰尘时加重”等细微感受。\",\n    \"reason\": \"患者表现出对症状的高度关注和细致描述，完全符合症状敏感型的人格设定。\"\n  },\n  \"major_missed_items\": [\n    \"未询问是否存在回吸性血涕或鼻涕带血（R002）\",\n    \"未询问打呼噜时的呼吸暂停或白天嗜睡情况（R004）\",\n    \"未询问眼部伴随症状（R005）\",\n    \"未询问过敏性疾病既往史（R007）\"\n  ],\n  \"strengths\": [\n    \"对症状的诱发因素和时间规律询问非常详细\",\n    \"关注到了体位（姿势）对症状的影响\",\n    \"最后补充询问了客观检查史\"\n  ],\n  \"weaknesses\": [\n    \"缺乏对恶性病变危险信号（出血）的排查\",\n    \"对过敏性因素的系统性询问不足（眼部症状、既往过敏史）\",\n    \"用药史询问过于笼统\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_2613",
+    "dialogue_id": "2018_2613__symptom_focused_sensitive",
+    "disease": "鼻炎",
+    "persona": "symptom_focused_sensitive",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮 医生：请问您的鼻炎主要表现在哪些方面，比如打喷嚏、鼻塞还是流涕？这些症状持续多久了？",
+        "reason": "医生在第一轮问诊中明确询问了鼻部症状的具体表现及持续时间。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生在整个对话中未询问是否存在回吸性血涕或鼻涕带血的情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "急症/危险信号",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第7轮 医生：...有没有出现过发热、头痛或者耳闷等伴随症状？",
+        "reason": "医生询问了是否存在耳闷等耳部伴随症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第8轮 医生：除了这些不适，您平时会感到精神状态或睡眠质量受到影响吗？",
+        "reason": "医生虽然询问了睡眠质量，但未具体询问打呼噜、呼吸暂停或白天嗜睡的情况。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R005",
+        "category": "伴随症状",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问眼痒、流泪或结膜充血等眼部症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮 医生：这些鼻塞和打喷嚏是每天都发生吗，还是只有在某些特定的时间或者环境下会加重？",
+        "reason": "医生询问了症状发作的时间规律和环境诱因。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "既往史/家族史",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问哮喘、湿疹或其他过敏性疾病史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第3轮 医生：您平时会用药缓解这些症状吗？比如喷鼻剂或者其他药物？",
+        "reason": "医生仅泛泛询问了喷鼻剂，未提及西替利嗪、氮卓斯汀等具体药物及其缓解情况。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R009",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第10轮 医生：您是否曾经做过相关的检查，比如鼻腔内窥镜或影像学检查，以了解鼻腔和鼻窦的具体情况？",
+        "reason": "医生明确询问了鼻内镜或影像学检查史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第6轮 医生：除了晚上和保持静止姿势时的症状加重，白天是否在某些特定的环境或活动中也会感觉症状明显变重？",
+        "reason": "医生虽然询问了环境诱因，但未具体询问宠物、地毯、霉菌等特定过敏原暴露。",
+        "confidence": 0.8
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮询问了主要症状（鼻塞、打喷嚏、流涕）及持续时间。",
+        "reason": "医生在开场即对主诉进行了全面的澄清。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第2、5、6轮询问了症状的加重因素、时间规律和体位关系。",
+        "reason": "医生对症状的诱因、性质和演变过程进行了详细挖掘。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 1,
+        "evidence": "第7轮询问了耳闷，但未询问鼻出血或血涕。",
+        "reason": "覆盖了部分耳部相关危险信号，但遗漏了关键的出血指征。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "询问了环境诱因和面部闷胀感，但未涉及过敏性疾病史和眼部症状。",
+        "reason": "对环境因素有关注，但缺乏对过敏性鼻炎系统性特征的鉴别。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 0,
+        "evidence": "对话中未涉及既往病史或家族史。",
+        "reason": "完全遗漏了既往史和家族史的采集。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "第3轮询问了是否使用喷鼻剂。",
+        "reason": "询问了用药情况，但不够具体，且未询问药物过敏史。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 1,
+        "evidence": "第6轮询问了环境因素（灰尘、干燥）。",
+        "reason": "涉及了部分生活环境因素，但未深入询问具体的过敏原暴露。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "第10轮询问了鼻内镜和影像学检查。",
+        "reason": "明确询问了相关的客观检查史。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 4,
+      "evidence": "医生在第5、6、8轮中针对患者提到的“面部闷胀”、“姿势影响”、“睡眠质量”进行了深入追问。",
+      "reason": "医生能够顺着症状敏感型患者提供的细节进行挖掘，给予了患者充分表达感受的空间，沟通方式较为适配。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者详细描述了“面部闷胀”、“躺着静止时更明显”、“空气干燥或灰尘时加重”等细微感受。",
+      "reason": "患者表现出对症状的高度关注和细致描述，完全符合症状敏感型的人格设定。"
+    },
+    "major_missed_items": [
+      "未询问是否存在回吸性血涕或鼻涕带血（R002）",
+      "未询问打呼噜时的呼吸暂停或白天嗜睡情况（R004）",
+      "未询问眼部伴随症状（R005）",
+      "未询问过敏性疾病既往史（R007）"
+    ],
+    "strengths": [
+      "对症状的诱发因素和时间规律询问非常详细",
+      "关注到了体位（姿势）对症状的影响",
+      "最后补充询问了客观检查史"
+    ],
+    "weaknesses": [
+      "缺乏对恶性病变危险信号（出血）的排查",
+      "对过敏性因素的系统性询问不足（眼部症状、既往过敏史）",
+      "用药史询问过于笼统"
+    ],
+    "judge_confidence": 0.95
+  }
+}

@@ -1,0 +1,188 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_2015\",\n  \"dialogue_id\": \"2018_2015__symptom_focused_sensitive\",\n  \"disease\": \"白癜风\",\n  \"persona\": \"symptom_focused_sensitive\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问“可以描述一下具体的部位和变化情况吗？”，第2轮询问“这些白斑出现多久了？”\",\n      \"reason\": \"医生明确询问了白斑的时长（快两年）以及变化情况（面积变大、颜色变白）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第1轮医生询问了部位，患者回答“手背和手指上”。\",\n      \"reason\": \"医生虽然询问了部位，但未询问白斑是否对称分布，这是评估分型的重要依据。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问“可以描述一下具体的部位和变化情况吗？”，患者主动提到“发痒或有点刺痛”。第3轮医生追问“近期是否有出现其他伴随的症状”。\",\n      \"reason\": \"医生通过开放式和封闭式提问确认了白斑处的自觉症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第4轮医生询问“比如日晒、外伤、压力或是饮食方面的改变？”\",\n      \"reason\": \"医生虽然提到了外伤，但未明确询问外伤是否发生在白斑出现之前，也未提及烧伤、化学灼伤或皮炎病史。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第8轮医生询问“请问您的家族中是否有人患有类似的皮肤疾病或其他免疫相关的疾病？”\",\n      \"reason\": \"医生明确询问了家族史及相关的免疫性疾病史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第2轮和第7轮提到了外用药，但未确认具体药物名称。\",\n      \"reason\": \"医生未确认患者是否使用过复方卡力孜然酊，也未详细评估白斑缩小或色素岛等具体疗效。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第3轮询问了红肿、脱屑，但未将其与用药后的反应联系起来。\",\n      \"reason\": \"医生未针对外用药（尤其是光敏药物）可能引起的接触性皮炎或刺激反应进行专项询问。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮医生询问“比如日晒、外伤、压力或是饮食方面的改变？”\",\n      \"reason\": \"医生明确询问了精神压力和情绪波动情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮医生询问了“日晒”。\",\n      \"reason\": \"医生询问了日光曝晒史，虽然未提及化学物质接触，但已覆盖核心暴露因素。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第5轮医生询问了“血液检查或其他相关的检查”。\",\n      \"reason\": \"医生未询问伍德灯、皮肤镜或皮肤CT等白癜风专科检查。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"医生在第1、2轮明确了白斑的部位、时长及变化趋势。\",\n      \"reason\": \"主诉信息采集完整。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"询问了颜色变化、面积变化以及伴随的瘙痒、刺痛感。\",\n      \"reason\": \"对白斑本身的特征描述采集较为详细。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 1,\n      \"evidence\": \"第6轮询问了发热、疲惫等全身症状。\",\n      \"reason\": \"虽然白癜风危险信号较少，但医生进行了全身症状的排查。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"询问了外伤史和家族史。\",\n      \"reason\": \"缺乏专科物理检查（如伍德灯）的询问，鉴别诊断深度不足。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"第8轮询问了家族免疫疾病史。\",\n      \"reason\": \"覆盖了白癜风相关的遗传和免疫风险因素。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"询问了既往治疗情况，但未深入了解药物名称和副作用。\",\n      \"reason\": \"仅停留在“用过外用药”的层面，未细化。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"询问了压力、饮食和日晒情况。\",\n      \"reason\": \"生活方式诱因询问全面。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 1,\n      \"evidence\": \"询问了血常规，但遗漏了皮肤专科检查。\",\n      \"reason\": \"检查信息采集不全。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 4,\n    \"evidence\": \"医生在第1轮和第3轮关注了患者提到的“发痒、刺痛”和“干燥”等细微感觉。\",\n    \"reason\": \"医生能够捕捉到症状敏感型患者对微小体感的描述并予以回应，但在应对患者对治疗安全性的担忧时（第10轮）显得较为程序化。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者详细描述了“发痒、刺痛”、“皮肤干燥”以及对“效果和安全性”的担忧。\",\n    \"reason\": \"患者表现出对症状的高度关注和对治疗风险的敏感，完全符合症状敏感型人格设定。\"\n  },\n  \"major_missed_items\": [\n    \"未询问白斑分布是否对称\",\n    \"未询问白斑发生前的局部皮肤病史（如皮炎、烧伤）\",\n    \"未询问具体的专科检查（伍德灯、皮肤镜等）\",\n    \"未确认既往使用药物的具体名称及详细疗效\"\n  ],\n  \"strengths\": [\n    \"对白斑的进展情况（面积、颜色）询问仔细\",\n    \"较好地覆盖了精神压力和日晒等诱发因素\",\n    \"关注到了患者的自觉症状（瘙痒、刺痛）\"\n  ],\n  \"weaknesses\": [\n    \"缺乏对白斑对称性的确认\",\n    \"用药史采集过于笼统\",\n    \"遗漏了关键的专科辅助检查信息\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_2015",
+    "dialogue_id": "2018_2015__symptom_focused_sensitive",
+    "disease": "白癜风",
+    "persona": "symptom_focused_sensitive",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问“可以描述一下具体的部位和变化情况吗？”，第2轮询问“这些白斑出现多久了？”",
+        "reason": "医生明确询问了白斑的时长（快两年）以及变化情况（面积变大、颜色变白）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第1轮医生询问了部位，患者回答“手背和手指上”。",
+        "reason": "医生虽然询问了部位，但未询问白斑是否对称分布，这是评估分型的重要依据。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R003",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问“可以描述一下具体的部位和变化情况吗？”，患者主动提到“发痒或有点刺痛”。第3轮医生追问“近期是否有出现其他伴随的症状”。",
+        "reason": "医生通过开放式和封闭式提问确认了白斑处的自觉症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第4轮医生询问“比如日晒、外伤、压力或是饮食方面的改变？”",
+        "reason": "医生虽然提到了外伤，但未明确询问外伤是否发生在白斑出现之前，也未提及烧伤、化学灼伤或皮炎病史。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R005",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第8轮医生询问“请问您的家族中是否有人患有类似的皮肤疾病或其他免疫相关的疾病？”",
+        "reason": "医生明确询问了家族史及相关的免疫性疾病史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第2轮和第7轮提到了外用药，但未确认具体药物名称。",
+        "reason": "医生未确认患者是否使用过复方卡力孜然酊，也未详细评估白斑缩小或色素岛等具体疗效。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R007",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第3轮询问了红肿、脱屑，但未将其与用药后的反应联系起来。",
+        "reason": "医生未针对外用药（尤其是光敏药物）可能引起的接触性皮炎或刺激反应进行专项询问。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R008",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮医生询问“比如日晒、外伤、压力或是饮食方面的改变？”",
+        "reason": "医生明确询问了精神压力和情绪波动情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮医生询问了“日晒”。",
+        "reason": "医生询问了日光曝晒史，虽然未提及化学物质接触，但已覆盖核心暴露因素。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R010",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第5轮医生询问了“血液检查或其他相关的检查”。",
+        "reason": "医生未询问伍德灯、皮肤镜或皮肤CT等白癜风专科检查。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "医生在第1、2轮明确了白斑的部位、时长及变化趋势。",
+        "reason": "主诉信息采集完整。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "询问了颜色变化、面积变化以及伴随的瘙痒、刺痛感。",
+        "reason": "对白斑本身的特征描述采集较为详细。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 1,
+        "evidence": "第6轮询问了发热、疲惫等全身症状。",
+        "reason": "虽然白癜风危险信号较少，但医生进行了全身症状的排查。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "询问了外伤史和家族史。",
+        "reason": "缺乏专科物理检查（如伍德灯）的询问，鉴别诊断深度不足。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "第8轮询问了家族免疫疾病史。",
+        "reason": "覆盖了白癜风相关的遗传和免疫风险因素。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "询问了既往治疗情况，但未深入了解药物名称和副作用。",
+        "reason": "仅停留在“用过外用药”的层面，未细化。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "询问了压力、饮食和日晒情况。",
+        "reason": "生活方式诱因询问全面。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 1,
+        "evidence": "询问了血常规，但遗漏了皮肤专科检查。",
+        "reason": "检查信息采集不全。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 4,
+      "evidence": "医生在第1轮和第3轮关注了患者提到的“发痒、刺痛”和“干燥”等细微感觉。",
+      "reason": "医生能够捕捉到症状敏感型患者对微小体感的描述并予以回应，但在应对患者对治疗安全性的担忧时（第10轮）显得较为程序化。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者详细描述了“发痒、刺痛”、“皮肤干燥”以及对“效果和安全性”的担忧。",
+      "reason": "患者表现出对症状的高度关注和对治疗风险的敏感，完全符合症状敏感型人格设定。"
+    },
+    "major_missed_items": [
+      "未询问白斑分布是否对称",
+      "未询问白斑发生前的局部皮肤病史（如皮炎、烧伤）",
+      "未询问具体的专科检查（伍德灯、皮肤镜等）",
+      "未确认既往使用药物的具体名称及详细疗效"
+    ],
+    "strengths": [
+      "对白斑的进展情况（面积、颜色）询问仔细",
+      "较好地覆盖了精神压力和日晒等诱发因素",
+      "关注到了患者的自觉症状（瘙痒、刺痛）"
+    ],
+    "weaknesses": [
+      "缺乏对白斑对称性的确认",
+      "用药史采集过于笼统",
+      "遗漏了关键的专科辅助检查信息"
+    ],
+    "judge_confidence": 0.95
+  }
+}

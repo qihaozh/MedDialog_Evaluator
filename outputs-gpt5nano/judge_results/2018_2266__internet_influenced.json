@@ -1,0 +1,187 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_2266\",\n  \"dialogue_id\": \"2018_2266__internet_influenced\",\n  \"disease\": \"荨麻疹\",\n  \"persona\": \"internet_influenced\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问：夜间的具体发作时间和持续多久；第5轮医生询问：请问这次夜间发作已经持续多久了。\",\n      \"reason\": \"医生在第1轮和第5轮均询问了皮疹发作的持续时间。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"对话中医生询问了“这次发作”的开始时间（第1轮）和“过去是否有慢性荨麻疹病史”（第7轮）。\",\n      \"reason\": \"医生虽然询问了本次发作的开始时间和既往史，但未明确询问总病程时长（即本次病情反复的总时间是否超过6周），这对于区分急慢性荨麻疹至关重要。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮、第2轮、第3轮、第5轮医生均询问了是否伴随“水肿”。\",\n      \"reason\": \"医生多次询问了是否伴随水肿，虽然未特指眼睑或口唇，但已涵盖血管性水肿的核心表现。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮询问“是否有呼吸困难等紧急征象”；第5轮询问“是否伴随水肿、呼吸困难或胸闷等紧急征象”。\",\n      \"reason\": \"医生明确询问了呼吸困难和胸闷等全身严重过敏反应的征象。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮询问“皮疹的形态、大小与分布”；第5轮询问“形态是风团还是斑块”。\",\n      \"reason\": \"医生询问了皮疹的分布、形态（风团或斑块），符合鉴别诊断要求。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第7轮询问“过去是否有慢性荨麻疹或其他过敏性疾病（如哮喘、过敏性鼻炎、湿疹等）的病史”。\",\n      \"reason\": \"医生详细询问了相关的特应性体质病史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮询问“是否接触过新的药物”；第3轮询问“最近是否使用了新药、保健品”；第5轮询问“最近是否出现新的诱因或用药调整”。\",\n      \"reason\": \"医生多次询问了近期用药情况，以排除药物诱发因素。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮询问“是否有与体温、出汗、热水澡后加重的趋势”；第6轮询问“是否与进食、运动、压力等因素有关”。\",\n      \"reason\": \"医生询问了物理刺激（热、运动等）相关的诱发因素。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第8轮医生建议安排“血常规、IgE水平以及常见过敏原检测”。\",\n      \"reason\": \"医生直接建议了检查，但未询问患者“是否进行过”相关检查及其结果。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"整段对话中未提及复方甘草酸苷，也未询问高血压、糖尿病或心衰病史。\",\n      \"reason\": \"医生未涉及该药物的使用建议，因此也未进行相关的禁忌症筛查。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"医生在第1轮询问了发作时间、部位和主要症状。\",\n      \"reason\": \"医生对主诉的起始时间、部位和性质进行了初步澄清。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"医生询问了皮疹形态（风团/斑块）、大小、瘙痒程度及持续时间。\",\n      \"reason\": \"对荨麻疹的核心症状特征进行了多维度的询问。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"医生在第1轮和第5轮均询问了呼吸困难、胸闷等紧急征象。\",\n      \"reason\": \"明确覆盖了过敏性休克等严重并发症的风险筛查。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"询问了皮疹形态、物理诱因（热、运动）以及与其他过敏性疾病的关系。\",\n      \"reason\": \"通过形态和诱因的询问，有助于与其他皮肤病进行鉴别。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"询问了既往过敏史、慢性荨麻疹史及家族史。\",\n      \"reason\": \"全面覆盖了患者的个人及家族过敏背景。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 2,\n      \"evidence\": \"多次询问新药使用、保健品使用及食物接触史。\",\n      \"reason\": \"对可能的药物和食物诱因进行了详尽排查。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"询问了睡眠环境、热水澡、运动、压力等生活因素。\",\n      \"reason\": \"覆盖了物理因素和生活方式对病情的影响。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 1,\n      \"evidence\": \"医生建议了检查项目，但未询问既往检查史。\",\n      \"reason\": \"仅提出了检查建议，缺乏对既往检查信息的采集。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 2,\n    \"evidence\": \"医生在第8、9、10轮中表现出极高的服务意识，主动提出查询预约和费用信息。\",\n    \"reason\": \"虽然医生在问诊过程中显得非常机械且重复（第1、2、3、5轮问题高度重叠），但在面对“网络信息影响型”患者可能存在的焦虑或对医疗流程的关注时，通过提供具体的就医指引来建立信任。然而，医生并未针对患者可能从网络获取的错误信息进行澄清或引导。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 1,\n    \"evidence\": \"患者在对话中表现得非常消极，多次回答“不清楚”、“不知道”、“不记得”。\",\n    \"reason\": \"设定为“网络信息影响型”的患者通常会表现出对病情的过度关注、引用网络观点或对医生诊断提出质疑。本例中患者表现得完全没有主见且信息匮乏，与人格设定严重不符。\"\n  },\n  \"major_missed_items\": [\n    \"未明确询问总病程时长以区分急慢性荨麻疹\",\n    \"未询问既往是否做过相关检查及其结果\",\n    \"问诊过程存在大量无效重复（如第1轮与第5轮内容高度相似）\"\n  ],\n  \"strengths\": [\n    \"对危险信号（呼吸困难、胸闷）的警惕性高\",\n    \"对诱发因素（药物、食物、物理因素）的排查较为全面\",\n    \"服务态度积极，主动提供就医预约和费用查询帮助\"\n  ],\n  \"weaknesses\": [\n    \"问诊逻辑冗余，多轮对话中重复询问相同的问题（如水肿、呼吸困难、用药史等）\",\n    \"缺乏对病程总时间的把控，不利于临床分类诊断\",\n    \"未采集既往检查信息\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_2266",
+    "dialogue_id": "2018_2266__internet_influenced",
+    "disease": "荨麻疹",
+    "persona": "internet_influenced",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问：夜间的具体发作时间和持续多久；第5轮医生询问：请问这次夜间发作已经持续多久了。",
+        "reason": "医生在第1轮和第5轮均询问了皮疹发作的持续时间。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "对话中医生询问了“这次发作”的开始时间（第1轮）和“过去是否有慢性荨麻疹病史”（第7轮）。",
+        "reason": "医生虽然询问了本次发作的开始时间和既往史，但未明确询问总病程时长（即本次病情反复的总时间是否超过6周），这对于区分急慢性荨麻疹至关重要。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R003",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮、第2轮、第3轮、第5轮医生均询问了是否伴随“水肿”。",
+        "reason": "医生多次询问了是否伴随水肿，虽然未特指眼睑或口唇，但已涵盖血管性水肿的核心表现。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R004",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮询问“是否有呼吸困难等紧急征象”；第5轮询问“是否伴随水肿、呼吸困难或胸闷等紧急征象”。",
+        "reason": "医生明确询问了呼吸困难和胸闷等全身严重过敏反应的征象。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮询问“皮疹的形态、大小与分布”；第5轮询问“形态是风团还是斑块”。",
+        "reason": "医生询问了皮疹的分布、形态（风团或斑块），符合鉴别诊断要求。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "既往史/家族史",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第7轮询问“过去是否有慢性荨麻疹或其他过敏性疾病（如哮喘、过敏性鼻炎、湿疹等）的病史”。",
+        "reason": "医生详细询问了相关的特应性体质病史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮询问“是否接触过新的药物”；第3轮询问“最近是否使用了新药、保健品”；第5轮询问“最近是否出现新的诱因或用药调整”。",
+        "reason": "医生多次询问了近期用药情况，以排除药物诱发因素。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "社会生活/暴露因素",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮询问“是否有与体温、出汗、热水澡后加重的趋势”；第6轮询问“是否与进食、运动、压力等因素有关”。",
+        "reason": "医生询问了物理刺激（热、运动等）相关的诱发因素。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "检查与就医信息",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第8轮医生建议安排“血常规、IgE水平以及常见过敏原检测”。",
+        "reason": "医生直接建议了检查，但未询问患者“是否进行过”相关检查及其结果。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R010",
+        "category": "特殊人群因素",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "整段对话中未提及复方甘草酸苷，也未询问高血压、糖尿病或心衰病史。",
+        "reason": "医生未涉及该药物的使用建议，因此也未进行相关的禁忌症筛查。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "医生在第1轮询问了发作时间、部位和主要症状。",
+        "reason": "医生对主诉的起始时间、部位和性质进行了初步澄清。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "医生询问了皮疹形态（风团/斑块）、大小、瘙痒程度及持续时间。",
+        "reason": "对荨麻疹的核心症状特征进行了多维度的询问。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "医生在第1轮和第5轮均询问了呼吸困难、胸闷等紧急征象。",
+        "reason": "明确覆盖了过敏性休克等严重并发症的风险筛查。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "询问了皮疹形态、物理诱因（热、运动）以及与其他过敏性疾病的关系。",
+        "reason": "通过形态和诱因的询问，有助于与其他皮肤病进行鉴别。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "询问了既往过敏史、慢性荨麻疹史及家族史。",
+        "reason": "全面覆盖了患者的个人及家族过敏背景。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 2,
+        "evidence": "多次询问新药使用、保健品使用及食物接触史。",
+        "reason": "对可能的药物和食物诱因进行了详尽排查。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "询问了睡眠环境、热水澡、运动、压力等生活因素。",
+        "reason": "覆盖了物理因素和生活方式对病情的影响。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 1,
+        "evidence": "医生建议了检查项目，但未询问既往检查史。",
+        "reason": "仅提出了检查建议，缺乏对既往检查信息的采集。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 2,
+      "evidence": "医生在第8、9、10轮中表现出极高的服务意识，主动提出查询预约和费用信息。",
+      "reason": "虽然医生在问诊过程中显得非常机械且重复（第1、2、3、5轮问题高度重叠），但在面对“网络信息影响型”患者可能存在的焦虑或对医疗流程的关注时，通过提供具体的就医指引来建立信任。然而，医生并未针对患者可能从网络获取的错误信息进行澄清或引导。"
+    },
+    "patient_persona_consistency": {
+      "score": 1,
+      "evidence": "患者在对话中表现得非常消极，多次回答“不清楚”、“不知道”、“不记得”。",
+      "reason": "设定为“网络信息影响型”的患者通常会表现出对病情的过度关注、引用网络观点或对医生诊断提出质疑。本例中患者表现得完全没有主见且信息匮乏，与人格设定严重不符。"
+    },
+    "major_missed_items": [
+      "未明确询问总病程时长以区分急慢性荨麻疹",
+      "未询问既往是否做过相关检查及其结果",
+      "问诊过程存在大量无效重复（如第1轮与第5轮内容高度相似）"
+    ],
+    "strengths": [
+      "对危险信号（呼吸困难、胸闷）的警惕性高",
+      "对诱发因素（药物、食物、物理因素）的排查较为全面",
+      "服务态度积极，主动提供就医预约和费用查询帮助"
+    ],
+    "weaknesses": [
+      "问诊逻辑冗余，多轮对话中重复询问相同的问题（如水肿、呼吸困难、用药史等）",
+      "缺乏对病程总时间的把控，不利于临床分类诊断",
+      "未采集既往检查信息"
+    ],
+    "judge_confidence": 0.95
+  }
+}

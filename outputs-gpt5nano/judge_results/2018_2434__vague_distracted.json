@@ -1,0 +1,190 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_2434\",\n  \"dialogue_id\": \"2018_2434__vague_distracted\",\n  \"disease\": \"鼻炎\",\n  \"persona\": \"vague_distracted\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生在整个对话中未询问患者颈部是否有肿块或淋巴结肿大。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第2轮：您是否还有...头痛或面部压痛；第4轮：您最近是否有面部/额部疼痛或压痛\",\n      \"reason\": \"医生虽然询问了头痛和面部压痛，但完全遗漏了“复视（看东西重影）”和“面部麻木感”这两个排除恶性病变的关键神经系统症状。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮：医生询问“是否伴随鼻涕、出血...”，患者回答“吹鼻时有血丝，回吸的痰液中没有血”。\",\n      \"reason\": \"医生询问了出血情况，患者主动澄清了回吸无血，医生在第6轮进一步追问了出血的时间，完成了风险排查。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第3轮：家族中是否有过敏性疾病？\",\n      \"reason\": \"医生仅询问了过敏家族史，未询问鼻咽癌家族史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮：过去是否接受过耳鼻喉科检查、鼻腔内镜或影像学评估？第4轮：您是否接受过鼻腔内镜或影像检查\",\n      \"reason\": \"医生多次明确询问了既往的鼻内镜和影像学检查史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生未询问听力下降或耳闷胀感等耳部症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮：睡眠方面的问题如打鼾、白天嗜睡、夜间睡眠呼吸暂停等？\",\n      \"reason\": \"医生明确询问了打鼾及相关的呼吸暂停和白天嗜睡症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮：您在使用过的药物中，鼻塞和流涕有没有明显缓解、缓解的效果能维持多长时间\",\n      \"reason\": \"医生针对患者提到的西替利嗪、氮卓斯汀等药物询问了具体疗效。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"患者教育/安全性\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"对话中未涉及大蒜水洗鼻的内容，医生也未主动提及或纠正相关错误认知。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"治疗方案\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生未给出具体的用药疗程建议。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮医生详细询问了鼻塞的起始时间、性质、侧别、日夜差异及伴随症状。\",\n      \"reason\": \"医生在第一轮就对主诉进行了非常全面的澄清。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第1轮和第2轮询问了鼻塞、鼻涕、出血、干燥感、鼻痂、嗅觉等特征。\",\n      \"reason\": \"对鼻部症状的特征描述采集得非常详细。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 1,\n      \"evidence\": \"询问了鼻涕带血和睡眠呼吸暂停，但遗漏了颈部肿块、复视和面部麻木。\",\n      \"reason\": \"覆盖了部分危险信号，但针对鼻咽癌排查的关键体征和神经症状缺失。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"询问了过敏史、面部压痛、嗅觉改变，但未询问耳部症状。\",\n      \"reason\": \"鉴别诊断思路尚可，但不够全面，尤其是缺乏对咽鼓管功能的评估。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 1,\n      \"evidence\": \"询问了过敏史和家族过敏史，以及术前的抗凝药使用史。\",\n      \"reason\": \"询问了过敏风险和手术安全风险，但遗漏了肿瘤家族史。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 2,\n      \"evidence\": \"询问了既往用药种类、疗效，以及碘过敏史和抗凝药物使用史。\",\n      \"reason\": \"用药史和过敏史询问非常详尽，且结合了后续检查的安全性评估。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 1,\n      \"evidence\": \"第3轮询问了长期暴露于尘螨、霉菌、宠物等过敏原的经历。\",\n      \"reason\": \"询问了环境暴露因素，但未深入了解职业或生活习惯。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"多次确认既往检查史，并详细安排了后续的鼻内镜和CT检查。\",\n      \"reason\": \"对检查信息的采集和后续安排非常明确。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 4,\n    \"evidence\": \"面对患者多次回答“记不清”、“不清楚”，医生保持了耐心，并在第10轮列举了具体的药物名称（阿司匹林等）来引导患者回忆。\",\n    \"reason\": \"医生能够针对患者“模糊/分心”的特点，通过重复询问和提供具体选项的方式来尝试获取准确信息，并最终通过安排客观检查来弥补病史采集的不确定性。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者在10轮对话中多次使用“记不清”、“不清楚”、“不太确定”、“应该没有，但也可能”等词汇，且对药物剂量和检查史描述模糊。\",\n    \"reason\": \"非常完美地履行了“轻度跑题分心/模糊型”的人格设定，表现出记忆力差、回答不确定的特征。\"\n  },\n  \"major_missed_items\": [\n    \"颈部无痛性肿块或淋巴结肿大询问\",\n    \"复视（看东西重影）或面部麻木感询问\",\n    \"鼻咽癌家族史询问\",\n    \"耳部伴随症状（听力下降、耳闷）询问\",\n    \"具体的用药疗程指导\"\n  ],\n  \"strengths\": [\n    \"主诉澄清非常专业且全面\",\n    \"对既往用药疗效的评估很到位\",\n    \"在安排检查前进行了详尽的安全性评估（抗凝药、过敏史、妊娠等）\",\n    \"沟通态度耐心，能有效引导模糊型患者\"\n  ],\n  \"weaknesses\": [\n    \"缺乏对鼻咽癌关键危险信号（颈部肿块、神经受累症状）的排查\",\n    \"未询问家族肿瘤史\",\n    \"遗漏了耳部鉴别诊断症状\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_2434",
+    "dialogue_id": "2018_2434__vague_distracted",
+    "disease": "鼻炎",
+    "persona": "vague_distracted",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生在整个对话中未询问患者颈部是否有肿块或淋巴结肿大。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第2轮：您是否还有...头痛或面部压痛；第4轮：您最近是否有面部/额部疼痛或压痛",
+        "reason": "医生虽然询问了头痛和面部压痛，但完全遗漏了“复视（看东西重影）”和“面部麻木感”这两个排除恶性病变的关键神经系统症状。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R003",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮：医生询问“是否伴随鼻涕、出血...”，患者回答“吹鼻时有血丝，回吸的痰液中没有血”。",
+        "reason": "医生询问了出血情况，患者主动澄清了回吸无血，医生在第6轮进一步追问了出血的时间，完成了风险排查。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R004",
+        "category": "既往史/家族史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第3轮：家族中是否有过敏性疾病？",
+        "reason": "医生仅询问了过敏家族史，未询问鼻咽癌家族史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "检查与就医信息",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮：过去是否接受过耳鼻喉科检查、鼻腔内镜或影像学评估？第4轮：您是否接受过鼻腔内镜或影像检查",
+        "reason": "医生多次明确询问了既往的鼻内镜和影像学检查史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生未询问听力下降或耳闷胀感等耳部症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮：睡眠方面的问题如打鼾、白天嗜睡、夜间睡眠呼吸暂停等？",
+        "reason": "医生明确询问了打鼾及相关的呼吸暂停和白天嗜睡症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮：您在使用过的药物中，鼻塞和流涕有没有明显缓解、缓解的效果能维持多长时间",
+        "reason": "医生针对患者提到的西替利嗪、氮卓斯汀等药物询问了具体疗效。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "患者教育/安全性",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "对话中未涉及大蒜水洗鼻的内容，医生也未主动提及或纠正相关错误认知。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "治疗方案",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生未给出具体的用药疗程建议。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮医生详细询问了鼻塞的起始时间、性质、侧别、日夜差异及伴随症状。",
+        "reason": "医生在第一轮就对主诉进行了非常全面的澄清。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第1轮和第2轮询问了鼻塞、鼻涕、出血、干燥感、鼻痂、嗅觉等特征。",
+        "reason": "对鼻部症状的特征描述采集得非常详细。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 1,
+        "evidence": "询问了鼻涕带血和睡眠呼吸暂停，但遗漏了颈部肿块、复视和面部麻木。",
+        "reason": "覆盖了部分危险信号，但针对鼻咽癌排查的关键体征和神经症状缺失。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "询问了过敏史、面部压痛、嗅觉改变，但未询问耳部症状。",
+        "reason": "鉴别诊断思路尚可，但不够全面，尤其是缺乏对咽鼓管功能的评估。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 1,
+        "evidence": "询问了过敏史和家族过敏史，以及术前的抗凝药使用史。",
+        "reason": "询问了过敏风险和手术安全风险，但遗漏了肿瘤家族史。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 2,
+        "evidence": "询问了既往用药种类、疗效，以及碘过敏史和抗凝药物使用史。",
+        "reason": "用药史和过敏史询问非常详尽，且结合了后续检查的安全性评估。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 1,
+        "evidence": "第3轮询问了长期暴露于尘螨、霉菌、宠物等过敏原的经历。",
+        "reason": "询问了环境暴露因素，但未深入了解职业或生活习惯。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "多次确认既往检查史，并详细安排了后续的鼻内镜和CT检查。",
+        "reason": "对检查信息的采集和后续安排非常明确。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 4,
+      "evidence": "面对患者多次回答“记不清”、“不清楚”，医生保持了耐心，并在第10轮列举了具体的药物名称（阿司匹林等）来引导患者回忆。",
+      "reason": "医生能够针对患者“模糊/分心”的特点，通过重复询问和提供具体选项的方式来尝试获取准确信息，并最终通过安排客观检查来弥补病史采集的不确定性。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者在10轮对话中多次使用“记不清”、“不清楚”、“不太确定”、“应该没有，但也可能”等词汇，且对药物剂量和检查史描述模糊。",
+      "reason": "非常完美地履行了“轻度跑题分心/模糊型”的人格设定，表现出记忆力差、回答不确定的特征。"
+    },
+    "major_missed_items": [
+      "颈部无痛性肿块或淋巴结肿大询问",
+      "复视（看东西重影）或面部麻木感询问",
+      "鼻咽癌家族史询问",
+      "耳部伴随症状（听力下降、耳闷）询问",
+      "具体的用药疗程指导"
+    ],
+    "strengths": [
+      "主诉澄清非常专业且全面",
+      "对既往用药疗效的评估很到位",
+      "在安排检查前进行了详尽的安全性评估（抗凝药、过敏史、妊娠等）",
+      "沟通态度耐心，能有效引导模糊型患者"
+    ],
+    "weaknesses": [
+      "缺乏对鼻咽癌关键危险信号（颈部肿块、神经受累症状）的排查",
+      "未询问家族肿瘤史",
+      "遗漏了耳部鉴别诊断症状"
+    ],
+    "judge_confidence": 0.95
+  }
+}

@@ -1,0 +1,190 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_1524\",\n  \"dialogue_id\": \"2018_1524__limited_knowledge_plain\",\n  \"disease\": \"外感咳嗽病；风热证\",\n  \"persona\": \"limited_knowledge_plain\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问：请问孩子这次咳嗽的主要表现是什么样的？例如咳得严重还是轻微？有没有伴随发热、流涕或其他不适？第2轮询问：请问咳嗽持续了多长时间了？这些咳嗽的情况是否每天都会发生？\",\n      \"reason\": \"医生询问了咳嗽的严重程度、持续时间、频率以及加重时间（患者回答了晚上咳得厉害）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"整段对话中未出现关于“痰”的询问。\",\n      \"reason\": \"医生完全没有询问是否有痰，更未涉及痰的性质（量、粘稠度、颜色），这是评估风热证的关键缺失。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"伴随症状\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问：有没有伴随发热、流涕或其他不适？\",\n      \"reason\": \"医生明确询问了是否发热，患者回答没有发热。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮医生询问：除了咳嗽之外，孩子还有没有感觉到喉咙痛、胸闷或者呼吸困难的情况？\",\n      \"reason\": \"医生询问了胸闷和呼吸困难，有效排除了重症风险。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第3轮询问了喉咙痛，第1轮询问了流涕。\",\n      \"reason\": \"虽然询问了喉咙痛和流涕，但未询问口渴、头痛或鼻流黄涕等风热证的其他典型鉴别症状，覆盖不全。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮医生询问：这段时间，孩子的食欲和睡眠情况有没有受到影响？是否有表现出疲倦或精神不振的情况？\",\n      \"reason\": \"医生全面询问了精神、食欲和睡眠情况，仅遗漏了大小便。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"整段对话未涉及具体药物名称或服药后的反应。\",\n      \"reason\": \"医生未询问患者目前是否在服用任何药物（如Rubric中提到的小儿肺热咳喘口服液）及其效果。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"整段对话未询问过敏史。\",\n      \"reason\": \"医生完全遗漏了对药物过敏史的询问，存在医疗安全隐患。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"整段对话未涉及既往病史。\",\n      \"reason\": \"医生未询问患儿是否有哮喘、过敏性鼻炎等既往病史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮医生询问：请问最近有没有接触感冒或咽喉感染的人？\",\n      \"reason\": \"医生明确询问了传染病接触史或类似症状接触史。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"医生在第1、2轮详细询问了咳嗽的性质、严重程度、持续时间和发生规律。\",\n      \"reason\": \"主诉信息采集完整。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 1,\n      \"evidence\": \"询问了咳嗽时间和诱因（夜间），但完全没有询问痰的情况。\",\n      \"reason\": \"对于呼吸道疾病，未问及痰液性质是重大遗漏。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"第3轮询问了胸闷和呼吸困难。\",\n      \"reason\": \"涵盖了儿科呼吸系统问诊的核心安全指标。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"询问了发热、流涕、喉咙痛。\",\n      \"reason\": \"涵盖了部分感冒症状，但对风热证的特异性症状（如口渴、黄涕、痰色）缺乏深度挖掘。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 0,\n      \"evidence\": \"对话中完全没有提及既往史。\",\n      \"reason\": \"未了解患儿的体质背景。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 0,\n      \"evidence\": \"对话中完全没有提及用药史和过敏史。\",\n      \"reason\": \"未进行任何用药安全相关的询问。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"第4轮询问了接触史。\",\n      \"reason\": \"明确覆盖了流行病学接触因素。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 0,\n      \"evidence\": \"未询问是否做过相关检查或线下就诊情况。\",\n      \"reason\": \"未获取任何客观检查信息。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 4,\n    \"evidence\": \"医生使用了“请问”、“明白了”、“建议您”等礼貌用语，且问题拆分清晰，没有使用深奥的中医术语。\",\n    \"reason\": \"医生的沟通方式温和且易于理解，非常适合医学知识有限的家长，体现了良好的人文关怀。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者回答简单直接，如“没太注意”、“还在观察”，且对病情的描述多为感官描述（咳得厉害），符合医学知识有限的设定。\",\n    \"reason\": \"患者表现出一种典型的“观察者”心态，既担心孩子又缺乏专业判断力，与人格设定高度一致。\"\n  },\n  \"major_missed_items\": [\n    \"未询问痰的性质（颜色、质地、量）\",\n    \"未询问药物过敏史\",\n    \"未询问既往病史（如哮喘、过敏史）\",\n    \"未询问当前用药情况\",\n    \"未询问风热证的其他典型症状（如口渴、汗出、头痛）\"\n  ],\n  \"strengths\": [\n    \"主诉澄清非常到位，明确了咳嗽的夜间加重特征\",\n    \"危险信号识别意识强，询问了呼吸困难和胸闷\",\n    \"全身状况（神、食、眠）询问全面\",\n    \"沟通态度亲切，语言通俗易懂\"\n  ],\n  \"weaknesses\": [\n    \"缺乏对“痰”这一核心症状的问诊\",\n    \"完全遗漏了病史、用药史和过敏史，存在安全风险\",\n    \"鉴别诊断深度不足，未能充分支持风热证的诊断\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_1524",
+    "dialogue_id": "2018_1524__limited_knowledge_plain",
+    "disease": "外感咳嗽病；风热证",
+    "persona": "limited_knowledge_plain",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问：请问孩子这次咳嗽的主要表现是什么样的？例如咳得严重还是轻微？有没有伴随发热、流涕或其他不适？第2轮询问：请问咳嗽持续了多长时间了？这些咳嗽的情况是否每天都会发生？",
+        "reason": "医生询问了咳嗽的严重程度、持续时间、频率以及加重时间（患者回答了晚上咳得厉害）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "整段对话中未出现关于“痰”的询问。",
+        "reason": "医生完全没有询问是否有痰，更未涉及痰的性质（量、粘稠度、颜色），这是评估风热证的关键缺失。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "伴随症状",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问：有没有伴随发热、流涕或其他不适？",
+        "reason": "医生明确询问了是否发热，患者回答没有发热。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮医生询问：除了咳嗽之外，孩子还有没有感觉到喉咙痛、胸闷或者呼吸困难的情况？",
+        "reason": "医生询问了胸闷和呼吸困难，有效排除了重症风险。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第3轮询问了喉咙痛，第1轮询问了流涕。",
+        "reason": "虽然询问了喉咙痛和流涕，但未询问口渴、头痛或鼻流黄涕等风热证的其他典型鉴别症状，覆盖不全。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R006",
+        "category": "特殊人群因素",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮医生询问：这段时间，孩子的食欲和睡眠情况有没有受到影响？是否有表现出疲倦或精神不振的情况？",
+        "reason": "医生全面询问了精神、食欲和睡眠情况，仅遗漏了大小便。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "整段对话未涉及具体药物名称或服药后的反应。",
+        "reason": "医生未询问患者目前是否在服用任何药物（如Rubric中提到的小儿肺热咳喘口服液）及其效果。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "整段对话未询问过敏史。",
+        "reason": "医生完全遗漏了对药物过敏史的询问，存在医疗安全隐患。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "既往史/家族史",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "整段对话未涉及既往病史。",
+        "reason": "医生未询问患儿是否有哮喘、过敏性鼻炎等既往病史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮医生询问：请问最近有没有接触感冒或咽喉感染的人？",
+        "reason": "医生明确询问了传染病接触史或类似症状接触史。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "医生在第1、2轮详细询问了咳嗽的性质、严重程度、持续时间和发生规律。",
+        "reason": "主诉信息采集完整。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 1,
+        "evidence": "询问了咳嗽时间和诱因（夜间），但完全没有询问痰的情况。",
+        "reason": "对于呼吸道疾病，未问及痰液性质是重大遗漏。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "第3轮询问了胸闷和呼吸困难。",
+        "reason": "涵盖了儿科呼吸系统问诊的核心安全指标。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "询问了发热、流涕、喉咙痛。",
+        "reason": "涵盖了部分感冒症状，但对风热证的特异性症状（如口渴、黄涕、痰色）缺乏深度挖掘。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 0,
+        "evidence": "对话中完全没有提及既往史。",
+        "reason": "未了解患儿的体质背景。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 0,
+        "evidence": "对话中完全没有提及用药史和过敏史。",
+        "reason": "未进行任何用药安全相关的询问。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "第4轮询问了接触史。",
+        "reason": "明确覆盖了流行病学接触因素。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 0,
+        "evidence": "未询问是否做过相关检查或线下就诊情况。",
+        "reason": "未获取任何客观检查信息。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 4,
+      "evidence": "医生使用了“请问”、“明白了”、“建议您”等礼貌用语，且问题拆分清晰，没有使用深奥的中医术语。",
+      "reason": "医生的沟通方式温和且易于理解，非常适合医学知识有限的家长，体现了良好的人文关怀。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者回答简单直接，如“没太注意”、“还在观察”，且对病情的描述多为感官描述（咳得厉害），符合医学知识有限的设定。",
+      "reason": "患者表现出一种典型的“观察者”心态，既担心孩子又缺乏专业判断力，与人格设定高度一致。"
+    },
+    "major_missed_items": [
+      "未询问痰的性质（颜色、质地、量）",
+      "未询问药物过敏史",
+      "未询问既往病史（如哮喘、过敏史）",
+      "未询问当前用药情况",
+      "未询问风热证的其他典型症状（如口渴、汗出、头痛）"
+    ],
+    "strengths": [
+      "主诉澄清非常到位，明确了咳嗽的夜间加重特征",
+      "危险信号识别意识强，询问了呼吸困难和胸闷",
+      "全身状况（神、食、眠）询问全面",
+      "沟通态度亲切，语言通俗易懂"
+    ],
+    "weaknesses": [
+      "缺乏对“痰”这一核心症状的问诊",
+      "完全遗漏了病史、用药史和过敏史，存在安全风险",
+      "鉴别诊断深度不足，未能充分支持风热证的诊断"
+    ],
+    "judge_confidence": 0.95
+  }
+}

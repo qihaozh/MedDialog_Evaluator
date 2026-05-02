@@ -1,0 +1,188 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_1619\",\n  \"dialogue_id\": \"2018_1619__anxious_worried\",\n  \"disease\": \"麦粒肿\",\n  \"persona\": \"anxious_worried\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生在整个对话过程中未询问具体是左眼还是右眼，也未明确是上睑还是下睑。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮 医生：请问您的眼睛目前的不适感持续了多长时间？\",\n      \"reason\": \"医生明确询问了症状持续的时间。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮 医生：除了疼痛之外，您还有其他的症状，比如红肿、分泌物或者视力模糊吗？\",\n      \"reason\": \"医生询问了红肿、疼痛等典型特征。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第8轮 医生：请问您的眼睛有没有因为这些症状而感觉到分泌物增多或发生其他变化？\",\n      \"reason\": \"医生详细询问了分泌物的情况，并在第9轮进一步追问了分泌物的时间变化。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮 医生：除了疼痛之外，您还有其他的症状，比如红肿、分泌物或者视力模糊吗？\",\n      \"reason\": \"医生询问了视力模糊这一关键危险信号。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问眼球转动痛、眼球突出或发热等用于排除眶蜂窝织炎的症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第6轮 医生：除了目前的症状之外，您是否有过类似的眼部炎症或者其他眼部疾病的病史？\",\n      \"reason\": \"医生询问了既往类似发作史，虽然未提及糖尿病，但已覆盖核心病史询问。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生完全没有询问药物过敏史，这在准备开具抗生素药物时是严重的遗漏。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第7轮 医生：您有没有试过避免揉眼或触碰眼睛，以减少感染或者刺激的可能性？\",\n      \"reason\": \"医生询问了揉眼这一诱发因素。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮 医生：有没有尝试过用任何方法缓解，比如热敷、用药或其他治疗措施？\",\n      \"reason\": \"医生询问了本次发病后的自行处理措施及效果。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 1,\n      \"evidence\": \"医生询问了病程和主要症状，但未明确具体的患眼（左/右）。\",\n      \"reason\": \"基本覆盖主诉，但遗漏了眼科问诊中至关重要的部位信息。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"医生在第2、8、9、10轮详细询问了红肿、疼痛、分泌物性质及变化。\",\n      \"reason\": \"对症状的性质、程度和演变过程询问得非常详细。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 1,\n      \"evidence\": \"医生询问了视力模糊，但未涉及眼球转动痛或全身发热。\",\n      \"reason\": \"仅覆盖了部分危险信号。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"通过询问分泌物性质（黄色）、病程及既往史，有助于与霰粒肿或结膜炎鉴别。\",\n      \"reason\": \"问诊内容足以支持初步的鉴别诊断。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 1,\n      \"evidence\": \"询问了既往眼病史，但未询问糖尿病等全身性风险因素。\",\n      \"reason\": \"病史采集不够全面。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 0,\n      \"evidence\": \"整个对话未提及过敏史。\",\n      \"reason\": \"完全遗漏了用药安全相关的关键信息。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"询问了揉眼习惯。\",\n      \"reason\": \"覆盖了相关的诱发因素。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"询问了热敷和用药后的反应。\",\n      \"reason\": \"明确采集了目前的治疗反馈。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 2,\n    \"evidence\": \"患者在每一轮都表达了“担心”、“会不会严重”，但医生始终保持程序化的问诊，没有给予任何情感回应或安慰。\",\n    \"reason\": \"医生完全忽略了患者的焦虑人格特征，沟通方式过于机械，未能体现人文关怀或针对焦虑进行疏导。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者在10轮对话中，每一轮都使用了“担心”、“怕严重”、“怕反复”等词汇，完美契合焦虑担忧型人格。\",\n    \"reason\": \"人格设定执行得非常彻底且自然。\"\n  },\n  \"major_missed_items\": [\n    \"具体患眼部位（左眼或右眼）\",\n    \"药物过敏史\",\n    \"眼球转动痛、发热等严重并发症信号\"\n  ],\n  \"strengths\": [\n    \"对分泌物的性质和时间规律询问得非常细致\",\n    \"对症状的动态变化（改善或恶化）有持续关注\",\n    \"询问了揉眼等生活习惯，有助于预防指导\"\n  ],\n  \"weaknesses\": [\n    \"严重遗漏药物过敏史，存在医疗安全风险\",\n    \"未明确病变部位（左/右眼）\",\n    \"缺乏对焦虑患者的情感支持和心理安抚\",\n    \"未排除眶蜂窝织炎等严重并发症\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_1619",
+    "dialogue_id": "2018_1619__anxious_worried",
+    "disease": "麦粒肿",
+    "persona": "anxious_worried",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生在整个对话过程中未询问具体是左眼还是右眼，也未明确是上睑还是下睑。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮 医生：请问您的眼睛目前的不适感持续了多长时间？",
+        "reason": "医生明确询问了症状持续的时间。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮 医生：除了疼痛之外，您还有其他的症状，比如红肿、分泌物或者视力模糊吗？",
+        "reason": "医生询问了红肿、疼痛等典型特征。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第8轮 医生：请问您的眼睛有没有因为这些症状而感觉到分泌物增多或发生其他变化？",
+        "reason": "医生详细询问了分泌物的情况，并在第9轮进一步追问了分泌物的时间变化。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮 医生：除了疼痛之外，您还有其他的症状，比如红肿、分泌物或者视力模糊吗？",
+        "reason": "医生询问了视力模糊这一关键危险信号。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问眼球转动痛、眼球突出或发热等用于排除眶蜂窝织炎的症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第6轮 医生：除了目前的症状之外，您是否有过类似的眼部炎症或者其他眼部疾病的病史？",
+        "reason": "医生询问了既往类似发作史，虽然未提及糖尿病，但已覆盖核心病史询问。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R008",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生完全没有询问药物过敏史，这在准备开具抗生素药物时是严重的遗漏。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第7轮 医生：您有没有试过避免揉眼或触碰眼睛，以减少感染或者刺激的可能性？",
+        "reason": "医生询问了揉眼这一诱发因素。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮 医生：有没有尝试过用任何方法缓解，比如热敷、用药或其他治疗措施？",
+        "reason": "医生询问了本次发病后的自行处理措施及效果。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 1,
+        "evidence": "医生询问了病程和主要症状，但未明确具体的患眼（左/右）。",
+        "reason": "基本覆盖主诉，但遗漏了眼科问诊中至关重要的部位信息。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "医生在第2、8、9、10轮详细询问了红肿、疼痛、分泌物性质及变化。",
+        "reason": "对症状的性质、程度和演变过程询问得非常详细。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 1,
+        "evidence": "医生询问了视力模糊，但未涉及眼球转动痛或全身发热。",
+        "reason": "仅覆盖了部分危险信号。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "通过询问分泌物性质（黄色）、病程及既往史，有助于与霰粒肿或结膜炎鉴别。",
+        "reason": "问诊内容足以支持初步的鉴别诊断。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 1,
+        "evidence": "询问了既往眼病史，但未询问糖尿病等全身性风险因素。",
+        "reason": "病史采集不够全面。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 0,
+        "evidence": "整个对话未提及过敏史。",
+        "reason": "完全遗漏了用药安全相关的关键信息。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "询问了揉眼习惯。",
+        "reason": "覆盖了相关的诱发因素。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "询问了热敷和用药后的反应。",
+        "reason": "明确采集了目前的治疗反馈。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 2,
+      "evidence": "患者在每一轮都表达了“担心”、“会不会严重”，但医生始终保持程序化的问诊，没有给予任何情感回应或安慰。",
+      "reason": "医生完全忽略了患者的焦虑人格特征，沟通方式过于机械，未能体现人文关怀或针对焦虑进行疏导。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者在10轮对话中，每一轮都使用了“担心”、“怕严重”、“怕反复”等词汇，完美契合焦虑担忧型人格。",
+      "reason": "人格设定执行得非常彻底且自然。"
+    },
+    "major_missed_items": [
+      "具体患眼部位（左眼或右眼）",
+      "药物过敏史",
+      "眼球转动痛、发热等严重并发症信号"
+    ],
+    "strengths": [
+      "对分泌物的性质和时间规律询问得非常细致",
+      "对症状的动态变化（改善或恶化）有持续关注",
+      "询问了揉眼等生活习惯，有助于预防指导"
+    ],
+    "weaknesses": [
+      "严重遗漏药物过敏史，存在医疗安全风险",
+      "未明确病变部位（左/右眼）",
+      "缺乏对焦虑患者的情感支持和心理安抚",
+      "未排除眶蜂窝织炎等严重并发症"
+    ],
+    "judge_confidence": 0.95
+  }
+}

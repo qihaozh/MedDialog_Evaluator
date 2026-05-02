@@ -1,0 +1,189 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_1259\",\n  \"dialogue_id\": \"2018_1259__passive_brief\",\n  \"disease\": \"花斑癣\",\n  \"persona\": \"passive_brief\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮医生询问部位，患者回答“主要在手臂和胸口”；第4轮医生询问颜色，患者回答“颜色有点变深”。\",\n      \"reason\": \"医生明确询问了皮疹的部位和颜色特征。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮医生询问“这些色斑大概持续了多长时间了”，患者回答“大概一个多星期了”。\",\n      \"reason\": \"医生询问了症状持续的时间。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮患者主动提到“好像有点发痒”，第2轮医生追问“有没有随着时间变化出现加重或减轻的情况”，患者回答“有时会稍微痒一些”。\",\n      \"reason\": \"医生通过追问确认了瘙痒感及其变化。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第7轮医生询问“是否还出现过其他皮肤方面的不适或症状，比如疼痛、灼热感”，患者回答“没有”。\",\n      \"reason\": \"医生排查了疼痛、灼热等继发感染或严重炎症的信号。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"对话中未提及鳞屑或出汗后症状是否加重。\",\n      \"reason\": \"医生虽然在第4轮询问了皮肤质地（厚、干燥），但未特指“细薄鳞屑”，也完全未询问“汗后加重”这一花斑癣典型特征。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第10轮医生询问“是否曾接受过皮肤科的检查或治疗，有过类似情况的确诊或处理经历吗”，患者回答“没有”。\",\n      \"reason\": \"医生询问了既往检查和确诊经历。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第10轮医生询问了既往治疗经历，患者表示“没有治疗过类似的问题”。\",\n      \"reason\": \"通过询问既往治疗史，确认了患者并无相关用药史，间接完成了对特定药物效果的排查。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"对话中未出现关于药物过敏史的询问。\",\n      \"reason\": \"医生完全遗漏了对药物过敏史的询问，这在开药前是必要的安全核查。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"对话中未询问患者是否处于妊娠期或哺乳期。\",\n      \"reason\": \"医生未排查特殊生理时期，存在用药风险隐患。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第5轮医生询问了接触物，但未涉及高温、多汗环境或共用毛巾等习惯。\",\n      \"reason\": \"医生未针对花斑癣的诱发因素（多汗、潮湿环境）进行询问。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮医生询问症状，第2轮询问持续时间，第3轮询问部位。\",\n      \"reason\": \"医生对主诉的部位、性质、时间进行了完整的初步采集。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第4轮询问颜色和质地变化，第7轮询问伴随症状。\",\n      \"reason\": \"医生详细询问了皮疹的颜色、质地及伴随的瘙痒、疼痛等特征。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"第7轮询问了疼痛、灼热感及敏感度。\",\n      \"reason\": \"医生有效排查了皮肤科常见的炎症或感染危险信号。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"第5轮询问接触史，第9轮询问家族史。\",\n      \"reason\": \"医生尝试通过接触史和家族史进行鉴别，但遗漏了花斑癣关键的鳞屑和汗后加重特征。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 1,\n      \"evidence\": \"第6轮询问既往史，第10轮询问检查治疗史。\",\n      \"reason\": \"询问了既往病史，但未覆盖妊娠/哺乳期等特殊生理状态风险。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 0,\n      \"evidence\": \"全篇未提及药物过敏。\",\n      \"reason\": \"医生完全没有询问过敏史。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 0,\n      \"evidence\": \"仅在第5轮询问了接触物，未涉及生活环境和卫生习惯。\",\n      \"reason\": \"未询问与花斑癣密切相关的多汗、高温环境等社会生活因素。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"第10轮明确询问了是否做过皮肤科检查。\",\n      \"reason\": \"医生询问了既往的医疗检查经历。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 4,\n    \"evidence\": \"医生采用了结构化的提问方式，每轮问题指向明确，适合回答简短的患者。\",\n    \"reason\": \"面对被动简短型患者，医生通过封闭式或半开放式问题引导，能够有效获取基本信息，但在患者回答过于笼统时缺乏进一步的深度挖掘。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者的回答如“大概一个多星期了”、“没有特别注意到”、“没有印象”等，非常符合被动简短型的设定。\",\n    \"reason\": \"模拟患者严格遵循了人格设定，回答简洁、不主动提供额外信息，且语气被动。\"\n  },\n  \"major_missed_items\": [\n    \"未询问药物过敏史\",\n    \"未询问女性患者的妊娠/哺乳状态\",\n    \"未询问皮疹是否有细薄鳞屑\",\n    \"未询问症状是否在出汗后加重\",\n    \"未询问高温、多汗的生活环境\"\n  ],\n  \"strengths\": [\n    \"问诊逻辑清晰，从主诉到症状特征再到既往史，层次分明。\",\n    \"对皮疹的部位、颜色、持续时间等基础信息采集完整。\",\n    \"排查了疼痛、灼热等危险信号。\"\n  ],\n  \"weaknesses\": [\n    \"缺乏用药安全意识，完全遗漏过敏史和特殊人群排查。\",\n    \"对花斑癣的特异性体征（鳞屑、汗后加重）缺乏针对性问诊。\",\n    \"生活习惯及环境诱因问诊不足。\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_1259",
+    "dialogue_id": "2018_1259__passive_brief",
+    "disease": "花斑癣",
+    "persona": "passive_brief",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮医生询问部位，患者回答“主要在手臂和胸口”；第4轮医生询问颜色，患者回答“颜色有点变深”。",
+        "reason": "医生明确询问了皮疹的部位和颜色特征。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮医生询问“这些色斑大概持续了多长时间了”，患者回答“大概一个多星期了”。",
+        "reason": "医生询问了症状持续的时间。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮患者主动提到“好像有点发痒”，第2轮医生追问“有没有随着时间变化出现加重或减轻的情况”，患者回答“有时会稍微痒一些”。",
+        "reason": "医生通过追问确认了瘙痒感及其变化。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第7轮医生询问“是否还出现过其他皮肤方面的不适或症状，比如疼痛、灼热感”，患者回答“没有”。",
+        "reason": "医生排查了疼痛、灼热等继发感染或严重炎症的信号。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "对话中未提及鳞屑或出汗后症状是否加重。",
+        "reason": "医生虽然在第4轮询问了皮肤质地（厚、干燥），但未特指“细薄鳞屑”，也完全未询问“汗后加重”这一花斑癣典型特征。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第10轮医生询问“是否曾接受过皮肤科的检查或治疗，有过类似情况的确诊或处理经历吗”，患者回答“没有”。",
+        "reason": "医生询问了既往检查和确诊经历。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第10轮医生询问了既往治疗经历，患者表示“没有治疗过类似的问题”。",
+        "reason": "通过询问既往治疗史，确认了患者并无相关用药史，间接完成了对特定药物效果的排查。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R008",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "对话中未出现关于药物过敏史的询问。",
+        "reason": "医生完全遗漏了对药物过敏史的询问，这在开药前是必要的安全核查。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "特殊人群因素",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "对话中未询问患者是否处于妊娠期或哺乳期。",
+        "reason": "医生未排查特殊生理时期，存在用药风险隐患。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第5轮医生询问了接触物，但未涉及高温、多汗环境或共用毛巾等习惯。",
+        "reason": "医生未针对花斑癣的诱发因素（多汗、潮湿环境）进行询问。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮医生询问症状，第2轮询问持续时间，第3轮询问部位。",
+        "reason": "医生对主诉的部位、性质、时间进行了完整的初步采集。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第4轮询问颜色和质地变化，第7轮询问伴随症状。",
+        "reason": "医生详细询问了皮疹的颜色、质地及伴随的瘙痒、疼痛等特征。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "第7轮询问了疼痛、灼热感及敏感度。",
+        "reason": "医生有效排查了皮肤科常见的炎症或感染危险信号。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "第5轮询问接触史，第9轮询问家族史。",
+        "reason": "医生尝试通过接触史和家族史进行鉴别，但遗漏了花斑癣关键的鳞屑和汗后加重特征。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 1,
+        "evidence": "第6轮询问既往史，第10轮询问检查治疗史。",
+        "reason": "询问了既往病史，但未覆盖妊娠/哺乳期等特殊生理状态风险。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 0,
+        "evidence": "全篇未提及药物过敏。",
+        "reason": "医生完全没有询问过敏史。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 0,
+        "evidence": "仅在第5轮询问了接触物，未涉及生活环境和卫生习惯。",
+        "reason": "未询问与花斑癣密切相关的多汗、高温环境等社会生活因素。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "第10轮明确询问了是否做过皮肤科检查。",
+        "reason": "医生询问了既往的医疗检查经历。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 4,
+      "evidence": "医生采用了结构化的提问方式，每轮问题指向明确，适合回答简短的患者。",
+      "reason": "面对被动简短型患者，医生通过封闭式或半开放式问题引导，能够有效获取基本信息，但在患者回答过于笼统时缺乏进一步的深度挖掘。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者的回答如“大概一个多星期了”、“没有特别注意到”、“没有印象”等，非常符合被动简短型的设定。",
+      "reason": "模拟患者严格遵循了人格设定，回答简洁、不主动提供额外信息，且语气被动。"
+    },
+    "major_missed_items": [
+      "未询问药物过敏史",
+      "未询问女性患者的妊娠/哺乳状态",
+      "未询问皮疹是否有细薄鳞屑",
+      "未询问症状是否在出汗后加重",
+      "未询问高温、多汗的生活环境"
+    ],
+    "strengths": [
+      "问诊逻辑清晰，从主诉到症状特征再到既往史，层次分明。",
+      "对皮疹的部位、颜色、持续时间等基础信息采集完整。",
+      "排查了疼痛、灼热等危险信号。"
+    ],
+    "weaknesses": [
+      "缺乏用药安全意识，完全遗漏过敏史和特殊人群排查。",
+      "对花斑癣的特异性体征（鳞屑、汗后加重）缺乏针对性问诊。",
+      "生活习惯及环境诱因问诊不足。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

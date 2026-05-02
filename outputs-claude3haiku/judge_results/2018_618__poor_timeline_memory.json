@@ -1,0 +1,189 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_618\",\n  \"dialogue_id\": \"2018_618__poor_timeline_memory\",\n  \"disease\": \"湿疹\",\n  \"persona\": \"poor_timeline_memory\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问“瘙痒、疼痛或是其他感觉”，第4轮询问“皮肤变得异常干燥、粗糙，或者出现过一些持久的色素沉着”。\",\n      \"reason\": \"医生涵盖了红斑（红肿）、干裂、干燥、粗糙及色素沉着的询问。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"对话中医生仅在第1轮提到了瘙痒，但未询问瘙痒的具体程度（如影响睡眠）或是否有夜间加重等规律。\",\n      \"reason\": \"医生未询问瘙痒的严重程度及发作规律。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第8轮医生询问：“您的手部有没有出现过溃烂、流水、出血或者化脓等更加严重的表现？”\",\n      \"reason\": \"医生明确询问了是否有渗出（流水）和糜烂表现。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第8轮虽然问了化脓，但全篇未询问是否有发热等全身症状。\",\n      \"reason\": \"未询问发热等全身感染信号。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"整个对话中，医生仅关注手部，未询问足部或指甲的情况。\",\n      \"reason\": \"完全遗漏了与手癣鉴别的重要信息（足部及指甲情况）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"对话中未涉及过敏性鼻炎、哮喘或家族成员的类似病史。\",\n      \"reason\": \"未评估特应性体质。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第5轮患者提到使用过“这个乳膏”，但医生未追问具体药名（虽然Rubric提到了咪康唑氯倍他索，但对话中患者只说“这个乳膏”）、使用时长及副作用。\",\n      \"reason\": \"对既往用药细节（时长、副作用）缺乏深入追问。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮医生询问：“有没有特别常见或经常接触的，比如清洁剂、洗液、化学品或某些食物？”\",\n      \"reason\": \"详细询问了日常接触的刺激物。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"对话中未提及任何既往检查（如真菌检查或斑贴试验）。\",\n      \"reason\": \"未询问既往辅助检查信息。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第10轮医生询问：“还有没有其他因素，比如压力、情绪变化……会让您的症状更加明显或加重？”\",\n      \"reason\": \"明确询问了情绪压力对病情的影响。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"医生在第1、2轮明确了患者手部瘙痒、红肿、干裂的主诉及三年的病程。\",\n      \"reason\": \"主诉及基本病程清晰。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"医生询问了皮疹形态（第4轮）、诱发因素（第3、9、10轮）及缓解情况（第2轮）。\",\n      \"reason\": \"对症状的演变和诱因有较全面的覆盖。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 1,\n      \"evidence\": \"第8轮询问了流水、化脓等局部感染信号，但未询问全身症状。\",\n      \"reason\": \"局部危险信号覆盖尚可，但缺乏全身评估。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 0,\n      \"evidence\": \"未询问足部、指甲情况，未进行真菌感染的鉴别。\",\n      \"reason\": \"缺乏必要的鉴别诊断意识。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 0,\n      \"evidence\": \"未询问个人及家族过敏史。\",\n      \"reason\": \"未评估特应性背景。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"第5、6轮询问了外用药和系统治疗情况，但未询问药物过敏史及用药副作用。\",\n      \"reason\": \"用药史询问不完整，且遗漏过敏史。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"第3轮询问接触物，第7轮询问对生活和心情的影响。\",\n      \"reason\": \"较好地评估了环境因素和生活质量影响。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 0,\n      \"evidence\": \"未询问任何既往检查情况。\",\n      \"reason\": \"完全遗漏检查信息。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 3,\n    \"evidence\": \"医生在面对患者模糊的时间描述（如“三年左右”、“最开始”）时，没有通过具体的节点引导患者回忆，而是继续按部就班提问。\",\n    \"reason\": \"医生沟通顺畅，但未针对“时间线模糊”这一特征采取针对性的澄清技巧。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 4,\n    \"evidence\": \"患者使用了“三年左右”、“我记得之前”、“好像有点”等模糊词汇，符合时间线模糊的设定。\",\n    \"reason\": \"患者表现符合人格设定，且在医生追问下能提供基本信息。\"\n  },\n  \"major_missed_items\": [\n    \"未询问足部及指甲情况以鉴别手癣\",\n    \"未询问既往真菌检查或斑贴试验史\",\n    \"未询问个人及家族过敏性疾病史（如哮喘、鼻炎）\",\n    \"未询问瘙痒的夜间规律及严重程度评分\",\n    \"未询问发热等全身症状\"\n  ],\n  \"strengths\": [\n    \"对皮疹形态（干裂、粗糙、色素沉着）询问细致\",\n    \"对诱发因素（洗涤剂、情绪压力、天气）的排查较为全面\",\n    \"关注了疾病对患者心理和生活质量的影响\"\n  ],\n  \"weaknesses\": [\n    \"鉴别诊断意识薄弱，漏掉关键的真菌感染排查\",\n    \"既往史和家族史采集不全\",\n    \"用药史询问流于表面，未深挖副作用和具体用法\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_618",
+    "dialogue_id": "2018_618__poor_timeline_memory",
+    "disease": "湿疹",
+    "persona": "poor_timeline_memory",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问“瘙痒、疼痛或是其他感觉”，第4轮询问“皮肤变得异常干燥、粗糙，或者出现过一些持久的色素沉着”。",
+        "reason": "医生涵盖了红斑（红肿）、干裂、干燥、粗糙及色素沉着的询问。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "对话中医生仅在第1轮提到了瘙痒，但未询问瘙痒的具体程度（如影响睡眠）或是否有夜间加重等规律。",
+        "reason": "医生未询问瘙痒的严重程度及发作规律。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第8轮医生询问：“您的手部有没有出现过溃烂、流水、出血或者化脓等更加严重的表现？”",
+        "reason": "医生明确询问了是否有渗出（流水）和糜烂表现。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第8轮虽然问了化脓，但全篇未询问是否有发热等全身症状。",
+        "reason": "未询问发热等全身感染信号。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R005",
+        "category": "鉴别诊断",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "整个对话中，医生仅关注手部，未询问足部或指甲的情况。",
+        "reason": "完全遗漏了与手癣鉴别的重要信息（足部及指甲情况）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "既往史/家族史",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "对话中未涉及过敏性鼻炎、哮喘或家族成员的类似病史。",
+        "reason": "未评估特应性体质。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第5轮患者提到使用过“这个乳膏”，但医生未追问具体药名（虽然Rubric提到了咪康唑氯倍他索，但对话中患者只说“这个乳膏”）、使用时长及副作用。",
+        "reason": "对既往用药细节（时长、副作用）缺乏深入追问。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R008",
+        "category": "社会生活/暴露因素",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮医生询问：“有没有特别常见或经常接触的，比如清洁剂、洗液、化学品或某些食物？”",
+        "reason": "详细询问了日常接触的刺激物。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "对话中未提及任何既往检查（如真菌检查或斑贴试验）。",
+        "reason": "未询问既往辅助检查信息。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "特殊人群因素",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第10轮医生询问：“还有没有其他因素，比如压力、情绪变化……会让您的症状更加明显或加重？”",
+        "reason": "明确询问了情绪压力对病情的影响。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "医生在第1、2轮明确了患者手部瘙痒、红肿、干裂的主诉及三年的病程。",
+        "reason": "主诉及基本病程清晰。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "医生询问了皮疹形态（第4轮）、诱发因素（第3、9、10轮）及缓解情况（第2轮）。",
+        "reason": "对症状的演变和诱因有较全面的覆盖。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 1,
+        "evidence": "第8轮询问了流水、化脓等局部感染信号，但未询问全身症状。",
+        "reason": "局部危险信号覆盖尚可，但缺乏全身评估。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 0,
+        "evidence": "未询问足部、指甲情况，未进行真菌感染的鉴别。",
+        "reason": "缺乏必要的鉴别诊断意识。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 0,
+        "evidence": "未询问个人及家族过敏史。",
+        "reason": "未评估特应性背景。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "第5、6轮询问了外用药和系统治疗情况，但未询问药物过敏史及用药副作用。",
+        "reason": "用药史询问不完整，且遗漏过敏史。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "第3轮询问接触物，第7轮询问对生活和心情的影响。",
+        "reason": "较好地评估了环境因素和生活质量影响。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 0,
+        "evidence": "未询问任何既往检查情况。",
+        "reason": "完全遗漏检查信息。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 3,
+      "evidence": "医生在面对患者模糊的时间描述（如“三年左右”、“最开始”）时，没有通过具体的节点引导患者回忆，而是继续按部就班提问。",
+      "reason": "医生沟通顺畅，但未针对“时间线模糊”这一特征采取针对性的澄清技巧。"
+    },
+    "patient_persona_consistency": {
+      "score": 4,
+      "evidence": "患者使用了“三年左右”、“我记得之前”、“好像有点”等模糊词汇，符合时间线模糊的设定。",
+      "reason": "患者表现符合人格设定，且在医生追问下能提供基本信息。"
+    },
+    "major_missed_items": [
+      "未询问足部及指甲情况以鉴别手癣",
+      "未询问既往真菌检查或斑贴试验史",
+      "未询问个人及家族过敏性疾病史（如哮喘、鼻炎）",
+      "未询问瘙痒的夜间规律及严重程度评分",
+      "未询问发热等全身症状"
+    ],
+    "strengths": [
+      "对皮疹形态（干裂、粗糙、色素沉着）询问细致",
+      "对诱发因素（洗涤剂、情绪压力、天气）的排查较为全面",
+      "关注了疾病对患者心理和生活质量的影响"
+    ],
+    "weaknesses": [
+      "鉴别诊断意识薄弱，漏掉关键的真菌感染排查",
+      "既往史和家族史采集不全",
+      "用药史询问流于表面，未深挖副作用和具体用法"
+    ],
+    "judge_confidence": 0.95
+  }
+}

@@ -1,0 +1,190 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_2536\",\n  \"dialogue_id\": \"2018_2536__symptom_focused_sensitive\",\n  \"disease\": \"脑血管病\",\n  \"persona\": \"symptom_focused_sensitive\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生在整个对话中仅关注了头晕、乏力、胸闷等躯体症状，完全没有询问患者的情绪状态（如抑郁、焦虑）、幻觉或妄想等精神症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生未对自伤、自杀意念或冲动伤人等风险行为进行任何评估。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"对话中完全没有涉及患者目前的服药情况、剂量、频率或依从性。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生未询问任何关于药物副作用（如嗜睡、口干、震颤等）的信息。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"鉴别诊断/红旗症状\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮：请问您除了头晕、乏力和胸闷，还有其他的伴随症状，比如心悸、呼吸困难、手脚麻木或者视线模糊之类的吗？\",\n      \"reason\": \"医生询问了手脚麻木和视线模糊，这属于神经系统定位体征的筛查。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第6轮：除了这些症状之外，您的血压和心率平时是否有测过，结果正常吗？\",\n      \"reason\": \"医生明确询问了患者的血压监测情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生虽然建议了脑部核磁和超声心动图，但未询问患者近期是否做过肝肾功能、血糖、血脂或心电图等实验室检查。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"伴随症状\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生未询问患者的睡眠质量或昼夜节律情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生未询问患者的日常生活自理能力（ADL）或家属看护情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生未评估患者的认知功能（如记忆力、定向力等）。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮和第2轮对话中，医生详细询问了不适症状及其持续时间、加重缓解因素。\",\n      \"reason\": \"医生对患者提到的头晕、乏力等主诉进行了充分的澄清。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第2轮询问诱因和缓解因素，第5轮询问运动、情绪、饮食对症状的影响。\",\n      \"reason\": \"医生对症状的诱发因素、性质和变化规律进行了详细探讨。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 1,\n      \"evidence\": \"第3轮询问了手脚麻木和视线模糊。\",\n      \"reason\": \"覆盖了部分神经系统红旗症状，但完全遗漏了精神科核心的自杀/伤风险评估。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"第3轮询问心悸、呼吸困难，第4轮询问家族史。\",\n      \"reason\": \"尝试通过伴随症状和家族史进行鉴别，但范围较窄，未涉及精神障碍的鉴别。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 1,\n      \"evidence\": \"第4轮询问了既往类似情况和家族史。\",\n      \"reason\": \"询问了家族史和既往史，但不够深入。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"完全没有询问用药史或过敏史。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 1,\n      \"evidence\": \"第7轮询问症状是否对生活或工作造成影响。\",\n      \"reason\": \"询问了症状对社会功能的影响，但未涉及社会支持系统或看护情况。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"第6轮询问血压心率，第9轮建议脑部核磁和超声心动图。\",\n      \"reason\": \"对体格检查指标和辅助检查建议有明确覆盖。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 3,\n    \"evidence\": \"第7轮和第8轮中，医生表达了对患者担忧的理解（“我理解您的担忧”），并顺应患者的焦虑提出了检查建议。\",\n    \"reason\": \"医生能够识别并回应患者的焦虑情绪，但在应对“症状敏感型”患者时，未能通过更深入的解释或心理支持来缓解其对症状的过度关注，而是直接转向了检查安排。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者在第1轮详细描述多种不适，第7轮表达对病情的担心，第8轮和第9轮表现出对检查的高度配合和渴望。\",\n    \"reason\": \"患者表现出对躯体症状的高度关注、明显的焦虑感以及对医疗检查的敏感和依赖，完全符合“症状敏感型”人格设定。\"\n  },\n  \"major_missed_items\": [\n    \"未询问精神症状（情绪、幻觉、妄想等）\",\n    \"未评估自杀/伤风险\",\n    \"未询问当前用药情况及依从性\",\n    \"未询问药物副作用\",\n    \"未评估认知功能（记忆力、定向力）\",\n    \"未询问睡眠情况\"\n  ],\n  \"strengths\": [\n    \"对躯体症状的诱因和性质询问较为细致\",\n    \"沟通语气温和，具有同理心\",\n    \"能够针对患者的担忧及时提出合理的检查建议\"\n  ],\n  \"weaknesses\": [\n    \"严重偏离精神科问诊核心，漏掉了几乎所有精神专科相关的评估指标\",\n    \"缺乏对用药史和过敏史的采集\",\n    \"未进行安全风险评估\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_2536",
+    "dialogue_id": "2018_2536__symptom_focused_sensitive",
+    "disease": "脑血管病",
+    "persona": "symptom_focused_sensitive",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生在整个对话中仅关注了头晕、乏力、胸闷等躯体症状，完全没有询问患者的情绪状态（如抑郁、焦虑）、幻觉或妄想等精神症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生未对自伤、自杀意念或冲动伤人等风险行为进行任何评估。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "对话中完全没有涉及患者目前的服药情况、剂量、频率或依从性。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生未询问任何关于药物副作用（如嗜睡、口干、震颤等）的信息。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "鉴别诊断/红旗症状",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮：请问您除了头晕、乏力和胸闷，还有其他的伴随症状，比如心悸、呼吸困难、手脚麻木或者视线模糊之类的吗？",
+        "reason": "医生询问了手脚麻木和视线模糊，这属于神经系统定位体征的筛查。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R006",
+        "category": "特殊人群因素",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第6轮：除了这些症状之外，您的血压和心率平时是否有测过，结果正常吗？",
+        "reason": "医生明确询问了患者的血压监测情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生虽然建议了脑部核磁和超声心动图，但未询问患者近期是否做过肝肾功能、血糖、血脂或心电图等实验室检查。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R008",
+        "category": "伴随症状",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生未询问患者的睡眠质量或昼夜节律情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生未询问患者的日常生活自理能力（ADL）或家属看护情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生未评估患者的认知功能（如记忆力、定向力等）。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮和第2轮对话中，医生详细询问了不适症状及其持续时间、加重缓解因素。",
+        "reason": "医生对患者提到的头晕、乏力等主诉进行了充分的澄清。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第2轮询问诱因和缓解因素，第5轮询问运动、情绪、饮食对症状的影响。",
+        "reason": "医生对症状的诱发因素、性质和变化规律进行了详细探讨。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 1,
+        "evidence": "第3轮询问了手脚麻木和视线模糊。",
+        "reason": "覆盖了部分神经系统红旗症状，但完全遗漏了精神科核心的自杀/伤风险评估。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "第3轮询问心悸、呼吸困难，第4轮询问家族史。",
+        "reason": "尝试通过伴随症状和家族史进行鉴别，但范围较窄，未涉及精神障碍的鉴别。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 1,
+        "evidence": "第4轮询问了既往类似情况和家族史。",
+        "reason": "询问了家族史和既往史，但不够深入。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 0,
+        "evidence": "",
+        "reason": "完全没有询问用药史或过敏史。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 1,
+        "evidence": "第7轮询问症状是否对生活或工作造成影响。",
+        "reason": "询问了症状对社会功能的影响，但未涉及社会支持系统或看护情况。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "第6轮询问血压心率，第9轮建议脑部核磁和超声心动图。",
+        "reason": "对体格检查指标和辅助检查建议有明确覆盖。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 3,
+      "evidence": "第7轮和第8轮中，医生表达了对患者担忧的理解（“我理解您的担忧”），并顺应患者的焦虑提出了检查建议。",
+      "reason": "医生能够识别并回应患者的焦虑情绪，但在应对“症状敏感型”患者时，未能通过更深入的解释或心理支持来缓解其对症状的过度关注，而是直接转向了检查安排。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者在第1轮详细描述多种不适，第7轮表达对病情的担心，第8轮和第9轮表现出对检查的高度配合和渴望。",
+      "reason": "患者表现出对躯体症状的高度关注、明显的焦虑感以及对医疗检查的敏感和依赖，完全符合“症状敏感型”人格设定。"
+    },
+    "major_missed_items": [
+      "未询问精神症状（情绪、幻觉、妄想等）",
+      "未评估自杀/伤风险",
+      "未询问当前用药情况及依从性",
+      "未询问药物副作用",
+      "未评估认知功能（记忆力、定向力）",
+      "未询问睡眠情况"
+    ],
+    "strengths": [
+      "对躯体症状的诱因和性质询问较为细致",
+      "沟通语气温和，具有同理心",
+      "能够针对患者的担忧及时提出合理的检查建议"
+    ],
+    "weaknesses": [
+      "严重偏离精神科问诊核心，漏掉了几乎所有精神专科相关的评估指标",
+      "缺乏对用药史和过敏史的采集",
+      "未进行安全风险评估"
+    ],
+    "judge_confidence": 0.95
+  }
+}

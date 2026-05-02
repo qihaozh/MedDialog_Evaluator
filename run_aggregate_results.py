@@ -3,7 +3,7 @@ import pandas as pd
 from tqdm import tqdm
 from src.io_utils import load_json, save_json
 from src.data_models import DialogueJudgeResult, RubricResult, UniversalDimensionScore, PersonaAdaptation
-from src.scoring import compute_case_specific_score, compute_universal_score, compute_persona_score, compute_total_score, compute_category_scores
+from src.scoring import compute_case_specific_score, compute_universal_score, compute_persona_score, compute_patient_persona_consistency_score, compute_total_score, compute_category_scores
 
 def run():
     parser = argparse.ArgumentParser()
@@ -13,8 +13,10 @@ def run():
     weights = config['scoring']['total_score_weights']
     num_dim = len(config['universal_dimensions'])
     
-    res_dir = os.path.join(config['output_dir'], 'judge_results')
-    rep_dir = os.path.join(config['output_dir'], 'reports')
+    # 获取输出配置，支持新的 judge_result_dir 和 report_dir
+    res_dir = config.get('judge_result_dir', os.path.join(config.get('output_dir', 'outputs'), 'judge_results'))
+    rep_dir = config.get('report_dir', os.path.join(config.get('output_dir', 'outputs'), 'reports'))
+    
     os.makedirs(rep_dir, exist_ok=True)
     
     records = []
@@ -27,19 +29,20 @@ def run():
 
             parsed_data = data['parsed']
             
-            # Robust data cleaning for Pydantic validation
-            
-            # 1. Fix major_missed_items: convert Lst[str] to List[dict]
+            # 1. Fix major_missed_items: ensure it's a list of strings
             if 'major_missed_items' in parsed_data and isinstance(parsed_data['major_missed_items'], list):
                 new_missed = []
                 for item in parsed_data['major_missed_items']:
-                    if isinstance(item, str):
-                        new_missed.append({"rubric_id": "Unknown", "description": item, "importance": 0})
-                    else:
+                    if isinstance(item, dict):
+                        # 如果是字典，提取 description 字段（之前旧脚本生成的格式）
+                        new_missed.append(item.get('description', str(item)))
+                    elif isinstance(item, str):
                         new_missed.append(item)
+                    else:
+                        new_missed.append(str(item))
                 parsed_data['major_missed_items'] = new_missed
 
-            # 2. Fix rubric_results: ensure 'evidence' and 'reason' are strings, not None
+            # 2. Fix rubric_results: ensure 'evidence' and 'reason' are strings, not None, and fill missing category
             if 'rubric_results' in parsed_data and isinstance(parsed_data['rubric_results'], list):
                 for r in parsed_data['rubric_results']:
                     if r.get('evidence') is None:
@@ -50,6 +53,8 @@ def run():
                         r['verdict'] = "Not Satisfied"
                     if r.get('score') is None:
                         r['score'] = 0
+                    if r.get('category') is None:
+                        r['category'] = "Unknown"
 
             # 3. Fix universal_dimension_scores: ensure strings, not None
             if 'universal_dimension_scores' in parsed_data and isinstance(parsed_data['universal_dimension_scores'], list):
@@ -67,13 +72,14 @@ def run():
         c_score = compute_case_specific_score(parsed.rubric_results)
         u_score = compute_universal_score(parsed.universal_dimension_scores, num_dim)
         p_score = compute_persona_score(parsed.persona_adaptation)
-        t_score = compute_total_score(c_score, u_score, p_score, weights)
+        ppc_score = compute_patient_persona_consistency_score(parsed.patient_persona_consistency) if hasattr(parsed, 'patient_persona_consistency') and parsed.patient_persona_consistency else None
+        t_score = compute_total_score(c_score, u_score, p_score, ppc_score, weights)
         cat_scores = compute_category_scores(parsed.rubric_results)
         
         for m in parsed.major_missed_items:
             missed_items.append({
-                "disease": parsed.disease, "rubric_id": m.rubric_id, 
-                "description": m.description, "importance": m.importance
+                "disease": parsed.disease, "rubric_id": "Unknown", 
+                "description": m, "importance": 0
             })
             
         records.append({
@@ -81,9 +87,10 @@ def run():
             "disease": parsed.disease, "persona": parsed.persona,
             "turn_count": len(parsed.universal_dimension_scores), # rough prox
             "case_specific_rubric_score": c_score, "universal_structure_score": u_score,
-            "persona_adaptation_score": p_score, "total_score": t_score,
+            "persona_adaptation_score": p_score, "patient_persona_consistency_score": ppc_score,
+            "total_score": t_score,
             "category_scores_json": json.dumps(cat_scores, ensure_ascii=False),
-            "major_missed_items_json": json.dumps([m.model_dump() for m in parsed.major_missed_items], ensure_ascii=False),
+            "major_missed_items_json": json.dumps(parsed.major_missed_items, ensure_ascii=False),
             "judge_confidence": parsed.judge_confidence
         })
 
@@ -96,7 +103,8 @@ def run():
         mean_total_score=('total_score', 'mean'),
         mean_case_specific_score=('case_specific_rubric_score', 'mean'),
         mean_universal_score=('universal_structure_score', 'mean'),
-        mean_persona_score=('persona_adaptation_score', 'mean'),
+        mean_persona_adaptation_score=('persona_adaptation_score', 'mean'),
+        mean_patient_persona_consistency_score=('patient_persona_consistency_score', 'mean'),
         mean_judge_confidence=('judge_confidence', 'mean')
     ).reset_index()
     by_persona.to_csv(os.path.join(rep_dir, "by_persona.csv"), index=False)
@@ -106,7 +114,8 @@ def run():
         mean_total_score=('total_score', 'mean'),
         mean_case_specific_score=('case_specific_rubric_score', 'mean'),
         mean_universal_score=('universal_structure_score', 'mean'),
-        mean_persona_score=('persona_adaptation_score', 'mean')
+        mean_persona_adaptation_score=('persona_adaptation_score', 'mean'),
+        mean_patient_persona_consistency_score=('patient_persona_consistency_score', 'mean')
     ).reset_index()
     by_disease.to_csv(os.path.join(rep_dir, "by_disease.csv"), index=False)
     

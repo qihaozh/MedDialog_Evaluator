@@ -1,0 +1,190 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_148\",\n  \"dialogue_id\": \"2018_148__symptom_focused_sensitive\",\n  \"disease\": \"神经衰弱\",\n  \"persona\": \"symptom_focused_sensitive\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问：“请问您的主要不适症状是什么，什么时候开始出现的呢？”；第3轮医生询问：“这些症状大概持续了多久了？”\",\n      \"reason\": \"医生在第一轮和第三轮明确询问了症状的持续时间。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第2轮医生询问：“除了脑袋沉重和睡眠不佳之外，您还有没有其他不适的感觉，比如头晕、心悸、疲乏或者情绪波动呢？”\",\n      \"reason\": \"医生仅泛泛询问了是否有“疲乏”，并未进一步区分是脑力易疲劳（如注意力、记忆力）还是体力易疲劳，未达到Rubric要求的深度。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第7轮医生询问：“这些情况下，您的睡眠和精神状态有没有明显的改善或变化？”\",\n      \"reason\": \"医生虽然关注到了睡眠，但并未询问睡眠障碍的具体形式（如入睡困难、易醒、多梦等）。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"伴随症状\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮医生询问：“比如头晕、心悸、疲乏或者情绪波动呢？”\",\n      \"reason\": \"医生询问了头晕等躯体不适症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"对话中完全没有涉及自伤或自杀意念的筛查。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第2轮医生询问：“比如头晕、心悸、疲乏或者情绪波动呢？”\",\n      \"reason\": \"医生仅询问了情绪波动，未针对抑郁症的核心症状（持久情绪低落、兴趣丧失、愉悦感缺乏）进行鉴别询问。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮医生询问：“比如头晕、心悸、疲乏或者情绪波动呢？”（包含心悸）；第9轮医生询问：“您有没有觉得手脚发凉或者出汗过多的情况？”\",\n      \"reason\": \"医生询问了心悸和多汗，属于甲亢疑似症状的筛查。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问既往用药史，特别是未提及“安神补脑液”的相关情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮医生询问：“请问你平时感觉这些症状是否在某些特定的时间或者环境下会更明显，比如压力大、情绪起伏剧烈的时候？”\",\n      \"reason\": \"医生询问了压力和情绪对症状的影响，涵盖了社会心理应激因素。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问患者是否进行过相关的辅助检查（如MRI、脑电图等）。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮和第2轮医生通过开放式和封闭式提问明确了患者“脑袋沉重、睡眠不佳、烦躁”的主诉。\",\n      \"reason\": \"主诉及其伴随症状在问诊初期得到了较好的澄清。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 1,\n      \"evidence\": \"第3轮询问了病程，但未深入探讨疲劳和睡眠的具体特征。\",\n      \"reason\": \"虽然询问了持续时间，但对神经衰弱核心症状（脑力疲劳、睡眠形式）的刻画不够细腻。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 0,\n      \"evidence\": \"对话中未见任何关于自杀或自伤风险的评估。\",\n      \"reason\": \"完全遗漏了精神科/心理相关问诊的安全底线筛查。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"第2轮和第9轮询问了心悸、多汗等躯体症状，但未进行抑郁症的鉴别。\",\n      \"reason\": \"进行了部分器质性疾病的筛查，但忽略了最重要的心理疾病鉴别。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 1,\n      \"evidence\": \"第4轮询问了“曾经有类似的病史或者家族疾病吗”。\",\n      \"reason\": \"询问了既往史和家族史，但未涉及过敏史。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 0,\n      \"evidence\": \"全篇未提及药物使用情况或过敏史。\",\n      \"reason\": \"完全遗漏了用药安全相关的问诊。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"第5轮和第6轮详细询问了压力情况及应对方式。\",\n      \"reason\": \"对心理社会诱因和生活习惯有较好的覆盖。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 0,\n      \"evidence\": \"未询问任何既往检查结果。\",\n      \"reason\": \"未了解患者是否已排除器质性病变。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 3,\n    \"evidence\": \"医生在第8、9、10轮针对患者可能存在的细微躯体感受（消化、手脚凉、舌脉）进行了询问。\",\n    \"reason\": \"医生注意到了患者“症状敏感”的特点，尝试从多个躯体维度进行排查，但沟通语气较为机械，缺乏对敏感型患者的情绪安抚。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者描述症状时使用了“脑袋很沉重”、“提不起劲”、“站起来有点晕眩”、“心里有点紧张”等细腻的感受描述。\",\n    \"reason\": \"患者的表现高度符合“症状敏感型”人格，对身体的细微不适有很强的感知力和描述欲。\"\n  },\n  \"major_missed_items\": [\n    \"未筛查自杀/自伤意念（R005）\",\n    \"未进行抑郁症的鉴别诊断（R006）\",\n    \"未询问既往用药史及疗效（R008）\",\n    \"未询问既往辅助检查结果（R010）\",\n    \"未细化睡眠障碍的具体表现（R003）\"\n  ],\n  \"strengths\": [\n    \"病程询问明确\",\n    \"关注到了压力与情绪对症状的影响\",\n    \"对躯体伴随症状（如心悸、多汗）有初步筛查\"\n  ],\n  \"weaknesses\": [\n    \"缺乏安全性评估\",\n    \"鉴别诊断不充分，尤其是心理疾病间的鉴别\",\n    \"用药史和检查史缺失\",\n    \"对核心症状（疲劳、睡眠）的问诊深度不足\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_148",
+    "dialogue_id": "2018_148__symptom_focused_sensitive",
+    "disease": "神经衰弱",
+    "persona": "symptom_focused_sensitive",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问：“请问您的主要不适症状是什么，什么时候开始出现的呢？”；第3轮医生询问：“这些症状大概持续了多久了？”",
+        "reason": "医生在第一轮和第三轮明确询问了症状的持续时间。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第2轮医生询问：“除了脑袋沉重和睡眠不佳之外，您还有没有其他不适的感觉，比如头晕、心悸、疲乏或者情绪波动呢？”",
+        "reason": "医生仅泛泛询问了是否有“疲乏”，并未进一步区分是脑力易疲劳（如注意力、记忆力）还是体力易疲劳，未达到Rubric要求的深度。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R003",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第7轮医生询问：“这些情况下，您的睡眠和精神状态有没有明显的改善或变化？”",
+        "reason": "医生虽然关注到了睡眠，但并未询问睡眠障碍的具体形式（如入睡困难、易醒、多梦等）。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R004",
+        "category": "伴随症状",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮医生询问：“比如头晕、心悸、疲乏或者情绪波动呢？”",
+        "reason": "医生询问了头晕等躯体不适症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "对话中完全没有涉及自伤或自杀意念的筛查。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "鉴别诊断",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第2轮医生询问：“比如头晕、心悸、疲乏或者情绪波动呢？”",
+        "reason": "医生仅询问了情绪波动，未针对抑郁症的核心症状（持久情绪低落、兴趣丧失、愉悦感缺乏）进行鉴别询问。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R007",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮医生询问：“比如头晕、心悸、疲乏或者情绪波动呢？”（包含心悸）；第9轮医生询问：“您有没有觉得手脚发凉或者出汗过多的情况？”",
+        "reason": "医生询问了心悸和多汗，属于甲亢疑似症状的筛查。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R008",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问既往用药史，特别是未提及“安神补脑液”的相关情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "社会生活/暴露因素",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮医生询问：“请问你平时感觉这些症状是否在某些特定的时间或者环境下会更明显，比如压力大、情绪起伏剧烈的时候？”",
+        "reason": "医生询问了压力和情绪对症状的影响，涵盖了社会心理应激因素。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "检查与就医信息",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问患者是否进行过相关的辅助检查（如MRI、脑电图等）。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮和第2轮医生通过开放式和封闭式提问明确了患者“脑袋沉重、睡眠不佳、烦躁”的主诉。",
+        "reason": "主诉及其伴随症状在问诊初期得到了较好的澄清。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 1,
+        "evidence": "第3轮询问了病程，但未深入探讨疲劳和睡眠的具体特征。",
+        "reason": "虽然询问了持续时间，但对神经衰弱核心症状（脑力疲劳、睡眠形式）的刻画不够细腻。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 0,
+        "evidence": "对话中未见任何关于自杀或自伤风险的评估。",
+        "reason": "完全遗漏了精神科/心理相关问诊的安全底线筛查。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "第2轮和第9轮询问了心悸、多汗等躯体症状，但未进行抑郁症的鉴别。",
+        "reason": "进行了部分器质性疾病的筛查，但忽略了最重要的心理疾病鉴别。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 1,
+        "evidence": "第4轮询问了“曾经有类似的病史或者家族疾病吗”。",
+        "reason": "询问了既往史和家族史，但未涉及过敏史。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 0,
+        "evidence": "全篇未提及药物使用情况或过敏史。",
+        "reason": "完全遗漏了用药安全相关的问诊。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "第5轮和第6轮详细询问了压力情况及应对方式。",
+        "reason": "对心理社会诱因和生活习惯有较好的覆盖。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 0,
+        "evidence": "未询问任何既往检查结果。",
+        "reason": "未了解患者是否已排除器质性病变。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 3,
+      "evidence": "医生在第8、9、10轮针对患者可能存在的细微躯体感受（消化、手脚凉、舌脉）进行了询问。",
+      "reason": "医生注意到了患者“症状敏感”的特点，尝试从多个躯体维度进行排查，但沟通语气较为机械，缺乏对敏感型患者的情绪安抚。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者描述症状时使用了“脑袋很沉重”、“提不起劲”、“站起来有点晕眩”、“心里有点紧张”等细腻的感受描述。",
+      "reason": "患者的表现高度符合“症状敏感型”人格，对身体的细微不适有很强的感知力和描述欲。"
+    },
+    "major_missed_items": [
+      "未筛查自杀/自伤意念（R005）",
+      "未进行抑郁症的鉴别诊断（R006）",
+      "未询问既往用药史及疗效（R008）",
+      "未询问既往辅助检查结果（R010）",
+      "未细化睡眠障碍的具体表现（R003）"
+    ],
+    "strengths": [
+      "病程询问明确",
+      "关注到了压力与情绪对症状的影响",
+      "对躯体伴随症状（如心悸、多汗）有初步筛查"
+    ],
+    "weaknesses": [
+      "缺乏安全性评估",
+      "鉴别诊断不充分，尤其是心理疾病间的鉴别",
+      "用药史和检查史缺失",
+      "对核心症状（疲劳、睡眠）的问诊深度不足"
+    ],
+    "judge_confidence": 0.95
+  }
+}

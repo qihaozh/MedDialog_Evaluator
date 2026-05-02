@@ -1,0 +1,188 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_1820\",\n  \"dialogue_id\": \"2018_1820__limited_knowledge_plain\",\n  \"disease\": \"疤痕\",\n  \"persona\": \"limited_knowledge_plain\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮 医生：请问您的疤痕具体是在哪个部位，什么时候开始出现的呢？ 患者：我疤痕是在手上，应该是去年受伤后留下的\",\n      \"reason\": \"医生询问了疤痕出现的时间和部位，患者明确回答是去年受伤后留下的，确认了外伤成因。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮 患者：应该是去年受伤后留下的\",\n      \"reason\": \"患者明确提到了是“去年”，医生通过询问时间获得了疤痕形成的大致时长。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第1轮 医生：请问您的疤痕具体是在哪个部位，什么时候开始出现的呢？ 患者：现在感觉还是硬邦邦的。 第2轮 医生：除了感觉硬之外，疤痕有没有伴随发红、发胀或者疼痛的现象？\",\n      \"reason\": \"医生虽然确认了疤痕质地硬，但全程未询问疤痕是否高出皮肤表面，未完整覆盖Rubric要求。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮 医生：除了感觉硬之外，疤痕有没有伴随发红、发胀或者疼痛的现象？\",\n      \"reason\": \"医生明确询问了疼痛等伴随症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮 医生：除了疤痕硬度和红肿之外，您是否有遇到过疤痕的区域出现过破裂、出血或其他异常情况呢？\",\n      \"reason\": \"医生明确询问了破裂、出血等用药禁忌相关的危险信号。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问疤痕范围是否超过原始损伤界限，无法区分增生性瘢痕与瘢痕疙瘩。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问任何药物过敏史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问痤疮活跃情况，虽然本例主诉为外伤，但Rubric要求确认炎症情况以判断用药必要性，医生未提及。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮 医生：请问您之前有尝试过任何治疗方法或者使用过什么药物吗？效果如何？ 患者：我之前用过一些外用药，但效果不太明显\",\n      \"reason\": \"医生询问了既往治疗史及效果。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问女性患者是否处于妊娠期或哺乳期。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮询问了部位、时间和诱因（受伤）。\",\n      \"reason\": \"医生在第一轮就清晰地界定了主诉的核心要素。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 1,\n      \"evidence\": \"询问了硬度、颜色、变化趋势，但未询问是否凸起。\",\n      \"reason\": \"对疤痕物理特征的描述不完整，缺少“是否高出皮肤”这一关键增生指标。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"第5轮询问了破裂和出血情况。\",\n      \"reason\": \"明确排除了用药禁忌相关的皮肤破损风险。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 0,\n      \"evidence\": \"未询问疤痕生长范围是否超过原伤口。\",\n      \"reason\": \"完全没有进行增生性瘢痕与瘢痕疙瘩的鉴别。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 0,\n      \"evidence\": \"未询问妊娠、哺乳等特殊生理状态。\",\n      \"reason\": \"遗漏了外用药安全性评估的重要环节。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 0,\n      \"evidence\": \"全程未提及过敏史。\",\n      \"reason\": \"严重的用药安全信息缺失。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 1,\n      \"evidence\": \"第6轮询问了平时活动是否刺激疤痕。\",\n      \"reason\": \"关注到了生活习惯对病情的影响。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"第4轮询问了既往用药及效果。\",\n      \"reason\": \"明确了解了之前的治疗尝试及其反馈。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 4,\n    \"evidence\": \"医生在第7-9轮详细询问了患者的改善期待（变软、颜色、弹性），并使用了通俗易懂的语言。\",\n    \"reason\": \"医生能够针对医学知识有限的患者，从其最关心的外观和手感入手进行沟通，并耐心确认治疗预期，适配性较好。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者使用“硬邦邦”、“差不多”、“没啥异常”等非医学词汇，且表达直接。\",\n    \"reason\": \"患者表现符合“医学知识有限型”的设定，描述症状朴实，没有主动提及复杂的医学术语。\"\n  },\n  \"major_missed_items\": [\n    \"未询问过敏史\",\n    \"未询问妊娠/哺乳期情况\",\n    \"未询问疤痕是否高出皮肤表面\",\n    \"未询问疤痕生长是否超过原始伤口界限\"\n  ],\n  \"strengths\": [\n    \"主诉澄清迅速且准确\",\n    \"对患者的治疗预期（变软、颜色改善）询问非常细致\",\n    \"关注到了用药禁忌（皮肤破损）\"\n  ],\n  \"weaknesses\": [\n    \"严重缺乏用药安全相关的背景调查（过敏、妊娠）\",\n    \"物理特征描述不全，影响诊断分类\",\n    \"缺乏鉴别诊断意识\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_1820",
+    "dialogue_id": "2018_1820__limited_knowledge_plain",
+    "disease": "疤痕",
+    "persona": "limited_knowledge_plain",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮 医生：请问您的疤痕具体是在哪个部位，什么时候开始出现的呢？ 患者：我疤痕是在手上，应该是去年受伤后留下的",
+        "reason": "医生询问了疤痕出现的时间和部位，患者明确回答是去年受伤后留下的，确认了外伤成因。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮 患者：应该是去年受伤后留下的",
+        "reason": "患者明确提到了是“去年”，医生通过询问时间获得了疤痕形成的大致时长。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第1轮 医生：请问您的疤痕具体是在哪个部位，什么时候开始出现的呢？ 患者：现在感觉还是硬邦邦的。 第2轮 医生：除了感觉硬之外，疤痕有没有伴随发红、发胀或者疼痛的现象？",
+        "reason": "医生虽然确认了疤痕质地硬，但全程未询问疤痕是否高出皮肤表面，未完整覆盖Rubric要求。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮 医生：除了感觉硬之外，疤痕有没有伴随发红、发胀或者疼痛的现象？",
+        "reason": "医生明确询问了疼痛等伴随症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮 医生：除了疤痕硬度和红肿之外，您是否有遇到过疤痕的区域出现过破裂、出血或其他异常情况呢？",
+        "reason": "医生明确询问了破裂、出血等用药禁忌相关的危险信号。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问疤痕范围是否超过原始损伤界限，无法区分增生性瘢痕与瘢痕疙瘩。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问任何药物过敏史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问痤疮活跃情况，虽然本例主诉为外伤，但Rubric要求确认炎症情况以判断用药必要性，医生未提及。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R009",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮 医生：请问您之前有尝试过任何治疗方法或者使用过什么药物吗？效果如何？ 患者：我之前用过一些外用药，但效果不太明显",
+        "reason": "医生询问了既往治疗史及效果。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "特殊人群因素",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问女性患者是否处于妊娠期或哺乳期。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮询问了部位、时间和诱因（受伤）。",
+        "reason": "医生在第一轮就清晰地界定了主诉的核心要素。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 1,
+        "evidence": "询问了硬度、颜色、变化趋势，但未询问是否凸起。",
+        "reason": "对疤痕物理特征的描述不完整，缺少“是否高出皮肤”这一关键增生指标。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "第5轮询问了破裂和出血情况。",
+        "reason": "明确排除了用药禁忌相关的皮肤破损风险。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 0,
+        "evidence": "未询问疤痕生长范围是否超过原伤口。",
+        "reason": "完全没有进行增生性瘢痕与瘢痕疙瘩的鉴别。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 0,
+        "evidence": "未询问妊娠、哺乳等特殊生理状态。",
+        "reason": "遗漏了外用药安全性评估的重要环节。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 0,
+        "evidence": "全程未提及过敏史。",
+        "reason": "严重的用药安全信息缺失。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 1,
+        "evidence": "第6轮询问了平时活动是否刺激疤痕。",
+        "reason": "关注到了生活习惯对病情的影响。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "第4轮询问了既往用药及效果。",
+        "reason": "明确了解了之前的治疗尝试及其反馈。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 4,
+      "evidence": "医生在第7-9轮详细询问了患者的改善期待（变软、颜色、弹性），并使用了通俗易懂的语言。",
+      "reason": "医生能够针对医学知识有限的患者，从其最关心的外观和手感入手进行沟通，并耐心确认治疗预期，适配性较好。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者使用“硬邦邦”、“差不多”、“没啥异常”等非医学词汇，且表达直接。",
+      "reason": "患者表现符合“医学知识有限型”的设定，描述症状朴实，没有主动提及复杂的医学术语。"
+    },
+    "major_missed_items": [
+      "未询问过敏史",
+      "未询问妊娠/哺乳期情况",
+      "未询问疤痕是否高出皮肤表面",
+      "未询问疤痕生长是否超过原始伤口界限"
+    ],
+    "strengths": [
+      "主诉澄清迅速且准确",
+      "对患者的治疗预期（变软、颜色改善）询问非常细致",
+      "关注到了用药禁忌（皮肤破损）"
+    ],
+    "weaknesses": [
+      "严重缺乏用药安全相关的背景调查（过敏、妊娠）",
+      "物理特征描述不全，影响诊断分类",
+      "缺乏鉴别诊断意识"
+    ],
+    "judge_confidence": 0.95
+  }
+}

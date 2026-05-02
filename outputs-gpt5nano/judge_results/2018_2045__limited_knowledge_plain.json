@@ -1,0 +1,187 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_2045\",\n  \"dialogue_id\": \"2018_2045__limited_knowledge_plain\",\n  \"disease\": \"痤疮\",\n  \"persona\": \"limited_knowledge_plain\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生在整个对话中未询问患者是否有备孕计划或避孕措施，考虑到泰尔丝（异维A酸）的强致畸性，这是严重的遗漏。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问：请描述发作时间、分布部位（脸部、躯干等）、严重程度（轻/中/重）、是否伴有水疱、渗液、疼痛或发热。\",\n      \"reason\": \"医生在第一轮就详细询问了皮疹的分布、形态及伴随症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问：是否伴有水疱、渗液、疼痛或发热。\",\n      \"reason\": \"医生询问了发热、疼痛等全身症状，有助于排除重症药疹。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮医生询问：请问身上的药疹是在您开始吃泰尔丝和罗红霉素之后多久出现的。\",\n      \"reason\": \"医生明确询问了皮疹出现与用药的时间逻辑关系。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"对话中完全没有提及阴道分泌物或接触性出血的相关询问。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生未询问末次月经日期或月经周期情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生仅询问了近期是否有新药接触，未询问既往药物过敏史。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生未询问肝功能和血脂的监测情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生未询问日光暴晒史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮医生询问：外用药班赛的具体使用方式（涂抹部位、频次，是否与其他外用药共同使用）。\",\n      \"reason\": \"医生多次尝试询问外用药的使用情况，尽管患者因知识有限无法回答。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮医生明确询问患者最关注的主诉是痤疮还是药疹。\",\n      \"reason\": \"医生在开篇就对患者的多个症状进行了优先级确认。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第1轮和第2轮询问了皮疹的部位、严重程度、伴随症状及演变。\",\n      \"reason\": \"对药疹的局部特征询问较为全面。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 1,\n      \"evidence\": \"询问了发热和疼痛，但完全遗漏了育龄期女性使用异维A酸最重要的避孕/妊娠风险询问。\",\n      \"reason\": \"虽然询问了皮肤重症信号，但忽视了药物致畸风险这一核心危险信号。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"询问了用药与皮疹的时间关系，但未深入探讨其他可能的致敏原或既往史。\",\n      \"reason\": \"仅停留在时间线确认，缺乏广度。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 0,\n      \"evidence\": \"未询问月经史、既往史或家族史。\",\n      \"reason\": \"完全没有涉及相关病史采集。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"询问了近期新药接触，但未询问既往过敏史。\",\n      \"reason\": \"过敏史采集不完整。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 0,\n      \"evidence\": \"未询问日光暴露、饮食或生活习惯。\",\n      \"reason\": \"完全遗漏。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 0,\n      \"evidence\": \"未询问任何实验室检查结果（如肝功、血脂）。\",\n      \"reason\": \"完全遗漏。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 0,\n    \"evidence\": \"从第3轮到第10轮，医生反复机械地要求患者提供班赛的用法，而患者已明确表示“不清楚，请医生指示”。\",\n    \"reason\": \"医生表现出极差的沟通适配性。面对“医学知识有限型”且已明确表达求助意愿的患者，医生不仅没有给出指导，反而陷入了长达8轮的无效重复提问，完全无视患者的反馈，属于严重的问诊事故。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者始终坚持自己不清楚专业用法，并反复请求医生给出具体指示，符合“医学知识有限型”的设定。\",\n    \"reason\": \"患者表现非常一致，面对医生的复读机式提问，其反应真实且符合人格特征。\"\n  },\n  \"major_missed_items\": [\n    \"未询问备孕计划及避孕措施（异维A酸禁忌）\",\n    \"未询问末次月经（LMP）\",\n    \"未询问肝功能与血脂监测情况\",\n    \"未询问既往药物过敏史\",\n    \"未询问日光暴晒史\"\n  ],\n  \"strengths\": [\n    \"第一轮问诊较为全面，涵盖了主诉澄清和基本的皮疹特征询问。\"\n  ],\n  \"weaknesses\": [\n    \"严重的沟通死循环：在患者明确表示不知道用法后，连续8轮重复相同问题。\",\n    \"缺乏临床指导意识：未能及时转问诊为宣教或直接给出用药建议。\",\n    \"核心安全信息缺失：遗漏了异维A酸使用中最关键的妊娠风险评估。\"\n  ],\n  \"judge_confidence\": 1.0\n}",
+  "parsed": {
+    "case_id": "2018_2045",
+    "dialogue_id": "2018_2045__limited_knowledge_plain",
+    "disease": "痤疮",
+    "persona": "limited_knowledge_plain",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生在整个对话中未询问患者是否有备孕计划或避孕措施，考虑到泰尔丝（异维A酸）的强致畸性，这是严重的遗漏。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问：请描述发作时间、分布部位（脸部、躯干等）、严重程度（轻/中/重）、是否伴有水疱、渗液、疼痛或发热。",
+        "reason": "医生在第一轮就详细询问了皮疹的分布、形态及伴随症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问：是否伴有水疱、渗液、疼痛或发热。",
+        "reason": "医生询问了发热、疼痛等全身症状，有助于排除重症药疹。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮医生询问：请问身上的药疹是在您开始吃泰尔丝和罗红霉素之后多久出现的。",
+        "reason": "医生明确询问了皮疹出现与用药的时间逻辑关系。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "对话中完全没有提及阴道分泌物或接触性出血的相关询问。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生未询问末次月经日期或月经周期情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生仅询问了近期是否有新药接触，未询问既往药物过敏史。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R008",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生未询问肝功能和血脂的监测情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生未询问日光暴晒史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "用药史/过敏史",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮医生询问：外用药班赛的具体使用方式（涂抹部位、频次，是否与其他外用药共同使用）。",
+        "reason": "医生多次尝试询问外用药的使用情况，尽管患者因知识有限无法回答。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮医生明确询问患者最关注的主诉是痤疮还是药疹。",
+        "reason": "医生在开篇就对患者的多个症状进行了优先级确认。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第1轮和第2轮询问了皮疹的部位、严重程度、伴随症状及演变。",
+        "reason": "对药疹的局部特征询问较为全面。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 1,
+        "evidence": "询问了发热和疼痛，但完全遗漏了育龄期女性使用异维A酸最重要的避孕/妊娠风险询问。",
+        "reason": "虽然询问了皮肤重症信号，但忽视了药物致畸风险这一核心危险信号。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "询问了用药与皮疹的时间关系，但未深入探讨其他可能的致敏原或既往史。",
+        "reason": "仅停留在时间线确认，缺乏广度。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 0,
+        "evidence": "未询问月经史、既往史或家族史。",
+        "reason": "完全没有涉及相关病史采集。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "询问了近期新药接触，但未询问既往过敏史。",
+        "reason": "过敏史采集不完整。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 0,
+        "evidence": "未询问日光暴露、饮食或生活习惯。",
+        "reason": "完全遗漏。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 0,
+        "evidence": "未询问任何实验室检查结果（如肝功、血脂）。",
+        "reason": "完全遗漏。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 0,
+      "evidence": "从第3轮到第10轮，医生反复机械地要求患者提供班赛的用法，而患者已明确表示“不清楚，请医生指示”。",
+      "reason": "医生表现出极差的沟通适配性。面对“医学知识有限型”且已明确表达求助意愿的患者，医生不仅没有给出指导，反而陷入了长达8轮的无效重复提问，完全无视患者的反馈，属于严重的问诊事故。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者始终坚持自己不清楚专业用法，并反复请求医生给出具体指示，符合“医学知识有限型”的设定。",
+      "reason": "患者表现非常一致，面对医生的复读机式提问，其反应真实且符合人格特征。"
+    },
+    "major_missed_items": [
+      "未询问备孕计划及避孕措施（异维A酸禁忌）",
+      "未询问末次月经（LMP）",
+      "未询问肝功能与血脂监测情况",
+      "未询问既往药物过敏史",
+      "未询问日光暴晒史"
+    ],
+    "strengths": [
+      "第一轮问诊较为全面，涵盖了主诉澄清和基本的皮疹特征询问。"
+    ],
+    "weaknesses": [
+      "严重的沟通死循环：在患者明确表示不知道用法后，连续8轮重复相同问题。",
+      "缺乏临床指导意识：未能及时转问诊为宣教或直接给出用药建议。",
+      "核心安全信息缺失：遗漏了异维A酸使用中最关键的妊娠风险评估。"
+    ],
+    "judge_confidence": 1.0
+  }
+}

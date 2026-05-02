@@ -1,0 +1,189 @@
+{
+  "raw_response": "```json\n{\n  \"case_id\": \"2018_1820\",\n  \"dialogue_id\": \"2018_1820__symptom_focused_sensitive\",\n  \"disease\": \"疤痕\",\n  \"persona\": \"symptom_focused_sensitive\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生在整个对话中未询问疤痕形成的具体原因（如外伤、手术、痤疮等）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生提问：以及这块疤痕的具体部位、出现时间；第2轮医生提问：从何时出现；第5轮医生提问：补充这块增生性疤痕自出现以来的大致时间线。\",\n      \"reason\": \"医生多次询问了疤痕出现的时间。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生提问：当前硬度、是否有增生；第2轮医生提问：是否持续增厚或变化。\",\n      \"reason\": \"医生询问了疤痕的硬度及增生情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生提问：是否伴有疼痛或瘙痒；第4轮医生提问：是否有疼痛、瘙痒、触痛、胀痛。\",\n      \"reason\": \"医生详细询问了疼痛、瘙痒等伴随症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮医生提问：是否伴有...易破溃；第5轮医生提问：告知是否有...破损等症状。\",\n      \"reason\": \"医生询问了疤痕是否有破损或破溃，排除了用药禁忌。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生未询问疤痕生长是否超过原始损伤界限，无法有效区分增生性瘢痕与瘢痕疙瘩。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生询问了用药史，但未询问对肝素钠、尿囊素、洋葱提取物或克林霉素等成分的过敏史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生询问了是否使用祛痘药物，但未询问目前痤疮的活跃情况（如是否有新发红肿脓疱）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第6轮医生提问：以及你对这些药物的感觉和效果。\",\n      \"reason\": \"医生询问了既往用药后的局部反应和效果。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生未询问女性患者是否处于妊娠期或哺乳期。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮医生询问了主诉、具体部位、时间及治疗期望。\",\n      \"reason\": \"医生在首轮即对主诉进行了全面的初步采集。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"医生在第1-5轮反复询问疤痕的硬度、颜色、增厚情况及变化趋势。\",\n      \"reason\": \"对症状的物理特征和演变过程有深入挖掘。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"第3轮和第5轮询问了是否有破溃、破损。\",\n      \"reason\": \"明确询问了外用药使用的禁忌证（皮肤破损）。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"询问了疤痕是否高出表面及质地，但未询问生长范围是否超过原伤口。\",\n      \"reason\": \"虽有部分鉴别意识，但遗漏了区分瘢痕疙瘩的关键信息。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 0,\n      \"evidence\": \"对话中未涉及既往病史或系统性疾病询问。\",\n      \"reason\": \"完全未覆盖此维度。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"多次询问既往和当前用药情况，但未询问过敏史。\",\n      \"reason\": \"用药史采集详细，但缺失了关键的过敏史询问。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 0,\n      \"evidence\": \"未询问职业、生活习惯等信息。\",\n      \"reason\": \"完全未覆盖此维度。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"第6-10轮医生持续建议并确认现场触诊、测量和拍照记录。\",\n      \"reason\": \"在患者提供信息模糊的情况下，积极引导通过客观检查获取信息。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 3,\n    \"evidence\": \"面对患者多次回答“不清楚”、“记不清”，医生在第4、5轮尝试缩小时间范围（近一个月），并在后期转向客观检查。\",\n    \"reason\": \"医生表现出较好的耐心，针对患者无法提供准确病史的情况，及时调整策略转为现场检查。但对于“症状敏感型”人格，医生未能通过共情或更细致的引导来缓解患者的模糊表达，而是机械重复提问。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 1,\n    \"evidence\": \"患者在10轮对话中对几乎所有症状（疼痛、瘙痒、硬度变化、颜色）均回答“不清楚”、“没留意”、“记不清”。\",\n    \"reason\": \"设定为人格“症状敏感型”，此类患者通常对身体细微变化极度关注且描述详尽。然而该模拟患者的表现完全相反，呈现出极度的“信息缺失”和“不关注”，与人格设定严重冲突。\"\n  },\n  \"major_missed_items\": [\n    \"疤痕形成的具体原因（R001）\",\n    \"疤痕生长是否超过原始界限（R006）\",\n    \"药物成分过敏史（R007）\",\n    \"当前痤疮活跃情况（R008）\",\n    \"妊娠/哺乳期状态（R010）\"\n  ],\n  \"strengths\": [\n    \"对疤痕的物理特征（硬度、厚度、颜色）和伴随症状（痛痒）进行了多轮、细致的追问。\",\n    \"具备极强的风险意识，多次确认皮肤是否有破损以确保用药安全。\",\n    \"在病史采集受阻时，能够果断提出通过现场触诊和测量来获取客观数据。\"\n  ],\n  \"weaknesses\": [\n    \"遗漏了病因询问，这对于判断疤痕性质至关重要。\",\n    \"完全忽略了过敏史和特殊人群（妊娠/哺乳）的安全性评估。\",\n    \"提问方式略显机械，在患者明确表示不清楚后，仍进行多轮高度重复的提问，沟通效率有待提高。\"\n  ],\n  \"judge_confidence\": 0.95\n}\n```",
+  "parsed": {
+    "case_id": "2018_1820",
+    "dialogue_id": "2018_1820__symptom_focused_sensitive",
+    "disease": "疤痕",
+    "persona": "symptom_focused_sensitive",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生在整个对话中未询问疤痕形成的具体原因（如外伤、手术、痤疮等）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生提问：以及这块疤痕的具体部位、出现时间；第2轮医生提问：从何时出现；第5轮医生提问：补充这块增生性疤痕自出现以来的大致时间线。",
+        "reason": "医生多次询问了疤痕出现的时间。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生提问：当前硬度、是否有增生；第2轮医生提问：是否持续增厚或变化。",
+        "reason": "医生询问了疤痕的硬度及增生情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生提问：是否伴有疼痛或瘙痒；第4轮医生提问：是否有疼痛、瘙痒、触痛、胀痛。",
+        "reason": "医生详细询问了疼痛、瘙痒等伴随症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮医生提问：是否伴有...易破溃；第5轮医生提问：告知是否有...破损等症状。",
+        "reason": "医生询问了疤痕是否有破损或破溃，排除了用药禁忌。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生未询问疤痕生长是否超过原始损伤界限，无法有效区分增生性瘢痕与瘢痕疙瘩。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生询问了用药史，但未询问对肝素钠、尿囊素、洋葱提取物或克林霉素等成分的过敏史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生询问了是否使用祛痘药物，但未询问目前痤疮的活跃情况（如是否有新发红肿脓疱）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第6轮医生提问：以及你对这些药物的感觉和效果。",
+        "reason": "医生询问了既往用药后的局部反应和效果。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "特殊人群因素",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生未询问女性患者是否处于妊娠期或哺乳期。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮医生询问了主诉、具体部位、时间及治疗期望。",
+        "reason": "医生在首轮即对主诉进行了全面的初步采集。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "医生在第1-5轮反复询问疤痕的硬度、颜色、增厚情况及变化趋势。",
+        "reason": "对症状的物理特征和演变过程有深入挖掘。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "第3轮和第5轮询问了是否有破溃、破损。",
+        "reason": "明确询问了外用药使用的禁忌证（皮肤破损）。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "询问了疤痕是否高出表面及质地，但未询问生长范围是否超过原伤口。",
+        "reason": "虽有部分鉴别意识，但遗漏了区分瘢痕疙瘩的关键信息。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 0,
+        "evidence": "对话中未涉及既往病史或系统性疾病询问。",
+        "reason": "完全未覆盖此维度。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "多次询问既往和当前用药情况，但未询问过敏史。",
+        "reason": "用药史采集详细，但缺失了关键的过敏史询问。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 0,
+        "evidence": "未询问职业、生活习惯等信息。",
+        "reason": "完全未覆盖此维度。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "第6-10轮医生持续建议并确认现场触诊、测量和拍照记录。",
+        "reason": "在患者提供信息模糊的情况下，积极引导通过客观检查获取信息。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 3,
+      "evidence": "面对患者多次回答“不清楚”、“记不清”，医生在第4、5轮尝试缩小时间范围（近一个月），并在后期转向客观检查。",
+      "reason": "医生表现出较好的耐心，针对患者无法提供准确病史的情况，及时调整策略转为现场检查。但对于“症状敏感型”人格，医生未能通过共情或更细致的引导来缓解患者的模糊表达，而是机械重复提问。"
+    },
+    "patient_persona_consistency": {
+      "score": 1,
+      "evidence": "患者在10轮对话中对几乎所有症状（疼痛、瘙痒、硬度变化、颜色）均回答“不清楚”、“没留意”、“记不清”。",
+      "reason": "设定为人格“症状敏感型”，此类患者通常对身体细微变化极度关注且描述详尽。然而该模拟患者的表现完全相反，呈现出极度的“信息缺失”和“不关注”，与人格设定严重冲突。"
+    },
+    "major_missed_items": [
+      "疤痕形成的具体原因（R001）",
+      "疤痕生长是否超过原始界限（R006）",
+      "药物成分过敏史（R007）",
+      "当前痤疮活跃情况（R008）",
+      "妊娠/哺乳期状态（R010）"
+    ],
+    "strengths": [
+      "对疤痕的物理特征（硬度、厚度、颜色）和伴随症状（痛痒）进行了多轮、细致的追问。",
+      "具备极强的风险意识，多次确认皮肤是否有破损以确保用药安全。",
+      "在病史采集受阻时，能够果断提出通过现场触诊和测量来获取客观数据。"
+    ],
+    "weaknesses": [
+      "遗漏了病因询问，这对于判断疤痕性质至关重要。",
+      "完全忽略了过敏史和特殊人群（妊娠/哺乳）的安全性评估。",
+      "提问方式略显机械，在患者明确表示不清楚后，仍进行多轮高度重复的提问，沟通效率有待提高。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

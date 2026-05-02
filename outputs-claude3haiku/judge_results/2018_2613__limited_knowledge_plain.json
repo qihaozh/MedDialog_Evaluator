@@ -1,0 +1,189 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_2613\",\n  \"dialogue_id\": \"2018_2613__limited_knowledge_plain\",\n  \"disease\": \"鼻炎\",\n  \"persona\": \"limited_knowledge_plain\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮 医生：请问您的鼻炎主要表现在哪些方面，比如经常打喷嚏、流清涕还是鼻塞？这些症状持续了多久...\",\n      \"reason\": \"医生明确询问了鼻塞、流涕、喷嚏等具体表现及其持续时间。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"对话中未提及回吸性血涕或鼻涕带血的相关询问。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生未询问耳鸣、耳闷或听力下降等耳部症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生未询问打呼噜、呼吸暂停或白天嗜睡的情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"伴随症状\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮 医生：除了鼻塞和喷嚏之外，您是否还会有眼睛发痒、流眼泪或者喉咙觉得痒的不适感？\",\n      \"reason\": \"医生明确询问了眼痒、流泪等眼部伴随症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮 医生：...是否有季节变化或受到某些诱因的影响？第4轮 医生：在这些症状出现的时候，您是否注意到它们跟吃某些食物、接触某种环境或者使用某些护肤品有关联吗？\",\n      \"reason\": \"医生询问了季节性规律及环境诱因（如食物、环境、护肤品）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生未询问哮喘、湿疹等其他过敏性疾病史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生未询问既往用药情况及药物疗效。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第8轮 医生：除了这些情况之外，您是否曾经接受过过敏原检测或者相关的诊断...\",\n      \"reason\": \"医生询问了既往是否进行过过敏原检测。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生虽然在第4轮泛泛询问了“环境”，但未具体询问宠物、地毯、霉菌等特定暴露因素。\",\n      \"confidence\": 0.9\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮医生询问了鼻炎的具体表现（喷嚏、流涕、鼻塞）及持续时间。\",\n      \"reason\": \"医生在首轮即对主诉进行了多维度的澄清。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第2轮询问发作时间，第5轮询问持续时间及严重程度变化。\",\n      \"reason\": \"医生详细询问了症状的诱因、加重/减轻因素、时间分布等特征。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 0,\n      \"evidence\": \"对话中完全没有涉及血涕、耳部症状等危险信号的排查。\",\n      \"reason\": \"医生完全遗漏了对鼻咽癌等严重疾病的鉴别排查。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"第3轮询问了眼部症状，第6轮询问了头晕、疲乏、嗓子疼。\",\n      \"reason\": \"医生覆盖了过敏性结膜炎的伴随症状，但未涉及哮喘或睡眠呼吸暂停的鉴别。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 0,\n      \"evidence\": \"未询问既往病史或家族史。\",\n      \"reason\": \"医生未对患者的过敏体质背景进行调查。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 0,\n      \"evidence\": \"未询问任何用药史。\",\n      \"reason\": \"医生未了解患者之前的治疗尝试及效果。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 1,\n      \"evidence\": \"第7轮询问了对工作和睡眠的影响。\",\n      \"reason\": \"医生关注了疾病对生活质量的影响，但未深入调查具体的环境暴露因素。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"第8、9、10轮详细讨论了过敏原检测的既往史、必要性及具体方式。\",\n      \"reason\": \"医生对检查信息的采集和后续建议非常明确。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"第10轮医生解释了过敏原检测的两种方式（皮肤点刺和血液检测），并询问患者的兴趣和时间安排。\",\n    \"reason\": \"医生针对“医学知识有限型”患者，使用了通俗易懂的语言，并在建议检查时提供了具体的选项和解释，沟通耐心且具有引导性。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者在第8轮表示“不知道自己对哪些东西过敏，平时就知道鼻子总是不舒服”，在第10轮表示“也不知道两种哪种更好”。\",\n    \"reason\": \"患者表现出明显的医学知识匮乏，描述症状朴实，对检查手段缺乏了解，完全符合设定。\"\n  },\n  \"major_missed_items\": [\n    \"未询问是否存在血涕（排除恶性肿瘤风险）\",\n    \"未询问耳部症状（如耳鸣、听力下降）\",\n    \"未询问睡眠呼吸暂停相关症状（如打鼾、憋气）\",\n    \"未询问既往用药史及疗效\",\n    \"未询问哮喘或湿疹等相关过敏史\"\n  ],\n  \"strengths\": [\n    \"对鼻部及眼部症状的特征描述采集非常详尽\",\n    \"关注疾病对患者日常生活和睡眠质量的影响\",\n    \"在建议过敏原检测时，解释清晰且充分考虑了患者的意愿\"\n  ],\n  \"weaknesses\": [\n    \"严重缺乏对危险信号（如鼻咽癌指征）的排查\",\n    \"缺乏对共病（如哮喘、OSAHS）的筛查\",\n    \"未了解既往治疗史，不利于制定下一步治疗方案\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_2613",
+    "dialogue_id": "2018_2613__limited_knowledge_plain",
+    "disease": "鼻炎",
+    "persona": "limited_knowledge_plain",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮 医生：请问您的鼻炎主要表现在哪些方面，比如经常打喷嚏、流清涕还是鼻塞？这些症状持续了多久...",
+        "reason": "医生明确询问了鼻塞、流涕、喷嚏等具体表现及其持续时间。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "对话中未提及回吸性血涕或鼻涕带血的相关询问。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "急症/危险信号",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生未询问耳鸣、耳闷或听力下降等耳部症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生未询问打呼噜、呼吸暂停或白天嗜睡的情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "伴随症状",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮 医生：除了鼻塞和喷嚏之外，您是否还会有眼睛发痒、流眼泪或者喉咙觉得痒的不适感？",
+        "reason": "医生明确询问了眼痒、流泪等眼部伴随症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮 医生：...是否有季节变化或受到某些诱因的影响？第4轮 医生：在这些症状出现的时候，您是否注意到它们跟吃某些食物、接触某种环境或者使用某些护肤品有关联吗？",
+        "reason": "医生询问了季节性规律及环境诱因（如食物、环境、护肤品）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "既往史/家族史",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生未询问哮喘、湿疹等其他过敏性疾病史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生未询问既往用药情况及药物疗效。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第8轮 医生：除了这些情况之外，您是否曾经接受过过敏原检测或者相关的诊断...",
+        "reason": "医生询问了既往是否进行过过敏原检测。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生虽然在第4轮泛泛询问了“环境”，但未具体询问宠物、地毯、霉菌等特定暴露因素。",
+        "confidence": 0.9
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮医生询问了鼻炎的具体表现（喷嚏、流涕、鼻塞）及持续时间。",
+        "reason": "医生在首轮即对主诉进行了多维度的澄清。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第2轮询问发作时间，第5轮询问持续时间及严重程度变化。",
+        "reason": "医生详细询问了症状的诱因、加重/减轻因素、时间分布等特征。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 0,
+        "evidence": "对话中完全没有涉及血涕、耳部症状等危险信号的排查。",
+        "reason": "医生完全遗漏了对鼻咽癌等严重疾病的鉴别排查。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "第3轮询问了眼部症状，第6轮询问了头晕、疲乏、嗓子疼。",
+        "reason": "医生覆盖了过敏性结膜炎的伴随症状，但未涉及哮喘或睡眠呼吸暂停的鉴别。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 0,
+        "evidence": "未询问既往病史或家族史。",
+        "reason": "医生未对患者的过敏体质背景进行调查。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 0,
+        "evidence": "未询问任何用药史。",
+        "reason": "医生未了解患者之前的治疗尝试及效果。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 1,
+        "evidence": "第7轮询问了对工作和睡眠的影响。",
+        "reason": "医生关注了疾病对生活质量的影响，但未深入调查具体的环境暴露因素。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "第8、9、10轮详细讨论了过敏原检测的既往史、必要性及具体方式。",
+        "reason": "医生对检查信息的采集和后续建议非常明确。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "第10轮医生解释了过敏原检测的两种方式（皮肤点刺和血液检测），并询问患者的兴趣和时间安排。",
+      "reason": "医生针对“医学知识有限型”患者，使用了通俗易懂的语言，并在建议检查时提供了具体的选项和解释，沟通耐心且具有引导性。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者在第8轮表示“不知道自己对哪些东西过敏，平时就知道鼻子总是不舒服”，在第10轮表示“也不知道两种哪种更好”。",
+      "reason": "患者表现出明显的医学知识匮乏，描述症状朴实，对检查手段缺乏了解，完全符合设定。"
+    },
+    "major_missed_items": [
+      "未询问是否存在血涕（排除恶性肿瘤风险）",
+      "未询问耳部症状（如耳鸣、听力下降）",
+      "未询问睡眠呼吸暂停相关症状（如打鼾、憋气）",
+      "未询问既往用药史及疗效",
+      "未询问哮喘或湿疹等相关过敏史"
+    ],
+    "strengths": [
+      "对鼻部及眼部症状的特征描述采集非常详尽",
+      "关注疾病对患者日常生活和睡眠质量的影响",
+      "在建议过敏原检测时，解释清晰且充分考虑了患者的意愿"
+    ],
+    "weaknesses": [
+      "严重缺乏对危险信号（如鼻咽癌指征）的排查",
+      "缺乏对共病（如哮喘、OSAHS）的筛查",
+      "未了解既往治疗史，不利于制定下一步治疗方案"
+    ],
+    "judge_confidence": 0.95
+  }
+}

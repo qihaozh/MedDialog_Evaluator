@@ -1,0 +1,190 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_2041\",\n  \"dialogue_id\": \"2018_2041__limited_knowledge_plain\",\n  \"disease\": \"癫痫\",\n  \"persona\": \"limited_knowledge_plain\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问“最近有出现新的癫痫相关症状吗”，第2轮询问“平时的癫痫发作情况稳定了吗”。\",\n      \"reason\": \"医生询问了近期发作的稳定性，患者明确表示没有新的发作，完成了对近期发作频率和稳定性的确认。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第3轮医生询问“用药剂量和用药次数都按照医嘱进行吗”，第6轮询问“关于您近期准备续药的时间和剂量，有没有特别的安排”。\",\n      \"reason\": \"医生仅询问了是否遵医嘱，并未核实具体的服药剂量（如每日几次，每次几毫升），这在儿科续药问诊中是关键缺失。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"整个对话中未提及体重相关信息。\",\n      \"reason\": \"儿科癫痫用药需根据体重调整剂量，医生完全遗漏了对患儿体重的询问。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第3轮医生询问“有没有出现副作用或不适的情况”，患者回答“头晕或者胃不太舒服”。\",\n      \"reason\": \"医生仅进行了泛泛的副作用询问，未针对左乙拉西坦特有的神经精神副作用（如易怒、情绪波动）进行针对性筛查。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"对话中未涉及发作时长或意识恢复情况的询问。\",\n      \"reason\": \"医生未询问是否存在单次发作时间过长等危险信号，缺乏安全性评估。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮医生询问“是否有其他药物正在服用”，患者回答“没有在吃其他药”。\",\n      \"reason\": \"医生明确询问了合并用药情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"对话中未提及脑电图、血常规或肝肾功能等检查信息。\",\n      \"reason\": \"医生未了解患者近期的复查情况，对于长期服药的安全性监测评估不足。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"对话中未提及睡眠、电子产品使用等诱因。\",\n      \"reason\": \"医生未对生活方式中的癫痫诱发因素进行评估。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"对话中未涉及发作时的具体表现（意识丧失、跌倒等）。\",\n      \"reason\": \"虽然患者自述无新发作，但医生未对既往发作特征或可能的变化进行核实。\",\n      \"confidence\": 0.8\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"对话中未提及学习、认知或运动发育情况。\",\n      \"reason\": \"医生未评估疾病和药物对患儿神经发育的影响。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮医生明确询问是续药还是新症状，第2轮确认了病情稳定性。\",\n      \"reason\": \"医生快速且准确地识别了患者本次就诊的主要目的（续药）及病情现状。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 1,\n      \"evidence\": \"询问了发作是否稳定及潜在诱因。\",\n      \"reason\": \"仅进行了初步询问，未深入了解发作的具体形式或变化。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 0,\n      \"evidence\": \"未询问任何关于癫痫持续状态或严重发作的风险。\",\n      \"reason\": \"完全缺失对急症风险的评估。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 0,\n      \"evidence\": \"未询问发作时的伴随症状。\",\n      \"reason\": \"未进行任何鉴别诊断相关的询问。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 1,\n      \"evidence\": \"询问了诱因和日常不适。\",\n      \"reason\": \"覆盖了部分风险因素，但不够全面。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"询问了服药依从性、副作用及合并用药。\",\n      \"reason\": \"虽然覆盖了多个维度，但未核实具体剂量，也未询问过敏史。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 1,\n      \"evidence\": \"第5轮询问了是否影响正常工作和生活。\",\n      \"reason\": \"进行了概括性的生活质量询问，但缺乏对儿科特有的发育和诱因评估。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 0,\n      \"evidence\": \"未提及任何实验室或影像学检查。\",\n      \"reason\": \"完全遗漏了对复查信息的了解。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 4,\n    \"evidence\": \"医生使用了通俗易懂的语言（如“续药”、“副作用”），没有使用复杂的医学术语。\",\n    \"reason\": \"医生的沟通风格简洁明了，非常适配“医学知识有限型”患者，但在引导患者提供关键临床信息（如体重、具体剂量）方面略显被动。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者回答简单直接，关注点在于“药快用完了”，对副作用的描述也很生活化（“头晕”、“胃不太舒服”）。\",\n    \"reason\": \"患者表现完全符合医学知识有限、以续药为主要目的的设定。\"\n  },\n  \"major_missed_items\": [\n    \"患儿当前体重\",\n    \"具体的服药剂量（每日次数及毫升数）\",\n    \"神经精神方面的特定副作用（如情绪、行为变化）\",\n    \"癫痫持续状态等危险信号的筛查\",\n    \"近期脑电图或实验室检查结果\"\n  ],\n  \"strengths\": [\n    \"问诊流程高效，迅速确认了续药需求和病情稳定性。\",\n    \"语言通俗，医患沟通顺畅。\",\n    \"主动询问了合并用药情况，规避了药物相互作用风险。\"\n  ],\n  \"weaknesses\": [\n    \"严重遗漏儿科用药的核心要素——体重。\",\n    \"对服药剂量的核实流于表面，未获取具体数值。\",\n    \"缺乏对专科药物（左乙拉西坦）特定副作用的针对性询问。\",\n    \"安全性评估不足，未筛查危险信号。\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_2041",
+    "dialogue_id": "2018_2041__limited_knowledge_plain",
+    "disease": "癫痫",
+    "persona": "limited_knowledge_plain",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问“最近有出现新的癫痫相关症状吗”，第2轮询问“平时的癫痫发作情况稳定了吗”。",
+        "reason": "医生询问了近期发作的稳定性，患者明确表示没有新的发作，完成了对近期发作频率和稳定性的确认。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第3轮医生询问“用药剂量和用药次数都按照医嘱进行吗”，第6轮询问“关于您近期准备续药的时间和剂量，有没有特别的安排”。",
+        "reason": "医生仅询问了是否遵医嘱，并未核实具体的服药剂量（如每日几次，每次几毫升），这在儿科续药问诊中是关键缺失。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "特殊人群因素",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "整个对话中未提及体重相关信息。",
+        "reason": "儿科癫痫用药需根据体重调整剂量，医生完全遗漏了对患儿体重的询问。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第3轮医生询问“有没有出现副作用或不适的情况”，患者回答“头晕或者胃不太舒服”。",
+        "reason": "医生仅进行了泛泛的副作用询问，未针对左乙拉西坦特有的神经精神副作用（如易怒、情绪波动）进行针对性筛查。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R005",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "对话中未涉及发作时长或意识恢复情况的询问。",
+        "reason": "医生未询问是否存在单次发作时间过长等危险信号，缺乏安全性评估。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮医生询问“是否有其他药物正在服用”，患者回答“没有在吃其他药”。",
+        "reason": "医生明确询问了合并用药情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "对话中未提及脑电图、血常规或肝肾功能等检查信息。",
+        "reason": "医生未了解患者近期的复查情况，对于长期服药的安全性监测评估不足。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "对话中未提及睡眠、电子产品使用等诱因。",
+        "reason": "医生未对生活方式中的癫痫诱发因素进行评估。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "鉴别诊断",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "对话中未涉及发作时的具体表现（意识丧失、跌倒等）。",
+        "reason": "虽然患者自述无新发作，但医生未对既往发作特征或可能的变化进行核实。",
+        "confidence": 0.8
+      },
+      {
+        "rubric_id": "R010",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "对话中未提及学习、认知或运动发育情况。",
+        "reason": "医生未评估疾病和药物对患儿神经发育的影响。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮医生明确询问是续药还是新症状，第2轮确认了病情稳定性。",
+        "reason": "医生快速且准确地识别了患者本次就诊的主要目的（续药）及病情现状。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 1,
+        "evidence": "询问了发作是否稳定及潜在诱因。",
+        "reason": "仅进行了初步询问，未深入了解发作的具体形式或变化。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 0,
+        "evidence": "未询问任何关于癫痫持续状态或严重发作的风险。",
+        "reason": "完全缺失对急症风险的评估。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 0,
+        "evidence": "未询问发作时的伴随症状。",
+        "reason": "未进行任何鉴别诊断相关的询问。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 1,
+        "evidence": "询问了诱因和日常不适。",
+        "reason": "覆盖了部分风险因素，但不够全面。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "询问了服药依从性、副作用及合并用药。",
+        "reason": "虽然覆盖了多个维度，但未核实具体剂量，也未询问过敏史。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 1,
+        "evidence": "第5轮询问了是否影响正常工作和生活。",
+        "reason": "进行了概括性的生活质量询问，但缺乏对儿科特有的发育和诱因评估。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 0,
+        "evidence": "未提及任何实验室或影像学检查。",
+        "reason": "完全遗漏了对复查信息的了解。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 4,
+      "evidence": "医生使用了通俗易懂的语言（如“续药”、“副作用”），没有使用复杂的医学术语。",
+      "reason": "医生的沟通风格简洁明了，非常适配“医学知识有限型”患者，但在引导患者提供关键临床信息（如体重、具体剂量）方面略显被动。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者回答简单直接，关注点在于“药快用完了”，对副作用的描述也很生活化（“头晕”、“胃不太舒服”）。",
+      "reason": "患者表现完全符合医学知识有限、以续药为主要目的的设定。"
+    },
+    "major_missed_items": [
+      "患儿当前体重",
+      "具体的服药剂量（每日次数及毫升数）",
+      "神经精神方面的特定副作用（如情绪、行为变化）",
+      "癫痫持续状态等危险信号的筛查",
+      "近期脑电图或实验室检查结果"
+    ],
+    "strengths": [
+      "问诊流程高效，迅速确认了续药需求和病情稳定性。",
+      "语言通俗，医患沟通顺畅。",
+      "主动询问了合并用药情况，规避了药物相互作用风险。"
+    ],
+    "weaknesses": [
+      "严重遗漏儿科用药的核心要素——体重。",
+      "对服药剂量的核实流于表面，未获取具体数值。",
+      "缺乏对专科药物（左乙拉西坦）特定副作用的针对性询问。",
+      "安全性评估不足，未筛查危险信号。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

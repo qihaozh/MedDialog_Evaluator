@@ -1,0 +1,187 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_2266\",\n  \"dialogue_id\": \"2018_2266__limited_knowledge_plain\",\n  \"disease\": \"荨麻疹\",\n  \"persona\": \"limited_knowledge_plain\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问皮疹单次发作是否在24小时内消退，这是诊断荨麻疹的关键依据。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮 医生：这些皮肤变化大概持续了多久了？\",\n      \"reason\": \"医生明确询问了总病程时长，患者回答“大概有一周左右”。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问是否伴有眼睑、口唇肿胀等血管性水肿症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第4轮 医生：有没有伴随其他新的症状？\",\n      \"reason\": \"虽然医生询问了“新症状”，但未具体针对胸闷、气促、腹痛等严重全身过敏反应进行排查，对于高重要性条目，询问过于笼统。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮 医生：请问您这次的荨麻疹主要出现在什么部位？具体表现是怎样的？\",\n      \"reason\": \"医生询问了皮疹的分布和形态，患者描述了红肿块和刺痛感。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮 医生：请问您之前有没有类似的皮肤问题经历，或者家族中有人有过敏史或者类似的皮肤病？\",\n      \"reason\": \"医生询问了既往过敏史和家族史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第10轮 医生：您是否对某些药物有已知的过敏史，或者担心某些特定的药物类型？\",\n      \"reason\": \"医生询问了药物过敏史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生询问了食物和接触物，但未询问冷热刺激、日光、摩擦等物理诱发因素。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问是否进行过相关实验室检查。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生在讨论用药意向时未询问高血压、糖尿病等基础病史。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮和第2轮医生询问了部位、表现和持续时间。\",\n      \"reason\": \"医生对主诉的部位、形态和总时长进行了清晰的采集。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 1,\n      \"evidence\": \"第2轮询问了总时长，但未询问单次皮疹消退时间。\",\n      \"reason\": \"缺少对荨麻疹诊断至关重要的“24小时内消退”这一特征的确认。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 1,\n      \"evidence\": \"第4轮询问了“有没有伴随其他新的症状”。\",\n      \"reason\": \"询问过于泛化，未针对呼吸、消化系统的严重过敏症状进行特异性排除。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"第1轮询问了形态，第3轮询问了接触史。\",\n      \"reason\": \"覆盖了基本形态，但未深入询问物理诱因以区分物理性荨麻疹。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 1,\n      \"evidence\": \"第5轮询问了既往史和家族史。\",\n      \"reason\": \"询问了过敏背景，但未涉及具体的基础疾病（如高血压、糖尿病）。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 2,\n      \"evidence\": \"第10轮询问了药物过敏史。\",\n      \"reason\": \"明确询问了药物过敏情况。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 1,\n      \"evidence\": \"第3轮询问了洗衣液、化妆品、宠物等。\",\n      \"reason\": \"询问了常见的接触性诱因，但遗漏了物理性因素。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 0,\n      \"evidence\": \"对话中未提及任何既往检查。\",\n      \"reason\": \"医生完全未询问患者是否做过相关检查。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"第9轮 医生：我理解您的担心，您是否想了解一些安全性较高、副作用少的药物选择...\",\n    \"reason\": \"医生非常敏锐地察觉到“医学知识有限型”患者对药物副作用和依赖性的恐惧，并采用了共情和解释性的沟通方式，适配度极高。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"第8轮 患者：我还没考虑过用药，主要是担心副作用或者会不会依赖，所以一直没敢试。\",\n    \"reason\": \"患者表现出对医学知识的匮乏以及对药物常见的朴素担忧（副作用、依赖性），符合设定。\"\n  },\n  \"major_missed_items\": [\n    \"未询问皮疹是否在24小时内消退（R001）\",\n    \"未具体询问胸闷、气促、腹痛等全身严重过敏症状（R004）\",\n    \"未询问血管性水肿相关症状（R003）\",\n    \"未询问物理诱发因素（R008）\"\n  ],\n  \"strengths\": [\n    \"沟通态度良好，能够有效缓解患者对用药的焦虑。\",\n    \"对总病程和初步诱因（食物、接触物）有基本的覆盖。\"\n  ],\n  \"weaknesses\": [\n    \"缺乏对荨麻疹核心诊断标准（单次发作时长）的询问。\",\n    \"对急症风险的排查流于形式，不够具体。\",\n    \"遗漏了物理性诱因和基础病史的筛查。\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_2266",
+    "dialogue_id": "2018_2266__limited_knowledge_plain",
+    "disease": "荨麻疹",
+    "persona": "limited_knowledge_plain",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问皮疹单次发作是否在24小时内消退，这是诊断荨麻疹的关键依据。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮 医生：这些皮肤变化大概持续了多久了？",
+        "reason": "医生明确询问了总病程时长，患者回答“大概有一周左右”。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问是否伴有眼睑、口唇肿胀等血管性水肿症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第4轮 医生：有没有伴随其他新的症状？",
+        "reason": "虽然医生询问了“新症状”，但未具体针对胸闷、气促、腹痛等严重全身过敏反应进行排查，对于高重要性条目，询问过于笼统。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R005",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮 医生：请问您这次的荨麻疹主要出现在什么部位？具体表现是怎样的？",
+        "reason": "医生询问了皮疹的分布和形态，患者描述了红肿块和刺痛感。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "既往史/家族史",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮 医生：请问您之前有没有类似的皮肤问题经历，或者家族中有人有过敏史或者类似的皮肤病？",
+        "reason": "医生询问了既往过敏史和家族史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第10轮 医生：您是否对某些药物有已知的过敏史，或者担心某些特定的药物类型？",
+        "reason": "医生询问了药物过敏史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "社会生活/暴露因素",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生询问了食物和接触物，但未询问冷热刺激、日光、摩擦等物理诱发因素。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R009",
+        "category": "检查与就医信息",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问是否进行过相关实验室检查。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "特殊人群因素",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生在讨论用药意向时未询问高血压、糖尿病等基础病史。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮和第2轮医生询问了部位、表现和持续时间。",
+        "reason": "医生对主诉的部位、形态和总时长进行了清晰的采集。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 1,
+        "evidence": "第2轮询问了总时长，但未询问单次皮疹消退时间。",
+        "reason": "缺少对荨麻疹诊断至关重要的“24小时内消退”这一特征的确认。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 1,
+        "evidence": "第4轮询问了“有没有伴随其他新的症状”。",
+        "reason": "询问过于泛化，未针对呼吸、消化系统的严重过敏症状进行特异性排除。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "第1轮询问了形态，第3轮询问了接触史。",
+        "reason": "覆盖了基本形态，但未深入询问物理诱因以区分物理性荨麻疹。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 1,
+        "evidence": "第5轮询问了既往史和家族史。",
+        "reason": "询问了过敏背景，但未涉及具体的基础疾病（如高血压、糖尿病）。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 2,
+        "evidence": "第10轮询问了药物过敏史。",
+        "reason": "明确询问了药物过敏情况。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 1,
+        "evidence": "第3轮询问了洗衣液、化妆品、宠物等。",
+        "reason": "询问了常见的接触性诱因，但遗漏了物理性因素。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 0,
+        "evidence": "对话中未提及任何既往检查。",
+        "reason": "医生完全未询问患者是否做过相关检查。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "第9轮 医生：我理解您的担心，您是否想了解一些安全性较高、副作用少的药物选择...",
+      "reason": "医生非常敏锐地察觉到“医学知识有限型”患者对药物副作用和依赖性的恐惧，并采用了共情和解释性的沟通方式，适配度极高。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "第8轮 患者：我还没考虑过用药，主要是担心副作用或者会不会依赖，所以一直没敢试。",
+      "reason": "患者表现出对医学知识的匮乏以及对药物常见的朴素担忧（副作用、依赖性），符合设定。"
+    },
+    "major_missed_items": [
+      "未询问皮疹是否在24小时内消退（R001）",
+      "未具体询问胸闷、气促、腹痛等全身严重过敏症状（R004）",
+      "未询问血管性水肿相关症状（R003）",
+      "未询问物理诱发因素（R008）"
+    ],
+    "strengths": [
+      "沟通态度良好，能够有效缓解患者对用药的焦虑。",
+      "对总病程和初步诱因（食物、接触物）有基本的覆盖。"
+    ],
+    "weaknesses": [
+      "缺乏对荨麻疹核心诊断标准（单次发作时长）的询问。",
+      "对急症风险的排查流于形式，不够具体。",
+      "遗漏了物理性诱因和基础病史的筛查。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

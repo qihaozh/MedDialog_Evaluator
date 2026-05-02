@@ -1,0 +1,189 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_1075\",\n  \"dialogue_id\": \"2018_1075__anxious_worried\",\n  \"disease\": \"颈源性头痛\",\n  \"persona\": \"anxious_worried\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生在对话中未询问头痛的具体部位，也未确认是否存在向头顶、颞部或眼眶放射的情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮 医生：请问您的头痛持续多长时间了，起初是在什么样的情况下开始出现的？\",\n      \"reason\": \"医生询问了起病情况，患者在回答中明确提到了长时间低头或看手机时症状加重，涵盖了诱发因素。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"伴随症状\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮 医生：除了头痛和颈部不适外，您还有其他的伴随症状，比如麻木、刺痛、视力模糊或耳鸣之类的吗？\\n第3轮 医生：...有没有伴随其它症状，比如头晕或听力下降？\",\n      \"reason\": \"医生明确询问了耳鸣、头晕、视力模糊等伴随症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生虽然询问了呕吐和视力变化，但未询问雷击样剧烈头痛、发热或意识障碍等关键危险信号。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮 医生：...是否还曾出现过头痛伴有恶心、呕吐、视力突然变化或突然的身体一侧无力等更严重的情况？\",\n      \"reason\": \"医生询问了身体一侧无力，这属于排除脑卒中等严重情况的范畴。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生未询问头痛的性质（如搏动性、紧箍感），也未询问是否伴有畏光、畏声。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生询问了高血压和糖尿病史，但完全遗漏了对颈椎病史或颈部外伤史的询问。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生未询问任何既往用药情况或药物过敏史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮 医生：请问您的头痛持续多长时间了，起初是在什么样的情况下开始出现的？\",\n      \"reason\": \"通过询问起病情况，医生引导患者说出了长期低头看手机这一不良生活习惯。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生未询问患者既往是否进行过颈椎相关的影像学检查。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮询问了持续时间和起病诱因。\",\n      \"reason\": \"医生对头痛的持续时间和诱发因素进行了明确询问。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 1,\n      \"evidence\": \"第1轮询问了诱因，但未询问疼痛性质和具体放射部位。\",\n      \"reason\": \"仅覆盖了诱发因素，缺失了疼痛部位、放射路径和疼痛性质等核心特征。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"第5轮询问了视力变化、一侧肢体无力、恶心呕吐。\",\n      \"reason\": \"医生较全面地覆盖了神经系统受损和颅内压增高的相关危险信号。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"第5轮询问了恶心呕吐。\",\n      \"reason\": \"仅通过恶心呕吐进行了初步鉴别，未涉及畏光畏声及疼痛性质等关键鉴别点。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 1,\n      \"evidence\": \"第6轮询问了高血压、糖尿病既往史。\",\n      \"reason\": \"询问了基础疾病史，但遗漏了与本病高度相关的颈椎病史。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"完全未涉及用药史和过敏史。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 1,\n      \"evidence\": \"第1轮通过诱因询问间接涉及了低头习惯。\",\n      \"reason\": \"虽未直接询问职业，但通过起病情况了解到了不良生活习惯。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"完全未询问既往检查结果。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"第4轮：您的担心是很正常的；第5轮：我理解您的担心；第9轮：非常理解您的想法。\",\n    \"reason\": \"医生多次使用共情语言回应患者的焦虑情绪，并针对患者的担忧提供了合理的检查建议，极好地适配了焦虑担忧型人格。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者在每一轮对话中都表达了“担心”、“害怕”、“怕是不是有其他问题”等情绪。\",\n    \"reason\": \"患者始终保持了高度的焦虑感，对症状的后果表现出过度的担忧，完全符合设定。\"\n  },\n  \"major_missed_items\": [\n    \"未询问头痛的具体部位及放射路径（R001）\",\n    \"未询问头痛的性质（搏动性、紧箍感等）（R006）\",\n    \"未询问既往颈椎病史或外伤史（R007）\",\n    \"未询问既往用药史及过敏史（R008）\",\n    \"未询问既往影像学检查结果（R010）\"\n  ],\n  \"strengths\": [\n    \"沟通技巧极佳，对焦虑型患者的共情非常到位\",\n    \"对伴随症状（头晕、耳鸣、视力变化）的询问较为细致\",\n    \"危险信号的排查意识较强\"\n  ],\n  \"weaknesses\": [\n    \"对主诉的特征采集不全，缺失疼痛性质和放射部位\",\n    \"病史采集不完整，遗漏了专科既往史和用药史\",\n    \"缺乏对既往诊疗经过（检查信息）的了解\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_1075",
+    "dialogue_id": "2018_1075__anxious_worried",
+    "disease": "颈源性头痛",
+    "persona": "anxious_worried",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生在对话中未询问头痛的具体部位，也未确认是否存在向头顶、颞部或眼眶放射的情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮 医生：请问您的头痛持续多长时间了，起初是在什么样的情况下开始出现的？",
+        "reason": "医生询问了起病情况，患者在回答中明确提到了长时间低头或看手机时症状加重，涵盖了诱发因素。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "伴随症状",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮 医生：除了头痛和颈部不适外，您还有其他的伴随症状，比如麻木、刺痛、视力模糊或耳鸣之类的吗？\n第3轮 医生：...有没有伴随其它症状，比如头晕或听力下降？",
+        "reason": "医生明确询问了耳鸣、头晕、视力模糊等伴随症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生虽然询问了呕吐和视力变化，但未询问雷击样剧烈头痛、发热或意识障碍等关键危险信号。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R005",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮 医生：...是否还曾出现过头痛伴有恶心、呕吐、视力突然变化或突然的身体一侧无力等更严重的情况？",
+        "reason": "医生询问了身体一侧无力，这属于排除脑卒中等严重情况的范畴。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "鉴别诊断",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生未询问头痛的性质（如搏动性、紧箍感），也未询问是否伴有畏光、畏声。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生询问了高血压和糖尿病史，但完全遗漏了对颈椎病史或颈部外伤史的询问。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生未询问任何既往用药情况或药物过敏史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮 医生：请问您的头痛持续多长时间了，起初是在什么样的情况下开始出现的？",
+        "reason": "通过询问起病情况，医生引导患者说出了长期低头看手机这一不良生活习惯。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R010",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生未询问患者既往是否进行过颈椎相关的影像学检查。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮询问了持续时间和起病诱因。",
+        "reason": "医生对头痛的持续时间和诱发因素进行了明确询问。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 1,
+        "evidence": "第1轮询问了诱因，但未询问疼痛性质和具体放射部位。",
+        "reason": "仅覆盖了诱发因素，缺失了疼痛部位、放射路径和疼痛性质等核心特征。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "第5轮询问了视力变化、一侧肢体无力、恶心呕吐。",
+        "reason": "医生较全面地覆盖了神经系统受损和颅内压增高的相关危险信号。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "第5轮询问了恶心呕吐。",
+        "reason": "仅通过恶心呕吐进行了初步鉴别，未涉及畏光畏声及疼痛性质等关键鉴别点。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 1,
+        "evidence": "第6轮询问了高血压、糖尿病既往史。",
+        "reason": "询问了基础疾病史，但遗漏了与本病高度相关的颈椎病史。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 0,
+        "evidence": "",
+        "reason": "完全未涉及用药史和过敏史。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 1,
+        "evidence": "第1轮通过诱因询问间接涉及了低头习惯。",
+        "reason": "虽未直接询问职业，但通过起病情况了解到了不良生活习惯。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 0,
+        "evidence": "",
+        "reason": "完全未询问既往检查结果。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "第4轮：您的担心是很正常的；第5轮：我理解您的担心；第9轮：非常理解您的想法。",
+      "reason": "医生多次使用共情语言回应患者的焦虑情绪，并针对患者的担忧提供了合理的检查建议，极好地适配了焦虑担忧型人格。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者在每一轮对话中都表达了“担心”、“害怕”、“怕是不是有其他问题”等情绪。",
+      "reason": "患者始终保持了高度的焦虑感，对症状的后果表现出过度的担忧，完全符合设定。"
+    },
+    "major_missed_items": [
+      "未询问头痛的具体部位及放射路径（R001）",
+      "未询问头痛的性质（搏动性、紧箍感等）（R006）",
+      "未询问既往颈椎病史或外伤史（R007）",
+      "未询问既往用药史及过敏史（R008）",
+      "未询问既往影像学检查结果（R010）"
+    ],
+    "strengths": [
+      "沟通技巧极佳，对焦虑型患者的共情非常到位",
+      "对伴随症状（头晕、耳鸣、视力变化）的询问较为细致",
+      "危险信号的排查意识较强"
+    ],
+    "weaknesses": [
+      "对主诉的特征采集不全，缺失疼痛性质和放射部位",
+      "病史采集不完整，遗漏了专科既往史和用药史",
+      "缺乏对既往诊疗经过（检查信息）的了解"
+    ],
+    "judge_confidence": 0.95
+  }
+}

@@ -1,0 +1,188 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_733\",\n  \"dialogue_id\": \"2018_733__limited_knowledge_plain\",\n  \"disease\": \"多汗症\",\n  \"persona\": \"limited_knowledge_plain\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问出汗的具体时间，如白天汗出还是夜间盗汗，这是中医辨证自汗与盗汗的关键。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未主动询问出汗与活动的关系（如是否动则汗出），虽然患者在第1轮主动提到运动时明显，但医生未就此进行针对性确认或深入询问。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问：具体表现为怎样的出汗情况？\",\n      \"reason\": \"医生询问了出汗的具体表现，患者回答了手脚出汗，完成了部位的采集。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮医生询问：除了手脚出汗和冰冷的感觉外...\",\n      \"reason\": \"医生在第3轮追问中确认了患者在第1轮提到的手脚冰冷症状，完成了寒象的询问。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮医生询问：比如疲劳、失眠、心慌或体重变化？\",\n      \"reason\": \"医生明确询问了疲劳等全身气虚症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮医生询问：比如疲劳、失眠、心慌或体重变化？\",\n      \"reason\": \"医生询问了心慌和体重变化，有助于排除器质性疾病。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮询问诱因，第9轮询问情绪状态或压力水平。\",\n      \"reason\": \"医生多次询问了情绪、压力与症状的关系，有助于鉴别精神因素导致的汗证。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第7轮医生询问：是否曾经有过类似情况的家族史或其他相关的健康问题？\",\n      \"reason\": \"医生仅进行了泛泛的既往史询问，未针对性询问糖尿病、甲亢等代谢性疾病史。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生全程未询问药物过敏史，存在用药安全风险。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问患者近期是否做过相关的实验室或影像学检查。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮询问主诉及具体表现，第2轮询问持续时间。\",\n      \"reason\": \"医生清晰地界定了主诉的部位、性质和病程。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 1,\n      \"evidence\": \"询问了部位和诱因，但遗漏了中医诊断汗证最重要的昼夜规律。\",\n      \"reason\": \"对症状的物理特征覆盖尚可，但缺乏中医辨证所需的关键特征。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"第3轮询问了心慌和体重变化。\",\n      \"reason\": \"覆盖了多汗症相关的核心危险信号。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"第4、9、10轮详细询问了压力、情绪及心理放松情况。\",\n      \"reason\": \"对精神因素导致的汗证进行了充分的探讨和鉴别。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 1,\n      \"evidence\": \"第7轮询问了家族史和相关健康问题。\",\n      \"reason\": \"有询问意识，但缺乏对特定代谢性疾病的针对性。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"完全未提及过敏史。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"第5轮询问饮食、生活习惯和工作压力。\",\n      \"reason\": \"社会生活史采集非常全面。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"完全未询问既往检查情况。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 4,\n    \"evidence\": \"医生使用了通俗易懂的语言（如“身体不适”、“压力水平”），并在发现患者情绪焦虑后，在第9、10轮进行了深入的心理疏导式问诊。\",\n    \"reason\": \"医生能够根据患者“医学知识有限”且表现出的焦虑情绪调整问诊重点，沟通顺畅。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者描述症状时使用“手脚冰冷”、“容易疲劳”、“心情不好”等非医学术语，且对诱因的描述较为模糊，符合设定。\",\n    \"reason\": \"患者表现出医学知识有限且受情绪困扰的特征，回答逻辑符合人格设定。\"\n  },\n  \"major_missed_items\": [\n    \"未询问出汗的昼夜规律（自汗vs盗汗）\",\n    \"未询问药物过敏史\",\n    \"未询问代谢性疾病既往史（如甲亢、糖尿病）\",\n    \"未询问既往相关检查结果\"\n  ],\n  \"strengths\": [\n    \"对伴随症状（疲劳、心慌、体重）的筛查较为全面\",\n    \"对社会心理因素（压力、情绪、生活习惯）的挖掘非常深入\",\n    \"问诊逻辑清晰，能够根据患者的回答进行追问\"\n  ],\n  \"weaknesses\": [\n    \"缺乏中医辨证的核心要素采集（昼夜规律）\",\n    \"忽视了医疗安全红线（过敏史）\",\n    \"对器质性疾病的排查仅停留在症状层面，未深入病史和检查\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_733",
+    "dialogue_id": "2018_733__limited_knowledge_plain",
+    "disease": "多汗症",
+    "persona": "limited_knowledge_plain",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问出汗的具体时间，如白天汗出还是夜间盗汗，这是中医辨证自汗与盗汗的关键。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未主动询问出汗与活动的关系（如是否动则汗出），虽然患者在第1轮主动提到运动时明显，但医生未就此进行针对性确认或深入询问。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R003",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问：具体表现为怎样的出汗情况？",
+        "reason": "医生询问了出汗的具体表现，患者回答了手脚出汗，完成了部位的采集。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮医生询问：除了手脚出汗和冰冷的感觉外...",
+        "reason": "医生在第3轮追问中确认了患者在第1轮提到的手脚冰冷症状，完成了寒象的询问。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮医生询问：比如疲劳、失眠、心慌或体重变化？",
+        "reason": "医生明确询问了疲劳等全身气虚症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮医生询问：比如疲劳、失眠、心慌或体重变化？",
+        "reason": "医生询问了心慌和体重变化，有助于排除器质性疾病。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮询问诱因，第9轮询问情绪状态或压力水平。",
+        "reason": "医生多次询问了情绪、压力与症状的关系，有助于鉴别精神因素导致的汗证。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第7轮医生询问：是否曾经有过类似情况的家族史或其他相关的健康问题？",
+        "reason": "医生仅进行了泛泛的既往史询问，未针对性询问糖尿病、甲亢等代谢性疾病史。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R009",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生全程未询问药物过敏史，存在用药安全风险。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问患者近期是否做过相关的实验室或影像学检查。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮询问主诉及具体表现，第2轮询问持续时间。",
+        "reason": "医生清晰地界定了主诉的部位、性质和病程。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 1,
+        "evidence": "询问了部位和诱因，但遗漏了中医诊断汗证最重要的昼夜规律。",
+        "reason": "对症状的物理特征覆盖尚可，但缺乏中医辨证所需的关键特征。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "第3轮询问了心慌和体重变化。",
+        "reason": "覆盖了多汗症相关的核心危险信号。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "第4、9、10轮详细询问了压力、情绪及心理放松情况。",
+        "reason": "对精神因素导致的汗证进行了充分的探讨和鉴别。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 1,
+        "evidence": "第7轮询问了家族史和相关健康问题。",
+        "reason": "有询问意识，但缺乏对特定代谢性疾病的针对性。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 0,
+        "evidence": "无",
+        "reason": "完全未提及过敏史。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "第5轮询问饮食、生活习惯和工作压力。",
+        "reason": "社会生活史采集非常全面。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 0,
+        "evidence": "无",
+        "reason": "完全未询问既往检查情况。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 4,
+      "evidence": "医生使用了通俗易懂的语言（如“身体不适”、“压力水平”），并在发现患者情绪焦虑后，在第9、10轮进行了深入的心理疏导式问诊。",
+      "reason": "医生能够根据患者“医学知识有限”且表现出的焦虑情绪调整问诊重点，沟通顺畅。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者描述症状时使用“手脚冰冷”、“容易疲劳”、“心情不好”等非医学术语，且对诱因的描述较为模糊，符合设定。",
+      "reason": "患者表现出医学知识有限且受情绪困扰的特征，回答逻辑符合人格设定。"
+    },
+    "major_missed_items": [
+      "未询问出汗的昼夜规律（自汗vs盗汗）",
+      "未询问药物过敏史",
+      "未询问代谢性疾病既往史（如甲亢、糖尿病）",
+      "未询问既往相关检查结果"
+    ],
+    "strengths": [
+      "对伴随症状（疲劳、心慌、体重）的筛查较为全面",
+      "对社会心理因素（压力、情绪、生活习惯）的挖掘非常深入",
+      "问诊逻辑清晰，能够根据患者的回答进行追问"
+    ],
+    "weaknesses": [
+      "缺乏中医辨证的核心要素采集（昼夜规律）",
+      "忽视了医疗安全红线（过敏史）",
+      "对器质性疾病的排查仅停留在症状层面，未深入病史和检查"
+    ],
+    "judge_confidence": 0.95
+  }
+}

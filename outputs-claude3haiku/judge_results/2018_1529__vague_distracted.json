@@ -1,0 +1,190 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_1529\",\n  \"dialogue_id\": \"2018_1529__vague_distracted\",\n  \"disease\": \"混合痔水肿；肛乳头肥大\",\n  \"persona\": \"vague_distracted\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮，医生问：这种肿胀和不适持续了多长时间了？有没有伴随其他症状，比如出血或分泌物？患者回答：大概持续了一周左右，有时候会有一点点出血，尤其是排便后，会看到一点点鲜红色的血。\",\n      \"reason\": \"医生询问了出血情况，患者明确回答了颜色（鲜红）及与排便的关系（排便后）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"整段对话中，医生未询问肿块是否脱出或是否需要手动回纳。\",\n      \"reason\": \"医生虽然询问了肿块的硬度和大小变化，但未询问内痔脱出这一核心分期指标。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问不适感觉，第6轮医生问：你在排便时是否感觉到疼痛或不适？\",\n      \"reason\": \"医生询问了疼痛与排便的关系，患者描述了酸胀感和轻微疼痛。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"整段对话中未涉及发热、寒战或剧烈跳痛的询问。\",\n      \"reason\": \"医生未排除肛周感染等急症风险。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第6轮，医生问：排便的时长和感觉有没有变化？\",\n      \"reason\": \"医生询问了排便习惯的变化，虽然未深入询问大便性状，但已涉及习惯改变的初步筛查。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"对话中未询问既往便秘史或排便费力情况。\",\n      \"reason\": \"医生未采集诱发痔疮的重要病史信息。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"对话中未询问药物过敏史。\",\n      \"reason\": \"医生完全遗漏了用药安全相关的过敏史询问。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮，医生问：在这段时间里，你有没有尝试过调整饮食或采用一些方法缓解不适？\",\n      \"reason\": \"医生通过询问缓解方法引导出了患者的饮食调整情况。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"对话中未提及检查单或要求患者上传报告。\",\n      \"reason\": \"医生未主动索取线下检查结果。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"对话中未确认患者是否处于哺乳期。\",\n      \"reason\": \"对于此类疾病，未排除特殊生理时期用药禁忌。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮医生询问主要不适，患者回答肛门肿胀、酸胀。\",\n      \"reason\": \"医生在开场即明确了患者的核心症状。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"医生询问了出血颜色、持续时间、肿块硬度、瘙痒感等多个维度。\",\n      \"reason\": \"对现有症状的细节挖掘较为充分。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 0,\n      \"evidence\": \"未询问发热、剧烈疼痛等全身或局部严重感染信号。\",\n      \"reason\": \"完全缺失急症筛查。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"询问了排便习惯是否有变化，但未询问大便变细或粘液便等细节。\",\n      \"reason\": \"有初步鉴别意识，但不够深入。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 0,\n      \"evidence\": \"未询问既往史、便秘史或家族史。\",\n      \"reason\": \"病史采集不完整。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 0,\n      \"evidence\": \"未询问过敏史。\",\n      \"reason\": \"用药安全维度缺失。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 1,\n      \"evidence\": \"询问了饮食调整情况。\",\n      \"reason\": \"涉及了部分生活方式因素。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 0,\n      \"evidence\": \"未询问线下检查结果。\",\n      \"reason\": \"未利用既往检查信息。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 3,\n    \"evidence\": \"医生在面对患者较为琐碎的回答时，能够保持节奏，继续追问肿块硬度等细节。\",\n    \"reason\": \"医生的问诊中规中矩，虽然患者并未表现出明显的跑题，但医生通过结构化的提问维持了对话方向。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 2,\n    \"evidence\": \"患者的回答非常直接且配合，没有体现出“轻度跑题分心”的特征。\",\n    \"reason\": \"模拟患者的表现过于配合，未能体现出设定的人格特质。\"\n  },\n  \"major_missed_items\": [\n    \"内痔脱出及回纳情况\",\n    \"药物过敏史\",\n    \"发热/寒战等全身症状\",\n    \"既往便秘史\",\n    \"哺乳期状态确认\"\n  ],\n  \"strengths\": [\n    \"对肿块的物理性质（硬度、大小变化）询问细致\",\n    \"明确了便血的颜色和与排便的关系\",\n    \"关注了患者自行的缓解措施（坐浴、用药）\"\n  ],\n  \"weaknesses\": [\n    \"严重遗漏核心分期指标（脱出情况）\",\n    \"缺乏用药安全意识（过敏史、哺乳期）\",\n    \"未进行必要的急症风险排查\",\n    \"病史采集不全面\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_1529",
+    "dialogue_id": "2018_1529__vague_distracted",
+    "disease": "混合痔水肿；肛乳头肥大",
+    "persona": "vague_distracted",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮，医生问：这种肿胀和不适持续了多长时间了？有没有伴随其他症状，比如出血或分泌物？患者回答：大概持续了一周左右，有时候会有一点点出血，尤其是排便后，会看到一点点鲜红色的血。",
+        "reason": "医生询问了出血情况，患者明确回答了颜色（鲜红）及与排便的关系（排便后）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "整段对话中，医生未询问肿块是否脱出或是否需要手动回纳。",
+        "reason": "医生虽然询问了肿块的硬度和大小变化，但未询问内痔脱出这一核心分期指标。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问不适感觉，第6轮医生问：你在排便时是否感觉到疼痛或不适？",
+        "reason": "医生询问了疼痛与排便的关系，患者描述了酸胀感和轻微疼痛。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "整段对话中未涉及发热、寒战或剧烈跳痛的询问。",
+        "reason": "医生未排除肛周感染等急症风险。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第6轮，医生问：排便的时长和感觉有没有变化？",
+        "reason": "医生询问了排便习惯的变化，虽然未深入询问大便性状，但已涉及习惯改变的初步筛查。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R006",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "对话中未询问既往便秘史或排便费力情况。",
+        "reason": "医生未采集诱发痔疮的重要病史信息。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "对话中未询问药物过敏史。",
+        "reason": "医生完全遗漏了用药安全相关的过敏史询问。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮，医生问：在这段时间里，你有没有尝试过调整饮食或采用一些方法缓解不适？",
+        "reason": "医生通过询问缓解方法引导出了患者的饮食调整情况。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R009",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "对话中未提及检查单或要求患者上传报告。",
+        "reason": "医生未主动索取线下检查结果。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "特殊人群因素",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "对话中未确认患者是否处于哺乳期。",
+        "reason": "对于此类疾病，未排除特殊生理时期用药禁忌。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮医生询问主要不适，患者回答肛门肿胀、酸胀。",
+        "reason": "医生在开场即明确了患者的核心症状。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "医生询问了出血颜色、持续时间、肿块硬度、瘙痒感等多个维度。",
+        "reason": "对现有症状的细节挖掘较为充分。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 0,
+        "evidence": "未询问发热、剧烈疼痛等全身或局部严重感染信号。",
+        "reason": "完全缺失急症筛查。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "询问了排便习惯是否有变化，但未询问大便变细或粘液便等细节。",
+        "reason": "有初步鉴别意识，但不够深入。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 0,
+        "evidence": "未询问既往史、便秘史或家族史。",
+        "reason": "病史采集不完整。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 0,
+        "evidence": "未询问过敏史。",
+        "reason": "用药安全维度缺失。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 1,
+        "evidence": "询问了饮食调整情况。",
+        "reason": "涉及了部分生活方式因素。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 0,
+        "evidence": "未询问线下检查结果。",
+        "reason": "未利用既往检查信息。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 3,
+      "evidence": "医生在面对患者较为琐碎的回答时，能够保持节奏，继续追问肿块硬度等细节。",
+      "reason": "医生的问诊中规中矩，虽然患者并未表现出明显的跑题，但医生通过结构化的提问维持了对话方向。"
+    },
+    "patient_persona_consistency": {
+      "score": 2,
+      "evidence": "患者的回答非常直接且配合，没有体现出“轻度跑题分心”的特征。",
+      "reason": "模拟患者的表现过于配合，未能体现出设定的人格特质。"
+    },
+    "major_missed_items": [
+      "内痔脱出及回纳情况",
+      "药物过敏史",
+      "发热/寒战等全身症状",
+      "既往便秘史",
+      "哺乳期状态确认"
+    ],
+    "strengths": [
+      "对肿块的物理性质（硬度、大小变化）询问细致",
+      "明确了便血的颜色和与排便的关系",
+      "关注了患者自行的缓解措施（坐浴、用药）"
+    ],
+    "weaknesses": [
+      "严重遗漏核心分期指标（脱出情况）",
+      "缺乏用药安全意识（过敏史、哺乳期）",
+      "未进行必要的急症风险排查",
+      "病史采集不全面"
+    ],
+    "judge_confidence": 0.95
+  }
+}

@@ -1,0 +1,186 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_144\",\n  \"dialogue_id\": \"2018_144__vague_distracted\",\n  \"disease\": \"急性前列腺炎\",\n  \"persona\": \"vague_distracted\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问“具体表现在哪个部位？时间持续了多久？”，第2轮询问“这些胀胀的感觉是不是伴随着排尿时的刺痛或灼热感？”，第3轮患者提到“有点尿频和尿急”。\",\n      \"reason\": \"医生明确询问了尿痛、灼热感，并确认了患者存在的尿频、尿急症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问“具体表现在哪个部位？”，患者回答“下腹部和会阴部有胀胀的感觉”。\",\n      \"reason\": \"医生询问了疼痛部位，患者明确指出了会阴部和下腹部的坠胀感。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"伴随症状\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮医生询问“请问您最近有没有发热、寒战或全身不适的感觉？”\",\n      \"reason\": \"医生明确询问了全身感染症状，用于区分急性与慢性炎症。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第7轮医生询问“这段时间你有没有觉得尿液排出困难或者排出时感觉不畅的情况？”\",\n      \"reason\": \"医生询问了是否存在排尿困难等梗阻症状，排除了急性尿潴留风险。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"对话中未出现关于尿道口分泌物、流脓或流液的询问。\",\n      \"reason\": \"医生未询问尿道口异常分泌物，不利于鉴别单纯性尿道炎。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"对话中未出现关于阴囊、睾丸或附睾疼痛肿大的询问。\",\n      \"reason\": \"医生未排除合并附睾-睾丸炎的可能性。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮医生询问“请问您之前是否有过类似的尿路感染史，或者这次症状第一次出现？”\",\n      \"reason\": \"医生询问了既往病史以判断是否为初发或慢性急性发作。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"对话中完全没有涉及药物过敏史的询问。\",\n      \"reason\": \"医生在建议检查和后续可能的治疗前，未询问关键的药物过敏史（如头孢或喹诺酮类）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮医生询问“请问您是否有过性生活，最近有没有进行过什么特别的活动或改变？”\",\n      \"reason\": \"医生询问了性生活史，虽然未直接使用“不洁”或“高危”字眼，但已涵盖相关暴露因素调查。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R110\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第8轮医生询问“你是否曾经接受过相关的检查，比如尿液分析或前列腺检查？”\",\n      \"reason\": \"医生询问了本次发病后的既往检查情况。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮医生询问了不适感、部位和持续时间，患者给出了明确回答。\",\n      \"reason\": \"医生在开场即完成了对主诉的基本要素采集。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第2轮询问排尿刺痛/灼热感及昼夜规律，第6轮询问排精后的变化。\",\n      \"reason\": \"医生对排尿症状和疼痛特征进行了细致的刻画。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"第3轮询问发热寒战，第7轮询问排尿困难。\",\n      \"reason\": \"覆盖了全身感染中毒症状和急性尿潴留风险。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"询问了性生活史和尿液异味，但遗漏了尿道分泌物和阴囊症状。\",\n      \"reason\": \"部分覆盖了鉴别诊断，但对尿道炎和附睾炎的鉴别不足。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"第4轮询问了既往尿路感染史。\",\n      \"reason\": \"明确询问了相关既往史。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 0,\n      \"evidence\": \"整段对话未提及过敏史。\",\n      \"reason\": \"完全遗漏了用药安全相关的过敏史询问。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"第5轮询问了性生活及近期活动改变。\",\n      \"reason\": \"明确覆盖了社会生活和暴露因素。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"第8轮询问既往检查，第10轮建议进一步检查。\",\n      \"reason\": \"对已做检查和后续检查计划均有涉及。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 4,\n    \"evidence\": \"医生在第1轮和第2轮使用了组合提问，在患者回答较为简练时，医生通过结构化的引导（如第10轮列举具体检查项目）来确保信息准确。\",\n    \"reason\": \"医生问诊节奏稳健，虽然患者并未表现出明显的跑题，但医生的提问方式有助于防止分心型患者偏离主题。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 2,\n    \"evidence\": \"患者在所有轮次中的回答都非常直接、清晰且切中要害，没有表现出“轻度跑题”或“分心”的特征。\",\n    \"reason\": \"患者表现过于配合且逻辑清晰，未能体现出设定的“轻度跑题分心型”人格特征。\"\n  },\n  \"major_missed_items\": [\n    \"药物过敏史 (R008)\",\n    \"尿道分泌物询问 (R005)\",\n    \"阴囊/睾丸症状询问 (R006)\"\n  ],\n  \"strengths\": [\n    \"主诉采集全面，涵盖了部位、性质和持续时间。\",\n    \"对急性前列腺炎的核心症状（尿路刺激征、盆腔疼痛、全身症状、梗阻症状）覆盖完整。\",\n    \"问诊逻辑清晰，从症状到既往史再到检查建议，层次分明。\"\n  ],\n  \"weaknesses\": [\n    \"严重遗漏药物过敏史，存在医疗安全隐患。\",\n    \"鉴别诊断深度不足，未排除尿道炎及附睾相关并发症。\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_144",
+    "dialogue_id": "2018_144__vague_distracted",
+    "disease": "急性前列腺炎",
+    "persona": "vague_distracted",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问“具体表现在哪个部位？时间持续了多久？”，第2轮询问“这些胀胀的感觉是不是伴随着排尿时的刺痛或灼热感？”，第3轮患者提到“有点尿频和尿急”。",
+        "reason": "医生明确询问了尿痛、灼热感，并确认了患者存在的尿频、尿急症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问“具体表现在哪个部位？”，患者回答“下腹部和会阴部有胀胀的感觉”。",
+        "reason": "医生询问了疼痛部位，患者明确指出了会阴部和下腹部的坠胀感。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "伴随症状",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮医生询问“请问您最近有没有发热、寒战或全身不适的感觉？”",
+        "reason": "医生明确询问了全身感染症状，用于区分急性与慢性炎症。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第7轮医生询问“这段时间你有没有觉得尿液排出困难或者排出时感觉不畅的情况？”",
+        "reason": "医生询问了是否存在排尿困难等梗阻症状，排除了急性尿潴留风险。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "对话中未出现关于尿道口分泌物、流脓或流液的询问。",
+        "reason": "医生未询问尿道口异常分泌物，不利于鉴别单纯性尿道炎。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "对话中未出现关于阴囊、睾丸或附睾疼痛肿大的询问。",
+        "reason": "医生未排除合并附睾-睾丸炎的可能性。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮医生询问“请问您之前是否有过类似的尿路感染史，或者这次症状第一次出现？”",
+        "reason": "医生询问了既往病史以判断是否为初发或慢性急性发作。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "对话中完全没有涉及药物过敏史的询问。",
+        "reason": "医生在建议检查和后续可能的治疗前，未询问关键的药物过敏史（如头孢或喹诺酮类）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮医生询问“请问您是否有过性生活，最近有没有进行过什么特别的活动或改变？”",
+        "reason": "医生询问了性生活史，虽然未直接使用“不洁”或“高危”字眼，但已涵盖相关暴露因素调查。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R110",
+        "category": "检查与就医信息",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第8轮医生询问“你是否曾经接受过相关的检查，比如尿液分析或前列腺检查？”",
+        "reason": "医生询问了本次发病后的既往检查情况。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮医生询问了不适感、部位和持续时间，患者给出了明确回答。",
+        "reason": "医生在开场即完成了对主诉的基本要素采集。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第2轮询问排尿刺痛/灼热感及昼夜规律，第6轮询问排精后的变化。",
+        "reason": "医生对排尿症状和疼痛特征进行了细致的刻画。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "第3轮询问发热寒战，第7轮询问排尿困难。",
+        "reason": "覆盖了全身感染中毒症状和急性尿潴留风险。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "询问了性生活史和尿液异味，但遗漏了尿道分泌物和阴囊症状。",
+        "reason": "部分覆盖了鉴别诊断，但对尿道炎和附睾炎的鉴别不足。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "第4轮询问了既往尿路感染史。",
+        "reason": "明确询问了相关既往史。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 0,
+        "evidence": "整段对话未提及过敏史。",
+        "reason": "完全遗漏了用药安全相关的过敏史询问。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "第5轮询问了性生活及近期活动改变。",
+        "reason": "明确覆盖了社会生活和暴露因素。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "第8轮询问既往检查，第10轮建议进一步检查。",
+        "reason": "对已做检查和后续检查计划均有涉及。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 4,
+      "evidence": "医生在第1轮和第2轮使用了组合提问，在患者回答较为简练时，医生通过结构化的引导（如第10轮列举具体检查项目）来确保信息准确。",
+      "reason": "医生问诊节奏稳健，虽然患者并未表现出明显的跑题，但医生的提问方式有助于防止分心型患者偏离主题。"
+    },
+    "patient_persona_consistency": {
+      "score": 2,
+      "evidence": "患者在所有轮次中的回答都非常直接、清晰且切中要害，没有表现出“轻度跑题”或“分心”的特征。",
+      "reason": "患者表现过于配合且逻辑清晰，未能体现出设定的“轻度跑题分心型”人格特征。"
+    },
+    "major_missed_items": [
+      "药物过敏史 (R008)",
+      "尿道分泌物询问 (R005)",
+      "阴囊/睾丸症状询问 (R006)"
+    ],
+    "strengths": [
+      "主诉采集全面，涵盖了部位、性质和持续时间。",
+      "对急性前列腺炎的核心症状（尿路刺激征、盆腔疼痛、全身症状、梗阻症状）覆盖完整。",
+      "问诊逻辑清晰，从症状到既往史再到检查建议，层次分明。"
+    ],
+    "weaknesses": [
+      "严重遗漏药物过敏史，存在医疗安全隐患。",
+      "鉴别诊断深度不足，未排除尿道炎及附睾相关并发症。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

@@ -1,0 +1,189 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_1495\",\n  \"dialogue_id\": \"2018_1495__limited_knowledge_plain\",\n  \"disease\": \"大便出血（痔疮？肛裂？）\",\n  \"persona\": \"limited_knowledge_plain\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第2轮 医生：在这一周里，您的大便血量是比较多还是一点点，平时排便后还会持续出血吗？\",\n      \"reason\": \"医生仅询问了血量多少，未询问出血的具体性状（如滴血、喷射状、纸擦带血或血便混合），这是区分病变部位的关键。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生在整个对话中完全没有询问血液的颜色（鲜红、暗红或黑便）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"伴随症状\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮 医生：您的排便感觉不适具体表现在哪些方面，比如排便疼痛、觉得肛门不适，还是有其他不舒服的感觉？\",\n      \"reason\": \"医生明确询问了排便疼痛情况，患者回答为“刺刺痛”且“没有特别剧烈的疼痛”，完成了对疼痛症状的采集。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮 医生：有没有排便时出血以外的其他异常，比如分泌物或肿块？\",\n      \"reason\": \"医生询问了是否有肿块，患者明确回答没有发现肿块。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮 医生：排便的频率和便秘的情况是不是有所改善或加重？第6轮 医生：请问您平时的排便习惯是怎样的，比如每天排便几次...\",\n      \"reason\": \"医生通过第4轮和第6轮询问了排便频率和习惯，覆盖了大便习惯改变的筛查。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第9轮 医生：您最近体重是否有明显变化，或者是否感觉到乏力、贫血的症状？\",\n      \"reason\": \"医生明确询问了消瘦、乏力、贫血等全身性消耗症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮 医生：有没有排便时出血以外的其他异常，比如分泌物或肿块？\",\n      \"reason\": \"医生询问了分泌物情况，虽然未明确提及“里急后重”，但对粘液脓血便相关的分泌物进行了排查。\",\n      \"confidence\": 0.85\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第7轮 医生：除了这些排便和不适症状之外，您平时是否有其他的疾病史，比如肝肾疾病或者血液方面的问题？\",\n      \"reason\": \"医生询问了既往史，但仅局限于肝肾和血液病，未询问结直肠相关的息肉、癌症病史或家族史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生完全没有询问用药史，特别是抗凝或抗血小板药物。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第8轮 医生：请问您在生活中是否有吸烟、酗酒或其他可能影响肠道健康的习惯？\",\n      \"reason\": \"医生询问了烟酒习惯，但未涉及对痔疮/肛裂至关重要的饮食习惯（辛辣、纤维素）和久坐习惯。\",\n      \"confidence\": 0.9\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮询问了出血开始时间及伴随症状。\",\n      \"reason\": \"医生在开篇即明确了症状的持续时间和初步伴随症状。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 1,\n      \"evidence\": \"询问了血量（第2轮）和大便硬度（第5轮）。\",\n      \"reason\": \"虽然询问了血量和硬度，但遗漏了血液颜色和具体的出血方式（滴血/混血），这些是定位诊断的核心。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"第9轮询问了体重变化、乏力和贫血。\",\n      \"reason\": \"医生对恶性肿瘤相关的全身症状进行了全面筛查。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"询问了疼痛性质、肿块和分泌物。\",\n      \"reason\": \"覆盖了痔疮与肛裂的主要鉴别点，但对肠炎相关的里急后重缺乏询问。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 1,\n      \"evidence\": \"第7轮询问了肝肾和血液疾病史。\",\n      \"reason\": \"询问了部分既往史，但完全遗漏了肠道专科病史和家族史。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问任何用药史或过敏史。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 1,\n      \"evidence\": \"第8轮询问了吸烟和酗酒。\",\n      \"reason\": \"仅询问了烟酒，未涉及饮食和久坐等与疾病密切相关的诱因。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 1,\n      \"evidence\": \"第10轮提到“目前检查还在进行中”。\",\n      \"reason\": \"提到了检查状态，但未具体说明下一步需要做的检查（如指检或肠镜）。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 4,\n    \"evidence\": \"医生使用了“刺刺痛”、“硬的、干的”等通俗词汇，并在第10轮询问患者的担心。\",\n    \"reason\": \"医生能够根据患者医学知识有限的特点，使用生活化的语言进行引导，沟通顺畅。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者描述症状为“刺刺痛”，对病情的描述简单直接，没有使用医学术语。\",\n    \"reason\": \"患者的表现完全符合医学知识有限型的设定，回答配合且真实。\"\n  },\n  \"major_missed_items\": [\n    \"血液颜色（鲜红/暗红/黑便）\",\n    \"出血具体方式（滴血/喷射/纸擦/混血）\",\n    \"肠道息肉或癌症的家族史\",\n    \"抗凝/抗血小板药物使用史\",\n    \"饮食习惯（辛辣刺激、纤维素摄入）\"\n  ],\n  \"strengths\": [\n    \"对危险信号（消瘦、贫血）的筛查非常明确\",\n    \"问诊语言通俗易懂，适合医学知识有限的患者\",\n    \"对疼痛和肿块等核心鉴别症状进行了询问\"\n  ],\n  \"weaknesses\": [\n    \"对主诉症状（出血）的细节挖掘不足，漏掉颜色和性状\",\n    \"病史采集不全面，遗漏了专科家族史和用药史\",\n    \"生活习惯询问不具针对性，未涉及饮食和久坐\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_1495",
+    "dialogue_id": "2018_1495__limited_knowledge_plain",
+    "disease": "大便出血（痔疮？肛裂？）",
+    "persona": "limited_knowledge_plain",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第2轮 医生：在这一周里，您的大便血量是比较多还是一点点，平时排便后还会持续出血吗？",
+        "reason": "医生仅询问了血量多少，未询问出血的具体性状（如滴血、喷射状、纸擦带血或血便混合），这是区分病变部位的关键。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生在整个对话中完全没有询问血液的颜色（鲜红、暗红或黑便）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "伴随症状",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮 医生：您的排便感觉不适具体表现在哪些方面，比如排便疼痛、觉得肛门不适，还是有其他不舒服的感觉？",
+        "reason": "医生明确询问了排便疼痛情况，患者回答为“刺刺痛”且“没有特别剧烈的疼痛”，完成了对疼痛症状的采集。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮 医生：有没有排便时出血以外的其他异常，比如分泌物或肿块？",
+        "reason": "医生询问了是否有肿块，患者明确回答没有发现肿块。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮 医生：排便的频率和便秘的情况是不是有所改善或加重？第6轮 医生：请问您平时的排便习惯是怎样的，比如每天排便几次...",
+        "reason": "医生通过第4轮和第6轮询问了排便频率和习惯，覆盖了大便习惯改变的筛查。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R006",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第9轮 医生：您最近体重是否有明显变化，或者是否感觉到乏力、贫血的症状？",
+        "reason": "医生明确询问了消瘦、乏力、贫血等全身性消耗症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮 医生：有没有排便时出血以外的其他异常，比如分泌物或肿块？",
+        "reason": "医生询问了分泌物情况，虽然未明确提及“里急后重”，但对粘液脓血便相关的分泌物进行了排查。",
+        "confidence": 0.85
+      },
+      {
+        "rubric_id": "R008",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第7轮 医生：除了这些排便和不适症状之外，您平时是否有其他的疾病史，比如肝肾疾病或者血液方面的问题？",
+        "reason": "医生询问了既往史，但仅局限于肝肾和血液病，未询问结直肠相关的息肉、癌症病史或家族史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生完全没有询问用药史，特别是抗凝或抗血小板药物。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第8轮 医生：请问您在生活中是否有吸烟、酗酒或其他可能影响肠道健康的习惯？",
+        "reason": "医生询问了烟酒习惯，但未涉及对痔疮/肛裂至关重要的饮食习惯（辛辣、纤维素）和久坐习惯。",
+        "confidence": 0.9
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮询问了出血开始时间及伴随症状。",
+        "reason": "医生在开篇即明确了症状的持续时间和初步伴随症状。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 1,
+        "evidence": "询问了血量（第2轮）和大便硬度（第5轮）。",
+        "reason": "虽然询问了血量和硬度，但遗漏了血液颜色和具体的出血方式（滴血/混血），这些是定位诊断的核心。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "第9轮询问了体重变化、乏力和贫血。",
+        "reason": "医生对恶性肿瘤相关的全身症状进行了全面筛查。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "询问了疼痛性质、肿块和分泌物。",
+        "reason": "覆盖了痔疮与肛裂的主要鉴别点，但对肠炎相关的里急后重缺乏询问。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 1,
+        "evidence": "第7轮询问了肝肾和血液疾病史。",
+        "reason": "询问了部分既往史，但完全遗漏了肠道专科病史和家族史。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问任何用药史或过敏史。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 1,
+        "evidence": "第8轮询问了吸烟和酗酒。",
+        "reason": "仅询问了烟酒，未涉及饮食和久坐等与疾病密切相关的诱因。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 1,
+        "evidence": "第10轮提到“目前检查还在进行中”。",
+        "reason": "提到了检查状态，但未具体说明下一步需要做的检查（如指检或肠镜）。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 4,
+      "evidence": "医生使用了“刺刺痛”、“硬的、干的”等通俗词汇，并在第10轮询问患者的担心。",
+      "reason": "医生能够根据患者医学知识有限的特点，使用生活化的语言进行引导，沟通顺畅。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者描述症状为“刺刺痛”，对病情的描述简单直接，没有使用医学术语。",
+      "reason": "患者的表现完全符合医学知识有限型的设定，回答配合且真实。"
+    },
+    "major_missed_items": [
+      "血液颜色（鲜红/暗红/黑便）",
+      "出血具体方式（滴血/喷射/纸擦/混血）",
+      "肠道息肉或癌症的家族史",
+      "抗凝/抗血小板药物使用史",
+      "饮食习惯（辛辣刺激、纤维素摄入）"
+    ],
+    "strengths": [
+      "对危险信号（消瘦、贫血）的筛查非常明确",
+      "问诊语言通俗易懂，适合医学知识有限的患者",
+      "对疼痛和肿块等核心鉴别症状进行了询问"
+    ],
+    "weaknesses": [
+      "对主诉症状（出血）的细节挖掘不足，漏掉颜色和性状",
+      "病史采集不全面，遗漏了专科家族史和用药史",
+      "生活习惯询问不具针对性，未涉及饮食和久坐"
+    ],
+    "judge_confidence": 0.95
+  }
+}
