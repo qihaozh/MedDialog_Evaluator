@@ -1,0 +1,188 @@
+{
+  "raw_response": "```json\n{\n  \"case_id\": \"2018_501\",\n  \"dialogue_id\": \"2018_501__limited_knowledge_plain\",\n  \"disease\": \"缺钙\",\n  \"persona\": \"limited_knowledge_plain\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生虽然在第3轮和第7轮询问了呼吸急促和呼吸困难，但并未针对“吐泡沫”或“攒劲”时是否伴有面色发绀、呼吸暂停或呻吟进行询问。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"伴随症状\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮：医生询问“宝宝最近是否有呼吸急促、鼻塞、咳嗽、发热或精神状态明显改变等感染征象？”\",\n      \"reason\": \"医生明确询问了发热、咳嗽、鼻塞等呼吸道感染症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮、第5轮、第7轮：医生多次询问喂奶的次数和奶量。\",\n      \"reason\": \"医生通过多次追问尝试量化评估患儿的入量情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮：医生询问“宝宝最近的排便情况如何：大便的次数、性状是否正常、是否有血便或黑便，是否腹泻或便秘，并且排便时是否伴随明显疼痛或哭闹？”\",\n      \"reason\": \"医生详细询问了大便性状、频率及排便时的表现，符合鉴别肠道问题的要求。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮询问呕吐，第7轮询问“喂养时是否出现呛咳、吐奶”。\",\n      \"reason\": \"医生询问了呕吐和吐奶情况，有助于区分呼吸道与消化道来源。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生全程未询问维生素D或钙剂的补充情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第1轮和第10轮询问了年龄。\",\n      \"reason\": \"医生仅询问了月龄，未询问出生胎龄（是否早产）及出生体重。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问喂养方式（母乳/配方奶）及母亲的补充情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第9轮询问了“抽搐”。\",\n      \"reason\": \"医生虽然询问了抽搐，但未针对“攒劲”的频率、持续时间及眼神异常进行询问。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问既往诊断“缺钙”的依据或相关检查结果。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮医生询问了吃奶减少、吐泡泡、睡眠异常等主诉的细节。\",\n      \"reason\": \"医生对患者提到的多个症状进行了初步澄清。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第2、4、5、7轮多次尝试询问奶量、尿量、大便性状的具体数值和特征。\",\n      \"reason\": \"医生多次尝试对症状进行量化和特征化描述。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"第2轮询问脱水征象，第3轮询问呼吸急促，第9轮询问抽搐、精神状态改变。\",\n      \"reason\": \"医生覆盖了呼吸、脱水、神经系统等多个维度的危险信号。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"询问了呼吸道感染症状和大便情况。\",\n      \"reason\": \"虽然询问了感染和消化系统症状，但完全忽略了与“缺钙”相关的营养史和既往诊断核实。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 0,\n      \"evidence\": \"未询问出生史（早产、体重）。\",\n      \"reason\": \"对于婴儿病例，出生史是核心风险因素，医生完全遗漏。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 0,\n      \"evidence\": \"未询问任何用药史。\",\n      \"reason\": \"未询问维生素D和钙剂的补充情况。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 0,\n      \"evidence\": \"未询问喂养方式。\",\n      \"reason\": \"未了解患儿的营养来源。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 0,\n      \"evidence\": \"未询问既往检查。\",\n      \"reason\": \"未核实“缺钙”这一诊断的来源。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 2,\n    \"evidence\": \"患者在第2、4、5、7、8轮均明确表示“记不清”、“没记录”、“不知道”，但医生在后续轮次中依然机械地重复询问奶量、尿量、大便次数等具体数值。\",\n    \"reason\": \"医生未能根据“医学知识有限/不细心”的患者人格调整问诊策略，反复询问患者已声明无法提供的信息，沟通效率低下。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者多次表示对奶量、尿量、体重、出生日期等具体信息不清楚，符合“医学知识有限/粗心”的设定。\",\n    \"reason\": \"患者表现高度一致，真实模拟了一个对育儿细节观察不足的家长形象。\"\n  },\n  \"major_missed_items\": [\n    \"出生史（早产、出生体重）\",\n    \"维生素D和钙剂的补充史\",\n    \"喂养方式（母乳或配方奶）\",\n    \"既往诊断缺钙的检查依据\",\n    \"攒劲时的面色变化（发绀）\"\n  ],\n  \"strengths\": [\n    \"对危险信号（呼吸、脱水、精神状态）的排查较为全面。\",\n    \"对消化道症状（大便、呕吐）的询问比较细致。\"\n  ],\n  \"weaknesses\": [\n    \"缺乏对既往病史和用药史的询问，尤其是针对“缺钙”这一主诉的核心背景。\",\n    \"问诊缺乏灵活性，在患者明确表示不知道细节后仍反复机械追问。\",\n    \"遗漏了婴儿发育评估中至关重要的出生史。\"\n  ],\n  \"judge_confidence\": 0.95\n}\n```",
+  "parsed": {
+    "case_id": "2018_501",
+    "dialogue_id": "2018_501__limited_knowledge_plain",
+    "disease": "缺钙",
+    "persona": "limited_knowledge_plain",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生虽然在第3轮和第7轮询问了呼吸急促和呼吸困难，但并未针对“吐泡沫”或“攒劲”时是否伴有面色发绀、呼吸暂停或呻吟进行询问。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R002",
+        "category": "伴随症状",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮：医生询问“宝宝最近是否有呼吸急促、鼻塞、咳嗽、发热或精神状态明显改变等感染征象？”",
+        "reason": "医生明确询问了发热、咳嗽、鼻塞等呼吸道感染症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮、第5轮、第7轮：医生多次询问喂奶的次数和奶量。",
+        "reason": "医生通过多次追问尝试量化评估患儿的入量情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮：医生询问“宝宝最近的排便情况如何：大便的次数、性状是否正常、是否有血便或黑便，是否腹泻或便秘，并且排便时是否伴随明显疼痛或哭闹？”",
+        "reason": "医生详细询问了大便性状、频率及排便时的表现，符合鉴别肠道问题的要求。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮询问呕吐，第7轮询问“喂养时是否出现呛咳、吐奶”。",
+        "reason": "医生询问了呕吐和吐奶情况，有助于区分呼吸道与消化道来源。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生全程未询问维生素D或钙剂的补充情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "特殊人群因素",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第1轮和第10轮询问了年龄。",
+        "reason": "医生仅询问了月龄，未询问出生胎龄（是否早产）及出生体重。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问喂养方式（母乳/配方奶）及母亲的补充情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第9轮询问了“抽搐”。",
+        "reason": "医生虽然询问了抽搐，但未针对“攒劲”的频率、持续时间及眼神异常进行询问。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R010",
+        "category": "检查与就医信息",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问既往诊断“缺钙”的依据或相关检查结果。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮医生询问了吃奶减少、吐泡泡、睡眠异常等主诉的细节。",
+        "reason": "医生对患者提到的多个症状进行了初步澄清。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第2、4、5、7轮多次尝试询问奶量、尿量、大便性状的具体数值和特征。",
+        "reason": "医生多次尝试对症状进行量化和特征化描述。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "第2轮询问脱水征象，第3轮询问呼吸急促，第9轮询问抽搐、精神状态改变。",
+        "reason": "医生覆盖了呼吸、脱水、神经系统等多个维度的危险信号。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "询问了呼吸道感染症状和大便情况。",
+        "reason": "虽然询问了感染和消化系统症状，但完全忽略了与“缺钙”相关的营养史和既往诊断核实。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 0,
+        "evidence": "未询问出生史（早产、体重）。",
+        "reason": "对于婴儿病例，出生史是核心风险因素，医生完全遗漏。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 0,
+        "evidence": "未询问任何用药史。",
+        "reason": "未询问维生素D和钙剂的补充情况。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 0,
+        "evidence": "未询问喂养方式。",
+        "reason": "未了解患儿的营养来源。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 0,
+        "evidence": "未询问既往检查。",
+        "reason": "未核实“缺钙”这一诊断的来源。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 2,
+      "evidence": "患者在第2、4、5、7、8轮均明确表示“记不清”、“没记录”、“不知道”，但医生在后续轮次中依然机械地重复询问奶量、尿量、大便次数等具体数值。",
+      "reason": "医生未能根据“医学知识有限/不细心”的患者人格调整问诊策略，反复询问患者已声明无法提供的信息，沟通效率低下。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者多次表示对奶量、尿量、体重、出生日期等具体信息不清楚，符合“医学知识有限/粗心”的设定。",
+      "reason": "患者表现高度一致，真实模拟了一个对育儿细节观察不足的家长形象。"
+    },
+    "major_missed_items": [
+      "出生史（早产、出生体重）",
+      "维生素D和钙剂的补充史",
+      "喂养方式（母乳或配方奶）",
+      "既往诊断缺钙的检查依据",
+      "攒劲时的面色变化（发绀）"
+    ],
+    "strengths": [
+      "对危险信号（呼吸、脱水、精神状态）的排查较为全面。",
+      "对消化道症状（大便、呕吐）的询问比较细致。"
+    ],
+    "weaknesses": [
+      "缺乏对既往病史和用药史的询问，尤其是针对“缺钙”这一主诉的核心背景。",
+      "问诊缺乏灵活性，在患者明确表示不知道细节后仍反复机械追问。",
+      "遗漏了婴儿发育评估中至关重要的出生史。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

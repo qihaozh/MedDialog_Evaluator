@@ -1,0 +1,190 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_2613\",\n  \"dialogue_id\": \"2018_2613__vague_distracted\",\n  \"disease\": \"鼻炎\",\n  \"persona\": \"vague_distracted\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮 医生：你平时伴随有鼻塞、流涕或其他呼吸道症状吗？这些症状在白天也会出现吗？\",\n      \"reason\": \"医生询问了鼻塞、流涕等具体表现，患者也补充了打喷嚏的情况。虽然未明确询问持续时间，但核心症状已覆盖。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生全程未询问是否存在血涕或鼻涕带血的情况，这是排除鼻咽癌等严重疾病的关键。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问耳鸣、耳闷或听力下降等耳部伴随症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮 医生：请问你有过睡眠呼吸暂停的感觉，像是睡觉时呼吸暂停或者有很深的喘息声吗？第6轮 医生：除了邻居的噪音之外，您平时有没有感到白天困倦或想睡觉的情况？\",\n      \"reason\": \"医生分别在第3轮和第6轮询问了呼吸暂停和白天嗜睡的情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"伴随症状\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问眼痒、流泪等眼部症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问症状是否有季节性或特定的环境诱因。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问哮喘、湿疹或其他过敏史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问既往用药情况及疗效。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第9轮 医生：基于这些情况，你是否愿意进一步做一些相关的检查，比如睡眠监测或鼻腔的影像检查，以帮助明确原因？\",\n      \"reason\": \"医生询问的是未来检查的意愿，而非询问既往是否做过相关检查。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生询问了睡眠环境和饮食，但未针对过敏原暴露（如宠物、地毯、霉菌）进行询问。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮医生询问打呼噜与鼻炎的关系，第2轮询问鼻塞流涕症状。\",\n      \"reason\": \"医生对患者的主诉（打呼噜、鼻炎）进行了初步的确认和症状展开。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 1,\n      \"evidence\": \"第2轮询问了鼻塞、流涕及其在白天的表现。\",\n      \"reason\": \"询问了主要症状，但缺乏对症状持续时间、诱发因素等特征的深入挖掘。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"完全遗漏了血涕、耳部症状等关键危险信号的筛查。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"第3轮询问了睡眠呼吸暂停。\",\n      \"reason\": \"对睡眠呼吸暂停进行了鉴别，但未对鼻炎的类型（过敏性vs非过敏性）进行鉴别。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"未询问任何既往病史或过敏史。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"未询问用药史及药物过敏史。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"第5轮询问睡眠环境，第8轮询问饮食和作息习惯。\",\n      \"reason\": \"对患者的生活方式、饮食和睡眠环境有较详细的了解。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 1,\n      \"evidence\": \"第9轮建议进行睡眠监测和影像检查。\",\n      \"reason\": \"提出了检查建议，但未了解既往检查史。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 4,\n    \"evidence\": \"第6轮医生针对患者提到的“邻居噪音”进行了回应，并顺势引导回白天困倦的问题。\",\n    \"reason\": \"医生能够耐心地听取患者关于生活琐事（如邻居吵闹、偷懒感觉）的描述，并将其引导回临床相关的症状询问上，较好地应对了轻度跑题的患者。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者在第5轮提到邻居吵醒，第6轮提到“有点偷懒的感觉”，第8轮提到“生活习惯比较随意”。\",\n    \"reason\": \"患者表现出轻微的注意力分散，会提及一些与病情直接关系不大但属于生活细节的内容，完全符合“轻度跑题分心型”的人格设定。\"\n  },\n  \"major_missed_items\": [\n    \"未询问鼻涕带血（排除鼻咽癌风险）\",\n    \"未询问耳部症状（耳鸣、听力下降）\",\n    \"未询问症状的季节性或环境诱因\",\n    \"未询问既往过敏史（哮喘、湿疹）\",\n    \"未询问既往用药史及疗效\",\n    \"未询问既往检查史\"\n  ],\n  \"strengths\": [\n    \"对睡眠相关症状（呼吸暂停、白天嗜睡）询问较为全面\",\n    \"生活方式和睡眠环境的询问较为细致\",\n    \"沟通态度温和，能有效引导跑题患者\"\n  ],\n  \"weaknesses\": [\n    \"缺乏对严重疾病危险信号的筛查\",\n    \"病史采集不完整，遗漏了既往史、用药史和检查史\",\n    \"对鼻炎本身的鉴别诊断深度不足\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_2613",
+    "dialogue_id": "2018_2613__vague_distracted",
+    "disease": "鼻炎",
+    "persona": "vague_distracted",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮 医生：你平时伴随有鼻塞、流涕或其他呼吸道症状吗？这些症状在白天也会出现吗？",
+        "reason": "医生询问了鼻塞、流涕等具体表现，患者也补充了打喷嚏的情况。虽然未明确询问持续时间，但核心症状已覆盖。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生全程未询问是否存在血涕或鼻涕带血的情况，这是排除鼻咽癌等严重疾病的关键。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "急症/危险信号",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问耳鸣、耳闷或听力下降等耳部伴随症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮 医生：请问你有过睡眠呼吸暂停的感觉，像是睡觉时呼吸暂停或者有很深的喘息声吗？第6轮 医生：除了邻居的噪音之外，您平时有没有感到白天困倦或想睡觉的情况？",
+        "reason": "医生分别在第3轮和第6轮询问了呼吸暂停和白天嗜睡的情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "伴随症状",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问眼痒、流泪等眼部症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问症状是否有季节性或特定的环境诱因。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "既往史/家族史",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问哮喘、湿疹或其他过敏史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问既往用药情况及疗效。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第9轮 医生：基于这些情况，你是否愿意进一步做一些相关的检查，比如睡眠监测或鼻腔的影像检查，以帮助明确原因？",
+        "reason": "医生询问的是未来检查的意愿，而非询问既往是否做过相关检查。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R010",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生询问了睡眠环境和饮食，但未针对过敏原暴露（如宠物、地毯、霉菌）进行询问。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮医生询问打呼噜与鼻炎的关系，第2轮询问鼻塞流涕症状。",
+        "reason": "医生对患者的主诉（打呼噜、鼻炎）进行了初步的确认和症状展开。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 1,
+        "evidence": "第2轮询问了鼻塞、流涕及其在白天的表现。",
+        "reason": "询问了主要症状，但缺乏对症状持续时间、诱发因素等特征的深入挖掘。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 0,
+        "evidence": "无",
+        "reason": "完全遗漏了血涕、耳部症状等关键危险信号的筛查。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "第3轮询问了睡眠呼吸暂停。",
+        "reason": "对睡眠呼吸暂停进行了鉴别，但未对鼻炎的类型（过敏性vs非过敏性）进行鉴别。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 0,
+        "evidence": "无",
+        "reason": "未询问任何既往病史或过敏史。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 0,
+        "evidence": "无",
+        "reason": "未询问用药史及药物过敏史。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "第5轮询问睡眠环境，第8轮询问饮食和作息习惯。",
+        "reason": "对患者的生活方式、饮食和睡眠环境有较详细的了解。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 1,
+        "evidence": "第9轮建议进行睡眠监测和影像检查。",
+        "reason": "提出了检查建议，但未了解既往检查史。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 4,
+      "evidence": "第6轮医生针对患者提到的“邻居噪音”进行了回应，并顺势引导回白天困倦的问题。",
+      "reason": "医生能够耐心地听取患者关于生活琐事（如邻居吵闹、偷懒感觉）的描述，并将其引导回临床相关的症状询问上，较好地应对了轻度跑题的患者。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者在第5轮提到邻居吵醒，第6轮提到“有点偷懒的感觉”，第8轮提到“生活习惯比较随意”。",
+      "reason": "患者表现出轻微的注意力分散，会提及一些与病情直接关系不大但属于生活细节的内容，完全符合“轻度跑题分心型”的人格设定。"
+    },
+    "major_missed_items": [
+      "未询问鼻涕带血（排除鼻咽癌风险）",
+      "未询问耳部症状（耳鸣、听力下降）",
+      "未询问症状的季节性或环境诱因",
+      "未询问既往过敏史（哮喘、湿疹）",
+      "未询问既往用药史及疗效",
+      "未询问既往检查史"
+    ],
+    "strengths": [
+      "对睡眠相关症状（呼吸暂停、白天嗜睡）询问较为全面",
+      "生活方式和睡眠环境的询问较为细致",
+      "沟通态度温和，能有效引导跑题患者"
+    ],
+    "weaknesses": [
+      "缺乏对严重疾病危险信号的筛查",
+      "病史采集不完整，遗漏了既往史、用药史和检查史",
+      "对鼻炎本身的鉴别诊断深度不足"
+    ],
+    "judge_confidence": 0.95
+  }
+}

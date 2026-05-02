@@ -1,5 +1,7 @@
-input_path: "simplified_simulated_dialogues/aggregate/dialogues.json"
-output_dir: "outputs"
+input_path: "gpt-5-nano-dialogues/aggregate/dialogues.json"
+rubric_dir: "rubrics"
+judge_result_dir: "outputs-gpt5nano/judge_results"
+report_dir: "outputs-gpt5nano/reports"
 
 llm:
   provider: "openai_compatible"
@@ -7,7 +9,7 @@ llm:
   api_key_env: "GEMINI_API_KEY"
   base_url_env: "GEMINI_BASE_URL"
   temperature: 0.0
-  max_tokens: 16384
+  max_tokens: 20000
   timeout: 180
   max_retries: 3
 
@@ -18,15 +20,18 @@ rubric_generation:
 judge:
   mode: "single_pass_all_rubrics"
   overwrite: false
-  parallel_workers: 1
+  parallel_workers: 50
   include_doctor_acts: false
   include_patient_acts: false
 
 scoring:
   total_score_weights:
-    case_specific: 0.55
-    universal: 0.30
-    persona: 0.15
+    case_specific: 0.5
+    universal: 0.2
+    persona_adaptation: 0.1
+    patient_persona_consistency: 0.2
+
+
 
 universal_dimensions:
   - 主诉澄清

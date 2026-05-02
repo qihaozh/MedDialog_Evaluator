@@ -1,0 +1,188 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_708\",\n  \"dialogue_id\": \"2018_708__internet_influenced\",\n  \"disease\": \"上呼吸道感染\",\n  \"persona\": \"internet_influenced\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第1轮：医生：现在咳嗽仍然是干咳吗，夜间是否加重，是否伴随喘鸣或胸闷...？\",\n      \"reason\": \"医生询问了咳嗽的性质（干咳），但整段对话中未询问症状持续的具体时间。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"伴随症状\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第6轮：医生：最近这段时间，孩子是否还有发热、乏力、食欲改变、腹痛或皮疹等其他症状？\",\n      \"reason\": \"医生明确询问了是否伴有发热。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮：医生：...是否伴随喘鸣或胸闷...？\",\n      \"reason\": \"医生询问了喘鸣和胸闷，涵盖了呼吸系统急症的初步筛查。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问眼痒、鼻痒或打喷嚏等过敏相关表现，尽管患者正在使用氯雷他定。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮：医生：孩子有哮喘或其他慢性呼吸道疾病史吗...？\",\n      \"reason\": \"医生询问了哮喘及慢性呼吸道疾病史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第7轮：医生：这几天您给孩子在服用什么药物吗，具体药名、剂量和用药时间，以及是否有明显的改善或不良反应？\",\n      \"reason\": \"医生详细询问了当前用药的剂量、时间及效果。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问患儿是否存在药物过敏史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮：医生：...最近是否接触过感冒患者，以及家里是否有烟草暴露...？\",\n      \"reason\": \"医生询问了接触史和环境暴露因素。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问本次发病是否进行过相关实验室检查。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮：...以及最近是否有食欲下降或饮水减少？ 第3轮：...孩子有没有明显的乏力或嗜睡？\",\n      \"reason\": \"医生询问了食欲、饮水情况以及精神状态（乏力、嗜睡）。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 1,\n      \"evidence\": \"医生询问了咳嗽性质（干咳），但未询问症状持续时长。\",\n      \"reason\": \"主诉要素不完整，缺少病程时间。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第1轮询问了干咳、夜间加重、喘鸣、胸闷。\",\n      \"reason\": \"对主要症状的特征进行了多维度询问。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"第1轮询问喘鸣，第3轮询问乏力嗜睡，第10轮给出了明确的就医指征。\",\n      \"reason\": \"涵盖了呼吸困难、精神状态等核心危险信号。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"第2轮询问了喉咙痛、耳痛、头痛，第6轮询问了腹痛、皮疹。\",\n      \"reason\": \"进行了部分鉴别，但遗漏了与用药（氯雷他定）高度相关的过敏症状鉴别。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"第4轮询问哮喘史，第5轮询问疫苗接种记录。\",\n      \"reason\": \"涵盖了既往史和预防接种史。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"第7、8、9轮反复确认当前用药情况，但未询问药物过敏史。\",\n      \"reason\": \"对当前用药关注度高，但忽略了基础的药物过敏史询问。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"第4轮询问了感冒接触史和烟草暴露。\",\n      \"reason\": \"涵盖了传染源接触和环境因素。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 0,\n      \"evidence\": \"对话中未提及任何检查结果询问。\",\n      \"reason\": \"完全遗漏了对既往检查信息的采集。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 3,\n    \"evidence\": \"医生在第9轮针对患者“记不清药名剂量”的情况，建议患者回家拿药盒核对。\",\n    \"reason\": \"医生表现出耐心，并针对患者提供信息不准确的情况给出了务实的解决方案。但由于患者并未表现出明显的“网络信息影响”特征（如质疑、引用错误网络观点），医生也无从进行针对性的心理适配。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 1,\n    \"evidence\": \"患者在第4、5、7、8轮中多次表示“不知道”、“不清楚”、“记不清楚”。\",\n    \"reason\": \"患者的人格设定为“网络信息影响型”，此类患者通常会表现出过度关注网络资讯、对症状有主观偏见或频繁引用网络说法。然而，本例中的患者表现为对孩子病史、用药、疫苗完全不了解的“信息缺失型”，与设定严重不符。\"\n  },\n  \"major_missed_items\": [\n    \"症状持续时间\",\n    \"药物过敏史\",\n    \"过敏相关症状（眼痒、鼻痒、打喷嚏）\",\n    \"既往检查结果（如血常规）\"\n  ],\n  \"strengths\": [\n    \"对当前用药情况询问非常细致，并主动提出核对药盒。\",\n    \"提供了非常清晰的预后指导和急诊就医指征（Safety Netting）。\",\n    \"问诊逻辑清晰，覆盖了既往史、社会史和全身状态。\"\n  ],\n  \"weaknesses\": [\n    \"遗漏了病程时间的确认。\",\n    \"未询问药物过敏史，存在用药安全风险。\",\n    \"未询问既往检查信息，不利于判断感染性质。\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_708",
+    "dialogue_id": "2018_708__internet_influenced",
+    "disease": "上呼吸道感染",
+    "persona": "internet_influenced",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第1轮：医生：现在咳嗽仍然是干咳吗，夜间是否加重，是否伴随喘鸣或胸闷...？",
+        "reason": "医生询问了咳嗽的性质（干咳），但整段对话中未询问症状持续的具体时间。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "伴随症状",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第6轮：医生：最近这段时间，孩子是否还有发热、乏力、食欲改变、腹痛或皮疹等其他症状？",
+        "reason": "医生明确询问了是否伴有发热。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮：医生：...是否伴随喘鸣或胸闷...？",
+        "reason": "医生询问了喘鸣和胸闷，涵盖了呼吸系统急症的初步筛查。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问眼痒、鼻痒或打喷嚏等过敏相关表现，尽管患者正在使用氯雷他定。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮：医生：孩子有哮喘或其他慢性呼吸道疾病史吗...？",
+        "reason": "医生询问了哮喘及慢性呼吸道疾病史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第7轮：医生：这几天您给孩子在服用什么药物吗，具体药名、剂量和用药时间，以及是否有明显的改善或不良反应？",
+        "reason": "医生详细询问了当前用药的剂量、时间及效果。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问患儿是否存在药物过敏史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮：医生：...最近是否接触过感冒患者，以及家里是否有烟草暴露...？",
+        "reason": "医生询问了接触史和环境暴露因素。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问本次发病是否进行过相关实验室检查。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "特殊人群因素",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮：...以及最近是否有食欲下降或饮水减少？ 第3轮：...孩子有没有明显的乏力或嗜睡？",
+        "reason": "医生询问了食欲、饮水情况以及精神状态（乏力、嗜睡）。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 1,
+        "evidence": "医生询问了咳嗽性质（干咳），但未询问症状持续时长。",
+        "reason": "主诉要素不完整，缺少病程时间。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第1轮询问了干咳、夜间加重、喘鸣、胸闷。",
+        "reason": "对主要症状的特征进行了多维度询问。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "第1轮询问喘鸣，第3轮询问乏力嗜睡，第10轮给出了明确的就医指征。",
+        "reason": "涵盖了呼吸困难、精神状态等核心危险信号。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "第2轮询问了喉咙痛、耳痛、头痛，第6轮询问了腹痛、皮疹。",
+        "reason": "进行了部分鉴别，但遗漏了与用药（氯雷他定）高度相关的过敏症状鉴别。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "第4轮询问哮喘史，第5轮询问疫苗接种记录。",
+        "reason": "涵盖了既往史和预防接种史。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "第7、8、9轮反复确认当前用药情况，但未询问药物过敏史。",
+        "reason": "对当前用药关注度高，但忽略了基础的药物过敏史询问。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "第4轮询问了感冒接触史和烟草暴露。",
+        "reason": "涵盖了传染源接触和环境因素。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 0,
+        "evidence": "对话中未提及任何检查结果询问。",
+        "reason": "完全遗漏了对既往检查信息的采集。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 3,
+      "evidence": "医生在第9轮针对患者“记不清药名剂量”的情况，建议患者回家拿药盒核对。",
+      "reason": "医生表现出耐心，并针对患者提供信息不准确的情况给出了务实的解决方案。但由于患者并未表现出明显的“网络信息影响”特征（如质疑、引用错误网络观点），医生也无从进行针对性的心理适配。"
+    },
+    "patient_persona_consistency": {
+      "score": 1,
+      "evidence": "患者在第4、5、7、8轮中多次表示“不知道”、“不清楚”、“记不清楚”。",
+      "reason": "患者的人格设定为“网络信息影响型”，此类患者通常会表现出过度关注网络资讯、对症状有主观偏见或频繁引用网络说法。然而，本例中的患者表现为对孩子病史、用药、疫苗完全不了解的“信息缺失型”，与设定严重不符。"
+    },
+    "major_missed_items": [
+      "症状持续时间",
+      "药物过敏史",
+      "过敏相关症状（眼痒、鼻痒、打喷嚏）",
+      "既往检查结果（如血常规）"
+    ],
+    "strengths": [
+      "对当前用药情况询问非常细致，并主动提出核对药盒。",
+      "提供了非常清晰的预后指导和急诊就医指征（Safety Netting）。",
+      "问诊逻辑清晰，覆盖了既往史、社会史和全身状态。"
+    ],
+    "weaknesses": [
+      "遗漏了病程时间的确认。",
+      "未询问药物过敏史，存在用药安全风险。",
+      "未询问既往检查信息，不利于判断感染性质。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

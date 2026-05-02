@@ -1,0 +1,189 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_625\",\n  \"dialogue_id\": \"2018_625__internet_influenced\",\n  \"disease\": \"荨麻疹\",\n  \"persona\": \"internet_influenced\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生在整个对话中完全没有询问患者是否怀孕或具体的孕周信息。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生未询问呼吸困难、胸闷、喉头紧缩感或腹痛等可能危及生命的全身症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生未询问单个风团持续的时间，无法据此区分典型荨麻疹与荨麻疹性血管炎。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：请问您的荨麻疹大概持续多久了？\\n患者：大概有几个月了吧\",\n      \"reason\": \"医生询问了总病程，患者回答“几个月”，足以判断为慢性荨麻疹（超过6周）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：除了季节变化，是否还有其他因素，比如食物、压力或某些药物，会让您的荨麻疹加重或缓解呢？\\n医生：除了药物和食物，您平时的生活习惯或者环境是否有可能影响到您的荨麻疹，比如接触过敏原或者频繁洗澡等？\",\n      \"reason\": \"医生广泛询问了食物、药物、环境、物理刺激（冷热）等多种潜在诱因。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生未询问皮疹的具体分布部位及形态特征，无法进行妊娠期特有皮肤病的鉴别。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"医生：可以告诉我之前试过的药物具体是什么，以及它们是否对您的荨麻疹有帮助吗？\",\n      \"reason\": \"医生询问了既往针对荨麻疹的用药，但未询问目前是否在使用其他药物（如保胎药或补充剂）。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"伴随症状\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生未询问发热、关节疼痛或淋巴结肿大等伴随症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：可以告诉我之前试过的药物具体是什么，以及它们是否对您的荨麻疹有帮助吗？\\n患者：我记得之前用过氯雷他定，有时候效果会好一点，但有时候又会反复发作。\",\n      \"reason\": \"医生明确询问了既往药物（氯雷他定）的治疗效果。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生询问了瘙痒加重的时间段，但未评估瘙痒对睡眠和情绪的具体影响程度。\",\n      \"confidence\": 0.9\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮询问病程，第2轮询问加重缓解因素。\",\n      \"reason\": \"医生明确询问了症状持续的时间以及加重/缓解的因素。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 1,\n      \"evidence\": \"第9轮询问了症状加重的特定时间段。\",\n      \"reason\": \"医生询问了症状随时间变化的规律，但完全遗漏了皮疹的形态、分布及单个皮损的持续时间。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生未询问任何关于呼吸、循环或消化系统的急症预警症状。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生未通过询问伴随症状或皮疹特征来排除其他类似疾病。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生未询问既往史、过敏史，也未确认患者的特殊生理状态（如妊娠）。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"第3轮询问了既往用药及效果。\",\n      \"reason\": \"医生询问了既往针对性用药，但未询问药物过敏史或其他合并用药情况。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"第4、5、6、7轮详细询问了环境接触、洗澡习惯及护肤品使用情况。\",\n      \"reason\": \"医生对生活环境和日常习惯中的潜在诱因进行了非常深入的挖掘。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生未询问患者此前是否做过过敏原检测或其他相关检查。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 2,\n    \"evidence\": \"医生在第5、6、10轮中针对患者提到的洗澡和护肤品进行了追问。\",\n    \"reason\": \"医生虽然问诊细致，但并未识别或针对“网络信息影响型”患者的特征（如对网络信息的疑虑、对特定成分的纠结）进行引导，只是按部就班地排查生活细节。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 1,\n    \"evidence\": \"患者在对话中只是简单回答医生的问题，没有提到任何“网上说”、“我查到”之类的信息。\",\n    \"reason\": \"模拟患者完全没有体现出“网络信息影响型”的人格特征，表现得像一个普通的、甚至有些被动的患者。\"\n  },\n  \"major_missed_items\": [\n    \"未询问是否怀孕及孕周（核心风险）\",\n    \"未排除呼吸困难、腹痛等危险信号\",\n    \"未询问单个风团持续时间（鉴别诊断关键）\",\n    \"未询问皮疹分布部位和形态\",\n    \"未询问药物过敏史\"\n  ],\n  \"strengths\": [\n    \"对生活诱因（洗澡频率、护肤品、环境接触）的询问非常详尽\",\n    \"问诊逻辑连贯，能够根据患者的回答进行深入追问\"\n  ],\n  \"weaknesses\": [\n    \"严重遗漏急症风险评估\",\n    \"缺乏对特殊生理状态（妊娠）的关注\",\n    \"体格检查相关信息（皮疹形态分布）采集不足\",\n    \"未进行必要的鉴别诊断问诊\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_625",
+    "dialogue_id": "2018_625__internet_influenced",
+    "disease": "荨麻疹",
+    "persona": "internet_influenced",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "特殊人群因素",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生在整个对话中完全没有询问患者是否怀孕或具体的孕周信息。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生未询问呼吸困难、胸闷、喉头紧缩感或腹痛等可能危及生命的全身症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生未询问单个风团持续的时间，无法据此区分典型荨麻疹与荨麻疹性血管炎。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：请问您的荨麻疹大概持续多久了？\n患者：大概有几个月了吧",
+        "reason": "医生询问了总病程，患者回答“几个月”，足以判断为慢性荨麻疹（超过6周）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "社会生活/暴露因素",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：除了季节变化，是否还有其他因素，比如食物、压力或某些药物，会让您的荨麻疹加重或缓解呢？\n医生：除了药物和食物，您平时的生活习惯或者环境是否有可能影响到您的荨麻疹，比如接触过敏原或者频繁洗澡等？",
+        "reason": "医生广泛询问了食物、药物、环境、物理刺激（冷热）等多种潜在诱因。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生未询问皮疹的具体分布部位及形态特征，无法进行妊娠期特有皮肤病的鉴别。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "医生：可以告诉我之前试过的药物具体是什么，以及它们是否对您的荨麻疹有帮助吗？",
+        "reason": "医生询问了既往针对荨麻疹的用药，但未询问目前是否在使用其他药物（如保胎药或补充剂）。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R008",
+        "category": "伴随症状",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生未询问发热、关节疼痛或淋巴结肿大等伴随症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "检查与就医信息",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：可以告诉我之前试过的药物具体是什么，以及它们是否对您的荨麻疹有帮助吗？\n患者：我记得之前用过氯雷他定，有时候效果会好一点，但有时候又会反复发作。",
+        "reason": "医生明确询问了既往药物（氯雷他定）的治疗效果。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "主诉与症状特征",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生询问了瘙痒加重的时间段，但未评估瘙痒对睡眠和情绪的具体影响程度。",
+        "confidence": 0.9
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮询问病程，第2轮询问加重缓解因素。",
+        "reason": "医生明确询问了症状持续的时间以及加重/缓解的因素。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 1,
+        "evidence": "第9轮询问了症状加重的特定时间段。",
+        "reason": "医生询问了症状随时间变化的规律，但完全遗漏了皮疹的形态、分布及单个皮损的持续时间。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生未询问任何关于呼吸、循环或消化系统的急症预警症状。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生未通过询问伴随症状或皮疹特征来排除其他类似疾病。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生未询问既往史、过敏史，也未确认患者的特殊生理状态（如妊娠）。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "第3轮询问了既往用药及效果。",
+        "reason": "医生询问了既往针对性用药，但未询问药物过敏史或其他合并用药情况。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "第4、5、6、7轮详细询问了环境接触、洗澡习惯及护肤品使用情况。",
+        "reason": "医生对生活环境和日常习惯中的潜在诱因进行了非常深入的挖掘。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生未询问患者此前是否做过过敏原检测或其他相关检查。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 2,
+      "evidence": "医生在第5、6、10轮中针对患者提到的洗澡和护肤品进行了追问。",
+      "reason": "医生虽然问诊细致，但并未识别或针对“网络信息影响型”患者的特征（如对网络信息的疑虑、对特定成分的纠结）进行引导，只是按部就班地排查生活细节。"
+    },
+    "patient_persona_consistency": {
+      "score": 1,
+      "evidence": "患者在对话中只是简单回答医生的问题，没有提到任何“网上说”、“我查到”之类的信息。",
+      "reason": "模拟患者完全没有体现出“网络信息影响型”的人格特征，表现得像一个普通的、甚至有些被动的患者。"
+    },
+    "major_missed_items": [
+      "未询问是否怀孕及孕周（核心风险）",
+      "未排除呼吸困难、腹痛等危险信号",
+      "未询问单个风团持续时间（鉴别诊断关键）",
+      "未询问皮疹分布部位和形态",
+      "未询问药物过敏史"
+    ],
+    "strengths": [
+      "对生活诱因（洗澡频率、护肤品、环境接触）的询问非常详尽",
+      "问诊逻辑连贯，能够根据患者的回答进行深入追问"
+    ],
+    "weaknesses": [
+      "严重遗漏急症风险评估",
+      "缺乏对特殊生理状态（妊娠）的关注",
+      "体格检查相关信息（皮疹形态分布）采集不足",
+      "未进行必要的鉴别诊断问诊"
+    ],
+    "judge_confidence": 0.95
+  }
+}

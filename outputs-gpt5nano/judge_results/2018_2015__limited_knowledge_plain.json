@@ -1,0 +1,184 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_2015\",\n  \"dialogue_id\": \"2018_2015__limited_knowledge_plain\",\n  \"disease\": \"白癜风\",\n  \"persona\": \"limited_knowledge_plain\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问：白斑是什么时候首先出现的，主要分布在哪些部位，面积和数量是否在变化...以及最近是否有扩散。\",\n      \"reason\": \"医生在第一轮问诊中明确询问了白斑出现的时间以及近期是否有扩散或新发情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问：主要分布在哪些部位；第2轮医生询问：是否呈对称分布。\",\n      \"reason\": \"医生询问了分布部位，并在第二轮追问了是否对称分布。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问：以及最近是否有扩散、瘙痒或痛感等伴随症状。\",\n      \"reason\": \"医生明确询问了瘙痒和痛感等自觉症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问：是否有日晒、创伤、情绪波动等诱因。\",\n      \"reason\": \"医生询问了创伤等诱因，有助于鉴别诊断。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮医生询问：您个人或家族是否有自身免疫性疾病（如甲状腺病、糖尿病、风湿等）史。\",\n      \"reason\": \"医生详细询问了个人及家族的自身免疫性疾病史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第1轮医生询问：以及是否曾使用过任何治疗药物（如复方卡力孜然酊/维阿露等）。\",\n      \"reason\": \"医生仅询问了是否使用过药物，并未询问具体的疗效（如白斑是否缩小、是否有色素岛出现）。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮医生询问：以及您对外用药的依从性、是否曾停药或出现局部刺激等不良反应？\",\n      \"reason\": \"医生询问了用药后的局部刺激等不良反应。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮医生询问：以及最近是否存在明显的压力、睡眠不足、感染等可能触发因素？\",\n      \"reason\": \"医生询问了压力、睡眠等精神和生活因素。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问：是否有日晒、创伤、情绪波动等诱因。\",\n      \"reason\": \"医生询问了日晒史，满足Rubric要求。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮医生询问：以及近来是否有进行过相关检查（如皮损检查、木灯/UV 胶片等）。\",\n      \"reason\": \"医生询问了既往的客观检查情况。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"医生在第一轮就通过长难句覆盖了发病时间、部位、变化趋势等核心主诉信息。\",\n      \"reason\": \"主诉信息采集完整。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"询问了颜色、边界、对称性、毛发变化、黏膜受累等细节。\",\n      \"reason\": \"对白癜风的皮损特征进行了多维度挖掘。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"询问了扩散速度、新发斑点以及是否累及眼睑、口腔等部位。\",\n      \"reason\": \"有效评估了疾病的进展状态和受累范围。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"询问了创伤史、日晒史以及甲状腺、糖尿病等伴随症状。\",\n      \"reason\": \"考虑到了炎症后色素减退及自身免疫性疾病的关联。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"多次询问家族史及个人自身免疫性疾病史。\",\n      \"reason\": \"病史风险评估较为全面。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"询问了用药史和不良反应，但未评估具体疗效（如色素岛）。\",\n      \"reason\": \"用药评价不够深入，缺乏对治疗反应的细致评估。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"询问了压力、睡眠、情绪波动等诱因。\",\n      \"reason\": \"覆盖了白癜风常见的社会心理诱因。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"询问了既往木灯检查，并安排了后续的实验室检查。\",\n      \"reason\": \"检查信息采集与建议均较明确。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 2,\n    \"evidence\": \"医生在第1轮使用了包含约10个问题的超长问句；后续多轮问诊存在大量重复提问（如反复问家族史、木灯检查）。\",\n    \"reason\": \"对于“医学知识有限型”患者，医生采用“轰炸式”提问（第一轮问题过多）非常不友好，容易导致患者漏答或感到压力。此外，问诊逻辑冗余，多次重复已回答过的问题，缺乏对该人格的有效引导。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者对家族史、自身免疫病史等专业或深层信息多次表示“不清楚”、“没留意”，符合医学知识有限的设定。\",\n    \"reason\": \"患者表现出对医学术语和家族病史的典型认知局限，回答简洁且符合设定。\"\n  },\n  \"major_missed_items\": [\n    \"未详细询问既往药物治疗的具体疗效（如是否有色素岛形成）。\"\n  ],\n  \"strengths\": [\n    \"问诊覆盖面广，包含了分布、对称性、诱因、家族史等多个关键维度。\",\n    \"对疾病进展性的评估较为重视。\"\n  ],\n  \"weaknesses\": [\n    \"单轮提问包含信息量过大，不符合临床沟通原则。\",\n    \"问诊过程存在严重重复，如第4轮、第6轮、第7轮仍在重复询问前几轮已涉及的家族史和检查史。\",\n    \"缺乏对既往治疗效果的深度挖掘。\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_2015",
+    "dialogue_id": "2018_2015__limited_knowledge_plain",
+    "disease": "白癜风",
+    "persona": "limited_knowledge_plain",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问：白斑是什么时候首先出现的，主要分布在哪些部位，面积和数量是否在变化...以及最近是否有扩散。",
+        "reason": "医生在第一轮问诊中明确询问了白斑出现的时间以及近期是否有扩散或新发情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问：主要分布在哪些部位；第2轮医生询问：是否呈对称分布。",
+        "reason": "医生询问了分布部位，并在第二轮追问了是否对称分布。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问：以及最近是否有扩散、瘙痒或痛感等伴随症状。",
+        "reason": "医生明确询问了瘙痒和痛感等自觉症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问：是否有日晒、创伤、情绪波动等诱因。",
+        "reason": "医生询问了创伤等诱因，有助于鉴别诊断。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮医生询问：您个人或家族是否有自身免疫性疾病（如甲状腺病、糖尿病、风湿等）史。",
+        "reason": "医生详细询问了个人及家族的自身免疫性疾病史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第1轮医生询问：以及是否曾使用过任何治疗药物（如复方卡力孜然酊/维阿露等）。",
+        "reason": "医生仅询问了是否使用过药物，并未询问具体的疗效（如白斑是否缩小、是否有色素岛出现）。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R007",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮医生询问：以及您对外用药的依从性、是否曾停药或出现局部刺激等不良反应？",
+        "reason": "医生询问了用药后的局部刺激等不良反应。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮医生询问：以及最近是否存在明显的压力、睡眠不足、感染等可能触发因素？",
+        "reason": "医生询问了压力、睡眠等精神和生活因素。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问：是否有日晒、创伤、情绪波动等诱因。",
+        "reason": "医生询问了日晒史，满足Rubric要求。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮医生询问：以及近来是否有进行过相关检查（如皮损检查、木灯/UV 胶片等）。",
+        "reason": "医生询问了既往的客观检查情况。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "医生在第一轮就通过长难句覆盖了发病时间、部位、变化趋势等核心主诉信息。",
+        "reason": "主诉信息采集完整。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "询问了颜色、边界、对称性、毛发变化、黏膜受累等细节。",
+        "reason": "对白癜风的皮损特征进行了多维度挖掘。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "询问了扩散速度、新发斑点以及是否累及眼睑、口腔等部位。",
+        "reason": "有效评估了疾病的进展状态和受累范围。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "询问了创伤史、日晒史以及甲状腺、糖尿病等伴随症状。",
+        "reason": "考虑到了炎症后色素减退及自身免疫性疾病的关联。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "多次询问家族史及个人自身免疫性疾病史。",
+        "reason": "病史风险评估较为全面。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "询问了用药史和不良反应，但未评估具体疗效（如色素岛）。",
+        "reason": "用药评价不够深入，缺乏对治疗反应的细致评估。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "询问了压力、睡眠、情绪波动等诱因。",
+        "reason": "覆盖了白癜风常见的社会心理诱因。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "询问了既往木灯检查，并安排了后续的实验室检查。",
+        "reason": "检查信息采集与建议均较明确。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 2,
+      "evidence": "医生在第1轮使用了包含约10个问题的超长问句；后续多轮问诊存在大量重复提问（如反复问家族史、木灯检查）。",
+      "reason": "对于“医学知识有限型”患者，医生采用“轰炸式”提问（第一轮问题过多）非常不友好，容易导致患者漏答或感到压力。此外，问诊逻辑冗余，多次重复已回答过的问题，缺乏对该人格的有效引导。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者对家族史、自身免疫病史等专业或深层信息多次表示“不清楚”、“没留意”，符合医学知识有限的设定。",
+      "reason": "患者表现出对医学术语和家族病史的典型认知局限，回答简洁且符合设定。"
+    },
+    "major_missed_items": [
+      "未详细询问既往药物治疗的具体疗效（如是否有色素岛形成）。"
+    ],
+    "strengths": [
+      "问诊覆盖面广，包含了分布、对称性、诱因、家族史等多个关键维度。",
+      "对疾病进展性的评估较为重视。"
+    ],
+    "weaknesses": [
+      "单轮提问包含信息量过大，不符合临床沟通原则。",
+      "问诊过程存在严重重复，如第4轮、第6轮、第7轮仍在重复询问前几轮已涉及的家族史和检查史。",
+      "缺乏对既往治疗效果的深度挖掘。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

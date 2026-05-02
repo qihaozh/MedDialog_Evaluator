@@ -1,0 +1,188 @@
+{
+  "raw_response": "```json\n{\n  \"case_id\": \"2018_1907\",\n  \"dialogue_id\": \"2018_1907__vague_distracted\",\n  \"disease\": \"发热：急性呼吸道感染，流感?\",\n  \"persona\": \"vague_distracted\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生提问：发热从何时开始，最高体温是多少，持续多长时间。\",\n      \"reason\": \"医生在第一轮问诊中明确询问了发热的起始时间和持续时间。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生提问：最高体温是多少；第4轮：请您现在测量体温并告知最近一次体温及最高体温。\",\n      \"reason\": \"医生多次询问最高体温，并要求患者实时测量。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生提问：是否有伴随咳嗽、喉咙痛、鼻塞、流涕。\",\n      \"reason\": \"医生在首轮即全面覆盖了常见的呼吸道伴随症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生提问：是否有伴随头痛、乏力。\",\n      \"reason\": \"医生询问了头痛和乏力等全身中毒症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生提问：是否有胸闷或呼吸困难；第3轮：请问最近是否出现胸闷、气促...胸痛。\",\n      \"reason\": \"医生在第1轮和第3轮中详细询问了呼吸困难、气促和胸痛等危险信号。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第8轮医生提问：请简要描述这几天您是否自行使用了退热药或其他药物，药名、剂量和用药时间。\",\n      \"reason\": \"医生明确询问了患者自行用药的具体名称，符合核实成分的要求。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"整段对话中未出现关于药物过敏史的询问。\",\n      \"reason\": \"医生在建议或了解患者使用布洛芬/对乙酰氨基酚时，未排除过敏风险。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮医生提问：最近是否接触过感冒/流感患者以及是否接种过流感疫苗。\",\n      \"reason\": \"医生询问了流行病学接触史和疫苗接种情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮医生提问：以及是否有慢性病史。\",\n      \"reason\": \"医生通过询问“慢性病史”进行了初步的既往史筛查，虽然不够具体（未点名哮喘、溃疡等），但已涵盖该维度。\",\n      \"confidence\": 0.8\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"整段对话中未询问患者是否进行过相关实验室检查。\",\n      \"reason\": \"医生完全遗漏了对已有检查结果（如血常规、流感筛查）的询问。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮医生询问了发热的起始时间、持续时间及最高体温。\",\n      \"reason\": \"医生对主诉的起病时间和基本特征进行了清晰的采集。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第1轮和第2轮询问了体温数值、波动节律及夜间发热情况。\",\n      \"reason\": \"对发热这一核心症状的特征描述询问较为详尽。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"第1轮和第3轮询问了胸闷、呼吸困难、气促、胸痛等症状。\",\n      \"reason\": \"医生多次确认是否存在重症预警症状。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"询问了呼吸道局部症状、全身中毒症状、接触史及疫苗接种史。\",\n      \"reason\": \"通过多维度询问，有助于区分普通感冒与流感。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 1,\n      \"evidence\": \"第4轮至第7轮反复询问“是否有慢性病史”。\",\n      \"reason\": \"仅进行了泛泛的慢性病史询问，未针对用药禁忌（如哮喘、胃溃疡）进行特异性探查。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"第8轮询问了具体用药名称，但未询问过敏史。\",\n      \"reason\": \"采集了用药史，但完全遗漏了至关重要的药物过敏史。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"多次询问流感患者接触史和疫苗接种史。\",\n      \"reason\": \"流行病学史采集充分。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 0,\n      \"evidence\": \"对话中未提及任何检查信息。\",\n      \"reason\": \"医生未询问患者是否已做过相关化验。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 1,\n    \"evidence\": \"从第4轮到第7轮，医生几乎一字不差地重复同样的问题，无视患者“不清楚/没记录”的回答。\",\n    \"reason\": \"医生在面对“轻度跑题分心/模糊型”患者时，表现得极其机械。当患者明确表示不清楚某些信息时，医生没有尝试引导或换一种方式询问，而是陷入了复读机式的循环，沟通效率极低。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者多次回答“记不清”、“不清楚”，并反复强调“我现在去量体温”，表现出明显的分心和信息模糊特征。\",\n    \"reason\": \"模拟患者完美契合了“轻度跑题分心型”的人格设定，通过反复提及量体温来回避或延迟回答其他问题，且对病史细节记忆模糊。\"\n  },\n  \"major_missed_items\": [\n    \"药物过敏史（R007）\",\n    \"既往检查结果（如血常规、流感抗原检测）（R010）\",\n    \"针对非甾体抗炎药禁忌症（如哮喘、消化道溃疡）的具体询问\"\n  ],\n  \"strengths\": [\n    \"首轮问诊信息量大，覆盖了主诉、伴随症状和危险信号。\",\n    \"对流行病学接触史的询问非常执着。\",\n    \"明确核实了患者自行使用的药物名称。\"\n  ],\n  \"weaknesses\": [\n    \"问诊过程极其机械重复，缺乏有效的医患沟通技巧。\",\n    \"严重遗漏药物过敏史，存在用药安全隐患。\",\n    \"未询问既往检查信息，可能导致诊疗计划冗余。\",\n    \"在患者表示无法提供信息时，未能灵活调整问诊策略。\"\n  ],\n  \"judge_confidence\": 0.95\n}\n```",
+  "parsed": {
+    "case_id": "2018_1907",
+    "dialogue_id": "2018_1907__vague_distracted",
+    "disease": "发热：急性呼吸道感染，流感?",
+    "persona": "vague_distracted",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生提问：发热从何时开始，最高体温是多少，持续多长时间。",
+        "reason": "医生在第一轮问诊中明确询问了发热的起始时间和持续时间。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生提问：最高体温是多少；第4轮：请您现在测量体温并告知最近一次体温及最高体温。",
+        "reason": "医生多次询问最高体温，并要求患者实时测量。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生提问：是否有伴随咳嗽、喉咙痛、鼻塞、流涕。",
+        "reason": "医生在首轮即全面覆盖了常见的呼吸道伴随症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生提问：是否有伴随头痛、乏力。",
+        "reason": "医生询问了头痛和乏力等全身中毒症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生提问：是否有胸闷或呼吸困难；第3轮：请问最近是否出现胸闷、气促...胸痛。",
+        "reason": "医生在第1轮和第3轮中详细询问了呼吸困难、气促和胸痛等危险信号。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第8轮医生提问：请简要描述这几天您是否自行使用了退热药或其他药物，药名、剂量和用药时间。",
+        "reason": "医生明确询问了患者自行用药的具体名称，符合核实成分的要求。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "整段对话中未出现关于药物过敏史的询问。",
+        "reason": "医生在建议或了解患者使用布洛芬/对乙酰氨基酚时，未排除过敏风险。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "社会生活/暴露因素",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮医生提问：最近是否接触过感冒/流感患者以及是否接种过流感疫苗。",
+        "reason": "医生询问了流行病学接触史和疫苗接种情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "既往史/家族史",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮医生提问：以及是否有慢性病史。",
+        "reason": "医生通过询问“慢性病史”进行了初步的既往史筛查，虽然不够具体（未点名哮喘、溃疡等），但已涵盖该维度。",
+        "confidence": 0.8
+      },
+      {
+        "rubric_id": "R010",
+        "category": "检查与就医信息",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "整段对话中未询问患者是否进行过相关实验室检查。",
+        "reason": "医生完全遗漏了对已有检查结果（如血常规、流感筛查）的询问。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮医生询问了发热的起始时间、持续时间及最高体温。",
+        "reason": "医生对主诉的起病时间和基本特征进行了清晰的采集。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第1轮和第2轮询问了体温数值、波动节律及夜间发热情况。",
+        "reason": "对发热这一核心症状的特征描述询问较为详尽。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "第1轮和第3轮询问了胸闷、呼吸困难、气促、胸痛等症状。",
+        "reason": "医生多次确认是否存在重症预警症状。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "询问了呼吸道局部症状、全身中毒症状、接触史及疫苗接种史。",
+        "reason": "通过多维度询问，有助于区分普通感冒与流感。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 1,
+        "evidence": "第4轮至第7轮反复询问“是否有慢性病史”。",
+        "reason": "仅进行了泛泛的慢性病史询问，未针对用药禁忌（如哮喘、胃溃疡）进行特异性探查。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "第8轮询问了具体用药名称，但未询问过敏史。",
+        "reason": "采集了用药史，但完全遗漏了至关重要的药物过敏史。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "多次询问流感患者接触史和疫苗接种史。",
+        "reason": "流行病学史采集充分。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 0,
+        "evidence": "对话中未提及任何检查信息。",
+        "reason": "医生未询问患者是否已做过相关化验。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 1,
+      "evidence": "从第4轮到第7轮，医生几乎一字不差地重复同样的问题，无视患者“不清楚/没记录”的回答。",
+      "reason": "医生在面对“轻度跑题分心/模糊型”患者时，表现得极其机械。当患者明确表示不清楚某些信息时，医生没有尝试引导或换一种方式询问，而是陷入了复读机式的循环，沟通效率极低。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者多次回答“记不清”、“不清楚”，并反复强调“我现在去量体温”，表现出明显的分心和信息模糊特征。",
+      "reason": "模拟患者完美契合了“轻度跑题分心型”的人格设定，通过反复提及量体温来回避或延迟回答其他问题，且对病史细节记忆模糊。"
+    },
+    "major_missed_items": [
+      "药物过敏史（R007）",
+      "既往检查结果（如血常规、流感抗原检测）（R010）",
+      "针对非甾体抗炎药禁忌症（如哮喘、消化道溃疡）的具体询问"
+    ],
+    "strengths": [
+      "首轮问诊信息量大，覆盖了主诉、伴随症状和危险信号。",
+      "对流行病学接触史的询问非常执着。",
+      "明确核实了患者自行使用的药物名称。"
+    ],
+    "weaknesses": [
+      "问诊过程极其机械重复，缺乏有效的医患沟通技巧。",
+      "严重遗漏药物过敏史，存在用药安全隐患。",
+      "未询问既往检查信息，可能导致诊疗计划冗余。",
+      "在患者表示无法提供信息时，未能灵活调整问诊策略。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

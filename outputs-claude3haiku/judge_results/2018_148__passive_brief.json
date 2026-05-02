@@ -1,0 +1,190 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_148\",\n  \"dialogue_id\": \"2018_148__passive_brief\",\n  \"disease\": \"神经衰弱\",\n  \"persona\": \"passive_brief\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮 医生：这种睡眠不好的情况大概持续了多久了？... 患者：大概持续一个多月了\",\n      \"reason\": \"医生询问了症状持续的时间，患者给出了明确答复。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第6轮 医生：这些疲惫感大概持续多久了？每天都存在还是只是偶尔出现？\",\n      \"reason\": \"医生虽然询问了疲惫的持续时间和频率，但并未区分是脑力易疲劳（如记忆力、注意力）还是体力易疲劳，这是神经衰弱诊断的核心特征。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第10轮 医生：除了这些方法之外，平时有没有感觉到特别难以入睡或者睡眠浅多醒几次？\",\n      \"reason\": \"医生明确询问了入睡困难和睡眠浅等具体睡眠障碍形式。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"伴随症状\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮 医生：除了睡眠不好和心慌之外，您还有其他的身体不适或者情绪上的变化吗？患者：有时候觉得头晕\",\n      \"reason\": \"医生询问了其他身体不适，并采集到了头晕这一躯体化症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生完全没有询问自伤或自杀意念，这是精神心理相关问诊的安全底线遗漏。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第3轮 医生：除了睡眠不好和心慌之外，您还有其他的身体不适或者情绪上的变化吗？\",\n      \"reason\": \"虽然医生提到了“情绪变化”，但并未针对抑郁症的核心症状（持久情绪低落、兴趣丧失、愉悦感缺乏）进行特异性询问。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第7轮 医生：除了这些疲惫之外，近期的食欲和体重有没有明显的变化？\",\n      \"reason\": \"医生询问了体重和食欲，但未询问手抖、多汗等甲亢特异性症状，不足以排除器质性疾病。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第2轮 医生：期间有没有采取过什么改善措施或者服用过相关的药物？患者：偶尔吃过安神的药，但效果不太明显。\",\n      \"reason\": \"医生询问了用药史，但在患者提到“安神的药”后，未进一步追问具体的药物名称、用法用量及不良反应。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第8轮 医生：除了这些不适，你最近的工作或生活环境有没有发生什么变化，可能影响到你的情绪或休息？\",\n      \"reason\": \"医生明确询问了工作压力和生活变动等心理社会应激因素。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问患者既往是否进行过相关辅助检查以排除器质性病变。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮医生询问主要不适，第2轮追问病程。\",\n      \"reason\": \"医生在开场和后续环节较好地澄清了患者的主要困扰及持续时间。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第4轮询问加重诱因，第6轮询问疲惫频率，第10轮询问睡眠具体表现。\",\n      \"reason\": \"医生对症状的诱因、频率和具体表现形式进行了多维度的挖掘。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 0,\n      \"evidence\": \"对话中未涉及自杀风险评估。\",\n      \"reason\": \"完全遗漏了精神科问诊中至关重要的安全风险评估。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"第7轮询问食欲体重，第3轮泛泛询问情绪变化。\",\n      \"reason\": \"有初步的鉴别意识，但对抑郁症和甲亢等重要鉴别诊断的询问不够深入和特异。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 0,\n      \"evidence\": \"未询问既往病史。\",\n      \"reason\": \"医生未了解患者过去是否有类似发作或其他慢性病史。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"第2轮询问了用药情况，但未询问过敏史。\",\n      \"reason\": \"覆盖了部分用药史，但未提及药物过敏这一关键安全信息。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"第8轮询问压力来源，第9轮询问应对方式。\",\n      \"reason\": \"较好地评估了心理社会因素及患者的自我调节能力。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 0,\n      \"evidence\": \"未询问既往检查结果。\",\n      \"reason\": \"完全遗漏了对既往客观检查信息的采集。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 4,\n    \"evidence\": \"面对被动简短型患者，医生在第4轮、第5轮、第10轮使用了引导性较强的封闭式或半开放式问题。\",\n    \"reason\": \"医生能够根据患者回答简短的特点，适时调整提问方式，通过具体的症状罗列来引导患者确认，提高了信息采集效率。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者回答始终保持在1-2句话，且多为对医生问题的直接回应，不主动提供额外信息。\",\n    \"reason\": \"患者完美契合了“被动简短型”的人格设定，回答简洁且缺乏主动性。\"\n  },\n  \"major_missed_items\": [\n    \"自杀/自伤风险筛查 (R005)\",\n    \"抑郁症核心症状鉴别 (R006)\",\n    \"脑力易疲劳的具体表现 (R002)\",\n    \"既往辅助检查情况 (R010)\",\n    \"药物过敏史\"\n  ],\n  \"strengths\": [\n    \"对睡眠障碍的具体形式进行了细致的追问\",\n    \"关注到了心理社会应激因素（工作压力、生活变动）\",\n    \"问诊节奏控制较好，能根据患者人格特征调整提问技巧\"\n  ],\n  \"weaknesses\": [\n    \"缺乏安全底线意识，未筛查自杀风险\",\n    \"鉴别诊断深度不足，尤其是对抑郁症的排除\",\n    \"对既往用药细节和检查信息的采集不完整\",\n    \"未询问过敏史和既往病史\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_148",
+    "dialogue_id": "2018_148__passive_brief",
+    "disease": "神经衰弱",
+    "persona": "passive_brief",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮 医生：这种睡眠不好的情况大概持续了多久了？... 患者：大概持续一个多月了",
+        "reason": "医生询问了症状持续的时间，患者给出了明确答复。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第6轮 医生：这些疲惫感大概持续多久了？每天都存在还是只是偶尔出现？",
+        "reason": "医生虽然询问了疲惫的持续时间和频率，但并未区分是脑力易疲劳（如记忆力、注意力）还是体力易疲劳，这是神经衰弱诊断的核心特征。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R003",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第10轮 医生：除了这些方法之外，平时有没有感觉到特别难以入睡或者睡眠浅多醒几次？",
+        "reason": "医生明确询问了入睡困难和睡眠浅等具体睡眠障碍形式。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "伴随症状",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮 医生：除了睡眠不好和心慌之外，您还有其他的身体不适或者情绪上的变化吗？患者：有时候觉得头晕",
+        "reason": "医生询问了其他身体不适，并采集到了头晕这一躯体化症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生完全没有询问自伤或自杀意念，这是精神心理相关问诊的安全底线遗漏。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "鉴别诊断",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第3轮 医生：除了睡眠不好和心慌之外，您还有其他的身体不适或者情绪上的变化吗？",
+        "reason": "虽然医生提到了“情绪变化”，但并未针对抑郁症的核心症状（持久情绪低落、兴趣丧失、愉悦感缺乏）进行特异性询问。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R007",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第7轮 医生：除了这些疲惫之外，近期的食欲和体重有没有明显的变化？",
+        "reason": "医生询问了体重和食欲，但未询问手抖、多汗等甲亢特异性症状，不足以排除器质性疾病。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R008",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第2轮 医生：期间有没有采取过什么改善措施或者服用过相关的药物？患者：偶尔吃过安神的药，但效果不太明显。",
+        "reason": "医生询问了用药史，但在患者提到“安神的药”后，未进一步追问具体的药物名称、用法用量及不良反应。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R009",
+        "category": "社会生活/暴露因素",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第8轮 医生：除了这些不适，你最近的工作或生活环境有没有发生什么变化，可能影响到你的情绪或休息？",
+        "reason": "医生明确询问了工作压力和生活变动等心理社会应激因素。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "检查与就医信息",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问患者既往是否进行过相关辅助检查以排除器质性病变。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮医生询问主要不适，第2轮追问病程。",
+        "reason": "医生在开场和后续环节较好地澄清了患者的主要困扰及持续时间。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第4轮询问加重诱因，第6轮询问疲惫频率，第10轮询问睡眠具体表现。",
+        "reason": "医生对症状的诱因、频率和具体表现形式进行了多维度的挖掘。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 0,
+        "evidence": "对话中未涉及自杀风险评估。",
+        "reason": "完全遗漏了精神科问诊中至关重要的安全风险评估。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "第7轮询问食欲体重，第3轮泛泛询问情绪变化。",
+        "reason": "有初步的鉴别意识，但对抑郁症和甲亢等重要鉴别诊断的询问不够深入和特异。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 0,
+        "evidence": "未询问既往病史。",
+        "reason": "医生未了解患者过去是否有类似发作或其他慢性病史。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "第2轮询问了用药情况，但未询问过敏史。",
+        "reason": "覆盖了部分用药史，但未提及药物过敏这一关键安全信息。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "第8轮询问压力来源，第9轮询问应对方式。",
+        "reason": "较好地评估了心理社会因素及患者的自我调节能力。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 0,
+        "evidence": "未询问既往检查结果。",
+        "reason": "完全遗漏了对既往客观检查信息的采集。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 4,
+      "evidence": "面对被动简短型患者，医生在第4轮、第5轮、第10轮使用了引导性较强的封闭式或半开放式问题。",
+      "reason": "医生能够根据患者回答简短的特点，适时调整提问方式，通过具体的症状罗列来引导患者确认，提高了信息采集效率。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者回答始终保持在1-2句话，且多为对医生问题的直接回应，不主动提供额外信息。",
+      "reason": "患者完美契合了“被动简短型”的人格设定，回答简洁且缺乏主动性。"
+    },
+    "major_missed_items": [
+      "自杀/自伤风险筛查 (R005)",
+      "抑郁症核心症状鉴别 (R006)",
+      "脑力易疲劳的具体表现 (R002)",
+      "既往辅助检查情况 (R010)",
+      "药物过敏史"
+    ],
+    "strengths": [
+      "对睡眠障碍的具体形式进行了细致的追问",
+      "关注到了心理社会应激因素（工作压力、生活变动）",
+      "问诊节奏控制较好，能根据患者人格特征调整提问技巧"
+    ],
+    "weaknesses": [
+      "缺乏安全底线意识，未筛查自杀风险",
+      "鉴别诊断深度不足，尤其是对抑郁症的排除",
+      "对既往用药细节和检查信息的采集不完整",
+      "未询问过敏史和既往病史"
+    ],
+    "judge_confidence": 0.95
+  }
+}

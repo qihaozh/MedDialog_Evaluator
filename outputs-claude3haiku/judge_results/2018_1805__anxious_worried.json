@@ -1,0 +1,200 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_1805\",\n  \"dialogue_id\": \"2018_1805__anxious_worried\",\n  \"disease\": \"单纯疱疹\",\n  \"persona\": \"anxious_worried\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮 医生：您好，请问您这次就诊主要是因为出现什么样的不适或症状呢？ 患者：医生，我这次主要是觉得嘴角又长起小水泡...\",\n      \"reason\": \"医生询问了症状，患者明确回答了部位在“嘴角”。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问皮疹的具体形态特征，如是否为簇集性、红斑或溃疡。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮 医生：请问这些水泡大概持续了多久？是否伴随有疼痛、灼热或其他不适感呢？\",\n      \"reason\": \"医生明确询问了疼痛和灼热感。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮 医生：除了这些水泡，您有没有出现过其他类似感染的症状，比如发热、乏力或淋巴结肿大等？\",\n      \"reason\": \"医生询问了发热、乏力等全身症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问是否累及眼睛或眼周，这是单纯疱疹的重要危险信号筛查。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问皮疹分布是否具有单侧性，无法与带状疱疹进行有效鉴别。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第3轮 医生：您之前有没有类似的症状或诊断过单纯疱疹呢？\",\n      \"reason\": \"医生虽然询问了既往史，但未询问具体的复发频率（如一年内发作次数），这对于决定是否进行抑制疗法至关重要。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问既往使用伐昔洛韦的疗效及不良反应。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问药物过敏史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第9轮 医生：您在这段时间有哪些其他的生活习惯或因素可能会影响病情，比如压力、大量熬夜或饮食等呢？\",\n      \"reason\": \"医生询问了压力、熬夜等诱发因素。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R011\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问肾功能不全病史。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮医生询问症状，患者明确了嘴角水泡的主诉。\",\n      \"reason\": \"医生成功引导患者说出了主要症状和部位。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 1,\n      \"evidence\": \"第2轮询问了持续时间和局部感觉，第5轮询问了面积和愈合情况。\",\n      \"reason\": \"询问了部分特征，但遗漏了皮疹的具体形态（如簇集性）。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 1,\n      \"evidence\": \"第4轮询问了全身感染症状。\",\n      \"reason\": \"覆盖了全身症状，但完全遗漏了眼部受累这一关键危险信号。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"未进行任何关于单侧性分布的询问以鉴别带状疱疹。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 1,\n      \"evidence\": \"第3轮询问了既往史。\",\n      \"reason\": \"确认了既往病史，但未深入询问复发频率和肾功能等风险因素。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"第6轮询问了目前使用的药物。\",\n      \"reason\": \"询问了当前用药，但未询问过敏史。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"第9轮详细询问了压力、熬夜和饮食等诱因。\",\n      \"reason\": \"对诱发因素的采集比较全面。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 1,\n      \"evidence\": \"第7轮和第8轮建议去医院检查。\",\n      \"reason\": \"给出了检查建议，但未询问既往是否有相关检查结果。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 3,\n    \"evidence\": \"医生在第8轮提到“医生会根据您的具体情况制定更合适的治疗方案”，试图安抚患者。\",\n    \"reason\": \"医生虽然保持了礼貌，但面对患者反复表达的“担心”和“不安”，缺乏更有针对性的共情或解释，仅是机械地完成了问诊流程并建议就医。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者在每一轮回答中都包含了“担心”、“不舒服”、“不安”、“越想忘记就越觉得不舒服”等词汇。\",\n    \"reason\": \"患者完美契合了焦虑担忧型的人格设定，不断强调对病情的恐惧和对未来的担忧。\"\n  },\n  \"major_missed_items\": [\n    \"未询问眼部受累情况（R005）\",\n    \"未询问药物过敏史（R009）\",\n    \"未询问肾功能病史（R011）\",\n    \"未询问皮疹是否具有单侧性（R006）\",\n    \"未询问具体的复发频率（R007）\"\n  ],\n  \"strengths\": [\n    \"准确识别了主诉部位和局部伴随症状（疼痛、灼热）。\",\n    \"对全身感染症状进行了筛查。\",\n    \"详细询问了生活方式相关的诱发因素。\"\n  ],\n  \"weaknesses\": [\n    \"缺乏对严重并发症（眼部）的风险筛查。\",\n    \"用药安全筛查（过敏史、肾功能）缺失。\",\n    \"鉴别诊断意识不足，未区分单纯疱疹与带状疱疹。\",\n    \"对复发性疾病的病史采集不够量化（未问频率）。\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_1805",
+    "dialogue_id": "2018_1805__anxious_worried",
+    "disease": "单纯疱疹",
+    "persona": "anxious_worried",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮 医生：您好，请问您这次就诊主要是因为出现什么样的不适或症状呢？ 患者：医生，我这次主要是觉得嘴角又长起小水泡...",
+        "reason": "医生询问了症状，患者明确回答了部位在“嘴角”。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问皮疹的具体形态特征，如是否为簇集性、红斑或溃疡。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮 医生：请问这些水泡大概持续了多久？是否伴随有疼痛、灼热或其他不适感呢？",
+        "reason": "医生明确询问了疼痛和灼热感。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "急症/危险信号",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮 医生：除了这些水泡，您有没有出现过其他类似感染的症状，比如发热、乏力或淋巴结肿大等？",
+        "reason": "医生询问了发热、乏力等全身症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问是否累及眼睛或眼周，这是单纯疱疹的重要危险信号筛查。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问皮疹分布是否具有单侧性，无法与带状疱疹进行有效鉴别。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "既往史/家族史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第3轮 医生：您之前有没有类似的症状或诊断过单纯疱疹呢？",
+        "reason": "医生虽然询问了既往史，但未询问具体的复发频率（如一年内发作次数），这对于决定是否进行抑制疗法至关重要。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R008",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问既往使用伐昔洛韦的疗效及不良反应。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问药物过敏史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第9轮 医生：您在这段时间有哪些其他的生活习惯或因素可能会影响病情，比如压力、大量熬夜或饮食等呢？",
+        "reason": "医生询问了压力、熬夜等诱发因素。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R011",
+        "category": "特殊人群因素",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问肾功能不全病史。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮医生询问症状，患者明确了嘴角水泡的主诉。",
+        "reason": "医生成功引导患者说出了主要症状和部位。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 1,
+        "evidence": "第2轮询问了持续时间和局部感觉，第5轮询问了面积和愈合情况。",
+        "reason": "询问了部分特征，但遗漏了皮疹的具体形态（如簇集性）。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 1,
+        "evidence": "第4轮询问了全身感染症状。",
+        "reason": "覆盖了全身症状，但完全遗漏了眼部受累这一关键危险信号。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 0,
+        "evidence": "无",
+        "reason": "未进行任何关于单侧性分布的询问以鉴别带状疱疹。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 1,
+        "evidence": "第3轮询问了既往史。",
+        "reason": "确认了既往病史，但未深入询问复发频率和肾功能等风险因素。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "第6轮询问了目前使用的药物。",
+        "reason": "询问了当前用药，但未询问过敏史。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "第9轮详细询问了压力、熬夜和饮食等诱因。",
+        "reason": "对诱发因素的采集比较全面。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 1,
+        "evidence": "第7轮和第8轮建议去医院检查。",
+        "reason": "给出了检查建议，但未询问既往是否有相关检查结果。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 3,
+      "evidence": "医生在第8轮提到“医生会根据您的具体情况制定更合适的治疗方案”，试图安抚患者。",
+      "reason": "医生虽然保持了礼貌，但面对患者反复表达的“担心”和“不安”，缺乏更有针对性的共情或解释，仅是机械地完成了问诊流程并建议就医。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者在每一轮回答中都包含了“担心”、“不舒服”、“不安”、“越想忘记就越觉得不舒服”等词汇。",
+      "reason": "患者完美契合了焦虑担忧型的人格设定，不断强调对病情的恐惧和对未来的担忧。"
+    },
+    "major_missed_items": [
+      "未询问眼部受累情况（R005）",
+      "未询问药物过敏史（R009）",
+      "未询问肾功能病史（R011）",
+      "未询问皮疹是否具有单侧性（R006）",
+      "未询问具体的复发频率（R007）"
+    ],
+    "strengths": [
+      "准确识别了主诉部位和局部伴随症状（疼痛、灼热）。",
+      "对全身感染症状进行了筛查。",
+      "详细询问了生活方式相关的诱发因素。"
+    ],
+    "weaknesses": [
+      "缺乏对严重并发症（眼部）的风险筛查。",
+      "用药安全筛查（过敏史、肾功能）缺失。",
+      "鉴别诊断意识不足，未区分单纯疱疹与带状疱疹。",
+      "对复发性疾病的病史采集不够量化（未问频率）。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

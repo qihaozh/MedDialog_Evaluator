@@ -1,0 +1,188 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_1495\",\n  \"dialogue_id\": \"2018_1495__internet_influenced\",\n  \"disease\": \"大便出血（痔疮？肛裂？）\",\n  \"persona\": \"internet_influenced\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生未询问出血的具体性状（如滴血、喷射状或与粪便混合）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生未询问血液的颜色（鲜红、暗红或黑便）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"伴随症状\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮，医生问：除了大便带血和不适之外，您有没有感觉到肛门区域有疼痛、瘙痒或者肿块的情况？\",\n      \"reason\": \"医生明确询问了是否伴有肛门疼痛。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮，医生问：除了大便带血和不适之外，您有没有感觉到肛门区域有疼痛、瘙痒或者肿块的情况？\",\n      \"reason\": \"医生询问了是否有肿块，涵盖了脱出症状的初步筛查。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第3轮，医生问：请问您的大便形状和硬度是怎样的，是否经常便秘或者排便困难？\",\n      \"reason\": \"医生虽然询问了形状和硬度，但未询问“大便习惯改变”（如次数增多）或“大便变细”这一核心预警信号。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生完全没有询问消瘦、贫血、乏力等全身性消耗症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生未询问里急后重感或粘液脓血便。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第8轮，医生问：请问您是否有家庭成员曾经患过结直肠癌或其他消化系统的严重疾病？\",\n      \"reason\": \"医生明确询问了家族史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生未询问抗凝或抗血小板药物的使用情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮询问饮食习惯，第7轮询问烟酒习惯。\",\n      \"reason\": \"医生对饮食和生活习惯进行了较为全面的询问。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮询问了持续时间。\",\n      \"reason\": \"医生确认了症状的持续时间。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 1,\n      \"evidence\": \"询问了疼痛、肿块、大便硬度。\",\n      \"reason\": \"虽然询问了伴随症状，但遗漏了出血本身的性状和颜色这两个最关键的特征。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"未询问消瘦、贫血、大便习惯改变等任何恶性肿瘤相关的危险信号。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"询问了疼痛和肿块。\",\n      \"reason\": \"有助于区分痔疮和肛裂，但未涉及肠炎或肿瘤的鉴别（如粘液便）。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"询问了既往检查史（第6轮）和家族史（第8轮）。\",\n      \"reason\": \"病史风险采集较为完整。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"完全未涉及用药史和过敏史。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"询问了饮食、烟酒等生活习惯。\",\n      \"reason\": \"覆盖了相关生活方式因素。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"第9轮建议筛查，第10轮安排结肠镜。\",\n      \"reason\": \"医生给出了明确的检查建议并进行了预约。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 3,\n    \"evidence\": \"医生在第9轮询问患者对检查的兴趣，顺应了患者“检测一下比较放心”的心理。\",\n    \"reason\": \"医生表现中规中矩，虽然没有针对“网络信息影响型”患者可能存在的疑虑进行深度沟通，但通过直接安排检查满足了该类患者寻求确定性的心理。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 2,\n    \"evidence\": \"患者回答简洁，没有提到任何关于网络搜索的信息，也没有表现出受网络信息误导或焦虑的特征。\",\n    \"reason\": \"患者的表现更像是一个普通的配合型患者，完全没有体现出“网络信息影响型”的人格设定。\"\n  },\n  \"major_missed_items\": [\n    \"出血的具体性状（滴血/混合血）\",\n    \"血液颜色（鲜红/暗红/黑便）\",\n    \"大便习惯改变（次数、变细）\",\n    \"全身危险信号（消瘦、贫血）\",\n    \"用药史（抗凝药）\"\n  ],\n  \"strengths\": [\n    \"问诊逻辑清晰，从主诉到伴随症状再到生活习惯和家族史。\",\n    \"检查建议果断，直接安排了金标准检查（肠镜）。\"\n  ],\n  \"weaknesses\": [\n    \"对核心症状（出血）的细节刻画严重不足。\",\n    \"缺乏对重大疾病（如直肠癌）预警信号的排查。\",\n    \"遗漏了用药史，这对于便血患者及后续肠镜检查非常重要。\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_1495",
+    "dialogue_id": "2018_1495__internet_influenced",
+    "disease": "大便出血（痔疮？肛裂？）",
+    "persona": "internet_influenced",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生未询问出血的具体性状（如滴血、喷射状或与粪便混合）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生未询问血液的颜色（鲜红、暗红或黑便）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "伴随症状",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮，医生问：除了大便带血和不适之外，您有没有感觉到肛门区域有疼痛、瘙痒或者肿块的情况？",
+        "reason": "医生明确询问了是否伴有肛门疼痛。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮，医生问：除了大便带血和不适之外，您有没有感觉到肛门区域有疼痛、瘙痒或者肿块的情况？",
+        "reason": "医生询问了是否有肿块，涵盖了脱出症状的初步筛查。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第3轮，医生问：请问您的大便形状和硬度是怎样的，是否经常便秘或者排便困难？",
+        "reason": "医生虽然询问了形状和硬度，但未询问“大便习惯改变”（如次数增多）或“大便变细”这一核心预警信号。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R006",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生完全没有询问消瘦、贫血、乏力等全身性消耗症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生未询问里急后重感或粘液脓血便。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第8轮，医生问：请问您是否有家庭成员曾经患过结直肠癌或其他消化系统的严重疾病？",
+        "reason": "医生明确询问了家族史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生未询问抗凝或抗血小板药物的使用情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮询问饮食习惯，第7轮询问烟酒习惯。",
+        "reason": "医生对饮食和生活习惯进行了较为全面的询问。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮询问了持续时间。",
+        "reason": "医生确认了症状的持续时间。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 1,
+        "evidence": "询问了疼痛、肿块、大便硬度。",
+        "reason": "虽然询问了伴随症状，但遗漏了出血本身的性状和颜色这两个最关键的特征。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 0,
+        "evidence": "",
+        "reason": "未询问消瘦、贫血、大便习惯改变等任何恶性肿瘤相关的危险信号。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "询问了疼痛和肿块。",
+        "reason": "有助于区分痔疮和肛裂，但未涉及肠炎或肿瘤的鉴别（如粘液便）。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "询问了既往检查史（第6轮）和家族史（第8轮）。",
+        "reason": "病史风险采集较为完整。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 0,
+        "evidence": "",
+        "reason": "完全未涉及用药史和过敏史。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "询问了饮食、烟酒等生活习惯。",
+        "reason": "覆盖了相关生活方式因素。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "第9轮建议筛查，第10轮安排结肠镜。",
+        "reason": "医生给出了明确的检查建议并进行了预约。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 3,
+      "evidence": "医生在第9轮询问患者对检查的兴趣，顺应了患者“检测一下比较放心”的心理。",
+      "reason": "医生表现中规中矩，虽然没有针对“网络信息影响型”患者可能存在的疑虑进行深度沟通，但通过直接安排检查满足了该类患者寻求确定性的心理。"
+    },
+    "patient_persona_consistency": {
+      "score": 2,
+      "evidence": "患者回答简洁，没有提到任何关于网络搜索的信息，也没有表现出受网络信息误导或焦虑的特征。",
+      "reason": "患者的表现更像是一个普通的配合型患者，完全没有体现出“网络信息影响型”的人格设定。"
+    },
+    "major_missed_items": [
+      "出血的具体性状（滴血/混合血）",
+      "血液颜色（鲜红/暗红/黑便）",
+      "大便习惯改变（次数、变细）",
+      "全身危险信号（消瘦、贫血）",
+      "用药史（抗凝药）"
+    ],
+    "strengths": [
+      "问诊逻辑清晰，从主诉到伴随症状再到生活习惯和家族史。",
+      "检查建议果断，直接安排了金标准检查（肠镜）。"
+    ],
+    "weaknesses": [
+      "对核心症状（出血）的细节刻画严重不足。",
+      "缺乏对重大疾病（如直肠癌）预警信号的排查。",
+      "遗漏了用药史，这对于便血患者及后续肠镜检查非常重要。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

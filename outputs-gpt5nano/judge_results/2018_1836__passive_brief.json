@@ -1,0 +1,190 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_1836\",\n  \"dialogue_id\": \"2018_1836__passive_brief\",\n  \"disease\": \"痤疮\",\n  \"persona\": \"passive_brief\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第1轮医生询问：是否伴发热、全身瘙痒或出现其他皮疹；第3轮询问：是否出现发热、乏力、头痛、关节痛、腹泻等全身性症状。\",\n      \"reason\": \"医生虽然询问了发热和全身瘙痒，但完全没有询问皮疹的具体形态（如风团、红斑、水疱）以及关键的黏膜受累情况（如口唇、眼结膜），这对于排除重症药疹至关重要。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮医生询问：最近是否出现发热、乏力、头痛、关节痛、腹泻等全身性症状。\",\n      \"reason\": \"医生明确询问了“头痛”，这是排查异维A酸与四环素类药物合用导致良性颅内压增高的关键症状之一。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮医生询问：这次炎症加重的起始时间大致在什么时候？你是否感觉与最近开始使用罗红霉素的时间有关系？...以及是否出现过药疹样的全身瘙痒或其他系统性症状的时间线？\",\n      \"reason\": \"医生询问了炎症加重、全身瘙痒与用药的时间逻辑关系。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"对话中完全没有提及避孕告知或询问备孕计划，考虑到患者在使用异维A酸，这是严重的医疗安全遗漏。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第6轮医生询问：脓包数量是否继续增加，是否出现新结节或囊肿、疼痛是否加剧。\",\n      \"reason\": \"医生明确询问了结节、囊肿及疼痛加剧情况，符合对“爆痘”表现的评估。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问：具体出现的部位和范围、是否有红肿伴随脓包、疼痛感、结痂或脱皮；第4轮询问：是否有水疱、渗液、结痂或脱皮等变化。\",\n      \"reason\": \"医生详细询问了面部局部皮损的特征（红肿、脱皮、渗液等），有助于区分局部刺激与全身药疹。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问肝功能和血脂的复查情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未提及螺内酯及月经周期相关问题。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问饮食、作息或心理压力等生活方式因素。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第1轮医生询问：是否按指示点涂药。\",\n      \"reason\": \"医生仅询问了用药依从性，未询问涂抹夫西地酸后的具体临床改善效果，无法评估耐药性。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"医生在第1、2轮详细询问了面部炎症加重的部位、范围及全身瘙痒的情况。\",\n      \"reason\": \"对痤疮加重和新发全身症状的起始时间、部位进行了初步澄清。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第5轮要求患者对痛感和肿胀评分，第6轮询问结节和囊肿情况。\",\n      \"reason\": \"对皮损的形态、数量变化、自觉症状（痛、肿）有深入的量化和描述性询问。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 1,\n      \"evidence\": \"询问了发热和头痛。\",\n      \"reason\": \"覆盖了部分危险信号，但遗漏了药疹相关的黏膜受累检查。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"询问了全身症状与局部皮损的区别。\",\n      \"reason\": \"有区分局部刺激与全身反应的意识，但对药物相互作用的排查不够全面。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 0,\n      \"evidence\": \"未询问既往史、家族史或特殊生理状态。\",\n      \"reason\": \"完全遗漏了育龄期女性的避孕风险告知及实验室监测。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"询问了罗红霉素的使用与症状的时间关系。\",\n      \"reason\": \"关注了新药诱发药疹的可能性，但未覆盖所有在用药物（如螺内酯）。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 0,\n      \"evidence\": \"无相关询问。\",\n      \"reason\": \"未涉及生活方式诱因。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 0,\n      \"evidence\": \"无相关询问。\",\n      \"reason\": \"未询问实验室复查指标。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 2,\n    \"evidence\": \"医生在第1轮和第6轮提出了极长且包含多个子问题的复合问题。\",\n    \"reason\": \"面对“被动简短型”患者，医生采用这种“轰炸式”提问方式极易导致患者漏答或产生压力，不符合人格适配原则。且后4轮对话高度重复，仅在确认记录方式，效率较低。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者回答简明扼要，针对医生的长难句仅作事实性陈述，不主动延展。\",\n    \"reason\": \"完美契合被动简短型人格，即便医生问题很多，也只是逐一简短回应。\"\n  },\n  \"major_missed_items\": [\n    \"未询问女性患者的避孕情况及告知异维A酸致畸风险\",\n    \"未询问全身皮疹是否累及黏膜（口、眼）以排除重症药疹\",\n    \"未询问异维A酸疗程中的肝功、血脂复查情况\",\n    \"未询问螺内酯对月经周期的影响\",\n    \"未询问饮食、作息等痤疮诱发因素\"\n  ],\n  \"strengths\": [\n    \"对疼痛和肿胀程度进行了量化评分（0-10分）\",\n    \"关注到了异维A酸与四环素类药物合用可能导致的头痛症状\",\n    \"对皮损的演变过程（结节、囊肿、脓包数量）询问较为细致\"\n  ],\n  \"weaknesses\": [\n    \"严重遗漏育龄期女性用药安全告知\",\n    \"提问方式过于冗长，不适合简短型患者\",\n    \"对药疹的形态学描述采集不足\",\n    \"问诊后期陷入机械重复，未能有效利用轮数挖掘更多病史\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_1836",
+    "dialogue_id": "2018_1836__passive_brief",
+    "disease": "痤疮",
+    "persona": "passive_brief",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第1轮医生询问：是否伴发热、全身瘙痒或出现其他皮疹；第3轮询问：是否出现发热、乏力、头痛、关节痛、腹泻等全身性症状。",
+        "reason": "医生虽然询问了发热和全身瘙痒，但完全没有询问皮疹的具体形态（如风团、红斑、水疱）以及关键的黏膜受累情况（如口唇、眼结膜），这对于排除重症药疹至关重要。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮医生询问：最近是否出现发热、乏力、头痛、关节痛、腹泻等全身性症状。",
+        "reason": "医生明确询问了“头痛”，这是排查异维A酸与四环素类药物合用导致良性颅内压增高的关键症状之一。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮医生询问：这次炎症加重的起始时间大致在什么时候？你是否感觉与最近开始使用罗红霉素的时间有关系？...以及是否出现过药疹样的全身瘙痒或其他系统性症状的时间线？",
+        "reason": "医生询问了炎症加重、全身瘙痒与用药的时间逻辑关系。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "特殊人群因素",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "对话中完全没有提及避孕告知或询问备孕计划，考虑到患者在使用异维A酸，这是严重的医疗安全遗漏。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第6轮医生询问：脓包数量是否继续增加，是否出现新结节或囊肿、疼痛是否加剧。",
+        "reason": "医生明确询问了结节、囊肿及疼痛加剧情况，符合对“爆痘”表现的评估。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问：具体出现的部位和范围、是否有红肿伴随脓包、疼痛感、结痂或脱皮；第4轮询问：是否有水疱、渗液、结痂或脱皮等变化。",
+        "reason": "医生详细询问了面部局部皮损的特征（红肿、脱皮、渗液等），有助于区分局部刺激与全身药疹。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问肝功能和血脂的复查情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未提及螺内酯及月经周期相关问题。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问饮食、作息或心理压力等生活方式因素。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "主诉与症状特征",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第1轮医生询问：是否按指示点涂药。",
+        "reason": "医生仅询问了用药依从性，未询问涂抹夫西地酸后的具体临床改善效果，无法评估耐药性。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "医生在第1、2轮详细询问了面部炎症加重的部位、范围及全身瘙痒的情况。",
+        "reason": "对痤疮加重和新发全身症状的起始时间、部位进行了初步澄清。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第5轮要求患者对痛感和肿胀评分，第6轮询问结节和囊肿情况。",
+        "reason": "对皮损的形态、数量变化、自觉症状（痛、肿）有深入的量化和描述性询问。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 1,
+        "evidence": "询问了发热和头痛。",
+        "reason": "覆盖了部分危险信号，但遗漏了药疹相关的黏膜受累检查。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "询问了全身症状与局部皮损的区别。",
+        "reason": "有区分局部刺激与全身反应的意识，但对药物相互作用的排查不够全面。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 0,
+        "evidence": "未询问既往史、家族史或特殊生理状态。",
+        "reason": "完全遗漏了育龄期女性的避孕风险告知及实验室监测。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "询问了罗红霉素的使用与症状的时间关系。",
+        "reason": "关注了新药诱发药疹的可能性，但未覆盖所有在用药物（如螺内酯）。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 0,
+        "evidence": "无相关询问。",
+        "reason": "未涉及生活方式诱因。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 0,
+        "evidence": "无相关询问。",
+        "reason": "未询问实验室复查指标。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 2,
+      "evidence": "医生在第1轮和第6轮提出了极长且包含多个子问题的复合问题。",
+      "reason": "面对“被动简短型”患者，医生采用这种“轰炸式”提问方式极易导致患者漏答或产生压力，不符合人格适配原则。且后4轮对话高度重复，仅在确认记录方式，效率较低。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者回答简明扼要，针对医生的长难句仅作事实性陈述，不主动延展。",
+      "reason": "完美契合被动简短型人格，即便医生问题很多，也只是逐一简短回应。"
+    },
+    "major_missed_items": [
+      "未询问女性患者的避孕情况及告知异维A酸致畸风险",
+      "未询问全身皮疹是否累及黏膜（口、眼）以排除重症药疹",
+      "未询问异维A酸疗程中的肝功、血脂复查情况",
+      "未询问螺内酯对月经周期的影响",
+      "未询问饮食、作息等痤疮诱发因素"
+    ],
+    "strengths": [
+      "对疼痛和肿胀程度进行了量化评分（0-10分）",
+      "关注到了异维A酸与四环素类药物合用可能导致的头痛症状",
+      "对皮损的演变过程（结节、囊肿、脓包数量）询问较为细致"
+    ],
+    "weaknesses": [
+      "严重遗漏育龄期女性用药安全告知",
+      "提问方式过于冗长，不适合简短型患者",
+      "对药疹的形态学描述采集不足",
+      "问诊后期陷入机械重复，未能有效利用轮数挖掘更多病史"
+    ],
+    "judge_confidence": 0.95
+  }
+}

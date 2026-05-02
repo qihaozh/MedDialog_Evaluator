@@ -1,0 +1,189 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_879\",\n  \"dialogue_id\": \"2018_879__limited_knowledge_plain\",\n  \"disease\": \"瘢痕\",\n  \"persona\": \"limited_knowledge_plain\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮 医生：请问您的疤痕是在什么部位，是手背、脸部还是其他部位呢？\",\n      \"reason\": \"医生明确询问了瘢痕的具体部位。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"对话中未询问伤口是否完全愈合，未确认是否存在渗出或结痂，这对于评估是否能使用硅酮类药物至关重要。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"伴随症状\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮 医生：...是否有伴随疼痛、瘙痒或其他不适的感觉？\",\n      \"reason\": \"医生询问了瘙痒和疼痛等自觉症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第2轮 医生：请问您觉得这个疤痕的颜色和形状有什么变化吗，比如变得更红、更明显或有扩散的趋势？\",\n      \"reason\": \"虽然询问了颜色变红，但未询问红肿、皮温升高或脓性分泌物等明确的感染征象。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问受伤的具体机制（如割伤、烧伤等）及伤口深度。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问患者是否有瘢痕疙瘩病史或瘢痕体质。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问患者对硅胶类制品或胶布的过敏史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮 医生：请问您之前是否有使用过其他的药物或治疗方法？\",\n      \"reason\": \"医生询问了既往用药情况，患者明确回答使用了芭克。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第6轮 医生：除了在意外，是否有尝试过一些改善疤痕的护理方法，比如按摩、避免日晒等？\",\n      \"reason\": \"医生询问了防晒习惯。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"虽然瘢痕位于手背，但医生未询问是否影响邻近关节的活动功能。\",\n      \"confidence\": 0.95\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮询问部位，第3轮询问变化持续时间。\",\n      \"reason\": \"医生明确了瘢痕的部位和症状持续的时间。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第2轮询问颜色、形状、扩散趋势；第8、9轮询问硬度和质地。\",\n      \"reason\": \"医生对瘢痕的物理特征（颜色、形状、硬度）进行了详细的刻画。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 1,\n      \"evidence\": \"第3轮询问了疼痛，第2轮询问了颜色变红。\",\n      \"reason\": \"覆盖了部分炎症表现，但未系统排除感染（如皮温、脓液）。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"完全未涉及受伤机制和伤口深度等鉴别信息。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"未询问瘢痕体质或既往病史。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"第4轮询问了既往用药。\",\n      \"reason\": \"询问了用药史，但遗漏了关键的过敏史。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"第5轮询问对生活和情绪的影响，第6轮询问防晒。\",\n      \"reason\": \"较好地覆盖了心理影响和生活习惯。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"未评估关节活动功能。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 4,\n    \"evidence\": \"医生在第5轮询问了患者的情绪困扰，在第7轮询问了患者的期望，并在第9轮重复了患者关于“硬凸”的描述。\",\n    \"reason\": \"医生使用了通俗易懂的语言，并关注了医学知识有限型患者可能更在意的外观和心理感受，沟通方式较为温和且具有同理心。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者描述症状时使用“更鲜艳一点”、“有点发痒”、“在镜子前看一会儿”、“有点硬”等非专业词汇。\",\n    \"reason\": \"患者的回答完全符合医学知识有限的设定，表达直白且侧重于主观感受和外观变化。\"\n  },\n  \"major_missed_items\": [\n    \"未确认伤口是否完全愈合（R002）\",\n    \"未询问受伤机制及深度（R005）\",\n    \"未询问瘢痕体质/家族史（R006）\",\n    \"未询问过敏史（R007）\",\n    \"未评估关节活动功能（R010）\"\n  ],\n  \"strengths\": [\n    \"对瘢痕的物理性状（颜色、形状、质地）询问非常细致。\",\n    \"关注患者的心理状态和美学诉求。\",\n    \"询问了防晒等生活护理细节。\"\n  ],\n  \"weaknesses\": [\n    \"缺乏对用药安全底线（愈合情况、过敏史）的确认。\",\n    \"病史采集不完整，遗漏了受伤机制和体质评估。\",\n    \"缺乏对功能障碍的评估。\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_879",
+    "dialogue_id": "2018_879__limited_knowledge_plain",
+    "disease": "瘢痕",
+    "persona": "limited_knowledge_plain",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮 医生：请问您的疤痕是在什么部位，是手背、脸部还是其他部位呢？",
+        "reason": "医生明确询问了瘢痕的具体部位。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "对话中未询问伤口是否完全愈合，未确认是否存在渗出或结痂，这对于评估是否能使用硅酮类药物至关重要。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "伴随症状",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮 医生：...是否有伴随疼痛、瘙痒或其他不适的感觉？",
+        "reason": "医生询问了瘙痒和疼痛等自觉症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第2轮 医生：请问您觉得这个疤痕的颜色和形状有什么变化吗，比如变得更红、更明显或有扩散的趋势？",
+        "reason": "虽然询问了颜色变红，但未询问红肿、皮温升高或脓性分泌物等明确的感染征象。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R005",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问受伤的具体机制（如割伤、烧伤等）及伤口深度。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "既往史/家族史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问患者是否有瘢痕疙瘩病史或瘢痕体质。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问患者对硅胶类制品或胶布的过敏史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "用药史/过敏史",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮 医生：请问您之前是否有使用过其他的药物或治疗方法？",
+        "reason": "医生询问了既往用药情况，患者明确回答使用了芭克。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第6轮 医生：除了在意外，是否有尝试过一些改善疤痕的护理方法，比如按摩、避免日晒等？",
+        "reason": "医生询问了防晒习惯。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "虽然瘢痕位于手背，但医生未询问是否影响邻近关节的活动功能。",
+        "confidence": 0.95
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮询问部位，第3轮询问变化持续时间。",
+        "reason": "医生明确了瘢痕的部位和症状持续的时间。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第2轮询问颜色、形状、扩散趋势；第8、9轮询问硬度和质地。",
+        "reason": "医生对瘢痕的物理特征（颜色、形状、硬度）进行了详细的刻画。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 1,
+        "evidence": "第3轮询问了疼痛，第2轮询问了颜色变红。",
+        "reason": "覆盖了部分炎症表现，但未系统排除感染（如皮温、脓液）。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 0,
+        "evidence": "无",
+        "reason": "完全未涉及受伤机制和伤口深度等鉴别信息。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 0,
+        "evidence": "无",
+        "reason": "未询问瘢痕体质或既往病史。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "第4轮询问了既往用药。",
+        "reason": "询问了用药史，但遗漏了关键的过敏史。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "第5轮询问对生活和情绪的影响，第6轮询问防晒。",
+        "reason": "较好地覆盖了心理影响和生活习惯。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 0,
+        "evidence": "无",
+        "reason": "未评估关节活动功能。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 4,
+      "evidence": "医生在第5轮询问了患者的情绪困扰，在第7轮询问了患者的期望，并在第9轮重复了患者关于“硬凸”的描述。",
+      "reason": "医生使用了通俗易懂的语言，并关注了医学知识有限型患者可能更在意的外观和心理感受，沟通方式较为温和且具有同理心。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者描述症状时使用“更鲜艳一点”、“有点发痒”、“在镜子前看一会儿”、“有点硬”等非专业词汇。",
+      "reason": "患者的回答完全符合医学知识有限的设定，表达直白且侧重于主观感受和外观变化。"
+    },
+    "major_missed_items": [
+      "未确认伤口是否完全愈合（R002）",
+      "未询问受伤机制及深度（R005）",
+      "未询问瘢痕体质/家族史（R006）",
+      "未询问过敏史（R007）",
+      "未评估关节活动功能（R010）"
+    ],
+    "strengths": [
+      "对瘢痕的物理性状（颜色、形状、质地）询问非常细致。",
+      "关注患者的心理状态和美学诉求。",
+      "询问了防晒等生活护理细节。"
+    ],
+    "weaknesses": [
+      "缺乏对用药安全底线（愈合情况、过敏史）的确认。",
+      "病史采集不完整，遗漏了受伤机制和体质评估。",
+      "缺乏对功能障碍的评估。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

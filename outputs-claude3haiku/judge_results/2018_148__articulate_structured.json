@@ -1,0 +1,190 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_148\",\n  \"dialogue_id\": \"2018_148__articulate_structured\",\n  \"disease\": \"神经衰弱\",\n  \"persona\": \"articulate_structured\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮医生询问：请问这种失眠和心慌的情况持续了多久？患者回答：大概持续了一个多月了吧。\",\n      \"reason\": \"医生明确询问了症状持续的时间，患者也给出了明确的病程（一个多月）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生虽然在第3轮询问了“乏力”，在第5轮询问了“精力不足”，但并未进一步区分是脑力易疲劳（如注意力、记忆力）还是体力易疲劳，这是神经衰弱的核心特征。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮患者主动提到：经常失眠，很难入睡，睡眠也不踏实。\",\n      \"reason\": \"虽然是患者主动提及，但医生在后续问诊中确认了这些睡眠障碍的具体形式。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"伴随症状\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮医生询问：除了失眠和心慌，您还觉得是否有其他不适，比如头晕...？患者回答：有时候会觉得头有点晕。\",\n      \"reason\": \"医生主动询问了头晕等躯体不适，患者予以确认。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生全程未询问是否存在消极自伤意念或自杀倾向，这是精神心理相关问诊的安全底线。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生虽然询问了情绪低落（第3轮），但未询问是否存在“兴趣丧失”或“愉悦感缺乏”，这是鉴别抑郁症的关键点。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"患者在第1轮提到了“心慌”，但医生未进一步询问手抖、多汗、消瘦等症状以排除甲亢等器质性疾病。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第9轮患者提到：我之前用过安神补脑液，有帮忙一些。\",\n      \"reason\": \"患者提到用药后，医生在第10轮直接转向其他中医养生方法，未询问该药的具体用法用量、疗效细节及是否有不良反应。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮医生询问：有没有发现什么特定的诱因？第4轮询问：是否经常感到压力过大？\",\n      \"reason\": \"医生多次询问了诱因和压力情况，涵盖了社会心理应激因素。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问患者此前是否做过相关辅助检查（如头颅MRI、血常规等）。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮和第2轮医生明确了患者的主要症状（失眠、心慌）及其持续时间（一个多月）。\",\n      \"reason\": \"主诉及病程信息采集完整。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"医生询问了睡眠的具体表现、伴随的头晕、乏力以及情绪变化。\",\n      \"reason\": \"对主要症状的特征和伴随症状有较好的覆盖。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 0,\n      \"evidence\": \"对话中完全没有涉及自杀、自伤等风险评估。\",\n      \"reason\": \"严重遗漏精神科问诊的安全性评估。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"医生询问了情绪低落和焦虑，有助于与焦虑障碍鉴别。\",\n      \"reason\": \"虽然有初步的情绪询问，但缺乏对抑郁症核心症状（兴趣丧失）和器质性疾病（甲亢）的鉴别。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 0,\n      \"evidence\": \"未询问既往病史、家族史等。\",\n      \"reason\": \"完全遗漏。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"第9轮涉及了既往用药“安神补脑液”。\",\n      \"reason\": \"虽然涉及了用药，但未深入询问细节，且未询问药物过敏史。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"第4轮询问了作息规律和压力，第5轮询问了对工作和家庭的影响。\",\n      \"reason\": \"对社会心理因素和功能受损情况评估较全面。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 0,\n      \"evidence\": \"未询问任何既往检查结果。\",\n      \"reason\": \"完全遗漏。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 4,\n    \"evidence\": \"医生使用了“请问您这次主要是哪些不适或困扰最让您感觉到明显的症状？”等开放式且礼貌的提问方式。\",\n    \"reason\": \"医生的语言风格专业且温和，能够引导表达清晰型患者提供详细信息，节奏把握较好。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者对症状、病程、压力来源、用药情况及对生活的影响描述得非常清晰、有条理。\",\n    \"reason\": \"完全符合“表达清晰型”的人格设定。\"\n  },\n  \"major_missed_items\": [\n    \"自杀/自伤风险评估\",\n    \"抑郁症核心症状（兴趣丧失/愉悦感缺乏）的鉴别\",\n    \"甲状腺功能亢进等器质性疾病的筛查\",\n    \"既往检查史（MRI、脑电图等）\",\n    \"既往用药的详细疗效与副作用评估\"\n  ],\n  \"strengths\": [\n    \"问诊逻辑清晰，从主诉出发，逐步扩展到伴随症状、诱因及生活影响。\",\n    \"关注患者的心理社会压力及其对社会功能的影响。\",\n    \"沟通态度良好，使用了较多共情和开放式提问。\"\n  ],\n  \"weaknesses\": [\n    \"缺乏安全性评估（自杀风险）。\",\n    \"鉴别诊断深度不足，尤其是对抑郁症和器质性疾病的排除。\",\n    \"对既往用药史的追问不够细致。\",\n    \"遗漏了既往检查信息的采集。\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_148",
+    "dialogue_id": "2018_148__articulate_structured",
+    "disease": "神经衰弱",
+    "persona": "articulate_structured",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮医生询问：请问这种失眠和心慌的情况持续了多久？患者回答：大概持续了一个多月了吧。",
+        "reason": "医生明确询问了症状持续的时间，患者也给出了明确的病程（一个多月）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生虽然在第3轮询问了“乏力”，在第5轮询问了“精力不足”，但并未进一步区分是脑力易疲劳（如注意力、记忆力）还是体力易疲劳，这是神经衰弱的核心特征。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R003",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮患者主动提到：经常失眠，很难入睡，睡眠也不踏实。",
+        "reason": "虽然是患者主动提及，但医生在后续问诊中确认了这些睡眠障碍的具体形式。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "伴随症状",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮医生询问：除了失眠和心慌，您还觉得是否有其他不适，比如头晕...？患者回答：有时候会觉得头有点晕。",
+        "reason": "医生主动询问了头晕等躯体不适，患者予以确认。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生全程未询问是否存在消极自伤意念或自杀倾向，这是精神心理相关问诊的安全底线。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "鉴别诊断",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生虽然询问了情绪低落（第3轮），但未询问是否存在“兴趣丧失”或“愉悦感缺乏”，这是鉴别抑郁症的关键点。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R007",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "患者在第1轮提到了“心慌”，但医生未进一步询问手抖、多汗、消瘦等症状以排除甲亢等器质性疾病。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第9轮患者提到：我之前用过安神补脑液，有帮忙一些。",
+        "reason": "患者提到用药后，医生在第10轮直接转向其他中医养生方法，未询问该药的具体用法用量、疗效细节及是否有不良反应。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "社会生活/暴露因素",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮医生询问：有没有发现什么特定的诱因？第4轮询问：是否经常感到压力过大？",
+        "reason": "医生多次询问了诱因和压力情况，涵盖了社会心理应激因素。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "检查与就医信息",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问患者此前是否做过相关辅助检查（如头颅MRI、血常规等）。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮和第2轮医生明确了患者的主要症状（失眠、心慌）及其持续时间（一个多月）。",
+        "reason": "主诉及病程信息采集完整。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "医生询问了睡眠的具体表现、伴随的头晕、乏力以及情绪变化。",
+        "reason": "对主要症状的特征和伴随症状有较好的覆盖。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 0,
+        "evidence": "对话中完全没有涉及自杀、自伤等风险评估。",
+        "reason": "严重遗漏精神科问诊的安全性评估。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "医生询问了情绪低落和焦虑，有助于与焦虑障碍鉴别。",
+        "reason": "虽然有初步的情绪询问，但缺乏对抑郁症核心症状（兴趣丧失）和器质性疾病（甲亢）的鉴别。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 0,
+        "evidence": "未询问既往病史、家族史等。",
+        "reason": "完全遗漏。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "第9轮涉及了既往用药“安神补脑液”。",
+        "reason": "虽然涉及了用药，但未深入询问细节，且未询问药物过敏史。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "第4轮询问了作息规律和压力，第5轮询问了对工作和家庭的影响。",
+        "reason": "对社会心理因素和功能受损情况评估较全面。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 0,
+        "evidence": "未询问任何既往检查结果。",
+        "reason": "完全遗漏。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 4,
+      "evidence": "医生使用了“请问您这次主要是哪些不适或困扰最让您感觉到明显的症状？”等开放式且礼貌的提问方式。",
+      "reason": "医生的语言风格专业且温和，能够引导表达清晰型患者提供详细信息，节奏把握较好。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者对症状、病程、压力来源、用药情况及对生活的影响描述得非常清晰、有条理。",
+      "reason": "完全符合“表达清晰型”的人格设定。"
+    },
+    "major_missed_items": [
+      "自杀/自伤风险评估",
+      "抑郁症核心症状（兴趣丧失/愉悦感缺乏）的鉴别",
+      "甲状腺功能亢进等器质性疾病的筛查",
+      "既往检查史（MRI、脑电图等）",
+      "既往用药的详细疗效与副作用评估"
+    ],
+    "strengths": [
+      "问诊逻辑清晰，从主诉出发，逐步扩展到伴随症状、诱因及生活影响。",
+      "关注患者的心理社会压力及其对社会功能的影响。",
+      "沟通态度良好，使用了较多共情和开放式提问。"
+    ],
+    "weaknesses": [
+      "缺乏安全性评估（自杀风险）。",
+      "鉴别诊断深度不足，尤其是对抑郁症和器质性疾病的排除。",
+      "对既往用药史的追问不够细致。",
+      "遗漏了既往检查信息的采集。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

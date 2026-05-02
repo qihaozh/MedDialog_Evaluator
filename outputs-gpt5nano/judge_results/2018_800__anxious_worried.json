@@ -1,0 +1,189 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_800\",\n  \"dialogue_id\": \"2018_800__anxious_worried\",\n  \"disease\": \"哮喘\",\n  \"persona\": \"anxious_worried\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问：近几周来症状的起始时间、持续情况是否有夜间加重；第2轮询问：是否有运动、寒冷空气或感染等诱因。\",\n      \"reason\": \"医生明确询问了症状的昼夜节律（夜间加重）以及诱发因素（运动、寒冷空气）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"对话中医生仅在第2轮提到“是否有感染等诱因”。\",\n      \"reason\": \"医生虽然提到了“感染”这一诱因，但并未具体询问是否伴有发热、咳痰（痰液颜色/性状）或流涕等具体的呼吸道感染症状。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问：是否伴有胸闷或呼吸困难。\",\n      \"reason\": \"医生询问了呼吸困难和胸闷，这是评估缺氧风险的关键表现。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"整个对话中未出现相关询问。\",\n      \"reason\": \"医生完全遗漏了对异物吸入史或突然呛咳史的询问，这在儿童喘息诊断中是重要的鉴别点。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮医生询问：以及您的家族史。\",\n      \"reason\": \"医生询问了家族史，符合Rubric中关于一级亲属病史的要求。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第2轮和第3轮医生询问了用药依从性和具体药物（普米克令舒和爱全乐）的使用频率。\",\n      \"reason\": \"医生虽然核实了药物种类和频率，但完全没有询问具体的雾化操作方法（如面罩使用、吸入时长等），而这是评估疗效不佳的首要因素。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮询问：是否观察到暴露于某些过敏源后症状加重的情况；第4轮提到：暴露的过敏源。\",\n      \"reason\": \"医生询问了过敏原暴露情况，虽然未列举宠物、地毯等具体物品，但已涵盖了环境控制的核心内容。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第6轮医生询问：请问您是否有峰值呼气流量（PEF）或肺功能自测设备。\",\n      \"reason\": \"医生询问了肺功能自测设备及PEF记录情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"整个对话中未出现相关询问。\",\n      \"reason\": \"医生未询问喂养情况或生长发育指标，忽略了婴幼儿哮喘需排除的鉴别因素。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第2、3、7、8、9轮均提到了“救援药的使用次数”。\",\n      \"reason\": \"医生多次询问救援药的使用次数，但从未询问使用后症状是否在短时间内（如20分钟内）明显减轻，未能评估气道可逆性。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮医生引导患者描述主诉，并询问了起始时间、持续情况及加重规律。\",\n      \"reason\": \"医生在开场即对主诉进行了系统性的引导和澄清。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"医生详细询问了夜间加重、日间咳嗽、发作频率、诱发因素（运动、冷空气）等。\",\n      \"reason\": \"对哮喘相关症状的特征采集非常全面。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"询问了呼吸困难、胸闷，以及最近一周是否需要急救或就诊。\",\n      \"reason\": \"涵盖了急性加重的风险评估。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 0,\n      \"evidence\": \"未询问异物吸入、呛咳、喂养呕吐等信息。\",\n      \"reason\": \"完全没有进行针对性的鉴别诊断询问。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 1,\n      \"evidence\": \"询问了家族史，但未询问患者本人的过敏性鼻炎或湿疹病史。\",\n      \"reason\": \"仅覆盖了家族史，个人过敏背景缺失。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"详细询问了普米克令舒和爱全乐的使用频率和依从性，但未核实吸入技术。\",\n      \"reason\": \"对用药情况有了解，但忽略了吸入类药物最重要的操作规范核实。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 1,\n      \"evidence\": \"询问了过敏原暴露，但未深入询问居住环境的具体细节（如宠物、装修）。\",\n      \"reason\": \"对环境因素有初步覆盖，但不够具体。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"询问了过敏原检测结论和PEF/肺功能自测情况。\",\n      \"reason\": \"对相关辅助检查信息进行了有效采集。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 4,\n    \"evidence\": \"医生针对患者“记不清”和“担心”的焦虑表现，主动提出了“简易哮喘症状日记模板”，并建议视频回顾。\",\n    \"reason\": \"医生能够识别患者的焦虑和记忆模糊，通过提供结构化的记录工具（日记）来缓解患者的压力，并提供便捷的随访方式，适配性较好。但单轮提问信息量过大，可能加重焦虑患者的负担。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者多次表达“记不清”、“不确定”，并反复提到“有点担心是不是还需要排查其他因素”。\",\n    \"reason\": \"患者的表现高度符合“焦虑担忧型”人格，对细节记忆模糊且对病情有持续的担忧，对医生提供的记录工具表现出积极的配合意愿。\"\n  },\n  \"major_missed_items\": [\n    \"未询问异物吸入史或呛咳史（鉴别诊断关键）\",\n    \"未核实雾化吸入的具体操作方法（疗效评估关键）\",\n    \"未询问使用救援药后症状缓解的具体时间（诊断关键）\",\n    \"未询问伴随的感染症状（如发热、咳痰）\",\n    \"未询问患儿的喂养与生长发育情况\"\n  ],\n  \"strengths\": [\n    \"主诉澄清非常系统，涵盖了时间规律和诱因\",\n    \"引入哮喘日记和评分系统，有效应对了焦虑型患者的记忆偏差\",\n    \"对PEF监测和救援药使用频率有明确的关注\"\n  ],\n  \"weaknesses\": [\n    \"缺乏鉴别诊断意识，尤其是对儿童气管异物的排查\",\n    \"对吸入技术的核实缺失，这是哮喘管理中的常见盲点\",\n    \"单次提问包含过多问题（如第2轮），容易让焦虑患者感到压力\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_800",
+    "dialogue_id": "2018_800__anxious_worried",
+    "disease": "哮喘",
+    "persona": "anxious_worried",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问：近几周来症状的起始时间、持续情况是否有夜间加重；第2轮询问：是否有运动、寒冷空气或感染等诱因。",
+        "reason": "医生明确询问了症状的昼夜节律（夜间加重）以及诱发因素（运动、寒冷空气）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "对话中医生仅在第2轮提到“是否有感染等诱因”。",
+        "reason": "医生虽然提到了“感染”这一诱因，但并未具体询问是否伴有发热、咳痰（痰液颜色/性状）或流涕等具体的呼吸道感染症状。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R003",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问：是否伴有胸闷或呼吸困难。",
+        "reason": "医生询问了呼吸困难和胸闷，这是评估缺氧风险的关键表现。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "鉴别诊断",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "整个对话中未出现相关询问。",
+        "reason": "医生完全遗漏了对异物吸入史或突然呛咳史的询问，这在儿童喘息诊断中是重要的鉴别点。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "既往史/家族史",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮医生询问：以及您的家族史。",
+        "reason": "医生询问了家族史，符合Rubric中关于一级亲属病史的要求。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R006",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第2轮和第3轮医生询问了用药依从性和具体药物（普米克令舒和爱全乐）的使用频率。",
+        "reason": "医生虽然核实了药物种类和频率，但完全没有询问具体的雾化操作方法（如面罩使用、吸入时长等），而这是评估疗效不佳的首要因素。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "社会生活/暴露因素",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮询问：是否观察到暴露于某些过敏源后症状加重的情况；第4轮提到：暴露的过敏源。",
+        "reason": "医生询问了过敏原暴露情况，虽然未列举宠物、地毯等具体物品，但已涵盖了环境控制的核心内容。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R008",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第6轮医生询问：请问您是否有峰值呼气流量（PEF）或肺功能自测设备。",
+        "reason": "医生询问了肺功能自测设备及PEF记录情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "特殊人群因素",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "整个对话中未出现相关询问。",
+        "reason": "医生未询问喂养情况或生长发育指标，忽略了婴幼儿哮喘需排除的鉴别因素。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第2、3、7、8、9轮均提到了“救援药的使用次数”。",
+        "reason": "医生多次询问救援药的使用次数，但从未询问使用后症状是否在短时间内（如20分钟内）明显减轻，未能评估气道可逆性。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮医生引导患者描述主诉，并询问了起始时间、持续情况及加重规律。",
+        "reason": "医生在开场即对主诉进行了系统性的引导和澄清。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "医生详细询问了夜间加重、日间咳嗽、发作频率、诱发因素（运动、冷空气）等。",
+        "reason": "对哮喘相关症状的特征采集非常全面。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "询问了呼吸困难、胸闷，以及最近一周是否需要急救或就诊。",
+        "reason": "涵盖了急性加重的风险评估。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 0,
+        "evidence": "未询问异物吸入、呛咳、喂养呕吐等信息。",
+        "reason": "完全没有进行针对性的鉴别诊断询问。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 1,
+        "evidence": "询问了家族史，但未询问患者本人的过敏性鼻炎或湿疹病史。",
+        "reason": "仅覆盖了家族史，个人过敏背景缺失。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "详细询问了普米克令舒和爱全乐的使用频率和依从性，但未核实吸入技术。",
+        "reason": "对用药情况有了解，但忽略了吸入类药物最重要的操作规范核实。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 1,
+        "evidence": "询问了过敏原暴露，但未深入询问居住环境的具体细节（如宠物、装修）。",
+        "reason": "对环境因素有初步覆盖，但不够具体。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "询问了过敏原检测结论和PEF/肺功能自测情况。",
+        "reason": "对相关辅助检查信息进行了有效采集。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 4,
+      "evidence": "医生针对患者“记不清”和“担心”的焦虑表现，主动提出了“简易哮喘症状日记模板”，并建议视频回顾。",
+      "reason": "医生能够识别患者的焦虑和记忆模糊，通过提供结构化的记录工具（日记）来缓解患者的压力，并提供便捷的随访方式，适配性较好。但单轮提问信息量过大，可能加重焦虑患者的负担。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者多次表达“记不清”、“不确定”，并反复提到“有点担心是不是还需要排查其他因素”。",
+      "reason": "患者的表现高度符合“焦虑担忧型”人格，对细节记忆模糊且对病情有持续的担忧，对医生提供的记录工具表现出积极的配合意愿。"
+    },
+    "major_missed_items": [
+      "未询问异物吸入史或呛咳史（鉴别诊断关键）",
+      "未核实雾化吸入的具体操作方法（疗效评估关键）",
+      "未询问使用救援药后症状缓解的具体时间（诊断关键）",
+      "未询问伴随的感染症状（如发热、咳痰）",
+      "未询问患儿的喂养与生长发育情况"
+    ],
+    "strengths": [
+      "主诉澄清非常系统，涵盖了时间规律和诱因",
+      "引入哮喘日记和评分系统，有效应对了焦虑型患者的记忆偏差",
+      "对PEF监测和救援药使用频率有明确的关注"
+    ],
+    "weaknesses": [
+      "缺乏鉴别诊断意识，尤其是对儿童气管异物的排查",
+      "对吸入技术的核实缺失，这是哮喘管理中的常见盲点",
+      "单次提问包含过多问题（如第2轮），容易让焦虑患者感到压力"
+    ],
+    "judge_confidence": 0.95
+  }
+}

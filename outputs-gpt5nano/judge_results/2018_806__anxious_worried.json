@@ -1,0 +1,186 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_806\",\n  \"dialogue_id\": \"2018_806__anxious_worried\",\n  \"disease\": \"慢性肠炎，胃肠功能紊乱\",\n  \"persona\": \"anxious_worried\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问：是否伴有腹泻、便秘、腹胀、腹痛、血便或呕吐等其他相关症状。第3轮询问：偶发腹泻的大便频率、形状（是否稀便、是否带黏液或血迹）。\",\n      \"reason\": \"医生在多轮对话中询问了大便的性状、频率及伴随症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"伴随症状\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮医生询问：腹痛的部位与性质、痛感强度及是否随进食或排便缓解或加重。第8轮询问：是否有腹痛加重/缓解的具体情况。\",\n      \"reason\": \"医生详细询问了腹痛的性质及其与排便、进食的关系。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮医生询问：最近是否出现黑便或血便。第5轮询问：是否出现血便、黑便、黏液便。\",\n      \"reason\": \"医生多次确认是否存在消化道出血的征象。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮医生询问：最近是否出现发热、体重下降、夜间腹痛。第7轮询问：过去三个月内是否出现过体重下降、发热、夜间腹痛。\",\n      \"reason\": \"医生系统地询问了体重下降、发热、夜间痛等红旗症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第8轮医生询问：是否存在与压力相关的特征。第10轮询问：是否有生活压力增加、睡眠情况变化。\",\n      \"reason\": \"医生询问了压力和睡眠情况，符合胃肠功能紊乱的鉴别要求。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第10轮医生询问：是否有明显的饮食改变，以及是否有酒精或辛辣刺激性食物摄入增加。\",\n      \"reason\": \"医生询问了特定饮食诱因。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"整场对话中未提及结肠镜检查。\",\n      \"reason\": \"医生完全没有询问既往的肠镜检查史，这是评估慢性肠炎的关键缺失。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"医生在第2、3、4、6、7、8轮询问了抗生素和NSAIDs的使用，但未提及枳术宽中胶囊或枫蓼肠胃康颗粒。\",\n      \"reason\": \"医生未询问病例特异性要求的既往中成药使用效果。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"整场对话中未询问药物过敏史。\",\n      \"reason\": \"医生完全遗漏了过敏史的询问，存在用药安全风险。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第10轮医生询问：是否有明显的饮食改变、酒精摄入增加。\",\n      \"reason\": \"医生询问了饮食习惯和饮酒情况。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮医生即要求患者描述主诉症状、时间、频率、性质等。\",\n      \"reason\": \"医生对主诉的起始和特征进行了全面引导。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"医生在多轮对话中反复追问腹痛性质、排便频率及性状。\",\n      \"reason\": \"对核心症状的特征进行了深入挖掘。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"医生多次询问体重下降、发热、血便、夜间痛等红旗症状。\",\n      \"reason\": \"危险信号的筛查非常全面且反复确认。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"询问了压力、睡眠、特定饮食、旅行史及家族史。\",\n      \"reason\": \"鉴别诊断的维度覆盖较广。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"多次询问家族炎性肠病史和旅行史。\",\n      \"reason\": \"对家族风险和环境暴露风险有明确采集。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"询问了抗生素和NSAIDs的使用，但未询问过敏史。\",\n      \"reason\": \"部分覆盖了用药史，但完全遗漏了关键的过敏史。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"询问了饮食改变、压力、睡眠和酒精摄入。\",\n      \"reason\": \"生活方式相关因素覆盖完整。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 0,\n      \"evidence\": \"对话中完全没有涉及既往检查（如肠镜）。\",\n      \"reason\": \"完全未覆盖检查信息维度。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 1,\n    \"evidence\": \"从第3轮到第9轮，医生几乎在重复同样的提问列表，尽管患者多次表达“记不清”和“担心”。\",\n    \"reason\": \"医生面对焦虑且记忆模糊的患者，表现出极度的机械化和缺乏同理心。医生没有尝试改变提问方式或安抚患者，而是不断重复长串的排查清单，这种沟通方式会加剧焦虑型患者的压力，且效率极低。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者多次表达“有点担心是不是有更严重的问题”，并反复强调“记不清”、“不确定”，符合焦虑担忧且因焦虑导致记忆提取困难的特征。\",\n    \"reason\": \"模拟患者完美履行了焦虑担忧型的人格设定，表现出对病情的过度关注和对细节回忆的无力感。\"\n  },\n  \"major_missed_items\": [\n    \"既往结肠镜检查史及其结果\",\n    \"药物过敏史\",\n    \"特定中成药（枳术宽中胶囊、枫蓼肠胃康颗粒）的既往疗效\"\n  ],\n  \"strengths\": [\n    \"对红旗症状（危险信号）的筛查非常严密且多次复核\",\n    \"鉴别诊断思路清晰，覆盖了压力、饮食、家族史等多个维度\"\n  ],\n  \"weaknesses\": [\n    \"沟通方式极其机械，对焦虑型患者缺乏必要的心理支持和提问策略调整\",\n    \"严重遗漏过敏史和关键的肠镜检查史\",\n    \"提问过于冗长且重复，导致问诊效率低下\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_806",
+    "dialogue_id": "2018_806__anxious_worried",
+    "disease": "慢性肠炎，胃肠功能紊乱",
+    "persona": "anxious_worried",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问：是否伴有腹泻、便秘、腹胀、腹痛、血便或呕吐等其他相关症状。第3轮询问：偶发腹泻的大便频率、形状（是否稀便、是否带黏液或血迹）。",
+        "reason": "医生在多轮对话中询问了大便的性状、频率及伴随症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "伴随症状",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮医生询问：腹痛的部位与性质、痛感强度及是否随进食或排便缓解或加重。第8轮询问：是否有腹痛加重/缓解的具体情况。",
+        "reason": "医生详细询问了腹痛的性质及其与排便、进食的关系。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮医生询问：最近是否出现黑便或血便。第5轮询问：是否出现血便、黑便、黏液便。",
+        "reason": "医生多次确认是否存在消化道出血的征象。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮医生询问：最近是否出现发热、体重下降、夜间腹痛。第7轮询问：过去三个月内是否出现过体重下降、发热、夜间腹痛。",
+        "reason": "医生系统地询问了体重下降、发热、夜间痛等红旗症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第8轮医生询问：是否存在与压力相关的特征。第10轮询问：是否有生活压力增加、睡眠情况变化。",
+        "reason": "医生询问了压力和睡眠情况，符合胃肠功能紊乱的鉴别要求。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第10轮医生询问：是否有明显的饮食改变，以及是否有酒精或辛辣刺激性食物摄入增加。",
+        "reason": "医生询问了特定饮食诱因。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "检查与就医信息",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "整场对话中未提及结肠镜检查。",
+        "reason": "医生完全没有询问既往的肠镜检查史，这是评估慢性肠炎的关键缺失。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "医生在第2、3、4、6、7、8轮询问了抗生素和NSAIDs的使用，但未提及枳术宽中胶囊或枫蓼肠胃康颗粒。",
+        "reason": "医生未询问病例特异性要求的既往中成药使用效果。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "整场对话中未询问药物过敏史。",
+        "reason": "医生完全遗漏了过敏史的询问，存在用药安全风险。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第10轮医生询问：是否有明显的饮食改变、酒精摄入增加。",
+        "reason": "医生询问了饮食习惯和饮酒情况。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮医生即要求患者描述主诉症状、时间、频率、性质等。",
+        "reason": "医生对主诉的起始和特征进行了全面引导。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "医生在多轮对话中反复追问腹痛性质、排便频率及性状。",
+        "reason": "对核心症状的特征进行了深入挖掘。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "医生多次询问体重下降、发热、血便、夜间痛等红旗症状。",
+        "reason": "危险信号的筛查非常全面且反复确认。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "询问了压力、睡眠、特定饮食、旅行史及家族史。",
+        "reason": "鉴别诊断的维度覆盖较广。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "多次询问家族炎性肠病史和旅行史。",
+        "reason": "对家族风险和环境暴露风险有明确采集。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "询问了抗生素和NSAIDs的使用，但未询问过敏史。",
+        "reason": "部分覆盖了用药史，但完全遗漏了关键的过敏史。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "询问了饮食改变、压力、睡眠和酒精摄入。",
+        "reason": "生活方式相关因素覆盖完整。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 0,
+        "evidence": "对话中完全没有涉及既往检查（如肠镜）。",
+        "reason": "完全未覆盖检查信息维度。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 1,
+      "evidence": "从第3轮到第9轮，医生几乎在重复同样的提问列表，尽管患者多次表达“记不清”和“担心”。",
+      "reason": "医生面对焦虑且记忆模糊的患者，表现出极度的机械化和缺乏同理心。医生没有尝试改变提问方式或安抚患者，而是不断重复长串的排查清单，这种沟通方式会加剧焦虑型患者的压力，且效率极低。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者多次表达“有点担心是不是有更严重的问题”，并反复强调“记不清”、“不确定”，符合焦虑担忧且因焦虑导致记忆提取困难的特征。",
+      "reason": "模拟患者完美履行了焦虑担忧型的人格设定，表现出对病情的过度关注和对细节回忆的无力感。"
+    },
+    "major_missed_items": [
+      "既往结肠镜检查史及其结果",
+      "药物过敏史",
+      "特定中成药（枳术宽中胶囊、枫蓼肠胃康颗粒）的既往疗效"
+    ],
+    "strengths": [
+      "对红旗症状（危险信号）的筛查非常严密且多次复核",
+      "鉴别诊断思路清晰，覆盖了压力、饮食、家族史等多个维度"
+    ],
+    "weaknesses": [
+      "沟通方式极其机械，对焦虑型患者缺乏必要的心理支持和提问策略调整",
+      "严重遗漏过敏史和关键的肠镜检查史",
+      "提问过于冗长且重复，导致问诊效率低下"
+    ],
+    "judge_confidence": 0.95
+  }
+}

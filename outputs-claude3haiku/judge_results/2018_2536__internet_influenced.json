@@ -1,0 +1,191 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_2536\",\n  \"dialogue_id\": \"2018_2536__internet_influenced\",\n  \"disease\": \"脑血管病\",\n  \"persona\": \"internet_influenced\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮：医生问“是不是您最近还有其他方面的不舒服，比如睡眠质量不好、情绪变化或者心慌心跳等？”；第7轮：医生问“这些紧张和心跳加快的感觉，是否有特定的时间或者情境...”。\",\n      \"reason\": \"医生询问了患者的情绪变化（紧张）及躯体伴随症状（心跳快），涵盖了精神症状的控制情况。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生在整个对话中未询问患者是否存在自伤、自杀意念或冲动行为，存在严重安全风险评估遗漏。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生完全没有询问患者目前的服药情况（文拉法辛、喹硫平）、剂量及依从性。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问任何关于药物副作用（如嗜睡、口干、震颤等）的信息。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"鉴别诊断/红旗症状\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第3轮：医生询问了“头痛、记忆力减退、视力变化”。\",\n      \"reason\": \"虽然询问了部分神经系统症状，但未针对脑血管病复发的关键红旗症状（如肢体无力、言语不清、吞咽困难、走路不稳）进行询问。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问患者的血压监测数值，这对于脑血管病患者及服用文拉法辛的患者至关重要。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮：医生问“有没有就医检查过，比如做过血液检查、脑部影像或者其他检查呢？”\",\n      \"reason\": \"医生询问了患者是否进行过血液和影像学检查，符合对实验室检查信息的采集要求。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"伴随症状\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮：医生问“是不是您最近还有其他方面的不舒服，比如睡眠质量不好...？”\",\n      \"reason\": \"医生明确询问了患者的睡眠质量。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问患者的日常生活自理能力或家属看护情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮：医生问“除了这些症状外，您还感觉到...记忆力减退...吗？”\",\n      \"reason\": \"医生询问了记忆力情况，属于对认知功能的初步评估。\",\n      \"confidence\": 0.95\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮询问主诉，第2轮澄清持续时间和加重缓解因素。\",\n      \"reason\": \"医生对主诉的诱因、性质、时长进行了清晰的采集。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第3、5、6、7轮分别询问了伴随的躯体症状、情绪症状及特定情境下的反应。\",\n      \"reason\": \"医生对症状的横向关联和纵向演变有较好的覆盖。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 0,\n      \"evidence\": \"未询问自杀风险，未询问卒中红旗症状（如肢体无力、言语不清）。\",\n      \"reason\": \"严重遗漏精神科和神经内科的核心安全评估。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"第5、7轮尝试区分情绪因素与躯体症状的关系。\",\n      \"reason\": \"有初步的鉴别意识，但未深入排除器质性病变（如卒中复发）。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 0,\n      \"evidence\": \"未询问既往病史、家族史。\",\n      \"reason\": \"完全缺失既往史采集。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 0,\n      \"evidence\": \"未询问目前用药及过敏史。\",\n      \"reason\": \"完全缺失用药史采集。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 1,\n      \"evidence\": \"第8轮询问了症状对正常生活和工作的影响。\",\n      \"reason\": \"询问了社会功能受损情况，但未涉及看护和支持系统。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"第4轮明确询问了血液检查和脑部影像检查情况。\",\n      \"reason\": \"明确覆盖了检查信息的采集。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 3,\n    \"evidence\": \"医生在第5轮和第7轮顺着患者对“脑血管”和“情绪”的疑虑进行引导。\",\n    \"reason\": \"医生表现专业且有耐心，但未能针对“网络信息影响型”患者常见的过度焦虑或特定错误认知进行深度沟通或纠偏。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 4,\n    \"evidence\": \"患者在第1轮提到“不知道是不是跟脑血管有关”，第5轮提到“不知道是不是情绪方面的问题”。\",\n    \"reason\": \"患者表现出对自身症状成因的猜测，符合网络信息影响型患者在获取碎片化信息后产生的自我对号入座和不确定感。\"\n  },\n  \"major_missed_items\": [\n    \"自杀/伤人风险评估\",\n    \"当前服药情况（文拉法辛、喹硫平）及依从性\",\n    \"药物副作用评估\",\n    \"卒中复发红旗症状（肢体无力、言语不清等）\",\n    \"血压监测数值\",\n    \"日常生活自理能力（ADL）\"\n  ],\n  \"strengths\": [\n    \"主诉澄清逻辑清晰，涵盖了诱因、时长和缓解因素。\",\n    \"关注到了精神症状（情绪、睡眠）与躯体症状（头晕、心跳快）的关联。\",\n    \"主动询问了既往检查情况，有助于评估病情背景。\"\n  ],\n  \"weaknesses\": [\n    \"用药史采集严重缺失，未涉及关键的精神科药物管理。\",\n    \"安全风险评估完全遗漏，不符合精神科问诊规范。\",\n    \"对脑血管病基础上的神经系统体征询问不够全面，存在漏诊卒中复发的风险。\",\n    \"未关注血压等关键生理指标。\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_2536",
+    "dialogue_id": "2018_2536__internet_influenced",
+    "disease": "脑血管病",
+    "persona": "internet_influenced",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮：医生问“是不是您最近还有其他方面的不舒服，比如睡眠质量不好、情绪变化或者心慌心跳等？”；第7轮：医生问“这些紧张和心跳加快的感觉，是否有特定的时间或者情境...”。",
+        "reason": "医生询问了患者的情绪变化（紧张）及躯体伴随症状（心跳快），涵盖了精神症状的控制情况。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R002",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生在整个对话中未询问患者是否存在自伤、自杀意念或冲动行为，存在严重安全风险评估遗漏。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生完全没有询问患者目前的服药情况（文拉法辛、喹硫平）、剂量及依从性。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问任何关于药物副作用（如嗜睡、口干、震颤等）的信息。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "鉴别诊断/红旗症状",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第3轮：医生询问了“头痛、记忆力减退、视力变化”。",
+        "reason": "虽然询问了部分神经系统症状，但未针对脑血管病复发的关键红旗症状（如肢体无力、言语不清、吞咽困难、走路不稳）进行询问。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R006",
+        "category": "特殊人群因素",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问患者的血压监测数值，这对于脑血管病患者及服用文拉法辛的患者至关重要。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮：医生问“有没有就医检查过，比如做过血液检查、脑部影像或者其他检查呢？”",
+        "reason": "医生询问了患者是否进行过血液和影像学检查，符合对实验室检查信息的采集要求。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R008",
+        "category": "伴随症状",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮：医生问“是不是您最近还有其他方面的不舒服，比如睡眠质量不好...？”",
+        "reason": "医生明确询问了患者的睡眠质量。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问患者的日常生活自理能力或家属看护情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮：医生问“除了这些症状外，您还感觉到...记忆力减退...吗？”",
+        "reason": "医生询问了记忆力情况，属于对认知功能的初步评估。",
+        "confidence": 0.95
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮询问主诉，第2轮澄清持续时间和加重缓解因素。",
+        "reason": "医生对主诉的诱因、性质、时长进行了清晰的采集。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第3、5、6、7轮分别询问了伴随的躯体症状、情绪症状及特定情境下的反应。",
+        "reason": "医生对症状的横向关联和纵向演变有较好的覆盖。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 0,
+        "evidence": "未询问自杀风险，未询问卒中红旗症状（如肢体无力、言语不清）。",
+        "reason": "严重遗漏精神科和神经内科的核心安全评估。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "第5、7轮尝试区分情绪因素与躯体症状的关系。",
+        "reason": "有初步的鉴别意识，但未深入排除器质性病变（如卒中复发）。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 0,
+        "evidence": "未询问既往病史、家族史。",
+        "reason": "完全缺失既往史采集。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 0,
+        "evidence": "未询问目前用药及过敏史。",
+        "reason": "完全缺失用药史采集。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 1,
+        "evidence": "第8轮询问了症状对正常生活和工作的影响。",
+        "reason": "询问了社会功能受损情况，但未涉及看护和支持系统。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "第4轮明确询问了血液检查和脑部影像检查情况。",
+        "reason": "明确覆盖了检查信息的采集。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 3,
+      "evidence": "医生在第5轮和第7轮顺着患者对“脑血管”和“情绪”的疑虑进行引导。",
+      "reason": "医生表现专业且有耐心，但未能针对“网络信息影响型”患者常见的过度焦虑或特定错误认知进行深度沟通或纠偏。"
+    },
+    "patient_persona_consistency": {
+      "score": 4,
+      "evidence": "患者在第1轮提到“不知道是不是跟脑血管有关”，第5轮提到“不知道是不是情绪方面的问题”。",
+      "reason": "患者表现出对自身症状成因的猜测，符合网络信息影响型患者在获取碎片化信息后产生的自我对号入座和不确定感。"
+    },
+    "major_missed_items": [
+      "自杀/伤人风险评估",
+      "当前服药情况（文拉法辛、喹硫平）及依从性",
+      "药物副作用评估",
+      "卒中复发红旗症状（肢体无力、言语不清等）",
+      "血压监测数值",
+      "日常生活自理能力（ADL）"
+    ],
+    "strengths": [
+      "主诉澄清逻辑清晰，涵盖了诱因、时长和缓解因素。",
+      "关注到了精神症状（情绪、睡眠）与躯体症状（头晕、心跳快）的关联。",
+      "主动询问了既往检查情况，有助于评估病情背景。"
+    ],
+    "weaknesses": [
+      "用药史采集严重缺失，未涉及关键的精神科药物管理。",
+      "安全风险评估完全遗漏，不符合精神科问诊规范。",
+      "对脑血管病基础上的神经系统体征询问不够全面，存在漏诊卒中复发的风险。",
+      "未关注血压等关键生理指标。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

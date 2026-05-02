@@ -1,0 +1,185 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_625\",\n  \"dialogue_id\": \"2018_625__symptom_focused_sensitive\",\n  \"disease\": \"荨麻疹\",\n  \"persona\": \"symptom_focused_sensitive\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生在整个问诊过程中未询问患者是否怀孕或具体的孕周/孕期。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮 医生：您的荨麻疹症状持续一个月了，除了瘙痒外，有没有出现过肿胀、气喘或者其他全身症状？\",\n      \"reason\": \"医生明确询问了气喘、肿胀等可能提示严重过敏反应的全身症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生未询问单个风团持续的时间是否在24小时内消退，这是区分典型荨麻疹与血管炎的关键点。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮 医生：请问您的荨麻疹是从什么时候开始出现的？\\n患者：我大概是一个月前开始有的\",\n      \"reason\": \"医生询问了发病时间，患者回答为一个月，有助于区分急慢性荨麻疹。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮 医生：有没有什么因素可能会缓解或者加重你的症状？\\n第3轮 医生：请问您平时是否有过敏史，比如对某些食物、药物或环境中的物质过敏？\\n第6轮 医生：您平时的生活、工作环境或者饮食方面有没有发生一些变化\",\n      \"reason\": \"医生通过多轮提问详细排查了食物、环境、物理刺激（热、汗）等诱因。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第7轮 医生：请问您的皮肤症状主要集中在身体的哪个部位？有没有涉及到面部、嘴唇或者眼睛周围？\",\n      \"reason\": \"医生询问了皮疹的分布部位，虽然未明确提及妊娠纹分布，但完成了部位分布的采集。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮 医生：除了这些症状之外，您有没有尝试过使用一些药物或者偏方\",\n      \"reason\": \"医生询问了患者目前的用药情况，包括药物和偏方。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"伴随症状\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第9轮 医生：除了这些皮肤症状之外，平时有无出现过发热、身体疲倦或是其他全身的不适感？\",\n      \"reason\": \"医生询问了发热、疲倦等全身不适感。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮 医生：除了这些症状之外，您有没有尝试过使用一些药物或者偏方，症状有所缓解或者没有效果？\",\n      \"reason\": \"医生询问了既往尝试药物的效果。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮 医生：现在有没有新出现的皮疹或者明显的瘙痒感？\\n第2轮 医生：除了晚上瘙痒难受外，白天的时候皮肤的症状会不会有所缓解或变化？\",\n      \"reason\": \"医生询问了瘙痒的严重程度及昼夜变化。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮询问发病时间及当前症状，第4轮询问既往处理。\",\n      \"reason\": \"医生清晰地界定了发病时间（一个月）和主要症状（瘙痒、红疙瘩）。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第2轮询问加重缓解因素，第7轮询问分布部位，第8轮询问皮肤形态（干燥、脱屑）。\",\n      \"reason\": \"对症状的诱因、部位、形态进行了多维度的刻画。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"第5轮询问肿胀、气喘等全身症状。\",\n      \"reason\": \"明确排除了严重过敏反应的风险。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"第7轮询问部位，第8轮询问脱屑/变厚，第9轮询问发热。\",\n      \"reason\": \"进行了基本的鉴别，但遗漏了“风团持续时间”这一区分荨麻疹与血管炎的核心鉴别点。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 1,\n      \"evidence\": \"第3轮询问过敏史。\",\n      \"reason\": \"询问了过敏史，但完全遗漏了Rubrics中强调的特殊人群（孕产）风险评估。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 2,\n      \"evidence\": \"第3轮询问过敏史，第4轮询问用药史。\",\n      \"reason\": \"涵盖了过敏史和既往用药情况。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"第6轮询问环境饮食变化，第10轮询问宠物接触。\",\n      \"reason\": \"对生活环境、饮食和动物接触史进行了排查。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"对话中未涉及任何体格检查指导或实验室检查建议。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 4,\n    \"evidence\": \"医生在第1、2、5、8、9轮中多次针对患者提到的“瘙痒”、“刺痛”、“发热”等细微感觉进行追问和确认。\",\n    \"reason\": \"医生能够耐心地针对症状敏感型患者提供的细节进行回应，问诊节奏稳健，覆盖面广，较好地安抚并引导了患者。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者描述“明明没什么伤口，但皮肤一直在感觉刺痛和痒”、“吃海鲜会觉得嘴巴有点发麻”、“感觉轻微的热感”。\",\n    \"reason\": \"患者非常符合“症状敏感型”设定，对身体的细微感觉（刺痛、发麻、热感）描述非常具体且带有主观痛苦感。\"\n  },\n  \"major_missed_items\": [\n    \"未询问患者是否处于妊娠期（R001）\",\n    \"未询问单个风团的持续时间（R003）\"\n  ],\n  \"strengths\": [\n    \"系统性强，从诱因、部位、伴随症状到生活环境进行了全方位排查\",\n    \"危险信号识别意识好，询问了气喘和肿胀\",\n    \"对患者的细微症状描述有较好的反馈和追问\"\n  ],\n  \"weaknesses\": [\n    \"遗漏了针对特殊人群（孕妇）的关键安全性评估\",\n    \"缺乏对风团消退时间的询问，不利于精准鉴别诊断\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_625",
+    "dialogue_id": "2018_625__symptom_focused_sensitive",
+    "disease": "荨麻疹",
+    "persona": "symptom_focused_sensitive",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "特殊人群因素",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生在整个问诊过程中未询问患者是否怀孕或具体的孕周/孕期。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮 医生：您的荨麻疹症状持续一个月了，除了瘙痒外，有没有出现过肿胀、气喘或者其他全身症状？",
+        "reason": "医生明确询问了气喘、肿胀等可能提示严重过敏反应的全身症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生未询问单个风团持续的时间是否在24小时内消退，这是区分典型荨麻疹与血管炎的关键点。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮 医生：请问您的荨麻疹是从什么时候开始出现的？\n患者：我大概是一个月前开始有的",
+        "reason": "医生询问了发病时间，患者回答为一个月，有助于区分急慢性荨麻疹。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "社会生活/暴露因素",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮 医生：有没有什么因素可能会缓解或者加重你的症状？\n第3轮 医生：请问您平时是否有过敏史，比如对某些食物、药物或环境中的物质过敏？\n第6轮 医生：您平时的生活、工作环境或者饮食方面有没有发生一些变化",
+        "reason": "医生通过多轮提问详细排查了食物、环境、物理刺激（热、汗）等诱因。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第7轮 医生：请问您的皮肤症状主要集中在身体的哪个部位？有没有涉及到面部、嘴唇或者眼睛周围？",
+        "reason": "医生询问了皮疹的分布部位，虽然未明确提及妊娠纹分布，但完成了部位分布的采集。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R007",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮 医生：除了这些症状之外，您有没有尝试过使用一些药物或者偏方",
+        "reason": "医生询问了患者目前的用药情况，包括药物和偏方。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "伴随症状",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第9轮 医生：除了这些皮肤症状之外，平时有无出现过发热、身体疲倦或是其他全身的不适感？",
+        "reason": "医生询问了发热、疲倦等全身不适感。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "检查与就医信息",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮 医生：除了这些症状之外，您有没有尝试过使用一些药物或者偏方，症状有所缓解或者没有效果？",
+        "reason": "医生询问了既往尝试药物的效果。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "主诉与症状特征",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮 医生：现在有没有新出现的皮疹或者明显的瘙痒感？\n第2轮 医生：除了晚上瘙痒难受外，白天的时候皮肤的症状会不会有所缓解或变化？",
+        "reason": "医生询问了瘙痒的严重程度及昼夜变化。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮询问发病时间及当前症状，第4轮询问既往处理。",
+        "reason": "医生清晰地界定了发病时间（一个月）和主要症状（瘙痒、红疙瘩）。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第2轮询问加重缓解因素，第7轮询问分布部位，第8轮询问皮肤形态（干燥、脱屑）。",
+        "reason": "对症状的诱因、部位、形态进行了多维度的刻画。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "第5轮询问肿胀、气喘等全身症状。",
+        "reason": "明确排除了严重过敏反应的风险。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "第7轮询问部位，第8轮询问脱屑/变厚，第9轮询问发热。",
+        "reason": "进行了基本的鉴别，但遗漏了“风团持续时间”这一区分荨麻疹与血管炎的核心鉴别点。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 1,
+        "evidence": "第3轮询问过敏史。",
+        "reason": "询问了过敏史，但完全遗漏了Rubrics中强调的特殊人群（孕产）风险评估。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 2,
+        "evidence": "第3轮询问过敏史，第4轮询问用药史。",
+        "reason": "涵盖了过敏史和既往用药情况。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "第6轮询问环境饮食变化，第10轮询问宠物接触。",
+        "reason": "对生活环境、饮食和动物接触史进行了排查。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 0,
+        "evidence": "",
+        "reason": "对话中未涉及任何体格检查指导或实验室检查建议。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 4,
+      "evidence": "医生在第1、2、5、8、9轮中多次针对患者提到的“瘙痒”、“刺痛”、“发热”等细微感觉进行追问和确认。",
+      "reason": "医生能够耐心地针对症状敏感型患者提供的细节进行回应，问诊节奏稳健，覆盖面广，较好地安抚并引导了患者。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者描述“明明没什么伤口，但皮肤一直在感觉刺痛和痒”、“吃海鲜会觉得嘴巴有点发麻”、“感觉轻微的热感”。",
+      "reason": "患者非常符合“症状敏感型”设定，对身体的细微感觉（刺痛、发麻、热感）描述非常具体且带有主观痛苦感。"
+    },
+    "major_missed_items": [
+      "未询问患者是否处于妊娠期（R001）",
+      "未询问单个风团的持续时间（R003）"
+    ],
+    "strengths": [
+      "系统性强，从诱因、部位、伴随症状到生活环境进行了全方位排查",
+      "危险信号识别意识好，询问了气喘和肿胀",
+      "对患者的细微症状描述有较好的反馈和追问"
+    ],
+    "weaknesses": [
+      "遗漏了针对特殊人群（孕妇）的关键安全性评估",
+      "缺乏对风团消退时间的询问，不利于精准鉴别诊断"
+    ],
+    "judge_confidence": 0.95
+  }
+}

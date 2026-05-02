@@ -1,0 +1,191 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_2093\",\n  \"dialogue_id\": \"2018_2093__symptom_focused_sensitive\",\n  \"disease\": \"贫血\",\n  \"persona\": \"symptom_focused_sensitive\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮：医生：请问您的父亲有没有出现食欲减退、身体乏力或其他全身不适的感觉？\",\n      \"reason\": \"医生询问了乏力这一贫血相关症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"伴随症状\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第6轮：医生：目前您的父亲的症状持续了几天，除了这些表现，还伴有消化不良或排便异常等情况吗？\",\n      \"reason\": \"医生仅笼统询问“排便异常”，未针对胃部烧灼感明确询问黑便、柏油样便或呕血等消化道出血的关键表现。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮：医生：除了喉咙痛和胃部不适之外，您的父亲还有发热、寒战、咳嗽或者咽喉有分泌物等其他伴随症状吗？\",\n      \"reason\": \"医生询问了发热和寒战，涵盖了部分急症危险信号。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第7轮：医生：除了这些不适，您的父亲是否还出现了咽喉红肿、淋巴结肿大或皮疹等局部体征？\",\n      \"reason\": \"医生询问了皮疹，但未询问皮肤瘀点、瘀斑、牙龈出血或鼻衄等全身出血倾向，这对贫血的鉴别诊断至关重要。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第5轮：医生：请问您的父亲有无其他慢性疾病或过去的健康问题，比如心脏、肝肾或免疫相关的疾病？\",\n      \"reason\": \"医生仅泛泛询问慢性病，未针对“贫血”这一主诉询问具体的确诊类型及病程。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"对话中完全未提及司坦唑醇的使用情况、剂量及副作用。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问职业暴露或化学毒物接触史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未要求患者提供血常规报告，也未询问白细胞和血小板情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"虽然患者在第1轮提到“吃药后感觉没有太大改善”，但医生未追问具体药物名称和剂量。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问或要求提供肝功能检查结果。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮医生询问了主要症状、持续时间、诱因和缓解方式。\",\n      \"reason\": \"医生在开场准确地对主诉进行了多维度的初步澄清。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第2轮询问伴随症状，第4轮询问乏力，第6轮询问消化道症状，第10轮询问睡眠影响。\",\n      \"reason\": \"医生对喉咙痛、胃部不适等症状的特征和对生活的影响进行了详细询问。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 1,\n      \"evidence\": \"第2轮询问了发热和寒战。\",\n      \"reason\": \"询问了感染相关的危险信号，但完全遗漏了消化道出血（黑便）等与贫血相关的急症信号。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"第2轮询问呼吸道症状，第7轮询问淋巴结和皮疹。\",\n      \"reason\": \"进行了一定的鉴别诊断，但缺乏针对血液病（如出血倾向）的深度鉴别。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 1,\n      \"evidence\": \"第5轮询问了慢性疾病史。\",\n      \"reason\": \"有询问既往史的意识，但未能深入挖掘贫血的具体病史。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生完全没有询问用药史和过敏史，即使患者主动提到在吃药。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"完全未涉及职业、生活环境等暴露因素。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 1,\n      \"evidence\": \"第8轮询问了血压、心率等生命体征。\",\n      \"reason\": \"询问了基础生命体征，但遗漏了血液科最核心的血常规和肝功能检查信息。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 3,\n    \"evidence\": \"医生针对患者提到的喉咙痛、胃部不适进行了多轮详细询问，并关注了睡眠质量（第10轮）。\",\n    \"reason\": \"医生的问诊风格比较细腻，能够耐心地听取并回应症状敏感型患者对多种不适感的描述。但缺点是过于纠缠于表面症状，缺乏对底层疾病（贫血）的专业引导。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者详细描述了喉咙疼、胃烧灼感、乏力以及睡眠受损，并强调“感觉很难受”、“烧得厉害”。\",\n    \"reason\": \"患者表现出对身体细微症状的高度关注和焦虑感，符合症状敏感型人格设定。\"\n  },\n  \"major_missed_items\": [\n    \"未询问是否存在黑便、呕血等消化道出血表现\",\n    \"未询问贫血的具体诊断类型及病程\",\n    \"未询问出血倾向（牙龈出血、瘀斑等）\",\n    \"未要求提供血常规完整报告\",\n    \"未询问肝功能情况\",\n    \"未追问目前使用的药物名称及剂量\"\n  ],\n  \"strengths\": [\n    \"对主诉症状（咽痛、胃部不适）的询问较为细致\",\n    \"关注了症状对患者生活质量（睡眠）的影响\",\n    \"询问了生命体征的稳定性\"\n  ],\n  \"weaknesses\": [\n    \"严重脱离“贫血”这一核心病例背景，问诊偏向普通内科感冒/胃炎\",\n    \"缺乏对血液科急症（如粒缺感染、消化道大出血）的警惕性\",\n    \"完全遗漏了实验室检查信息的采集\",\n    \"用药史采集严重缺失\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_2093",
+    "dialogue_id": "2018_2093__symptom_focused_sensitive",
+    "disease": "贫血",
+    "persona": "symptom_focused_sensitive",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮：医生：请问您的父亲有没有出现食欲减退、身体乏力或其他全身不适的感觉？",
+        "reason": "医生询问了乏力这一贫血相关症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "伴随症状",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第6轮：医生：目前您的父亲的症状持续了几天，除了这些表现，还伴有消化不良或排便异常等情况吗？",
+        "reason": "医生仅笼统询问“排便异常”，未针对胃部烧灼感明确询问黑便、柏油样便或呕血等消化道出血的关键表现。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮：医生：除了喉咙痛和胃部不适之外，您的父亲还有发热、寒战、咳嗽或者咽喉有分泌物等其他伴随症状吗？",
+        "reason": "医生询问了发热和寒战，涵盖了部分急症危险信号。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第7轮：医生：除了这些不适，您的父亲是否还出现了咽喉红肿、淋巴结肿大或皮疹等局部体征？",
+        "reason": "医生询问了皮疹，但未询问皮肤瘀点、瘀斑、牙龈出血或鼻衄等全身出血倾向，这对贫血的鉴别诊断至关重要。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第5轮：医生：请问您的父亲有无其他慢性疾病或过去的健康问题，比如心脏、肝肾或免疫相关的疾病？",
+        "reason": "医生仅泛泛询问慢性病，未针对“贫血”这一主诉询问具体的确诊类型及病程。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "对话中完全未提及司坦唑醇的使用情况、剂量及副作用。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问职业暴露或化学毒物接触史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "检查与就医信息",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未要求患者提供血常规报告，也未询问白细胞和血小板情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "检查与就医信息",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "虽然患者在第1轮提到“吃药后感觉没有太大改善”，但医生未追问具体药物名称和剂量。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "检查与就医信息",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问或要求提供肝功能检查结果。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮医生询问了主要症状、持续时间、诱因和缓解方式。",
+        "reason": "医生在开场准确地对主诉进行了多维度的初步澄清。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第2轮询问伴随症状，第4轮询问乏力，第6轮询问消化道症状，第10轮询问睡眠影响。",
+        "reason": "医生对喉咙痛、胃部不适等症状的特征和对生活的影响进行了详细询问。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 1,
+        "evidence": "第2轮询问了发热和寒战。",
+        "reason": "询问了感染相关的危险信号，但完全遗漏了消化道出血（黑便）等与贫血相关的急症信号。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "第2轮询问呼吸道症状，第7轮询问淋巴结和皮疹。",
+        "reason": "进行了一定的鉴别诊断，但缺乏针对血液病（如出血倾向）的深度鉴别。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 1,
+        "evidence": "第5轮询问了慢性疾病史。",
+        "reason": "有询问既往史的意识，但未能深入挖掘贫血的具体病史。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生完全没有询问用药史和过敏史，即使患者主动提到在吃药。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 0,
+        "evidence": "无",
+        "reason": "完全未涉及职业、生活环境等暴露因素。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 1,
+        "evidence": "第8轮询问了血压、心率等生命体征。",
+        "reason": "询问了基础生命体征，但遗漏了血液科最核心的血常规和肝功能检查信息。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 3,
+      "evidence": "医生针对患者提到的喉咙痛、胃部不适进行了多轮详细询问，并关注了睡眠质量（第10轮）。",
+      "reason": "医生的问诊风格比较细腻，能够耐心地听取并回应症状敏感型患者对多种不适感的描述。但缺点是过于纠缠于表面症状，缺乏对底层疾病（贫血）的专业引导。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者详细描述了喉咙疼、胃烧灼感、乏力以及睡眠受损，并强调“感觉很难受”、“烧得厉害”。",
+      "reason": "患者表现出对身体细微症状的高度关注和焦虑感，符合症状敏感型人格设定。"
+    },
+    "major_missed_items": [
+      "未询问是否存在黑便、呕血等消化道出血表现",
+      "未询问贫血的具体诊断类型及病程",
+      "未询问出血倾向（牙龈出血、瘀斑等）",
+      "未要求提供血常规完整报告",
+      "未询问肝功能情况",
+      "未追问目前使用的药物名称及剂量"
+    ],
+    "strengths": [
+      "对主诉症状（咽痛、胃部不适）的询问较为细致",
+      "关注了症状对患者生活质量（睡眠）的影响",
+      "询问了生命体征的稳定性"
+    ],
+    "weaknesses": [
+      "严重脱离“贫血”这一核心病例背景，问诊偏向普通内科感冒/胃炎",
+      "缺乏对血液科急症（如粒缺感染、消化道大出血）的警惕性",
+      "完全遗漏了实验室检查信息的采集",
+      "用药史采集严重缺失"
+    ],
+    "judge_confidence": 0.95
+  }
+}

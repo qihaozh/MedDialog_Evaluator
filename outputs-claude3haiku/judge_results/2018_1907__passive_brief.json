@@ -1,0 +1,187 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_1907\",\n  \"dialogue_id\": \"2018_1907__passive_brief\",\n  \"disease\": \"发热：急性呼吸道感染，流感?\",\n  \"persona\": \"passive_brief\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮 医生：您好，请问您的主要不适症状是什么？什么时候开始出现的？ 患者：主要是发烧，开始大概两天前。\",\n      \"reason\": \"医生明确询问了发热开始的时间。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮 医生：发烧的情况现在还在持续吗？体温大概是多少？ 患者：还在发烧，大概39℃左右。\",\n      \"reason\": \"医生询问了具体的体温数值。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮 医生：除了发烧，还有其他不适感觉，比如咳嗽、喉咙痛或者流涕吗？\",\n      \"reason\": \"医生全面询问了呼吸道相关伴随症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮 医生：除了咳嗽和发烧，还有其他伴随的不适，比如胸闷、乏力或是头痛吗？\",\n      \"reason\": \"医生询问了乏力、头痛等全身中毒症状，虽然未提及肌肉酸痛，但已覆盖核心内容。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮 医生：除了咳嗽和发烧，还有其他伴随的不适，比如胸闷、乏力或是头痛吗？\",\n      \"reason\": \"医生询问了胸闷，这属于排除重症肺炎或并发症的危险信号询问。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"对话中完全没有涉及用药史的询问。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问过敏史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第8轮 医生：请问您近期有没有接触过感冒或流感的人，或者到过人员密集的地方？\",\n      \"reason\": \"医生明确询问了流行病学接触史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问任何既往病史（如哮喘、溃疡、肝肾功能等）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问本次发病后是否进行过相关实验室检查。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮询问症状和时间，第2轮确认持续情况。\",\n      \"reason\": \"医生在开篇即明确了主诉及其时间维度。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"询问了体温数值、咳嗽性质（干咳/带痰）、头痛部位及性质。\",\n      \"reason\": \"对主要症状的细节进行了深入挖掘。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 1,\n      \"evidence\": \"询问了胸闷。\",\n      \"reason\": \"覆盖了胸闷，但未涉及呼吸困难、意识状态等更严重的信号。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"询问了呼吸道症状、全身症状（头痛、乏力）以及消化道症状（恶心呕吐腹泻）。\",\n      \"reason\": \"通过多系统症状询问进行了较好的鉴别诊断。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"完全遗漏了既往病史的采集。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"完全遗漏了用药史和过敏史。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"第8轮询问了接触史和公共场所暴露史。\",\n      \"reason\": \"流行病学史采集完整。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"未询问已有的检查结果。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"医生针对患者简短的回答，采用了结构化的封闭式提问（如第4轮问干咳还是带痰，第6轮问头痛部位），有效引导了信息采集。\",\n    \"reason\": \"医生非常适配被动简短型患者，通过具体的追问获取了详尽的临床信息。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者回答非常简练，基本不主动提供额外信息，完全符合“被动简短型”设定。\",\n    \"reason\": \"患者表现与人格设定高度一致。\"\n  },\n  \"major_missed_items\": [\n    \"既往病史（哮喘、消化道溃疡、肝肾功能等）\",\n    \"药物过敏史\",\n    \"近期用药情况\",\n    \"已进行的实验室检查结果\"\n  ],\n  \"strengths\": [\n    \"症状挖掘深入，对咳嗽和头痛的特征进行了细化询问。\",\n    \"鉴别诊断意识强，覆盖了呼吸、消化及全身症状。\",\n    \"流行病学史询问及时且明确。\"\n  ],\n  \"weaknesses\": [\n    \"严重缺乏对患者背景安全信息的采集（既往史、过敏史）。\",\n    \"未了解患者就诊前的处理情况（用药及检查）。\"\n  ],\n  \"judge_confidence\": 1.0\n}",
+  "parsed": {
+    "case_id": "2018_1907",
+    "dialogue_id": "2018_1907__passive_brief",
+    "disease": "发热：急性呼吸道感染，流感?",
+    "persona": "passive_brief",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮 医生：您好，请问您的主要不适症状是什么？什么时候开始出现的？ 患者：主要是发烧，开始大概两天前。",
+        "reason": "医生明确询问了发热开始的时间。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮 医生：发烧的情况现在还在持续吗？体温大概是多少？ 患者：还在发烧，大概39℃左右。",
+        "reason": "医生询问了具体的体温数值。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮 医生：除了发烧，还有其他不适感觉，比如咳嗽、喉咙痛或者流涕吗？",
+        "reason": "医生全面询问了呼吸道相关伴随症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮 医生：除了咳嗽和发烧，还有其他伴随的不适，比如胸闷、乏力或是头痛吗？",
+        "reason": "医生询问了乏力、头痛等全身中毒症状，虽然未提及肌肉酸痛，但已覆盖核心内容。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R005",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮 医生：除了咳嗽和发烧，还有其他伴随的不适，比如胸闷、乏力或是头痛吗？",
+        "reason": "医生询问了胸闷，这属于排除重症肺炎或并发症的危险信号询问。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R006",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "对话中完全没有涉及用药史的询问。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问过敏史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "社会生活/暴露因素",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第8轮 医生：请问您近期有没有接触过感冒或流感的人，或者到过人员密集的地方？",
+        "reason": "医生明确询问了流行病学接触史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "既往史/家族史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问任何既往病史（如哮喘、溃疡、肝肾功能等）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "检查与就医信息",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问本次发病后是否进行过相关实验室检查。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮询问症状和时间，第2轮确认持续情况。",
+        "reason": "医生在开篇即明确了主诉及其时间维度。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "询问了体温数值、咳嗽性质（干咳/带痰）、头痛部位及性质。",
+        "reason": "对主要症状的细节进行了深入挖掘。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 1,
+        "evidence": "询问了胸闷。",
+        "reason": "覆盖了胸闷，但未涉及呼吸困难、意识状态等更严重的信号。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "询问了呼吸道症状、全身症状（头痛、乏力）以及消化道症状（恶心呕吐腹泻）。",
+        "reason": "通过多系统症状询问进行了较好的鉴别诊断。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 0,
+        "evidence": "无",
+        "reason": "完全遗漏了既往病史的采集。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 0,
+        "evidence": "无",
+        "reason": "完全遗漏了用药史和过敏史。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "第8轮询问了接触史和公共场所暴露史。",
+        "reason": "流行病学史采集完整。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 0,
+        "evidence": "无",
+        "reason": "未询问已有的检查结果。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "医生针对患者简短的回答，采用了结构化的封闭式提问（如第4轮问干咳还是带痰，第6轮问头痛部位），有效引导了信息采集。",
+      "reason": "医生非常适配被动简短型患者，通过具体的追问获取了详尽的临床信息。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者回答非常简练，基本不主动提供额外信息，完全符合“被动简短型”设定。",
+      "reason": "患者表现与人格设定高度一致。"
+    },
+    "major_missed_items": [
+      "既往病史（哮喘、消化道溃疡、肝肾功能等）",
+      "药物过敏史",
+      "近期用药情况",
+      "已进行的实验室检查结果"
+    ],
+    "strengths": [
+      "症状挖掘深入，对咳嗽和头痛的特征进行了细化询问。",
+      "鉴别诊断意识强，覆盖了呼吸、消化及全身症状。",
+      "流行病学史询问及时且明确。"
+    ],
+    "weaknesses": [
+      "严重缺乏对患者背景安全信息的采集（既往史、过敏史）。",
+      "未了解患者就诊前的处理情况（用药及检查）。"
+    ],
+    "judge_confidence": 1.0
+  }
+}

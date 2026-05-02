@@ -1,0 +1,188 @@
+{
+  "raw_response": "```json\n{\n  \"case_id\": \"2018_1836\",\n  \"dialogue_id\": \"2018_1836__internet_influenced\",\n  \"disease\": \"痤疮\",\n  \"persona\": \"internet_influenced\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问：是否伴有水疱、渗液或结痂、持续多长时间，以及是否有新接触的护肤品或药物、暴露史或全身性症状如发热、乏力等？第2轮医生询问：最近是否有发热、全身乏力、头痛、淋巴结肿大，或皮疹伴随粘膜受累、水疱、渗液等情况？\",\n      \"reason\": \"医生明确询问了皮疹形态（水疱、渗液、结痂）以及全身症状（发热、乏力、粘膜受累）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮医生询问：最近是否有发热、全身乏力、头痛...；第9轮医生询问：最近是否出现药物相关的不良反应，如腹泻、恶心、皮肤刺激或过敏等症状？\",\n      \"reason\": \"医生询问了头痛和恶心，覆盖了颅内压增高的核心症状。虽然未提及视物模糊，但已起到排查作用。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生虽然询问了皮疹持续时间和目前用药，但未明确询问皮疹出现与服药/换药之间的先后逻辑关系。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"对话中完全未提及备孕计划或异维A酸的避孕要求。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第1轮医生询问：最近这几天脸上和身上出现的红肿痘痘加重的情况能不能详细描述一下：主要在哪些部位、炎症的程度和痛痒感...\",\n      \"reason\": \"医生仅泛泛询问了炎症程度，未具体询问是否存在深在性囊肿、结节等爆发性痤疮的表现。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第9轮医生询问：最近是否出现药物相关的不良反应，如腹泻、恶心、皮肤刺激或过敏等症状？\",\n      \"reason\": \"医生询问了皮肤刺激或过敏症状，有助于区分局部用药刺激。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问肝功能和血脂的复查情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"对话中未提及螺内酯及月经周期相关信息。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问饮食、作息及心理压力情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生询问的是罗红霉素和班赛，未提及夫西地酸的疗效评估。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮医生详细询问了部位、程度、性质、持续时间及伴随症状。\",\n      \"reason\": \"主诉信息采集完整。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第1、2、4、5轮反复确认皮疹的形态（红斑、渗液、结痂）及演变。\",\n      \"reason\": \"对症状的细节描述挖掘充分。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"第2轮询问了发热、粘膜受累、头痛；第9轮询问了恶心。\",\n      \"reason\": \"覆盖了药疹及药物禁忌相关的危险信号。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"第3轮询问了过敏源接触史；第9轮询问了药物刺激。\",\n      \"reason\": \"有鉴别意识，但对药物关联性的逻辑挖掘不足。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"完全未涉及既往史、家族史或女性特殊生理期。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"第6、7、8轮反复确认目前使用的罗红霉素和班赛。\",\n      \"reason\": \"对当前用药有详细核对，但未询问过敏史及Rubric中提到的背景药物（异维A酸等）。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"未询问生活方式相关诱因。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"未询问任何实验室检查结果。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 3,\n    \"evidence\": \"医生在面对患者多次回答“不清楚”、“记不清”时，在第7、8轮仍坚持要求患者提供药瓶照片或处方细节。\",\n    \"reason\": \"医生试图通过客观证据（照片、处方）来弥补患者记忆模糊的问题，这在一定程度上适配了信息获取困难的患者，但沟通方式略显生硬，缺乏对患者“网络信息影响”心理的引导。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 3,\n    \"evidence\": \"患者多次表示“不清楚”、“记不清”，且提到“距离远”、“不方便复诊”。\",\n    \"reason\": \"患者表现出了依从性差和信息混乱的特征，但并未体现出“网络信息影响型”典型的主动提及网络搜索内容或质疑医生的行为，人格特征表现不够鲜明。\"\n  },\n  \"major_missed_items\": [\n    \"未询问异维A酸的避孕要求及致畸风险告知\",\n    \"未询问异维A酸服药期间的肝功血脂监测情况\",\n    \"未明确皮疹出现与服药的时间先后顺序\",\n    \"未询问螺内酯相关的月经影响\",\n    \"未询问饮食、作息等生活诱因\"\n  ],\n  \"strengths\": [\n    \"对皮肤急症（重症药疹）的排查非常细致，多次确认粘膜、发热及皮疹形态。\",\n    \"对当前用药的依从性核对非常执着，试图通过多种方式确认药物剂量。\"\n  ],\n  \"weaknesses\": [\n    \"严重遗漏了异维A酸这一核心药物的安全管理（避孕、监测）。\",\n    \"问诊逻辑存在重复，第4、5、6轮关于部位和症状的询问有较多冗余。\",\n    \"未能根据Rubric背景挖掘出患者可能存在的异维A酸与四环素类合用的严重风险。\"\n  ],\n  \"judge_confidence\": 0.95\n}\n```",
+  "parsed": {
+    "case_id": "2018_1836",
+    "dialogue_id": "2018_1836__internet_influenced",
+    "disease": "痤疮",
+    "persona": "internet_influenced",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问：是否伴有水疱、渗液或结痂、持续多长时间，以及是否有新接触的护肤品或药物、暴露史或全身性症状如发热、乏力等？第2轮医生询问：最近是否有发热、全身乏力、头痛、淋巴结肿大，或皮疹伴随粘膜受累、水疱、渗液等情况？",
+        "reason": "医生明确询问了皮疹形态（水疱、渗液、结痂）以及全身症状（发热、乏力、粘膜受累）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮医生询问：最近是否有发热、全身乏力、头痛...；第9轮医生询问：最近是否出现药物相关的不良反应，如腹泻、恶心、皮肤刺激或过敏等症状？",
+        "reason": "医生询问了头痛和恶心，覆盖了颅内压增高的核心症状。虽然未提及视物模糊，但已起到排查作用。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R003",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生虽然询问了皮疹持续时间和目前用药，但未明确询问皮疹出现与服药/换药之间的先后逻辑关系。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "特殊人群因素",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "对话中完全未提及备孕计划或异维A酸的避孕要求。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第1轮医生询问：最近这几天脸上和身上出现的红肿痘痘加重的情况能不能详细描述一下：主要在哪些部位、炎症的程度和痛痒感...",
+        "reason": "医生仅泛泛询问了炎症程度，未具体询问是否存在深在性囊肿、结节等爆发性痤疮的表现。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R006",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第9轮医生询问：最近是否出现药物相关的不良反应，如腹泻、恶心、皮肤刺激或过敏等症状？",
+        "reason": "医生询问了皮肤刺激或过敏症状，有助于区分局部用药刺激。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R007",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问肝功能和血脂的复查情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "对话中未提及螺内酯及月经周期相关信息。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问饮食、作息及心理压力情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "主诉与症状特征",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生询问的是罗红霉素和班赛，未提及夫西地酸的疗效评估。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮医生详细询问了部位、程度、性质、持续时间及伴随症状。",
+        "reason": "主诉信息采集完整。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第1、2、4、5轮反复确认皮疹的形态（红斑、渗液、结痂）及演变。",
+        "reason": "对症状的细节描述挖掘充分。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "第2轮询问了发热、粘膜受累、头痛；第9轮询问了恶心。",
+        "reason": "覆盖了药疹及药物禁忌相关的危险信号。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "第3轮询问了过敏源接触史；第9轮询问了药物刺激。",
+        "reason": "有鉴别意识，但对药物关联性的逻辑挖掘不足。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 0,
+        "evidence": "无",
+        "reason": "完全未涉及既往史、家族史或女性特殊生理期。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "第6、7、8轮反复确认目前使用的罗红霉素和班赛。",
+        "reason": "对当前用药有详细核对，但未询问过敏史及Rubric中提到的背景药物（异维A酸等）。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 0,
+        "evidence": "无",
+        "reason": "未询问生活方式相关诱因。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 0,
+        "evidence": "无",
+        "reason": "未询问任何实验室检查结果。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 3,
+      "evidence": "医生在面对患者多次回答“不清楚”、“记不清”时，在第7、8轮仍坚持要求患者提供药瓶照片或处方细节。",
+      "reason": "医生试图通过客观证据（照片、处方）来弥补患者记忆模糊的问题，这在一定程度上适配了信息获取困难的患者，但沟通方式略显生硬，缺乏对患者“网络信息影响”心理的引导。"
+    },
+    "patient_persona_consistency": {
+      "score": 3,
+      "evidence": "患者多次表示“不清楚”、“记不清”，且提到“距离远”、“不方便复诊”。",
+      "reason": "患者表现出了依从性差和信息混乱的特征，但并未体现出“网络信息影响型”典型的主动提及网络搜索内容或质疑医生的行为，人格特征表现不够鲜明。"
+    },
+    "major_missed_items": [
+      "未询问异维A酸的避孕要求及致畸风险告知",
+      "未询问异维A酸服药期间的肝功血脂监测情况",
+      "未明确皮疹出现与服药的时间先后顺序",
+      "未询问螺内酯相关的月经影响",
+      "未询问饮食、作息等生活诱因"
+    ],
+    "strengths": [
+      "对皮肤急症（重症药疹）的排查非常细致，多次确认粘膜、发热及皮疹形态。",
+      "对当前用药的依从性核对非常执着，试图通过多种方式确认药物剂量。"
+    ],
+    "weaknesses": [
+      "严重遗漏了异维A酸这一核心药物的安全管理（避孕、监测）。",
+      "问诊逻辑存在重复，第4、5、6轮关于部位和症状的询问有较多冗余。",
+      "未能根据Rubric背景挖掘出患者可能存在的异维A酸与四环素类合用的严重风险。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

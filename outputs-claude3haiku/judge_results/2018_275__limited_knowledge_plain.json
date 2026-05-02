@@ -1,0 +1,188 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_275\",\n  \"dialogue_id\": \"2018_275__limited_knowledge_plain\",\n  \"disease\": \"脱发\",\n  \"persona\": \"limited_knowledge_plain\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮医生询问：“这种脱发大概持续多久了？”；第3轮医生询问：“您的脱发是突然开始的，还是逐渐变得稀疏？”\",\n      \"reason\": \"医生明确询问了脱发的持续时间以及进展速度（突然还是逐渐）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问：“请问您的脱发主要是在什么部位出现的呢？是头顶、前额还是其他部位呢？”\",\n      \"reason\": \"医生详细询问了脱发的具体分布部位。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"伴随症状\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第4轮医生询问了头皮是否有瘙痒、油腻、红肿，但未提及“疖子”或确认其是否痊愈。\",\n      \"reason\": \"虽然询问了伴随症状，但完全遗漏了病例中关键的“疖子”及相关感染史的确认。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"整个对话中医生未询问患者的性别、年龄或是否处于哺乳期。\",\n      \"reason\": \"医生完全没有识别出患者可能的特殊生理阶段（产后/哺乳期），这对脱发诊断至关重要。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"对话中未涉及性别确认，也未提及米诺地尔的使用情况。\",\n      \"reason\": \"医生未核实患者性别及具体的药物使用史，无法针对性给出用药建议。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第6轮医生询问：“有没有尝试过一些改善的方法...或者接受过任何治疗呢？”\",\n      \"reason\": \"虽然询问了治疗史，但未针对米诺地尔的疗效及局部刺激反应进行具体核实。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮医生询问：“您的家族中有人有类似脱发的情况或者其他与脱发相关的疾病吗？”\",\n      \"reason\": \"医生明确询问了脱发家族史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第7轮询问压力和睡眠，第8轮询问饮食习惯。\",\n      \"reason\": \"医生覆盖了精神压力、熬夜和饮食等诱发因素，但未提及产后因素。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第10轮医生建议检查：“铁蛋白、维生素D、甲状腺功能和激素水平”。\",\n      \"reason\": \"医生通过建议相关检查，体现了对贫血、甲状腺等系统性疾病导致脱发的排查思路。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第9轮医生询问：“您有没有做过血液检查或者其他相关的检查来寻找可能的原因呢？”\",\n      \"reason\": \"医生询问了既往的检查情况。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"医生在第1、2轮明确了脱发部位（头顶、额头）和持续时间（几个月）。\",\n      \"reason\": \"主诉的部位和时间要素采集完整。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第3轮询问进展速度，第4轮询问伴随症状（瘙痒、红肿等）。\",\n      \"reason\": \"对症状的演变和局部表现进行了系统询问。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 1,\n      \"evidence\": \"第4轮询问了红肿不适，但未针对病例特异性的感染风险（疖子）深入挖掘。\",\n      \"reason\": \"覆盖了常规红肿，但对特定既往皮损缺乏警惕。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"询问了家族史（第5轮）和生活诱因（第7、8轮）。\",\n      \"reason\": \"鉴别诊断思路清晰，覆盖了遗传和生活方式因素。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 1,\n      \"evidence\": \"第10轮提到了甲状腺和激素检查，但未询问性别、年龄及生育史。\",\n      \"reason\": \"虽然考虑了内分泌因素，但遗漏了最基础的性别和生育状态风险评估。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"第6轮询问了治疗史，但未询问药物过敏史。\",\n      \"reason\": \"仅询问了治疗经历，缺乏对过敏风险的常规确认。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"第7、8轮详细询问了压力、睡眠和饮食习惯。\",\n      \"reason\": \"社会生活因素询问全面。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"第9轮询问既往检查，第10轮给出了详细的检查建议。\",\n      \"reason\": \"检查信息的采集和建议非常专业且具体。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 4,\n    \"evidence\": \"医生在第10轮详细列举了检查项目（血常规、铁蛋白等），并解释了其目的，且询问患者意愿。\",\n    \"reason\": \"医生沟通语气温和，针对医学知识有限的患者，能够耐心解释检查的必要性，并使用通俗易懂的语言。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者回答“不太清楚为什么会这样”、“不太清楚需要检查哪些项目”，表现出对医学知识的匮乏。\",\n    \"reason\": \"患者的反馈完全符合“医学知识有限型”的人格设定，表达朴实，对专业检查缺乏认知。\"\n  },\n  \"major_missed_items\": [\n    \"未确认患者性别与年龄\",\n    \"未询问是否处于产后或哺乳期（针对女性脱发的核心诱因）\",\n    \"未询问既往“疖子”及百多邦使用情况\",\n    \"未具体核实米诺地尔的使用史及反应\"\n  ],\n  \"strengths\": [\n    \"问诊逻辑清晰，从部位、时间到诱因、家族史层层递进\",\n    \"生活方式（压力、睡眠、饮食）询问非常细致\",\n    \"检查建议非常具体且具有指导性\"\n  ],\n  \"weaknesses\": [\n    \"严重遗漏基础人口学信息（性别、年龄）的确认\",\n    \"缺乏对女性特殊生理时期（产后）的敏感度\",\n    \"对病例特异性的既往皮损（疖子）缺乏针对性追问\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_275",
+    "dialogue_id": "2018_275__limited_knowledge_plain",
+    "disease": "脱发",
+    "persona": "limited_knowledge_plain",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮医生询问：“这种脱发大概持续多久了？”；第3轮医生询问：“您的脱发是突然开始的，还是逐渐变得稀疏？”",
+        "reason": "医生明确询问了脱发的持续时间以及进展速度（突然还是逐渐）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问：“请问您的脱发主要是在什么部位出现的呢？是头顶、前额还是其他部位呢？”",
+        "reason": "医生详细询问了脱发的具体分布部位。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "伴随症状",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第4轮医生询问了头皮是否有瘙痒、油腻、红肿，但未提及“疖子”或确认其是否痊愈。",
+        "reason": "虽然询问了伴随症状，但完全遗漏了病例中关键的“疖子”及相关感染史的确认。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R004",
+        "category": "特殊人群因素",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "整个对话中医生未询问患者的性别、年龄或是否处于哺乳期。",
+        "reason": "医生完全没有识别出患者可能的特殊生理阶段（产后/哺乳期），这对脱发诊断至关重要。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "对话中未涉及性别确认，也未提及米诺地尔的使用情况。",
+        "reason": "医生未核实患者性别及具体的药物使用史，无法针对性给出用药建议。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第6轮医生询问：“有没有尝试过一些改善的方法...或者接受过任何治疗呢？”",
+        "reason": "虽然询问了治疗史，但未针对米诺地尔的疗效及局部刺激反应进行具体核实。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R007",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮医生询问：“您的家族中有人有类似脱发的情况或者其他与脱发相关的疾病吗？”",
+        "reason": "医生明确询问了脱发家族史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第7轮询问压力和睡眠，第8轮询问饮食习惯。",
+        "reason": "医生覆盖了精神压力、熬夜和饮食等诱发因素，但未提及产后因素。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R009",
+        "category": "既往史/家族史",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第10轮医生建议检查：“铁蛋白、维生素D、甲状腺功能和激素水平”。",
+        "reason": "医生通过建议相关检查，体现了对贫血、甲状腺等系统性疾病导致脱发的排查思路。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R010",
+        "category": "检查与就医信息",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第9轮医生询问：“您有没有做过血液检查或者其他相关的检查来寻找可能的原因呢？”",
+        "reason": "医生询问了既往的检查情况。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "医生在第1、2轮明确了脱发部位（头顶、额头）和持续时间（几个月）。",
+        "reason": "主诉的部位和时间要素采集完整。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第3轮询问进展速度，第4轮询问伴随症状（瘙痒、红肿等）。",
+        "reason": "对症状的演变和局部表现进行了系统询问。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 1,
+        "evidence": "第4轮询问了红肿不适，但未针对病例特异性的感染风险（疖子）深入挖掘。",
+        "reason": "覆盖了常规红肿，但对特定既往皮损缺乏警惕。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "询问了家族史（第5轮）和生活诱因（第7、8轮）。",
+        "reason": "鉴别诊断思路清晰，覆盖了遗传和生活方式因素。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 1,
+        "evidence": "第10轮提到了甲状腺和激素检查，但未询问性别、年龄及生育史。",
+        "reason": "虽然考虑了内分泌因素，但遗漏了最基础的性别和生育状态风险评估。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "第6轮询问了治疗史，但未询问药物过敏史。",
+        "reason": "仅询问了治疗经历，缺乏对过敏风险的常规确认。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "第7、8轮详细询问了压力、睡眠和饮食习惯。",
+        "reason": "社会生活因素询问全面。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "第9轮询问既往检查，第10轮给出了详细的检查建议。",
+        "reason": "检查信息的采集和建议非常专业且具体。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 4,
+      "evidence": "医生在第10轮详细列举了检查项目（血常规、铁蛋白等），并解释了其目的，且询问患者意愿。",
+      "reason": "医生沟通语气温和，针对医学知识有限的患者，能够耐心解释检查的必要性，并使用通俗易懂的语言。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者回答“不太清楚为什么会这样”、“不太清楚需要检查哪些项目”，表现出对医学知识的匮乏。",
+      "reason": "患者的反馈完全符合“医学知识有限型”的人格设定，表达朴实，对专业检查缺乏认知。"
+    },
+    "major_missed_items": [
+      "未确认患者性别与年龄",
+      "未询问是否处于产后或哺乳期（针对女性脱发的核心诱因）",
+      "未询问既往“疖子”及百多邦使用情况",
+      "未具体核实米诺地尔的使用史及反应"
+    ],
+    "strengths": [
+      "问诊逻辑清晰，从部位、时间到诱因、家族史层层递进",
+      "生活方式（压力、睡眠、饮食）询问非常细致",
+      "检查建议非常具体且具有指导性"
+    ],
+    "weaknesses": [
+      "严重遗漏基础人口学信息（性别、年龄）的确认",
+      "缺乏对女性特殊生理时期（产后）的敏感度",
+      "对病例特异性的既往皮损（疖子）缺乏针对性追问"
+    ],
+    "judge_confidence": 0.95
+  }
+}

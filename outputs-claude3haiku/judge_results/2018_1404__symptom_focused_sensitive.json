@@ -1,0 +1,191 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_1404\",\n  \"dialogue_id\": \"2018_1404__symptom_focused_sensitive\",\n  \"disease\": \"肋间神经痛\",\n  \"persona\": \"symptom_focused_sensitive\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问起病时间和描述，第2轮询问具体部位。患者回答“一周前开始”、“刺痛，像针扎一样”、“左边胸口的中间偏下的区域”。\",\n      \"reason\": \"医生明确询问了起病时间、疼痛性质和具体部位。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"伴随症状\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"对话中未提及皮疹、水疱或红斑。第5轮医生仅泛泛询问“不寻常的身体反应”。\",\n      \"reason\": \"医生未针对肋间神经痛最常见的病因（带状疱疹）询问皮肤表现。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮医生询问：“是否还伴有其他症状，比如呼吸困难、胸闷、出汗或是放射到背部、肩膀或手臂的麻木感？”\",\n      \"reason\": \"医生全面排查了心肺急症相关的危险信号。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"对话中未询问疼痛是否随呼吸、咳嗽或体位变动加重。\",\n      \"reason\": \"医生遗漏了肋间神经痛重要的诱发/加重因素问诊。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第6轮医生询问了“类似的胸口不适或相关的神经痛史”，但未询问外伤、手术或脊柱病史。\",\n      \"reason\": \"未针对继发性肋间神经痛的常见病因（外伤、手术、脊柱病变）进行溯源。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第4轮患者提到“不知道是不是因为我用了药”，但医生在后续问诊中未追问具体药物名称、剂量及效果。\",\n      \"reason\": \"医生忽略了患者主动提供的用药线索，未进行深入评估。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"对话中完全没有涉及影像学检查或心电图的相关问诊。\",\n      \"reason\": \"医生未了解患者是否已进行过相关辅助检查。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第7轮询问生活习惯、压力、接触物；第10轮询问饮食、运动、睡眠变化。\",\n      \"reason\": \"医生较全面地评估了患者的生活状态和潜在诱因。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第3轮询问了麻木感，但未询问触觉过敏（如衣服摩擦痛）或蚁行感。\",\n      \"reason\": \"对神经受累程度的评估不够细腻，尤其是未询问特征性的触觉过敏。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"对话中未出现任何关于药物过敏史的询问。\",\n      \"reason\": \"医生完全遗漏了用药安全相关的过敏史问诊。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1-2轮医生通过开放式和封闭式提问明确了疼痛的时间、性质和具体解剖部位。\",\n      \"reason\": \"主诉信息采集完整清晰。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"涵盖了疼痛的性质（针刺样）、部位（左胸肋间）、频率（每天）、加重减轻规律（晚上明显）。\",\n      \"reason\": \"对症状本身的描述采集较为详尽。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"第3轮集中询问了呼吸困难、胸闷、大汗、放射痛等心血管及肺部急症信号。\",\n      \"reason\": \"急症排查意识强，覆盖全面。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"排除了全身症状（发热、乏力）和心肺急症，但未询问皮肤表现（带状疱疹）和呼吸诱发因素。\",\n      \"reason\": \"完成了初步排查，但对专科疾病的鉴别问诊不足。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 1,\n      \"evidence\": \"询问了既往史和家族史，但缺乏对诱发神经痛的具体病因（外伤、脊柱病）的探寻。\",\n      \"reason\": \"病史询问停留在表面，缺乏深度。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 0,\n      \"evidence\": \"既没有追问患者提到的“用了药”，也没有询问过敏史。\",\n      \"reason\": \"用药与过敏维度完全缺失。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"第7、8、10轮详细询问了压力、生活习惯变化以及疾病对睡眠和日常活动的影响。\",\n      \"reason\": \"社会心理因素和生活质量评估较好。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 0,\n      \"evidence\": \"未询问任何既往检查结果。\",\n      \"reason\": \"完全遗漏了检查信息的采集。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 3,\n    \"evidence\": \"医生在第8轮询问了不适对日常生活和睡眠的影响，这符合对症状敏感型患者的关注。\",\n    \"reason\": \"医生态度温和，关注了患者的感受和生活质量，但未能针对患者提到的“用药”细节给予敏感的回馈，且问诊过程略显程序化，缺乏对敏感型患者焦虑情绪的深度安抚。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者详细描述了“针扎一样”、“胀胀的”、“一碰到就特别不舒服”、“牵扯不适”，并强调了对睡眠的影响。\",\n    \"reason\": \"患者表现出对症状细节的高度关注和敏感，符合“症状敏感型”人格设定。\"\n  },\n  \"major_missed_items\": [\n    \"未询问皮肤是否有皮疹或水疱（排除带状疱疹）\",\n    \"未询问疼痛是否随呼吸、咳嗽或体位变动加重\",\n    \"未询问胸部外伤、手术史或脊柱病史\",\n    \"未追问既往用药的具体情况\",\n    \"未询问药物过敏史\",\n    \"未询问既往检查（如心电图、胸片）情况\"\n  ],\n  \"strengths\": [\n    \"对疼痛性质和部位的澄清非常具体\",\n    \"危险信号排查意识强，有效排除了心肺急症\",\n    \"关注疾病对患者生活质量（睡眠、活动）的影响\"\n  ],\n  \"weaknesses\": [\n    \"缺乏对肋间神经痛核心病因（带状疱疹）的鉴别\",\n    \"遗漏了重要的诱发因素问诊\",\n    \"用药史和过敏史问诊严重缺失\",\n    \"未利用既往检查信息辅助诊断\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_1404",
+    "dialogue_id": "2018_1404__symptom_focused_sensitive",
+    "disease": "肋间神经痛",
+    "persona": "symptom_focused_sensitive",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问起病时间和描述，第2轮询问具体部位。患者回答“一周前开始”、“刺痛，像针扎一样”、“左边胸口的中间偏下的区域”。",
+        "reason": "医生明确询问了起病时间、疼痛性质和具体部位。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "伴随症状",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "对话中未提及皮疹、水疱或红斑。第5轮医生仅泛泛询问“不寻常的身体反应”。",
+        "reason": "医生未针对肋间神经痛最常见的病因（带状疱疹）询问皮肤表现。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮医生询问：“是否还伴有其他症状，比如呼吸困难、胸闷、出汗或是放射到背部、肩膀或手臂的麻木感？”",
+        "reason": "医生全面排查了心肺急症相关的危险信号。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "对话中未询问疼痛是否随呼吸、咳嗽或体位变动加重。",
+        "reason": "医生遗漏了肋间神经痛重要的诱发/加重因素问诊。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第6轮医生询问了“类似的胸口不适或相关的神经痛史”，但未询问外伤、手术或脊柱病史。",
+        "reason": "未针对继发性肋间神经痛的常见病因（外伤、手术、脊柱病变）进行溯源。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第4轮患者提到“不知道是不是因为我用了药”，但医生在后续问诊中未追问具体药物名称、剂量及效果。",
+        "reason": "医生忽略了患者主动提供的用药线索，未进行深入评估。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "对话中完全没有涉及影像学检查或心电图的相关问诊。",
+        "reason": "医生未了解患者是否已进行过相关辅助检查。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第7轮询问生活习惯、压力、接触物；第10轮询问饮食、运动、睡眠变化。",
+        "reason": "医生较全面地评估了患者的生活状态和潜在诱因。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第3轮询问了麻木感，但未询问触觉过敏（如衣服摩擦痛）或蚁行感。",
+        "reason": "对神经受累程度的评估不够细腻，尤其是未询问特征性的触觉过敏。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R010",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "对话中未出现任何关于药物过敏史的询问。",
+        "reason": "医生完全遗漏了用药安全相关的过敏史问诊。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1-2轮医生通过开放式和封闭式提问明确了疼痛的时间、性质和具体解剖部位。",
+        "reason": "主诉信息采集完整清晰。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "涵盖了疼痛的性质（针刺样）、部位（左胸肋间）、频率（每天）、加重减轻规律（晚上明显）。",
+        "reason": "对症状本身的描述采集较为详尽。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "第3轮集中询问了呼吸困难、胸闷、大汗、放射痛等心血管及肺部急症信号。",
+        "reason": "急症排查意识强，覆盖全面。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "排除了全身症状（发热、乏力）和心肺急症，但未询问皮肤表现（带状疱疹）和呼吸诱发因素。",
+        "reason": "完成了初步排查，但对专科疾病的鉴别问诊不足。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 1,
+        "evidence": "询问了既往史和家族史，但缺乏对诱发神经痛的具体病因（外伤、脊柱病）的探寻。",
+        "reason": "病史询问停留在表面，缺乏深度。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 0,
+        "evidence": "既没有追问患者提到的“用了药”，也没有询问过敏史。",
+        "reason": "用药与过敏维度完全缺失。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "第7、8、10轮详细询问了压力、生活习惯变化以及疾病对睡眠和日常活动的影响。",
+        "reason": "社会心理因素和生活质量评估较好。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 0,
+        "evidence": "未询问任何既往检查结果。",
+        "reason": "完全遗漏了检查信息的采集。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 3,
+      "evidence": "医生在第8轮询问了不适对日常生活和睡眠的影响，这符合对症状敏感型患者的关注。",
+      "reason": "医生态度温和，关注了患者的感受和生活质量，但未能针对患者提到的“用药”细节给予敏感的回馈，且问诊过程略显程序化，缺乏对敏感型患者焦虑情绪的深度安抚。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者详细描述了“针扎一样”、“胀胀的”、“一碰到就特别不舒服”、“牵扯不适”，并强调了对睡眠的影响。",
+      "reason": "患者表现出对症状细节的高度关注和敏感，符合“症状敏感型”人格设定。"
+    },
+    "major_missed_items": [
+      "未询问皮肤是否有皮疹或水疱（排除带状疱疹）",
+      "未询问疼痛是否随呼吸、咳嗽或体位变动加重",
+      "未询问胸部外伤、手术史或脊柱病史",
+      "未追问既往用药的具体情况",
+      "未询问药物过敏史",
+      "未询问既往检查（如心电图、胸片）情况"
+    ],
+    "strengths": [
+      "对疼痛性质和部位的澄清非常具体",
+      "危险信号排查意识强，有效排除了心肺急症",
+      "关注疾病对患者生活质量（睡眠、活动）的影响"
+    ],
+    "weaknesses": [
+      "缺乏对肋间神经痛核心病因（带状疱疹）的鉴别",
+      "遗漏了重要的诱发因素问诊",
+      "用药史和过敏史问诊严重缺失",
+      "未利用既往检查信息辅助诊断"
+    ],
+    "judge_confidence": 0.95
+  }
+}

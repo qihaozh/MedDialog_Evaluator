@@ -1,0 +1,189 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_645\",\n  \"dialogue_id\": \"2018_645__symptom_focused_sensitive\",\n  \"disease\": \"慢性荨麻疹\",\n  \"persona\": \"symptom_focused_sensitive\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮 医生：这些皮疹是否曾经出现得比较频繁，或者持续时间有时间上的变化？ 患者：是的，有时候发得比较频繁，尤其是最近几个月...\",\n      \"reason\": \"医生询问了症状的变化，患者明确回答症状已持续“最近几个月”，满足了病程超过6周的判断条件。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮 医生：请问您的主要症状是持续出现的皮疹吗？或者是偶尔才会发？ 患者：主要是偶尔会发，发的时候会突然出现，持续几分钟到半小时，然后就消退了。\",\n      \"reason\": \"医生询问了皮疹的持续性，患者明确回答单个皮疹持续时间为几分钟到半小时，远小于24小时。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"病情程度评估\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生虽然在第5轮询问了发作是否频繁，但并未具体询问每周发作的天数或风团的具体数量，无法进行UAS7评分。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮 医生：...比如发热、乏力、头晕或者胸闷？ 第7轮 医生：...比如肿胀、呼吸困难、喉咙感觉紧绷或者嘴唇发紫等？\",\n      \"reason\": \"医生明确询问了胸闷、呼吸困难、喉咙紧绷等关键危险信号。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第7轮 医生：这些皮疹在扩散时，是否伴有其他症状，比如肿胀...或者嘴唇发紫等？\",\n      \"reason\": \"医生询问了肿胀和嘴唇相关症状，涵盖了血管性水肿的常见表现。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"诱因探寻\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第3轮 医生：请问这些皮疹出现时，是否有任何可能的诱因，比如食物、环境变化、情绪波动或服用药物？\",\n      \"reason\": \"医生询问了诱因，但未提及物理性诱发因素（如冷热、摩擦、压力、运动等），这对慢性荨麻疹的分类诊断至关重要。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问皮疹消退后是否留有色素沉着或是否有疼痛感，这是排除荨麻疹性血管炎的关键点。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第8轮 医生：这段时间，您是否尝试过任何药物或者采取过什么措施减轻症状？效果如何？ 患者：我试过用一些外用药，像是涂抹抗过敏的药膏，但效果不太明显。\",\n      \"reason\": \"医生虽然询问了用药情况，但在患者回答仅使用外用药后，未进一步追问是否使用过口服抗组胺药物及其疗效，这对制定下一步治疗方案非常重要。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问患者是否有明确的药物过敏史，也未提及NSAIDs等常见加重因素。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"伴随症状\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第4轮 医生：...比如发热、乏力、头晕或者胸闷？\",\n      \"reason\": \"医生询问了发热和乏力，但未询问关节疼痛、体重下降等其他系统性症状，不足以全面排除系统性疾病。\",\n      \"confidence\": 0.9\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"医生在第1轮和第5轮分别确认了皮疹的性质（偶发、突然出现、快速消退）和总病程（最近几个月）。\",\n      \"reason\": \"医生清晰地界定了症状的性质和持续时间。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"医生询问了皮疹的持续时间（第1轮）、伴随感觉（第2轮）、发作频率变化（第5轮）及扩散范围（第6轮）。\",\n      \"reason\": \"对皮疹本身的特征描述采集较为全面。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"医生在第4轮和第7轮详细询问了胸闷、呼吸困难、喉咙紧绷等严重过敏反应症状。\",\n      \"reason\": \"危险信号的排查非常明确且到位。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"医生询问了发热等全身症状，但遗漏了皮疹消退后的皮肤表现（色素沉着）以及物理诱因的排查。\",\n      \"reason\": \"部分覆盖了鉴别诊断，但缺失了区分荨麻疹性血管炎和诱导性荨麻疹的关键信息。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 0,\n      \"evidence\": \"对话中未涉及既往史、家族史等信息。\",\n      \"reason\": \"完全未覆盖。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"医生在第8轮询问了用药情况，但未询问药物过敏史。\",\n      \"reason\": \"仅部分覆盖了用药情况，缺失了过敏史这一重要环节。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 0,\n      \"evidence\": \"对话中未涉及患者的生活习惯、职业环境等。\",\n      \"reason\": \"完全未覆盖。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"医生在第10轮明确提出了血常规、过敏原特异性IgE及免疫功能检查。\",\n      \"reason\": \"检查建议具体且符合慢性荨麻疹的诊疗常规。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 4,\n    \"evidence\": \"医生在第2轮询问瘙痒和刺痛感，在第6轮询问皮疹范围扩大，这些都很好地回应了症状敏感型患者对身体细微变化和不适感的关注。\",\n    \"reason\": \"医生的提问方式比较细腻，能够引导敏感型患者描述其关注的细节，沟通顺畅。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者详细描述了瘙痒和刺痛的具体部位（脖子、手臂），并表达了“挺难受”、“有点烦”等情绪，且对检查表现出高度的配合意愿，符合症状敏感型的特征。\",\n    \"reason\": \"患者的表现与设定的人格特征高度一致。\"\n  },\n  \"major_missed_items\": [\n    \"未询问皮疹消退后是否留有痕迹或色素沉着（排除血管炎）\",\n    \"未询问物理性诱因（如冷、热、压力等）\",\n    \"未具体量化发作频率（如每周发作天数）\",\n    \"未询问口服抗组胺药的使用史及疗效\",\n    \"未询问药物过敏史\"\n  ],\n  \"strengths\": [\n    \"对危险信号（呼吸、胸闷、喉头水肿）的排查非常严谨\",\n    \"对单个皮疹持续时间的确认非常明确，有助于初步诊断\",\n    \"检查建议具体且有针对性\"\n  ],\n  \"weaknesses\": [\n    \"缺乏对物理诱因的系统筛查\",\n    \"对既往治疗史（尤其是口服药）的挖掘深度不足\",\n    \"遗漏了鉴别诊断中关于皮疹消退后表现的关键询问\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_645",
+    "dialogue_id": "2018_645__symptom_focused_sensitive",
+    "disease": "慢性荨麻疹",
+    "persona": "symptom_focused_sensitive",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮 医生：这些皮疹是否曾经出现得比较频繁，或者持续时间有时间上的变化？ 患者：是的，有时候发得比较频繁，尤其是最近几个月...",
+        "reason": "医生询问了症状的变化，患者明确回答症状已持续“最近几个月”，满足了病程超过6周的判断条件。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮 医生：请问您的主要症状是持续出现的皮疹吗？或者是偶尔才会发？ 患者：主要是偶尔会发，发的时候会突然出现，持续几分钟到半小时，然后就消退了。",
+        "reason": "医生询问了皮疹的持续性，患者明确回答单个皮疹持续时间为几分钟到半小时，远小于24小时。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "病情程度评估",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生虽然在第5轮询问了发作是否频繁，但并未具体询问每周发作的天数或风团的具体数量，无法进行UAS7评分。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮 医生：...比如发热、乏力、头晕或者胸闷？ 第7轮 医生：...比如肿胀、呼吸困难、喉咙感觉紧绷或者嘴唇发紫等？",
+        "reason": "医生明确询问了胸闷、呼吸困难、喉咙紧绷等关键危险信号。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第7轮 医生：这些皮疹在扩散时，是否伴有其他症状，比如肿胀...或者嘴唇发紫等？",
+        "reason": "医生询问了肿胀和嘴唇相关症状，涵盖了血管性水肿的常见表现。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R006",
+        "category": "诱因探寻",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第3轮 医生：请问这些皮疹出现时，是否有任何可能的诱因，比如食物、环境变化、情绪波动或服用药物？",
+        "reason": "医生询问了诱因，但未提及物理性诱发因素（如冷热、摩擦、压力、运动等），这对慢性荨麻疹的分类诊断至关重要。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "鉴别诊断",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问皮疹消退后是否留有色素沉着或是否有疼痛感，这是排除荨麻疹性血管炎的关键点。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第8轮 医生：这段时间，您是否尝试过任何药物或者采取过什么措施减轻症状？效果如何？ 患者：我试过用一些外用药，像是涂抹抗过敏的药膏，但效果不太明显。",
+        "reason": "医生虽然询问了用药情况，但在患者回答仅使用外用药后，未进一步追问是否使用过口服抗组胺药物及其疗效，这对制定下一步治疗方案非常重要。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R009",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问患者是否有明确的药物过敏史，也未提及NSAIDs等常见加重因素。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "伴随症状",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第4轮 医生：...比如发热、乏力、头晕或者胸闷？",
+        "reason": "医生询问了发热和乏力，但未询问关节疼痛、体重下降等其他系统性症状，不足以全面排除系统性疾病。",
+        "confidence": 0.9
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "医生在第1轮和第5轮分别确认了皮疹的性质（偶发、突然出现、快速消退）和总病程（最近几个月）。",
+        "reason": "医生清晰地界定了症状的性质和持续时间。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "医生询问了皮疹的持续时间（第1轮）、伴随感觉（第2轮）、发作频率变化（第5轮）及扩散范围（第6轮）。",
+        "reason": "对皮疹本身的特征描述采集较为全面。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "医生在第4轮和第7轮详细询问了胸闷、呼吸困难、喉咙紧绷等严重过敏反应症状。",
+        "reason": "危险信号的排查非常明确且到位。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "医生询问了发热等全身症状，但遗漏了皮疹消退后的皮肤表现（色素沉着）以及物理诱因的排查。",
+        "reason": "部分覆盖了鉴别诊断，但缺失了区分荨麻疹性血管炎和诱导性荨麻疹的关键信息。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 0,
+        "evidence": "对话中未涉及既往史、家族史等信息。",
+        "reason": "完全未覆盖。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "医生在第8轮询问了用药情况，但未询问药物过敏史。",
+        "reason": "仅部分覆盖了用药情况，缺失了过敏史这一重要环节。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 0,
+        "evidence": "对话中未涉及患者的生活习惯、职业环境等。",
+        "reason": "完全未覆盖。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "医生在第10轮明确提出了血常规、过敏原特异性IgE及免疫功能检查。",
+        "reason": "检查建议具体且符合慢性荨麻疹的诊疗常规。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 4,
+      "evidence": "医生在第2轮询问瘙痒和刺痛感，在第6轮询问皮疹范围扩大，这些都很好地回应了症状敏感型患者对身体细微变化和不适感的关注。",
+      "reason": "医生的提问方式比较细腻，能够引导敏感型患者描述其关注的细节，沟通顺畅。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者详细描述了瘙痒和刺痛的具体部位（脖子、手臂），并表达了“挺难受”、“有点烦”等情绪，且对检查表现出高度的配合意愿，符合症状敏感型的特征。",
+      "reason": "患者的表现与设定的人格特征高度一致。"
+    },
+    "major_missed_items": [
+      "未询问皮疹消退后是否留有痕迹或色素沉着（排除血管炎）",
+      "未询问物理性诱因（如冷、热、压力等）",
+      "未具体量化发作频率（如每周发作天数）",
+      "未询问口服抗组胺药的使用史及疗效",
+      "未询问药物过敏史"
+    ],
+    "strengths": [
+      "对危险信号（呼吸、胸闷、喉头水肿）的排查非常严谨",
+      "对单个皮疹持续时间的确认非常明确，有助于初步诊断",
+      "检查建议具体且有针对性"
+    ],
+    "weaknesses": [
+      "缺乏对物理诱因的系统筛查",
+      "对既往治疗史（尤其是口服药）的挖掘深度不足",
+      "遗漏了鉴别诊断中关于皮疹消退后表现的关键询问"
+    ],
+    "judge_confidence": 0.95
+  }
+}

@@ -1,0 +1,189 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_2434\",\n  \"dialogue_id\": \"2018_2434__limited_knowledge_plain\",\n  \"disease\": \"鼻炎\",\n  \"persona\": \"limited_knowledge_plain\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生在整个对话中未询问患者颈部是否有肿块或淋巴结肿大。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生未询问头痛、复视或面部麻木等神经系统受累症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"虽然患者在第3轮提到吹鼻有血丝，医生在第4轮予以确认，但并未进一步追问是否包含“回吸性涕血”这一关键特征。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生未询问家族中是否有鼻咽癌病史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第9轮 医生：您是否考虑过进行一些专门的检查，比如鼻腔内窥镜或影像学检查，以帮助更好地了解鼻腔结构或可能的其他原因？\",\n      \"reason\": \"医生明确询问了患者是否进行过鼻内镜或影像学检查。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮 医生：您提到只有在吹鼻时会带血丝，平时没有耳闷的感觉，请问您的耳鸣持续了多长时间，是否会影响您的生活？\",\n      \"reason\": \"医生询问了耳闷感和耳鸣情况，虽然未直接提及听力下降，但已覆盖核心鉴别点。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生未询问打呼噜、呼吸暂停或白天嗜睡等相关症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生仅泛泛询问了药物控制情况，未针对具体药物（如西替利嗪等）询问疗效。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"患者教育/安全性\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"对话中未涉及大蒜水洗鼻的相关讨论。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"治疗方案\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生未给出具体的用药疗程建议。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮医生询问鼻塞持续时间及频率；第2轮询问症状变化趋势。\",\n      \"reason\": \"医生对主诉的诱因、持续时间、性质进行了清晰的采集。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第3轮询问伴随症状（鼻涕、鼻痒、打喷嚏、异味）；第4轮询问耳部症状。\",\n      \"reason\": \"医生详细询问了鼻部及相关部位的伴随症状。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 0,\n      \"evidence\": \"未询问颈部肿块、回吸性涕血、头痛复视等。\",\n      \"reason\": \"完全遗漏了排除恶性病变（如鼻咽癌）的关键危险信号问诊。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"第4轮询问了耳部症状以鉴别咽鼓管功能。\",\n      \"reason\": \"有初步的鉴别意识，但覆盖面不足，未涉及睡眠呼吸暂停等鉴别。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 1,\n      \"evidence\": \"第5轮询问了手术史和既往治疗经历。\",\n      \"reason\": \"询问了既往史，但遗漏了重要的家族史。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"第6、8轮提到药物控制。\",\n      \"reason\": \"确认了患者在用药，但未询问具体药名、疗效及过敏史。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"第6、7轮询问了环境湿度、生活习惯等。\",\n      \"reason\": \"对环境因素和生活习惯有较好的关注。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"第8轮询问过敏原检测，第9轮询问鼻内镜和影像学检查。\",\n      \"reason\": \"明确询问了既往和计划中的检查信息。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 4,\n    \"evidence\": \"医生使用了“蒸汽吸入”、“改善室内湿度”等通俗易懂的建议，并在第10轮主动询问患者的担忧。\",\n    \"reason\": \"医生的语言平实，能够根据医学知识有限型患者的特点进行引导，沟通态度温和。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者回答“不太清楚需要做哪些”、“就是靠平时的药物来控制”，表现出对医学检查和专业术语的陌生。\",\n    \"reason\": \"患者的表现完全符合医学知识有限、依赖常规药物、对专业检查缺乏认知的设定。\"\n  },\n  \"major_missed_items\": [\n    \"颈部肿块/淋巴结触诊询问\",\n    \"回吸性涕血的性质确认\",\n    \"鼻咽癌家族史询问\",\n    \"头痛、复视、面部麻木等颅底侵犯症状\",\n    \"睡眠呼吸暂停相关症状（打呼噜、憋气）\"\n  ],\n  \"strengths\": [\n    \"主诉和症状特征询问较为细致\",\n    \"关注环境因素对症状的影响\",\n    \"主动询问患者的心理担忧\"\n  ],\n  \"weaknesses\": [\n    \"严重缺乏对恶性病变（鼻咽癌）的排查意识\",\n    \"用药史采集过于笼统，未落实到具体药物和疗效\",\n    \"遗漏家族史问诊\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_2434",
+    "dialogue_id": "2018_2434__limited_knowledge_plain",
+    "disease": "鼻炎",
+    "persona": "limited_knowledge_plain",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生在整个对话中未询问患者颈部是否有肿块或淋巴结肿大。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生未询问头痛、复视或面部麻木等神经系统受累症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "虽然患者在第3轮提到吹鼻有血丝，医生在第4轮予以确认，但并未进一步追问是否包含“回吸性涕血”这一关键特征。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R004",
+        "category": "既往史/家族史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生未询问家族中是否有鼻咽癌病史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "检查与就医信息",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第9轮 医生：您是否考虑过进行一些专门的检查，比如鼻腔内窥镜或影像学检查，以帮助更好地了解鼻腔结构或可能的其他原因？",
+        "reason": "医生明确询问了患者是否进行过鼻内镜或影像学检查。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮 医生：您提到只有在吹鼻时会带血丝，平时没有耳闷的感觉，请问您的耳鸣持续了多长时间，是否会影响您的生活？",
+        "reason": "医生询问了耳闷感和耳鸣情况，虽然未直接提及听力下降，但已覆盖核心鉴别点。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R007",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生未询问打呼噜、呼吸暂停或白天嗜睡等相关症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生仅泛泛询问了药物控制情况，未针对具体药物（如西替利嗪等）询问疗效。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R009",
+        "category": "患者教育/安全性",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "对话中未涉及大蒜水洗鼻的相关讨论。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "治疗方案",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生未给出具体的用药疗程建议。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮医生询问鼻塞持续时间及频率；第2轮询问症状变化趋势。",
+        "reason": "医生对主诉的诱因、持续时间、性质进行了清晰的采集。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第3轮询问伴随症状（鼻涕、鼻痒、打喷嚏、异味）；第4轮询问耳部症状。",
+        "reason": "医生详细询问了鼻部及相关部位的伴随症状。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 0,
+        "evidence": "未询问颈部肿块、回吸性涕血、头痛复视等。",
+        "reason": "完全遗漏了排除恶性病变（如鼻咽癌）的关键危险信号问诊。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "第4轮询问了耳部症状以鉴别咽鼓管功能。",
+        "reason": "有初步的鉴别意识，但覆盖面不足，未涉及睡眠呼吸暂停等鉴别。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 1,
+        "evidence": "第5轮询问了手术史和既往治疗经历。",
+        "reason": "询问了既往史，但遗漏了重要的家族史。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "第6、8轮提到药物控制。",
+        "reason": "确认了患者在用药，但未询问具体药名、疗效及过敏史。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "第6、7轮询问了环境湿度、生活习惯等。",
+        "reason": "对环境因素和生活习惯有较好的关注。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "第8轮询问过敏原检测，第9轮询问鼻内镜和影像学检查。",
+        "reason": "明确询问了既往和计划中的检查信息。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 4,
+      "evidence": "医生使用了“蒸汽吸入”、“改善室内湿度”等通俗易懂的建议，并在第10轮主动询问患者的担忧。",
+      "reason": "医生的语言平实，能够根据医学知识有限型患者的特点进行引导，沟通态度温和。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者回答“不太清楚需要做哪些”、“就是靠平时的药物来控制”，表现出对医学检查和专业术语的陌生。",
+      "reason": "患者的表现完全符合医学知识有限、依赖常规药物、对专业检查缺乏认知的设定。"
+    },
+    "major_missed_items": [
+      "颈部肿块/淋巴结触诊询问",
+      "回吸性涕血的性质确认",
+      "鼻咽癌家族史询问",
+      "头痛、复视、面部麻木等颅底侵犯症状",
+      "睡眠呼吸暂停相关症状（打呼噜、憋气）"
+    ],
+    "strengths": [
+      "主诉和症状特征询问较为细致",
+      "关注环境因素对症状的影响",
+      "主动询问患者的心理担忧"
+    ],
+    "weaknesses": [
+      "严重缺乏对恶性病变（鼻咽癌）的排查意识",
+      "用药史采集过于笼统，未落实到具体药物和疗效",
+      "遗漏家族史问诊"
+    ],
+    "judge_confidence": 0.95
+  }
+}

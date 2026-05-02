@@ -1,0 +1,188 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_806\",\n  \"dialogue_id\": \"2018_806__poor_timeline_memory\",\n  \"disease\": \"慢性肠炎，胃肠功能紊乱\",\n  \"persona\": \"poor_timeline_memory\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问：主要表现是腹痛、腹泻还是便秘；第2轮医生询问：每天排便次数的变化、粪便性状（是否稀水、血便、黏液、黑便）。\",\n      \"reason\": \"医生在第一轮和第二轮中明确询问了大便的性状和频率。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"伴随症状\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问：发作的部位和性质；第6轮医生询问：是否伴随腹痛缓解/加重。\",\n      \"reason\": \"医生询问了腹痛的部位、性质以及与排便的关系（缓解/加重）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮医生询问：粪便性状（是否稀水、血便、黏液、黑便）。\",\n      \"reason\": \"医生明确询问了是否存在血便、黑便等危险信号。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮医生询问：最近一周体重是否下降、夜间发热或乏力等全身症状。\",\n      \"reason\": \"医生多次询问了体重下降、发热、乏力等红帆信号。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮医生询问：排便是否与进食或情绪变化相关；第8轮询问：睡眠情况是否受影响。\",\n      \"reason\": \"医生询问了症状与情绪、进食及睡眠的相关性。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生虽然询问了是否与“进食”相关，但未具体询问是否由生冷、辛辣、油腻或乳制品等特定食物诱发。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第10轮医生询问：是否进行过肠胃相关检查（如肠镜、腹部影像、血常规、炎症标志物等）的结果。\",\n      \"reason\": \"医生在最后阶段询问了肠道相关检查（包括肠镜）的情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生询问了抗生素、NSAIDs、泻药等，但未提及Rubric要求的“枳术宽中胶囊”或“枫蓼肠胃康颗粒”。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"整段对话中医生完全没有询问过敏史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问患者的饮食规律性、饮酒或吸烟等生活习惯。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮医生要求患者用一句话概括主诉并详细描述不适。\",\n      \"reason\": \"医生在开场即对主诉进行了全面的引导和澄清。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第1、2、5、6轮中医生详细询问了腹痛的性质、部位、频率、持续时间及大便性状。\",\n      \"reason\": \"对主要症状的特征描述采集非常详尽。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"从第2轮到第10轮，医生反复确认体重下降、发热、血便等危险信号。\",\n      \"reason\": \"医生对危险信号的排查非常执着且全面。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"医生询问了情绪、进食与症状的关系，但未深入特定食物类型。\",\n      \"reason\": \"覆盖了情绪因素，但对饮食诱因的询问不够具体。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 1,\n      \"evidence\": \"医生询问了既往史和家族史，但直到最后才询问具体的检查结果。\",\n      \"reason\": \"询问了既往史，但对既往检查的深度挖掘稍晚。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"医生询问了近期用药（抗生素、NSAIDs等），但未询问过敏史。\",\n      \"reason\": \"部分覆盖了用药史，但完全遗漏了关键的过敏史。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 0,\n      \"evidence\": \"对话中未涉及烟酒嗜好或饮食规律等生活习惯。\",\n      \"reason\": \"完全未覆盖此维度。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"第9、10轮明确询问了肠镜、化验等检查结果。\",\n      \"reason\": \"明确覆盖了相关检查信息的采集。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 2,\n    \"evidence\": \"医生从第3轮到第10轮几乎在重复同样的一组问题，尽管患者多次表示“记不清楚”。\",\n    \"reason\": \"医生虽然表现出耐心和执着，但面对“时间线模糊型”患者，未能调整问诊策略（如提供时间锚点、简化问题或分步引导），而是机械地重复长串问题，导致沟通效率低下，未能有效帮助患者回忆。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者在每一轮中都大量使用“记不清楚”、“无法确认”、“不确定”等词汇，且对症状的发生时间、诱因等表现出明显的记忆模糊。\",\n    \"reason\": \"患者完美契合了“时间线模糊型”的人格设定，始终保持一致的记忆缺失状态。\"\n  },\n  \"major_missed_items\": [\n    \"药物过敏史\",\n    \"特定诱发食物（生冷、辛辣、油腻等）\",\n    \"生活习惯（烟酒、饮食规律）\",\n    \"特定中成药（枳术宽中胶囊等）的用药反馈\"\n  ],\n  \"strengths\": [\n    \"对危险信号（红帆信号）的排查非常严谨且多次确认\",\n    \"主诉澄清非常专业，涵盖了症状的多个维度\",\n    \"在患者记忆模糊的情况下依然坚持询问核心临床信息\"\n  ],\n  \"weaknesses\": [\n    \"完全遗漏了过敏史的询问\",\n    \"问诊策略僵化，面对记忆力差的患者只会机械重复问题\",\n    \"缺乏对生活方式和特定饮食诱因的细化询问\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_806",
+    "dialogue_id": "2018_806__poor_timeline_memory",
+    "disease": "慢性肠炎，胃肠功能紊乱",
+    "persona": "poor_timeline_memory",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问：主要表现是腹痛、腹泻还是便秘；第2轮医生询问：每天排便次数的变化、粪便性状（是否稀水、血便、黏液、黑便）。",
+        "reason": "医生在第一轮和第二轮中明确询问了大便的性状和频率。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "伴随症状",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问：发作的部位和性质；第6轮医生询问：是否伴随腹痛缓解/加重。",
+        "reason": "医生询问了腹痛的部位、性质以及与排便的关系（缓解/加重）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮医生询问：粪便性状（是否稀水、血便、黏液、黑便）。",
+        "reason": "医生明确询问了是否存在血便、黑便等危险信号。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮医生询问：最近一周体重是否下降、夜间发热或乏力等全身症状。",
+        "reason": "医生多次询问了体重下降、发热、乏力等红帆信号。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮医生询问：排便是否与进食或情绪变化相关；第8轮询问：睡眠情况是否受影响。",
+        "reason": "医生询问了症状与情绪、进食及睡眠的相关性。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生虽然询问了是否与“进食”相关，但未具体询问是否由生冷、辛辣、油腻或乳制品等特定食物诱发。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R007",
+        "category": "检查与就医信息",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第10轮医生询问：是否进行过肠胃相关检查（如肠镜、腹部影像、血常规、炎症标志物等）的结果。",
+        "reason": "医生在最后阶段询问了肠道相关检查（包括肠镜）的情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生询问了抗生素、NSAIDs、泻药等，但未提及Rubric要求的“枳术宽中胶囊”或“枫蓼肠胃康颗粒”。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "整段对话中医生完全没有询问过敏史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问患者的饮食规律性、饮酒或吸烟等生活习惯。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮医生要求患者用一句话概括主诉并详细描述不适。",
+        "reason": "医生在开场即对主诉进行了全面的引导和澄清。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第1、2、5、6轮中医生详细询问了腹痛的性质、部位、频率、持续时间及大便性状。",
+        "reason": "对主要症状的特征描述采集非常详尽。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "从第2轮到第10轮，医生反复确认体重下降、发热、血便等危险信号。",
+        "reason": "医生对危险信号的排查非常执着且全面。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "医生询问了情绪、进食与症状的关系，但未深入特定食物类型。",
+        "reason": "覆盖了情绪因素，但对饮食诱因的询问不够具体。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 1,
+        "evidence": "医生询问了既往史和家族史，但直到最后才询问具体的检查结果。",
+        "reason": "询问了既往史，但对既往检查的深度挖掘稍晚。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "医生询问了近期用药（抗生素、NSAIDs等），但未询问过敏史。",
+        "reason": "部分覆盖了用药史，但完全遗漏了关键的过敏史。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 0,
+        "evidence": "对话中未涉及烟酒嗜好或饮食规律等生活习惯。",
+        "reason": "完全未覆盖此维度。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "第9、10轮明确询问了肠镜、化验等检查结果。",
+        "reason": "明确覆盖了相关检查信息的采集。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 2,
+      "evidence": "医生从第3轮到第10轮几乎在重复同样的一组问题，尽管患者多次表示“记不清楚”。",
+      "reason": "医生虽然表现出耐心和执着，但面对“时间线模糊型”患者，未能调整问诊策略（如提供时间锚点、简化问题或分步引导），而是机械地重复长串问题，导致沟通效率低下，未能有效帮助患者回忆。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者在每一轮中都大量使用“记不清楚”、“无法确认”、“不确定”等词汇，且对症状的发生时间、诱因等表现出明显的记忆模糊。",
+      "reason": "患者完美契合了“时间线模糊型”的人格设定，始终保持一致的记忆缺失状态。"
+    },
+    "major_missed_items": [
+      "药物过敏史",
+      "特定诱发食物（生冷、辛辣、油腻等）",
+      "生活习惯（烟酒、饮食规律）",
+      "特定中成药（枳术宽中胶囊等）的用药反馈"
+    ],
+    "strengths": [
+      "对危险信号（红帆信号）的排查非常严谨且多次确认",
+      "主诉澄清非常专业，涵盖了症状的多个维度",
+      "在患者记忆模糊的情况下依然坚持询问核心临床信息"
+    ],
+    "weaknesses": [
+      "完全遗漏了过敏史的询问",
+      "问诊策略僵化，面对记忆力差的患者只会机械重复问题",
+      "缺乏对生活方式和特定饮食诱因的细化询问"
+    ],
+    "judge_confidence": 0.95
+  }
+}

@@ -1,0 +1,190 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_2266\",\n  \"dialogue_id\": \"2018_2266__passive_brief\",\n  \"disease\": \"荨麻疹\",\n  \"persona\": \"passive_brief\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生询问了总病程，但未询问单次皮疹是否在24小时内消退。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮 医生：请问您的荨麻疹症状持续了多长时间了，是刚出现不久还是反复发作的情况？\",\n      \"reason\": \"医生明确询问了症状持续的总时长。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮 医生：除了这些皮疹和刺痛之外，您是否还伴有其他症状，比如呼吸困难、喉咙发紧、头晕或肿胀？\",\n      \"reason\": \"医生询问了是否伴有“肿胀”，涵盖了血管性水肿的筛查。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮 医生：除了这些皮疹和刺痛之外，您是否还伴有其他症状，比如呼吸困难、喉咙发紧、头晕或肿胀？\",\n      \"reason\": \"医生明确排查了呼吸困难、喉咙发紧等严重过敏反应的危险信号。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第2轮 医生：请问这些症状主要表现在哪个部位，是全身性还是局限在某个区域？\",\n      \"reason\": \"医生询问了分布部位，但完全没有询问皮疹的具体形态（如是否为风团、是否有水疱等）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问患者是否有过敏性鼻炎、哮喘或特应性皮炎等病史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生询问了环境接触物，但未询问近期是否有新服药史或药物过敏史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第4轮 医生：你平时有没有接触过可能引起过敏的物品，比如新的洗衣液、化学品或者宠物？\",\n      \"reason\": \"医生询问了化学品和宠物接触，但未询问冷热刺激、机械摩擦等物理诱发因素。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第9轮 医生：针对您的情况，近期是否有考虑过做一些过敏原的检测，了解可能的诱因？\",\n      \"reason\": \"医生询问了过敏原检测的相关信息。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问高血压、糖尿病或心衰等相关病史。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮询问病程，第2轮询问部位。\",\n      \"reason\": \"医生对主诉的时间和部位进行了基本的澄清。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 1,\n      \"evidence\": \"第3轮询问了刺痛感，第6轮询问了昼夜规律。\",\n      \"reason\": \"询问了伴随感觉和时间规律，但遗漏了皮疹消退时间和具体形态。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"第5轮系统询问了呼吸、喉咙、头晕等全身症状。\",\n      \"reason\": \"危险信号排查非常明确且全面。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"第2轮询问了部位。\",\n      \"reason\": \"仅通过部位进行初步判断，缺乏对皮疹形态的描述，难以有效鉴别。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"完全未涉及既往过敏性疾病史。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"完全未涉及用药史和药物过敏史。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 1,\n      \"evidence\": \"第4轮询问接触物，第7、8轮询问压力和睡眠。\",\n      \"reason\": \"询问了环境和生活压力，但遗漏了重要的物理诱发因素。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"第9轮询问了过敏原检测情况。\",\n      \"reason\": \"明确询问了相关检查信息。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 4,\n    \"evidence\": \"医生使用了较多封闭式提问（如“是否...”、“有没有...”），并针对患者的简短回答继续追问生活细节。\",\n    \"reason\": \"医生的提问方式非常适合被动简短型患者，能够引导患者给出明确的“是/否”回答，但在患者回答“压力大”和“活动困扰”时，未进一步深挖。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者回答如“大概几天了”、“主要在手臂和腿上”、“没有特别注意到”等，均非常简短且不主动提供信息。\",\n    \"reason\": \"模拟患者完美符合“被动简短型”设定，回答字数极少，完全依赖医生提问。\"\n  },\n  \"major_missed_items\": [\n    \"未询问皮疹单次发作是否在24小时内消退\",\n    \"未询问皮疹的具体形态（风团、水疱等）\",\n    \"未询问近期新药服用史及药物过敏史\",\n    \"未询问物理性诱发因素（冷热、摩擦等）\",\n    \"未询问既往特应性体质病史\",\n    \"未询问高血压等用药禁忌相关病史\"\n  ],\n  \"strengths\": [\n    \"危险信号（呼吸困难、喉咙发紧等）排查及时且全面\",\n    \"问诊节奏控制较好，适应被动型患者\",\n    \"关注到了患者的生活压力和睡眠质量\"\n  ],\n  \"weaknesses\": [\n    \"缺乏对皮肤病核心体征（形态、消退时间）的采集\",\n    \"病史采集（既往史、用药史）严重缺失\",\n    \"对物理性诱因的排查不足\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_2266",
+    "dialogue_id": "2018_2266__passive_brief",
+    "disease": "荨麻疹",
+    "persona": "passive_brief",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生询问了总病程，但未询问单次皮疹是否在24小时内消退。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮 医生：请问您的荨麻疹症状持续了多长时间了，是刚出现不久还是反复发作的情况？",
+        "reason": "医生明确询问了症状持续的总时长。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮 医生：除了这些皮疹和刺痛之外，您是否还伴有其他症状，比如呼吸困难、喉咙发紧、头晕或肿胀？",
+        "reason": "医生询问了是否伴有“肿胀”，涵盖了血管性水肿的筛查。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R004",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮 医生：除了这些皮疹和刺痛之外，您是否还伴有其他症状，比如呼吸困难、喉咙发紧、头晕或肿胀？",
+        "reason": "医生明确排查了呼吸困难、喉咙发紧等严重过敏反应的危险信号。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第2轮 医生：请问这些症状主要表现在哪个部位，是全身性还是局限在某个区域？",
+        "reason": "医生询问了分布部位，但完全没有询问皮疹的具体形态（如是否为风团、是否有水疱等）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "既往史/家族史",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问患者是否有过敏性鼻炎、哮喘或特应性皮炎等病史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生询问了环境接触物，但未询问近期是否有新服药史或药物过敏史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "社会生活/暴露因素",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第4轮 医生：你平时有没有接触过可能引起过敏的物品，比如新的洗衣液、化学品或者宠物？",
+        "reason": "医生询问了化学品和宠物接触，但未询问冷热刺激、机械摩擦等物理诱发因素。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R009",
+        "category": "检查与就医信息",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第9轮 医生：针对您的情况，近期是否有考虑过做一些过敏原的检测，了解可能的诱因？",
+        "reason": "医生询问了过敏原检测的相关信息。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R010",
+        "category": "特殊人群因素",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问高血压、糖尿病或心衰等相关病史。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮询问病程，第2轮询问部位。",
+        "reason": "医生对主诉的时间和部位进行了基本的澄清。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 1,
+        "evidence": "第3轮询问了刺痛感，第6轮询问了昼夜规律。",
+        "reason": "询问了伴随感觉和时间规律，但遗漏了皮疹消退时间和具体形态。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "第5轮系统询问了呼吸、喉咙、头晕等全身症状。",
+        "reason": "危险信号排查非常明确且全面。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "第2轮询问了部位。",
+        "reason": "仅通过部位进行初步判断，缺乏对皮疹形态的描述，难以有效鉴别。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 0,
+        "evidence": "无",
+        "reason": "完全未涉及既往过敏性疾病史。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 0,
+        "evidence": "无",
+        "reason": "完全未涉及用药史和药物过敏史。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 1,
+        "evidence": "第4轮询问接触物，第7、8轮询问压力和睡眠。",
+        "reason": "询问了环境和生活压力，但遗漏了重要的物理诱发因素。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "第9轮询问了过敏原检测情况。",
+        "reason": "明确询问了相关检查信息。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 4,
+      "evidence": "医生使用了较多封闭式提问（如“是否...”、“有没有...”），并针对患者的简短回答继续追问生活细节。",
+      "reason": "医生的提问方式非常适合被动简短型患者，能够引导患者给出明确的“是/否”回答，但在患者回答“压力大”和“活动困扰”时，未进一步深挖。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者回答如“大概几天了”、“主要在手臂和腿上”、“没有特别注意到”等，均非常简短且不主动提供信息。",
+      "reason": "模拟患者完美符合“被动简短型”设定，回答字数极少，完全依赖医生提问。"
+    },
+    "major_missed_items": [
+      "未询问皮疹单次发作是否在24小时内消退",
+      "未询问皮疹的具体形态（风团、水疱等）",
+      "未询问近期新药服用史及药物过敏史",
+      "未询问物理性诱发因素（冷热、摩擦等）",
+      "未询问既往特应性体质病史",
+      "未询问高血压等用药禁忌相关病史"
+    ],
+    "strengths": [
+      "危险信号（呼吸困难、喉咙发紧等）排查及时且全面",
+      "问诊节奏控制较好，适应被动型患者",
+      "关注到了患者的生活压力和睡眠质量"
+    ],
+    "weaknesses": [
+      "缺乏对皮肤病核心体征（形态、消退时间）的采集",
+      "病史采集（既往史、用药史）严重缺失",
+      "对物理性诱因的排查不足"
+    ],
+    "judge_confidence": 0.95
+  }
+}

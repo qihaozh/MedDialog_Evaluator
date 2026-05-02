@@ -24,7 +24,8 @@ def run():
             )
     
     client = LLMClient(config['llm'])
-    out_dir = os.path.join(config['output_dir'], 'rubrics')
+    # 使用独立的 rubric_dir 配置
+    out_dir = config.get('rubric_dir', os.path.join(config['output_dir'], 'rubrics'))
     os.makedirs(out_dir, exist_ok=True)
     
     max_cases = args.max_cases

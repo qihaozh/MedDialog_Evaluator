@@ -1,0 +1,188 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_2536\",\n  \"dialogue_id\": \"2018_2536__poor_timeline_memory\",\n  \"disease\": \"脑血管病\",\n  \"persona\": \"poor_timeline_memory\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第6轮医生询问“您还会感觉到疲倦、乏力或者情绪方面的不稳定吗？”，第10轮询问“您最近有没有感到特别紧张、焦虑或者压力比较大”。\",\n      \"reason\": \"医生对患者的情绪状态、压力及疲倦感进行了询问，涵盖了精神症状的控制情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"整段对话中没有涉及自伤、自杀或冲动伤人的询问。\",\n      \"reason\": \"医生完全遗漏了精神科安全风险评估，未询问自杀意念或冲动行为。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"对话中未出现关于目前服药剂量、频率或依从性的询问。\",\n      \"reason\": \"医生未确认患者的用药情况，无法评估依从性或是否存在漏服。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"虽然第2轮问了心跳快，第6轮问了疲倦，但并未结合特定药物（文拉法辛、喹硫平）进行副作用评估。\",\n      \"reason\": \"医生未提及具体药物，也未系统评估药物副作用，不符合针对性评估的要求。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"鉴别诊断/红旗症状\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮医生询问“这些症状有没有伴随头疼、记忆减退、手脚麻木或者其他神经系统方面的不适？”\",\n      \"reason\": \"医生询问了手脚麻木等神经系统定位体征，有助于识别新发脑血管事件。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第7轮医生询问“请问您的血压情况是否曾经测量过，结果如何？”\",\n      \"reason\": \"医生明确询问了血压监测情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"对话中未提及肝肾功能、血糖、血脂或心电图等实验室检查。\",\n      \"reason\": \"医生未询问必要的实验室检查结果，无法评估长期用药安全性。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"伴随症状\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第8轮医生询问“我想了解一下你是否还伴有睡眠质量不佳、睡眠障碍”。\",\n      \"reason\": \"医生对睡眠质量进行了明确询问。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"对话中未涉及日常生活自理能力（ADL）或看护情况的询问。\",\n      \"reason\": \"医生未评估患者的社会支持系统和生活自理能力。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮医生询问了“记忆减退”。\",\n      \"reason\": \"医生对认知功能中的记忆力维度进行了初步询问。\",\n      \"confidence\": 0.95\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮医生询问了主要症状及持续时间。\",\n      \"reason\": \"医生在开场即明确了患者的主诉。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第2、3、4、6轮分别询问了伴随症状、加重因素和情绪表现。\",\n      \"reason\": \"医生对症状的性质、诱因和伴随表现进行了多维度的挖掘。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 0,\n      \"evidence\": \"未询问自杀、自伤或冲动风险。\",\n      \"reason\": \"严重遗漏精神科核心安全评估。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"第4轮询问神经系统体征，第8、10轮询问心理困扰。\",\n      \"reason\": \"医生考虑到了器质性疾病与功能性精神障碍的鉴别。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"第5轮询问既往就医史，第9轮询问家族史。\",\n      \"reason\": \"医生对既往史和家族史进行了常规采集。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 0,\n      \"evidence\": \"未询问过敏史，也未详细询问用药史。\",\n      \"reason\": \"完全遗漏了用药安全相关的背景信息。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 1,\n      \"evidence\": \"第10轮询问了压力情况，但未涉及ADL或看护。\",\n      \"reason\": \"仅部分覆盖了心理社会压力，缺乏对生活功能的评估。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 1,\n      \"evidence\": \"第7轮询问了血压，但未问及实验室检查。\",\n      \"reason\": \"仅覆盖了基础体征监测，遗漏了生化和心电图检查。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 2,\n    \"evidence\": \"患者在第1轮说“这阵子”、“大概有几天”，第3轮说“没太注意特定时间”。医生只是继续按部就班提问。\",\n    \"reason\": \"医生未能针对“时间线模糊型”患者采取有效的澄清技术（如锚定法），导致病程信息依然模糊。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者多次使用“这阵子”、“大概”、“没太注意”、“偶尔”等词汇，且对血压结果描述不清。\",\n    \"reason\": \"患者完美履行了时间线模糊、记忆不确定的设定。\"\n  },\n  \"major_missed_items\": [\n    \"自杀/自伤风险评估\",\n    \"具体用药方案及依从性询问\",\n    \"药物副作用的系统评估\",\n    \"实验室检查（肝肾功、心电图等）的询问\",\n    \"日常生活自理能力（ADL）评估\"\n  ],\n  \"strengths\": [\n    \"症状询问较为全面，涵盖了躯体、神经系统及情绪症状。\",\n    \"关注到了脑血管病患者的血压监测和家族史。\"\n  ],\n  \"weaknesses\": [\n    \"严重缺乏安全风险意识，未评估自杀风险。\",\n    \"作为精神科问诊，完全忽略了用药史和药物副作用的核实。\",\n    \"对特定人格特征的患者缺乏沟通技巧上的应对。\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_2536",
+    "dialogue_id": "2018_2536__poor_timeline_memory",
+    "disease": "脑血管病",
+    "persona": "poor_timeline_memory",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第6轮医生询问“您还会感觉到疲倦、乏力或者情绪方面的不稳定吗？”，第10轮询问“您最近有没有感到特别紧张、焦虑或者压力比较大”。",
+        "reason": "医生对患者的情绪状态、压力及疲倦感进行了询问，涵盖了精神症状的控制情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "整段对话中没有涉及自伤、自杀或冲动伤人的询问。",
+        "reason": "医生完全遗漏了精神科安全风险评估，未询问自杀意念或冲动行为。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "对话中未出现关于目前服药剂量、频率或依从性的询问。",
+        "reason": "医生未确认患者的用药情况，无法评估依从性或是否存在漏服。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "虽然第2轮问了心跳快，第6轮问了疲倦，但并未结合特定药物（文拉法辛、喹硫平）进行副作用评估。",
+        "reason": "医生未提及具体药物，也未系统评估药物副作用，不符合针对性评估的要求。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R005",
+        "category": "鉴别诊断/红旗症状",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮医生询问“这些症状有没有伴随头疼、记忆减退、手脚麻木或者其他神经系统方面的不适？”",
+        "reason": "医生询问了手脚麻木等神经系统定位体征，有助于识别新发脑血管事件。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "特殊人群因素",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第7轮医生询问“请问您的血压情况是否曾经测量过，结果如何？”",
+        "reason": "医生明确询问了血压监测情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "对话中未提及肝肾功能、血糖、血脂或心电图等实验室检查。",
+        "reason": "医生未询问必要的实验室检查结果，无法评估长期用药安全性。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "伴随症状",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第8轮医生询问“我想了解一下你是否还伴有睡眠质量不佳、睡眠障碍”。",
+        "reason": "医生对睡眠质量进行了明确询问。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "对话中未涉及日常生活自理能力（ADL）或看护情况的询问。",
+        "reason": "医生未评估患者的社会支持系统和生活自理能力。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮医生询问了“记忆减退”。",
+        "reason": "医生对认知功能中的记忆力维度进行了初步询问。",
+        "confidence": 0.95
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮医生询问了主要症状及持续时间。",
+        "reason": "医生在开场即明确了患者的主诉。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第2、3、4、6轮分别询问了伴随症状、加重因素和情绪表现。",
+        "reason": "医生对症状的性质、诱因和伴随表现进行了多维度的挖掘。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 0,
+        "evidence": "未询问自杀、自伤或冲动风险。",
+        "reason": "严重遗漏精神科核心安全评估。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "第4轮询问神经系统体征，第8、10轮询问心理困扰。",
+        "reason": "医生考虑到了器质性疾病与功能性精神障碍的鉴别。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "第5轮询问既往就医史，第9轮询问家族史。",
+        "reason": "医生对既往史和家族史进行了常规采集。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 0,
+        "evidence": "未询问过敏史，也未详细询问用药史。",
+        "reason": "完全遗漏了用药安全相关的背景信息。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 1,
+        "evidence": "第10轮询问了压力情况，但未涉及ADL或看护。",
+        "reason": "仅部分覆盖了心理社会压力，缺乏对生活功能的评估。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 1,
+        "evidence": "第7轮询问了血压，但未问及实验室检查。",
+        "reason": "仅覆盖了基础体征监测，遗漏了生化和心电图检查。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 2,
+      "evidence": "患者在第1轮说“这阵子”、“大概有几天”，第3轮说“没太注意特定时间”。医生只是继续按部就班提问。",
+      "reason": "医生未能针对“时间线模糊型”患者采取有效的澄清技术（如锚定法），导致病程信息依然模糊。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者多次使用“这阵子”、“大概”、“没太注意”、“偶尔”等词汇，且对血压结果描述不清。",
+      "reason": "患者完美履行了时间线模糊、记忆不确定的设定。"
+    },
+    "major_missed_items": [
+      "自杀/自伤风险评估",
+      "具体用药方案及依从性询问",
+      "药物副作用的系统评估",
+      "实验室检查（肝肾功、心电图等）的询问",
+      "日常生活自理能力（ADL）评估"
+    ],
+    "strengths": [
+      "症状询问较为全面，涵盖了躯体、神经系统及情绪症状。",
+      "关注到了脑血管病患者的血压监测和家族史。"
+    ],
+    "weaknesses": [
+      "严重缺乏安全风险意识，未评估自杀风险。",
+      "作为精神科问诊，完全忽略了用药史和药物副作用的核实。",
+      "对特定人格特征的患者缺乏沟通技巧上的应对。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

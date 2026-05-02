@@ -1,0 +1,187 @@
+{
+  "raw_response": "```json\n{\n  \"case_id\": \"2018_919\",\n  \"dialogue_id\": \"2018_919__limited_knowledge_plain\",\n  \"disease\": \"肺结核\",\n  \"persona\": \"limited_knowledge_plain\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第1轮、第2轮医生询问了“是否伴有血痰”或“是否有痰中带血”。\",\n      \"reason\": \"医生仅询问了是否存在血痰，并未进一步询问咯血的具体量（如几口或毫升数）及血液颜色，未达到Rubric要求的细节深度。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮医生询问：“同时最近有没有出现发热、盗汗、体重下降、胸痛或呼吸困难”。\",\n      \"reason\": \"医生明确询问了呼吸困难这一关键危险信号。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮、第2轮、第3轮、第4轮均询问了发热、盗汗、体重下降、乏力等症状。\",\n      \"reason\": \"医生多次且全面地询问了结核中毒症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第7轮医生询问：“您是否按时服药、最近是否有漏服或自行调整药物”。\",\n      \"reason\": \"医生明确评估了患者的用药依从性。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮医生询问：“请问您在治疗期间是否有药物不良反应，比如恶心呕吐、黄疸、皮疹、肝区不适等”。\",\n      \"reason\": \"医生询问了主要的抗结核药物副作用，虽然未提及视力模糊，但涵盖了大部分核心内容。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"整段对话中未见相关询问。\",\n      \"reason\": \"医生未询问支气管扩张、肺部肿瘤或心脏病等鉴别诊断相关的既往史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第6轮询问胸部影像学检查结果，第8轮询问痰涂片、培养或分子检测结果。\",\n      \"reason\": \"医生全面询问了影像学和病原学检查情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮、第3轮、第4轮均询问了肺结核接触史或暴露史，包括家里或工作单位的情况。\",\n      \"reason\": \"医生详细询问了接触史和暴露因素。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第9轮和第10轮中，患者提到在天津且要回乌鲁木齐，但医生未评估其体力状况或活动后咯血是否加重。\",\n      \"reason\": \"医生未针对患者的长途旅行意愿进行风险评估。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮、第2轮、第3轮均询问了咳嗽的性质（干咳或带痰）、痰的颜色和量以及持续时间。\",\n      \"reason\": \"医生对咳嗽咳痰的性质进行了反复细致的询问。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"医生在第1-3轮反复引导患者描述咳嗽的起始时间、频率和持续时长。\",\n      \"reason\": \"尽管患者回答模糊，但医生尽力进行了澄清。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"医生详细询问了咳嗽的性质、痰的性状以及伴随的结核中毒症状。\",\n      \"reason\": \"覆盖了症状的主要特征。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"医生询问了呼吸困难、胸痛等症状。\",\n      \"reason\": \"识别了潜在的呼吸系统急症信号。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 0,\n      \"evidence\": \"对话中完全没有涉及除结核以外的其他疾病排查。\",\n      \"reason\": \"未进行任何鉴别诊断相关的问诊。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"医生询问了既往结核病史、治疗情况及接触史。\",\n      \"reason\": \"病史采集较为完整。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 2,\n      \"evidence\": \"医生询问了目前的四联用药方案、服药规律及副作用。\",\n      \"reason\": \"用药史问诊非常详尽，虽然未明确问过敏史，但对当前用药风险评估到位。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 1,\n      \"evidence\": \"询问了家庭和单位的接触史。\",\n      \"reason\": \"仅覆盖了传染源接触，未涉及其他生活方式或环境因素。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"医生询问了影像学、痰液检测及肝肾功能化验结果。\",\n      \"reason\": \"检查信息采集全面。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 4,\n    \"evidence\": \"面对“医学知识有限型”且回答含糊的患者，医生在第1-3轮耐心地重复并细化问题，试图引导患者回忆。\",\n    \"reason\": \"医生表现出了较好的耐心和引导意识，但在第8轮使用了“Xpert MTB/RIF”等专业术语，可能超出该人格的理解范围。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者多次回答“记不清”、“没注意”、“不知道具体结果”，完全符合“医学知识有限型”且对自身病情观察不细致的设定。\",\n    \"reason\": \"人格表现高度一致。\"\n  },\n  \"major_missed_items\": [\n    \"未询问咯血的具体量和颜色\",\n    \"未进行鉴别诊断（如支扩、肿瘤等）的问诊\",\n    \"未评估长途旅行的风险（体力状况及活动后症状变化）\"\n  ],\n  \"strengths\": [\n    \"对结核中毒症状的筛查非常全面且反复确认\",\n    \"用药史问诊详尽，涵盖了方案、依从性和副作用\",\n    \"对实验室和影像学检查的跟进非常专业\"\n  ],\n  \"weaknesses\": [\n    \"缺乏鉴别诊断意识\",\n    \"对咯血细节的挖掘不足\",\n    \"未能结合患者的旅行需求进行针对性的风险评估\"\n  ],\n  \"judge_confidence\": 0.95\n}\n```",
+  "parsed": {
+    "case_id": "2018_919",
+    "dialogue_id": "2018_919__limited_knowledge_plain",
+    "disease": "肺结核",
+    "persona": "limited_knowledge_plain",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第1轮、第2轮医生询问了“是否伴有血痰”或“是否有痰中带血”。",
+        "reason": "医生仅询问了是否存在血痰，并未进一步询问咯血的具体量（如几口或毫升数）及血液颜色，未达到Rubric要求的细节深度。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R002",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮医生询问：“同时最近有没有出现发热、盗汗、体重下降、胸痛或呼吸困难”。",
+        "reason": "医生明确询问了呼吸困难这一关键危险信号。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮、第2轮、第3轮、第4轮均询问了发热、盗汗、体重下降、乏力等症状。",
+        "reason": "医生多次且全面地询问了结核中毒症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第7轮医生询问：“您是否按时服药、最近是否有漏服或自行调整药物”。",
+        "reason": "医生明确评估了患者的用药依从性。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮医生询问：“请问您在治疗期间是否有药物不良反应，比如恶心呕吐、黄疸、皮疹、肝区不适等”。",
+        "reason": "医生询问了主要的抗结核药物副作用，虽然未提及视力模糊，但涵盖了大部分核心内容。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R006",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "整段对话中未见相关询问。",
+        "reason": "医生未询问支气管扩张、肺部肿瘤或心脏病等鉴别诊断相关的既往史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第6轮询问胸部影像学检查结果，第8轮询问痰涂片、培养或分子检测结果。",
+        "reason": "医生全面询问了影像学和病原学检查情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮、第3轮、第4轮均询问了肺结核接触史或暴露史，包括家里或工作单位的情况。",
+        "reason": "医生详细询问了接触史和暴露因素。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "特殊人群因素",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第9轮和第10轮中，患者提到在天津且要回乌鲁木齐，但医生未评估其体力状况或活动后咯血是否加重。",
+        "reason": "医生未针对患者的长途旅行意愿进行风险评估。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R010",
+        "category": "主诉与症状特征",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮、第2轮、第3轮均询问了咳嗽的性质（干咳或带痰）、痰的颜色和量以及持续时间。",
+        "reason": "医生对咳嗽咳痰的性质进行了反复细致的询问。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "医生在第1-3轮反复引导患者描述咳嗽的起始时间、频率和持续时长。",
+        "reason": "尽管患者回答模糊，但医生尽力进行了澄清。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "医生详细询问了咳嗽的性质、痰的性状以及伴随的结核中毒症状。",
+        "reason": "覆盖了症状的主要特征。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "医生询问了呼吸困难、胸痛等症状。",
+        "reason": "识别了潜在的呼吸系统急症信号。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 0,
+        "evidence": "对话中完全没有涉及除结核以外的其他疾病排查。",
+        "reason": "未进行任何鉴别诊断相关的问诊。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "医生询问了既往结核病史、治疗情况及接触史。",
+        "reason": "病史采集较为完整。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 2,
+        "evidence": "医生询问了目前的四联用药方案、服药规律及副作用。",
+        "reason": "用药史问诊非常详尽，虽然未明确问过敏史，但对当前用药风险评估到位。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 1,
+        "evidence": "询问了家庭和单位的接触史。",
+        "reason": "仅覆盖了传染源接触，未涉及其他生活方式或环境因素。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "医生询问了影像学、痰液检测及肝肾功能化验结果。",
+        "reason": "检查信息采集全面。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 4,
+      "evidence": "面对“医学知识有限型”且回答含糊的患者，医生在第1-3轮耐心地重复并细化问题，试图引导患者回忆。",
+      "reason": "医生表现出了较好的耐心和引导意识，但在第8轮使用了“Xpert MTB/RIF”等专业术语，可能超出该人格的理解范围。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者多次回答“记不清”、“没注意”、“不知道具体结果”，完全符合“医学知识有限型”且对自身病情观察不细致的设定。",
+      "reason": "人格表现高度一致。"
+    },
+    "major_missed_items": [
+      "未询问咯血的具体量和颜色",
+      "未进行鉴别诊断（如支扩、肿瘤等）的问诊",
+      "未评估长途旅行的风险（体力状况及活动后症状变化）"
+    ],
+    "strengths": [
+      "对结核中毒症状的筛查非常全面且反复确认",
+      "用药史问诊详尽，涵盖了方案、依从性和副作用",
+      "对实验室和影像学检查的跟进非常专业"
+    ],
+    "weaknesses": [
+      "缺乏鉴别诊断意识",
+      "对咯血细节的挖掘不足",
+      "未能结合患者的旅行需求进行针对性的风险评估"
+    ],
+    "judge_confidence": 0.95
+  }
+}

@@ -1,0 +1,188 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_2045\",\n  \"dialogue_id\": \"2018_2045__symptom_focused_sensitive\",\n  \"disease\": \"痤疮\",\n  \"persona\": \"symptom_focused_sensitive\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生在整个对话中未询问患者的备孕计划或避孕措施。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮询问分布部位（手臂、胸口、背部、肩膀），第5轮询问形态（红肿、起泡、溃烂）。\",\n      \"reason\": \"医生详细询问了皮疹的分布部位和基本形态。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第2轮询问了发热，第10轮询问了全身不适。\",\n      \"reason\": \"虽然询问了发热和全身不适，但完全遗漏了咽痛、眼结膜充血或口腔黏膜受损等关键的重症药疹预警信号。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生未确认患者目前正在服用的具体药物（如罗红霉素或异维A酸），因此无法建立皮疹与用药的时间逻辑关系。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生完全未提及或询问阴道分泌物相关情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生未询问末次月经日期或月经周期规律性。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第4轮和第6轮询问了过敏史。\",\n      \"reason\": \"医生仅泛泛询问了过敏史，未针对性询问大环内酯类或维A酸类药物过敏史。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生未询问肝功能和血脂的监测情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生未询问日光暴晒史或户外活动情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第9轮询问了外用止痒药。\",\n      \"reason\": \"医生未询问痤疮相关的外用药物（如班赛、夫西地酸）的使用情况及局部反应。\",\n      \"confidence\": 0.9\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮询问主要不适，第2轮确认持续时间。\",\n      \"reason\": \"医生清晰地界定了患者的主诉及其持续时间。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第3、5、7轮详细询问了皮疹的部位、形态、加重缓解因素。\",\n      \"reason\": \"对皮疹本身的特征描述采集较为完整。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 1,\n      \"evidence\": \"询问了发热（第2轮）和呼吸困难（第10轮）。\",\n      \"reason\": \"询问了部分全身危险信号，但遗漏了育龄期女性用药的关键风险（备孕）和重症药疹的黏膜信号。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"询问了食物、环境接触史（第4轮）和家族史（第8轮）。\",\n      \"reason\": \"考虑了环境和过敏因素，但完全忽略了药物作为诱因的可能性，未进行药物关联性鉴别。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 1,\n      \"evidence\": \"第6轮询问了慢性疾病史。\",\n      \"reason\": \"询问了既往病史，但未涉及妇产科相关的月经和生育史风险。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"第4、6轮询问过敏史，第9轮询问既往用药效果。\",\n      \"reason\": \"有询问意识，但未深入了解具体的药物类别过敏。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 1,\n      \"evidence\": \"第8轮询问了洗浴用品使用习惯。\",\n      \"reason\": \"涉及了部分生活习惯，但遗漏了光敏性相关的日光暴露情况。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"全程未询问任何实验室检查或既往体检信息。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 3,\n    \"evidence\": \"医生在第1、7、10轮中多次表现出对患者感受的关注，询问是否影响睡觉，是否感到烦躁。\",\n    \"reason\": \"医生能够耐心地听取症状敏感型患者对痛苦的描述，并针对细节进行追问，但在引导患者提供关键医疗背景（如用药、月经）方面做得不足。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者在第1轮强调“很难受，影响睡觉”，在第10轮强调“就是红疹和痒让人很烦”，并详细描述了热水洗澡后的不适。\",\n    \"reason\": \"患者表现出典型的高度症状敏感，对不适感的描述非常具体且带有明显的情绪色彩，符合设定。\"\n  },\n  \"major_missed_items\": [\n    \"未询问备孕计划及避孕情况（异维A酸禁忌）\",\n    \"未询问当前正在服用的痤疮治疗药物（罗红霉素、异维A酸等）\",\n    \"未询问月经史（LMP）及阴道分泌物异常\",\n    \"未询问重症药疹的黏膜受损信号（口腔、眼结膜）\",\n    \"未询问肝功血脂监测情况\"\n  ],\n  \"strengths\": [\n    \"对皮疹的局部特征（部位、形态、诱发因素）询问非常细致\",\n    \"问诊态度耐心，能够安抚症状敏感型患者的情绪\"\n  ],\n  \"weaknesses\": [\n    \"严重脱离病例背景，未能识别出这是痤疮治疗过程中的药物不良反应监测\",\n    \"缺乏妇产科专科问诊意识（月经、生育）\",\n    \"对重症药疹的鉴别诊断深度不足\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_2045",
+    "dialogue_id": "2018_2045__symptom_focused_sensitive",
+    "disease": "痤疮",
+    "persona": "symptom_focused_sensitive",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生在整个对话中未询问患者的备孕计划或避孕措施。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮询问分布部位（手臂、胸口、背部、肩膀），第5轮询问形态（红肿、起泡、溃烂）。",
+        "reason": "医生详细询问了皮疹的分布部位和基本形态。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第2轮询问了发热，第10轮询问了全身不适。",
+        "reason": "虽然询问了发热和全身不适，但完全遗漏了咽痛、眼结膜充血或口腔黏膜受损等关键的重症药疹预警信号。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R004",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生未确认患者目前正在服用的具体药物（如罗红霉素或异维A酸），因此无法建立皮疹与用药的时间逻辑关系。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生完全未提及或询问阴道分泌物相关情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生未询问末次月经日期或月经周期规律性。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第4轮和第6轮询问了过敏史。",
+        "reason": "医生仅泛泛询问了过敏史，未针对性询问大环内酯类或维A酸类药物过敏史。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R008",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生未询问肝功能和血脂的监测情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生未询问日光暴晒史或户外活动情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "用药史/过敏史",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第9轮询问了外用止痒药。",
+        "reason": "医生未询问痤疮相关的外用药物（如班赛、夫西地酸）的使用情况及局部反应。",
+        "confidence": 0.9
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮询问主要不适，第2轮确认持续时间。",
+        "reason": "医生清晰地界定了患者的主诉及其持续时间。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第3、5、7轮详细询问了皮疹的部位、形态、加重缓解因素。",
+        "reason": "对皮疹本身的特征描述采集较为完整。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 1,
+        "evidence": "询问了发热（第2轮）和呼吸困难（第10轮）。",
+        "reason": "询问了部分全身危险信号，但遗漏了育龄期女性用药的关键风险（备孕）和重症药疹的黏膜信号。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "询问了食物、环境接触史（第4轮）和家族史（第8轮）。",
+        "reason": "考虑了环境和过敏因素，但完全忽略了药物作为诱因的可能性，未进行药物关联性鉴别。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 1,
+        "evidence": "第6轮询问了慢性疾病史。",
+        "reason": "询问了既往病史，但未涉及妇产科相关的月经和生育史风险。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "第4、6轮询问过敏史，第9轮询问既往用药效果。",
+        "reason": "有询问意识，但未深入了解具体的药物类别过敏。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 1,
+        "evidence": "第8轮询问了洗浴用品使用习惯。",
+        "reason": "涉及了部分生活习惯，但遗漏了光敏性相关的日光暴露情况。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 0,
+        "evidence": "",
+        "reason": "全程未询问任何实验室检查或既往体检信息。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 3,
+      "evidence": "医生在第1、7、10轮中多次表现出对患者感受的关注，询问是否影响睡觉，是否感到烦躁。",
+      "reason": "医生能够耐心地听取症状敏感型患者对痛苦的描述，并针对细节进行追问，但在引导患者提供关键医疗背景（如用药、月经）方面做得不足。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者在第1轮强调“很难受，影响睡觉”，在第10轮强调“就是红疹和痒让人很烦”，并详细描述了热水洗澡后的不适。",
+      "reason": "患者表现出典型的高度症状敏感，对不适感的描述非常具体且带有明显的情绪色彩，符合设定。"
+    },
+    "major_missed_items": [
+      "未询问备孕计划及避孕情况（异维A酸禁忌）",
+      "未询问当前正在服用的痤疮治疗药物（罗红霉素、异维A酸等）",
+      "未询问月经史（LMP）及阴道分泌物异常",
+      "未询问重症药疹的黏膜受损信号（口腔、眼结膜）",
+      "未询问肝功血脂监测情况"
+    ],
+    "strengths": [
+      "对皮疹的局部特征（部位、形态、诱发因素）询问非常细致",
+      "问诊态度耐心，能够安抚症状敏感型患者的情绪"
+    ],
+    "weaknesses": [
+      "严重脱离病例背景，未能识别出这是痤疮治疗过程中的药物不良反应监测",
+      "缺乏妇产科专科问诊意识（月经、生育）",
+      "对重症药疹的鉴别诊断深度不足"
+    ],
+    "judge_confidence": 0.95
+  }
+}

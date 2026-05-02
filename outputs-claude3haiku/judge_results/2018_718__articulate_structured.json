@@ -1,0 +1,188 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_718\",\n  \"dialogue_id\": \"2018_718__articulate_structured\",\n  \"disease\": \"脂溢性皮炎\",\n  \"persona\": \"articulate_structured\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问“皮肤情况主要集中在哪些部位？”，第2轮询问“有没有变得干燥、脱屑或者出现色素沉着？”，第7轮询问“是否出现痘痘或者某些局部的皮疹”。\",\n      \"reason\": \"医生明确询问了皮损的分布部位（面部、后颈部）以及形态特征（粗糙、红疹、干燥、脱屑、色素沉着）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮医生询问“除了皮肤粗糙和红疹外，孩子还有瘙痒、痛感或者其他的不适吗？”\",\n      \"reason\": \"医生询问了瘙痒和疼痛等自觉症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第8轮医生询问“有没有出现过开裂、渗液或者明显的疼痛感？”，第5轮询问“整体健康状况是否有其他变化”。\",\n      \"reason\": \"医生排查了渗液、疼痛等继发感染的迹象，虽然未直接提及脓疱或黄痂，但已覆盖核心危险信号。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第6轮询问“在特定的季节或者环境条件下会变得更明显，比如冷天、热天或者空气干燥时？”，第1轮询问“洗澡、换护肤品、外部刺激等”。\",\n      \"reason\": \"医生询问了环境温度、季节以及外部刺激对病情的影响，有助于鉴别诊断。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"整段对话中未见医生询问患儿的既往病史，特别是淋巴瘤或化疗史。\",\n      \"reason\": \"医生完全遗漏了对患儿基础疾病（如霍奇金淋巴瘤）及免疫状态的评估。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第3轮医生询问“有没有使用过新的药物或者外用制剂？”，患者回答“治疗过一些激素类药膏”。\",\n      \"reason\": \"虽然医生问到了用药，但未进一步追问激素药膏的具体部位、累计时长及停药后的反跳情况，未能有效评估激素依赖风险。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"对话中未提及吡美莫司（爱宁达）。\",\n      \"reason\": \"医生未询问特定药物的使用反应。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第1轮提到“换护肤品”，第9轮提到“润肤剂”，但未深入询问具体品牌、成分或清洁习惯。\",\n      \"reason\": \"医生未对护肤品成分及过度清洁行为进行详细排查。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"对话中未涉及任何既往实验室检查或专科检查的询问。\",\n      \"reason\": \"医生未了解既往确诊的客观依据（如真菌检查）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"对话中未提及多毛症状或其与药物的关系。\",\n      \"reason\": \"医生未针对患儿可能存在的全身症状（如多毛）进行溯源。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮医生询问了发病部位、持续时间及诱因。\",\n      \"reason\": \"医生在开场即对主诉的核心要素进行了全面采集。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第2、7、8轮详细询问了皮损形态（粗糙、红疹、干燥、脱屑、渗液、开裂）及自觉症状（痒、痛）。\",\n      \"reason\": \"对皮肤症状的描述性特征采集非常详尽。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 1,\n      \"evidence\": \"第8轮询问了渗液和疼痛。\",\n      \"reason\": \"虽然询问了局部感染迹象，但考虑到患儿可能的免疫抑制背景，未询问全身性危险信号（如发热）。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"第6、7轮询问了季节影响、油腻感、痤疮等。\",\n      \"reason\": \"通过询问环境因素和排除性症状（如无油腻、无痘），较好地进行了鉴别。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 0,\n      \"evidence\": \"对话中完全没有涉及既往病史的询问。\",\n      \"reason\": \"严重遗漏了患儿的基础疾病史，这在皮肤科问诊中是重大缺失。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"第3轮询问了用药史，第9轮询问了润肤剂使用。\",\n      \"reason\": \"虽然涉及了用药，但缺乏对激素使用细节及药物反应的深度挖掘。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 1,\n      \"evidence\": \"第10轮询问了饮食情况。\",\n      \"reason\": \"涉及了饮食，但对皮肤科至关重要的护肤习惯和清洁方式询问不足。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 0,\n      \"evidence\": \"未询问任何既往检查信息。\",\n      \"reason\": \"完全遗漏了对既往辅助检查结果的了解。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"医生采用了结构化的多重提问方式（如第1、2、5轮），每轮包含2-3个逻辑关联的问题。\",\n    \"reason\": \"这种提问方式非常适合“表达清晰型”患者，能够高效地引导患者提供系统性的信息，患者也给出了高质量的回馈。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者对医生的每一个子问题都进行了针对性的、条理清晰的回答，没有遗漏。\",\n    \"reason\": \"患者表现出极高的配合度和表达能力，完全符合“表达清晰型”的人格设定。\"\n  },\n  \"major_missed_items\": [\n    \"既往霍奇金淋巴瘤病史及化疗情况\",\n    \"激素药膏使用的具体时长及停药反跳评估\",\n    \"既往真菌涂片等专科检查结果\",\n    \"护肤品具体成分及过度清洁行为的排查\"\n  ],\n  \"strengths\": [\n    \"问诊逻辑清晰，对皮损形态和自觉症状的采集非常全面\",\n    \"善于利用环境因素（季节、温度）进行鉴别诊断\",\n    \"提问方式与患者人格高度适配，沟通效率高\"\n  ],\n  \"weaknesses\": [\n    \"严重忽视既往史的采集，未能识别患儿的基础疾病风险\",\n    \"用药史询问流于表面，缺乏对激素依赖风险的深度评估\",\n    \"缺乏对既往客观检查证据的了解\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_718",
+    "dialogue_id": "2018_718__articulate_structured",
+    "disease": "脂溢性皮炎",
+    "persona": "articulate_structured",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问“皮肤情况主要集中在哪些部位？”，第2轮询问“有没有变得干燥、脱屑或者出现色素沉着？”，第7轮询问“是否出现痘痘或者某些局部的皮疹”。",
+        "reason": "医生明确询问了皮损的分布部位（面部、后颈部）以及形态特征（粗糙、红疹、干燥、脱屑、色素沉着）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮医生询问“除了皮肤粗糙和红疹外，孩子还有瘙痒、痛感或者其他的不适吗？”",
+        "reason": "医生询问了瘙痒和疼痛等自觉症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第8轮医生询问“有没有出现过开裂、渗液或者明显的疼痛感？”，第5轮询问“整体健康状况是否有其他变化”。",
+        "reason": "医生排查了渗液、疼痛等继发感染的迹象，虽然未直接提及脓疱或黄痂，但已覆盖核心危险信号。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R004",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第6轮询问“在特定的季节或者环境条件下会变得更明显，比如冷天、热天或者空气干燥时？”，第1轮询问“洗澡、换护肤品、外部刺激等”。",
+        "reason": "医生询问了环境温度、季节以及外部刺激对病情的影响，有助于鉴别诊断。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "既往史/家族史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "整段对话中未见医生询问患儿的既往病史，特别是淋巴瘤或化疗史。",
+        "reason": "医生完全遗漏了对患儿基础疾病（如霍奇金淋巴瘤）及免疫状态的评估。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第3轮医生询问“有没有使用过新的药物或者外用制剂？”，患者回答“治疗过一些激素类药膏”。",
+        "reason": "虽然医生问到了用药，但未进一步追问激素药膏的具体部位、累计时长及停药后的反跳情况，未能有效评估激素依赖风险。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R007",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "对话中未提及吡美莫司（爱宁达）。",
+        "reason": "医生未询问特定药物的使用反应。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "社会生活/暴露因素",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第1轮提到“换护肤品”，第9轮提到“润肤剂”，但未深入询问具体品牌、成分或清洁习惯。",
+        "reason": "医生未对护肤品成分及过度清洁行为进行详细排查。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R009",
+        "category": "检查与就医信息",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "对话中未涉及任何既往实验室检查或专科检查的询问。",
+        "reason": "医生未了解既往确诊的客观依据（如真菌检查）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "特殊人群因素",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "对话中未提及多毛症状或其与药物的关系。",
+        "reason": "医生未针对患儿可能存在的全身症状（如多毛）进行溯源。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮医生询问了发病部位、持续时间及诱因。",
+        "reason": "医生在开场即对主诉的核心要素进行了全面采集。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第2、7、8轮详细询问了皮损形态（粗糙、红疹、干燥、脱屑、渗液、开裂）及自觉症状（痒、痛）。",
+        "reason": "对皮肤症状的描述性特征采集非常详尽。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 1,
+        "evidence": "第8轮询问了渗液和疼痛。",
+        "reason": "虽然询问了局部感染迹象，但考虑到患儿可能的免疫抑制背景，未询问全身性危险信号（如发热）。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "第6、7轮询问了季节影响、油腻感、痤疮等。",
+        "reason": "通过询问环境因素和排除性症状（如无油腻、无痘），较好地进行了鉴别。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 0,
+        "evidence": "对话中完全没有涉及既往病史的询问。",
+        "reason": "严重遗漏了患儿的基础疾病史，这在皮肤科问诊中是重大缺失。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "第3轮询问了用药史，第9轮询问了润肤剂使用。",
+        "reason": "虽然涉及了用药，但缺乏对激素使用细节及药物反应的深度挖掘。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 1,
+        "evidence": "第10轮询问了饮食情况。",
+        "reason": "涉及了饮食，但对皮肤科至关重要的护肤习惯和清洁方式询问不足。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 0,
+        "evidence": "未询问任何既往检查信息。",
+        "reason": "完全遗漏了对既往辅助检查结果的了解。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "医生采用了结构化的多重提问方式（如第1、2、5轮），每轮包含2-3个逻辑关联的问题。",
+      "reason": "这种提问方式非常适合“表达清晰型”患者，能够高效地引导患者提供系统性的信息，患者也给出了高质量的回馈。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者对医生的每一个子问题都进行了针对性的、条理清晰的回答，没有遗漏。",
+      "reason": "患者表现出极高的配合度和表达能力，完全符合“表达清晰型”的人格设定。"
+    },
+    "major_missed_items": [
+      "既往霍奇金淋巴瘤病史及化疗情况",
+      "激素药膏使用的具体时长及停药反跳评估",
+      "既往真菌涂片等专科检查结果",
+      "护肤品具体成分及过度清洁行为的排查"
+    ],
+    "strengths": [
+      "问诊逻辑清晰，对皮损形态和自觉症状的采集非常全面",
+      "善于利用环境因素（季节、温度）进行鉴别诊断",
+      "提问方式与患者人格高度适配，沟通效率高"
+    ],
+    "weaknesses": [
+      "严重忽视既往史的采集，未能识别患儿的基础疾病风险",
+      "用药史询问流于表面，缺乏对激素依赖风险的深度评估",
+      "缺乏对既往客观检查证据的了解"
+    ],
+    "judge_confidence": 0.95
+  }
+}

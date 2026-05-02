@@ -1,0 +1,189 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_2461\",\n  \"dialogue_id\": \"2018_2461__anxious_worried\",\n  \"disease\": \"维生素D缺乏\",\n  \"persona\": \"anxious_worried\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生：请具体描述最近一个月经周期的起始日期、持续天数、经量多少、是否伴有痛经...；第2轮医生：...经量突然增多或减少、经间出血或痛经等症状？\",\n      \"reason\": \"医生在第1轮和第2轮明确询问了经量和持续天数。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮医生：...是否有多毛、痤疮、脱发等与多囊卵巢综合征相关的症状...\",\n      \"reason\": \"医生在第5轮询问了多毛、痤疮等PCOS相关症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"伴随症状\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"对话中未提及腰背疼痛、骨骼疼痛或肌肉无力等维生素D缺乏相关症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生虽然确认了患者在服用骨化三醇，但未询问高钙血症相关的疑似症状（恶心、呕吐、多尿等）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"对话中未涉及甲状腺功能异常的相关症状询问。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生未询问盆腔炎、附件炎病史或盆腹腔手术史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第5轮医生：...以及是否正在服用维生素D或其他补充剂？\",\n      \"reason\": \"医生仅询问了是否在服用，未询问具体的剂量（微克）及服用时长。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"对话中未涉及户外活动、日照及饮食习惯的询问。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生未询问男方是否进行过精液检查。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生未询问患者是否开始补充叶酸及具体剂量。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮医生询问了最关心的主诉及月经周期细节。\",\n      \"reason\": \"医生在开篇即引导患者描述主诉并提供了具体的描述维度。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第1-3轮详细询问了月经周期、经量、痛经等特征；第5轮询问了PCOS相关症状。\",\n      \"reason\": \"对月经不调这一症状的特征及相关内分泌表现进行了较完整的采集。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 0,\n      \"evidence\": \"未询问骨化三醇用药安全相关的症状。\",\n      \"reason\": \"完全遗漏了活性维生素D用药风险的监控。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"询问了PCOS相关症状，但未涉及甲状腺等其他原因。\",\n      \"reason\": \"仅对PCOS进行了排查，缺乏对其他引起月经紊乱疾病的鉴别。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 0,\n      \"evidence\": \"未询问既往病史、手术史或家族史。\",\n      \"reason\": \"对于不孕/备孕相关的既往风险因素完全没有采集。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"第5轮询问了正在服用的补充剂。\",\n      \"reason\": \"确认了正在用药，但未深入询问剂量、时长及药物过敏史。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 0,\n      \"evidence\": \"未询问生活方式、饮食或日照。\",\n      \"reason\": \"未对维生素D缺乏的诱因进行调查。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 1,\n      \"evidence\": \"第6-10轮集中在安排未来的检查。\",\n      \"reason\": \"医生非常积极地安排后续检查，但未询问既往已做的检查（如男方精液检查）。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 3,\n    \"evidence\": \"医生在对话中保持了礼貌，并针对患者的备孕需求给出了明确的检查方案。\",\n    \"reason\": \"医生虽然提供了清晰的下一步计划，但对于患者多次表达的“担心”和“记不清楚”缺乏情感回应或共情，且在后半段（7-10轮）陷入了重复的排期询问，可能加重焦虑型患者的压力。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者多次提到“担心这和我的健康状况有关”、“担心这会不会影响生育”，并反复强调“记不清楚/没有详细记录”。\",\n    \"reason\": \"患者的行为高度符合“焦虑担忧型”人格，既表现出对健康的过度忧虑，又因焦虑导致对细节记忆的模糊。\"\n  },\n  \"major_missed_items\": [\n    \"未询问骨化三醇的用药剂量及安全性监控（高钙血症症状）\",\n    \"未询问备孕关键项：叶酸补充情况\",\n    \"未询问男方精液检查情况\",\n    \"未询问既往盆腔炎或手术史以排除输卵管因素\",\n    \"未询问甲状腺功能相关症状\"\n  ],\n  \"strengths\": [\n    \"对月经周期的采集非常细致，连续三轮追问以获取准确信息\",\n    \"涵盖了多囊卵巢综合征（PCOS）的初步筛查\",\n    \"后续检查计划（激素+超声）明确且符合临床路径\"\n  ],\n  \"weaknesses\": [\n    \"用药史采集不完整，缺乏剂量和时长，且忽视了活性维生素D的安全性询问\",\n    \"缺乏对不孕症其他重要因素（男方、输卵管、甲状腺）的筛查\",\n    \"问诊后期（7-10轮）沟通效率低下，重复询问排期信息，未能有效安抚患者焦虑\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_2461",
+    "dialogue_id": "2018_2461__anxious_worried",
+    "disease": "维生素D缺乏",
+    "persona": "anxious_worried",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生：请具体描述最近一个月经周期的起始日期、持续天数、经量多少、是否伴有痛经...；第2轮医生：...经量突然增多或减少、经间出血或痛经等症状？",
+        "reason": "医生在第1轮和第2轮明确询问了经量和持续天数。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮医生：...是否有多毛、痤疮、脱发等与多囊卵巢综合征相关的症状...",
+        "reason": "医生在第5轮询问了多毛、痤疮等PCOS相关症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "伴随症状",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "对话中未提及腰背疼痛、骨骼疼痛或肌肉无力等维生素D缺乏相关症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生虽然确认了患者在服用骨化三醇，但未询问高钙血症相关的疑似症状（恶心、呕吐、多尿等）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "对话中未涉及甲状腺功能异常的相关症状询问。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生未询问盆腔炎、附件炎病史或盆腹腔手术史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第5轮医生：...以及是否正在服用维生素D或其他补充剂？",
+        "reason": "医生仅询问了是否在服用，未询问具体的剂量（微克）及服用时长。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "对话中未涉及户外活动、日照及饮食习惯的询问。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生未询问男方是否进行过精液检查。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "特殊人群因素",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生未询问患者是否开始补充叶酸及具体剂量。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮医生询问了最关心的主诉及月经周期细节。",
+        "reason": "医生在开篇即引导患者描述主诉并提供了具体的描述维度。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第1-3轮详细询问了月经周期、经量、痛经等特征；第5轮询问了PCOS相关症状。",
+        "reason": "对月经不调这一症状的特征及相关内分泌表现进行了较完整的采集。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 0,
+        "evidence": "未询问骨化三醇用药安全相关的症状。",
+        "reason": "完全遗漏了活性维生素D用药风险的监控。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "询问了PCOS相关症状，但未涉及甲状腺等其他原因。",
+        "reason": "仅对PCOS进行了排查，缺乏对其他引起月经紊乱疾病的鉴别。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 0,
+        "evidence": "未询问既往病史、手术史或家族史。",
+        "reason": "对于不孕/备孕相关的既往风险因素完全没有采集。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "第5轮询问了正在服用的补充剂。",
+        "reason": "确认了正在用药，但未深入询问剂量、时长及药物过敏史。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 0,
+        "evidence": "未询问生活方式、饮食或日照。",
+        "reason": "未对维生素D缺乏的诱因进行调查。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 1,
+        "evidence": "第6-10轮集中在安排未来的检查。",
+        "reason": "医生非常积极地安排后续检查，但未询问既往已做的检查（如男方精液检查）。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 3,
+      "evidence": "医生在对话中保持了礼貌，并针对患者的备孕需求给出了明确的检查方案。",
+      "reason": "医生虽然提供了清晰的下一步计划，但对于患者多次表达的“担心”和“记不清楚”缺乏情感回应或共情，且在后半段（7-10轮）陷入了重复的排期询问，可能加重焦虑型患者的压力。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者多次提到“担心这和我的健康状况有关”、“担心这会不会影响生育”，并反复强调“记不清楚/没有详细记录”。",
+      "reason": "患者的行为高度符合“焦虑担忧型”人格，既表现出对健康的过度忧虑，又因焦虑导致对细节记忆的模糊。"
+    },
+    "major_missed_items": [
+      "未询问骨化三醇的用药剂量及安全性监控（高钙血症症状）",
+      "未询问备孕关键项：叶酸补充情况",
+      "未询问男方精液检查情况",
+      "未询问既往盆腔炎或手术史以排除输卵管因素",
+      "未询问甲状腺功能相关症状"
+    ],
+    "strengths": [
+      "对月经周期的采集非常细致，连续三轮追问以获取准确信息",
+      "涵盖了多囊卵巢综合征（PCOS）的初步筛查",
+      "后续检查计划（激素+超声）明确且符合临床路径"
+    ],
+    "weaknesses": [
+      "用药史采集不完整，缺乏剂量和时长，且忽视了活性维生素D的安全性询问",
+      "缺乏对不孕症其他重要因素（男方、输卵管、甲状腺）的筛查",
+      "问诊后期（7-10轮）沟通效率低下，重复询问排期信息，未能有效安抚患者焦虑"
+    ],
+    "judge_confidence": 0.95
+  }
+}

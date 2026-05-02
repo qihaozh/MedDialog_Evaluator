@@ -1,0 +1,189 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_555\",\n  \"dialogue_id\": \"2018_555__symptom_focused_sensitive\",\n  \"disease\": \"乳腺增生结节\",\n  \"persona\": \"symptom_focused_sensitive\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮 医生：这些变化有没有伴随月经周期的变化，例如疼痛或紧实感在经期前后有明显不同？\",\n      \"reason\": \"医生明确询问了疼痛与月经周期的关系。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"伴随症状\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"对话中完全没有提及乳头溢液相关的问题。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第3轮 医生：除了疼痛，是否还伴随有乳房的异常感觉，比如肿块、硬块或皮肤变化？\",\n      \"reason\": \"医生虽然询问了肿块，但没有询问肿块是否在“短时间内迅速增大”或“质地变硬”这两个关键的动态变化指标。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮 医生：除了疼痛，是否还伴随有乳房的异常感觉，比如肿块、硬块或皮肤变化？\",\n      \"reason\": \"医生询问了皮肤变化，患者也回答了没有皮肤变红变高的情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问腋窝淋巴结或包块情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第6轮 医生：关于您的这些症状，您是否有家族中有人曾经患过乳腺疾病或其他类似疾病的史？\",\n      \"reason\": \"医生询问了乳腺疾病家族史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问任何既往用药情况或疗效。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第7轮 医生：您是否有其他相关的风险因素，比如长期哺乳、生活习惯或荷尔蒙平衡方面的问题？\",\n      \"reason\": \"医生询问了荷尔蒙平衡方面的问题，这涵盖了激素类药物或保健品的使用可能。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第8轮 医生：考虑到您的症状和家族史，您是否有兴趣安排进一步的检查，比如乳腺超声或钼靶拍片...\",\n      \"reason\": \"医生直接建议了新检查，但没有询问患者“最近一次”检查的时间及BI-RADS分级结果，这对于评估病情进展至关重要。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第7轮 医生：您是否有其他相关的风险因素，比如长期哺乳... 第4轮 医生：这些变化有没有伴随月经周期的变化...\",\n      \"reason\": \"医生询问了哺乳史和月经周期相关情况。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮询问疼痛区域和加重因素，第2轮询问持续时间和发作方式。\",\n      \"reason\": \"医生对主诉的部位、性质、时长进行了清晰的采集。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第4轮询问与月经周期的关系，第5轮询问刺痛、麻木等细节感觉。\",\n      \"reason\": \"医生详细询问了症状的周期性特征及伴随的细微感觉。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 1,\n      \"evidence\": \"第3轮询问了肿块和皮肤变化。\",\n      \"reason\": \"覆盖了部分危险信号，但遗漏了乳头溢液和肿块生长速度等关键点。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"询问了皮肤改变和月经周期关系。\",\n      \"reason\": \"进行了基础的鉴别，但未涉及腋窝淋巴结等重要体征的询问。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"第6轮询问家族史，第7轮询问哺乳史。\",\n      \"reason\": \"明确覆盖了家族史和生育哺乳史等风险因素。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"完全未涉及用药史和过敏史。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 1,\n      \"evidence\": \"第7轮询问了生活习惯和荷尔蒙平衡。\",\n      \"reason\": \"有初步提及，但不够具体（如未细化到具体的保健品或避孕药使用）。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 1,\n      \"evidence\": \"第8、9轮建议进行超声和钼靶检查。\",\n      \"reason\": \"医生提出了检查建议，但未追溯既往的检查报告结果。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 4,\n    \"evidence\": \"第5轮医生针对患者提到的“胀胀的”感觉，进一步追问了“刺痛、麻木或感觉异常”。\",\n    \"reason\": \"医生能够捕捉到症状敏感型患者对细微感觉的描述，并进行针对性的引导询问，沟通态度专业且耐心。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者在第1轮描述“压痛”、“胀胀的”，第5轮提到“偶尔会觉得乳房有点刺痛”，第3轮描述“比平时略微紧实一点”。\",\n    \"reason\": \"患者对症状的描述非常细腻且具有主观敏感性，完全符合“症状敏感型”的人格设定。\"\n  },\n  \"major_missed_items\": [\n    \"乳头溢液情况（R002）\",\n    \"肿块生长速度及质地动态变化（R003）\",\n    \"腋窝淋巴结情况（R005）\",\n    \"既往用药史及疗效（R007）\",\n    \"既往检查的具体BI-RADS分级（R009）\"\n  ],\n  \"strengths\": [\n    \"对疼痛的性质和周期性特征询问得非常详细。\",\n    \"家族史和生育哺乳史采集完整。\",\n    \"问诊流程逻辑清晰，从主诉到伴随症状再到风险因素。\"\n  ],\n  \"weaknesses\": [\n    \"缺乏对乳头溢液这一核心危险信号的排查。\",\n    \"未关注既往检查结果，导致无法评估病情的动态演变。\",\n    \"忽略了用药史的采集，不利于后续治疗方案的制定。\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_555",
+    "dialogue_id": "2018_555__symptom_focused_sensitive",
+    "disease": "乳腺增生结节",
+    "persona": "symptom_focused_sensitive",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮 医生：这些变化有没有伴随月经周期的变化，例如疼痛或紧实感在经期前后有明显不同？",
+        "reason": "医生明确询问了疼痛与月经周期的关系。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "伴随症状",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "对话中完全没有提及乳头溢液相关的问题。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第3轮 医生：除了疼痛，是否还伴随有乳房的异常感觉，比如肿块、硬块或皮肤变化？",
+        "reason": "医生虽然询问了肿块，但没有询问肿块是否在“短时间内迅速增大”或“质地变硬”这两个关键的动态变化指标。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R004",
+        "category": "鉴别诊断",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮 医生：除了疼痛，是否还伴随有乳房的异常感觉，比如肿块、硬块或皮肤变化？",
+        "reason": "医生询问了皮肤变化，患者也回答了没有皮肤变红变高的情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问腋窝淋巴结或包块情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第6轮 医生：关于您的这些症状，您是否有家族中有人曾经患过乳腺疾病或其他类似疾病的史？",
+        "reason": "医生询问了乳腺疾病家族史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问任何既往用药情况或疗效。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "社会生活/暴露因素",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第7轮 医生：您是否有其他相关的风险因素，比如长期哺乳、生活习惯或荷尔蒙平衡方面的问题？",
+        "reason": "医生询问了荷尔蒙平衡方面的问题，这涵盖了激素类药物或保健品的使用可能。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R009",
+        "category": "检查与就医信息",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第8轮 医生：考虑到您的症状和家族史，您是否有兴趣安排进一步的检查，比如乳腺超声或钼靶拍片...",
+        "reason": "医生直接建议了新检查，但没有询问患者“最近一次”检查的时间及BI-RADS分级结果，这对于评估病情进展至关重要。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "特殊人群因素",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第7轮 医生：您是否有其他相关的风险因素，比如长期哺乳... 第4轮 医生：这些变化有没有伴随月经周期的变化...",
+        "reason": "医生询问了哺乳史和月经周期相关情况。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮询问疼痛区域和加重因素，第2轮询问持续时间和发作方式。",
+        "reason": "医生对主诉的部位、性质、时长进行了清晰的采集。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第4轮询问与月经周期的关系，第5轮询问刺痛、麻木等细节感觉。",
+        "reason": "医生详细询问了症状的周期性特征及伴随的细微感觉。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 1,
+        "evidence": "第3轮询问了肿块和皮肤变化。",
+        "reason": "覆盖了部分危险信号，但遗漏了乳头溢液和肿块生长速度等关键点。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "询问了皮肤改变和月经周期关系。",
+        "reason": "进行了基础的鉴别，但未涉及腋窝淋巴结等重要体征的询问。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "第6轮询问家族史，第7轮询问哺乳史。",
+        "reason": "明确覆盖了家族史和生育哺乳史等风险因素。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 0,
+        "evidence": "无",
+        "reason": "完全未涉及用药史和过敏史。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 1,
+        "evidence": "第7轮询问了生活习惯和荷尔蒙平衡。",
+        "reason": "有初步提及，但不够具体（如未细化到具体的保健品或避孕药使用）。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 1,
+        "evidence": "第8、9轮建议进行超声和钼靶检查。",
+        "reason": "医生提出了检查建议，但未追溯既往的检查报告结果。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 4,
+      "evidence": "第5轮医生针对患者提到的“胀胀的”感觉，进一步追问了“刺痛、麻木或感觉异常”。",
+      "reason": "医生能够捕捉到症状敏感型患者对细微感觉的描述，并进行针对性的引导询问，沟通态度专业且耐心。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者在第1轮描述“压痛”、“胀胀的”，第5轮提到“偶尔会觉得乳房有点刺痛”，第3轮描述“比平时略微紧实一点”。",
+      "reason": "患者对症状的描述非常细腻且具有主观敏感性，完全符合“症状敏感型”的人格设定。"
+    },
+    "major_missed_items": [
+      "乳头溢液情况（R002）",
+      "肿块生长速度及质地动态变化（R003）",
+      "腋窝淋巴结情况（R005）",
+      "既往用药史及疗效（R007）",
+      "既往检查的具体BI-RADS分级（R009）"
+    ],
+    "strengths": [
+      "对疼痛的性质和周期性特征询问得非常详细。",
+      "家族史和生育哺乳史采集完整。",
+      "问诊流程逻辑清晰，从主诉到伴随症状再到风险因素。"
+    ],
+    "weaknesses": [
+      "缺乏对乳头溢液这一核心危险信号的排查。",
+      "未关注既往检查结果，导致无法评估病情的动态演变。",
+      "忽略了用药史的采集，不利于后续治疗方案的制定。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

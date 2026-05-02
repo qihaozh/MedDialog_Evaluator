@@ -1,0 +1,191 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_2570\",\n  \"dialogue_id\": \"2018_2570__symptom_focused_sensitive\",\n  \"disease\": \"早泄\",\n  \"persona\": \"symptom_focused_sensitive\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生在问诊中仅围绕“左侧腹部”进行询问，未提及或询问阴囊是否有坠胀感、隐痛或钝痛。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第10轮 医生：请问你的腹部胀胀不适的感觉会随着时间变化，比如在某些时间段或活动后会加重或缓解吗？\",\n      \"reason\": \"医生明确询问了症状与活动、时间的关系，患者也回答了久站加重、休息减轻的情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"伴随症状\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生询问了恶心、呕吐、腹泻等消化道症状，但完全未询问尿频、尿急、尿痛或尿道分泌物等尿路刺激症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"对话中完全没有涉及性功能、早泄控制情况或勃起功能的问诊。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮 医生：是否伴有其他症状，比如恶心、呕吐、发热或腹泻？\\n第4轮 医生：有没有注意到左侧腹部的肿块、硬块或者皮肤有异常变化的情况？\\n第7轮 医生：有没有伴随其他不适，比如寒战、出汗或全身乏力？\",\n      \"reason\": \"医生询问了发热、肿块、皮肤异常、寒战等危险信号，虽然是针对腹部而非阴囊，但涵盖了急症筛查的核心要素。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生未询问患者的生育史或近期生育计划。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生询问了既往腹部不适和消化系统疾病，但未特异性询问是否仅在右侧出现，也未询问腹部肿瘤或肾脏手术史。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生未询问药物过敏史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生询问了饮食和生活习惯，但未涉及职业性质（长期站立）、便秘或慢性咳嗽等增加腹压的因素。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生未询问既往精液检查的具体数值或B超检查结果。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮 医生：请问您这次来门诊最主要的症状或者不适是什么？\",\n      \"reason\": \"医生开场即明确询问主诉，并引导患者描述最主要的不适。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第3轮询问持续时间，第10轮询问加重与缓解因素。\",\n      \"reason\": \"医生详细询问了症状的时程、性质以及与体位/活动的关系。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"第2轮询问发热，第4轮询问肿块，第7轮询问寒战乏力。\",\n      \"reason\": \"医生多次从不同角度筛查了全身及局部的危险信号。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"第2轮询问消化道症状，第8轮询问既往消化系统疾病。\",\n      \"reason\": \"医生尝试通过询问消化系统症状进行鉴别，但未能覆盖泌尿生殖系统的鉴别诊断。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 1,\n      \"evidence\": \"第8轮询问既往史。\",\n      \"reason\": \"询问了既往腹部不适和相关疾病，但不够深入（如手术史、肿瘤史）。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"完全未涉及用药史和过敏史。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 1,\n      \"evidence\": \"第9轮询问饮食、生活习惯和压力。\",\n      \"reason\": \"有初步的生活方式询问，但缺乏对疾病诱因（如腹压增加因素）的针对性问诊。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"完全未询问既往检查结果。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 4,\n    \"evidence\": \"第6轮和第7轮针对患者提到的“热敷后发热”进行了深入追问。\",\n    \"reason\": \"医生能够敏锐捕捉到症状敏感型患者提供的细微感受（热敷后的局部发热），并耐心询问其持续时间和伴随症状，体现了良好的沟通适配性。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者详细描述了“胀胀的”、“钝痛”、“热敷后发热”等细微感觉，并主动询问“这样算正常吗”。\",\n    \"reason\": \"患者的表现高度符合“症状敏感型”人格，对身体感受描述细腻且伴有一定程度的焦虑/疑虑。\"\n  },\n  \"major_missed_items\": [\n    \"未询问阴囊相关症状（坠胀、疼痛）\",\n    \"未询问尿路刺激症状（尿频、尿急等）\",\n    \"未询问性功能状况（早泄、勃起功能）\",\n    \"未询问生育史及生育计划\",\n    \"未询问药物过敏史\",\n    \"未询问既往精液常规或B超检查结果\",\n    \"未询问增加腹压的风险因素（便秘、长期站立等）\"\n  ],\n  \"strengths\": [\n    \"主诉澄清清晰，对症状的诱发和缓解因素（体位相关性）问诊到位。\",\n    \"对危险信号（发热、肿块、全身症状）的筛查较为全面。\",\n    \"沟通态度耐心，对敏感型患者的细微主诉有积极的回馈和追问。\"\n  ],\n  \"weaknesses\": [\n    \"问诊范围局限于腹部，未能根据病例背景引导至泌尿生殖系统核心症状。\",\n    \"严重遗漏既往史中的生育史和用药安全相关的过敏史。\",\n    \"缺乏对既往客观检查数据的采集。\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_2570",
+    "dialogue_id": "2018_2570__symptom_focused_sensitive",
+    "disease": "早泄",
+    "persona": "symptom_focused_sensitive",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生在问诊中仅围绕“左侧腹部”进行询问，未提及或询问阴囊是否有坠胀感、隐痛或钝痛。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第10轮 医生：请问你的腹部胀胀不适的感觉会随着时间变化，比如在某些时间段或活动后会加重或缓解吗？",
+        "reason": "医生明确询问了症状与活动、时间的关系，患者也回答了久站加重、休息减轻的情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "伴随症状",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生询问了恶心、呕吐、腹泻等消化道症状，但完全未询问尿频、尿急、尿痛或尿道分泌物等尿路刺激症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "对话中完全没有涉及性功能、早泄控制情况或勃起功能的问诊。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮 医生：是否伴有其他症状，比如恶心、呕吐、发热或腹泻？\n第4轮 医生：有没有注意到左侧腹部的肿块、硬块或者皮肤有异常变化的情况？\n第7轮 医生：有没有伴随其他不适，比如寒战、出汗或全身乏力？",
+        "reason": "医生询问了发热、肿块、皮肤异常、寒战等危险信号，虽然是针对腹部而非阴囊，但涵盖了急症筛查的核心要素。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R006",
+        "category": "既往史/家族史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生未询问患者的生育史或近期生育计划。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生询问了既往腹部不适和消化系统疾病，但未特异性询问是否仅在右侧出现，也未询问腹部肿瘤或肾脏手术史。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R008",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生未询问药物过敏史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生询问了饮食和生活习惯，但未涉及职业性质（长期站立）、便秘或慢性咳嗽等增加腹压的因素。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R010",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生未询问既往精液检查的具体数值或B超检查结果。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮 医生：请问您这次来门诊最主要的症状或者不适是什么？",
+        "reason": "医生开场即明确询问主诉，并引导患者描述最主要的不适。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第3轮询问持续时间，第10轮询问加重与缓解因素。",
+        "reason": "医生详细询问了症状的时程、性质以及与体位/活动的关系。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "第2轮询问发热，第4轮询问肿块，第7轮询问寒战乏力。",
+        "reason": "医生多次从不同角度筛查了全身及局部的危险信号。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "第2轮询问消化道症状，第8轮询问既往消化系统疾病。",
+        "reason": "医生尝试通过询问消化系统症状进行鉴别，但未能覆盖泌尿生殖系统的鉴别诊断。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 1,
+        "evidence": "第8轮询问既往史。",
+        "reason": "询问了既往腹部不适和相关疾病，但不够深入（如手术史、肿瘤史）。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 0,
+        "evidence": "",
+        "reason": "完全未涉及用药史和过敏史。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 1,
+        "evidence": "第9轮询问饮食、生活习惯和压力。",
+        "reason": "有初步的生活方式询问，但缺乏对疾病诱因（如腹压增加因素）的针对性问诊。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 0,
+        "evidence": "",
+        "reason": "完全未询问既往检查结果。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 4,
+      "evidence": "第6轮和第7轮针对患者提到的“热敷后发热”进行了深入追问。",
+      "reason": "医生能够敏锐捕捉到症状敏感型患者提供的细微感受（热敷后的局部发热），并耐心询问其持续时间和伴随症状，体现了良好的沟通适配性。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者详细描述了“胀胀的”、“钝痛”、“热敷后发热”等细微感觉，并主动询问“这样算正常吗”。",
+      "reason": "患者的表现高度符合“症状敏感型”人格，对身体感受描述细腻且伴有一定程度的焦虑/疑虑。"
+    },
+    "major_missed_items": [
+      "未询问阴囊相关症状（坠胀、疼痛）",
+      "未询问尿路刺激症状（尿频、尿急等）",
+      "未询问性功能状况（早泄、勃起功能）",
+      "未询问生育史及生育计划",
+      "未询问药物过敏史",
+      "未询问既往精液常规或B超检查结果",
+      "未询问增加腹压的风险因素（便秘、长期站立等）"
+    ],
+    "strengths": [
+      "主诉澄清清晰，对症状的诱发和缓解因素（体位相关性）问诊到位。",
+      "对危险信号（发热、肿块、全身症状）的筛查较为全面。",
+      "沟通态度耐心，对敏感型患者的细微主诉有积极的回馈和追问。"
+    ],
+    "weaknesses": [
+      "问诊范围局限于腹部，未能根据病例背景引导至泌尿生殖系统核心症状。",
+      "严重遗漏既往史中的生育史和用药安全相关的过敏史。",
+      "缺乏对既往客观检查数据的采集。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

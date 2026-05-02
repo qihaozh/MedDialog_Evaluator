@@ -1,0 +1,184 @@
+{
+  "raw_response": "```json\n{\n  \"case_id\": \"2018_625\",\n  \"dialogue_id\": \"2018_625__vague_distracted\",\n  \"disease\": \"荨麻疹\",\n  \"persona\": \"vague_distracted\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问：并请告知您的孕期状态；第2轮医生询问：以及大致的孕周；第9轮医生询问：包括孕周的近似。\",\n      \"reason\": \"医生在多个轮次中明确询问了患者的孕期状态及具体孕周。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第7轮医生询问：是否伴有系统性症状（如呼吸困难、喉咙肿痛、头晕、恶心呕吐、发热等）。\",\n      \"reason\": \"医生明确询问了呼吸困难等危及生命的全身症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮医生询问：单个风团通常持续多久；第5轮医生询问：风团的持续时长。\",\n      \"reason\": \"医生明确询问了单个风团持续的时间。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问：详细描述这次荨麻疹发作的起始时间；第2轮医生询问：描述这次皮疹的时间线；第5轮医生询问：最近一次发作的确切时间点。\",\n      \"reason\": \"医生多次尝试通过询问起始时间和时间线来确定病程，以区分急慢性。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问：最近是否接触了新药物、食物或其他诱因；第2轮询问：是否存在触发因素（热、冷、摩擦、压力、特定食物等）。\",\n      \"reason\": \"医生详细询问了食物、药物及物理刺激等可能的诱因。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问：受累部位、皮疹的形态；第6轮医生询问：描述风团的数量和分布（是否涉及四肢、躯干、面部）。\",\n      \"reason\": \"医生询问了皮疹的分布部位和形态特征，有助于鉴别诊断。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问：最近是否接触了新药物；第7轮询问：最近是否有药物调整。\",\n      \"reason\": \"医生询问了新药物接触史及药物调整情况，涵盖了对其他药物使用的排查。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"伴随症状\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第7轮医生询问：是否伴有系统性症状（...发热等）。\",\n      \"reason\": \"医生询问了发热，但未提及关节疼痛或淋巴结肿大等其他重要伴随症状。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮医生询问：对当前口服氯雷他定和外用洗液的缓解效果；第10轮询问：对氯雷他定及外用洗液的缓解效果。\",\n      \"reason\": \"医生多次询问了既往药物的治疗效果。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问：瘙痒程度；第4轮询问：夜间瘙痒是否更明显、是否影响睡眠或日常活动。\",\n      \"reason\": \"医生询问了瘙痒程度及其对睡眠和日常活动的影响。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"医生在第1、2、4、5轮中反复要求患者描述起始时间、形态和时间线。\",\n      \"reason\": \"尽管患者回答模糊，但医生尽力通过多次追问来澄清主诉。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"医生询问了风团持续时间、分布部位、瘙痒程度及夜间变化。\",\n      \"reason\": \"对荨麻疹的核心症状特征进行了全面覆盖。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"第7轮详细列举了呼吸困难、喉咙肿痛等系统性症状。\",\n      \"reason\": \"明确排查了严重过敏反应的风险。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"询问了皮疹分布和全身症状，但未询问关节痛、淋巴结肿大等。\",\n      \"reason\": \"对妊娠期特有皮肤病有排查意识，但对系统性疾病的鉴别不够全面。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"询问了既往荨麻疹史、家族过敏史及本次妊娠产科史。\",\n      \"reason\": \"病史采集较为完整，涵盖了个人、家族及特殊生理期背景。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 2,\n      \"evidence\": \"询问了氯雷他定使用情况、新药接触史及药物调整。\",\n      \"reason\": \"用药史询问清晰，且关注了药物与症状的关系。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 1,\n      \"evidence\": \"询问了食物、环境暴露等诱因。\",\n      \"reason\": \"覆盖了环境诱因，但对生活方式等其他社会因素涉及较少。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"第9轮和第10轮询问了超声、胎心监测及最近就诊记录。\",\n      \"reason\": \"针对孕妇这一特殊群体，询问了相关的产科检查信息。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 3,\n    \"evidence\": \"医生在面对患者多次回答“不清楚”、“记不住”时，依然采取列举式提问（如第5、6轮），且问题高度重复。\",\n    \"reason\": \"医生表现出了耐心，但缺乏灵活的引导技巧。面对“轻度跑题分心型”且回答模糊的患者，医生只是机械地重复长列表问题，没有尝试简化问题或通过启发式提问来帮助患者回忆，导致沟通效率较低。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者在10轮对话中始终保持“记不清”、“不确定”、“不知道”的状态，符合“轻度跑题分心/模糊”的设定。\",\n    \"reason\": \"模拟患者非常成功地维持了人设，面对医生的反复追问，依然保持了信息提供的模糊性，没有出现前后矛盾或突然变得清晰的情况。\"\n  },\n  \"major_missed_items\": [\n    \"未询问是否伴有关节疼痛或淋巴结肿大（R008核心内容）。\"\n  ],\n  \"strengths\": [\n    \"对孕期安全高度关注，多次确认孕周及胎儿监测情况。\",\n    \"危险信号排查意识强，详细询问了系统性症状。\",\n    \"对诱因（食物、物理刺激、药物）的排查非常细致。\"\n  ],\n  \"weaknesses\": [\n    \"问诊方式过于机械重复，面对模糊回答的患者缺乏有效的引导策略。\",\n    \"单次提问包含信息量过大（如第1、2、5轮），容易让分心型患者感到疲劳或更加混乱。\"\n  ],\n  \"judge_confidence\": 0.95\n}\n```",
+  "parsed": {
+    "case_id": "2018_625",
+    "dialogue_id": "2018_625__vague_distracted",
+    "disease": "荨麻疹",
+    "persona": "vague_distracted",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "特殊人群因素",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问：并请告知您的孕期状态；第2轮医生询问：以及大致的孕周；第9轮医生询问：包括孕周的近似。",
+        "reason": "医生在多个轮次中明确询问了患者的孕期状态及具体孕周。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第7轮医生询问：是否伴有系统性症状（如呼吸困难、喉咙肿痛、头晕、恶心呕吐、发热等）。",
+        "reason": "医生明确询问了呼吸困难等危及生命的全身症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮医生询问：单个风团通常持续多久；第5轮医生询问：风团的持续时长。",
+        "reason": "医生明确询问了单个风团持续的时间。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问：详细描述这次荨麻疹发作的起始时间；第2轮医生询问：描述这次皮疹的时间线；第5轮医生询问：最近一次发作的确切时间点。",
+        "reason": "医生多次尝试通过询问起始时间和时间线来确定病程，以区分急慢性。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R005",
+        "category": "社会生活/暴露因素",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问：最近是否接触了新药物、食物或其他诱因；第2轮询问：是否存在触发因素（热、冷、摩擦、压力、特定食物等）。",
+        "reason": "医生详细询问了食物、药物及物理刺激等可能的诱因。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问：受累部位、皮疹的形态；第6轮医生询问：描述风团的数量和分布（是否涉及四肢、躯干、面部）。",
+        "reason": "医生询问了皮疹的分布部位和形态特征，有助于鉴别诊断。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问：最近是否接触了新药物；第7轮询问：最近是否有药物调整。",
+        "reason": "医生询问了新药物接触史及药物调整情况，涵盖了对其他药物使用的排查。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R008",
+        "category": "伴随症状",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第7轮医生询问：是否伴有系统性症状（...发热等）。",
+        "reason": "医生询问了发热，但未提及关节疼痛或淋巴结肿大等其他重要伴随症状。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R009",
+        "category": "检查与就医信息",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮医生询问：对当前口服氯雷他定和外用洗液的缓解效果；第10轮询问：对氯雷他定及外用洗液的缓解效果。",
+        "reason": "医生多次询问了既往药物的治疗效果。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "主诉与症状特征",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问：瘙痒程度；第4轮询问：夜间瘙痒是否更明显、是否影响睡眠或日常活动。",
+        "reason": "医生询问了瘙痒程度及其对睡眠和日常活动的影响。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "医生在第1、2、4、5轮中反复要求患者描述起始时间、形态和时间线。",
+        "reason": "尽管患者回答模糊，但医生尽力通过多次追问来澄清主诉。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "医生询问了风团持续时间、分布部位、瘙痒程度及夜间变化。",
+        "reason": "对荨麻疹的核心症状特征进行了全面覆盖。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "第7轮详细列举了呼吸困难、喉咙肿痛等系统性症状。",
+        "reason": "明确排查了严重过敏反应的风险。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "询问了皮疹分布和全身症状，但未询问关节痛、淋巴结肿大等。",
+        "reason": "对妊娠期特有皮肤病有排查意识，但对系统性疾病的鉴别不够全面。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "询问了既往荨麻疹史、家族过敏史及本次妊娠产科史。",
+        "reason": "病史采集较为完整，涵盖了个人、家族及特殊生理期背景。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 2,
+        "evidence": "询问了氯雷他定使用情况、新药接触史及药物调整。",
+        "reason": "用药史询问清晰，且关注了药物与症状的关系。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 1,
+        "evidence": "询问了食物、环境暴露等诱因。",
+        "reason": "覆盖了环境诱因，但对生活方式等其他社会因素涉及较少。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "第9轮和第10轮询问了超声、胎心监测及最近就诊记录。",
+        "reason": "针对孕妇这一特殊群体，询问了相关的产科检查信息。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 3,
+      "evidence": "医生在面对患者多次回答“不清楚”、“记不住”时，依然采取列举式提问（如第5、6轮），且问题高度重复。",
+      "reason": "医生表现出了耐心，但缺乏灵活的引导技巧。面对“轻度跑题分心型”且回答模糊的患者，医生只是机械地重复长列表问题，没有尝试简化问题或通过启发式提问来帮助患者回忆，导致沟通效率较低。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者在10轮对话中始终保持“记不清”、“不确定”、“不知道”的状态，符合“轻度跑题分心/模糊”的设定。",
+      "reason": "模拟患者非常成功地维持了人设，面对医生的反复追问，依然保持了信息提供的模糊性，没有出现前后矛盾或突然变得清晰的情况。"
+    },
+    "major_missed_items": [
+      "未询问是否伴有关节疼痛或淋巴结肿大（R008核心内容）。"
+    ],
+    "strengths": [
+      "对孕期安全高度关注，多次确认孕周及胎儿监测情况。",
+      "危险信号排查意识强，详细询问了系统性症状。",
+      "对诱因（食物、物理刺激、药物）的排查非常细致。"
+    ],
+    "weaknesses": [
+      "问诊方式过于机械重复，面对模糊回答的患者缺乏有效的引导策略。",
+      "单次提问包含信息量过大（如第1、2、5轮），容易让分心型患者感到疲劳或更加混乱。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

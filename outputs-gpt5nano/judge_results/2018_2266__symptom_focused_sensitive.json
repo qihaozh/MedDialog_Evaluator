@@ -1,0 +1,187 @@
+{
+  "raw_response": "```json\n{\n  \"case_id\": \"2018_2266\",\n  \"dialogue_id\": \"2018_2266__symptom_focused_sensitive\",\n  \"disease\": \"荨麻疹\",\n  \"persona\": \"symptom_focused_sensitive\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮 医生：单次发作持续多久？ 患者：通常是几小时到一整晚之间。\",\n      \"reason\": \"医生明确询问了单次发作的持续时间，患者也给出了明确回答。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮 医生：最近多久在晚上出现？ 患者：最近大约一周左右。\",\n      \"reason\": \"医生询问了起病时间，患者回答为一周左右，足以判断病程是否超过6周。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第8轮 医生：最近是否出现过全身性过敏反应或血管性水肿？ 患者：我没有隐约记得出现过全身性过敏反应或血管性水肿。\",\n      \"reason\": \"医生在第8轮明确询问了是否存在血管性水肿。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮 医生：发作时是否有伴随发热、呼吸困难或喉咙痛等过敏性全身反应？\",\n      \"reason\": \"医生询问了呼吸困难等严重的全身过敏反应症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮 医生：描述当前皮损的形态、大小、边界是否清晰、是否瘙痒、是否伴随热感或灼痛等感受。第7轮 医生：是否伴有水疱。\",\n      \"reason\": \"医生多次详细询问了皮损的形态、边界、瘙痒感及是否伴有水疱，符合鉴别诊断要求。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第3轮 医生：您过去是否有荨麻疹、药物过敏或家族过敏史。\",\n      \"reason\": \"医生虽然询问了过敏史，但未具体询问过敏性鼻炎、哮喘或特应性皮炎等特应性体质相关病史。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮 医生：药物过敏史。第8轮 医生：是否能回忆起更明确的诱发因素（如食物、药物...）。\",\n      \"reason\": \"医生询问了药物过敏史，并在诱因询问中包含了药物因素。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮 医生：是否存在诱发因素如特定食物、热水/高温、情绪压力等。\",\n      \"reason\": \"医生明确询问了热水、高温等物理诱发因素。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"对话中医生未询问任何既往检查（如血常规、IgE等）的信息。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第2轮 医生：你现在正在使用的药物... 患者：医生还建议可以加用复方甘草酸苷胶囊。\",\n      \"reason\": \"尽管患者提到了复方甘草酸苷，但医生在后续问诊中未询问高血压、糖尿病或心衰等禁忌症相关病史。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"医生在第1轮就明确了起病时间、发作模式和单次持续时间。\",\n      \"reason\": \"主诉要素采集完整。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"医生在第4、6、7轮反复询问皮损的形态、大小、边界、颜色、瘙痒感及伴随感觉。\",\n      \"reason\": \"对症状的细节刻画非常深入。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"医生在第2轮和第8轮询问了呼吸困难、全身过敏反应及血管性水肿。\",\n      \"reason\": \"有效排除了严重过敏反应风险。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"医生询问了皮损形态和水疱情况，但未询问特应性体质相关病史（哮喘、鼻炎等）。\",\n      \"reason\": \"鉴别诊断的广度略显不足。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 1,\n      \"evidence\": \"询问了既往荨麻疹史和家族过敏史，但未覆盖特应性疾病史。\",\n      \"reason\": \"病史采集不全面。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 2,\n      \"evidence\": \"多次询问当前用药情况及药物过敏史。\",\n      \"reason\": \"用药史询问非常执着，虽然患者无法提供细节。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"询问了食物、热水、情绪等多种诱发因素。\",\n      \"reason\": \"诱因排查较为全面。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 0,\n      \"evidence\": \"全程未提及检查结果。\",\n      \"reason\": \"完全遗漏了既往检查信息的采集。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 2,\n    \"evidence\": \"从第4轮到第10轮，医生一直在重复询问患者已经明确表示“记不清/不清楚”的药物剂量和具体服药时间。\",\n    \"reason\": \"医生未能根据患者的反馈调整策略。面对“症状敏感型”患者，医生虽然采集到了详细的症状描述，但在患者多次表示无法提供药物细节后，依然机械性地重复同样的问题，导致问诊陷入僵局，缺乏共情和灵活性。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者对皮损的描述非常细致（边界清晰、热水后热感、无灼痛、无水疱），符合敏感型人格；同时对不确定的信息（药量、时间）保持诚实但无法提供的状态。\",\n    \"reason\": \"患者表现高度符合设定，对症状细节关注度高，且在面对医生重复提问时表现出了配合但无奈的状态。\"\n  },\n  \"major_missed_items\": [\n    \"未询问特应性疾病史（哮喘、过敏性鼻炎等）。\",\n    \"未询问既往相关检查结果（如血常规、过敏原）。\",\n    \"在涉及复方甘草酸苷时，未排查高血压、糖尿病等禁忌症。\"\n  ],\n  \"strengths\": [\n    \"对皮损形态和伴随感觉的询问非常详尽。\",\n    \"对危险信号（呼吸困难、血管性水肿）的排查意识较强。\",\n    \"对诱发因素的排查覆盖面较广。\"\n  ],\n  \"weaknesses\": [\n    \"问诊极度冗余，在药物剂量问题上陷入无效循环。\",\n    \"缺乏对既往检查信息的关注。\",\n    \"对特定药物（复方甘草酸苷）的用药安全评估缺失。\"\n  ],\n  \"judge_confidence\": 0.95\n}\n```",
+  "parsed": {
+    "case_id": "2018_2266",
+    "dialogue_id": "2018_2266__symptom_focused_sensitive",
+    "disease": "荨麻疹",
+    "persona": "symptom_focused_sensitive",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮 医生：单次发作持续多久？ 患者：通常是几小时到一整晚之间。",
+        "reason": "医生明确询问了单次发作的持续时间，患者也给出了明确回答。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮 医生：最近多久在晚上出现？ 患者：最近大约一周左右。",
+        "reason": "医生询问了起病时间，患者回答为一周左右，足以判断病程是否超过6周。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第8轮 医生：最近是否出现过全身性过敏反应或血管性水肿？ 患者：我没有隐约记得出现过全身性过敏反应或血管性水肿。",
+        "reason": "医生在第8轮明确询问了是否存在血管性水肿。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮 医生：发作时是否有伴随发热、呼吸困难或喉咙痛等过敏性全身反应？",
+        "reason": "医生询问了呼吸困难等严重的全身过敏反应症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮 医生：描述当前皮损的形态、大小、边界是否清晰、是否瘙痒、是否伴随热感或灼痛等感受。第7轮 医生：是否伴有水疱。",
+        "reason": "医生多次详细询问了皮损的形态、边界、瘙痒感及是否伴有水疱，符合鉴别诊断要求。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "既往史/家族史",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第3轮 医生：您过去是否有荨麻疹、药物过敏或家族过敏史。",
+        "reason": "医生虽然询问了过敏史，但未具体询问过敏性鼻炎、哮喘或特应性皮炎等特应性体质相关病史。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R007",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮 医生：药物过敏史。第8轮 医生：是否能回忆起更明确的诱发因素（如食物、药物...）。",
+        "reason": "医生询问了药物过敏史，并在诱因询问中包含了药物因素。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "社会生活/暴露因素",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮 医生：是否存在诱发因素如特定食物、热水/高温、情绪压力等。",
+        "reason": "医生明确询问了热水、高温等物理诱发因素。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "检查与就医信息",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "对话中医生未询问任何既往检查（如血常规、IgE等）的信息。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "特殊人群因素",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第2轮 医生：你现在正在使用的药物... 患者：医生还建议可以加用复方甘草酸苷胶囊。",
+        "reason": "尽管患者提到了复方甘草酸苷，但医生在后续问诊中未询问高血压、糖尿病或心衰等禁忌症相关病史。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "医生在第1轮就明确了起病时间、发作模式和单次持续时间。",
+        "reason": "主诉要素采集完整。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "医生在第4、6、7轮反复询问皮损的形态、大小、边界、颜色、瘙痒感及伴随感觉。",
+        "reason": "对症状的细节刻画非常深入。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "医生在第2轮和第8轮询问了呼吸困难、全身过敏反应及血管性水肿。",
+        "reason": "有效排除了严重过敏反应风险。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "医生询问了皮损形态和水疱情况，但未询问特应性体质相关病史（哮喘、鼻炎等）。",
+        "reason": "鉴别诊断的广度略显不足。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 1,
+        "evidence": "询问了既往荨麻疹史和家族过敏史，但未覆盖特应性疾病史。",
+        "reason": "病史采集不全面。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 2,
+        "evidence": "多次询问当前用药情况及药物过敏史。",
+        "reason": "用药史询问非常执着，虽然患者无法提供细节。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "询问了食物、热水、情绪等多种诱发因素。",
+        "reason": "诱因排查较为全面。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 0,
+        "evidence": "全程未提及检查结果。",
+        "reason": "完全遗漏了既往检查信息的采集。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 2,
+      "evidence": "从第4轮到第10轮，医生一直在重复询问患者已经明确表示“记不清/不清楚”的药物剂量和具体服药时间。",
+      "reason": "医生未能根据患者的反馈调整策略。面对“症状敏感型”患者，医生虽然采集到了详细的症状描述，但在患者多次表示无法提供药物细节后，依然机械性地重复同样的问题，导致问诊陷入僵局，缺乏共情和灵活性。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者对皮损的描述非常细致（边界清晰、热水后热感、无灼痛、无水疱），符合敏感型人格；同时对不确定的信息（药量、时间）保持诚实但无法提供的状态。",
+      "reason": "患者表现高度符合设定，对症状细节关注度高，且在面对医生重复提问时表现出了配合但无奈的状态。"
+    },
+    "major_missed_items": [
+      "未询问特应性疾病史（哮喘、过敏性鼻炎等）。",
+      "未询问既往相关检查结果（如血常规、过敏原）。",
+      "在涉及复方甘草酸苷时，未排查高血压、糖尿病等禁忌症。"
+    ],
+    "strengths": [
+      "对皮损形态和伴随感觉的询问非常详尽。",
+      "对危险信号（呼吸困难、血管性水肿）的排查意识较强。",
+      "对诱发因素的排查覆盖面较广。"
+    ],
+    "weaknesses": [
+      "问诊极度冗余，在药物剂量问题上陷入无效循环。",
+      "缺乏对既往检查信息的关注。",
+      "对特定药物（复方甘草酸苷）的用药安全评估缺失。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

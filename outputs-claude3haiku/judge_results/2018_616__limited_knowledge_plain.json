@@ -1,0 +1,188 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_616\",\n  \"dialogue_id\": \"2018_616__limited_knowledge_plain\",\n  \"disease\": \"股癣\",\n  \"persona\": \"limited_knowledge_plain\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮：医生：请问您的主要不适部位是在股部吗？症状具体表现是怎样的？患者：对，是在大腿根部那一块。\",\n      \"reason\": \"医生询问了具体部位，患者明确回答在大腿根部。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生仅询问了“症状具体表现”，在患者回答“痒、红”后，未进一步追问皮疹的形态特征（如是否呈环状、边界是否清楚、是否有脱屑）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮：患者：感觉很痒，有时候还会还有点红。\",\n      \"reason\": \"医生通过开放式提问获取了瘙痒这一关键伴随症状的信息。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮：医生：除了股部的症状外，您还有其他部位出现类似的变化或不适吗？\",\n      \"reason\": \"医生明确询问了身体其他部位是否有类似症状，有助于鉴别和寻找病因。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮：医生：这些症状加重的时候，是否会伴有其他不适，比如肿胀、渗液或有异味的情况？\",\n      \"reason\": \"医生询问了肿胀、渗液等继发感染迹象，排除了急症风险。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮：医生：是否采取过什么缓解方法？患者：我没怎么用什么办法，主要就是忍着。\",\n      \"reason\": \"医生询问了缓解方法，患者明确表示未采取任何措施，从而间接确认了未自行用药（包括激素类药膏）。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问糖尿病史或免疫抑制剂使用史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第7轮至第10轮：医生询问了生活习惯、透气衣物、运动出汗及汗后处理情况。\",\n      \"reason\": \"医生非常详细地询问了潮湿、多汗、衣物透气性等诱发因素。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第6轮：医生：或者家里有人有皮肤感染方面的困扰？\",\n      \"reason\": \"医生询问了家属是否有类似症状，虽然未提及宠物接触史，但已覆盖核心家族接触史。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问是否进行过真菌镜检等相关实验室检查。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮和第2轮明确了部位（大腿根部）和病程（两周）。\",\n      \"reason\": \"医生在开场阶段快速准确地锁定了主诉的核心要素。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 1,\n      \"evidence\": \"询问了瘙痒和红肿，但未询问皮疹的形态（环状、边界、脱屑）。\",\n      \"reason\": \"对于皮肤科疾病，皮疹形态是诊断的关键，医生在此处询问不够深入。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"第5轮询问了肿胀、渗液、异味等继发感染表现。\",\n      \"reason\": \"医生有意识地排除了局部感染加重的风险。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"第3轮询问其他部位症状，第6轮询问既往史和家族史。\",\n      \"reason\": \"医生通过询问其他部位感染和家族史，较好地完成了鉴别诊断的思路。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 0,\n      \"evidence\": \"未询问糖尿病等系统性疾病史。\",\n      \"reason\": \"完全遗漏了对易感因素（如糖尿病）的排查。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"第4轮询问了缓解方法，但未询问药物过敏史。\",\n      \"reason\": \"虽然确认了本次发病未用药，但常规的过敏史询问缺失。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"第7-10轮详细询问了运动、出汗、换衣习惯。\",\n      \"reason\": \"对生活方式和暴露因素的询问非常到位，有助于后续的生活指导。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 0,\n      \"evidence\": \"未询问任何既往检查情况。\",\n      \"reason\": \"遗漏了对既往诊疗经过中检查信息的采集。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"医生使用了“大腿根部”、“透气的衣服”、“汗湿”等通俗易懂的词汇，且提问方式直接、循序渐进。\",\n    \"reason\": \"医生充分考虑了患者医学知识有限的特点，沟通顺畅，没有使用深奥的医学术语。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者回答简单直接，描述症状使用“很痒”、“有点红”，符合医学知识有限的设定。\",\n    \"reason\": \"患者表现自然，符合设定的性格特征。\"\n  },\n  \"major_missed_items\": [\n    \"未询问皮疹的具体形态（如环状、边界是否清楚、是否有脱屑）\",\n    \"未询问糖尿病史或免疫抑制状态\",\n    \"未询问既往是否做过真菌镜检\",\n    \"未询问药物过敏史\"\n  ],\n  \"strengths\": [\n    \"对生活习惯（多汗、运动、衣物更换）的询问非常详尽\",\n    \"对继发感染信号（渗液、异味）的排查意识较强\",\n    \"问诊逻辑清晰，语言通俗易懂\"\n  ],\n  \"weaknesses\": [\n    \"缺乏对皮肤病专科体征（皮疹形态）的口头询问\",\n    \"忽视了系统性基础疾病（如糖尿病）对真菌感染的影响\",\n    \"未采集既往检查信息\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_616",
+    "dialogue_id": "2018_616__limited_knowledge_plain",
+    "disease": "股癣",
+    "persona": "limited_knowledge_plain",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮：医生：请问您的主要不适部位是在股部吗？症状具体表现是怎样的？患者：对，是在大腿根部那一块。",
+        "reason": "医生询问了具体部位，患者明确回答在大腿根部。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生仅询问了“症状具体表现”，在患者回答“痒、红”后，未进一步追问皮疹的形态特征（如是否呈环状、边界是否清楚、是否有脱屑）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮：患者：感觉很痒，有时候还会还有点红。",
+        "reason": "医生通过开放式提问获取了瘙痒这一关键伴随症状的信息。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "鉴别诊断",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮：医生：除了股部的症状外，您还有其他部位出现类似的变化或不适吗？",
+        "reason": "医生明确询问了身体其他部位是否有类似症状，有助于鉴别和寻找病因。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮：医生：这些症状加重的时候，是否会伴有其他不适，比如肿胀、渗液或有异味的情况？",
+        "reason": "医生询问了肿胀、渗液等继发感染迹象，排除了急症风险。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮：医生：是否采取过什么缓解方法？患者：我没怎么用什么办法，主要就是忍着。",
+        "reason": "医生询问了缓解方法，患者明确表示未采取任何措施，从而间接确认了未自行用药（包括激素类药膏）。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R007",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问糖尿病史或免疫抑制剂使用史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第7轮至第10轮：医生询问了生活习惯、透气衣物、运动出汗及汗后处理情况。",
+        "reason": "医生非常详细地询问了潮湿、多汗、衣物透气性等诱发因素。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第6轮：医生：或者家里有人有皮肤感染方面的困扰？",
+        "reason": "医生询问了家属是否有类似症状，虽然未提及宠物接触史，但已覆盖核心家族接触史。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R010",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问是否进行过真菌镜检等相关实验室检查。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮和第2轮明确了部位（大腿根部）和病程（两周）。",
+        "reason": "医生在开场阶段快速准确地锁定了主诉的核心要素。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 1,
+        "evidence": "询问了瘙痒和红肿，但未询问皮疹的形态（环状、边界、脱屑）。",
+        "reason": "对于皮肤科疾病，皮疹形态是诊断的关键，医生在此处询问不够深入。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "第5轮询问了肿胀、渗液、异味等继发感染表现。",
+        "reason": "医生有意识地排除了局部感染加重的风险。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "第3轮询问其他部位症状，第6轮询问既往史和家族史。",
+        "reason": "医生通过询问其他部位感染和家族史，较好地完成了鉴别诊断的思路。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 0,
+        "evidence": "未询问糖尿病等系统性疾病史。",
+        "reason": "完全遗漏了对易感因素（如糖尿病）的排查。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "第4轮询问了缓解方法，但未询问药物过敏史。",
+        "reason": "虽然确认了本次发病未用药，但常规的过敏史询问缺失。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "第7-10轮详细询问了运动、出汗、换衣习惯。",
+        "reason": "对生活方式和暴露因素的询问非常到位，有助于后续的生活指导。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 0,
+        "evidence": "未询问任何既往检查情况。",
+        "reason": "遗漏了对既往诊疗经过中检查信息的采集。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "医生使用了“大腿根部”、“透气的衣服”、“汗湿”等通俗易懂的词汇，且提问方式直接、循序渐进。",
+      "reason": "医生充分考虑了患者医学知识有限的特点，沟通顺畅，没有使用深奥的医学术语。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者回答简单直接，描述症状使用“很痒”、“有点红”，符合医学知识有限的设定。",
+      "reason": "患者表现自然，符合设定的性格特征。"
+    },
+    "major_missed_items": [
+      "未询问皮疹的具体形态（如环状、边界是否清楚、是否有脱屑）",
+      "未询问糖尿病史或免疫抑制状态",
+      "未询问既往是否做过真菌镜检",
+      "未询问药物过敏史"
+    ],
+    "strengths": [
+      "对生活习惯（多汗、运动、衣物更换）的询问非常详尽",
+      "对继发感染信号（渗液、异味）的排查意识较强",
+      "问诊逻辑清晰，语言通俗易懂"
+    ],
+    "weaknesses": [
+      "缺乏对皮肤病专科体征（皮疹形态）的口头询问",
+      "忽视了系统性基础疾病（如糖尿病）对真菌感染的影响",
+      "未采集既往检查信息"
+    ],
+    "judge_confidence": 0.95
+  }
+}

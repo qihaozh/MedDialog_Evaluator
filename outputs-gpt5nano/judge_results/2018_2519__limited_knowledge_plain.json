@@ -1,0 +1,187 @@
+{
+  "raw_response": "```json\n{\n  \"case_id\": \"2018_2519\",\n  \"dialogue_id\": \"2018_2519__limited_knowledge_plain\",\n  \"disease\": \"胃炎；焦虑抑郁\",\n  \"persona\": \"limited_knowledge_plain\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问：出现的时间、持续多久、强度（0-10分）...以及与进食、睡眠、情绪波动的关系和是否有放射痛、是否更明显在某些时段等。\",\n      \"reason\": \"医生在第一轮详细询问了症状的时间线、诱发因素（进食、情绪、睡眠）及特征。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮询问是否有腹痛、恶心、呕吐、腹胀、嗳气；第6轮询问进食后是否更容易出现胃部不适、嗳气、反酸或腹胀；第7轮询问是否出现新的消化道症状（如餐后疼痛、腹胀、嗳气、反酸、早饱、吐酸等）。\",\n      \"reason\": \"医生多次、全面地询问了胃炎相关的典型伴随症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮询问：是否出现腹痛加重、黑便、呕血或体重明显下降等警示症状；第7轮询问：是否有体重变化或红旗症状如便血等。\",\n      \"reason\": \"医生明确询问了消化系统的报警症状，包括黑便、呕血、体重下降等。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第9轮询问：最近是否有自杀想法、计划或未遂等风险；第10轮再次确认：并再次确认是否存在自杀念头等风险。\",\n      \"reason\": \"医生在问诊后期两次明确评估了患者的自杀风险，符合医疗安全要求。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第1轮和第7轮仅询问了“便秘或腹泻”。\",\n      \"reason\": \"医生虽然询问了是否存在便秘或腹泻，但未进一步询问粪便性状（如干结或稀便）以及排便后腹部不适是否缓解，不足以充分鉴别肠易激综合征。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无。\",\n      \"reason\": \"对话中完全没有提及既往胃镜检查的时间及结果，这是评估胃炎严重程度的关键信息。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2、3、4轮医生反复追问氟哌噻吨美利曲辛片和舒肝解郁胶囊的具体剂量、用药频次及副作用。\",\n      \"reason\": \"医生针对患者目前使用的精神类药物进行了详细的依从性和剂量核实。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮询问：以及近来是否有酒精、咖啡因、烟草或NSAIDs等可能影响胃部的使用或摄入变化？\",\n      \"reason\": \"医生明确询问了NSAIDs等可能损伤胃黏膜的药物使用情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮询问压力源；第6轮询问新的压力事件或生活变化；第9轮询问每天的作息安排。\",\n      \"reason\": \"医生对患者的心理应激源、生活压力及作息进行了多轮探讨。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无。\",\n      \"reason\": \"医生未询问幽门螺杆菌（Hp）的检测或治疗史。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮医生要求患者按时间线讲清楚最近两个月的情况，并列举了多个维度（时间、持续多久、强度等）。\",\n      \"reason\": \"医生在开篇即对主诉进行了系统性的澄清引导。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第1轮询问了症状的诱因、性质、放射痛及时间规律；第2轮细化了睡眠障碍的具体表现。\",\n      \"reason\": \"对主要症状（腹部不适和睡眠）的特征描述采集完整。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"第5、7轮询问消化道报警症状，第9、10轮询问自杀风险。\",\n      \"reason\": \"对躯体和心理两方面的危险信号均有明确覆盖。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"询问了基本的消化道症状和排便习惯（便秘/腹泻）。\",\n      \"reason\": \"虽然覆盖了基本症状，但对肠易激综合征等共病鉴别的深度不足（缺粪便性状和缓解因素）。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 0,\n      \"evidence\": \"未询问既往病史、手术史或家族史。\",\n      \"reason\": \"完全遗漏了既往胃镜检查这一核心病史信息。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 2,\n      \"evidence\": \"详细核实了当前精神类药物的使用情况，并排查了NSAIDs药物。\",\n      \"reason\": \"用药史询问详尽，尤其是针对患者提到的特定药物。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"询问了压力源、生活事件、作息、运动及烟酒摄入。\",\n      \"reason\": \"社会心理因素和生活方式评估非常全面。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 0,\n      \"evidence\": \"未询问任何既往检查结果（如Hp、胃镜、化验等）。\",\n      \"reason\": \"完全缺失对既往客观检查信息的采集。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 4,\n    \"evidence\": \"医生在面对“医学知识有限型”患者时，虽然第一轮提问过于密集，但在后续轮次中能够耐心引导患者核对药盒，并详细解释非药物干预的具体方法。\",\n    \"reason\": \"医生展现了较好的耐心，尤其是在处理患者不确定用药信息时，给出了明确的行动建议（拍药盒）。但在提问策略上，初期问题过于堆砌，可能让此类患者感到压力。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者表现出对药物名称和剂量的模糊（“不确定”、“记不清”），对医学术语（如NSAIDs）没有主动反馈，且更关注直观的身体感受（“咕咕叫”、“紧张感”）。\",\n    \"reason\": \"完全符合“医学知识有限型”的设定，表现自然且一致。\"\n  },\n  \"major_missed_items\": [\n    \"既往胃镜检查的时间及结果\",\n    \"幽门螺杆菌（Hp）感染及治疗史\",\n    \"粪便性状及排便后症状是否缓解（用于鉴别IBS）\"\n  ],\n  \"strengths\": [\n    \"对自杀风险的评估非常到位，体现了对心理疾病患者的安全意识。\",\n    \"对当前用药情况的核实非常细致，多次追问剂量和频次。\",\n    \"非药物干预建议具体且具有可操作性。\"\n  ],\n  \"weaknesses\": [\n    \"单轮提问包含信息量过大，容易导致患者漏答（如第1、2轮）。\",\n    \"严重缺失既往客观检查史（胃镜、Hp）的询问。\",\n    \"鉴别诊断思路较窄，未深入探究肠道症状特征。\"\n  ],\n  \"judge_confidence\": 0.95\n}\n```",
+  "parsed": {
+    "case_id": "2018_2519",
+    "dialogue_id": "2018_2519__limited_knowledge_plain",
+    "disease": "胃炎；焦虑抑郁",
+    "persona": "limited_knowledge_plain",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问：出现的时间、持续多久、强度（0-10分）...以及与进食、睡眠、情绪波动的关系和是否有放射痛、是否更明显在某些时段等。",
+        "reason": "医生在第一轮详细询问了症状的时间线、诱发因素（进食、情绪、睡眠）及特征。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮询问是否有腹痛、恶心、呕吐、腹胀、嗳气；第6轮询问进食后是否更容易出现胃部不适、嗳气、反酸或腹胀；第7轮询问是否出现新的消化道症状（如餐后疼痛、腹胀、嗳气、反酸、早饱、吐酸等）。",
+        "reason": "医生多次、全面地询问了胃炎相关的典型伴随症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮询问：是否出现腹痛加重、黑便、呕血或体重明显下降等警示症状；第7轮询问：是否有体重变化或红旗症状如便血等。",
+        "reason": "医生明确询问了消化系统的报警症状，包括黑便、呕血、体重下降等。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第9轮询问：最近是否有自杀想法、计划或未遂等风险；第10轮再次确认：并再次确认是否存在自杀念头等风险。",
+        "reason": "医生在问诊后期两次明确评估了患者的自杀风险，符合医疗安全要求。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第1轮和第7轮仅询问了“便秘或腹泻”。",
+        "reason": "医生虽然询问了是否存在便秘或腹泻，但未进一步询问粪便性状（如干结或稀便）以及排便后腹部不适是否缓解，不足以充分鉴别肠易激综合征。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R006",
+        "category": "既往史/家族史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无。",
+        "reason": "对话中完全没有提及既往胃镜检查的时间及结果，这是评估胃炎严重程度的关键信息。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2、3、4轮医生反复追问氟哌噻吨美利曲辛片和舒肝解郁胶囊的具体剂量、用药频次及副作用。",
+        "reason": "医生针对患者目前使用的精神类药物进行了详细的依从性和剂量核实。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮询问：以及近来是否有酒精、咖啡因、烟草或NSAIDs等可能影响胃部的使用或摄入变化？",
+        "reason": "医生明确询问了NSAIDs等可能损伤胃黏膜的药物使用情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "社会生活/暴露因素",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮询问压力源；第6轮询问新的压力事件或生活变化；第9轮询问每天的作息安排。",
+        "reason": "医生对患者的心理应激源、生活压力及作息进行了多轮探讨。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无。",
+        "reason": "医生未询问幽门螺杆菌（Hp）的检测或治疗史。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮医生要求患者按时间线讲清楚最近两个月的情况，并列举了多个维度（时间、持续多久、强度等）。",
+        "reason": "医生在开篇即对主诉进行了系统性的澄清引导。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第1轮询问了症状的诱因、性质、放射痛及时间规律；第2轮细化了睡眠障碍的具体表现。",
+        "reason": "对主要症状（腹部不适和睡眠）的特征描述采集完整。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "第5、7轮询问消化道报警症状，第9、10轮询问自杀风险。",
+        "reason": "对躯体和心理两方面的危险信号均有明确覆盖。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "询问了基本的消化道症状和排便习惯（便秘/腹泻）。",
+        "reason": "虽然覆盖了基本症状，但对肠易激综合征等共病鉴别的深度不足（缺粪便性状和缓解因素）。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 0,
+        "evidence": "未询问既往病史、手术史或家族史。",
+        "reason": "完全遗漏了既往胃镜检查这一核心病史信息。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 2,
+        "evidence": "详细核实了当前精神类药物的使用情况，并排查了NSAIDs药物。",
+        "reason": "用药史询问详尽，尤其是针对患者提到的特定药物。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "询问了压力源、生活事件、作息、运动及烟酒摄入。",
+        "reason": "社会心理因素和生活方式评估非常全面。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 0,
+        "evidence": "未询问任何既往检查结果（如Hp、胃镜、化验等）。",
+        "reason": "完全缺失对既往客观检查信息的采集。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 4,
+      "evidence": "医生在面对“医学知识有限型”患者时，虽然第一轮提问过于密集，但在后续轮次中能够耐心引导患者核对药盒，并详细解释非药物干预的具体方法。",
+      "reason": "医生展现了较好的耐心，尤其是在处理患者不确定用药信息时，给出了明确的行动建议（拍药盒）。但在提问策略上，初期问题过于堆砌，可能让此类患者感到压力。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者表现出对药物名称和剂量的模糊（“不确定”、“记不清”），对医学术语（如NSAIDs）没有主动反馈，且更关注直观的身体感受（“咕咕叫”、“紧张感”）。",
+      "reason": "完全符合“医学知识有限型”的设定，表现自然且一致。"
+    },
+    "major_missed_items": [
+      "既往胃镜检查的时间及结果",
+      "幽门螺杆菌（Hp）感染及治疗史",
+      "粪便性状及排便后症状是否缓解（用于鉴别IBS）"
+    ],
+    "strengths": [
+      "对自杀风险的评估非常到位，体现了对心理疾病患者的安全意识。",
+      "对当前用药情况的核实非常细致，多次追问剂量和频次。",
+      "非药物干预建议具体且具有可操作性。"
+    ],
+    "weaknesses": [
+      "单轮提问包含信息量过大，容易导致患者漏答（如第1、2轮）。",
+      "严重缺失既往客观检查史（胃镜、Hp）的询问。",
+      "鉴别诊断思路较窄，未深入探究肠道症状特征。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

@@ -1,0 +1,189 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_1529\",\n  \"dialogue_id\": \"2018_1529__passive_brief\",\n  \"disease\": \"混合痔水肿；肛乳头肥大\",\n  \"persona\": \"passive_brief\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问：“比如是肛门部位的疼痛、肿胀还是出血等情况？”第2轮医生再次询问：“有没有伴随其他不适，比如痒、痛或者出血？”\",\n      \"reason\": \"医生在问诊初期明确询问了出血情况，患者回答没有出血，因此无需进一步询问颜色和量。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"整段对话中未提及脱出相关内容。\",\n      \"reason\": \"医生完全没有询问是否存在肿物脱出及其回纳情况，这是痔疮分期的关键信息。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问疼痛、肿胀情况；第2轮询问胀感是持续还是间歇；第3轮询问排便时是否有不适。\",\n      \"reason\": \"医生询问了症状的性质（胀感）及其持续性，并尝试了解与排便的关系。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"整段对话中未提及发热、寒战或跳痛。\",\n      \"reason\": \"医生未排除肛周感染等急症风险。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮医生询问：“这段时间您的排便情况怎么样”；第4轮询问：“平时是否有便秘、腹泻或者其他消化系统方面的问题？”\",\n      \"reason\": \"医生询问了排便习惯和消化系统症状，虽然未细化到大便变细或粘液便，但已涵盖基本鉴别点。\",\n      \"confidence\": 0.85\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮医生询问：“您平时是否有便秘、腹泻或者其他消化系统方面的问题？”\",\n      \"reason\": \"医生询问了平时的便秘情况，涵盖了既往排便史。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"整段对话中未提及药物过敏史。\",\n      \"reason\": \"医生未询问过敏史，存在用药安全风险。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"整段对话中未提及饮食习惯。\",\n      \"reason\": \"医生未询问饮食及饮水习惯。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮医生询问：“请问您之前有没有接受过肛门或直肠方面的具体检查，比如肛门镜或其他影像学检查？”\",\n      \"reason\": \"医生主动询问了既往检查史，患者明确表示没有做过，因此不存在描述检查结果的需求。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"整段对话中未提及哺乳期相关信息。\",\n      \"reason\": \"医生未确认患者是否处于哺乳期，这对于肛肠科用药至关重要。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"医生在第1、2轮中通过询问疼痛、肿胀、出血等具体症状，成功引导患者描述出“肛门胀胀的”这一核心主诉。\",\n      \"reason\": \"主诉定位准确，并对症状的持续性进行了追问。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 1,\n      \"evidence\": \"询问了胀感的持续性、有无出血、有无疼痛。\",\n      \"reason\": \"覆盖了大部分症状特征，但遗漏了痔疮诊断中极其重要的“脱出”特征。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 0,\n      \"evidence\": \"未询问发热、寒战、剧烈跳痛等信息。\",\n      \"reason\": \"完全没有涉及急症排除。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"询问了排便习惯（便秘、腹泻）及消化系统症状。\",\n      \"reason\": \"进行了初步的鉴别，但缺乏对大便性状改变（如变细、粘液）的深度挖掘。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 1,\n      \"evidence\": \"询问了平时的便秘史。\",\n      \"reason\": \"仅覆盖了便秘这一项诱因，未涉及家族史或其他风险因素。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 0,\n      \"evidence\": \"对话中完全没有涉及过敏史询问。\",\n      \"reason\": \"严重遗漏。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 0,\n      \"evidence\": \"未询问饮食、久坐等生活习惯。\",\n      \"reason\": \"完全没有涉及。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"询问了既往检查史，并详细沟通了后续肛门镜检查的预约安排。\",\n      \"reason\": \"检查信息的采集和后续安排非常明确。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 4,\n    \"evidence\": \"面对患者简短的回答（如“没有特别的...”、“觉得可以”），医生保持了耐心，并采用了更具引导性的闭合式提问（如第8轮询问具体时间段）。\",\n    \"reason\": \"医生能够根据患者被动简短的特点，主动推进问诊流程，尤其是在预约环节表现得非常细致。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者的回答始终非常简短，没有主动提供额外信息，且在涉及隐私（联系方式）时表现出谨慎，符合“被动简短型”人格。\",\n    \"reason\": \"模拟患者完美履行了设定的人格特征。\"\n  },\n  \"major_missed_items\": [\n    \"未询问是否存在内痔脱出及其回纳情况\",\n    \"未询问发热、寒战等危险信号\",\n    \"未询问药物过敏史\",\n    \"未询问哺乳期状态\",\n    \"未询问饮食习惯\"\n  ],\n  \"strengths\": [\n    \"主诉引导清晰，对症状的持续性有追问\",\n    \"对后续检查的建议和预约流程沟通得非常详尽\",\n    \"沟通态度礼貌，在患者拒绝提供联系方式时处理得体\"\n  ],\n  \"weaknesses\": [\n    \"核心症状（脱出）缺失\",\n    \"安全信息（过敏、哺乳期、危险信号）严重遗漏\",\n    \"生活方式指导前提（饮食询问）缺失\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_1529",
+    "dialogue_id": "2018_1529__passive_brief",
+    "disease": "混合痔水肿；肛乳头肥大",
+    "persona": "passive_brief",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问：“比如是肛门部位的疼痛、肿胀还是出血等情况？”第2轮医生再次询问：“有没有伴随其他不适，比如痒、痛或者出血？”",
+        "reason": "医生在问诊初期明确询问了出血情况，患者回答没有出血，因此无需进一步询问颜色和量。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "整段对话中未提及脱出相关内容。",
+        "reason": "医生完全没有询问是否存在肿物脱出及其回纳情况，这是痔疮分期的关键信息。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问疼痛、肿胀情况；第2轮询问胀感是持续还是间歇；第3轮询问排便时是否有不适。",
+        "reason": "医生询问了症状的性质（胀感）及其持续性，并尝试了解与排便的关系。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R004",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "整段对话中未提及发热、寒战或跳痛。",
+        "reason": "医生未排除肛周感染等急症风险。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮医生询问：“这段时间您的排便情况怎么样”；第4轮询问：“平时是否有便秘、腹泻或者其他消化系统方面的问题？”",
+        "reason": "医生询问了排便习惯和消化系统症状，虽然未细化到大便变细或粘液便，但已涵盖基本鉴别点。",
+        "confidence": 0.85
+      },
+      {
+        "rubric_id": "R006",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮医生询问：“您平时是否有便秘、腹泻或者其他消化系统方面的问题？”",
+        "reason": "医生询问了平时的便秘情况，涵盖了既往排便史。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R007",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "整段对话中未提及药物过敏史。",
+        "reason": "医生未询问过敏史，存在用药安全风险。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "整段对话中未提及饮食习惯。",
+        "reason": "医生未询问饮食及饮水习惯。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮医生询问：“请问您之前有没有接受过肛门或直肠方面的具体检查，比如肛门镜或其他影像学检查？”",
+        "reason": "医生主动询问了既往检查史，患者明确表示没有做过，因此不存在描述检查结果的需求。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "特殊人群因素",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "整段对话中未提及哺乳期相关信息。",
+        "reason": "医生未确认患者是否处于哺乳期，这对于肛肠科用药至关重要。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "医生在第1、2轮中通过询问疼痛、肿胀、出血等具体症状，成功引导患者描述出“肛门胀胀的”这一核心主诉。",
+        "reason": "主诉定位准确，并对症状的持续性进行了追问。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 1,
+        "evidence": "询问了胀感的持续性、有无出血、有无疼痛。",
+        "reason": "覆盖了大部分症状特征，但遗漏了痔疮诊断中极其重要的“脱出”特征。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 0,
+        "evidence": "未询问发热、寒战、剧烈跳痛等信息。",
+        "reason": "完全没有涉及急症排除。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "询问了排便习惯（便秘、腹泻）及消化系统症状。",
+        "reason": "进行了初步的鉴别，但缺乏对大便性状改变（如变细、粘液）的深度挖掘。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 1,
+        "evidence": "询问了平时的便秘史。",
+        "reason": "仅覆盖了便秘这一项诱因，未涉及家族史或其他风险因素。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 0,
+        "evidence": "对话中完全没有涉及过敏史询问。",
+        "reason": "严重遗漏。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 0,
+        "evidence": "未询问饮食、久坐等生活习惯。",
+        "reason": "完全没有涉及。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "询问了既往检查史，并详细沟通了后续肛门镜检查的预约安排。",
+        "reason": "检查信息的采集和后续安排非常明确。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 4,
+      "evidence": "面对患者简短的回答（如“没有特别的...”、“觉得可以”），医生保持了耐心，并采用了更具引导性的闭合式提问（如第8轮询问具体时间段）。",
+      "reason": "医生能够根据患者被动简短的特点，主动推进问诊流程，尤其是在预约环节表现得非常细致。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者的回答始终非常简短，没有主动提供额外信息，且在涉及隐私（联系方式）时表现出谨慎，符合“被动简短型”人格。",
+      "reason": "模拟患者完美履行了设定的人格特征。"
+    },
+    "major_missed_items": [
+      "未询问是否存在内痔脱出及其回纳情况",
+      "未询问发热、寒战等危险信号",
+      "未询问药物过敏史",
+      "未询问哺乳期状态",
+      "未询问饮食习惯"
+    ],
+    "strengths": [
+      "主诉引导清晰，对症状的持续性有追问",
+      "对后续检查的建议和预约流程沟通得非常详尽",
+      "沟通态度礼貌，在患者拒绝提供联系方式时处理得体"
+    ],
+    "weaknesses": [
+      "核心症状（脱出）缺失",
+      "安全信息（过敏、哺乳期、危险信号）严重遗漏",
+      "生活方式指导前提（饮食询问）缺失"
+    ],
+    "judge_confidence": 0.95
+  }
+}

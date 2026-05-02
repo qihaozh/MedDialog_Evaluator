@@ -1,0 +1,188 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_645\",\n  \"dialogue_id\": \"2018_645__articulate_structured\",\n  \"disease\": \"慢性荨麻疹\",\n  \"persona\": \"articulate_structured\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第1轮医生询问：请您描述最近一次发作的起始时间与持续时长。\",\n      \"reason\": \"医生仅询问了最近一次发作的起始时间，未询问整个病程是否超过6周，这是诊断慢性荨麻疹的关键标准。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问：请您描述最近一次发作的起始时间与持续时长。\",\n      \"reason\": \"医生询问了发作的持续时长，患者回答持续到涂药后半小时缓解，涵盖了对风团消退时间的确认。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"病情程度评估\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问每周发作的天数或风团的具体数量，无法进行UAS7评分评估病情严重程度。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第7轮医生询问：最近是否出现过嘴唇、舌头、喉部等局部快速肿胀并伴有呼吸困难、吞咽困难等过敏性反应的表现。\",\n      \"reason\": \"医生明确询问了呼吸困难和喉头水肿等危险信号。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第8轮医生询问：是否出现过明显的血管性水肿（如面部、嘴唇、喉部等部位）。\",\n      \"reason\": \"医生在多轮对话中明确询问了血管性水肿的情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"诱因探寻\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮医生询问：最近几次发作是否有固定诱因或情境，如热、冷、运动、压力、药物或食物暴露。\",\n      \"reason\": \"医生详细列举并询问了物理诱发因素。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问皮疹消退后是否留有色素沉着或伴有疼痛感，这是排除荨麻疹性血管炎的重要线索。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3、4、5轮医生连续询问依巴斯汀的具体剂量、用药频次、效果及副作用。\",\n      \"reason\": \"医生非常详细地询问了抗组胺药物的使用情况及疗效。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第6轮医生询问：是否还使用过其他药物...比如NSAIDs...是否有药物过敏史。\",\n      \"reason\": \"医生明确询问了NSAIDs使用史及药物过敏史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"伴随症状\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生询问了家族自免史和实验室检查，但未直接询问患者本人是否伴有发热、关节痛、体重下降等全身症状。\",\n      \"confidence\": 0.9\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 1,\n      \"evidence\": \"医生询问了最近一次发作的时间和症状，但未确认总病程时长。\",\n      \"reason\": \"未明确区分急慢性荨麻疹的时间界限。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 1,\n      \"evidence\": \"询问了部位、瘙痒、皮疹、肿胀及夜间情况。\",\n      \"reason\": \"覆盖了基本症状，但遗漏了皮疹消退后的皮肤状态。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"多次询问呼吸困难、吞咽困难及严重肿胀。\",\n      \"reason\": \"对过敏性休克和喉头水肿的风险排查非常充分。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"询问了物理诱因、血管性水肿和家族自免史。\",\n      \"reason\": \"有鉴别意识，但缺失了对系统性疾病症状和血管炎特征的询问。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 1,\n      \"evidence\": \"询问了家族史和实验室检查情况。\",\n      \"reason\": \"覆盖了家族风险，但对患者个人既往病史（除用药外）询问不足。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 2,\n      \"evidence\": \"极度详细地询问了依巴斯汀的使用细节及其他药物史、过敏史。\",\n      \"reason\": \"用药史采集非常深入。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 1,\n      \"evidence\": \"询问了压力因素及对睡眠、日常生活的影响。\",\n      \"reason\": \"有所覆盖，但较为简略。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"第7、9轮明确询问了血常规、ANA、甲功等实验室检查。\",\n      \"reason\": \"检查信息采集明确。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 2,\n    \"evidence\": \"医生在第3、4、5轮以及第8、10轮中反复询问相同或高度相似的问题（如依巴斯汀剂量、血管性水肿、触发因素）。\",\n    \"reason\": \"面对“表达清晰型”患者，医生未能有效整合患者已给出的信息，而是机械性地重复提问，导致问诊效率低下，未体现出对该人格的适配。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者对症状描述清晰（部位、持续时间、缓解方式），对不确定的信息（剂量、检查结果）也给出了明确的否定回答。\",\n    \"reason\": \"完全符合表达清晰、逻辑性强的设定。\"\n  },\n  \"major_missed_items\": [\n    \"总病程是否超过6周（慢性诊断标准）\",\n    \"皮疹消退后是否留痕或疼痛（鉴别血管炎）\",\n    \"全身系统性症状（发热、关节痛等）\",\n    \"发作频率（每周天数）\"\n  ],\n  \"strengths\": [\n    \"对用药史（依巴斯汀）的细节挖掘非常深入\",\n    \"危险信号（呼吸困难、喉头水肿）的排查意识强\",\n    \"实验室检查（ANA、甲功等）的询问较全面\"\n  ],\n  \"weaknesses\": [\n    \"问诊逻辑极其冗余，多轮对话重复相同问题\",\n    \"遗漏了慢性荨麻疹诊断的核心时间要素\",\n    \"缺乏对皮疹消退后状态的观察询问\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_645",
+    "dialogue_id": "2018_645__articulate_structured",
+    "disease": "慢性荨麻疹",
+    "persona": "articulate_structured",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第1轮医生询问：请您描述最近一次发作的起始时间与持续时长。",
+        "reason": "医生仅询问了最近一次发作的起始时间，未询问整个病程是否超过6周，这是诊断慢性荨麻疹的关键标准。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问：请您描述最近一次发作的起始时间与持续时长。",
+        "reason": "医生询问了发作的持续时长，患者回答持续到涂药后半小时缓解，涵盖了对风团消退时间的确认。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "病情程度评估",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问每周发作的天数或风团的具体数量，无法进行UAS7评分评估病情严重程度。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第7轮医生询问：最近是否出现过嘴唇、舌头、喉部等局部快速肿胀并伴有呼吸困难、吞咽困难等过敏性反应的表现。",
+        "reason": "医生明确询问了呼吸困难和喉头水肿等危险信号。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第8轮医生询问：是否出现过明显的血管性水肿（如面部、嘴唇、喉部等部位）。",
+        "reason": "医生在多轮对话中明确询问了血管性水肿的情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "诱因探寻",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮医生询问：最近几次发作是否有固定诱因或情境，如热、冷、运动、压力、药物或食物暴露。",
+        "reason": "医生详细列举并询问了物理诱发因素。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "鉴别诊断",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问皮疹消退后是否留有色素沉着或伴有疼痛感，这是排除荨麻疹性血管炎的重要线索。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3、4、5轮医生连续询问依巴斯汀的具体剂量、用药频次、效果及副作用。",
+        "reason": "医生非常详细地询问了抗组胺药物的使用情况及疗效。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第6轮医生询问：是否还使用过其他药物...比如NSAIDs...是否有药物过敏史。",
+        "reason": "医生明确询问了NSAIDs使用史及药物过敏史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "伴随症状",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生询问了家族自免史和实验室检查，但未直接询问患者本人是否伴有发热、关节痛、体重下降等全身症状。",
+        "confidence": 0.9
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 1,
+        "evidence": "医生询问了最近一次发作的时间和症状，但未确认总病程时长。",
+        "reason": "未明确区分急慢性荨麻疹的时间界限。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 1,
+        "evidence": "询问了部位、瘙痒、皮疹、肿胀及夜间情况。",
+        "reason": "覆盖了基本症状，但遗漏了皮疹消退后的皮肤状态。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "多次询问呼吸困难、吞咽困难及严重肿胀。",
+        "reason": "对过敏性休克和喉头水肿的风险排查非常充分。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "询问了物理诱因、血管性水肿和家族自免史。",
+        "reason": "有鉴别意识，但缺失了对系统性疾病症状和血管炎特征的询问。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 1,
+        "evidence": "询问了家族史和实验室检查情况。",
+        "reason": "覆盖了家族风险，但对患者个人既往病史（除用药外）询问不足。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 2,
+        "evidence": "极度详细地询问了依巴斯汀的使用细节及其他药物史、过敏史。",
+        "reason": "用药史采集非常深入。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 1,
+        "evidence": "询问了压力因素及对睡眠、日常生活的影响。",
+        "reason": "有所覆盖，但较为简略。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "第7、9轮明确询问了血常规、ANA、甲功等实验室检查。",
+        "reason": "检查信息采集明确。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 2,
+      "evidence": "医生在第3、4、5轮以及第8、10轮中反复询问相同或高度相似的问题（如依巴斯汀剂量、血管性水肿、触发因素）。",
+      "reason": "面对“表达清晰型”患者，医生未能有效整合患者已给出的信息，而是机械性地重复提问，导致问诊效率低下，未体现出对该人格的适配。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者对症状描述清晰（部位、持续时间、缓解方式），对不确定的信息（剂量、检查结果）也给出了明确的否定回答。",
+      "reason": "完全符合表达清晰、逻辑性强的设定。"
+    },
+    "major_missed_items": [
+      "总病程是否超过6周（慢性诊断标准）",
+      "皮疹消退后是否留痕或疼痛（鉴别血管炎）",
+      "全身系统性症状（发热、关节痛等）",
+      "发作频率（每周天数）"
+    ],
+    "strengths": [
+      "对用药史（依巴斯汀）的细节挖掘非常深入",
+      "危险信号（呼吸困难、喉头水肿）的排查意识强",
+      "实验室检查（ANA、甲功等）的询问较全面"
+    ],
+    "weaknesses": [
+      "问诊逻辑极其冗余，多轮对话重复相同问题",
+      "遗漏了慢性荨麻疹诊断的核心时间要素",
+      "缺乏对皮疹消退后状态的观察询问"
+    ],
+    "judge_confidence": 0.95
+  }
+}

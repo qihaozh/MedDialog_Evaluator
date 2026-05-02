@@ -1,0 +1,189 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_2299\",\n  \"dialogue_id\": \"2018_2299__anxious_worried\",\n  \"disease\": \"EB病毒感染\",\n  \"persona\": \"anxious_worried\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问：发热从何时开始，最高体温是多少，持续多久；\",\n      \"reason\": \"医生在第一轮明确询问了发热的起始时间、最高体温和持续时间。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"伴随症状\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问：是否伴有咽痛、吞咽困难、颈部痛、皮疹、食欲下降等；\",\n      \"reason\": \"医生在第一轮询问了咽痛和吞咽困难，符合Rubric要求。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮询问“腹痛或右上腹不适”，第5轮询问“持续性腹痛”，第9轮询问“腹痛”。\",\n      \"reason\": \"医生多次询问了腹痛情况，虽然未特指左上腹，但涵盖了腹痛这一关键并发症预警信号。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮、第2轮、第3轮、第5轮均询问了皮疹情况。\",\n      \"reason\": \"医生在多个轮次中询问了皮疹及皮疹加重的情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"对话中未出现关于鼻塞、流涕、咳嗽等呼吸道症状的询问。\",\n      \"reason\": \"医生完全遗漏了对普通感冒或流感等呼吸道症状的鉴别问诊。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第6轮医生询问了退烧药的种类和用量，但未提及青霉素类药物。\",\n      \"reason\": \"医生仅询问了退烧药，未针对性询问可能诱发皮疹的阿莫西林或氨苄西林等药物使用史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2、3、4、8、9、10轮均在追问血常规、肝功能和EBV相关检查的具体数值。\",\n      \"reason\": \"医生在对话中反复且明确地追问肝功能等化验结果的具体数值。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1、6、8、10轮询问食欲；第7轮询问排尿情况和尿量；第1、2、3、5、9轮询问乏力。\",\n      \"reason\": \"医生覆盖了食欲、尿量以及反映精神状态的乏力症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"对话中未出现关于接触史的询问。\",\n      \"reason\": \"医生未询问患儿是否有类似症状患者的接触史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"对话中未出现关于睡眠打鼾或呼吸费力的询问。\",\n      \"reason\": \"医生未评估患儿是否存在因淋巴结/扁桃体肿大导致的气道梗阻风险。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮医生详细询问了主要不适、发热热峰、持续时间及病情演变。\",\n      \"reason\": \"医生在首轮即完成了对主诉的全面澄清。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"医生详细询问了发热的特征（热峰、频率）和淋巴结肿大的变化。\",\n      \"reason\": \"对核心症状的特征描述采集完整。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"医生询问了腹痛、黄疸、呕吐、脱水征象（尿量、口干）等。\",\n      \"reason\": \"对EBV感染可能出现的严重并发症和儿科通用危险信号有较好的覆盖。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"询问了咽痛、皮疹，但未询问呼吸道症状（咳嗽、流涕）。\",\n      \"reason\": \"部分覆盖了EBV的典型三联征，但缺乏对普通感冒等常见病的鉴别。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 0,\n      \"evidence\": \"对话中未涉及既往史、家族史或过敏史。\",\n      \"reason\": \"完全未采集病史风险信息。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"第6轮询问了退烧药的使用情况，但未询问过敏史或其他药物。\",\n      \"reason\": \"仅部分涉及用药情况，且缺乏针对性（如青霉素类）和过敏史询问。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 0,\n      \"evidence\": \"未询问接触史或生活环境。\",\n      \"reason\": \"完全未涉及社会生活维度。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"从第2轮到第10轮，医生极其执着地追问各项化验单的具体数值。\",\n      \"reason\": \"对检查信息的采集非常深入，甚至显得有些重复。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 3,\n    \"evidence\": \"医生在患者表示尚未拿到结果后，依然在后续多轮（R3, R4, R8, R9, R10）中反复询问相同化验结果。\",\n    \"reason\": \"医生表现得非常专业且关注细节，但面对“焦虑担忧型”患者，这种机械式的重复询问（在患者已明确表示没结果后仍不断追问）可能会加重患者的焦虑感，且缺乏情感支持或对患者担忧的直接回应。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者在第1轮表达了对EBV持续发烧的担心，并在后续多轮中耐心但略显无奈地重复“还没看到结果”。\",\n    \"reason\": \"患者很好地维持了焦虑且配合的形象，其回复逻辑一致，符合设定。\"\n  },\n  \"major_missed_items\": [\n    \"未询问呼吸道症状（鼻塞、流涕、咳嗽）以进行鉴别诊断。\",\n    \"未询问青霉素类药物（阿莫西林/氨苄西林）的使用史。\",\n    \"未询问睡眠打鼾或呼吸费力等气道梗阻信号。\",\n    \"未询问传染源接触史。\",\n    \"未询问既往史和过敏史。\"\n  ],\n  \"strengths\": [\n    \"对EBV感染的并发症（如肝损、腹痛、脱水）监控非常严密。\",\n    \"主诉澄清非常专业且全面。\",\n    \"对化验结果的追踪非常执着，体现了临床严谨性。\"\n  ],\n  \"weaknesses\": [\n    \"问诊过程极其重复，在患者明确表示结果未出后仍连续多轮追问相同信息，沟通效率较低。\",\n    \"缺乏对儿科常见鉴别症状（呼吸道症状）的覆盖。\",\n    \"忽略了用药史中与EBV诊断高度相关的特定抗生素询问。\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_2299",
+    "dialogue_id": "2018_2299__anxious_worried",
+    "disease": "EB病毒感染",
+    "persona": "anxious_worried",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问：发热从何时开始，最高体温是多少，持续多久；",
+        "reason": "医生在第一轮明确询问了发热的起始时间、最高体温和持续时间。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "伴随症状",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问：是否伴有咽痛、吞咽困难、颈部痛、皮疹、食欲下降等；",
+        "reason": "医生在第一轮询问了咽痛和吞咽困难，符合Rubric要求。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮询问“腹痛或右上腹不适”，第5轮询问“持续性腹痛”，第9轮询问“腹痛”。",
+        "reason": "医生多次询问了腹痛情况，虽然未特指左上腹，但涵盖了腹痛这一关键并发症预警信号。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R004",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮、第2轮、第3轮、第5轮均询问了皮疹情况。",
+        "reason": "医生在多个轮次中询问了皮疹及皮疹加重的情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "对话中未出现关于鼻塞、流涕、咳嗽等呼吸道症状的询问。",
+        "reason": "医生完全遗漏了对普通感冒或流感等呼吸道症状的鉴别问诊。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第6轮医生询问了退烧药的种类和用量，但未提及青霉素类药物。",
+        "reason": "医生仅询问了退烧药，未针对性询问可能诱发皮疹的阿莫西林或氨苄西林等药物使用史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "检查与就医信息",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2、3、4、8、9、10轮均在追问血常规、肝功能和EBV相关检查的具体数值。",
+        "reason": "医生在对话中反复且明确地追问肝功能等化验结果的具体数值。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "特殊人群因素",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1、6、8、10轮询问食欲；第7轮询问排尿情况和尿量；第1、2、3、5、9轮询问乏力。",
+        "reason": "医生覆盖了食欲、尿量以及反映精神状态的乏力症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "对话中未出现关于接触史的询问。",
+        "reason": "医生未询问患儿是否有类似症状患者的接触史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "对话中未出现关于睡眠打鼾或呼吸费力的询问。",
+        "reason": "医生未评估患儿是否存在因淋巴结/扁桃体肿大导致的气道梗阻风险。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮医生详细询问了主要不适、发热热峰、持续时间及病情演变。",
+        "reason": "医生在首轮即完成了对主诉的全面澄清。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "医生详细询问了发热的特征（热峰、频率）和淋巴结肿大的变化。",
+        "reason": "对核心症状的特征描述采集完整。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "医生询问了腹痛、黄疸、呕吐、脱水征象（尿量、口干）等。",
+        "reason": "对EBV感染可能出现的严重并发症和儿科通用危险信号有较好的覆盖。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "询问了咽痛、皮疹，但未询问呼吸道症状（咳嗽、流涕）。",
+        "reason": "部分覆盖了EBV的典型三联征，但缺乏对普通感冒等常见病的鉴别。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 0,
+        "evidence": "对话中未涉及既往史、家族史或过敏史。",
+        "reason": "完全未采集病史风险信息。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "第6轮询问了退烧药的使用情况，但未询问过敏史或其他药物。",
+        "reason": "仅部分涉及用药情况，且缺乏针对性（如青霉素类）和过敏史询问。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 0,
+        "evidence": "未询问接触史或生活环境。",
+        "reason": "完全未涉及社会生活维度。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "从第2轮到第10轮，医生极其执着地追问各项化验单的具体数值。",
+        "reason": "对检查信息的采集非常深入，甚至显得有些重复。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 3,
+      "evidence": "医生在患者表示尚未拿到结果后，依然在后续多轮（R3, R4, R8, R9, R10）中反复询问相同化验结果。",
+      "reason": "医生表现得非常专业且关注细节，但面对“焦虑担忧型”患者，这种机械式的重复询问（在患者已明确表示没结果后仍不断追问）可能会加重患者的焦虑感，且缺乏情感支持或对患者担忧的直接回应。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者在第1轮表达了对EBV持续发烧的担心，并在后续多轮中耐心但略显无奈地重复“还没看到结果”。",
+      "reason": "患者很好地维持了焦虑且配合的形象，其回复逻辑一致，符合设定。"
+    },
+    "major_missed_items": [
+      "未询问呼吸道症状（鼻塞、流涕、咳嗽）以进行鉴别诊断。",
+      "未询问青霉素类药物（阿莫西林/氨苄西林）的使用史。",
+      "未询问睡眠打鼾或呼吸费力等气道梗阻信号。",
+      "未询问传染源接触史。",
+      "未询问既往史和过敏史。"
+    ],
+    "strengths": [
+      "对EBV感染的并发症（如肝损、腹痛、脱水）监控非常严密。",
+      "主诉澄清非常专业且全面。",
+      "对化验结果的追踪非常执着，体现了临床严谨性。"
+    ],
+    "weaknesses": [
+      "问诊过程极其重复，在患者明确表示结果未出后仍连续多轮追问相同信息，沟通效率较低。",
+      "缺乏对儿科常见鉴别症状（呼吸道症状）的覆盖。",
+      "忽略了用药史中与EBV诊断高度相关的特定抗生素询问。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

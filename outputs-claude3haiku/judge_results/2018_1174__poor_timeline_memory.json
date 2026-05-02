@@ -1,0 +1,189 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_1174\",\n  \"dialogue_id\": \"2018_1174__poor_timeline_memory\",\n  \"disease\": \"生长纹\",\n  \"persona\": \"poor_timeline_memory\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮 医生：您的生长纹主要集中在哪个部位，是否涉及到身体的其他区域？\",\n      \"reason\": \"医生明确询问了皮损出现的具体部位。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第1轮 医生：请问你最近关于生长纹的情况有出现明显的变化或者加重吗？\",\n      \"reason\": \"医生虽然提到了颜色变化，但没有明确询问皮损的具体颜色特征（如鲜红、紫红或银白），这对于判断分期至关重要。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮 医生：在这段时间内，您的体重有没有明显起伏或者身体有其他变化的情况呢？\",\n      \"reason\": \"医生询问了体重是否有明显起伏，这是生长纹的核心诱因之一。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"对话中未提及高强度力量训练或肌肉快速增长的相关询问。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生未询问是否有长期使用糖皮质激素类药物的病史，无法排除药源性膨胀纹。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生未询问向心性肥胖、满月脸等症状，未能排除库欣综合征等内分泌疾病。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"伴随症状\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮 医生：除了颜色变淡之外，您是否有感到瘙痒、胀痛或其他不适的情况呢？\",\n      \"reason\": \"医生明确询问了局部是否有瘙痒、胀痛等伴随症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生询问了既往护肤品使用情况，但未询问药物过敏史。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生未询问患者年龄或是否处于青春期发育阶段。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮 医生：这些生长纹出现的时间大概有多久了？第8轮 医生：你是否尝试过一些护肤的方法或使用过相关的护肤品来改善这些生长纹的外观？\",\n      \"reason\": \"医生询问了症状持续的时间以及既往的治疗尝试（护肤品）。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1、3、4轮中医生询问了变化情况、部位和持续时间。\",\n      \"reason\": \"医生对主诉的部位、时长和变化趋势进行了基本的澄清。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 1,\n      \"evidence\": \"第2轮询问了伴随症状，第3轮询问了部位。\",\n      \"reason\": \"覆盖了部位和伴随症状，但遗漏了对颜色特征（红纹vs白纹）的深度挖掘。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"完全未涉及库欣综合征相关的危险信号筛查。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"未询问激素使用史，未能进行必要的鉴别诊断。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"未询问年龄、发育阶段等关键背景信息。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"未询问过敏史。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 1,\n      \"evidence\": \"第5轮询问了体重变化。\",\n      \"reason\": \"询问了体重，但未涉及运动健身等其他相关生活方式。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"第8轮询问了既往护肤品使用情况。\",\n      \"reason\": \"明确询问了既往的干预措施。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 3,\n    \"evidence\": \"第4轮 医生：是在最近几个月还是更早一些？\",\n    \"reason\": \"医生在面对时间线模糊的患者时，尝试通过提供时间区间（最近几个月还是更早）来引导患者，这是一种有效的沟通技巧。但在后续患者对体重和管理表现出模糊态度时，医生未能进一步追问或采用更具体的参照物。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者多次使用“记不太清”、“应该超过”、“不太明显”、“没有特别注意”、“有时候会想一下但没有系统地管理”等表述。\",\n    \"reason\": \"患者完美契合了“时间线模糊型”的人格设定，对时间、体重变化和生活习惯的描述均非常模糊且缺乏记录。\"\n  },\n  \"major_missed_items\": [\n    \"未询问皮损的具体颜色（红纹/白纹）以判断分期\",\n    \"未询问糖皮质激素使用史\",\n    \"未筛查库欣综合征相关体征（向心性肥胖等）\",\n    \"未询问药物过敏史\",\n    \"未询问年龄或发育阶段\"\n  ],\n  \"strengths\": [\n    \"准确识别并询问了皮损的分布部位\",\n    \"关注到了体重变化这一核心诱因\",\n    \"在面对模糊型患者时尝试了区间引导\"\n  ],\n  \"weaknesses\": [\n    \"缺乏对严重继发性病因（如内分泌疾病）的警惕性\",\n    \"问诊深度不足，未能区分生长纹的临床分期\",\n    \"遗漏了用药安全相关的过敏史询问\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_1174",
+    "dialogue_id": "2018_1174__poor_timeline_memory",
+    "disease": "生长纹",
+    "persona": "poor_timeline_memory",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮 医生：您的生长纹主要集中在哪个部位，是否涉及到身体的其他区域？",
+        "reason": "医生明确询问了皮损出现的具体部位。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第1轮 医生：请问你最近关于生长纹的情况有出现明显的变化或者加重吗？",
+        "reason": "医生虽然提到了颜色变化，但没有明确询问皮损的具体颜色特征（如鲜红、紫红或银白），这对于判断分期至关重要。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R003",
+        "category": "社会生活/暴露因素",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮 医生：在这段时间内，您的体重有没有明显起伏或者身体有其他变化的情况呢？",
+        "reason": "医生询问了体重是否有明显起伏，这是生长纹的核心诱因之一。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "社会生活/暴露因素",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "对话中未提及高强度力量训练或肌肉快速增长的相关询问。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "鉴别诊断",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生未询问是否有长期使用糖皮质激素类药物的病史，无法排除药源性膨胀纹。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生未询问向心性肥胖、满月脸等症状，未能排除库欣综合征等内分泌疾病。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "伴随症状",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮 医生：除了颜色变淡之外，您是否有感到瘙痒、胀痛或其他不适的情况呢？",
+        "reason": "医生明确询问了局部是否有瘙痒、胀痛等伴随症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生询问了既往护肤品使用情况，但未询问药物过敏史。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R009",
+        "category": "特殊人群因素",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生未询问患者年龄或是否处于青春期发育阶段。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "检查与就医信息",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮 医生：这些生长纹出现的时间大概有多久了？第8轮 医生：你是否尝试过一些护肤的方法或使用过相关的护肤品来改善这些生长纹的外观？",
+        "reason": "医生询问了症状持续的时间以及既往的治疗尝试（护肤品）。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1、3、4轮中医生询问了变化情况、部位和持续时间。",
+        "reason": "医生对主诉的部位、时长和变化趋势进行了基本的澄清。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 1,
+        "evidence": "第2轮询问了伴随症状，第3轮询问了部位。",
+        "reason": "覆盖了部位和伴随症状，但遗漏了对颜色特征（红纹vs白纹）的深度挖掘。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 0,
+        "evidence": "",
+        "reason": "完全未涉及库欣综合征相关的危险信号筛查。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 0,
+        "evidence": "",
+        "reason": "未询问激素使用史，未能进行必要的鉴别诊断。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 0,
+        "evidence": "",
+        "reason": "未询问年龄、发育阶段等关键背景信息。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 0,
+        "evidence": "",
+        "reason": "未询问过敏史。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 1,
+        "evidence": "第5轮询问了体重变化。",
+        "reason": "询问了体重，但未涉及运动健身等其他相关生活方式。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "第8轮询问了既往护肤品使用情况。",
+        "reason": "明确询问了既往的干预措施。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 3,
+      "evidence": "第4轮 医生：是在最近几个月还是更早一些？",
+      "reason": "医生在面对时间线模糊的患者时，尝试通过提供时间区间（最近几个月还是更早）来引导患者，这是一种有效的沟通技巧。但在后续患者对体重和管理表现出模糊态度时，医生未能进一步追问或采用更具体的参照物。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者多次使用“记不太清”、“应该超过”、“不太明显”、“没有特别注意”、“有时候会想一下但没有系统地管理”等表述。",
+      "reason": "患者完美契合了“时间线模糊型”的人格设定，对时间、体重变化和生活习惯的描述均非常模糊且缺乏记录。"
+    },
+    "major_missed_items": [
+      "未询问皮损的具体颜色（红纹/白纹）以判断分期",
+      "未询问糖皮质激素使用史",
+      "未筛查库欣综合征相关体征（向心性肥胖等）",
+      "未询问药物过敏史",
+      "未询问年龄或发育阶段"
+    ],
+    "strengths": [
+      "准确识别并询问了皮损的分布部位",
+      "关注到了体重变化这一核心诱因",
+      "在面对模糊型患者时尝试了区间引导"
+    ],
+    "weaknesses": [
+      "缺乏对严重继发性病因（如内分泌疾病）的警惕性",
+      "问诊深度不足，未能区分生长纹的临床分期",
+      "遗漏了用药安全相关的过敏史询问"
+    ],
+    "judge_confidence": 0.95
+  }
+}

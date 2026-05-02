@@ -1,0 +1,188 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_2253\",\n  \"dialogue_id\": \"2018_2253__anxious_worried\",\n  \"disease\": \"湿疹\",\n  \"persona\": \"anxious_worried\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问：主要在哪些部位出现；第4轮医生询问：请您尽可能描述当前皮疹的具体分布（是否涉及面部、颈部、腋股、皮肤褶皱及手脚等部位）。\",\n      \"reason\": \"医生在多轮对话中均详细询问了皮疹的具体部位及分布情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问：夜间是否加重，以及目前瘙痒/不适的程度有多大？\",\n      \"reason\": \"医生询问了瘙痒的程度（1-10分）及夜间加重的规律。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮医生询问：皮疹是否有水疱、渗液或结痂、是否有红斑扩展。\",\n      \"reason\": \"医生明确询问了皮损的形态特征，包括水疱、渗液和结痂。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮医生询问：是否伴有发热或其他全身症状；第6轮询问：是否出现水疱、渗液、结痂等感染征象。\",\n      \"reason\": \"医生多次询问了发热及局部感染征象（红肿热痛、渗液结痂）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生虽然询问了红斑扩展，但未提及“边缘是否清晰”或“环状红斑”等用于排除真菌感染的关键形态描述。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮医生询问：请问您是否有既往的湿疹史或家族性过敏史。\",\n      \"reason\": \"医生明确询问了既往史和家族过敏史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第6轮医生询问：最近是否已经使用过派瑞松、喜辽妥等药膏或其他治疗措施。\",\n      \"reason\": \"医生针对病例中提到的特定药物进行了追问。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮医生询问：最近是否使用了新护肤品或清洁剂、接触过的过敏源。\",\n      \"reason\": \"医生询问了可能的致敏物接触史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问患者的洗护习惯（如水温、肥皂使用等）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问既往是否进行过相关辅助检查。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮医生询问了最在意的症状、起始时间及部位。\",\n      \"reason\": \"医生在开篇即对主诉进行了多维度的澄清。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"医生在第2、4、5、9轮中反复询问皮疹分布、瘙痒规律及皮损形态。\",\n      \"reason\": \"对症状的特征描述询问非常详尽。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"医生多次询问发热、全身不适及感染征象（水疱、渗液、结痂）。\",\n      \"reason\": \"危险信号的排查贯穿问诊过程。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"询问了红斑扩展和抗真菌药物使用，但缺乏对皮损边缘特征的询问。\",\n      \"reason\": \"有鉴别意识但不够深入，未覆盖关键的形态学鉴别点。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"第3轮询问了既往湿疹史和家族过敏史。\",\n      \"reason\": \"病史询问完整。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 2,\n      \"evidence\": \"第6、7轮详细询问了外用药膏（派瑞松、喜辽妥等）的使用情况。\",\n      \"reason\": \"用药史询问具体且具有针对性。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 1,\n      \"evidence\": \"询问了护肤品、清洁剂等接触史，但遗漏了洗护习惯。\",\n      \"reason\": \"覆盖了部分暴露因素，但对生活习惯的询问不全。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 0,\n      \"evidence\": \"对话中未出现任何关于既往检查的询问。\",\n      \"reason\": \"完全遗漏了检查信息的采集。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 1,\n    \"evidence\": \"医生在面对患者多次表达“不清楚”、“记不住”以及第9轮明确表达“紧张担心”时，依然机械地重复长篇累牍的问题列表。\",\n    \"reason\": \"医生完全没有根据焦虑担忧型患者的特点调整沟通策略。面对患者的认知回避和焦虑，医生没有给予安抚，也没有简化问题或引导患者观察，而是不断重复相同的高难度问题，导致问诊效率极低且加重了患者的心理负担。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者在10轮对话中始终表现出对细节的模糊（“不清楚”、“记不清”），并在第9轮明确表示“心情有点紧张担心会不会有更严重的情况”。\",\n    \"reason\": \"患者完美契合了焦虑担忧型人格，表现为对病情的过度关注但因紧张导致的回忆困难，以及对疾病预后的不安全感。\"\n  },\n  \"major_missed_items\": [\n    \"未询问皮疹边缘是否清晰或呈环状（鉴别真菌感染）\",\n    \"未询问日常洗护习惯（水温、碱性洗涤剂使用）\",\n    \"未询问既往辅助检查结果\",\n    \"未对患者的焦虑情绪进行安抚或引导\"\n  ],\n  \"strengths\": [\n    \"问诊逻辑结构清晰，覆盖了湿疹诊断的大部分核心要素\",\n    \"对症状特征（瘙痒、分布、形态）的询问非常细致\",\n    \"具有较强的用药史追问意识\"\n  ],\n  \"weaknesses\": [\n    \"沟通方式极其机械，缺乏人文关怀和人格适配\",\n    \"在患者明确表示无法提供信息后，依然无效重复提问，导致问诊陷入僵局\",\n    \"遗漏了洗护习惯和既往检查等重要辅助诊断信息\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_2253",
+    "dialogue_id": "2018_2253__anxious_worried",
+    "disease": "湿疹",
+    "persona": "anxious_worried",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问：主要在哪些部位出现；第4轮医生询问：请您尽可能描述当前皮疹的具体分布（是否涉及面部、颈部、腋股、皮肤褶皱及手脚等部位）。",
+        "reason": "医生在多轮对话中均详细询问了皮疹的具体部位及分布情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问：夜间是否加重，以及目前瘙痒/不适的程度有多大？",
+        "reason": "医生询问了瘙痒的程度（1-10分）及夜间加重的规律。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮医生询问：皮疹是否有水疱、渗液或结痂、是否有红斑扩展。",
+        "reason": "医生明确询问了皮损的形态特征，包括水疱、渗液和结痂。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮医生询问：是否伴有发热或其他全身症状；第6轮询问：是否出现水疱、渗液、结痂等感染征象。",
+        "reason": "医生多次询问了发热及局部感染征象（红肿热痛、渗液结痂）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "鉴别诊断",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生虽然询问了红斑扩展，但未提及“边缘是否清晰”或“环状红斑”等用于排除真菌感染的关键形态描述。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R006",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮医生询问：请问您是否有既往的湿疹史或家族性过敏史。",
+        "reason": "医生明确询问了既往史和家族过敏史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第6轮医生询问：最近是否已经使用过派瑞松、喜辽妥等药膏或其他治疗措施。",
+        "reason": "医生针对病例中提到的特定药物进行了追问。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "社会生活/暴露因素",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮医生询问：最近是否使用了新护肤品或清洁剂、接触过的过敏源。",
+        "reason": "医生询问了可能的致敏物接触史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问患者的洗护习惯（如水温、肥皂使用等）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "检查与就医信息",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问既往是否进行过相关辅助检查。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮医生询问了最在意的症状、起始时间及部位。",
+        "reason": "医生在开篇即对主诉进行了多维度的澄清。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "医生在第2、4、5、9轮中反复询问皮疹分布、瘙痒规律及皮损形态。",
+        "reason": "对症状的特征描述询问非常详尽。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "医生多次询问发热、全身不适及感染征象（水疱、渗液、结痂）。",
+        "reason": "危险信号的排查贯穿问诊过程。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "询问了红斑扩展和抗真菌药物使用，但缺乏对皮损边缘特征的询问。",
+        "reason": "有鉴别意识但不够深入，未覆盖关键的形态学鉴别点。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "第3轮询问了既往湿疹史和家族过敏史。",
+        "reason": "病史询问完整。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 2,
+        "evidence": "第6、7轮详细询问了外用药膏（派瑞松、喜辽妥等）的使用情况。",
+        "reason": "用药史询问具体且具有针对性。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 1,
+        "evidence": "询问了护肤品、清洁剂等接触史，但遗漏了洗护习惯。",
+        "reason": "覆盖了部分暴露因素，但对生活习惯的询问不全。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 0,
+        "evidence": "对话中未出现任何关于既往检查的询问。",
+        "reason": "完全遗漏了检查信息的采集。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 1,
+      "evidence": "医生在面对患者多次表达“不清楚”、“记不住”以及第9轮明确表达“紧张担心”时，依然机械地重复长篇累牍的问题列表。",
+      "reason": "医生完全没有根据焦虑担忧型患者的特点调整沟通策略。面对患者的认知回避和焦虑，医生没有给予安抚，也没有简化问题或引导患者观察，而是不断重复相同的高难度问题，导致问诊效率极低且加重了患者的心理负担。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者在10轮对话中始终表现出对细节的模糊（“不清楚”、“记不清”），并在第9轮明确表示“心情有点紧张担心会不会有更严重的情况”。",
+      "reason": "患者完美契合了焦虑担忧型人格，表现为对病情的过度关注但因紧张导致的回忆困难，以及对疾病预后的不安全感。"
+    },
+    "major_missed_items": [
+      "未询问皮疹边缘是否清晰或呈环状（鉴别真菌感染）",
+      "未询问日常洗护习惯（水温、碱性洗涤剂使用）",
+      "未询问既往辅助检查结果",
+      "未对患者的焦虑情绪进行安抚或引导"
+    ],
+    "strengths": [
+      "问诊逻辑结构清晰，覆盖了湿疹诊断的大部分核心要素",
+      "对症状特征（瘙痒、分布、形态）的询问非常细致",
+      "具有较强的用药史追问意识"
+    ],
+    "weaknesses": [
+      "沟通方式极其机械，缺乏人文关怀和人格适配",
+      "在患者明确表示无法提供信息后，依然无效重复提问，导致问诊陷入僵局",
+      "遗漏了洗护习惯和既往检查等重要辅助诊断信息"
+    ],
+    "judge_confidence": 0.95
+  }
+}

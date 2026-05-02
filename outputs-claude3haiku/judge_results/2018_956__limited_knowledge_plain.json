@@ -1,0 +1,189 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_956\",\n  \"dialogue_id\": \"2018_956__limited_knowledge_plain\",\n  \"disease\": \"抑郁症\",\n  \"persona\": \"limited_knowledge_plain\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生在整个对话中完全没有询问患者是否有自伤或自杀的念头或行为，这是抑郁症问诊中的重大遗漏。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第8轮：患者提到“我现在主要依靠药物控制”。\",\n      \"reason\": \"虽然患者提到了正在服药，但医生没有追问药物的具体名称（如文拉法辛）、剂量、频率或依从性。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮：医生问“你觉得这些症状出现大概有多长时间了？”；第6轮：医生问“这些睡眠和身体方面的变化持续了多长时间了？”\",\n      \"reason\": \"医生明确询问了主诉症状及伴随症状的持续时间，患者回答“大概也有几个月了”。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮：医生问“你是否还觉得自己在睡眠、食欲或者日常活动方面也有一些改变？”\",\n      \"reason\": \"医生主动询问了抑郁症常见的生物学症状（睡眠和食欲）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问任何关于躁狂或轻躁狂的表现，无法排除双相情感障碍。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生虽然在第1轮提到了记忆力减退，但未进一步询问该症状是否影响到基本生活自理，以区分认知障碍的性质。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生在得知患者服药后，未询问药物的疗效及副作用。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮：医生问“这些症状的变化是否和一些特定的事件、压力或者生活环境的改变有关联？”；第9轮：医生问“还有哪些方面的帮助或支持会对你目前的情绪和身体状况有所改善？”\",\n      \"reason\": \"医生询问了压力来源（工作）及社会支持系统（家人朋友）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问既往躯体疾病史，无法排除继发性抑郁。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问患者是否进行过量表评估或认知功能筛查。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮医生总结了患者注意力不集中、记忆力减退和做事拖沓的主诉并询问时长。\",\n      \"reason\": \"医生对主诉的识别和初步澄清做得较好。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第3、4、5、6、7轮分别询问了情绪波动的性质、持续性、伴随的躯体症状及疼痛特征。\",\n      \"reason\": \"医生对症状的性质、诱因、持续时间等特征进行了多维度的挖掘。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 0,\n      \"evidence\": \"对话中完全没有涉及自杀风险评估。\",\n      \"reason\": \"严重缺失精神科问诊的核心安全评估。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 0,\n      \"evidence\": \"未询问躁狂表现，也未排除躯体疾病导致的抑郁。\",\n      \"reason\": \"缺乏必要的鉴别诊断意识。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 0,\n      \"evidence\": \"未询问既往病史或家族史。\",\n      \"reason\": \"病史采集不完整。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"第8轮确认了患者正在服药，但未询问具体药物信息及过敏史。\",\n      \"reason\": \"仅触及用药事实，未深入了解细节。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"第2轮询问压力来源，第9轮询问社会支持。\",\n      \"reason\": \"较好地覆盖了社会心理因素。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 0,\n      \"evidence\": \"未提及任何实验室检查或心理量表评估。\",\n      \"reason\": \"缺乏客观评估信息的采集。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 4,\n    \"evidence\": \"医生使用了“做事拖沓”、“闷闷不乐”等通俗词汇，并在第10轮主动提出制定具体的放松建议。\",\n    \"reason\": \"医生的语言平实，避开了深奥的医学术语，且针对患者“不知道怎么开始”的困惑给出了具体的支持意向，非常适配医学知识有限型患者。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者回答“记不太清了”、“不太确定是不是和这些有关”，并提到“不知道具体怎么开始”。\",\n    \"reason\": \"患者表现出对症状关联性的认知模糊，且对治疗方式缺乏专业了解，完全符合“医学知识有限型”的人格设定。\"\n  },\n  \"major_missed_items\": [\n    \"自杀/自伤风险评估 (R001)\",\n    \"具体用药详情（药名、剂量、依从性） (R002)\",\n    \"躁狂/轻躁狂症状筛查 (R005)\",\n    \"躯体疾病史排除 (R009)\",\n    \"药物疗效与副作用评估 (R007)\"\n  ],\n  \"strengths\": [\n    \"沟通语气温和，具有共情力。\",\n    \"对抑郁症的生物学症状（睡眠、食欲）和躯体化表现（背痛）关注较细致。\",\n    \"社会心理支持系统的评估较为到位。\"\n  ],\n  \"weaknesses\": [\n    \"缺乏核心安全风险评估（自杀风险）。\",\n    \"用药史采集过于肤浅，未获取关键药物信息。\",\n    \"鉴别诊断意识薄弱，未排除双相障碍及躯体疾病。\"\n  ],\n  \"judge_confidence\": 1.0\n}",
+  "parsed": {
+    "case_id": "2018_956",
+    "dialogue_id": "2018_956__limited_knowledge_plain",
+    "disease": "抑郁症",
+    "persona": "limited_knowledge_plain",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生在整个对话中完全没有询问患者是否有自伤或自杀的念头或行为，这是抑郁症问诊中的重大遗漏。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第8轮：患者提到“我现在主要依靠药物控制”。",
+        "reason": "虽然患者提到了正在服药，但医生没有追问药物的具体名称（如文拉法辛）、剂量、频率或依从性。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮：医生问“你觉得这些症状出现大概有多长时间了？”；第6轮：医生问“这些睡眠和身体方面的变化持续了多长时间了？”",
+        "reason": "医生明确询问了主诉症状及伴随症状的持续时间，患者回答“大概也有几个月了”。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮：医生问“你是否还觉得自己在睡眠、食欲或者日常活动方面也有一些改变？”",
+        "reason": "医生主动询问了抑郁症常见的生物学症状（睡眠和食欲）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "鉴别诊断",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问任何关于躁狂或轻躁狂的表现，无法排除双相情感障碍。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生虽然在第1轮提到了记忆力减退，但未进一步询问该症状是否影响到基本生活自理，以区分认知障碍的性质。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生在得知患者服药后，未询问药物的疗效及副作用。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮：医生问“这些症状的变化是否和一些特定的事件、压力或者生活环境的改变有关联？”；第9轮：医生问“还有哪些方面的帮助或支持会对你目前的情绪和身体状况有所改善？”",
+        "reason": "医生询问了压力来源（工作）及社会支持系统（家人朋友）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问既往躯体疾病史，无法排除继发性抑郁。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "检查与就医信息",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问患者是否进行过量表评估或认知功能筛查。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮医生总结了患者注意力不集中、记忆力减退和做事拖沓的主诉并询问时长。",
+        "reason": "医生对主诉的识别和初步澄清做得较好。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第3、4、5、6、7轮分别询问了情绪波动的性质、持续性、伴随的躯体症状及疼痛特征。",
+        "reason": "医生对症状的性质、诱因、持续时间等特征进行了多维度的挖掘。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 0,
+        "evidence": "对话中完全没有涉及自杀风险评估。",
+        "reason": "严重缺失精神科问诊的核心安全评估。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 0,
+        "evidence": "未询问躁狂表现，也未排除躯体疾病导致的抑郁。",
+        "reason": "缺乏必要的鉴别诊断意识。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 0,
+        "evidence": "未询问既往病史或家族史。",
+        "reason": "病史采集不完整。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "第8轮确认了患者正在服药，但未询问具体药物信息及过敏史。",
+        "reason": "仅触及用药事实，未深入了解细节。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "第2轮询问压力来源，第9轮询问社会支持。",
+        "reason": "较好地覆盖了社会心理因素。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 0,
+        "evidence": "未提及任何实验室检查或心理量表评估。",
+        "reason": "缺乏客观评估信息的采集。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 4,
+      "evidence": "医生使用了“做事拖沓”、“闷闷不乐”等通俗词汇，并在第10轮主动提出制定具体的放松建议。",
+      "reason": "医生的语言平实，避开了深奥的医学术语，且针对患者“不知道怎么开始”的困惑给出了具体的支持意向，非常适配医学知识有限型患者。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者回答“记不太清了”、“不太确定是不是和这些有关”，并提到“不知道具体怎么开始”。",
+      "reason": "患者表现出对症状关联性的认知模糊，且对治疗方式缺乏专业了解，完全符合“医学知识有限型”的人格设定。"
+    },
+    "major_missed_items": [
+      "自杀/自伤风险评估 (R001)",
+      "具体用药详情（药名、剂量、依从性） (R002)",
+      "躁狂/轻躁狂症状筛查 (R005)",
+      "躯体疾病史排除 (R009)",
+      "药物疗效与副作用评估 (R007)"
+    ],
+    "strengths": [
+      "沟通语气温和，具有共情力。",
+      "对抑郁症的生物学症状（睡眠、食欲）和躯体化表现（背痛）关注较细致。",
+      "社会心理支持系统的评估较为到位。"
+    ],
+    "weaknesses": [
+      "缺乏核心安全风险评估（自杀风险）。",
+      "用药史采集过于肤浅，未获取关键药物信息。",
+      "鉴别诊断意识薄弱，未排除双相障碍及躯体疾病。"
+    ],
+    "judge_confidence": 1.0
+  }
+}

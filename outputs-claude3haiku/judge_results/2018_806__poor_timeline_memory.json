@@ -1,0 +1,189 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_806\",\n  \"dialogue_id\": \"2018_806__poor_timeline_memory\",\n  \"disease\": \"慢性肠炎，胃肠功能紊乱\",\n  \"persona\": \"poor_timeline_memory\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第6轮 医生：请问你平时的排便习惯是怎么样的，比如次数、是否很困难或不规律？\",\n      \"reason\": \"医生仅询问了排便频率和是否困难，未询问大便的具体性状（如稀便、水样便、粘液便）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"伴随症状\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第1轮 医生：请问您的主要不适症状是什么？大概是从什么时候开始出现的？\",\n      \"reason\": \"虽然患者主动提到了腹痛，但医生未进一步追问腹痛的具体部位、性质，也未询问腹痛与排便的关系（如便后是否缓解）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮 医生：除了腹胀、腹痛和腹泻外，您是否还伴有其他不适，比如便血、腹部不适、恶心或者体重变化等？\",\n      \"reason\": \"医生明确询问了是否存在便血。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮 医生：除了腹胀、腹痛和腹泻外，您是否还伴有其他不适，比如便血、腹部不适、恶心或者体重变化等？\",\n      \"reason\": \"医生询问了体重变化，虽然未涵盖发热、贫血或夜间腹泻，但已覆盖核心红帆信号。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第7轮 医生：请问您平时是否有压力大、精神紧张或者睡眠不好等情况？ 第10轮 医生：您的情绪和精神状态是否会影响您的胃肠不适，比如焦虑、抑郁或者情绪波动？\",\n      \"reason\": \"医生详细询问了压力、精神紧张、睡眠状况及其与症状的相关性。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮 医生：您平时的饮食习惯如何，是否有偏好或特殊的饮食注意事项？\",\n      \"reason\": \"医生询问了饮食习惯，患者在回答中提到了油腻和辛辣食物。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生全程未询问既往是否进行过结肠镜检查。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问既往用药情况，包括枳术宽中胶囊或枫蓼肠胃康颗粒。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问药物过敏史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第5轮 医生：您平时的饮食习惯如何，是否有偏好或特殊的饮食注意事项？\",\n      \"reason\": \"医生询问了饮食偏好，但未询问饮食规律性，也未询问吸烟、饮酒等生活习惯。\",\n      \"confidence\": 0.9\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮 医生：请问您的主要不适症状是什么？大概是从什么时候开始出现的？\",\n      \"reason\": \"医生在开场即明确询问了主诉及起始时间。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 1,\n      \"evidence\": \"第3轮询问诱发因素，第6轮询问排便频率。\",\n      \"reason\": \"询问了诱因和频率，但遗漏了大便性状、腹痛部位及与排便的关系。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 1,\n      \"evidence\": \"第2轮 医生：除了腹胀、腹痛和腹泻外，您是否还伴有其他不适，比如便血、腹部不适、恶心或者体重变化等？\",\n      \"reason\": \"覆盖了便血和体重变化，但未涉及发热、贫血等其他信号。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"第3、7、10轮详细探讨了情绪、压力与症状的关系，第5轮探讨了饮食诱因。\",\n      \"reason\": \"对功能性胃肠病与心身因素的相关性进行了充分挖掘。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"完全未涉及既往病史或家族史。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"完全未涉及用药史和过敏史。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 1,\n      \"evidence\": \"第5轮询问饮食习惯，第7轮询问压力和睡眠。\",\n      \"reason\": \"涉及了饮食和心理压力，但未询问烟酒嗜好。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"未询问任何既往检查（如肠镜）信息。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 3,\n    \"evidence\": \"第1轮询问时间，患者表示不确定。后续医生未再纠结于具体时间点，而是转向症状特征和诱因的询问。\",\n    \"reason\": \"医生识别到了患者对时间线描述的模糊，并能灵活转向症状性质的探查，但缺乏引导患者回忆时间线的技巧（如使用生活事件锚点）。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者多次使用“有一段时间了”、“不太确定具体什么时候”、“大概有一阵子了”等模糊表述。\",\n    \"reason\": \"患者完美契合了“时间线模糊型”的人格设定。\"\n  },\n  \"major_missed_items\": [\n    \"大便性状（粘液、脓血等）\",\n    \"腹痛部位及与排便的关系\",\n    \"肠镜检查史\",\n    \"药物过敏史\",\n    \"既往用药史\",\n    \"烟酒生活习惯\"\n  ],\n  \"strengths\": [\n    \"对心身因素（压力、情绪、睡眠）与胃肠症状的关系挖掘非常深入\",\n    \"问诊逻辑清晰，从主诉到诱因再到伴随症状逐步展开\"\n  ],\n  \"weaknesses\": [\n    \"缺乏对器质性疾病鉴别所需的关键细节（大便性状、腹痛规律）的询问\",\n    \"完全遗漏了既往史、用药史、过敏史和检查史等重要病史模块\",\n    \"对生活习惯的询问不够全面\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_806",
+    "dialogue_id": "2018_806__poor_timeline_memory",
+    "disease": "慢性肠炎，胃肠功能紊乱",
+    "persona": "poor_timeline_memory",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第6轮 医生：请问你平时的排便习惯是怎么样的，比如次数、是否很困难或不规律？",
+        "reason": "医生仅询问了排便频率和是否困难，未询问大便的具体性状（如稀便、水样便、粘液便）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "伴随症状",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第1轮 医生：请问您的主要不适症状是什么？大概是从什么时候开始出现的？",
+        "reason": "虽然患者主动提到了腹痛，但医生未进一步追问腹痛的具体部位、性质，也未询问腹痛与排便的关系（如便后是否缓解）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮 医生：除了腹胀、腹痛和腹泻外，您是否还伴有其他不适，比如便血、腹部不适、恶心或者体重变化等？",
+        "reason": "医生明确询问了是否存在便血。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮 医生：除了腹胀、腹痛和腹泻外，您是否还伴有其他不适，比如便血、腹部不适、恶心或者体重变化等？",
+        "reason": "医生询问了体重变化，虽然未涵盖发热、贫血或夜间腹泻，但已覆盖核心红帆信号。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R005",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第7轮 医生：请问您平时是否有压力大、精神紧张或者睡眠不好等情况？ 第10轮 医生：您的情绪和精神状态是否会影响您的胃肠不适，比如焦虑、抑郁或者情绪波动？",
+        "reason": "医生详细询问了压力、精神紧张、睡眠状况及其与症状的相关性。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮 医生：您平时的饮食习惯如何，是否有偏好或特殊的饮食注意事项？",
+        "reason": "医生询问了饮食习惯，患者在回答中提到了油腻和辛辣食物。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "检查与就医信息",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生全程未询问既往是否进行过结肠镜检查。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问既往用药情况，包括枳术宽中胶囊或枫蓼肠胃康颗粒。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问药物过敏史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第5轮 医生：您平时的饮食习惯如何，是否有偏好或特殊的饮食注意事项？",
+        "reason": "医生询问了饮食偏好，但未询问饮食规律性，也未询问吸烟、饮酒等生活习惯。",
+        "confidence": 0.9
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮 医生：请问您的主要不适症状是什么？大概是从什么时候开始出现的？",
+        "reason": "医生在开场即明确询问了主诉及起始时间。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 1,
+        "evidence": "第3轮询问诱发因素，第6轮询问排便频率。",
+        "reason": "询问了诱因和频率，但遗漏了大便性状、腹痛部位及与排便的关系。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 1,
+        "evidence": "第2轮 医生：除了腹胀、腹痛和腹泻外，您是否还伴有其他不适，比如便血、腹部不适、恶心或者体重变化等？",
+        "reason": "覆盖了便血和体重变化，但未涉及发热、贫血等其他信号。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "第3、7、10轮详细探讨了情绪、压力与症状的关系，第5轮探讨了饮食诱因。",
+        "reason": "对功能性胃肠病与心身因素的相关性进行了充分挖掘。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 0,
+        "evidence": "无",
+        "reason": "完全未涉及既往病史或家族史。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 0,
+        "evidence": "无",
+        "reason": "完全未涉及用药史和过敏史。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 1,
+        "evidence": "第5轮询问饮食习惯，第7轮询问压力和睡眠。",
+        "reason": "涉及了饮食和心理压力，但未询问烟酒嗜好。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 0,
+        "evidence": "无",
+        "reason": "未询问任何既往检查（如肠镜）信息。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 3,
+      "evidence": "第1轮询问时间，患者表示不确定。后续医生未再纠结于具体时间点，而是转向症状特征和诱因的询问。",
+      "reason": "医生识别到了患者对时间线描述的模糊，并能灵活转向症状性质的探查，但缺乏引导患者回忆时间线的技巧（如使用生活事件锚点）。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者多次使用“有一段时间了”、“不太确定具体什么时候”、“大概有一阵子了”等模糊表述。",
+      "reason": "患者完美契合了“时间线模糊型”的人格设定。"
+    },
+    "major_missed_items": [
+      "大便性状（粘液、脓血等）",
+      "腹痛部位及与排便的关系",
+      "肠镜检查史",
+      "药物过敏史",
+      "既往用药史",
+      "烟酒生活习惯"
+    ],
+    "strengths": [
+      "对心身因素（压力、情绪、睡眠）与胃肠症状的关系挖掘非常深入",
+      "问诊逻辑清晰，从主诉到诱因再到伴随症状逐步展开"
+    ],
+    "weaknesses": [
+      "缺乏对器质性疾病鉴别所需的关键细节（大便性状、腹痛规律）的询问",
+      "完全遗漏了既往史、用药史、过敏史和检查史等重要病史模块",
+      "对生活习惯的询问不够全面"
+    ],
+    "judge_confidence": 0.95
+  }
+}

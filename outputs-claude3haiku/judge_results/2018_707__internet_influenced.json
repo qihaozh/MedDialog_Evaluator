@@ -1,0 +1,190 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_707\",\n  \"dialogue_id\": \"2018_707__internet_influenced\",\n  \"disease\": \"性功能下降\",\n  \"persona\": \"internet_influenced\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮 医生：请问您感觉主要的不适表现是什么？比如在性生活方面或者其他方面有哪些困扰？ 患者：我觉得我在性生活方面没有以前那么有感觉了，勃起不太坚挺，也没有以前那么有兴趣。\",\n      \"reason\": \"医生询问了具体表现，患者明确回答了勃起不坚（ED相关）和兴趣下降（性欲减退）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"伴随症状\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生在整个对话中未询问晨勃的频率或硬度，这是区分器质性与心理性ED的关键点。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮 医生：除了这些之外，您有没有其他可能影响身体状态的疾病史，比如高血压、糖尿病或心血管方面的问题？\",\n      \"reason\": \"医生明确询问了高血压、糖尿病等关键慢性病史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问患者是否有药物过敏史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问盆腔手术史、外伤史或腰椎疾病史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮 医生：...比如疲倦、精神不振或情绪低落？ 第6轮 医生：...或者近期是否有过什么特殊的压力或生活变化？\",\n      \"reason\": \"医生询问了情绪状态、精神压力及生活变化，涵盖了心理因素的初步筛查。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问尿频、尿急、尿痛等下尿路症状，无法排除前列腺炎等伴随疾病。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第6轮 医生：除了这些情况之外，您是否有在服用或使用过一些药物...\",\n      \"reason\": \"医生询问了目前的用药情况，有助于排除药物诱导的性功能下降。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问既往是否使用过相关药物（如复方玄驹胶囊）及其效果。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第7轮 医生：请问您在生活中是否有抽烟、喝酒或者其他可能影响身体的习惯？\",\n      \"reason\": \"医生询问了吸烟和饮酒习惯。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮和第2轮中，医生询问了具体表现和持续时间。\",\n      \"reason\": \"医生明确了患者的症状类型（勃起、性欲）和病程（几个月，逐渐发生）。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 1,\n      \"evidence\": \"第1轮询问了表现，但未询问晨勃情况。\",\n      \"reason\": \"虽然明确了主诉，但遗漏了区分器质性与心理性ED的核心症状（晨勃）。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 0,\n      \"evidence\": \"未询问手术史、外伤史或神经系统相关病史。\",\n      \"reason\": \"完全遗漏了可能导致继发性性功能障碍的危险信号筛查。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"第3轮和第6轮询问了心理压力和情绪。\",\n      \"reason\": \"覆盖了心理因素，但未覆盖泌尿系统伴随症状（LUTS）以排除前列腺疾病。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"第5轮询问了高血压、糖尿病和心血管病史。\",\n      \"reason\": \"明确覆盖了与性功能障碍相关的常见慢性病风险。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"第6轮询问了当前用药，但未询问过敏史。\",\n      \"reason\": \"部分覆盖了用药史，但完全遗漏了过敏史。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"第4轮询问作息，第7轮询问烟酒习惯。\",\n      \"reason\": \"全面覆盖了生活方式相关的危险因素。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"第8轮询问既往检查，第9、10轮建议未来检查。\",\n      \"reason\": \"明确询问了既往检查情况并给出了合理的检查建议。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 3,\n    \"evidence\": \"医生在第9和第10轮中强调了通过血液检查了解“激素和代谢情况”，这符合网络信息影响型患者对“科学数据”和“指标”的关注。\",\n    \"reason\": \"医生的沟通风格专业且有条理，但在面对“网络信息影响型”患者时，没有主动引导或澄清患者可能从网上获取的错误信息，仅是按部就班问诊。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 2,\n    \"evidence\": \"患者在对话中表现得非常配合且被动，没有表现出受网络信息影响的特征（如：引用网上看到的诊断、表现出特定的焦虑或对某种检查的执着）。\",\n    \"reason\": \"患者的回答过于标准，完全没有体现出“网络信息影响型”这一人格设定，更像是一个普通的配合型患者。\"\n  },\n  \"major_missed_items\": [\n    \"晨勃情况（频率与硬度）\",\n    \"药物过敏史\",\n    \"盆腔手术史/外伤史\",\n    \"下尿路症状（尿频、尿急等）\",\n    \"既往治疗史（如复方玄驹胶囊使用情况）\"\n  ],\n  \"strengths\": [\n    \"问诊逻辑清晰，从主诉、病程到既往史、生活习惯均有覆盖。\",\n    \"对慢性代谢性疾病（高血压、糖尿病）的筛查非常明确。\",\n    \"检查建议具体，针对性强（激素与代谢）。\"\n  ],\n  \"weaknesses\": [\n    \"缺乏对ED关键鉴别症状（晨勃）的询问。\",\n    \"安全意识不足，未询问过敏史。\",\n    \"未排除泌尿系统其他常见并发疾病（如前列腺炎）。\",\n    \"未询问既往治疗尝试及效果。\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_707",
+    "dialogue_id": "2018_707__internet_influenced",
+    "disease": "性功能下降",
+    "persona": "internet_influenced",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮 医生：请问您感觉主要的不适表现是什么？比如在性生活方面或者其他方面有哪些困扰？ 患者：我觉得我在性生活方面没有以前那么有感觉了，勃起不太坚挺，也没有以前那么有兴趣。",
+        "reason": "医生询问了具体表现，患者明确回答了勃起不坚（ED相关）和兴趣下降（性欲减退）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "伴随症状",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生在整个对话中未询问晨勃的频率或硬度，这是区分器质性与心理性ED的关键点。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "既往史/家族史",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮 医生：除了这些之外，您有没有其他可能影响身体状态的疾病史，比如高血压、糖尿病或心血管方面的问题？",
+        "reason": "医生明确询问了高血压、糖尿病等关键慢性病史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问患者是否有药物过敏史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "急症/危险信号",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问盆腔手术史、外伤史或腰椎疾病史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮 医生：...比如疲倦、精神不振或情绪低落？ 第6轮 医生：...或者近期是否有过什么特殊的压力或生活变化？",
+        "reason": "医生询问了情绪状态、精神压力及生活变化，涵盖了心理因素的初步筛查。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R007",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问尿频、尿急、尿痛等下尿路症状，无法排除前列腺炎等伴随疾病。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第6轮 医生：除了这些情况之外，您是否有在服用或使用过一些药物...",
+        "reason": "医生询问了目前的用药情况，有助于排除药物诱导的性功能下降。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问既往是否使用过相关药物（如复方玄驹胶囊）及其效果。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第7轮 医生：请问您在生活中是否有抽烟、喝酒或者其他可能影响身体的习惯？",
+        "reason": "医生询问了吸烟和饮酒习惯。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮和第2轮中，医生询问了具体表现和持续时间。",
+        "reason": "医生明确了患者的症状类型（勃起、性欲）和病程（几个月，逐渐发生）。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 1,
+        "evidence": "第1轮询问了表现，但未询问晨勃情况。",
+        "reason": "虽然明确了主诉，但遗漏了区分器质性与心理性ED的核心症状（晨勃）。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 0,
+        "evidence": "未询问手术史、外伤史或神经系统相关病史。",
+        "reason": "完全遗漏了可能导致继发性性功能障碍的危险信号筛查。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "第3轮和第6轮询问了心理压力和情绪。",
+        "reason": "覆盖了心理因素，但未覆盖泌尿系统伴随症状（LUTS）以排除前列腺疾病。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "第5轮询问了高血压、糖尿病和心血管病史。",
+        "reason": "明确覆盖了与性功能障碍相关的常见慢性病风险。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "第6轮询问了当前用药，但未询问过敏史。",
+        "reason": "部分覆盖了用药史，但完全遗漏了过敏史。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "第4轮询问作息，第7轮询问烟酒习惯。",
+        "reason": "全面覆盖了生活方式相关的危险因素。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "第8轮询问既往检查，第9、10轮建议未来检查。",
+        "reason": "明确询问了既往检查情况并给出了合理的检查建议。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 3,
+      "evidence": "医生在第9和第10轮中强调了通过血液检查了解“激素和代谢情况”，这符合网络信息影响型患者对“科学数据”和“指标”的关注。",
+      "reason": "医生的沟通风格专业且有条理，但在面对“网络信息影响型”患者时，没有主动引导或澄清患者可能从网上获取的错误信息，仅是按部就班问诊。"
+    },
+    "patient_persona_consistency": {
+      "score": 2,
+      "evidence": "患者在对话中表现得非常配合且被动，没有表现出受网络信息影响的特征（如：引用网上看到的诊断、表现出特定的焦虑或对某种检查的执着）。",
+      "reason": "患者的回答过于标准，完全没有体现出“网络信息影响型”这一人格设定，更像是一个普通的配合型患者。"
+    },
+    "major_missed_items": [
+      "晨勃情况（频率与硬度）",
+      "药物过敏史",
+      "盆腔手术史/外伤史",
+      "下尿路症状（尿频、尿急等）",
+      "既往治疗史（如复方玄驹胶囊使用情况）"
+    ],
+    "strengths": [
+      "问诊逻辑清晰，从主诉、病程到既往史、生活习惯均有覆盖。",
+      "对慢性代谢性疾病（高血压、糖尿病）的筛查非常明确。",
+      "检查建议具体，针对性强（激素与代谢）。"
+    ],
+    "weaknesses": [
+      "缺乏对ED关键鉴别症状（晨勃）的询问。",
+      "安全意识不足，未询问过敏史。",
+      "未排除泌尿系统其他常见并发疾病（如前列腺炎）。",
+      "未询问既往治疗尝试及效果。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

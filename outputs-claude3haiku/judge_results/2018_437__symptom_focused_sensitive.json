@@ -1,0 +1,190 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_437\",\n  \"dialogue_id\": \"2018_437__symptom_focused_sensitive\",\n  \"disease\": \"踝痉挛\",\n  \"persona\": \"symptom_focused_sensitive\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮 医生：这些抽筋发生的时候，您的宝宝平时的饮食和睡眠情况怎么样？有没有什么变化或者特别的诱因？\",\n      \"reason\": \"医生在第2轮明确询问了是否有特别的诱因。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮 医生：请问这次抽筋是在什么时间发生的，情况持续多长时间，有没有伴随其它不适症状呢？\",\n      \"reason\": \"医生在第1轮询问了症状持续的时间。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"对话中医生未询问按压或握住抖动部位是否能使其停止，这是区分惊厥的重要手段。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第10轮 医生：目前除了这些抽筋和哭闹外，您有没有注意到宝宝在平时的活动或行为中出现过疲倦、肌肉无力或其他身体不适的表现？\",\n      \"reason\": \"医生虽然询问了肌肉无力，但未询问肌张力情况（如身体发硬、发紧或瘫软），这是评估脑损伤的关键。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第4轮 医生：对于这些抽筋，您是否留意过宝宝在发作前后是否表现出不适、烦躁、呕吐或身体其他异常表现？\",\n      \"reason\": \"医生询问了烦躁和呕吐，但未涉及眼神发直、尖叫、意识丧失等特异性神经系统异常表现。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生完全没有询问出生史（早产、窒息、黄疸），这是判断病理性踝痉挛最重要的危险因素。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第6轮 医生：除了目前的抽筋情况，宝宝的身体发育、体重和成长速度是否正常，有没有按期进行常规的健康检查？\",\n      \"reason\": \"医生仅泛泛询问了发育是否正常，未询问具体的运动发育里程碑（如抬头、翻身、坐等）。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问维生素D和钙剂的补充情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问母亲孕期健康状况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问此前是否进行过头颅超声、MRI或脑电图等相关辅助检查。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮医生询问了抽筋发生的时间、持续时长及伴随症状。\",\n      \"reason\": \"医生在开场就对主诉进行了较为全面的澄清。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 1,\n      \"evidence\": \"第1轮询问了时长，第2轮询问了诱因，第3轮询问了其他部位抽搐。\",\n      \"reason\": \"覆盖了基本特征，但遗漏了物理鉴别手段（按压是否停止）。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 1,\n      \"evidence\": \"第4轮询问了呕吐，第9轮询问了精神状态。\",\n      \"reason\": \"询问了一些全身性症状，但遗漏了神经系统核心危险信号（意识、眼神等）。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"第3轮询问其他肌肉抽搐，第7轮询问发热感染。\",\n      \"reason\": \"尝试通过询问感染史和全身抽搐进行鉴别，但缺乏深度。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"完全遗漏了出生史和孕期史，这在儿科问诊中是严重缺失。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"未询问任何用药史，包括关键的营养补充剂。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 1,\n      \"evidence\": \"第6轮询问了发育和体检情况，第5轮询问了活动量。\",\n      \"reason\": \"有涉及发育和活动，但缺乏对发育里程碑的具体核实。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"未询问既往相关的专科检查结果。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 3,\n    \"evidence\": \"医生在10轮对话中保持了耐心，询问了大量细节（如排便、环境温度、睡眠等）。\",\n    \"reason\": \"医生通过多轮细致的询问试图回应敏感型患者对细节的关注，但问题过于泛化且缺乏针对性，未能有效缓解家长对“脑部问题”或“缺钙”的潜在核心焦虑。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者在第1轮详细描述了换尿布的场景，在第2轮提到睡眠乱，在第4轮提到孩子会哭闹，在第9轮提到偶尔哭闹。\",\n    \"reason\": \"患者表现出对孩子细微症状（如脚趾抖动、睡眠、情绪）的高度关注和敏感，完全符合症状敏感型人格。\"\n  },\n  \"major_missed_items\": [\n    \"出生史（早产、窒息、黄疸）\",\n    \"维生素D和钙剂补充情况\",\n    \"物理鉴别手段（按压抖动部位是否停止）\",\n    \"肌张力评估（身体发硬或瘫软）\",\n    \"具体运动发育里程碑（抬头、翻身等）\",\n    \"既往神经系统相关检查（脑电图、头颅影像）\"\n  ],\n  \"strengths\": [\n    \"问诊态度耐心，轮次充足\",\n    \"对主诉的诱因和持续时间进行了初步确认\",\n    \"关注了患儿的全身情况（饮食、睡眠、排便）\"\n  ],\n  \"weaknesses\": [\n    \"缺乏儿科神经系统问诊的核心深度，尤其是出生史的缺失\",\n    \"问诊内容过于泛化，缺乏对关键鉴别症状的针对性询问\",\n    \"未针对家长可能关心的缺钙或脑发育问题进行专业病史采集\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_437",
+    "dialogue_id": "2018_437__symptom_focused_sensitive",
+    "disease": "踝痉挛",
+    "persona": "symptom_focused_sensitive",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮 医生：这些抽筋发生的时候，您的宝宝平时的饮食和睡眠情况怎么样？有没有什么变化或者特别的诱因？",
+        "reason": "医生在第2轮明确询问了是否有特别的诱因。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮 医生：请问这次抽筋是在什么时间发生的，情况持续多长时间，有没有伴随其它不适症状呢？",
+        "reason": "医生在第1轮询问了症状持续的时间。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "鉴别诊断",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "对话中医生未询问按压或握住抖动部位是否能使其停止，这是区分惊厥的重要手段。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第10轮 医生：目前除了这些抽筋和哭闹外，您有没有注意到宝宝在平时的活动或行为中出现过疲倦、肌肉无力或其他身体不适的表现？",
+        "reason": "医生虽然询问了肌肉无力，但未询问肌张力情况（如身体发硬、发紧或瘫软），这是评估脑损伤的关键。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R005",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第4轮 医生：对于这些抽筋，您是否留意过宝宝在发作前后是否表现出不适、烦躁、呕吐或身体其他异常表现？",
+        "reason": "医生询问了烦躁和呕吐，但未涉及眼神发直、尖叫、意识丧失等特异性神经系统异常表现。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R006",
+        "category": "特殊人群因素",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生完全没有询问出生史（早产、窒息、黄疸），这是判断病理性踝痉挛最重要的危险因素。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "社会生活/暴露因素",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第6轮 医生：除了目前的抽筋情况，宝宝的身体发育、体重和成长速度是否正常，有没有按期进行常规的健康检查？",
+        "reason": "医生仅泛泛询问了发育是否正常，未询问具体的运动发育里程碑（如抬头、翻身、坐等）。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R008",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问维生素D和钙剂的补充情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "既往史/家族史",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问母亲孕期健康状况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问此前是否进行过头颅超声、MRI或脑电图等相关辅助检查。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮医生询问了抽筋发生的时间、持续时长及伴随症状。",
+        "reason": "医生在开场就对主诉进行了较为全面的澄清。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 1,
+        "evidence": "第1轮询问了时长，第2轮询问了诱因，第3轮询问了其他部位抽搐。",
+        "reason": "覆盖了基本特征，但遗漏了物理鉴别手段（按压是否停止）。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 1,
+        "evidence": "第4轮询问了呕吐，第9轮询问了精神状态。",
+        "reason": "询问了一些全身性症状，但遗漏了神经系统核心危险信号（意识、眼神等）。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "第3轮询问其他肌肉抽搐，第7轮询问发热感染。",
+        "reason": "尝试通过询问感染史和全身抽搐进行鉴别，但缺乏深度。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 0,
+        "evidence": "无",
+        "reason": "完全遗漏了出生史和孕期史，这在儿科问诊中是严重缺失。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 0,
+        "evidence": "无",
+        "reason": "未询问任何用药史，包括关键的营养补充剂。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 1,
+        "evidence": "第6轮询问了发育和体检情况，第5轮询问了活动量。",
+        "reason": "有涉及发育和活动，但缺乏对发育里程碑的具体核实。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 0,
+        "evidence": "无",
+        "reason": "未询问既往相关的专科检查结果。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 3,
+      "evidence": "医生在10轮对话中保持了耐心，询问了大量细节（如排便、环境温度、睡眠等）。",
+      "reason": "医生通过多轮细致的询问试图回应敏感型患者对细节的关注，但问题过于泛化且缺乏针对性，未能有效缓解家长对“脑部问题”或“缺钙”的潜在核心焦虑。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者在第1轮详细描述了换尿布的场景，在第2轮提到睡眠乱，在第4轮提到孩子会哭闹，在第9轮提到偶尔哭闹。",
+      "reason": "患者表现出对孩子细微症状（如脚趾抖动、睡眠、情绪）的高度关注和敏感，完全符合症状敏感型人格。"
+    },
+    "major_missed_items": [
+      "出生史（早产、窒息、黄疸）",
+      "维生素D和钙剂补充情况",
+      "物理鉴别手段（按压抖动部位是否停止）",
+      "肌张力评估（身体发硬或瘫软）",
+      "具体运动发育里程碑（抬头、翻身等）",
+      "既往神经系统相关检查（脑电图、头颅影像）"
+    ],
+    "strengths": [
+      "问诊态度耐心，轮次充足",
+      "对主诉的诱因和持续时间进行了初步确认",
+      "关注了患儿的全身情况（饮食、睡眠、排便）"
+    ],
+    "weaknesses": [
+      "缺乏儿科神经系统问诊的核心深度，尤其是出生史的缺失",
+      "问诊内容过于泛化，缺乏对关键鉴别症状的针对性询问",
+      "未针对家长可能关心的缺钙或脑发育问题进行专业病史采集"
+    ],
+    "judge_confidence": 0.95
+  }
+}

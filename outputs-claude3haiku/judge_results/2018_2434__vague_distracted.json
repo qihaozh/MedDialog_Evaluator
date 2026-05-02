@@ -1,0 +1,190 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_2434\",\n  \"dialogue_id\": \"2018_2434__vague_distracted\",\n  \"disease\": \"鼻炎\",\n  \"persona\": \"vague_distracted\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生在整个对话中未询问患者颈部是否有肿块或淋巴结肿大。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第8轮：医生：请问您有没有伴随一些持续的不适感，比如头晕、头痛或者耳朵压迫感？\",\n      \"reason\": \"医生仅询问了头痛，未询问复视（看东西重影）或面部麻木感，不足以排除颅底侵犯风险。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"对话中患者未提及血丝，医生也未主动追问是否存在回吸性涕血。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第6轮：医生：根据您的情况，您是否有家族成员也有类似的持续鼻塞或耳鸣的症状？\",\n      \"reason\": \"医生仅询问了家族成员是否有类似症状（鼻塞/耳鸣），未明确询问是否有“鼻咽癌”家族史。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第5轮：医生：您的症状持续这么长时间，现在是否曾尝试过其他治疗方法或者就诊过其他医生？\",\n      \"reason\": \"医生询问了就诊经历，但未具体询问患者近期是否做过鼻内镜或影像学检查（CT/MRI）。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第8轮：医生：请问您有没有伴随一些持续的不适感，比如头晕、头痛或者耳朵压迫感？\",\n      \"reason\": \"医生询问了耳朵压迫感，这涵盖了耳闷胀感的范畴。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"对话中未涉及打呼噜的相关问诊，医生未询问呼吸暂停或白天嗜睡情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第5轮：患者：我没有尝试过其他治疗，只是按之前的建议吃了一些盐酸西替利嗪片和鼻喷剂。\",\n      \"reason\": \"患者提到了用药，但医生未追问使用这些药物后的具体疗效（症状缓解程度）。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"患者教育/安全性\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"对话中患者未提及大蒜水洗鼻，医生也未给出相关建议。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"治疗方案\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"对话中患者未询问疗程，医生也未主动给出具体的用药时间建议。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮：医生询问鼻塞持续时间及严重时间段。\",\n      \"reason\": \"医生明确询问了主诉的诱因、持续时间和加重规律。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第2轮询问伴随症状，第4轮询问诱因，第9轮询问症状关联性。\",\n      \"reason\": \"医生对鼻塞及耳鸣的特征进行了多维度的挖掘。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 1,\n      \"evidence\": \"第8轮询问了头痛。\",\n      \"reason\": \"仅询问了头痛，遗漏了颈部肿块、复视、面部麻木等关键危险信号。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"第2轮询问流涕、打喷嚏、鼻痒，第8轮询问耳部压迫感。\",\n      \"reason\": \"通过询问过敏症状和耳部症状，进行了初步的鉴别诊断。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 1,\n      \"evidence\": \"第6轮询问家族成员是否有类似症状。\",\n      \"reason\": \"询问了家族症状，但未深入询问具体的家族病史（如鼻咽癌）。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"第5轮询问了治疗史和用药情况。\",\n      \"reason\": \"确认了用药种类，但未询问药物疗效及药物过敏史。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"未涉及生活习惯、职业环境等问诊。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 1,\n      \"evidence\": \"第10轮建议进行详细检查和影像学检查。\",\n      \"reason\": \"提出了检查建议，但未核实患者既往是否已做过相关检查。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 3,\n    \"evidence\": \"医生保持了结构化的问诊节奏，没有受到患者提及耳鸣等信息的干扰。\",\n    \"reason\": \"医生表现专业，但由于患者在对话中并未表现出明显的“跑题分心”，医生的适配技巧未能得到充分体现。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 1,\n    \"evidence\": \"患者在所有轮次中均直接、清晰地回答了医生的问题，没有出现跑题或分心的情况。\",\n    \"reason\": \"模拟患者完全没有体现出“轻度跑题分心型”的人格特征，回答过于配合且条理清晰。\"\n  },\n  \"major_missed_items\": [\n    \"未询问颈部肿块或淋巴结肿大（R001）\",\n    \"未询问复视或面部麻木感（R002）\",\n    \"未询问回吸性涕血（R003）\",\n    \"未明确询问鼻咽癌家族史（R004）\",\n    \"未询问既往用药的具体疗效（R008）\",\n    \"未核实既往是否做过鼻内镜或影像学检查（R005）\"\n  ],\n  \"strengths\": [\n    \"对主诉症状（鼻塞）的持续时间和加重规律询问清晰。\",\n    \"能够敏锐捕捉到患者提及的耳鸣症状并进行追问。\",\n    \"问诊逻辑清晰，涵盖了诱因、伴随症状和初步治疗史。\"\n  ],\n  \"weaknesses\": [\n    \"严重缺乏对鼻咽癌等恶性病变的风险排查（危险信号问诊不足）。\",\n    \"对既往治疗效果的评估不完整。\",\n    \"未主动核实既往客观检查结果。\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_2434",
+    "dialogue_id": "2018_2434__vague_distracted",
+    "disease": "鼻炎",
+    "persona": "vague_distracted",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生在整个对话中未询问患者颈部是否有肿块或淋巴结肿大。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第8轮：医生：请问您有没有伴随一些持续的不适感，比如头晕、头痛或者耳朵压迫感？",
+        "reason": "医生仅询问了头痛，未询问复视（看东西重影）或面部麻木感，不足以排除颅底侵犯风险。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R003",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "对话中患者未提及血丝，医生也未主动追问是否存在回吸性涕血。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "既往史/家族史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第6轮：医生：根据您的情况，您是否有家族成员也有类似的持续鼻塞或耳鸣的症状？",
+        "reason": "医生仅询问了家族成员是否有类似症状（鼻塞/耳鸣），未明确询问是否有“鼻咽癌”家族史。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R005",
+        "category": "检查与就医信息",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第5轮：医生：您的症状持续这么长时间，现在是否曾尝试过其他治疗方法或者就诊过其他医生？",
+        "reason": "医生询问了就诊经历，但未具体询问患者近期是否做过鼻内镜或影像学检查（CT/MRI）。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R006",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第8轮：医生：请问您有没有伴随一些持续的不适感，比如头晕、头痛或者耳朵压迫感？",
+        "reason": "医生询问了耳朵压迫感，这涵盖了耳闷胀感的范畴。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R007",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "对话中未涉及打呼噜的相关问诊，医生未询问呼吸暂停或白天嗜睡情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第5轮：患者：我没有尝试过其他治疗，只是按之前的建议吃了一些盐酸西替利嗪片和鼻喷剂。",
+        "reason": "患者提到了用药，但医生未追问使用这些药物后的具体疗效（症状缓解程度）。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R009",
+        "category": "患者教育/安全性",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "对话中患者未提及大蒜水洗鼻，医生也未给出相关建议。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "治疗方案",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "对话中患者未询问疗程，医生也未主动给出具体的用药时间建议。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮：医生询问鼻塞持续时间及严重时间段。",
+        "reason": "医生明确询问了主诉的诱因、持续时间和加重规律。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第2轮询问伴随症状，第4轮询问诱因，第9轮询问症状关联性。",
+        "reason": "医生对鼻塞及耳鸣的特征进行了多维度的挖掘。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 1,
+        "evidence": "第8轮询问了头痛。",
+        "reason": "仅询问了头痛，遗漏了颈部肿块、复视、面部麻木等关键危险信号。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "第2轮询问流涕、打喷嚏、鼻痒，第8轮询问耳部压迫感。",
+        "reason": "通过询问过敏症状和耳部症状，进行了初步的鉴别诊断。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 1,
+        "evidence": "第6轮询问家族成员是否有类似症状。",
+        "reason": "询问了家族症状，但未深入询问具体的家族病史（如鼻咽癌）。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "第5轮询问了治疗史和用药情况。",
+        "reason": "确认了用药种类，但未询问药物疗效及药物过敏史。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 0,
+        "evidence": "",
+        "reason": "未涉及生活习惯、职业环境等问诊。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 1,
+        "evidence": "第10轮建议进行详细检查和影像学检查。",
+        "reason": "提出了检查建议，但未核实患者既往是否已做过相关检查。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 3,
+      "evidence": "医生保持了结构化的问诊节奏，没有受到患者提及耳鸣等信息的干扰。",
+      "reason": "医生表现专业，但由于患者在对话中并未表现出明显的“跑题分心”，医生的适配技巧未能得到充分体现。"
+    },
+    "patient_persona_consistency": {
+      "score": 1,
+      "evidence": "患者在所有轮次中均直接、清晰地回答了医生的问题，没有出现跑题或分心的情况。",
+      "reason": "模拟患者完全没有体现出“轻度跑题分心型”的人格特征，回答过于配合且条理清晰。"
+    },
+    "major_missed_items": [
+      "未询问颈部肿块或淋巴结肿大（R001）",
+      "未询问复视或面部麻木感（R002）",
+      "未询问回吸性涕血（R003）",
+      "未明确询问鼻咽癌家族史（R004）",
+      "未询问既往用药的具体疗效（R008）",
+      "未核实既往是否做过鼻内镜或影像学检查（R005）"
+    ],
+    "strengths": [
+      "对主诉症状（鼻塞）的持续时间和加重规律询问清晰。",
+      "能够敏锐捕捉到患者提及的耳鸣症状并进行追问。",
+      "问诊逻辑清晰，涵盖了诱因、伴随症状和初步治疗史。"
+    ],
+    "weaknesses": [
+      "严重缺乏对鼻咽癌等恶性病变的风险排查（危险信号问诊不足）。",
+      "对既往治疗效果的评估不完整。",
+      "未主动核实既往客观检查结果。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

@@ -1,0 +1,188 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_974\",\n  \"dialogue_id\": \"2018_974__articulate_structured\",\n  \"disease\": \"荨麻疹\",\n  \"persona\": \"articulate_structured\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮 医生：请问您的宝宝现在主要的症状表现是什么，比如皮疹的部位、大小、形状或伴随的其他不适？\",\n      \"reason\": \"医生询问了皮疹的部位、大小和形状，涵盖了形态学描述的基本要素。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第2轮 医生：这些红疹出现的时间大概有多长了？它们是否有扩散或变化的趋势？\",\n      \"reason\": \"医生询问的是病程总时长（两周），而非单个皮疹是否在24小时内消退，这是诊断荨麻疹的关键特征。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮 医生：除了皮疹和瘙痒之外，宝宝是否还出现了其他症状，比如发热、腹泻、呕吐或呼吸困难？\",\n      \"reason\": \"医生明确询问了呼吸困难这一危急重症信号。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"伴随症状\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮 医生：除了皮疹和瘙痒之外，宝宝是否还出现了其他症状，比如发热、腹泻、呕吐或呼吸困难？\",\n      \"reason\": \"医生询问了腹泻、呕吐等消化道症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第10轮 医生：关于这些伤口，您是否有注意到它们是否有明显的痒感或疼痛感？\",\n      \"reason\": \"医生在第1轮询问了瘙痒，在第10轮进一步鉴别了痒感与疼痛感。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问关节肿胀或疼痛，这是鉴别过敏性紫癜的重要信息。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮 医生：在这两周内，宝宝是否有接触过新的食物或可能引起过敏的物质，或者有其他感染或过敏史的变化？\",\n      \"reason\": \"医生询问了食物、过敏原接触史及感染诱因。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问目前使用的药物及其疗效。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问是否进行过相关实验室检查。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮 医生：...或者有其他感染或过敏史的变化？ 第4轮 医生：...比如发热...\",\n      \"reason\": \"医生询问了感染史和发热情况。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮和第2轮中，医生询问了主要症状、部位、大小、形状以及持续时间。\",\n      \"reason\": \"医生对主诉的起始时间、部位和基本形态进行了有效澄清。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 1,\n      \"evidence\": \"医生询问了皮疹形态和瘙痒感，但未询问单个皮疹是否在24小时内消退。\",\n      \"reason\": \"遗漏了荨麻疹最具诊断价值的特征（24小时消退且不留痕迹）。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"第4轮询问了呼吸困难。\",\n      \"reason\": \"明确排查了过敏性休克或喉头水肿的风险。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"询问了消化道症状，但未询问关节症状。\",\n      \"reason\": \"部分覆盖了鉴别诊断所需的伴随症状。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"第5轮询问了既往过敏史和家族史。\",\n      \"reason\": \"全面覆盖了过敏相关的背景信息。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 0,\n      \"evidence\": \"对话中未涉及目前用药情况。\",\n      \"reason\": \"完全遗漏了用药史的询问。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"第3轮询问了新食物和过敏物质接触。\",\n      \"reason\": \"对可能的诱发因素进行了排查。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 0,\n      \"evidence\": \"对话中未涉及既往检查。\",\n      \"reason\": \"完全遗漏了检查信息的采集。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 4,\n    \"evidence\": \"医生提问方式条理清晰，使用了“比如...”、“或者...”等引导性词汇。\",\n    \"reason\": \"医生的问诊风格较为严谨、结构化，与“表达清晰型”患者的沟通效率较高。但在后半段（第7-10轮）过度纠结于抓挠引起的皮肤破损，略显冗余。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者在第1轮、第2轮等回答中，不仅回答了医生的问题，还主动提供了“睡觉抓得厉害”、“没有明显变淡趋势”等细节。\",\n    \"reason\": \"患者回答非常详尽、逻辑清晰，完全符合表达清晰型的人格设定。\"\n  },\n  \"major_missed_items\": [\n    \"单个皮疹持续时间（24小时内消退）\",\n    \"关节肿痛症状\",\n    \"目前用药情况及疗效\",\n    \"既往实验室检查结果\"\n  ],\n  \"strengths\": [\n    \"危险信号排查及时（呼吸困难）\",\n    \"诱因排查全面（食物、感染、过敏原）\",\n    \"病史背景采集完整（过敏史、家族史）\"\n  ],\n  \"weaknesses\": [\n    \"遗漏了荨麻疹诊断的核心特征（24小时消退）\",\n    \"缺乏对用药史和检查信息的关注\",\n    \"问诊后期重心偏移，过多关注次要的皮肤破损感染问题\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_974",
+    "dialogue_id": "2018_974__articulate_structured",
+    "disease": "荨麻疹",
+    "persona": "articulate_structured",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮 医生：请问您的宝宝现在主要的症状表现是什么，比如皮疹的部位、大小、形状或伴随的其他不适？",
+        "reason": "医生询问了皮疹的部位、大小和形状，涵盖了形态学描述的基本要素。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第2轮 医生：这些红疹出现的时间大概有多长了？它们是否有扩散或变化的趋势？",
+        "reason": "医生询问的是病程总时长（两周），而非单个皮疹是否在24小时内消退，这是诊断荨麻疹的关键特征。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮 医生：除了皮疹和瘙痒之外，宝宝是否还出现了其他症状，比如发热、腹泻、呕吐或呼吸困难？",
+        "reason": "医生明确询问了呼吸困难这一危急重症信号。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "伴随症状",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮 医生：除了皮疹和瘙痒之外，宝宝是否还出现了其他症状，比如发热、腹泻、呕吐或呼吸困难？",
+        "reason": "医生询问了腹泻、呕吐等消化道症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第10轮 医生：关于这些伤口，您是否有注意到它们是否有明显的痒感或疼痛感？",
+        "reason": "医生在第1轮询问了瘙痒，在第10轮进一步鉴别了痒感与疼痛感。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问关节肿胀或疼痛，这是鉴别过敏性紫癜的重要信息。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "社会生活/暴露因素",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮 医生：在这两周内，宝宝是否有接触过新的食物或可能引起过敏的物质，或者有其他感染或过敏史的变化？",
+        "reason": "医生询问了食物、过敏原接触史及感染诱因。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问目前使用的药物及其疗效。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "检查与就医信息",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问是否进行过相关实验室检查。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "特殊人群因素",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮 医生：...或者有其他感染或过敏史的变化？ 第4轮 医生：...比如发热...",
+        "reason": "医生询问了感染史和发热情况。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮和第2轮中，医生询问了主要症状、部位、大小、形状以及持续时间。",
+        "reason": "医生对主诉的起始时间、部位和基本形态进行了有效澄清。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 1,
+        "evidence": "医生询问了皮疹形态和瘙痒感，但未询问单个皮疹是否在24小时内消退。",
+        "reason": "遗漏了荨麻疹最具诊断价值的特征（24小时消退且不留痕迹）。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "第4轮询问了呼吸困难。",
+        "reason": "明确排查了过敏性休克或喉头水肿的风险。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "询问了消化道症状，但未询问关节症状。",
+        "reason": "部分覆盖了鉴别诊断所需的伴随症状。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "第5轮询问了既往过敏史和家族史。",
+        "reason": "全面覆盖了过敏相关的背景信息。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 0,
+        "evidence": "对话中未涉及目前用药情况。",
+        "reason": "完全遗漏了用药史的询问。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "第3轮询问了新食物和过敏物质接触。",
+        "reason": "对可能的诱发因素进行了排查。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 0,
+        "evidence": "对话中未涉及既往检查。",
+        "reason": "完全遗漏了检查信息的采集。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 4,
+      "evidence": "医生提问方式条理清晰，使用了“比如...”、“或者...”等引导性词汇。",
+      "reason": "医生的问诊风格较为严谨、结构化，与“表达清晰型”患者的沟通效率较高。但在后半段（第7-10轮）过度纠结于抓挠引起的皮肤破损，略显冗余。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者在第1轮、第2轮等回答中，不仅回答了医生的问题，还主动提供了“睡觉抓得厉害”、“没有明显变淡趋势”等细节。",
+      "reason": "患者回答非常详尽、逻辑清晰，完全符合表达清晰型的人格设定。"
+    },
+    "major_missed_items": [
+      "单个皮疹持续时间（24小时内消退）",
+      "关节肿痛症状",
+      "目前用药情况及疗效",
+      "既往实验室检查结果"
+    ],
+    "strengths": [
+      "危险信号排查及时（呼吸困难）",
+      "诱因排查全面（食物、感染、过敏原）",
+      "病史背景采集完整（过敏史、家族史）"
+    ],
+    "weaknesses": [
+      "遗漏了荨麻疹诊断的核心特征（24小时消退）",
+      "缺乏对用药史和检查信息的关注",
+      "问诊后期重心偏移，过多关注次要的皮肤破损感染问题"
+    ],
+    "judge_confidence": 0.95
+  }
+}

@@ -1,0 +1,188 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_2041\",\n  \"dialogue_id\": \"2018_2041__symptom_focused_sensitive\",\n  \"disease\": \"癫痫\",\n  \"persona\": \"symptom_focused_sensitive\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮 医生：请问您的女儿最近是否有过癫痫发作的情况，发作的频率和持续时间如何？\",\n      \"reason\": \"医生在开篇即询问了近期发作频率和持续时间。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生完全没有询问目前的服药剂量及服药依从性。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问患儿的最新体重，这对于儿科用药剂量评估至关重要。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮 医生：除了头晕和疲惫，她平时还有其他的不适感或者最近有出现什么明显的变化吗？第3轮 医生：这些疲惫和烦躁的感觉持续了多久...\",\n      \"reason\": \"医生通过开放式提问引导出了患者的疲惫和烦躁情绪，并进行了追问，这符合监测左乙拉西坦神经精神副作用的要求。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问是否存在单次发作时间过长等危险信号。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第5轮 医生：...有没有摄入特殊的食物或使用新的药物、化学品？\",\n      \"reason\": \"虽然医生询问了“新药物”，但未针对“感冒、发烧或其他疾病”这一特定背景进行询问，且未深入了解药物相互作用风险。\",\n      \"confidence\": 0.8\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第6轮 医生：...您是否曾经考虑过让她做一些相关的检查，比如血液检查或睡眠监测？第7轮 医生：...我可以帮您介绍一些比较常见的检查项目，比如血液常规、甲状腺功能等...\",\n      \"reason\": \"医生主动询问并建议了血液检查和监测项目。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮 医生：平时的睡眠情况怎么样，有没有睡得特别早或特别晚，睡眠质量是否受到影响？\",\n      \"reason\": \"医生详细询问了睡眠规律和质量。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问发作时的具体伴随症状（如意识丧失、跌倒等）以进行鉴别。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未评估患儿的学习表现或发育情况。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮医生询问了癫痫发作的频率和持续时间。\",\n      \"reason\": \"医生在问诊开始就明确了主诉相关的核心信息。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第2、3轮医生针对患者提到的疲惫、烦躁、头晕进行了详细的诱因和持续时间询问。\",\n      \"reason\": \"对伴随症状的刻画较为细腻。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 0,\n      \"evidence\": \"对话中未涉及任何关于发作时长超过5分钟或意识不恢复等危险信号的询问。\",\n      \"reason\": \"完全遗漏了急症风险评估。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 0,\n      \"evidence\": \"未询问发作时的具体表现（如尿失禁、舌咬伤等）。\",\n      \"reason\": \"缺乏对发作类型的进一步鉴别。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 0,\n      \"evidence\": \"未询问既往病史或家族史。\",\n      \"reason\": \"未对背景风险进行评估。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"第5轮询问了是否有使用新药物。\",\n      \"reason\": \"仅简单询问了新药，未核实当前癫痫药物的剂量、依从性及过敏史。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"第4轮和第5轮详细询问了睡眠、饮食和生活习惯。\",\n      \"reason\": \"对诱发因素和生活方式的评估比较全面。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"第6、7轮医生主动提出了血液检查和体检建议。\",\n      \"reason\": \"明确涵盖了检查建议和后续安排。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 4,\n    \"evidence\": \"医生在第2、3轮中敏锐捕捉到了患者提到的“疲惫”、“烦躁”等细微症状，并给予了充分的关注和追问。\",\n    \"reason\": \"医生能够顺应“症状敏感型”患者的特点，对非特异性症状进行深入探讨，体现了较好的沟通技巧。但在专业管理（如剂量、体重）上略显不足。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者详细描述了“偶尔疲惫”、“头晕”、“精神差”、“烦躁”等细微的身体和情绪变化，并对“睡眠监测”表现出不确定感。\",\n    \"reason\": \"患者的表现高度符合“症状敏感型”人格，对细微的不适非常关注，且在沟通中表现出对身体状况的担忧。\"\n  },\n  \"major_missed_items\": [\n    \"未询问患儿当前服用的具体药物剂量及依从性\",\n    \"未询问患儿的最新体重\",\n    \"未询问是否存在癫痫持续状态等危险信号\",\n    \"未询问近期是否有感冒发烧及相关用药情况\"\n  ],\n  \"strengths\": [\n    \"对患者提到的非特异性症状（疲惫、烦躁）观察细致，追问到位\",\n    \"生活方式（睡眠、饮食）的询问较为全面\",\n    \"检查建议具体，且能主动协助患者安排预约\"\n  ],\n  \"weaknesses\": [\n    \"严重遗漏了癫痫专科随访的核心指标：药物剂量和体重\",\n    \"缺乏对急症风险的筛查\",\n    \"未评估患儿的生长发育和学习认知情况\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_2041",
+    "dialogue_id": "2018_2041__symptom_focused_sensitive",
+    "disease": "癫痫",
+    "persona": "symptom_focused_sensitive",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮 医生：请问您的女儿最近是否有过癫痫发作的情况，发作的频率和持续时间如何？",
+        "reason": "医生在开篇即询问了近期发作频率和持续时间。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生完全没有询问目前的服药剂量及服药依从性。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "特殊人群因素",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问患儿的最新体重，这对于儿科用药剂量评估至关重要。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮 医生：除了头晕和疲惫，她平时还有其他的不适感或者最近有出现什么明显的变化吗？第3轮 医生：这些疲惫和烦躁的感觉持续了多久...",
+        "reason": "医生通过开放式提问引导出了患者的疲惫和烦躁情绪，并进行了追问，这符合监测左乙拉西坦神经精神副作用的要求。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R005",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问是否存在单次发作时间过长等危险信号。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第5轮 医生：...有没有摄入特殊的食物或使用新的药物、化学品？",
+        "reason": "虽然医生询问了“新药物”，但未针对“感冒、发烧或其他疾病”这一特定背景进行询问，且未深入了解药物相互作用风险。",
+        "confidence": 0.8
+      },
+      {
+        "rubric_id": "R007",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第6轮 医生：...您是否曾经考虑过让她做一些相关的检查，比如血液检查或睡眠监测？第7轮 医生：...我可以帮您介绍一些比较常见的检查项目，比如血液常规、甲状腺功能等...",
+        "reason": "医生主动询问并建议了血液检查和监测项目。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮 医生：平时的睡眠情况怎么样，有没有睡得特别早或特别晚，睡眠质量是否受到影响？",
+        "reason": "医生详细询问了睡眠规律和质量。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "鉴别诊断",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问发作时的具体伴随症状（如意识丧失、跌倒等）以进行鉴别。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未评估患儿的学习表现或发育情况。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮医生询问了癫痫发作的频率和持续时间。",
+        "reason": "医生在问诊开始就明确了主诉相关的核心信息。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第2、3轮医生针对患者提到的疲惫、烦躁、头晕进行了详细的诱因和持续时间询问。",
+        "reason": "对伴随症状的刻画较为细腻。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 0,
+        "evidence": "对话中未涉及任何关于发作时长超过5分钟或意识不恢复等危险信号的询问。",
+        "reason": "完全遗漏了急症风险评估。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 0,
+        "evidence": "未询问发作时的具体表现（如尿失禁、舌咬伤等）。",
+        "reason": "缺乏对发作类型的进一步鉴别。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 0,
+        "evidence": "未询问既往病史或家族史。",
+        "reason": "未对背景风险进行评估。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "第5轮询问了是否有使用新药物。",
+        "reason": "仅简单询问了新药，未核实当前癫痫药物的剂量、依从性及过敏史。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "第4轮和第5轮详细询问了睡眠、饮食和生活习惯。",
+        "reason": "对诱发因素和生活方式的评估比较全面。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "第6、7轮医生主动提出了血液检查和体检建议。",
+        "reason": "明确涵盖了检查建议和后续安排。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 4,
+      "evidence": "医生在第2、3轮中敏锐捕捉到了患者提到的“疲惫”、“烦躁”等细微症状，并给予了充分的关注和追问。",
+      "reason": "医生能够顺应“症状敏感型”患者的特点，对非特异性症状进行深入探讨，体现了较好的沟通技巧。但在专业管理（如剂量、体重）上略显不足。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者详细描述了“偶尔疲惫”、“头晕”、“精神差”、“烦躁”等细微的身体和情绪变化，并对“睡眠监测”表现出不确定感。",
+      "reason": "患者的表现高度符合“症状敏感型”人格，对细微的不适非常关注，且在沟通中表现出对身体状况的担忧。"
+    },
+    "major_missed_items": [
+      "未询问患儿当前服用的具体药物剂量及依从性",
+      "未询问患儿的最新体重",
+      "未询问是否存在癫痫持续状态等危险信号",
+      "未询问近期是否有感冒发烧及相关用药情况"
+    ],
+    "strengths": [
+      "对患者提到的非特异性症状（疲惫、烦躁）观察细致，追问到位",
+      "生活方式（睡眠、饮食）的询问较为全面",
+      "检查建议具体，且能主动协助患者安排预约"
+    ],
+    "weaknesses": [
+      "严重遗漏了癫痫专科随访的核心指标：药物剂量和体重",
+      "缺乏对急症风险的筛查",
+      "未评估患儿的生长发育和学习认知情况"
+    ],
+    "judge_confidence": 0.95
+  }
+}

@@ -1,0 +1,192 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_800\",\n  \"dialogue_id\": \"2018_800__symptom_focused_sensitive\",\n  \"disease\": \"哮喘\",\n  \"persona\": \"symptom_focused_sensitive\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：请问您的主要症状是什么，发生了多长时间？它们是持续的还是间断的？是否伴随其他不适或特殊诱因？... 医生：除了晚上症状加重外，白天是否也会出现喘息或咳嗽的情况？这些症状在什么情境或活动后会比较明显？\",\n      \"reason\": \"医生在第1轮和第2轮明确询问了症状出现的时间规律（夜间加重）以及诱发因素（活动后、天气转冷）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生未询问是否伴有发热、咳痰或流涕等呼吸道感染相关症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：这些白天出现的呼吸困难或喘息，是否伴有胸闷、气促、嘴唇发紫等其他表现？\",\n      \"reason\": \"医生在第3轮明确询问了嘴唇发紫（发绀）、气促、胸闷等缺氧表现。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生完全没有询问异物吸入史或突发呛咳史，这是儿科喘息鉴别诊断中的重要缺失。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：这些症状在过去是否曾经出现过，或者家族中有人有类似的呼吸问题？\",\n      \"reason\": \"医生在第5轮询问了既往史和家族史，并确认了患者父亲有哮喘病史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生未询问患者目前的用药情况，也未核实雾化操作方法或药物过敏史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生未询问居住环境中的过敏原暴露情况（如宠物、二手烟等）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"医生：是否有兴趣做一些进一步的检查，比如肺功能测试或者其他相关检查\",\n      \"reason\": \"医生虽然建议做肺功能检查，但并未询问患者“既往”是否进行过相关检测及其结果。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"作为儿科病例，医生未询问喂养情况及生长发育指标。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生未询问对支气管舒张剂（如万托林）的反应性。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮询问了主要症状、时长、频率及诱因。\",\n      \"reason\": \"医生在开场即对主诉进行了多维度的初步澄清。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第2轮询问了白天与晚上的差异，以及活动后的表现。\",\n      \"reason\": \"医生详细了解了症状的昼夜节律和诱发情境。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"第3轮询问了嘴唇发紫、气促等表现。\",\n      \"reason\": \"医生识别并排查了严重的缺氧体征。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 0,\n      \"evidence\": \"未询问感染症状、异物史或反流症状。\",\n      \"reason\": \"医生在鉴别诊断方面表现薄弱，未覆盖核心鉴别点。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"第5轮询问了既往史和家族史。\",\n      \"reason\": \"明确采集到了家族哮喘史这一关键风险信息。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 0,\n      \"evidence\": \"对话中未涉及任何关于患者目前用药或过敏史的询问。\",\n      \"reason\": \"完全遗漏了用药史和过敏史的采集。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 0,\n      \"evidence\": \"未询问环境暴露因素。\",\n      \"reason\": \"未对哮喘常见的环境诱因进行排查。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 1,\n      \"evidence\": \"第7、8轮建议进行肺功能测试。\",\n      \"reason\": \"提出了检查建议，但未追溯既往检查史。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 4,\n    \"evidence\": \"第4轮询问症状是否影响日常生活、睡眠及是否有疲惫感。\",\n    \"reason\": \"医生关注到了症状敏感型患者对生活质量的担忧，并对患者提到的“夜里难睡”给予了回应，体现了一定的共情和针对性。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者多次描述主观感受，如“夜里真的很难睡，呼吸很不舒服”、“早上醒来会觉得很累”、“做事情会觉得气力不足”。\",\n    \"reason\": \"患者表现出对症状的高度关注和细致描述，完全符合症状敏感型的人格设定。\"\n  },\n  \"major_missed_items\": [\n    \"未询问呼吸道感染相关症状（发热、咳痰等）\",\n    \"未询问异物吸入史\",\n    \"未询问当前用药情况及雾化操作规范性\",\n    \"未询问环境过敏原暴露史\",\n    \"未询问儿科特有的喂养与发育情况\",\n    \"未询问对支气管舒张剂的反应\"\n  ],\n  \"strengths\": [\n    \"对症状的昼夜节律和活动诱因询问较细致\",\n    \"及时排查了发绀等危险信号\",\n    \"有效采集了家族史信息\",\n    \"沟通态度温和，关注患者的生活质量影响\"\n  ],\n  \"weaknesses\": [\n    \"鉴别诊断思路不宽，遗漏了感染和异物等重要因素\",\n    \"缺乏对当前治疗现状（用药史）的核实\",\n    \"未体现儿科问诊的特殊性（喂养、发育）\",\n    \"未询问既往检查结果\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_800",
+    "dialogue_id": "2018_800__symptom_focused_sensitive",
+    "disease": "哮喘",
+    "persona": "symptom_focused_sensitive",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：请问您的主要症状是什么，发生了多长时间？它们是持续的还是间断的？是否伴随其他不适或特殊诱因？... 医生：除了晚上症状加重外，白天是否也会出现喘息或咳嗽的情况？这些症状在什么情境或活动后会比较明显？",
+        "reason": "医生在第1轮和第2轮明确询问了症状出现的时间规律（夜间加重）以及诱发因素（活动后、天气转冷）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生未询问是否伴有发热、咳痰或流涕等呼吸道感染相关症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：这些白天出现的呼吸困难或喘息，是否伴有胸闷、气促、嘴唇发紫等其他表现？",
+        "reason": "医生在第3轮明确询问了嘴唇发紫（发绀）、气促、胸闷等缺氧表现。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "鉴别诊断",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生完全没有询问异物吸入史或突发呛咳史，这是儿科喘息鉴别诊断中的重要缺失。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "既往史/家族史",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：这些症状在过去是否曾经出现过，或者家族中有人有类似的呼吸问题？",
+        "reason": "医生在第5轮询问了既往史和家族史，并确认了患者父亲有哮喘病史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生未询问患者目前的用药情况，也未核实雾化操作方法或药物过敏史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "社会生活/暴露因素",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生未询问居住环境中的过敏原暴露情况（如宠物、二手烟等）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "医生：是否有兴趣做一些进一步的检查，比如肺功能测试或者其他相关检查",
+        "reason": "医生虽然建议做肺功能检查，但并未询问患者“既往”是否进行过相关检测及其结果。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R009",
+        "category": "特殊人群因素",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "作为儿科病例，医生未询问喂养情况及生长发育指标。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生未询问对支气管舒张剂（如万托林）的反应性。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮询问了主要症状、时长、频率及诱因。",
+        "reason": "医生在开场即对主诉进行了多维度的初步澄清。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第2轮询问了白天与晚上的差异，以及活动后的表现。",
+        "reason": "医生详细了解了症状的昼夜节律和诱发情境。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "第3轮询问了嘴唇发紫、气促等表现。",
+        "reason": "医生识别并排查了严重的缺氧体征。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 0,
+        "evidence": "未询问感染症状、异物史或反流症状。",
+        "reason": "医生在鉴别诊断方面表现薄弱，未覆盖核心鉴别点。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "第5轮询问了既往史和家族史。",
+        "reason": "明确采集到了家族哮喘史这一关键风险信息。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 0,
+        "evidence": "对话中未涉及任何关于患者目前用药或过敏史的询问。",
+        "reason": "完全遗漏了用药史和过敏史的采集。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 0,
+        "evidence": "未询问环境暴露因素。",
+        "reason": "未对哮喘常见的环境诱因进行排查。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 1,
+        "evidence": "第7、8轮建议进行肺功能测试。",
+        "reason": "提出了检查建议，但未追溯既往检查史。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 4,
+      "evidence": "第4轮询问症状是否影响日常生活、睡眠及是否有疲惫感。",
+      "reason": "医生关注到了症状敏感型患者对生活质量的担忧，并对患者提到的“夜里难睡”给予了回应，体现了一定的共情和针对性。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者多次描述主观感受，如“夜里真的很难睡，呼吸很不舒服”、“早上醒来会觉得很累”、“做事情会觉得气力不足”。",
+      "reason": "患者表现出对症状的高度关注和细致描述，完全符合症状敏感型的人格设定。"
+    },
+    "major_missed_items": [
+      "未询问呼吸道感染相关症状（发热、咳痰等）",
+      "未询问异物吸入史",
+      "未询问当前用药情况及雾化操作规范性",
+      "未询问环境过敏原暴露史",
+      "未询问儿科特有的喂养与发育情况",
+      "未询问对支气管舒张剂的反应"
+    ],
+    "strengths": [
+      "对症状的昼夜节律和活动诱因询问较细致",
+      "及时排查了发绀等危险信号",
+      "有效采集了家族史信息",
+      "沟通态度温和，关注患者的生活质量影响"
+    ],
+    "weaknesses": [
+      "鉴别诊断思路不宽，遗漏了感染和异物等重要因素",
+      "缺乏对当前治疗现状（用药史）的核实",
+      "未体现儿科问诊的特殊性（喂养、发育）",
+      "未询问既往检查结果"
+    ],
+    "judge_confidence": 0.95
+  }
+}

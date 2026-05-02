@@ -1,0 +1,181 @@
+{
+  "raw_response": "```json\n{\n  \"case_id\": \"2018_2519\",\n  \"dialogue_id\": \"2018_2519__internet_influenced\",\n  \"disease\": \"胃炎；焦虑抑郁\",\n  \"persona\": \"internet_influenced\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问：是否与进食、排便、睡前状态、压力等因素有明显关联？第2轮医生询问：是否与进食（餐后/空腹）、排便、睡前状态相关。\",\n      \"reason\": \"医生在第一轮和第二轮均询问了诱发因素及与进食、排便的关系。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮医生询问：是否伴随体重下降、恶心呕吐、黑便或发热等症状；第6轮医生询问：最近是否出现胃酸反流、烧心等伴随症状。\",\n      \"reason\": \"医生询问了恶心、呕吐以及典型的反酸、烧心等胃炎症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮、第4轮、第5轮医生均询问了体重下降、黑便、发热等报警症状。\",\n      \"reason\": \"医生多次确认了消化系统的报警症状，确保临床安全。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮医生询问：是否存在自杀念头、计划或行为等风险信号？第9轮医生再次确认：在最近两周内，您是否有出现自杀念头、计划或自伤行为的任何想法或行为？\",\n      \"reason\": \"医生针对焦虑抑郁病史，两次详细评估了自杀风险。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮医生询问：是否出现...便秘或腹泻。第1、2轮询问了与排便的关系。\",\n      \"reason\": \"医生询问了排便习惯的变化，有助于鉴别IBS。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮医生询问：您过去是否有胃部相关检查史（如胃镜、幽门螺杆菌检测、胃炎/溃疡史）。\",\n      \"reason\": \"医生明确询问了既往胃镜检查及胃炎病史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第7轮询问用药及副作用，第8轮医生询问：您能否尽量回忆并告诉我目前正在服用的药物名称、剂量、用药频次，以及最近一次用药时间、是否有调整或停药史。\",\n      \"reason\": \"医生详细询问了患者目前使用的精神类药物的具体用法和疗效评估。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮医生询问：近期是否有使用NSAIDs或其他胃药？\",\n      \"reason\": \"医生明确排查了NSAIDs等药物对胃黏膜的损伤可能。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮询问生活压力，第6轮询问：是否有明确的情绪或工作/生活压力峰值与发作时间的对应。第7轮询问对工作、学习和日常社交的影响。\",\n      \"reason\": \"医生详细评估了心理应激因素及其对生活的影响。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮医生询问：您过去是否有...幽门螺杆菌检测。\",\n      \"reason\": \"医生询问了Hp检测史。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮医生询问了症状的开始时间、频率、持续时间及诱因。\",\n      \"reason\": \"医生对主诉的发生时间、频率和诱因进行了清晰的界定。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第2轮医生询问了部位、性质、强度（1-10分）及与进食的关系。\",\n      \"reason\": \"医生对腹部症状的性质和强度进行了量化和详细描述。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"医生在第2、4、5轮询问消化道报警症状，在第3、9轮询问自杀风险。\",\n      \"reason\": \"医生非常全面且反复确认了躯体和心理两方面的危险信号。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"询问了反酸烧心（胃食管反流）、排便改变（IBS）、NSAIDs用药史（药物性胃炎）。\",\n      \"reason\": \"医生考虑到了多种可能导致腹部不适的鉴别诊断。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"第3轮询问了既往胃镜、Hp检测及胃炎/溃疡史。\",\n      \"reason\": \"医生覆盖了既往相关的检查和疾病史。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 2,\n      \"evidence\": \"第8轮详细询问了目前药物的名称、剂量、频次及副作用。\",\n      \"reason\": \"用药史询问非常详尽，虽然未明确提及过敏史，但对当前用药的评估很到位。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"第5、6轮询问了压力、饮食、刺激性饮品摄入及运动情况。\",\n      \"reason\": \"医生全面覆盖了生活方式和心理社会因素。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"第3轮询问了胃镜和Hp检测情况。\",\n      \"reason\": \"医生询问了关键的辅助检查信息。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 4,\n    \"evidence\": \"医生问诊非常详尽、结构化，能够应对“网络信息影响型”患者可能存在的疑虑。\",\n    \"reason\": \"医生通过极其严密的逻辑和全面的排查，能够给这类容易受网络信息干扰而焦虑的患者提供安全感。但问诊方式略显机械，重复性较高。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 3,\n    \"evidence\": \"患者多次回答“不清楚”、“没留意”，这与“网络信息影响型”通常过度关注细节的特征略有出入。\",\n    \"reason\": \"网络信息影响型患者通常会因为查阅资料而对症状描述非常细致或带有主观推测，而本例患者表现得较为消极，对很多细节（如诱因、饮食、用药剂量）都表示不清楚，人格特征体现不够鲜明。\"\n  },\n  \"major_missed_items\": [],\n  \"strengths\": [\n    \"问诊极其全面，覆盖了所有Rubrics要求的细节。\",\n    \"对危险信号（报警症状和自杀风险）的把控非常严谨，进行了多次确认。\",\n    \"用药史询问非常专业，涵盖了剂量、频次和依从性。\"\n  ],\n  \"weaknesses\": [\n    \"问诊存在较多重复，如第2、4、5轮反复询问相同的报警症状，第3、9轮重复询问自杀意念，显得沟通效率略低且不够自然。\"\n  ],\n  \"judge_confidence\": 1.0\n}\n```",
+  "parsed": {
+    "case_id": "2018_2519",
+    "dialogue_id": "2018_2519__internet_influenced",
+    "disease": "胃炎；焦虑抑郁",
+    "persona": "internet_influenced",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问：是否与进食、排便、睡前状态、压力等因素有明显关联？第2轮医生询问：是否与进食（餐后/空腹）、排便、睡前状态相关。",
+        "reason": "医生在第一轮和第二轮均询问了诱发因素及与进食、排便的关系。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮医生询问：是否伴随体重下降、恶心呕吐、黑便或发热等症状；第6轮医生询问：最近是否出现胃酸反流、烧心等伴随症状。",
+        "reason": "医生询问了恶心、呕吐以及典型的反酸、烧心等胃炎症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮、第4轮、第5轮医生均询问了体重下降、黑便、发热等报警症状。",
+        "reason": "医生多次确认了消化系统的报警症状，确保临床安全。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮医生询问：是否存在自杀念头、计划或行为等风险信号？第9轮医生再次确认：在最近两周内，您是否有出现自杀念头、计划或自伤行为的任何想法或行为？",
+        "reason": "医生针对焦虑抑郁病史，两次详细评估了自杀风险。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮医生询问：是否出现...便秘或腹泻。第1、2轮询问了与排便的关系。",
+        "reason": "医生询问了排便习惯的变化，有助于鉴别IBS。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "既往史/家族史",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮医生询问：您过去是否有胃部相关检查史（如胃镜、幽门螺杆菌检测、胃炎/溃疡史）。",
+        "reason": "医生明确询问了既往胃镜检查及胃炎病史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第7轮询问用药及副作用，第8轮医生询问：您能否尽量回忆并告诉我目前正在服用的药物名称、剂量、用药频次，以及最近一次用药时间、是否有调整或停药史。",
+        "reason": "医生详细询问了患者目前使用的精神类药物的具体用法和疗效评估。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮医生询问：近期是否有使用NSAIDs或其他胃药？",
+        "reason": "医生明确排查了NSAIDs等药物对胃黏膜的损伤可能。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "社会生活/暴露因素",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮询问生活压力，第6轮询问：是否有明确的情绪或工作/生活压力峰值与发作时间的对应。第7轮询问对工作、学习和日常社交的影响。",
+        "reason": "医生详细评估了心理应激因素及其对生活的影响。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮医生询问：您过去是否有...幽门螺杆菌检测。",
+        "reason": "医生询问了Hp检测史。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮医生询问了症状的开始时间、频率、持续时间及诱因。",
+        "reason": "医生对主诉的发生时间、频率和诱因进行了清晰的界定。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第2轮医生询问了部位、性质、强度（1-10分）及与进食的关系。",
+        "reason": "医生对腹部症状的性质和强度进行了量化和详细描述。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "医生在第2、4、5轮询问消化道报警症状，在第3、9轮询问自杀风险。",
+        "reason": "医生非常全面且反复确认了躯体和心理两方面的危险信号。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "询问了反酸烧心（胃食管反流）、排便改变（IBS）、NSAIDs用药史（药物性胃炎）。",
+        "reason": "医生考虑到了多种可能导致腹部不适的鉴别诊断。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "第3轮询问了既往胃镜、Hp检测及胃炎/溃疡史。",
+        "reason": "医生覆盖了既往相关的检查和疾病史。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 2,
+        "evidence": "第8轮详细询问了目前药物的名称、剂量、频次及副作用。",
+        "reason": "用药史询问非常详尽，虽然未明确提及过敏史，但对当前用药的评估很到位。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "第5、6轮询问了压力、饮食、刺激性饮品摄入及运动情况。",
+        "reason": "医生全面覆盖了生活方式和心理社会因素。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "第3轮询问了胃镜和Hp检测情况。",
+        "reason": "医生询问了关键的辅助检查信息。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 4,
+      "evidence": "医生问诊非常详尽、结构化，能够应对“网络信息影响型”患者可能存在的疑虑。",
+      "reason": "医生通过极其严密的逻辑和全面的排查，能够给这类容易受网络信息干扰而焦虑的患者提供安全感。但问诊方式略显机械，重复性较高。"
+    },
+    "patient_persona_consistency": {
+      "score": 3,
+      "evidence": "患者多次回答“不清楚”、“没留意”，这与“网络信息影响型”通常过度关注细节的特征略有出入。",
+      "reason": "网络信息影响型患者通常会因为查阅资料而对症状描述非常细致或带有主观推测，而本例患者表现得较为消极，对很多细节（如诱因、饮食、用药剂量）都表示不清楚，人格特征体现不够鲜明。"
+    },
+    "major_missed_items": [],
+    "strengths": [
+      "问诊极其全面，覆盖了所有Rubrics要求的细节。",
+      "对危险信号（报警症状和自杀风险）的把控非常严谨，进行了多次确认。",
+      "用药史询问非常专业，涵盖了剂量、频次和依从性。"
+    ],
+    "weaknesses": [
+      "问诊存在较多重复，如第2、4、5轮反复询问相同的报警症状，第3、9轮重复询问自杀意念，显得沟通效率略低且不够自然。"
+    ],
+    "judge_confidence": 1.0
+  }
+}

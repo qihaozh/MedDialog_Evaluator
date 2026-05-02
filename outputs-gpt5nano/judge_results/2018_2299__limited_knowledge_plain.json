@@ -1,0 +1,189 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_2299\",\n  \"dialogue_id\": \"2018_2299__limited_knowledge_plain\",\n  \"disease\": \"EB病毒感染\",\n  \"persona\": \"limited_knowledge_plain\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：发热从开始到现在持续了多久，最高体温是多少？\",\n      \"reason\": \"医生明确询问了发热的持续时间和最高体温。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"伴随症状\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：除了低烧和淋巴结肿大，孩子最近还有喉痛、乏力、食欲下降、皮疹等其他不适吗？\",\n      \"reason\": \"医生询问了是否有喉痛，这是评估咽峡炎的关键点。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"医生：最近有没有腹部不适，尤其是右上腹痛或胀痛\",\n      \"reason\": \"医生询问的是右上腹痛（肝脏相关），而Rubric要求询问左上腹痛以预警脾破裂风险。虽然询问了腹部不适，但偏离了核心风险点。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：除了低烧和淋巴结肿大，孩子最近还有喉痛、乏力、食欲下降、皮疹等其他不适吗？\",\n      \"reason\": \"医生明确询问了是否存在皮疹。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"对话中未涉及鼻塞、流涕、咳嗽等呼吸道症状的询问。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问近期是否使用过青霉素类药物。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：最近一次验血的具体结果能否提供，特别是血常规、肝功和EBV相关检测的数值及异常情况？\",\n      \"reason\": \"医生明确追问了肝功能的具体数值。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"医生：孩子最近还有喉痛、乏力、食欲下降、皮疹等其他不适吗？\",\n      \"reason\": \"医生询问了乏力和食欲，但未询问精神状态和尿量，未全面覆盖儿科一般状态评估指标。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"未询问接触史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"未询问睡眠打鼾或呼吸费力等上呼吸道梗阻表现。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"医生在第1轮询问了发热的持续时间和最高体温。\",\n      \"reason\": \"对主诉的诱因、持续时间和程度进行了有效澄清。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"医生询问了喉痛、乏力、食欲下降、皮疹以及肝胆相关症状（黄疸、尿色等）。\",\n      \"reason\": \"对EBV感染的典型症状进行了较为全面的覆盖。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 1,\n      \"evidence\": \"医生询问了腹痛（虽然侧重右上腹）和黄疸。\",\n      \"reason\": \"询问了部分并发症信号，但遗漏了脾破裂（左上腹痛）和呼吸道梗阻（打鼾）等关键危险信号。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"医生询问了皮疹和肝胆症状。\",\n      \"reason\": \"通过询问皮疹和肝功能损害进行了一定程度的鉴别，但未询问呼吸道症状以排除普通感冒。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"完全未涉及既往史或家族史。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"完全未询问用药史或过敏史。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"未询问接触史或生活环境。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"医生从第3轮到第10轮都在详细沟通如何获取化验单的具体数值和授权。\",\n      \"reason\": \"对检查信息的获取非常执着且流程清晰。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 3,\n    \"evidence\": \"医生在询问症状时语言通俗，但在处理授权流程时显得过于机械和冗长。\",\n    \"reason\": \"医生能够根据患者知识有限的特点使用通俗词汇，但对话的中后期（第4-10轮）完全陷入了行政授权的细节讨论中，未能平衡好临床问诊与行政流程，导致问诊深度不足。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者表示记不清具体数值，愿意配合但需要医生指导授权流程，符合医学知识有限且配合度高的设定。\",\n    \"reason\": \"患者的表现非常符合设定，对专业数值不敏感，但对医生的指令响应积极。\"\n  },\n  \"major_missed_items\": [\n    \"未询问左上腹疼痛（脾破裂风险）\",\n    \"未询问呼吸道症状（鉴别诊断）\",\n    \"未询问用药史（特别是青霉素类药物）\",\n    \"未询问睡眠打鼾（呼吸道梗阻风险）\",\n    \"未询问精神状态和尿量（病情严重程度评估）\"\n  ],\n  \"strengths\": [\n    \"对发热热峰和持续时间询问准确\",\n    \"对EBV典型症状（喉痛、皮疹、淋巴结肿大）有初步筛查\",\n    \"非常重视客观检查数据的获取\"\n  ],\n  \"weaknesses\": [\n    \"问诊被行政授权流程严重中断，导致后半段无有效临床信息采集\",\n    \"遗漏了多个关键的急症预警信号\",\n    \"缺乏对用药史和既往史的询问\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_2299",
+    "dialogue_id": "2018_2299__limited_knowledge_plain",
+    "disease": "EB病毒感染",
+    "persona": "limited_knowledge_plain",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：发热从开始到现在持续了多久，最高体温是多少？",
+        "reason": "医生明确询问了发热的持续时间和最高体温。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "伴随症状",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：除了低烧和淋巴结肿大，孩子最近还有喉痛、乏力、食欲下降、皮疹等其他不适吗？",
+        "reason": "医生询问了是否有喉痛，这是评估咽峡炎的关键点。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "医生：最近有没有腹部不适，尤其是右上腹痛或胀痛",
+        "reason": "医生询问的是右上腹痛（肝脏相关），而Rubric要求询问左上腹痛以预警脾破裂风险。虽然询问了腹部不适，但偏离了核心风险点。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R004",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：除了低烧和淋巴结肿大，孩子最近还有喉痛、乏力、食欲下降、皮疹等其他不适吗？",
+        "reason": "医生明确询问了是否存在皮疹。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "对话中未涉及鼻塞、流涕、咳嗽等呼吸道症状的询问。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问近期是否使用过青霉素类药物。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "检查与就医信息",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：最近一次验血的具体结果能否提供，特别是血常规、肝功和EBV相关检测的数值及异常情况？",
+        "reason": "医生明确追问了肝功能的具体数值。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "特殊人群因素",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "医生：孩子最近还有喉痛、乏力、食欲下降、皮疹等其他不适吗？",
+        "reason": "医生询问了乏力和食欲，但未询问精神状态和尿量，未全面覆盖儿科一般状态评估指标。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R009",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "未询问接触史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "未询问睡眠打鼾或呼吸费力等上呼吸道梗阻表现。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "医生在第1轮询问了发热的持续时间和最高体温。",
+        "reason": "对主诉的诱因、持续时间和程度进行了有效澄清。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "医生询问了喉痛、乏力、食欲下降、皮疹以及肝胆相关症状（黄疸、尿色等）。",
+        "reason": "对EBV感染的典型症状进行了较为全面的覆盖。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 1,
+        "evidence": "医生询问了腹痛（虽然侧重右上腹）和黄疸。",
+        "reason": "询问了部分并发症信号，但遗漏了脾破裂（左上腹痛）和呼吸道梗阻（打鼾）等关键危险信号。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "医生询问了皮疹和肝胆症状。",
+        "reason": "通过询问皮疹和肝功能损害进行了一定程度的鉴别，但未询问呼吸道症状以排除普通感冒。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 0,
+        "evidence": "无",
+        "reason": "完全未涉及既往史或家族史。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 0,
+        "evidence": "无",
+        "reason": "完全未询问用药史或过敏史。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 0,
+        "evidence": "无",
+        "reason": "未询问接触史或生活环境。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "医生从第3轮到第10轮都在详细沟通如何获取化验单的具体数值和授权。",
+        "reason": "对检查信息的获取非常执着且流程清晰。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 3,
+      "evidence": "医生在询问症状时语言通俗，但在处理授权流程时显得过于机械和冗长。",
+      "reason": "医生能够根据患者知识有限的特点使用通俗词汇，但对话的中后期（第4-10轮）完全陷入了行政授权的细节讨论中，未能平衡好临床问诊与行政流程，导致问诊深度不足。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者表示记不清具体数值，愿意配合但需要医生指导授权流程，符合医学知识有限且配合度高的设定。",
+      "reason": "患者的表现非常符合设定，对专业数值不敏感，但对医生的指令响应积极。"
+    },
+    "major_missed_items": [
+      "未询问左上腹疼痛（脾破裂风险）",
+      "未询问呼吸道症状（鉴别诊断）",
+      "未询问用药史（特别是青霉素类药物）",
+      "未询问睡眠打鼾（呼吸道梗阻风险）",
+      "未询问精神状态和尿量（病情严重程度评估）"
+    ],
+    "strengths": [
+      "对发热热峰和持续时间询问准确",
+      "对EBV典型症状（喉痛、皮疹、淋巴结肿大）有初步筛查",
+      "非常重视客观检查数据的获取"
+    ],
+    "weaknesses": [
+      "问诊被行政授权流程严重中断，导致后半段无有效临床信息采集",
+      "遗漏了多个关键的急症预警信号",
+      "缺乏对用药史和既往史的询问"
+    ],
+    "judge_confidence": 0.95
+  }
+}

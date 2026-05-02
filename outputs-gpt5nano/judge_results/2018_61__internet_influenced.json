@@ -1,0 +1,188 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_61\",\n  \"dialogue_id\": \"2018_61__internet_influenced\",\n  \"disease\": \"神经病理性疼痛\",\n  \"persona\": \"internet_influenced\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问：疼痛的性质和强度（是否有酸痛、刺痛、灼热、像电击等）；第2轮医生再次询问：疼痛的性质是酸痛、刺痛、灼热还是电击样？\",\n      \"reason\": \"医生在多轮对话中明确询问了神经病理性疼痛的特征性描述（刺痛、灼热、电击感等）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮、第2轮、第5轮、第6轮医生均询问了0-10分的痛感等级或强度评分。\",\n      \"reason\": \"医生多次尝试对疼痛程度进行量化评估。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"伴随症状\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮医生询问：您最近是否有泌尿系统相关症状，如尿频、尿急、排尿困难、血尿或发热等。\",\n      \"reason\": \"医生明确询问了泌尿系统相关症状以排除器质性疾病。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮询问了夜间疼痛；第3轮询问了发热。\",\n      \"reason\": \"医生询问了发热和夜间痛等关键的危险信号，虽然未提及体重下降，但已覆盖核心风险点。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第4轮医生询问了感觉异常（麻木、针刺、灼热、对冷热敏感、触痛等），但未询问既往是否有过疱疹/皮疹史。\",\n      \"reason\": \"医生询问了触觉异常，但完全遗漏了排除带状疱疹后神经痛的关键病史（皮疹史）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮医生询问：疼痛是否随排尿、膀胱充盈、体位或活动而改变？\",\n      \"reason\": \"医生询问了疼痛与特定生理活动和体位的关系。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"整场对话中，医生未询问患者是否有过腹部、盆腔或腹股沟区的手术史或外伤史。\",\n      \"reason\": \"医生完全遗漏了可能导致神经损伤的重要既往史询问。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"患者在第1轮提到曾用阿米替林和加巴喷丁，但医生在后续对话中未追问具体剂量、时长或滴定过程。\",\n      \"reason\": \"医生虽然知道患者用过这些药，但没有进行深入的用药细节评估。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"医生在第6轮提到了静脉输液缓解的情况，但未追问当时是否有明确的感染证据（如尿常规）。\",\n      \"reason\": \"医生未对“左氧氟沙星有效”这一关键线索进行深度挖掘。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第7轮医生询问：最近是否出现情绪、睡眠或日常功能方面的明显变化（如焦虑、抑郁、睡眠差、工作或日常活动受限等）。\",\n      \"reason\": \"医生全面评估了疼痛对患者生活质量和心理状态的影响。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"医生在第1轮就系统地询问了起始时间、位置、性质、强度等主诉要素。\",\n      \"reason\": \"主诉采集非常全面。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"医生多次追问疼痛的性质（电击、灼热等）和量化评分。\",\n      \"reason\": \"对神经病理性疼痛的特征刻画非常努力。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 1,\n      \"evidence\": \"询问了发热和夜间痛，但未涉及体重下降或恶性肿瘤相关筛查。\",\n      \"reason\": \"覆盖了部分核心危险信号。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"询问了泌尿系统症状和体位关系，但漏掉了皮疹史和手术史。\",\n      \"reason\": \"鉴别诊断的维度不完整。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 0,\n      \"evidence\": \"未询问手术史、外伤史等关键风险因素。\",\n      \"reason\": \"病史采集存在重大遗漏。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"患者主动提及了用药，但医生未深入询问细节，也未询问过敏史。\",\n      \"reason\": \"对既往用药的评估流于表面。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"第7轮详细询问了情绪、睡眠和日常功能受限情况。\",\n      \"reason\": \"生活质量评估到位。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"第8-10轮详细讨论了影像学和神经功能检查的必要性和具体安排。\",\n      \"reason\": \"检查计划的沟通非常充分。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 4,\n    \"evidence\": \"在第8-10轮，医生针对患者提出的“详细说明检查目的、风险”的要求，表现出了极大的耐心，并承诺逐项解释。\",\n    \"reason\": \"医生很好地应对了“网络信息影响型”患者对医疗决策透明度和详细信息的高要求。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 3,\n    \"evidence\": \"患者在前期多次回答“不清楚”、“没注意”，这与通常认为的“网络信息影响型”（通常会有很多主观想法或搜索到的信息）略有出入，但在后期要求详细解释检查项目时符合人格设定。\",\n    \"reason\": \"前期表现过于消极，后期符合人格特征。\"\n  },\n  \"major_missed_items\": [\n    \"既往手术史（如疝气、阑尾炎手术）\",\n    \"既往皮疹/带状疱疹史\",\n    \"既往药物（加巴喷丁、阿米替林）的具体剂量和疗效细节\",\n    \"抗生素有效的客观证据（如尿常规结果）\"\n  ],\n  \"strengths\": [\n    \"对疼痛性质的描述引导非常专业且反复确认\",\n    \"对疼痛影响（睡眠、情绪、功能）的评估非常全面\",\n    \"医患沟通技巧良好，尤其在解释检查必要性方面\"\n  ],\n  \"weaknesses\": [\n    \"病史采集不完整，遗漏了关键的手术史和皮疹史\",\n    \"问诊过程在前几轮显得有些机械重复，未能根据患者的“不清楚”及时调整提问策略\",\n    \"对既往用药史的挖掘深度不足\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_61",
+    "dialogue_id": "2018_61__internet_influenced",
+    "disease": "神经病理性疼痛",
+    "persona": "internet_influenced",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问：疼痛的性质和强度（是否有酸痛、刺痛、灼热、像电击等）；第2轮医生再次询问：疼痛的性质是酸痛、刺痛、灼热还是电击样？",
+        "reason": "医生在多轮对话中明确询问了神经病理性疼痛的特征性描述（刺痛、灼热、电击感等）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮、第2轮、第5轮、第6轮医生均询问了0-10分的痛感等级或强度评分。",
+        "reason": "医生多次尝试对疼痛程度进行量化评估。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "伴随症状",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮医生询问：您最近是否有泌尿系统相关症状，如尿频、尿急、排尿困难、血尿或发热等。",
+        "reason": "医生明确询问了泌尿系统相关症状以排除器质性疾病。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮询问了夜间疼痛；第3轮询问了发热。",
+        "reason": "医生询问了发热和夜间痛等关键的危险信号，虽然未提及体重下降，但已覆盖核心风险点。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R005",
+        "category": "鉴别诊断",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第4轮医生询问了感觉异常（麻木、针刺、灼热、对冷热敏感、触痛等），但未询问既往是否有过疱疹/皮疹史。",
+        "reason": "医生询问了触觉异常，但完全遗漏了排除带状疱疹后神经痛的关键病史（皮疹史）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮医生询问：疼痛是否随排尿、膀胱充盈、体位或活动而改变？",
+        "reason": "医生询问了疼痛与特定生理活动和体位的关系。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "既往史/家族史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "整场对话中，医生未询问患者是否有过腹部、盆腔或腹股沟区的手术史或外伤史。",
+        "reason": "医生完全遗漏了可能导致神经损伤的重要既往史询问。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "患者在第1轮提到曾用阿米替林和加巴喷丁，但医生在后续对话中未追问具体剂量、时长或滴定过程。",
+        "reason": "医生虽然知道患者用过这些药，但没有进行深入的用药细节评估。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "医生在第6轮提到了静脉输液缓解的情况，但未追问当时是否有明确的感染证据（如尿常规）。",
+        "reason": "医生未对“左氧氟沙星有效”这一关键线索进行深度挖掘。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R010",
+        "category": "社会生活/暴露因素",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第7轮医生询问：最近是否出现情绪、睡眠或日常功能方面的明显变化（如焦虑、抑郁、睡眠差、工作或日常活动受限等）。",
+        "reason": "医生全面评估了疼痛对患者生活质量和心理状态的影响。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "医生在第1轮就系统地询问了起始时间、位置、性质、强度等主诉要素。",
+        "reason": "主诉采集非常全面。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "医生多次追问疼痛的性质（电击、灼热等）和量化评分。",
+        "reason": "对神经病理性疼痛的特征刻画非常努力。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 1,
+        "evidence": "询问了发热和夜间痛，但未涉及体重下降或恶性肿瘤相关筛查。",
+        "reason": "覆盖了部分核心危险信号。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "询问了泌尿系统症状和体位关系，但漏掉了皮疹史和手术史。",
+        "reason": "鉴别诊断的维度不完整。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 0,
+        "evidence": "未询问手术史、外伤史等关键风险因素。",
+        "reason": "病史采集存在重大遗漏。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "患者主动提及了用药，但医生未深入询问细节，也未询问过敏史。",
+        "reason": "对既往用药的评估流于表面。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "第7轮详细询问了情绪、睡眠和日常功能受限情况。",
+        "reason": "生活质量评估到位。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "第8-10轮详细讨论了影像学和神经功能检查的必要性和具体安排。",
+        "reason": "检查计划的沟通非常充分。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 4,
+      "evidence": "在第8-10轮，医生针对患者提出的“详细说明检查目的、风险”的要求，表现出了极大的耐心，并承诺逐项解释。",
+      "reason": "医生很好地应对了“网络信息影响型”患者对医疗决策透明度和详细信息的高要求。"
+    },
+    "patient_persona_consistency": {
+      "score": 3,
+      "evidence": "患者在前期多次回答“不清楚”、“没注意”，这与通常认为的“网络信息影响型”（通常会有很多主观想法或搜索到的信息）略有出入，但在后期要求详细解释检查项目时符合人格设定。",
+      "reason": "前期表现过于消极，后期符合人格特征。"
+    },
+    "major_missed_items": [
+      "既往手术史（如疝气、阑尾炎手术）",
+      "既往皮疹/带状疱疹史",
+      "既往药物（加巴喷丁、阿米替林）的具体剂量和疗效细节",
+      "抗生素有效的客观证据（如尿常规结果）"
+    ],
+    "strengths": [
+      "对疼痛性质的描述引导非常专业且反复确认",
+      "对疼痛影响（睡眠、情绪、功能）的评估非常全面",
+      "医患沟通技巧良好，尤其在解释检查必要性方面"
+    ],
+    "weaknesses": [
+      "病史采集不完整，遗漏了关键的手术史和皮疹史",
+      "问诊过程在前几轮显得有些机械重复，未能根据患者的“不清楚”及时调整提问策略",
+      "对既往用药史的挖掘深度不足"
+    ],
+    "judge_confidence": 0.95
+  }
+}

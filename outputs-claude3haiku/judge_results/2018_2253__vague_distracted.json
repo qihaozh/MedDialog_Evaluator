@@ -1,0 +1,189 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_2253\",\n  \"dialogue_id\": \"2018_2253__vague_distracted\",\n  \"disease\": \"湿疹\",\n  \"persona\": \"vague_distracted\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生问：具体表现有哪些？第2轮医生问：这些红疹在出现后有没有扩散到其他部位？\",\n      \"reason\": \"医生询问了症状的具体表现及分布情况，患者回答了在手背和肘部。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第9轮医生问：有没有在某些特定时间或情形下更明显？患者回答：有时候在晚上会更明显。\",\n      \"reason\": \"医生询问了症状发作的规律，确认了夜间加重的特征。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"对话中仅提到红疹、干燥、脱皮。\",\n      \"reason\": \"医生未针对性询问是否有水疱、渗出（流水）或皮肤增厚等关键形态特征，这些对湿疹分期至关重要。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生完全没有询问是否有局部感染迹象（脓性分泌物）或全身症状（发热）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问皮疹边缘特征或环状红斑，未能进行真菌感染的鉴别。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第6轮医生询问了目前是否有眼睛、口腔或鼻腔的不适。\",\n      \"reason\": \"虽然询问了当前的黏膜症状，但未询问既往过敏性疾病史或家族史，不足以判断特应性体质。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第7轮医生问：有没有用过什么药物？效果如何？第8轮医生问：皮肤状况有没有出现反弹或有其他新的变化？\",\n      \"reason\": \"医生详细询问了既往用药（曲安奈德益康唑）及其疗效和反弹情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮医生问：您是否接触过什么新东西，比如新的洗浴用品、衣物或接触过某些过敏原？\",\n      \"reason\": \"医生主动询问了可能的致敏接触物。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问洗澡频率、水温或肥皂使用等日常洗护习惯。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问既往是否做过相关辅助检查。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮询问了起病时间及具体表现。\",\n      \"reason\": \"医生在开场即对主诉进行了基本的澄清。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"询问了部位、扩散趋势、干燥脱屑情况及发作规律。\",\n      \"reason\": \"对症状的部位、演变和伴随症状（干燥）有较好的覆盖。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 0,\n      \"evidence\": \"未询问红肿热痛、脓液或发热。\",\n      \"reason\": \"完全遗漏了感染相关的安全筛查。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"第6轮询问了其他黏膜症状。\",\n      \"reason\": \"有初步的鉴别意识，但缺失了皮肤科最重要的真菌鉴别。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 0,\n      \"evidence\": \"未询问既往史和家族史。\",\n      \"reason\": \"未对患者的过敏背景进行深度挖掘。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 2,\n      \"evidence\": \"第7、8轮详细追问了用药史及反应。\",\n      \"reason\": \"对既往用药情况的采集非常明确。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"询问了接触史（第3轮）和心理压力（第10轮）。\",\n      \"reason\": \"覆盖了环境诱因和心理诱因。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 0,\n      \"evidence\": \"未提及任何检查。\",\n      \"reason\": \"未询问既往检查结果。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 4,\n    \"evidence\": \"医生在第10轮针对患者提到的“精神压力”进行了追问，并对患者提到的“新衣服”等细节给予了关注。\",\n    \"reason\": \"医生能够耐心地引导轻度跑题的患者，并能从患者细碎的信息中提取线索（如压力、接触物）进行深入探讨。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者在第3轮提到“挺喜欢穿新的衣服”，在第10轮感叹“工作挺忙的...情绪有点起伏”，表现出轻微的叙述发散。\",\n    \"reason\": \"患者表现符合“轻度跑题分心型”，在回答问题的同时会加入一些生活化的琐碎描述，但未严重偏离主题。\"\n  },\n  \"major_missed_items\": [\n    \"未询问皮损是否有渗出、水疱或增厚（形态学分期）\",\n    \"未进行感染危险信号筛查（脓性分泌物、发热）\",\n    \"未进行真菌感染鉴别（皮损边缘特征）\",\n    \"未询问既往过敏史及家族史\",\n    \"未询问日常洗护习惯\"\n  ],\n  \"strengths\": [\n    \"对诱发因素（接触物、压力）的询问较为全面\",\n    \"用药史追问详细，关注了药物疗效及反弹情况\",\n    \"问诊逻辑清晰，从症状到诱因再到心理因素循序渐进\"\n  ],\n  \"weaknesses\": [\n    \"缺乏皮肤科专科查体式的细节询问（如渗出、边缘特征）\",\n    \"安全意识不足，未排除感染风险\",\n    \"忽视了既往病史对诊断特应性皮炎的价值\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_2253",
+    "dialogue_id": "2018_2253__vague_distracted",
+    "disease": "湿疹",
+    "persona": "vague_distracted",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生问：具体表现有哪些？第2轮医生问：这些红疹在出现后有没有扩散到其他部位？",
+        "reason": "医生询问了症状的具体表现及分布情况，患者回答了在手背和肘部。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第9轮医生问：有没有在某些特定时间或情形下更明显？患者回答：有时候在晚上会更明显。",
+        "reason": "医生询问了症状发作的规律，确认了夜间加重的特征。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "对话中仅提到红疹、干燥、脱皮。",
+        "reason": "医生未针对性询问是否有水疱、渗出（流水）或皮肤增厚等关键形态特征，这些对湿疹分期至关重要。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R004",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生完全没有询问是否有局部感染迹象（脓性分泌物）或全身症状（发热）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "鉴别诊断",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问皮疹边缘特征或环状红斑，未能进行真菌感染的鉴别。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第6轮医生询问了目前是否有眼睛、口腔或鼻腔的不适。",
+        "reason": "虽然询问了当前的黏膜症状，但未询问既往过敏性疾病史或家族史，不足以判断特应性体质。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R007",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第7轮医生问：有没有用过什么药物？效果如何？第8轮医生问：皮肤状况有没有出现反弹或有其他新的变化？",
+        "reason": "医生详细询问了既往用药（曲安奈德益康唑）及其疗效和反弹情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "社会生活/暴露因素",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮医生问：您是否接触过什么新东西，比如新的洗浴用品、衣物或接触过某些过敏原？",
+        "reason": "医生主动询问了可能的致敏接触物。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问洗澡频率、水温或肥皂使用等日常洗护习惯。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "检查与就医信息",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问既往是否做过相关辅助检查。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮询问了起病时间及具体表现。",
+        "reason": "医生在开场即对主诉进行了基本的澄清。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "询问了部位、扩散趋势、干燥脱屑情况及发作规律。",
+        "reason": "对症状的部位、演变和伴随症状（干燥）有较好的覆盖。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 0,
+        "evidence": "未询问红肿热痛、脓液或发热。",
+        "reason": "完全遗漏了感染相关的安全筛查。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "第6轮询问了其他黏膜症状。",
+        "reason": "有初步的鉴别意识，但缺失了皮肤科最重要的真菌鉴别。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 0,
+        "evidence": "未询问既往史和家族史。",
+        "reason": "未对患者的过敏背景进行深度挖掘。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 2,
+        "evidence": "第7、8轮详细追问了用药史及反应。",
+        "reason": "对既往用药情况的采集非常明确。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "询问了接触史（第3轮）和心理压力（第10轮）。",
+        "reason": "覆盖了环境诱因和心理诱因。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 0,
+        "evidence": "未提及任何检查。",
+        "reason": "未询问既往检查结果。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 4,
+      "evidence": "医生在第10轮针对患者提到的“精神压力”进行了追问，并对患者提到的“新衣服”等细节给予了关注。",
+      "reason": "医生能够耐心地引导轻度跑题的患者，并能从患者细碎的信息中提取线索（如压力、接触物）进行深入探讨。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者在第3轮提到“挺喜欢穿新的衣服”，在第10轮感叹“工作挺忙的...情绪有点起伏”，表现出轻微的叙述发散。",
+      "reason": "患者表现符合“轻度跑题分心型”，在回答问题的同时会加入一些生活化的琐碎描述，但未严重偏离主题。"
+    },
+    "major_missed_items": [
+      "未询问皮损是否有渗出、水疱或增厚（形态学分期）",
+      "未进行感染危险信号筛查（脓性分泌物、发热）",
+      "未进行真菌感染鉴别（皮损边缘特征）",
+      "未询问既往过敏史及家族史",
+      "未询问日常洗护习惯"
+    ],
+    "strengths": [
+      "对诱发因素（接触物、压力）的询问较为全面",
+      "用药史追问详细，关注了药物疗效及反弹情况",
+      "问诊逻辑清晰，从症状到诱因再到心理因素循序渐进"
+    ],
+    "weaknesses": [
+      "缺乏皮肤科专科查体式的细节询问（如渗出、边缘特征）",
+      "安全意识不足，未排除感染风险",
+      "忽视了既往病史对诊断特应性皮炎的价值"
+    ],
+    "judge_confidence": 0.95
+  }
+}

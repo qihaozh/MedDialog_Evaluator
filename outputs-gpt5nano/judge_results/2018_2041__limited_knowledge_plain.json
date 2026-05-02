@@ -1,0 +1,187 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_2041\",\n  \"dialogue_id\": \"2018_2041__limited_knowledge_plain\",\n  \"disease\": \"癫痫\",\n  \"persona\": \"limited_knowledge_plain\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生在第1、2、3、4、5、6、9、10轮均询问了发作时间、类型和时长。\",\n      \"reason\": \"医生在多轮对话中持续尝试获取近期癫痫发作的具体频率、形式和持续时间。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生在第1、2、3、4、5、6轮询问了左乙拉西坦的剂量、频次及依从性。\",\n      \"reason\": \"医生多次询问具体服药剂量及是否存在依从性问题，并建议患者带药盒核对。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"整场对话中未出现关于“体重”的询问。\",\n      \"reason\": \"医生完全遗漏了询问患儿体重这一关键信息，这对于儿科药物剂量评估至关重要。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生在第1、2、5轮询问了副作用，第9、10轮询问了睡眠情况。\",\n      \"reason\": \"医生询问了药物副作用及睡眠情况，虽然未具体列举“易怒”等精神症状，但已覆盖相关范畴。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生在第1至第6轮以及第9、10轮均询问了“发作持续时长”。\",\n      \"reason\": \"通过询问发作时长，医生在尝试排查是否存在长时间发作的风险。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生在第9、10轮询问了“是否有感染、发热等诱发因素，以及孩子是否在使用其他药物”。\",\n      \"reason\": \"医生明确询问了近期感染情况及合并用药情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生在第7轮询问了“脑电图或影像学检查等资料”。\",\n      \"reason\": \"医生询问了相关的辅助检查资料。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生在第9、10轮询问了“最近的睡眠情况、诱发因素”。\",\n      \"reason\": \"医生询问了睡眠及诱发因素，符合Rubric要求。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"医生仅询问了“发作类型”，未询问意识丧失、跌倒、舌咬伤等具体特征。\",\n      \"reason\": \"医生未对发作时的伴随症状进行深入挖掘，不利于鉴别诊断。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"整场对话未涉及学习表现、认知或运动发育的询问。\",\n      \"reason\": \"医生未评估疾病或药物对患儿神经发育的影响。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"医生在第1轮即询问了发作时间、类型、时长及用药情况，并在后续多轮中反复尝试澄清。\",\n      \"reason\": \"医生对主诉的各个要素进行了全面的询问尝试。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"医生多次询问发作的具体时间、类型和持续时长。\",\n      \"reason\": \"对症状的性质、频率和持续时间有明确的采集意图。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 1,\n      \"evidence\": \"医生询问了发作时长，但未询问发作后意识恢复情况或单次极长发作。\",\n      \"reason\": \"覆盖了时长，但对急症风险的挖掘不够深入。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"医生询问了发作类型，但缺乏对具体伴随症状（如尿失禁、舌咬伤）的询问。\",\n      \"reason\": \"仅停留在分类询问，缺乏细节挖掘。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"医生在第9轮询问了感染、发热等诱发因素。\",\n      \"reason\": \"明确覆盖了诱发因素和合并用药风险。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 2,\n      \"evidence\": \"医生询问了当前药物剂量、依从性、副作用及药物过敏史（第9轮）。\",\n      \"reason\": \"用药史和过敏史询问较为全面。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 1,\n      \"evidence\": \"询问了睡眠情况，但未涉及电子产品使用、学习或发育情况。\",\n      \"reason\": \"部分覆盖了生活方式因素，但不够全面。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"第7轮明确询问了脑电图、影像学检查及就诊记录。\",\n      \"reason\": \"对既往检查资料有明确的采集。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 3,\n    \"evidence\": \"面对患者多次回答“不清楚”，医生在第4轮开始建议带药盒，第6轮建议问家属，第7轮建议找检查资料。\",\n    \"reason\": \"医生能够根据患者“知识有限/记不清”的特点调整策略，转而寻求客观凭证。但问诊过程显得有些机械重复，前5轮几乎在重复同样的问题，未能通过更简单的生活化问题（如孩子几岁了、上几年级）来引导患者。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者在10轮对话中始终坚持“不清楚”、“记不清”，甚至连孩子的年龄和发作情况都无法提供。\",\n    \"reason\": \"患者完美履行了“医学知识有限型”的人格设定，表现出极高的信息匮乏一致性。\"\n  },\n  \"major_missed_items\": [\n    \"患儿当前体重\",\n    \"发作时的具体伴随症状（如意识丧失、舌咬伤等）\",\n    \"患儿的学习、认知及运动发育情况\"\n  ],\n  \"strengths\": [\n    \"在患者信息极度匮乏的情况下，多次强调携带药盒和处方单的重要性，确保用药安全。\",\n    \"询问了诱发因素（发热、感染、睡眠），体现了对癫痫管理的全面性。\",\n    \"对用药依从性和副作用保持了持续的关注。\"\n  ],\n  \"weaknesses\": [\n    \"遗漏了儿科调整药量的核心指标——体重。\",\n    \"问诊策略在面对沟通困难的患者时显得有些僵化，前几轮重复性过高。\",\n    \"缺乏对患儿神经发育和认知功能的评估。\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_2041",
+    "dialogue_id": "2018_2041__limited_knowledge_plain",
+    "disease": "癫痫",
+    "persona": "limited_knowledge_plain",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生在第1、2、3、4、5、6、9、10轮均询问了发作时间、类型和时长。",
+        "reason": "医生在多轮对话中持续尝试获取近期癫痫发作的具体频率、形式和持续时间。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生在第1、2、3、4、5、6轮询问了左乙拉西坦的剂量、频次及依从性。",
+        "reason": "医生多次询问具体服药剂量及是否存在依从性问题，并建议患者带药盒核对。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "特殊人群因素",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "整场对话中未出现关于“体重”的询问。",
+        "reason": "医生完全遗漏了询问患儿体重这一关键信息，这对于儿科药物剂量评估至关重要。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生在第1、2、5轮询问了副作用，第9、10轮询问了睡眠情况。",
+        "reason": "医生询问了药物副作用及睡眠情况，虽然未具体列举“易怒”等精神症状，但已覆盖相关范畴。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R005",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生在第1至第6轮以及第9、10轮均询问了“发作持续时长”。",
+        "reason": "通过询问发作时长，医生在尝试排查是否存在长时间发作的风险。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R006",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生在第9、10轮询问了“是否有感染、发热等诱发因素，以及孩子是否在使用其他药物”。",
+        "reason": "医生明确询问了近期感染情况及合并用药情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生在第7轮询问了“脑电图或影像学检查等资料”。",
+        "reason": "医生询问了相关的辅助检查资料。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生在第9、10轮询问了“最近的睡眠情况、诱发因素”。",
+        "reason": "医生询问了睡眠及诱发因素，符合Rubric要求。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "鉴别诊断",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "医生仅询问了“发作类型”，未询问意识丧失、跌倒、舌咬伤等具体特征。",
+        "reason": "医生未对发作时的伴随症状进行深入挖掘，不利于鉴别诊断。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R010",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "整场对话未涉及学习表现、认知或运动发育的询问。",
+        "reason": "医生未评估疾病或药物对患儿神经发育的影响。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "医生在第1轮即询问了发作时间、类型、时长及用药情况，并在后续多轮中反复尝试澄清。",
+        "reason": "医生对主诉的各个要素进行了全面的询问尝试。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "医生多次询问发作的具体时间、类型和持续时长。",
+        "reason": "对症状的性质、频率和持续时间有明确的采集意图。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 1,
+        "evidence": "医生询问了发作时长，但未询问发作后意识恢复情况或单次极长发作。",
+        "reason": "覆盖了时长，但对急症风险的挖掘不够深入。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "医生询问了发作类型，但缺乏对具体伴随症状（如尿失禁、舌咬伤）的询问。",
+        "reason": "仅停留在分类询问，缺乏细节挖掘。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "医生在第9轮询问了感染、发热等诱发因素。",
+        "reason": "明确覆盖了诱发因素和合并用药风险。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 2,
+        "evidence": "医生询问了当前药物剂量、依从性、副作用及药物过敏史（第9轮）。",
+        "reason": "用药史和过敏史询问较为全面。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 1,
+        "evidence": "询问了睡眠情况，但未涉及电子产品使用、学习或发育情况。",
+        "reason": "部分覆盖了生活方式因素，但不够全面。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "第7轮明确询问了脑电图、影像学检查及就诊记录。",
+        "reason": "对既往检查资料有明确的采集。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 3,
+      "evidence": "面对患者多次回答“不清楚”，医生在第4轮开始建议带药盒，第6轮建议问家属，第7轮建议找检查资料。",
+      "reason": "医生能够根据患者“知识有限/记不清”的特点调整策略，转而寻求客观凭证。但问诊过程显得有些机械重复，前5轮几乎在重复同样的问题，未能通过更简单的生活化问题（如孩子几岁了、上几年级）来引导患者。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者在10轮对话中始终坚持“不清楚”、“记不清”，甚至连孩子的年龄和发作情况都无法提供。",
+      "reason": "患者完美履行了“医学知识有限型”的人格设定，表现出极高的信息匮乏一致性。"
+    },
+    "major_missed_items": [
+      "患儿当前体重",
+      "发作时的具体伴随症状（如意识丧失、舌咬伤等）",
+      "患儿的学习、认知及运动发育情况"
+    ],
+    "strengths": [
+      "在患者信息极度匮乏的情况下，多次强调携带药盒和处方单的重要性，确保用药安全。",
+      "询问了诱发因素（发热、感染、睡眠），体现了对癫痫管理的全面性。",
+      "对用药依从性和副作用保持了持续的关注。"
+    ],
+    "weaknesses": [
+      "遗漏了儿科调整药量的核心指标——体重。",
+      "问诊策略在面对沟通困难的患者时显得有些僵化，前几轮重复性过高。",
+      "缺乏对患儿神经发育和认知功能的评估。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

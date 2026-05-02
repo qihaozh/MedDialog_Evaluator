@@ -1,0 +1,189 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_2658\",\n  \"dialogue_id\": \"2018_2658__limited_knowledge_plain\",\n  \"disease\": \"生殖系炎症\",\n  \"persona\": \"limited_knowledge_plain\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生未询问是否存在局部硬块及其随体位改变的情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"伴随症状\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮，医生询问：是否有伴随排尿困难或其他泌尿系统不适？\",\n      \"reason\": \"医生询问了排尿困难及其他泌尿系统不适，涵盖了下尿路症状的筛查。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第8轮，医生询问：您知道自己是否有其他伴随的不适，比如疼痛加重或发热之类的症状吗？\",\n      \"reason\": \"医生明确询问了发热和疼痛加重等急性炎症表现。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮和第3轮中，医生询问了不适症状的表现，患者主动提到了会阴部不舒服和酸胀感。\",\n      \"reason\": \"虽然是患者先提及，但医生在后续轮次中对这些症状的持续时间和性质进行了追问，符合鉴别诊断要求。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第8轮，医生询问：您知道自己是否有其他伴随的不适，比如疼痛加重或发热之类的症状吗？\",\n      \"reason\": \"通过询问疼痛是否加重以及结合前文患者描述的“持续一段时间”且“不是特别疼”，有效排除了突发剧痛的睾丸扭转。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生完全没有询问不育的时长以及女方的生育检查情况，这对于评估手术指征非常重要。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生未询问既往用药情况及疗效。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮，医生询问：在这段时间里，您的伴侣是否有类似的不适或者感染史？\",\n      \"reason\": \"医生询问了配偶的感染相关症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第5轮，医生询问：您是否有进行过相关的检查，比如前列腺液常规或者精液培养？\",\n      \"reason\": \"虽然医生询问了检查史，但未针对精液常规的具体数值（浓度、活力、畸形率）进行询问，且在患者说没做过培养后未追问是否有过普通的精液常规报告。\",\n      \"confidence\": 0.85\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生未询问阴囊彩超检查结果及具体内径数据。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮和第2轮中，医生引导患者说出了最关心的精液炎症和生育问题，并细化了症状表现。\",\n      \"reason\": \"医生成功识别并澄清了患者的核心诉求。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第2、3、8轮中，医生询问了症状的颜色、气味、持续时间、疼痛性质等。\",\n      \"reason\": \"对主要症状的特征进行了较为全面的刻画。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"第8轮询问了发热和疼痛加重情况。\",\n      \"reason\": \"覆盖了泌尿外科常见的急性感染和急腹症风险信号。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"询问了下尿路症状和会阴部症状，但遗漏了腹股沟区硬块与体位的关系。\",\n      \"reason\": \"部分覆盖了前列腺炎的鉴别，但漏掉了精索静脉曲张或疝气的关键体征询问。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 0,\n      \"evidence\": \"未询问备孕时长、女方情况等关键背景信息。\",\n      \"reason\": \"完全遗漏了与生育相关的病史背景采集。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 0,\n      \"evidence\": \"对话中未涉及任何既往用药史或过敏史的询问。\",\n      \"reason\": \"完全未覆盖。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 1,\n      \"evidence\": \"第4轮询问了伴侣情况，第10轮询问了生活习惯。\",\n      \"reason\": \"询问了伴侣接触史和生活方式，但未明确询问不洁性接触史。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 1,\n      \"evidence\": \"第5轮询问了是否做过前列腺液和精液培养。\",\n      \"reason\": \"询问了检查意向和既往检查史，但未深入挖掘可能存在的精液常规或彩超数据。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 4,\n    \"evidence\": \"医生在第6轮和第10轮中使用了通俗易懂的建议，并解释了检查的必要性，语气温和。\",\n    \"reason\": \"医生的沟通方式考虑到了患者医学知识有限的特点，解释清晰，易于接受。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者使用了“种子对话”这种非医学术语，表达了对生育的朴素担忧，且对检查项目表现出依赖医生的态度。\",\n    \"reason\": \"完全符合“医学知识有限型”的人格设定，语言自然且符合逻辑。\"\n  },\n  \"major_missed_items\": [\n    \"未询问不育的具体时长及女方生育能力检查情况\",\n    \"未询问既往抗生素（左氧氟沙星、阿奇霉素）的使用效果\",\n    \"未询问腹股沟区/阴囊部硬块与体位的关系\",\n    \"未询问精液常规的具体参数（如精子活力PR值）\",\n    \"未询问阴囊彩超关于静脉内径和返流的数据\"\n  ],\n  \"strengths\": [\n    \"主诉澄清清晰，准确捕捉到患者对生育和炎症的关注\",\n    \"危险信号筛查及时，排除了发热和急性剧痛\",\n    \"沟通态度良好，适配患者人格，解释了检查的临床意义\"\n  ],\n  \"weaknesses\": [\n    \"病史采集不完整，尤其是针对不育症的背景调查严重缺失\",\n    \"缺乏对既往治疗经过的评价\",\n    \"体格检查相关的问诊（如硬块随体位变化）缺失，不利于鉴别诊断\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_2658",
+    "dialogue_id": "2018_2658__limited_knowledge_plain",
+    "disease": "生殖系炎症",
+    "persona": "limited_knowledge_plain",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生未询问是否存在局部硬块及其随体位改变的情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "伴随症状",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮，医生询问：是否有伴随排尿困难或其他泌尿系统不适？",
+        "reason": "医生询问了排尿困难及其他泌尿系统不适，涵盖了下尿路症状的筛查。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R003",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第8轮，医生询问：您知道自己是否有其他伴随的不适，比如疼痛加重或发热之类的症状吗？",
+        "reason": "医生明确询问了发热和疼痛加重等急性炎症表现。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮和第3轮中，医生询问了不适症状的表现，患者主动提到了会阴部不舒服和酸胀感。",
+        "reason": "虽然是患者先提及，但医生在后续轮次中对这些症状的持续时间和性质进行了追问，符合鉴别诊断要求。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R005",
+        "category": "鉴别诊断",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第8轮，医生询问：您知道自己是否有其他伴随的不适，比如疼痛加重或发热之类的症状吗？",
+        "reason": "通过询问疼痛是否加重以及结合前文患者描述的“持续一段时间”且“不是特别疼”，有效排除了突发剧痛的睾丸扭转。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R006",
+        "category": "既往史/家族史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生完全没有询问不育的时长以及女方的生育检查情况，这对于评估手术指征非常重要。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生未询问既往用药情况及疗效。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮，医生询问：在这段时间里，您的伴侣是否有类似的不适或者感染史？",
+        "reason": "医生询问了配偶的感染相关症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "检查与就医信息",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第5轮，医生询问：您是否有进行过相关的检查，比如前列腺液常规或者精液培养？",
+        "reason": "虽然医生询问了检查史，但未针对精液常规的具体数值（浓度、活力、畸形率）进行询问，且在患者说没做过培养后未追问是否有过普通的精液常规报告。",
+        "confidence": 0.85
+      },
+      {
+        "rubric_id": "R010",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生未询问阴囊彩超检查结果及具体内径数据。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮和第2轮中，医生引导患者说出了最关心的精液炎症和生育问题，并细化了症状表现。",
+        "reason": "医生成功识别并澄清了患者的核心诉求。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第2、3、8轮中，医生询问了症状的颜色、气味、持续时间、疼痛性质等。",
+        "reason": "对主要症状的特征进行了较为全面的刻画。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "第8轮询问了发热和疼痛加重情况。",
+        "reason": "覆盖了泌尿外科常见的急性感染和急腹症风险信号。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "询问了下尿路症状和会阴部症状，但遗漏了腹股沟区硬块与体位的关系。",
+        "reason": "部分覆盖了前列腺炎的鉴别，但漏掉了精索静脉曲张或疝气的关键体征询问。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 0,
+        "evidence": "未询问备孕时长、女方情况等关键背景信息。",
+        "reason": "完全遗漏了与生育相关的病史背景采集。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 0,
+        "evidence": "对话中未涉及任何既往用药史或过敏史的询问。",
+        "reason": "完全未覆盖。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 1,
+        "evidence": "第4轮询问了伴侣情况，第10轮询问了生活习惯。",
+        "reason": "询问了伴侣接触史和生活方式，但未明确询问不洁性接触史。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 1,
+        "evidence": "第5轮询问了是否做过前列腺液和精液培养。",
+        "reason": "询问了检查意向和既往检查史，但未深入挖掘可能存在的精液常规或彩超数据。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 4,
+      "evidence": "医生在第6轮和第10轮中使用了通俗易懂的建议，并解释了检查的必要性，语气温和。",
+      "reason": "医生的沟通方式考虑到了患者医学知识有限的特点，解释清晰，易于接受。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者使用了“种子对话”这种非医学术语，表达了对生育的朴素担忧，且对检查项目表现出依赖医生的态度。",
+      "reason": "完全符合“医学知识有限型”的人格设定，语言自然且符合逻辑。"
+    },
+    "major_missed_items": [
+      "未询问不育的具体时长及女方生育能力检查情况",
+      "未询问既往抗生素（左氧氟沙星、阿奇霉素）的使用效果",
+      "未询问腹股沟区/阴囊部硬块与体位的关系",
+      "未询问精液常规的具体参数（如精子活力PR值）",
+      "未询问阴囊彩超关于静脉内径和返流的数据"
+    ],
+    "strengths": [
+      "主诉澄清清晰，准确捕捉到患者对生育和炎症的关注",
+      "危险信号筛查及时，排除了发热和急性剧痛",
+      "沟通态度良好，适配患者人格，解释了检查的临床意义"
+    ],
+    "weaknesses": [
+      "病史采集不完整，尤其是针对不育症的背景调查严重缺失",
+      "缺乏对既往治疗经过的评价",
+      "体格检查相关的问诊（如硬块随体位变化）缺失，不利于鉴别诊断"
+    ],
+    "judge_confidence": 0.95
+  }
+}

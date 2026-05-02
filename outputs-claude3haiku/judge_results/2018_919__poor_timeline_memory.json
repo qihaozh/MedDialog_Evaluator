@@ -1,0 +1,188 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_919\",\n  \"dialogue_id\": \"2018_919__poor_timeline_memory\",\n  \"disease\": \"肺结核\",\n  \"persona\": \"poor_timeline_memory\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生在整个对话中未询问患者是否有咯血，以及咯血的具体量和颜色。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮 医生：除了呼吸困难和咳嗽，你还觉得有发热、夜间出汗或体重变化吗？\",\n      \"reason\": \"医生明确询问了呼吸困难这一危险信号。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮 医生：除了呼吸困难和咳嗽，你还觉得有发热、夜间出汗或体重变化吗？\",\n      \"reason\": \"医生询问了发热、盗汗和体重变化等结核中毒症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问患者目前的用药情况或抗结核药物的服用规律。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问服药后的副作用情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮 医生：除了这些症状外，您是否曾经有过类似的呼吸问题或咳嗽的病史？以前有过肺部疾病或结核的治疗经历吗？\",\n      \"reason\": \"医生询问了既往肺部疾病史，有助于鉴别诊断。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第7轮 医生：目前您的体检和相关检查还在进行中...\",\n      \"reason\": \"医生虽然提到了检查在进行中，但并未询问患者近期是否有过胸部CT或痰找抗酸杆菌的具体结果。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第6轮 医生：在这些症状出现前，您有没有接触过肺结核患者或到过结核高发地区？\",\n      \"reason\": \"医生明确询问了结核接触史和流行病学暴露史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未评估患者的体力状况或活动后症状加重情况，也未涉及长途旅行风险评估。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮 医生：请问您的主要不适感是什么？什么时候开始出现的？可以详细描述一下吗？\\n第3轮 医生：这些症状持续了多长时间了？\",\n      \"reason\": \"医生询问了咳嗽、咳痰的性质及持续时间。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮医生询问主要不适感和开始时间。\",\n      \"reason\": \"医生在开场即对主诉进行了初步澄清。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第2轮询问发热、盗汗、体重变化；第3轮询问持续时间和加重缓解因素。\",\n      \"reason\": \"医生对主要症状的伴随情况和演变过程进行了较全面的询问。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 1,\n      \"evidence\": \"第2轮询问了呼吸困难。\",\n      \"reason\": \"询问了呼吸困难，但完全遗漏了肺结核中极为关键的咯血症状。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"第5轮询问既往呼吸问题或肺部疾病史。\",\n      \"reason\": \"有初步的鉴别意识，但未深入探讨其他可能导致类似症状的疾病。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"第5轮询问既往肺部疾病或结核治疗经历。\",\n      \"reason\": \"明确询问了既往相关病史。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 0,\n      \"evidence\": \"对话中未涉及。\",\n      \"reason\": \"医生完全没有询问患者的用药史或过敏史。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"第6轮询问接触史和高发地区旅居史。\",\n      \"reason\": \"对结核相关的流行病学史询问到位。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 1,\n      \"evidence\": \"第7轮提到检查正在进行中。\",\n      \"reason\": \"提到了检查，但没有主动询问患者是否携带既往检查报告或已知结果。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 3,\n    \"evidence\": \"第3轮医生再次询问持续时间，试图理清时间线。\",\n    \"reason\": \"医生注意到了患者时间线模糊，尝试通过追问来明确，但缺乏更有效的引导技巧（如使用生活事件锚点）。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者多次使用“不太清楚”、“大概”、“一段时间”、“可能也就一周左右”等模糊词汇。\",\n    \"reason\": \"患者完美契合了“时间线模糊型”的人格设定，回答始终保持不确定感。\"\n  },\n  \"major_missed_items\": [\n    \"未询问咯血情况（量、颜色）\",\n    \"未询问用药史及过敏史\",\n    \"未询问具体的影像学（CT）或实验室（痰检）检查结果\",\n    \"未评估体力状况及活动耐受力\"\n  ],\n  \"strengths\": [\n    \"对结核中毒症状（发热、盗汗、体重）询问全面\",\n    \"流行病学接触史询问明确\",\n    \"问诊态度温和，沟通顺畅\"\n  ],\n  \"weaknesses\": [\n    \"严重遗漏咯血这一核心症状的问诊\",\n    \"缺乏对用药安全和依从性的关注\",\n    \"对既往检查结果的挖掘不足\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_919",
+    "dialogue_id": "2018_919__poor_timeline_memory",
+    "disease": "肺结核",
+    "persona": "poor_timeline_memory",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生在整个对话中未询问患者是否有咯血，以及咯血的具体量和颜色。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮 医生：除了呼吸困难和咳嗽，你还觉得有发热、夜间出汗或体重变化吗？",
+        "reason": "医生明确询问了呼吸困难这一危险信号。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮 医生：除了呼吸困难和咳嗽，你还觉得有发热、夜间出汗或体重变化吗？",
+        "reason": "医生询问了发热、盗汗和体重变化等结核中毒症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问患者目前的用药情况或抗结核药物的服用规律。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问服药后的副作用情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮 医生：除了这些症状外，您是否曾经有过类似的呼吸问题或咳嗽的病史？以前有过肺部疾病或结核的治疗经历吗？",
+        "reason": "医生询问了既往肺部疾病史，有助于鉴别诊断。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第7轮 医生：目前您的体检和相关检查还在进行中...",
+        "reason": "医生虽然提到了检查在进行中，但并未询问患者近期是否有过胸部CT或痰找抗酸杆菌的具体结果。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R008",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第6轮 医生：在这些症状出现前，您有没有接触过肺结核患者或到过结核高发地区？",
+        "reason": "医生明确询问了结核接触史和流行病学暴露史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "特殊人群因素",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未评估患者的体力状况或活动后症状加重情况，也未涉及长途旅行风险评估。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "主诉与症状特征",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮 医生：请问您的主要不适感是什么？什么时候开始出现的？可以详细描述一下吗？\n第3轮 医生：这些症状持续了多长时间了？",
+        "reason": "医生询问了咳嗽、咳痰的性质及持续时间。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮医生询问主要不适感和开始时间。",
+        "reason": "医生在开场即对主诉进行了初步澄清。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第2轮询问发热、盗汗、体重变化；第3轮询问持续时间和加重缓解因素。",
+        "reason": "医生对主要症状的伴随情况和演变过程进行了较全面的询问。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 1,
+        "evidence": "第2轮询问了呼吸困难。",
+        "reason": "询问了呼吸困难，但完全遗漏了肺结核中极为关键的咯血症状。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "第5轮询问既往呼吸问题或肺部疾病史。",
+        "reason": "有初步的鉴别意识，但未深入探讨其他可能导致类似症状的疾病。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "第5轮询问既往肺部疾病或结核治疗经历。",
+        "reason": "明确询问了既往相关病史。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 0,
+        "evidence": "对话中未涉及。",
+        "reason": "医生完全没有询问患者的用药史或过敏史。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "第6轮询问接触史和高发地区旅居史。",
+        "reason": "对结核相关的流行病学史询问到位。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 1,
+        "evidence": "第7轮提到检查正在进行中。",
+        "reason": "提到了检查，但没有主动询问患者是否携带既往检查报告或已知结果。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 3,
+      "evidence": "第3轮医生再次询问持续时间，试图理清时间线。",
+      "reason": "医生注意到了患者时间线模糊，尝试通过追问来明确，但缺乏更有效的引导技巧（如使用生活事件锚点）。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者多次使用“不太清楚”、“大概”、“一段时间”、“可能也就一周左右”等模糊词汇。",
+      "reason": "患者完美契合了“时间线模糊型”的人格设定，回答始终保持不确定感。"
+    },
+    "major_missed_items": [
+      "未询问咯血情况（量、颜色）",
+      "未询问用药史及过敏史",
+      "未询问具体的影像学（CT）或实验室（痰检）检查结果",
+      "未评估体力状况及活动耐受力"
+    ],
+    "strengths": [
+      "对结核中毒症状（发热、盗汗、体重）询问全面",
+      "流行病学接触史询问明确",
+      "问诊态度温和，沟通顺畅"
+    ],
+    "weaknesses": [
+      "严重遗漏咯血这一核心症状的问诊",
+      "缺乏对用药安全和依从性的关注",
+      "对既往检查结果的挖掘不足"
+    ],
+    "judge_confidence": 0.95
+  }
+}

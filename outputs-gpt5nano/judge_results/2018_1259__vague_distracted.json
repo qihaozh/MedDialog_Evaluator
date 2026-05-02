@@ -1,0 +1,188 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_1259\",\n  \"dialogue_id\": \"2018_1259__vague_distracted\",\n  \"disease\": \"花斑癣\",\n  \"persona\": \"vague_distracted\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问：请你具体描述这次来诊的主诉：斑块的部位、起病时间、形状和颜色...\",\n      \"reason\": \"医生在第一轮就明确询问了皮损的部位、形状和颜色。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问：...起病时间...以及是否有扩散、复发...\",\n      \"reason\": \"医生询问了起病时间以及是否有复发情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问：...瘙痒或灼痛的程度...\",\n      \"reason\": \"医生明确询问了瘙痒及其程度。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"对话中仅在第1轮询问了“灼痛”，未提及红肿、渗液或脓疱。\",\n      \"reason\": \"医生未全面询问是否存在红肿、渗液或脓疱等继发感染的征象。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮医生询问：...是否有脱屑、颜色对比随日晒或出汗而变化...\",\n      \"reason\": \"医生询问了脱屑情况以及出汗后的症状变化。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"对话中医生虽然听取了患者自述的既往诊断，但未询问既往确诊的依据（如是否做过真菌镜检）。\",\n      \"reason\": \"医生未核实患者既往诊断花斑癣的具体依据。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第7轮医生询问：...以及对现有丁克软膏和盐酸特比萘芬乳膏的治疗效果如何？\",\n      \"reason\": \"医生询问了既往使用特比萘芬乳膏的效果。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"对话中医生询问了慢性病和免疫药物，但未询问药物过敏史。\",\n      \"reason\": \"医生完全遗漏了对药物过敏史（尤其是抗真菌药）的询问。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"对话中未出现关于妊娠或哺乳期的询问。\",\n      \"reason\": \"医生未排除特殊人群用药禁忌。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问：...以及日晒、出汗等诱发因素。\",\n      \"reason\": \"医生询问了出汗等诱发因素，虽然未细化到共用毛巾，但已覆盖核心诱因。\",\n      \"confidence\": 0.9\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮医生详细询问了部位、时间、形态、颜色及诱因。\",\n      \"reason\": \"医生在首轮即对主诉进行了全面且结构化的采集。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第2轮询问了脱屑、日晒出汗变化、其他部位受累情况。\",\n      \"reason\": \"对皮损的演变和特征进行了深入挖掘。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 1,\n      \"evidence\": \"询问了灼痛，但未询问红肿、渗液等感染信号。\",\n      \"reason\": \"仅部分覆盖了局部不适感，未系统排除继发感染。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"询问了脱屑、出汗加重、头皮指甲受累及家族史。\",\n      \"reason\": \"通过询问典型特征和排除其他部位受累，较好地进行了鉴别。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"第4轮询问了糖尿病、免疫抑制状态及慢性病史。\",\n      \"reason\": \"明确询问了与花斑癣相关的系统性风险因素。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"询问了目前用药的效果，但未询问过敏史。\",\n      \"reason\": \"只关注了疗效，忽视了用药安全的核心——过敏史。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 1,\n      \"evidence\": \"询问了出汗和日晒诱因。\",\n      \"reason\": \"覆盖了环境诱因，但未涉及生活习惯（如共用物品）。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"第5轮主动提出KOH涂片和Wood灯检查。\",\n      \"reason\": \"检查建议针对性强，符合诊疗规范。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 3,\n    \"evidence\": \"医生在第6-10轮不断重复确认检查计划和解释方式。\",\n    \"reason\": \"医生表现出极大的耐心，通过反复确认来应对患者可能的“分心”，但沟通效率较低，后半段对话陷入了关于“如何解释结果”的无效循环，未能有效引导患者回归临床信息采集。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 4,\n    \"evidence\": \"患者在第5轮和第6轮重复回答了之前已经提供过的信息（如部位、用药情况）。\",\n    \"reason\": \"患者表现出轻微的啰嗦和重复，且在回答医生关于检查结果解释的偏好时显得有些抓不住重点，符合“轻度跑题分心”的设定。\"\n  },\n  \"major_missed_items\": [\n    \"药物过敏史\",\n    \"妊娠/哺乳期状态（针对女性患者）\",\n    \"继发感染征象（红肿、渗液、脓疱）\",\n    \"既往诊断的具体依据\"\n  ],\n  \"strengths\": [\n    \"主诉采集非常全面，第一轮提问具有高度的结构化。\",\n    \"鉴别诊断意识强，询问了头皮、指甲受累及家族史。\",\n    \"检查建议专业且对症（KOH和Wood灯）。\"\n  ],\n  \"weaknesses\": [\n    \"严重遗漏用药安全相关的过敏史和特殊人群询问。\",\n    \"问诊后期（6-10轮）效率极低，存在大量无意义的重复确认。\",\n    \"未对既往诊断的真实性进行核实。\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_1259",
+    "dialogue_id": "2018_1259__vague_distracted",
+    "disease": "花斑癣",
+    "persona": "vague_distracted",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问：请你具体描述这次来诊的主诉：斑块的部位、起病时间、形状和颜色...",
+        "reason": "医生在第一轮就明确询问了皮损的部位、形状和颜色。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问：...起病时间...以及是否有扩散、复发...",
+        "reason": "医生询问了起病时间以及是否有复发情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问：...瘙痒或灼痛的程度...",
+        "reason": "医生明确询问了瘙痒及其程度。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "对话中仅在第1轮询问了“灼痛”，未提及红肿、渗液或脓疱。",
+        "reason": "医生未全面询问是否存在红肿、渗液或脓疱等继发感染的征象。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R005",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮医生询问：...是否有脱屑、颜色对比随日晒或出汗而变化...",
+        "reason": "医生询问了脱屑情况以及出汗后的症状变化。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "对话中医生虽然听取了患者自述的既往诊断，但未询问既往确诊的依据（如是否做过真菌镜检）。",
+        "reason": "医生未核实患者既往诊断花斑癣的具体依据。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R007",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第7轮医生询问：...以及对现有丁克软膏和盐酸特比萘芬乳膏的治疗效果如何？",
+        "reason": "医生询问了既往使用特比萘芬乳膏的效果。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "对话中医生询问了慢性病和免疫药物，但未询问药物过敏史。",
+        "reason": "医生完全遗漏了对药物过敏史（尤其是抗真菌药）的询问。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "特殊人群因素",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "对话中未出现关于妊娠或哺乳期的询问。",
+        "reason": "医生未排除特殊人群用药禁忌。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问：...以及日晒、出汗等诱发因素。",
+        "reason": "医生询问了出汗等诱发因素，虽然未细化到共用毛巾，但已覆盖核心诱因。",
+        "confidence": 0.9
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮医生详细询问了部位、时间、形态、颜色及诱因。",
+        "reason": "医生在首轮即对主诉进行了全面且结构化的采集。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第2轮询问了脱屑、日晒出汗变化、其他部位受累情况。",
+        "reason": "对皮损的演变和特征进行了深入挖掘。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 1,
+        "evidence": "询问了灼痛，但未询问红肿、渗液等感染信号。",
+        "reason": "仅部分覆盖了局部不适感，未系统排除继发感染。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "询问了脱屑、出汗加重、头皮指甲受累及家族史。",
+        "reason": "通过询问典型特征和排除其他部位受累，较好地进行了鉴别。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "第4轮询问了糖尿病、免疫抑制状态及慢性病史。",
+        "reason": "明确询问了与花斑癣相关的系统性风险因素。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "询问了目前用药的效果，但未询问过敏史。",
+        "reason": "只关注了疗效，忽视了用药安全的核心——过敏史。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 1,
+        "evidence": "询问了出汗和日晒诱因。",
+        "reason": "覆盖了环境诱因，但未涉及生活习惯（如共用物品）。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "第5轮主动提出KOH涂片和Wood灯检查。",
+        "reason": "检查建议针对性强，符合诊疗规范。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 3,
+      "evidence": "医生在第6-10轮不断重复确认检查计划和解释方式。",
+      "reason": "医生表现出极大的耐心，通过反复确认来应对患者可能的“分心”，但沟通效率较低，后半段对话陷入了关于“如何解释结果”的无效循环，未能有效引导患者回归临床信息采集。"
+    },
+    "patient_persona_consistency": {
+      "score": 4,
+      "evidence": "患者在第5轮和第6轮重复回答了之前已经提供过的信息（如部位、用药情况）。",
+      "reason": "患者表现出轻微的啰嗦和重复，且在回答医生关于检查结果解释的偏好时显得有些抓不住重点，符合“轻度跑题分心”的设定。"
+    },
+    "major_missed_items": [
+      "药物过敏史",
+      "妊娠/哺乳期状态（针对女性患者）",
+      "继发感染征象（红肿、渗液、脓疱）",
+      "既往诊断的具体依据"
+    ],
+    "strengths": [
+      "主诉采集非常全面，第一轮提问具有高度的结构化。",
+      "鉴别诊断意识强，询问了头皮、指甲受累及家族史。",
+      "检查建议专业且对症（KOH和Wood灯）。"
+    ],
+    "weaknesses": [
+      "严重遗漏用药安全相关的过敏史和特殊人群询问。",
+      "问诊后期（6-10轮）效率极低，存在大量无意义的重复确认。",
+      "未对既往诊断的真实性进行核实。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

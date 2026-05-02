@@ -1,0 +1,187 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_2252\",\n  \"dialogue_id\": \"2018_2252__symptom_focused_sensitive\",\n  \"disease\": \"脂溢性皮炎\",\n  \"persona\": \"symptom_focused_sensitive\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问：是否伴有瘙痒、疼痛、灼热、脱屑或分泌物；第2轮询问：伴随灼热、疼痛、脱屑或分泌物等症状的具体情况。\",\n      \"reason\": \"医生在多轮对话中明确询问了脱屑（鳞屑）的情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问：是否伴有瘙痒、疼痛、灼热；第2轮询问：头皮红肿和瘙痒的出现时间、是否有逐渐加重的趋势、伴随灼热、疼痛。\",\n      \"reason\": \"医生详细询问了红肿加重后的瘙痒、灼热和疼痛感。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮医生询问：是否有化脓、渗液、结痂；第4轮询问：是否伴随局部发热、渗液或结痂等变化。\",\n      \"reason\": \"医生明确询问了渗液、化脓和结痂等危险信号。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第6轮医生询问：除了头皮，最近是否在脸部、眉毛、睫毛、耳后或躯干等部位也出现类似的油腻性皮损、瘙痒或脱屑？\",\n      \"reason\": \"医生全面询问了其他皮脂溢出部位的受累情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第5轮医生询问：请告诉我每天的用量、使用频次和最近一次使用的时间。\",\n      \"reason\": \"医生虽然询问了频率和用量，但未询问复方硫水杨酸洗剂的具体使用方法（如停留时间、是否揉搓），而停留时间是判断刺激性皮炎的关键。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮询问：或有药物过敏史？第8轮询问：药物过敏史信息；第10轮询问：是否有已知的药物或接触性过敏史。\",\n      \"reason\": \"医生多次询问了药物过敏史，涵盖了洗剂成分过敏的可能性。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问脂溢性皮炎的整体病程时长或既往发作频率，仅关注了本次加重的情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问熬夜、压力、饮食等生活方式诱因。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮询问：最近是否使用了新的洗发水或其他外用药物；第3轮询问：这段时间有没有尝试过其他治疗；第4轮询问：尝试其他外用药物。\",\n      \"reason\": \"医生多次确认了患者在红肿加重后是否自行使用了其他药物。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮询问：目前头皮红肿的分布大致在哪些区域；第6轮询问：脸部、眉毛、睫毛、耳后或躯干等部位。\",\n      \"reason\": \"医生询问了红肿的分布区域及是否蔓延至其他部位。\",\n      \"confidence\": 0.95\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"医生在第1、2轮详细询问了红肿出现的起始时间、范围变化及伴随症状。\",\n      \"reason\": \"对主诉的发生发展过程有清晰的采集。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"医生询问了瘙痒、疼痛、灼热、脱屑的性质、程度及波动情况。\",\n      \"reason\": \"症状刻画非常细腻，符合皮肤科问诊要求。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"医生询问了化脓、渗液、结痂、发热等局部和全身症状。\",\n      \"reason\": \"明确排查了感染和严重皮炎的风险。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"询问了面部、耳后、躯干受累情况，并排查了免疫相关疾病。\",\n      \"reason\": \"考虑到了脂溢性皮炎的典型分布及系统性因素。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 1,\n      \"evidence\": \"询问了免疫疾病和激素使用史，但遗漏了皮肤病本身的慢性病程。\",\n      \"reason\": \"对既往史的覆盖不全面。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 2,\n      \"evidence\": \"多次询问外用药使用史、过敏史，并询问了近期抗组胺药使用情况。\",\n      \"reason\": \"用药史采集详尽，为后续检查做了铺垫。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 0,\n      \"evidence\": \"对话中未涉及饮食、作息、压力等内容。\",\n      \"reason\": \"完全遗漏了生活方式诱因的询问。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"医生主动提出门诊实地检查，并详细讨论了过敏原测试（贴片测试）的安排。\",\n      \"reason\": \"检查建议专业且具有可操作性。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 4,\n    \"evidence\": \"医生针对患者对症状敏感的特点，详细询问了疼痛、灼热感的波动及对睡眠的影响（第5轮）。\",\n    \"reason\": \"医生的问诊风格细致，能够捕捉到敏感型患者关注的细微体感变化，沟通耐心。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者表现出对症状的极度关注（如提到影响睡眠、灼热感波动），同时对具体时间、面积等客观数据记忆模糊，符合敏感型人格特征。\",\n    \"reason\": \"模拟患者很好地维持了症状敏感且主观描述多于客观事实的人格设定。\"\n  },\n  \"major_missed_items\": [\n    \"未询问复方硫水杨酸洗剂的停留时间（关键用药细节）\",\n    \"未询问脂溢性皮炎的既往发作频率和总病程\",\n    \"未询问生活方式诱因（熬夜、饮食、压力）\"\n  ],\n  \"strengths\": [\n    \"对当前症状的性质和程度询问非常深入\",\n    \"危险信号排查意识强\",\n    \"门诊检查和过敏原测试的衔接非常专业\"\n  ],\n  \"weaknesses\": [\n    \"忽视了生活方式对疾病的影响\",\n    \"对关键药物（水杨酸）的使用细节采集不足\",\n    \"缺乏对疾病慢性背景的了解\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_2252",
+    "dialogue_id": "2018_2252__symptom_focused_sensitive",
+    "disease": "脂溢性皮炎",
+    "persona": "symptom_focused_sensitive",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问：是否伴有瘙痒、疼痛、灼热、脱屑或分泌物；第2轮询问：伴随灼热、疼痛、脱屑或分泌物等症状的具体情况。",
+        "reason": "医生在多轮对话中明确询问了脱屑（鳞屑）的情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问：是否伴有瘙痒、疼痛、灼热；第2轮询问：头皮红肿和瘙痒的出现时间、是否有逐渐加重的趋势、伴随灼热、疼痛。",
+        "reason": "医生详细询问了红肿加重后的瘙痒、灼热和疼痛感。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮医生询问：是否有化脓、渗液、结痂；第4轮询问：是否伴随局部发热、渗液或结痂等变化。",
+        "reason": "医生明确询问了渗液、化脓和结痂等危险信号。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第6轮医生询问：除了头皮，最近是否在脸部、眉毛、睫毛、耳后或躯干等部位也出现类似的油腻性皮损、瘙痒或脱屑？",
+        "reason": "医生全面询问了其他皮脂溢出部位的受累情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第5轮医生询问：请告诉我每天的用量、使用频次和最近一次使用的时间。",
+        "reason": "医生虽然询问了频率和用量，但未询问复方硫水杨酸洗剂的具体使用方法（如停留时间、是否揉搓），而停留时间是判断刺激性皮炎的关键。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R006",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮询问：或有药物过敏史？第8轮询问：药物过敏史信息；第10轮询问：是否有已知的药物或接触性过敏史。",
+        "reason": "医生多次询问了药物过敏史，涵盖了洗剂成分过敏的可能性。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "既往史/家族史",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问脂溢性皮炎的整体病程时长或既往发作频率，仅关注了本次加重的情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问熬夜、压力、饮食等生活方式诱因。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮询问：最近是否使用了新的洗发水或其他外用药物；第3轮询问：这段时间有没有尝试过其他治疗；第4轮询问：尝试其他外用药物。",
+        "reason": "医生多次确认了患者在红肿加重后是否自行使用了其他药物。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮询问：目前头皮红肿的分布大致在哪些区域；第6轮询问：脸部、眉毛、睫毛、耳后或躯干等部位。",
+        "reason": "医生询问了红肿的分布区域及是否蔓延至其他部位。",
+        "confidence": 0.95
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "医生在第1、2轮详细询问了红肿出现的起始时间、范围变化及伴随症状。",
+        "reason": "对主诉的发生发展过程有清晰的采集。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "医生询问了瘙痒、疼痛、灼热、脱屑的性质、程度及波动情况。",
+        "reason": "症状刻画非常细腻，符合皮肤科问诊要求。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "医生询问了化脓、渗液、结痂、发热等局部和全身症状。",
+        "reason": "明确排查了感染和严重皮炎的风险。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "询问了面部、耳后、躯干受累情况，并排查了免疫相关疾病。",
+        "reason": "考虑到了脂溢性皮炎的典型分布及系统性因素。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 1,
+        "evidence": "询问了免疫疾病和激素使用史，但遗漏了皮肤病本身的慢性病程。",
+        "reason": "对既往史的覆盖不全面。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 2,
+        "evidence": "多次询问外用药使用史、过敏史，并询问了近期抗组胺药使用情况。",
+        "reason": "用药史采集详尽，为后续检查做了铺垫。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 0,
+        "evidence": "对话中未涉及饮食、作息、压力等内容。",
+        "reason": "完全遗漏了生活方式诱因的询问。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "医生主动提出门诊实地检查，并详细讨论了过敏原测试（贴片测试）的安排。",
+        "reason": "检查建议专业且具有可操作性。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 4,
+      "evidence": "医生针对患者对症状敏感的特点，详细询问了疼痛、灼热感的波动及对睡眠的影响（第5轮）。",
+      "reason": "医生的问诊风格细致，能够捕捉到敏感型患者关注的细微体感变化，沟通耐心。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者表现出对症状的极度关注（如提到影响睡眠、灼热感波动），同时对具体时间、面积等客观数据记忆模糊，符合敏感型人格特征。",
+      "reason": "模拟患者很好地维持了症状敏感且主观描述多于客观事实的人格设定。"
+    },
+    "major_missed_items": [
+      "未询问复方硫水杨酸洗剂的停留时间（关键用药细节）",
+      "未询问脂溢性皮炎的既往发作频率和总病程",
+      "未询问生活方式诱因（熬夜、饮食、压力）"
+    ],
+    "strengths": [
+      "对当前症状的性质和程度询问非常深入",
+      "危险信号排查意识强",
+      "门诊检查和过敏原测试的衔接非常专业"
+    ],
+    "weaknesses": [
+      "忽视了生活方式对疾病的影响",
+      "对关键药物（水杨酸）的使用细节采集不足",
+      "缺乏对疾病慢性背景的了解"
+    ],
+    "judge_confidence": 0.95
+  }
+}

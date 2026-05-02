@@ -1,0 +1,188 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_555\",\n  \"dialogue_id\": \"2018_555__limited_knowledge_plain\",\n  \"disease\": \"乳腺增生结节\",\n  \"persona\": \"limited_knowledge_plain\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第7轮：医生：有没有感觉这些症状在月经前后会有变化，比如加重或减轻？\",\n      \"reason\": \"医生明确询问了症状与月经周期的关系。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"伴随症状\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮：医生：...或者是否有伴随其他症状如乳头疼痛或分泌物？\",\n      \"reason\": \"医生询问了是否存在乳头分泌物（溢液）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮：医生：这些症状出现的时间是否有变化，比如逐渐加重或减轻？第9轮：医生：...是否有逐渐加重的趋势？\",\n      \"reason\": \"医生通过询问症状变化趋势和加重情况，覆盖了对肿块/症状生长速度的评估。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮：医生：在疼痛发作时，您是否会有其他不适感，比如肿胀、硬结或皮肤变化呢？\",\n      \"reason\": \"医生明确询问了皮肤变化。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"对话中未提及腋窝淋巴结或包块的询问。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮：医生：...家族中是否有人患有乳腺方面的疾病？\",\n      \"reason\": \"医生询问了乳腺疾病家族史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问既往针对乳腺增生的用药情况及效果。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问激素类药物或保健品的使用情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第6轮：医生：请问您之前是否接受过乳腺的检查或影像学评估，比如超声或钼靶，结果如何？\",\n      \"reason\": \"虽然医生询问了检查史，但未追问具体检查时间及核心的BI-RADS分级结果。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮：医生：请问您的月经情况如何，周期、经量是否正常，有没有月经不规律或异常的情况？\",\n      \"reason\": \"医生详细询问了月经史。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮医生询问了疼痛部位和持续时间。\",\n      \"reason\": \"医生在首轮即对主诉的部位和时限进行了有效澄清。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第2、3、7轮询问了肿胀、硬结、皮肤变化及与月经的关系。\",\n      \"reason\": \"对乳腺增生典型症状的特征描述采集较为全面。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 1,\n      \"evidence\": \"询问了皮肤变化和分泌物，但遗漏了腋窝淋巴结。\",\n      \"reason\": \"覆盖了部分危险信号，但关键的淋巴结评估缺失。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"询问了皮肤改变（排除炎症/晚期癌）、分泌物（排除导管病变）及周期性（确认增生）。\",\n      \"reason\": \"鉴别诊断思路清晰，覆盖了主要鉴别点。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 1,\n      \"evidence\": \"询问了家族史，但未涉及激素暴露史。\",\n      \"reason\": \"风险因素采集不完整。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 0,\n      \"evidence\": \"全篇未提及用药史或过敏史。\",\n      \"reason\": \"完全遗漏了用药背景的调查。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 1,\n      \"evidence\": \"第8轮询问了对日常生活的影响。\",\n      \"reason\": \"关注了生活质量，但未调查可能影响病情的社会生活因素（如保健品）。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 1,\n      \"evidence\": \"第6轮询问了超声检查史。\",\n      \"reason\": \"有检查意识，但对检查结果的深度挖掘不足（如BI-RADS分级）。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 4,\n    \"evidence\": \"医生使用的语言通俗易懂，如“皮肤变化”、“分泌物”、“月经前后变化”，没有使用过于深奥的医学术语。\",\n    \"reason\": \"医生较好地适配了医学知识有限型患者，沟通顺畅，提问方式直接明确。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者回答简单直接，对检查结果描述模糊（“医生没说有什么特别的问题”），且对进一步诊疗表现出犹豫。\",\n    \"reason\": \"患者表现完全符合“医学知识有限型”的设定，回答内容真实自然。\"\n  },\n  \"major_missed_items\": [\n    \"腋窝淋巴结触诊/询问\",\n    \"既往治疗药物（如平消胶囊等）及疗效\",\n    \"激素类药物或保健品使用史\",\n    \"影像学检查的具体BI-RADS分级\"\n  ],\n  \"strengths\": [\n    \"对症状与月经周期的关系把握准确\",\n    \"鉴别诊断意识较强，询问了皮肤和溢液情况\",\n    \"沟通语气专业且易于理解\"\n  ],\n  \"weaknesses\": [\n    \"缺乏对既往用药史的评估\",\n    \"对辅助检查结果的追问不够专业细致\",\n    \"遗漏了腋窝淋巴结这一重要体征的询问\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_555",
+    "dialogue_id": "2018_555__limited_knowledge_plain",
+    "disease": "乳腺增生结节",
+    "persona": "limited_knowledge_plain",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第7轮：医生：有没有感觉这些症状在月经前后会有变化，比如加重或减轻？",
+        "reason": "医生明确询问了症状与月经周期的关系。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "伴随症状",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮：医生：...或者是否有伴随其他症状如乳头疼痛或分泌物？",
+        "reason": "医生询问了是否存在乳头分泌物（溢液）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮：医生：这些症状出现的时间是否有变化，比如逐渐加重或减轻？第9轮：医生：...是否有逐渐加重的趋势？",
+        "reason": "医生通过询问症状变化趋势和加重情况，覆盖了对肿块/症状生长速度的评估。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R004",
+        "category": "鉴别诊断",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮：医生：在疼痛发作时，您是否会有其他不适感，比如肿胀、硬结或皮肤变化呢？",
+        "reason": "医生明确询问了皮肤变化。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "对话中未提及腋窝淋巴结或包块的询问。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮：医生：...家族中是否有人患有乳腺方面的疾病？",
+        "reason": "医生询问了乳腺疾病家族史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问既往针对乳腺增生的用药情况及效果。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "社会生活/暴露因素",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问激素类药物或保健品的使用情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "检查与就医信息",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第6轮：医生：请问您之前是否接受过乳腺的检查或影像学评估，比如超声或钼靶，结果如何？",
+        "reason": "虽然医生询问了检查史，但未追问具体检查时间及核心的BI-RADS分级结果。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R010",
+        "category": "特殊人群因素",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮：医生：请问您的月经情况如何，周期、经量是否正常，有没有月经不规律或异常的情况？",
+        "reason": "医生详细询问了月经史。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮医生询问了疼痛部位和持续时间。",
+        "reason": "医生在首轮即对主诉的部位和时限进行了有效澄清。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第2、3、7轮询问了肿胀、硬结、皮肤变化及与月经的关系。",
+        "reason": "对乳腺增生典型症状的特征描述采集较为全面。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 1,
+        "evidence": "询问了皮肤变化和分泌物，但遗漏了腋窝淋巴结。",
+        "reason": "覆盖了部分危险信号，但关键的淋巴结评估缺失。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "询问了皮肤改变（排除炎症/晚期癌）、分泌物（排除导管病变）及周期性（确认增生）。",
+        "reason": "鉴别诊断思路清晰，覆盖了主要鉴别点。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 1,
+        "evidence": "询问了家族史，但未涉及激素暴露史。",
+        "reason": "风险因素采集不完整。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 0,
+        "evidence": "全篇未提及用药史或过敏史。",
+        "reason": "完全遗漏了用药背景的调查。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 1,
+        "evidence": "第8轮询问了对日常生活的影响。",
+        "reason": "关注了生活质量，但未调查可能影响病情的社会生活因素（如保健品）。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 1,
+        "evidence": "第6轮询问了超声检查史。",
+        "reason": "有检查意识，但对检查结果的深度挖掘不足（如BI-RADS分级）。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 4,
+      "evidence": "医生使用的语言通俗易懂，如“皮肤变化”、“分泌物”、“月经前后变化”，没有使用过于深奥的医学术语。",
+      "reason": "医生较好地适配了医学知识有限型患者，沟通顺畅，提问方式直接明确。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者回答简单直接，对检查结果描述模糊（“医生没说有什么特别的问题”），且对进一步诊疗表现出犹豫。",
+      "reason": "患者表现完全符合“医学知识有限型”的设定，回答内容真实自然。"
+    },
+    "major_missed_items": [
+      "腋窝淋巴结触诊/询问",
+      "既往治疗药物（如平消胶囊等）及疗效",
+      "激素类药物或保健品使用史",
+      "影像学检查的具体BI-RADS分级"
+    ],
+    "strengths": [
+      "对症状与月经周期的关系把握准确",
+      "鉴别诊断意识较强，询问了皮肤和溢液情况",
+      "沟通语气专业且易于理解"
+    ],
+    "weaknesses": [
+      "缺乏对既往用药史的评估",
+      "对辅助检查结果的追问不够专业细致",
+      "遗漏了腋窝淋巴结这一重要体征的询问"
+    ],
+    "judge_confidence": 0.95
+  }
+}

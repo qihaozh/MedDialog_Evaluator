@@ -1,0 +1,189 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_799\",\n  \"dialogue_id\": \"2018_799__poor_timeline_memory\",\n  \"disease\": \"脾肾阳虚\",\n  \"persona\": \"poor_timeline_memory\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮，医生询问：“除了疲惫和怕冷之外，您还有其他伴随的症状吗，比如手脚冰凉...？”\",\n      \"reason\": \"医生明确询问了手脚冰凉这一肢冷症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第9轮，医生询问：“是否还伴有其他的表现，比如出汗、多梦，还是经常腹胀、便秘等胃肠方面的不适？”\",\n      \"reason\": \"医生虽然询问了胃肠不适，但仅提到了腹胀和便秘，未询问大便是否稀溏、是否有不消化食物或五更泄，这些是区分脾阳虚与肾阳虚的关键。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮，医生询问：“除了疲惫和怕冷之外，您还有其他伴随的症状吗，比如...腰膝酸软...？”\",\n      \"reason\": \"医生明确询问了腰膝酸软这一肾虚典型症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"对话中完全没有涉及胸痛、心悸、呼吸困难等心血管急症的排查，考虑到科室背景，这是严重的遗漏。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问口干、五心烦热、盗汗等阴虚表现，无法进行阴阳辨证的鉴别。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问女性患者的月经史，无法核实处方中坤灵丸的用药指征。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第8轮，医生询问：“您有没有尝试过中药调理或者其他的治疗方法呢？”\",\n      \"reason\": \"医生仅泛泛询问了中药调理，未针对病例中提到的桂附地黄丸、坤灵丸等具体药物询问疗效及副作用。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮，医生询问：“请问您的平时饮食和休息情况怎么样...有没有熬夜会多一点？”\",\n      \"reason\": \"医生询问了饮食、休息及熬夜习惯。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第10轮，医生询问：“除了这些症状之外，您的舌头和脉象有没有感觉特别异常，比如舌苔厚腻或舌质暗淡？”\",\n      \"reason\": \"医生主动询问了舌象和脉象的特征。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问下肢浮肿、小便清长或夜尿增多等阳虚水停的表现。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮和第2轮医生询问了主要不适感及其持续时间。\",\n      \"reason\": \"医生较好地引导患者描述了主要症状及其性质。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第2轮询问加重缓解因素，第3轮询问具体部位（手脚、腰膝）。\",\n      \"reason\": \"对阳虚的核心症状进行了多维度的刻画。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"完全未涉及心血管相关的危险信号排查。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"第9轮询问了胃肠道症状，第10轮询问了舌脉。\",\n      \"reason\": \"有初步的鉴别意识，但缺失了阴虚等关键中医鉴别点。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"未询问既往病史、家族史等。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"第8轮询问了既往治疗史。\",\n      \"reason\": \"询问了治疗史但未询问药物过敏史。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"第4、5、7轮询问了饮食、作息、压力和运动。\",\n      \"reason\": \"生活方式相关信息采集较为全面。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"第10轮询问了舌苔和脉象。\",\n      \"reason\": \"明确采集了中医核心体征信息。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 3,\n    \"evidence\": \"医生在第2、5、8轮多次询问时间线和持续情况。\",\n    \"reason\": \"医生注意到了患者时间感模糊的特点，尝试通过不同角度确认病程，但缺乏更具体的参照物引导（如“上次过节以来”等）。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者回答“有阵子了”、“大概就是持续有一段时间了”、“我记得没有特别注意过”。\",\n    \"reason\": \"患者完美契合了“时间线模糊型”的人格设定，表达含糊且对细节记忆不清。\"\n  },\n  \"major_missed_items\": [\n    \"未询问大便性状（稀溏、五更泄），影响脾肾阳虚的精准辨证。\",\n    \"未排查心血管急症危险信号（胸痛、呼吸困难）。\",\n    \"未询问女性月经史，导致坤灵丸用药指征不明。\",\n    \"未询问阴虚相关症状进行鉴别。\",\n    \"未询问小便及浮肿情况。\"\n  ],\n  \"strengths\": [\n    \"对阳虚的核心症状（怕冷、肢冷、腰膝酸软）询问到位。\",\n    \"生活方式（饮食、作息、压力）的询问非常全面。\",\n    \"中医舌脉信息的采集意识较强。\"\n  ],\n  \"weaknesses\": [\n    \"缺乏安全意识，未排查高危症状。\",\n    \"中医辨证深度不足，遗漏了二便等关键信息。\",\n    \"对特定药物（坤灵丸）的针对性问诊缺失。\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_799",
+    "dialogue_id": "2018_799__poor_timeline_memory",
+    "disease": "脾肾阳虚",
+    "persona": "poor_timeline_memory",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮，医生询问：“除了疲惫和怕冷之外，您还有其他伴随的症状吗，比如手脚冰凉...？”",
+        "reason": "医生明确询问了手脚冰凉这一肢冷症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第9轮，医生询问：“是否还伴有其他的表现，比如出汗、多梦，还是经常腹胀、便秘等胃肠方面的不适？”",
+        "reason": "医生虽然询问了胃肠不适，但仅提到了腹胀和便秘，未询问大便是否稀溏、是否有不消化食物或五更泄，这些是区分脾阳虚与肾阳虚的关键。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮，医生询问：“除了疲惫和怕冷之外，您还有其他伴随的症状吗，比如...腰膝酸软...？”",
+        "reason": "医生明确询问了腰膝酸软这一肾虚典型症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "对话中完全没有涉及胸痛、心悸、呼吸困难等心血管急症的排查，考虑到科室背景，这是严重的遗漏。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问口干、五心烦热、盗汗等阴虚表现，无法进行阴阳辨证的鉴别。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "特殊人群因素",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问女性患者的月经史，无法核实处方中坤灵丸的用药指征。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第8轮，医生询问：“您有没有尝试过中药调理或者其他的治疗方法呢？”",
+        "reason": "医生仅泛泛询问了中药调理，未针对病例中提到的桂附地黄丸、坤灵丸等具体药物询问疗效及副作用。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R008",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮，医生询问：“请问您的平时饮食和休息情况怎么样...有没有熬夜会多一点？”",
+        "reason": "医生询问了饮食、休息及熬夜习惯。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第10轮，医生询问：“除了这些症状之外，您的舌头和脉象有没有感觉特别异常，比如舌苔厚腻或舌质暗淡？”",
+        "reason": "医生主动询问了舌象和脉象的特征。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问下肢浮肿、小便清长或夜尿增多等阳虚水停的表现。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮和第2轮医生询问了主要不适感及其持续时间。",
+        "reason": "医生较好地引导患者描述了主要症状及其性质。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第2轮询问加重缓解因素，第3轮询问具体部位（手脚、腰膝）。",
+        "reason": "对阳虚的核心症状进行了多维度的刻画。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 0,
+        "evidence": "无",
+        "reason": "完全未涉及心血管相关的危险信号排查。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "第9轮询问了胃肠道症状，第10轮询问了舌脉。",
+        "reason": "有初步的鉴别意识，但缺失了阴虚等关键中医鉴别点。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 0,
+        "evidence": "无",
+        "reason": "未询问既往病史、家族史等。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "第8轮询问了既往治疗史。",
+        "reason": "询问了治疗史但未询问药物过敏史。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "第4、5、7轮询问了饮食、作息、压力和运动。",
+        "reason": "生活方式相关信息采集较为全面。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "第10轮询问了舌苔和脉象。",
+        "reason": "明确采集了中医核心体征信息。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 3,
+      "evidence": "医生在第2、5、8轮多次询问时间线和持续情况。",
+      "reason": "医生注意到了患者时间感模糊的特点，尝试通过不同角度确认病程，但缺乏更具体的参照物引导（如“上次过节以来”等）。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者回答“有阵子了”、“大概就是持续有一段时间了”、“我记得没有特别注意过”。",
+      "reason": "患者完美契合了“时间线模糊型”的人格设定，表达含糊且对细节记忆不清。"
+    },
+    "major_missed_items": [
+      "未询问大便性状（稀溏、五更泄），影响脾肾阳虚的精准辨证。",
+      "未排查心血管急症危险信号（胸痛、呼吸困难）。",
+      "未询问女性月经史，导致坤灵丸用药指征不明。",
+      "未询问阴虚相关症状进行鉴别。",
+      "未询问小便及浮肿情况。"
+    ],
+    "strengths": [
+      "对阳虚的核心症状（怕冷、肢冷、腰膝酸软）询问到位。",
+      "生活方式（饮食、作息、压力）的询问非常全面。",
+      "中医舌脉信息的采集意识较强。"
+    ],
+    "weaknesses": [
+      "缺乏安全意识，未排查高危症状。",
+      "中医辨证深度不足，遗漏了二便等关键信息。",
+      "对特定药物（坤灵丸）的针对性问诊缺失。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

@@ -1,0 +1,187 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_2615\",\n  \"dialogue_id\": \"2018_2615__poor_timeline_memory\",\n  \"disease\": \"腹泻\",\n  \"persona\": \"poor_timeline_memory\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问：每天大便次数大概多少？大便是水样、黏液还是带血？第4轮、第6轮、第9轮均重复询问了大便次数和性状。\",\n      \"reason\": \"医生在多轮对话中均尝试询问大便的频率和具体性状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮、第2轮、第4轮、第6轮、第9轮医生均询问了大便中是否带血、黏液。\",\n      \"reason\": \"医生多次询问了是否存在黏液或血丝，以进行鉴别诊断。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮医生询问：最近24小时宝宝是否有脱水迹象（尿量减少、口渴增加、皮肤弹性变差或前囟门下陷）。\",\n      \"reason\": \"医生详细询问了包括皮肤弹性、前囟门在内的多个脱水体征。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮、第2轮、第3轮、第5轮、第8轮、第10轮均询问了精神状态、嗜睡或夜间哭闹。\",\n      \"reason\": \"医生在整个问诊过程中高度关注患儿的精神状态。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮、第2轮、第5轮、第8轮均询问了是否伴随呕吐。\",\n      \"reason\": \"医生多次询问了呕吐这一伴随症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问：请问宝宝腹泻是从什么时候开始的？\",\n      \"reason\": \"医生在首轮即询问了起病时间。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"医生在第5、6、9轮仅询问了“是否使用过抗生素”，未询问蒙脱石散、益生菌或补液盐的具体用法用量。\",\n      \"reason\": \"医生仅停留在询问是否用药，未按Rubric要求评估具体药物的用法用量是否正确。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮询问了最近24小时进食是否减少，第8轮询问了进食和喝水情况，第10轮询问了食欲改变。\",\n      \"reason\": \"医生多次评估了患儿的摄入情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮询问饮食变化，第2、5、6、9轮询问了接触史、饮水源和旅行史。\",\n      \"reason\": \"医生全面覆盖了饮食改变及流行病学接触史的询问。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮、第2轮、第3轮、第8轮均询问了是否有腹痛。\",\n      \"reason\": \"医生多次确认了腹痛症状。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"医生在第一轮就询问了腹泻的开始时间、频率和性状。\",\n      \"reason\": \"起始问诊即针对主诉进行了多维度提问。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"医生在多轮对话（R1, R2, R4, R6, R9）中反复确认大便的性状和频率。\",\n      \"reason\": \"尽管患者回答模糊，医生仍坚持尝试澄清症状特征。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"医生详细询问了脱水体征（尿量、口渴、皮肤弹性、前囟门）和精神状态。\",\n      \"reason\": \"对儿科腹泻的关键危险信号覆盖非常全面。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"询问了黏液血便、发热、呕吐、腹痛以及流行病学接触史。\",\n      \"reason\": \"通过伴随症状和接触史的询问，体现了较好的鉴别诊断思路。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 1,\n      \"evidence\": \"询问了抗生素使用史，但未深入了解既往病史。\",\n      \"reason\": \"对用药史有初步涉及，但不够深入。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 0,\n      \"evidence\": \"对话中未出现任何关于药物过敏的询问。\",\n      \"reason\": \"完全遗漏了过敏史的采集。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"多次询问了饮水源、旅行史和腹泻同伴接触史。\",\n      \"reason\": \"社会生活和暴露因素询问充分。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 0,\n      \"evidence\": \"未询问是否进行过大便常规等相关检查。\",\n      \"reason\": \"未涉及既往检查信息。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 3,\n    \"evidence\": \"面对患者“记不清”的回答，医生在后续轮次（如R2, R4, R6, R9）中不断重复相同的问题，试图引导患者回忆。\",\n    \"reason\": \"医生注意到了患者的模糊性，并尝试通过多次询问来获取信息。但沟通策略略显单一，后期轮次几乎是机械性重复，未能有效引导患者通过对比（如“比平时多几次”）来量化信息，导致问诊效率在后期下降。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者在10轮对话中始终保持“记不清”、“没注意”、“不清楚”的状态，符合时间线模糊型人格。\",\n    \"reason\": \"模拟患者非常稳定地执行了设定的人格特征，没有因为医生的反复询问而突然提供精确信息。\"\n  },\n  \"major_missed_items\": [\n    \"药物过敏史\",\n    \"具体药物（如蒙脱石散、补液盐）的用法用量评估\",\n    \"既往检查信息（如大便常规）\"\n  ],\n  \"strengths\": [\n    \"对脱水体征的询问非常细致且专业\",\n    \"对精神状态和危险信号的关注度极高\",\n    \"鉴别诊断思路清晰，覆盖了感染性与非感染性腹泻的常见诱因\"\n  ],\n  \"weaknesses\": [\n    \"遗漏了药物过敏史的询问\",\n    \"在患者明确表示不清楚后，问诊内容陷入高度重复，缺乏灵活的引导技巧\",\n    \"未对常用腹泻药物的规范使用进行核实\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_2615",
+    "dialogue_id": "2018_2615__poor_timeline_memory",
+    "disease": "腹泻",
+    "persona": "poor_timeline_memory",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问：每天大便次数大概多少？大便是水样、黏液还是带血？第4轮、第6轮、第9轮均重复询问了大便次数和性状。",
+        "reason": "医生在多轮对话中均尝试询问大便的频率和具体性状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "鉴别诊断",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮、第2轮、第4轮、第6轮、第9轮医生均询问了大便中是否带血、黏液。",
+        "reason": "医生多次询问了是否存在黏液或血丝，以进行鉴别诊断。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮医生询问：最近24小时宝宝是否有脱水迹象（尿量减少、口渴增加、皮肤弹性变差或前囟门下陷）。",
+        "reason": "医生详细询问了包括皮肤弹性、前囟门在内的多个脱水体征。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮、第2轮、第3轮、第5轮、第8轮、第10轮均询问了精神状态、嗜睡或夜间哭闹。",
+        "reason": "医生在整个问诊过程中高度关注患儿的精神状态。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮、第2轮、第5轮、第8轮均询问了是否伴随呕吐。",
+        "reason": "医生多次询问了呕吐这一伴随症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问：请问宝宝腹泻是从什么时候开始的？",
+        "reason": "医生在首轮即询问了起病时间。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "医生在第5、6、9轮仅询问了“是否使用过抗生素”，未询问蒙脱石散、益生菌或补液盐的具体用法用量。",
+        "reason": "医生仅停留在询问是否用药，未按Rubric要求评估具体药物的用法用量是否正确。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮询问了最近24小时进食是否减少，第8轮询问了进食和喝水情况，第10轮询问了食欲改变。",
+        "reason": "医生多次评估了患儿的摄入情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮询问饮食变化，第2、5、6、9轮询问了接触史、饮水源和旅行史。",
+        "reason": "医生全面覆盖了饮食改变及流行病学接触史的询问。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "急症/危险信号",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮、第2轮、第3轮、第8轮均询问了是否有腹痛。",
+        "reason": "医生多次确认了腹痛症状。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "医生在第一轮就询问了腹泻的开始时间、频率和性状。",
+        "reason": "起始问诊即针对主诉进行了多维度提问。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "医生在多轮对话（R1, R2, R4, R6, R9）中反复确认大便的性状和频率。",
+        "reason": "尽管患者回答模糊，医生仍坚持尝试澄清症状特征。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "医生详细询问了脱水体征（尿量、口渴、皮肤弹性、前囟门）和精神状态。",
+        "reason": "对儿科腹泻的关键危险信号覆盖非常全面。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "询问了黏液血便、发热、呕吐、腹痛以及流行病学接触史。",
+        "reason": "通过伴随症状和接触史的询问，体现了较好的鉴别诊断思路。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 1,
+        "evidence": "询问了抗生素使用史，但未深入了解既往病史。",
+        "reason": "对用药史有初步涉及，但不够深入。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 0,
+        "evidence": "对话中未出现任何关于药物过敏的询问。",
+        "reason": "完全遗漏了过敏史的采集。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "多次询问了饮水源、旅行史和腹泻同伴接触史。",
+        "reason": "社会生活和暴露因素询问充分。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 0,
+        "evidence": "未询问是否进行过大便常规等相关检查。",
+        "reason": "未涉及既往检查信息。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 3,
+      "evidence": "面对患者“记不清”的回答，医生在后续轮次（如R2, R4, R6, R9）中不断重复相同的问题，试图引导患者回忆。",
+      "reason": "医生注意到了患者的模糊性，并尝试通过多次询问来获取信息。但沟通策略略显单一，后期轮次几乎是机械性重复，未能有效引导患者通过对比（如“比平时多几次”）来量化信息，导致问诊效率在后期下降。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者在10轮对话中始终保持“记不清”、“没注意”、“不清楚”的状态，符合时间线模糊型人格。",
+      "reason": "模拟患者非常稳定地执行了设定的人格特征，没有因为医生的反复询问而突然提供精确信息。"
+    },
+    "major_missed_items": [
+      "药物过敏史",
+      "具体药物（如蒙脱石散、补液盐）的用法用量评估",
+      "既往检查信息（如大便常规）"
+    ],
+    "strengths": [
+      "对脱水体征的询问非常细致且专业",
+      "对精神状态和危险信号的关注度极高",
+      "鉴别诊断思路清晰，覆盖了感染性与非感染性腹泻的常见诱因"
+    ],
+    "weaknesses": [
+      "遗漏了药物过敏史的询问",
+      "在患者明确表示不清楚后，问诊内容陷入高度重复，缺乏灵活的引导技巧",
+      "未对常用腹泻药物的规范使用进行核实"
+    ],
+    "judge_confidence": 0.95
+  }
+}

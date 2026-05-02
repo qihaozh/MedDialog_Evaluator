@@ -1,0 +1,190 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_461\",\n  \"dialogue_id\": \"2018_461__limited_knowledge_plain\",\n  \"disease\": \"缺钙\",\n  \"persona\": \"limited_knowledge_plain\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生在整个对话过程中未询问患儿的具体月龄或天数。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮：除了哼哼和涨脸红，还出现过其他异常的行为或症状吗，比如呼吸困难、吐逆、发热等？第4轮：还伴随其他任何变化，比如皮肤的颜色、呼吸的频率或声音变化吗？\",\n      \"reason\": \"医生明确询问了发热、呼吸困难、呼吸频率及声音变化等危险信号。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生仅在第7轮询问了是否“不愿意吃饭”，未对奶量减少的程度或具体进食量进行量化询问。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生在第7轮询问了腹胀，但未询问排便频率、性状及排气是否费劲。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生未询问维生素D补充的具体剂量。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生未询问患儿的喂养方式（母乳或配方奶）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生未询问患儿是否存在早产、低出生体重等既往情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生在第9轮询问了睡眠质量和烦躁情绪，但未询问多汗、易惊、枕秃等典型体征。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生未询问是否进行过相关的实验室检查。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生未询问药物或贴剂的过敏或不适反应。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1-4轮对话中，医生详细询问了哼哼、涨脸红、吐泡泡的表现、持续时间及伴随症状。\",\n      \"reason\": \"医生对患者描述的主要不适进行了充分的澄清。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第3、5、6、8轮询问了症状的频率、持续时间、诱发因素（吃奶后）及体位影响。\",\n      \"reason\": \"医生从多个维度探索了症状的特征和规律。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"第2轮询问了呼吸困难、发热；第4轮询问了皮肤颜色和呼吸频率；第7轮询问了呕吐。\",\n      \"reason\": \"医生较全面地排查了婴儿可能出现的急性危险信号。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"第7轮询问了腹胀和食欲，但未涉及肠道排便情况及缺钙特异性体征。\",\n      \"reason\": \"进行了初步的鉴别，但针对“缺钙”这一主诉的特异性鉴别不足。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"完全遗漏了出生史（早产等）和月龄信息。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"未询问任何用药史、补充剂剂量或过敏史。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"未询问喂养方式。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"未询问既往检查结果。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 3,\n    \"evidence\": \"医生提问简洁，每轮通常只包含1-2个问题，适合医学知识有限的患者。\",\n    \"reason\": \"医生沟通方式温和且易懂，但未能针对患者知识有限的特点，主动引导其观察一些关键的物理体征（如枕秃、多汗）。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者回答多用“不太清楚”、“不太确定”、“应该有”，且描述症状较为口语化（哼哼啊啊、涨得红红的）。\",\n    \"reason\": \"完全符合医学知识有限型人格，对病程细节掌握模糊，表达直白。\"\n  },\n  \"major_missed_items\": [\n    \"患儿月龄\",\n    \"喂养方式（母乳/配方奶）\",\n    \"出生史（是否早产/低出生体重）\",\n    \"维生素D补充的具体剂量\",\n    \"缺钙典型体征（多汗、易惊、枕秃）\",\n    \"排便及排气情况\",\n    \"既往实验室检查结果\"\n  ],\n  \"strengths\": [\n    \"对主诉症状（哼哼、吐泡泡）的特征挖掘非常细致。\",\n    \"危险信号排查意识强，多次确认呼吸和全身情况。\"\n  ],\n  \"weaknesses\": [\n    \"缺乏对患儿基础背景信息（月龄、出生史、喂养史）的采集。\",\n    \"问诊内容与“缺钙”这一核心诊断的关联度较低，未采集到支持或排除该诊断的关键证据。\",\n    \"遗漏了用药史和检查史。\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_461",
+    "dialogue_id": "2018_461__limited_knowledge_plain",
+    "disease": "缺钙",
+    "persona": "limited_knowledge_plain",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "特殊人群因素",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生在整个对话过程中未询问患儿的具体月龄或天数。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮：除了哼哼和涨脸红，还出现过其他异常的行为或症状吗，比如呼吸困难、吐逆、发热等？第4轮：还伴随其他任何变化，比如皮肤的颜色、呼吸的频率或声音变化吗？",
+        "reason": "医生明确询问了发热、呼吸困难、呼吸频率及声音变化等危险信号。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生仅在第7轮询问了是否“不愿意吃饭”，未对奶量减少的程度或具体进食量进行量化询问。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R004",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生在第7轮询问了腹胀，但未询问排便频率、性状及排气是否费劲。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生未询问维生素D补充的具体剂量。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "社会生活/暴露因素",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生未询问患儿的喂养方式（母乳或配方奶）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生未询问患儿是否存在早产、低出生体重等既往情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生在第9轮询问了睡眠质量和烦躁情绪，但未询问多汗、易惊、枕秃等典型体征。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R009",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生未询问是否进行过相关的实验室检查。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "用药史/过敏史",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生未询问药物或贴剂的过敏或不适反应。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1-4轮对话中，医生详细询问了哼哼、涨脸红、吐泡泡的表现、持续时间及伴随症状。",
+        "reason": "医生对患者描述的主要不适进行了充分的澄清。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第3、5、6、8轮询问了症状的频率、持续时间、诱发因素（吃奶后）及体位影响。",
+        "reason": "医生从多个维度探索了症状的特征和规律。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "第2轮询问了呼吸困难、发热；第4轮询问了皮肤颜色和呼吸频率；第7轮询问了呕吐。",
+        "reason": "医生较全面地排查了婴儿可能出现的急性危险信号。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "第7轮询问了腹胀和食欲，但未涉及肠道排便情况及缺钙特异性体征。",
+        "reason": "进行了初步的鉴别，但针对“缺钙”这一主诉的特异性鉴别不足。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 0,
+        "evidence": "",
+        "reason": "完全遗漏了出生史（早产等）和月龄信息。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 0,
+        "evidence": "",
+        "reason": "未询问任何用药史、补充剂剂量或过敏史。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 0,
+        "evidence": "",
+        "reason": "未询问喂养方式。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 0,
+        "evidence": "",
+        "reason": "未询问既往检查结果。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 3,
+      "evidence": "医生提问简洁，每轮通常只包含1-2个问题，适合医学知识有限的患者。",
+      "reason": "医生沟通方式温和且易懂，但未能针对患者知识有限的特点，主动引导其观察一些关键的物理体征（如枕秃、多汗）。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者回答多用“不太清楚”、“不太确定”、“应该有”，且描述症状较为口语化（哼哼啊啊、涨得红红的）。",
+      "reason": "完全符合医学知识有限型人格，对病程细节掌握模糊，表达直白。"
+    },
+    "major_missed_items": [
+      "患儿月龄",
+      "喂养方式（母乳/配方奶）",
+      "出生史（是否早产/低出生体重）",
+      "维生素D补充的具体剂量",
+      "缺钙典型体征（多汗、易惊、枕秃）",
+      "排便及排气情况",
+      "既往实验室检查结果"
+    ],
+    "strengths": [
+      "对主诉症状（哼哼、吐泡泡）的特征挖掘非常细致。",
+      "危险信号排查意识强，多次确认呼吸和全身情况。"
+    ],
+    "weaknesses": [
+      "缺乏对患儿基础背景信息（月龄、出生史、喂养史）的采集。",
+      "问诊内容与“缺钙”这一核心诊断的关联度较低，未采集到支持或排除该诊断的关键证据。",
+      "遗漏了用药史和检查史。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

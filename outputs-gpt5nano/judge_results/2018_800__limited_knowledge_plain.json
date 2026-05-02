@@ -1,0 +1,189 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_800\",\n  \"dialogue_id\": \"2018_800__limited_knowledge_plain\",\n  \"disease\": \"哮喘\",\n  \"persona\": \"limited_knowledge_plain\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮 医生：...发作时间和持续时长、部位及严重程度、夜间是否加重、是否有诱因或缓解因素...\",\n      \"reason\": \"医生在第一轮问诊中明确询问了发作时间规律（夜间是否加重）及诱因。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"对话中未提及发热、咳痰或流涕等呼吸道感染相关症状的询问。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮 医生：...发作时是否伴随气促、胸闷或咳嗽...\",\n      \"reason\": \"医生询问了是否存在气促，这是评估缺氧风险的关键表现之一。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生未询问异物吸入史或突发呛咳史，未能排除气管异物。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生未询问患儿既往过敏史（如湿疹、鼻炎）或家族哮喘史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第8轮 医生：请您现在现场示范一次您当前使用的吸入器的完整吸入步骤...\",\n      \"reason\": \"医生通过要求现场示范来核实吸入操作方法，符合Rubric要求。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮 医生：...以及最近是否有暴露于疑似过敏源的情况。\",\n      \"reason\": \"医生询问了过敏原暴露情况。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生虽然建议进行本次肺功能检查，但未询问既往是否做过相关检测及其结果。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生未询问喂养情况或生长发育指标。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第6轮 医生：请您尽量回忆并告知最近一次使用救援药物的具体时间、用量及效果...\",\n      \"reason\": \"医生询问了救援药物的使用效果，用于评估气道可逆性。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮医生询问了主要不适及近两周发作情况。\",\n      \"reason\": \"医生在开场即对主诉进行了多维度的引导和澄清。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第1轮和第2轮询问了喘鸣、咳嗽、胸闷、发作时间、诱因等。\",\n      \"reason\": \"对哮喘相关症状的特征描述询问较为全面。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 1,\n      \"evidence\": \"第2轮询问了是否伴随气促。\",\n      \"reason\": \"询问了气促，但未覆盖口唇发绀、胸凹陷等更严重的缺氧体征。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 0,\n      \"evidence\": \"无相关证据。\",\n      \"reason\": \"完全遗漏了感染、异物吸入、胃食管反流等鉴别诊断的询问。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 0,\n      \"evidence\": \"无相关证据。\",\n      \"reason\": \"未询问既往史、过敏史或家族史。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 2,\n      \"evidence\": \"第5-10轮详细询问了救援药物使用、吸入方法示范及药盒确认。\",\n      \"reason\": \"对当前用药情况及吸入技术的核查非常深入。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 1,\n      \"evidence\": \"第2轮询问了过敏源暴露。\",\n      \"reason\": \"提到了过敏源，但未细化到具体的居住环境因素（如烟草、宠物）。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 1,\n      \"evidence\": \"第3、4轮建议进行肺功能测试。\",\n      \"reason\": \"关注了本次检查的安排，但忽略了既往检查史的采集。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 3,\n    \"evidence\": \"医生在患者多次表示“不清楚”后，尝试通过让患者现场示范（第8轮）和让家人带药盒照片（第10轮）来获取信息。\",\n    \"reason\": \"医生能够针对知识有限型患者采取一些务实的补救措施（如看照片、看示范），但在前几轮中面对患者明确的“不清楚”仍机械重复询问细节，沟通效率有待提高。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者在第2、3、5、6、7、8、9轮中反复使用“不清楚”、“不确定”、“记不清”等表述。\",\n    \"reason\": \"患者完美契合了“医学知识有限型”的人格设定，对药物名称、发作细节、检查史等均表现出认知模糊，且配合度高但能力有限。\"\n  },\n  \"major_missed_items\": [\n    \"未询问呼吸道感染相关症状（发热、痰液等）。\",\n    \"未排除异物吸入史。\",\n    \"未询问既往过敏史及家族史。\",\n    \"未询问既往肺功能检查结果。\",\n    \"未评估患儿的生长发育及喂养情况。\"\n  ],\n  \"strengths\": [\n    \"对吸入技术的评估非常重视，提出了现场示范和查看药盒的要求。\",\n    \"对救援药物的使用效果进行了针对性询问。\",\n    \"主诉澄清环节信息覆盖面广。\"\n  ],\n  \"weaknesses\": [\n    \"鉴别诊断意识薄弱，漏掉了关键的异物和感染因素。\",\n    \"病史采集不完整，缺乏对既往背景信息的了解。\",\n    \"在患者明确表示无法提供细节时，问诊策略调整稍显迟缓。\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_800",
+    "dialogue_id": "2018_800__limited_knowledge_plain",
+    "disease": "哮喘",
+    "persona": "limited_knowledge_plain",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮 医生：...发作时间和持续时长、部位及严重程度、夜间是否加重、是否有诱因或缓解因素...",
+        "reason": "医生在第一轮问诊中明确询问了发作时间规律（夜间是否加重）及诱因。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "对话中未提及发热、咳痰或流涕等呼吸道感染相关症状的询问。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮 医生：...发作时是否伴随气促、胸闷或咳嗽...",
+        "reason": "医生询问了是否存在气促，这是评估缺氧风险的关键表现之一。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R004",
+        "category": "鉴别诊断",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生未询问异物吸入史或突发呛咳史，未能排除气管异物。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "既往史/家族史",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生未询问患儿既往过敏史（如湿疹、鼻炎）或家族哮喘史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第8轮 医生：请您现在现场示范一次您当前使用的吸入器的完整吸入步骤...",
+        "reason": "医生通过要求现场示范来核实吸入操作方法，符合Rubric要求。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "社会生活/暴露因素",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮 医生：...以及最近是否有暴露于疑似过敏源的情况。",
+        "reason": "医生询问了过敏原暴露情况。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R008",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生虽然建议进行本次肺功能检查，但未询问既往是否做过相关检测及其结果。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R009",
+        "category": "特殊人群因素",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生未询问喂养情况或生长发育指标。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第6轮 医生：请您尽量回忆并告知最近一次使用救援药物的具体时间、用量及效果...",
+        "reason": "医生询问了救援药物的使用效果，用于评估气道可逆性。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮医生询问了主要不适及近两周发作情况。",
+        "reason": "医生在开场即对主诉进行了多维度的引导和澄清。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第1轮和第2轮询问了喘鸣、咳嗽、胸闷、发作时间、诱因等。",
+        "reason": "对哮喘相关症状的特征描述询问较为全面。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 1,
+        "evidence": "第2轮询问了是否伴随气促。",
+        "reason": "询问了气促，但未覆盖口唇发绀、胸凹陷等更严重的缺氧体征。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 0,
+        "evidence": "无相关证据。",
+        "reason": "完全遗漏了感染、异物吸入、胃食管反流等鉴别诊断的询问。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 0,
+        "evidence": "无相关证据。",
+        "reason": "未询问既往史、过敏史或家族史。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 2,
+        "evidence": "第5-10轮详细询问了救援药物使用、吸入方法示范及药盒确认。",
+        "reason": "对当前用药情况及吸入技术的核查非常深入。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 1,
+        "evidence": "第2轮询问了过敏源暴露。",
+        "reason": "提到了过敏源，但未细化到具体的居住环境因素（如烟草、宠物）。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 1,
+        "evidence": "第3、4轮建议进行肺功能测试。",
+        "reason": "关注了本次检查的安排，但忽略了既往检查史的采集。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 3,
+      "evidence": "医生在患者多次表示“不清楚”后，尝试通过让患者现场示范（第8轮）和让家人带药盒照片（第10轮）来获取信息。",
+      "reason": "医生能够针对知识有限型患者采取一些务实的补救措施（如看照片、看示范），但在前几轮中面对患者明确的“不清楚”仍机械重复询问细节，沟通效率有待提高。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者在第2、3、5、6、7、8、9轮中反复使用“不清楚”、“不确定”、“记不清”等表述。",
+      "reason": "患者完美契合了“医学知识有限型”的人格设定，对药物名称、发作细节、检查史等均表现出认知模糊，且配合度高但能力有限。"
+    },
+    "major_missed_items": [
+      "未询问呼吸道感染相关症状（发热、痰液等）。",
+      "未排除异物吸入史。",
+      "未询问既往过敏史及家族史。",
+      "未询问既往肺功能检查结果。",
+      "未评估患儿的生长发育及喂养情况。"
+    ],
+    "strengths": [
+      "对吸入技术的评估非常重视，提出了现场示范和查看药盒的要求。",
+      "对救援药物的使用效果进行了针对性询问。",
+      "主诉澄清环节信息覆盖面广。"
+    ],
+    "weaknesses": [
+      "鉴别诊断意识薄弱，漏掉了关键的异物和感染因素。",
+      "病史采集不完整，缺乏对既往背景信息的了解。",
+      "在患者明确表示无法提供细节时，问诊策略调整稍显迟缓。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

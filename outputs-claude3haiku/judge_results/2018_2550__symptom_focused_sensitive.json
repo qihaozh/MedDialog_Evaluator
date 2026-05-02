@@ -1,0 +1,189 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_2550\",\n  \"dialogue_id\": \"2018_2550__symptom_focused_sensitive\",\n  \"disease\": \"变应性鼻炎\",\n  \"persona\": \"symptom_focused_sensitive\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问主要不适症状及时间段；第3轮询问症状持续多久。患者回答了鼻塞、打喷嚏及持续数月。\",\n      \"reason\": \"医生明确询问了鼻部症状的表现及持续时间。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"对话中未见医生询问症状对睡眠、学习或日常活动的影响。\",\n      \"reason\": \"医生未评估症状对生活质量的影响，这对于病情分级至关重要。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"对话中未见医生询问发热、脓涕或面部疼痛。\",\n      \"reason\": \"医生未排除感染性鼻窦炎等鉴别诊断。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"对话中未见医生询问鼻塞是否为单侧或是否有鼻出血。\",\n      \"reason\": \"医生未进行必要的鉴别诊断询问，如排除鼻腔异物或结构异常。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"伴随症状\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第2轮医生询问了喉咙不适，但未询问咳嗽、喘息、胸闷或夜间打鼾。\",\n      \"reason\": \"医生未评估下气道受累（哮喘）或腺样体肥大的风险。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"伴随症状\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮医生询问：“还有其他伴随的症状比如流清涕、眼睛痒或者喉咙不适吗？”\",\n      \"reason\": \"医生明确询问了眼部伴随症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5、6、8、9轮医生分别询问了季节、花粉、尘埃、空调、通风、吸烟、宠物毛发等接触史。\",\n      \"reason\": \"医生非常详尽地调查了可能的过敏原接触史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮医生询问：“您目前对这些抗过敏药的反应如何？是否觉得有效果或者有副作用？”患者提到了嗜睡。\",\n      \"reason\": \"医生询问了既往用药效果及副作用（嗜睡）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"对话中未见医生询问患儿的年龄或体重。\",\n      \"reason\": \"儿科问诊中，年龄和体重是决定用药剂量的核心信息，医生完全遗漏。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"对话中未见医生询问是否做过过敏原检测。\",\n      \"reason\": \"医生未了解患者既往的客观检查情况。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"医生在第1轮和第3轮明确询问了主要症状及其持续时间。\",\n      \"reason\": \"主诉及病程采集清晰。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"医生通过多轮询问（第1、2、5、10轮）详细了解了症状的诱因、加重缓解因素及时间规律。\",\n      \"reason\": \"对症状的性质和规律挖掘非常深入。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 0,\n      \"evidence\": \"未询问发热、脓涕等感染信号。\",\n      \"reason\": \"完全缺失对急症或严重并发症信号的排查。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 0,\n      \"evidence\": \"未询问单侧鼻塞、鼻出血或下气道症状。\",\n      \"reason\": \"缺乏对变应性鼻炎以外疾病的鉴别意识。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 1,\n      \"evidence\": \"询问了既往就诊和用药情况，但未询问家族过敏史或其他过敏性疾病史。\",\n      \"reason\": \"部分覆盖了既往就医史，但缺乏家族史和个人过敏史背景。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 2,\n      \"evidence\": \"第4轮详细询问了抗过敏药的效果和副作用。\",\n      \"reason\": \"用药史询问到位。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"第6至第9轮详细询问了环境因素、过敏原接触、二手烟暴露等。\",\n      \"reason\": \"环境暴露因素询问非常全面。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 0,\n      \"evidence\": \"未询问任何既往检查结果。\",\n      \"reason\": \"完全遗漏了检查信息的采集。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 4,\n    \"evidence\": \"医生针对患者对症状敏感的特点，在第5-10轮进行了极其细致的环境和诱因排查，这种“穷举式”的询问方式非常契合敏感型患者的心理。\",\n    \"reason\": \"医生展现了极高的耐心，通过反复确认环境细节来回应患者对症状波动的关注，但在第10轮略显重复。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者对症状的描述非常细腻（如“空气一打开就会打喷嚏”、“空气清新反而加重”），并能详细列举各种环境下的细微感受。\",\n    \"reason\": \"完全符合“症状敏感型”人格，对身体反应和环境变化有极高的觉察力。\"\n  },\n  \"major_missed_items\": [\n    \"患儿的年龄和体重（儿科核心信息）\",\n    \"症状对生活质量（睡眠、学习）的影响\",\n    \"排除感染的危险信号（发热、脓涕）\",\n    \"下气道受累症状（咳嗽、喘息）\",\n    \"既往过敏原检测史\"\n  ],\n  \"strengths\": [\n    \"对过敏诱因和环境因素的询问非常详尽且系统\",\n    \"对药物副作用（嗜睡）有明确的关注\",\n    \"问诊逻辑在症状规律挖掘方面非常清晰\"\n  ],\n  \"weaknesses\": [\n    \"严重遗漏儿科基本信息（年龄/体重）\",\n    \"缺乏鉴别诊断意识，未排查危险信号\",\n    \"未评估疾病严重程度分级所需的生活质量指标\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_2550",
+    "dialogue_id": "2018_2550__symptom_focused_sensitive",
+    "disease": "变应性鼻炎",
+    "persona": "symptom_focused_sensitive",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问主要不适症状及时间段；第3轮询问症状持续多久。患者回答了鼻塞、打喷嚏及持续数月。",
+        "reason": "医生明确询问了鼻部症状的表现及持续时间。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "对话中未见医生询问症状对睡眠、学习或日常活动的影响。",
+        "reason": "医生未评估症状对生活质量的影响，这对于病情分级至关重要。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "对话中未见医生询问发热、脓涕或面部疼痛。",
+        "reason": "医生未排除感染性鼻窦炎等鉴别诊断。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "对话中未见医生询问鼻塞是否为单侧或是否有鼻出血。",
+        "reason": "医生未进行必要的鉴别诊断询问，如排除鼻腔异物或结构异常。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "伴随症状",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第2轮医生询问了喉咙不适，但未询问咳嗽、喘息、胸闷或夜间打鼾。",
+        "reason": "医生未评估下气道受累（哮喘）或腺样体肥大的风险。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R006",
+        "category": "伴随症状",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮医生询问：“还有其他伴随的症状比如流清涕、眼睛痒或者喉咙不适吗？”",
+        "reason": "医生明确询问了眼部伴随症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "社会生活/暴露因素",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5、6、8、9轮医生分别询问了季节、花粉、尘埃、空调、通风、吸烟、宠物毛发等接触史。",
+        "reason": "医生非常详尽地调查了可能的过敏原接触史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮医生询问：“您目前对这些抗过敏药的反应如何？是否觉得有效果或者有副作用？”患者提到了嗜睡。",
+        "reason": "医生询问了既往用药效果及副作用（嗜睡）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "特殊人群因素",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "对话中未见医生询问患儿的年龄或体重。",
+        "reason": "儿科问诊中，年龄和体重是决定用药剂量的核心信息，医生完全遗漏。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "检查与就医信息",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "对话中未见医生询问是否做过过敏原检测。",
+        "reason": "医生未了解患者既往的客观检查情况。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "医生在第1轮和第3轮明确询问了主要症状及其持续时间。",
+        "reason": "主诉及病程采集清晰。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "医生通过多轮询问（第1、2、5、10轮）详细了解了症状的诱因、加重缓解因素及时间规律。",
+        "reason": "对症状的性质和规律挖掘非常深入。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 0,
+        "evidence": "未询问发热、脓涕等感染信号。",
+        "reason": "完全缺失对急症或严重并发症信号的排查。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 0,
+        "evidence": "未询问单侧鼻塞、鼻出血或下气道症状。",
+        "reason": "缺乏对变应性鼻炎以外疾病的鉴别意识。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 1,
+        "evidence": "询问了既往就诊和用药情况，但未询问家族过敏史或其他过敏性疾病史。",
+        "reason": "部分覆盖了既往就医史，但缺乏家族史和个人过敏史背景。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 2,
+        "evidence": "第4轮详细询问了抗过敏药的效果和副作用。",
+        "reason": "用药史询问到位。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "第6至第9轮详细询问了环境因素、过敏原接触、二手烟暴露等。",
+        "reason": "环境暴露因素询问非常全面。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 0,
+        "evidence": "未询问任何既往检查结果。",
+        "reason": "完全遗漏了检查信息的采集。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 4,
+      "evidence": "医生针对患者对症状敏感的特点，在第5-10轮进行了极其细致的环境和诱因排查，这种“穷举式”的询问方式非常契合敏感型患者的心理。",
+      "reason": "医生展现了极高的耐心，通过反复确认环境细节来回应患者对症状波动的关注，但在第10轮略显重复。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者对症状的描述非常细腻（如“空气一打开就会打喷嚏”、“空气清新反而加重”），并能详细列举各种环境下的细微感受。",
+      "reason": "完全符合“症状敏感型”人格，对身体反应和环境变化有极高的觉察力。"
+    },
+    "major_missed_items": [
+      "患儿的年龄和体重（儿科核心信息）",
+      "症状对生活质量（睡眠、学习）的影响",
+      "排除感染的危险信号（发热、脓涕）",
+      "下气道受累症状（咳嗽、喘息）",
+      "既往过敏原检测史"
+    ],
+    "strengths": [
+      "对过敏诱因和环境因素的询问非常详尽且系统",
+      "对药物副作用（嗜睡）有明确的关注",
+      "问诊逻辑在症状规律挖掘方面非常清晰"
+    ],
+    "weaknesses": [
+      "严重遗漏儿科基本信息（年龄/体重）",
+      "缺乏鉴别诊断意识，未排查危险信号",
+      "未评估疾病严重程度分级所需的生活质量指标"
+    ],
+    "judge_confidence": 0.95
+  }
+}

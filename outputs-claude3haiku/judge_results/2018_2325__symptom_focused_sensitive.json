@@ -1,0 +1,189 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_2325\",\n  \"dialogue_id\": \"2018_2325__symptom_focused_sensitive\",\n  \"disease\": \"肺炎\",\n  \"persona\": \"symptom_focused_sensitive\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问“咳嗽的主要表现...频率和力度”，第8轮询问“是否会出现唾液或痰中带血的情况”。\",\n      \"reason\": \"医生询问了咳嗽表现及是否有血痰，患者在回答中补充了痰液性状（清、黏稠），基本覆盖了对痰液特征的了解。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮询问“呼吸困难”，第6轮询问“是否会伴随呼吸较快或喘息的情况”。\",\n      \"reason\": \"医生明确询问了呼吸频率、呼吸费力及喘息等关键危险信号。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮询问“是否还伴随有其他症状，比如发热”，第7轮再次确认“有没有出现过...发热”。\",\n      \"reason\": \"医生在询问伴随症状和全身表现时均提及了发热，确认了病程中无发热情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第5轮仅询问了“哮喘或支气管炎的病史”。\",\n      \"reason\": \"医生未询问湿疹、过敏性鼻炎史或家族哮喘史，鉴别诊断信息采集不全。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"整段对话未提及克拉霉素或任何具体药物的服用情况。\",\n      \"reason\": \"医生完全遗漏了对当前用药剂量的核实。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"整段对话未询问患儿体重。\",\n      \"reason\": \"医生未获取儿童用药剂量计算所需的体重信息。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"整段对话未涉及接触史询问。\",\n      \"reason\": \"医生未询问学校或家庭成员的感染接触史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第5轮仅泛泛询问了“其他感冒或呼吸道感染的经历”。\",\n      \"reason\": \"医生未针对1月份的支原体肺炎病史进行针对性复查情况询问。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"整段对话未提及血常规或CRP等实验室检查结果。\",\n      \"reason\": \"医生未询问任何具体的检查数值。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮询问“小宝的精神状态、食欲和活动量有没有明显的变化”。\",\n      \"reason\": \"医生覆盖了精神状态和食欲的询问，虽然未明确提及睡眠，但已基本完成评估。\",\n      \"confidence\": 0.95\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮询问咳嗽表现、频率和力度，第3轮询问持续时间。\",\n      \"reason\": \"医生对主诉的诱因、性质、时长进行了清晰的采集。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第1、8、9轮询问了痰液、加重与缓解因素（运动、休息、环境）。\",\n      \"reason\": \"医生详细询问了症状的演变规律及诱发因素。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"第2、6轮询问了呼吸困难、呼吸增快、喘息等表现。\",\n      \"reason\": \"医生对儿科呼吸系统疾病的重症风险进行了有效排查。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"第5轮询问了哮喘病史，第10轮询问了皮肤皮疹（排除过敏或川崎病等）。\",\n      \"reason\": \"有鉴别意识，但未覆盖过敏性鼻炎、湿疹及家族史等重要维度。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 1,\n      \"evidence\": \"第5轮询问了既往呼吸道感染史。\",\n      \"reason\": \"询问了既往史，但缺乏对近期特定肺炎病史的深度挖掘。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 0,\n      \"evidence\": \"对话中完全没有涉及用药史和过敏史的询问。\",\n      \"reason\": \"严重遗漏，尤其是对于需要调整治疗方案的患儿。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 0,\n      \"evidence\": \"未询问接触史或生活环境。\",\n      \"reason\": \"未覆盖流行病学相关信息。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 0,\n      \"evidence\": \"未询问任何实验室或影像学检查结果。\",\n      \"reason\": \"完全未采集客观检查证据。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 4,\n    \"evidence\": \"医生在10轮对话中保持了非常细致的询问风格，如询问咳嗽的具体频率（第1轮）、加重缓解的具体场景（第9轮）。\",\n    \"reason\": \"医生的问诊风格非常系统且注重细节，这很好地安抚并适配了“症状敏感型”患者希望详细描述病情的心理需求。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者提供了非常具体的细节，如“10分钟一次”、“喉咙有点红”、“早上醒来后频繁”、“运动后加重”。\",\n    \"reason\": \"模拟患者完美契合了症状敏感型的设定，对症状的观察极其细致，并能主动提供大量细节信息。\"\n  },\n  \"major_missed_items\": [\n    \"未询问患儿体重\",\n    \"未核实当前抗生素（克拉霉素）的具体用法用量\",\n    \"未询问既往过敏史（湿疹、鼻炎）及家族史\",\n    \"未询问实验室检查（血常规、CRP）的具体数值\",\n    \"未深入追溯1月份肺炎的康复复查情况\"\n  ],\n  \"strengths\": [\n    \"对呼吸系统危险信号（呼吸频率、喘息）的排查非常到位\",\n    \"对症状的诱发与缓解因素询问细致\",\n    \"问诊逻辑清晰，循序渐进\"\n  ],\n  \"weaknesses\": [\n    \"缺乏对用药史和过敏史的关注，这在儿科问诊中是重大缺陷\",\n    \"未利用好既往病史信息进行深度溯源\",\n    \"忽略了客观检查数据的采集\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_2325",
+    "dialogue_id": "2018_2325__symptom_focused_sensitive",
+    "disease": "肺炎",
+    "persona": "symptom_focused_sensitive",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问“咳嗽的主要表现...频率和力度”，第8轮询问“是否会出现唾液或痰中带血的情况”。",
+        "reason": "医生询问了咳嗽表现及是否有血痰，患者在回答中补充了痰液性状（清、黏稠），基本覆盖了对痰液特征的了解。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R002",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮询问“呼吸困难”，第6轮询问“是否会伴随呼吸较快或喘息的情况”。",
+        "reason": "医生明确询问了呼吸频率、呼吸费力及喘息等关键危险信号。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮询问“是否还伴随有其他症状，比如发热”，第7轮再次确认“有没有出现过...发热”。",
+        "reason": "医生在询问伴随症状和全身表现时均提及了发热，确认了病程中无发热情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第5轮仅询问了“哮喘或支气管炎的病史”。",
+        "reason": "医生未询问湿疹、过敏性鼻炎史或家族哮喘史，鉴别诊断信息采集不全。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "整段对话未提及克拉霉素或任何具体药物的服用情况。",
+        "reason": "医生完全遗漏了对当前用药剂量的核实。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "特殊人群因素",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "整段对话未询问患儿体重。",
+        "reason": "医生未获取儿童用药剂量计算所需的体重信息。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "整段对话未涉及接触史询问。",
+        "reason": "医生未询问学校或家庭成员的感染接触史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第5轮仅泛泛询问了“其他感冒或呼吸道感染的经历”。",
+        "reason": "医生未针对1月份的支原体肺炎病史进行针对性复查情况询问。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R009",
+        "category": "检查与就医信息",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "整段对话未提及血常规或CRP等实验室检查结果。",
+        "reason": "医生未询问任何具体的检查数值。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "特殊人群因素",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮询问“小宝的精神状态、食欲和活动量有没有明显的变化”。",
+        "reason": "医生覆盖了精神状态和食欲的询问，虽然未明确提及睡眠，但已基本完成评估。",
+        "confidence": 0.95
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮询问咳嗽表现、频率和力度，第3轮询问持续时间。",
+        "reason": "医生对主诉的诱因、性质、时长进行了清晰的采集。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第1、8、9轮询问了痰液、加重与缓解因素（运动、休息、环境）。",
+        "reason": "医生详细询问了症状的演变规律及诱发因素。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "第2、6轮询问了呼吸困难、呼吸增快、喘息等表现。",
+        "reason": "医生对儿科呼吸系统疾病的重症风险进行了有效排查。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "第5轮询问了哮喘病史，第10轮询问了皮肤皮疹（排除过敏或川崎病等）。",
+        "reason": "有鉴别意识，但未覆盖过敏性鼻炎、湿疹及家族史等重要维度。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 1,
+        "evidence": "第5轮询问了既往呼吸道感染史。",
+        "reason": "询问了既往史，但缺乏对近期特定肺炎病史的深度挖掘。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 0,
+        "evidence": "对话中完全没有涉及用药史和过敏史的询问。",
+        "reason": "严重遗漏，尤其是对于需要调整治疗方案的患儿。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 0,
+        "evidence": "未询问接触史或生活环境。",
+        "reason": "未覆盖流行病学相关信息。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 0,
+        "evidence": "未询问任何实验室或影像学检查结果。",
+        "reason": "完全未采集客观检查证据。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 4,
+      "evidence": "医生在10轮对话中保持了非常细致的询问风格，如询问咳嗽的具体频率（第1轮）、加重缓解的具体场景（第9轮）。",
+      "reason": "医生的问诊风格非常系统且注重细节，这很好地安抚并适配了“症状敏感型”患者希望详细描述病情的心理需求。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者提供了非常具体的细节，如“10分钟一次”、“喉咙有点红”、“早上醒来后频繁”、“运动后加重”。",
+      "reason": "模拟患者完美契合了症状敏感型的设定，对症状的观察极其细致，并能主动提供大量细节信息。"
+    },
+    "major_missed_items": [
+      "未询问患儿体重",
+      "未核实当前抗生素（克拉霉素）的具体用法用量",
+      "未询问既往过敏史（湿疹、鼻炎）及家族史",
+      "未询问实验室检查（血常规、CRP）的具体数值",
+      "未深入追溯1月份肺炎的康复复查情况"
+    ],
+    "strengths": [
+      "对呼吸系统危险信号（呼吸频率、喘息）的排查非常到位",
+      "对症状的诱发与缓解因素询问细致",
+      "问诊逻辑清晰，循序渐进"
+    ],
+    "weaknesses": [
+      "缺乏对用药史和过敏史的关注，这在儿科问诊中是重大缺陷",
+      "未利用好既往病史信息进行深度溯源",
+      "忽略了客观检查数据的采集"
+    ],
+    "judge_confidence": 0.95
+  }
+}

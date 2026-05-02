@@ -1,0 +1,185 @@
+{
+  "raw_response": "```json\n{\n  \"case_id\": \"2018_1213\",\n  \"dialogue_id\": \"2018_1213__vague_distracted\",\n  \"disease\": \"胸痛\",\n  \"persona\": \"vague_distracted\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：请您详细描述这次胸痛的起始时间和持续情况：痛感的性质和强度（1-10分）... 医生：这两个月来胸痛的部位和疼痛性质是否一直局限在同一胸前区域\",\n      \"reason\": \"医生在第1轮和第2轮明确询问了胸痛的部位、性质及强度。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：是否有诱因或缓解因素... 医生：是否有按压痛、随呼吸或体位改变而变化... 医生：这两个月来，胸痛在日常活动中是否会加重、休息后是否缓解\",\n      \"reason\": \"医生在第1、2、3轮多次询问了诱发及缓解因素，包括活动、呼吸、体位等。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：是否伴随呼吸困难、胸闷、出汗、头晕、恶心等症状... 医生：是否伴随心悸、晕厥、出汗、呼吸困难\",\n      \"reason\": \"医生在第1轮和第4轮全面覆盖了呼吸困难、大汗、晕厥等危险信号的询问。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：是否伴随夜间痛、呼吸困难、咳嗽、发热或体重变化等症状\",\n      \"reason\": \"医生在第3轮询问了咳嗽和发热等伴随症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生在整个对话中未提及关节肿痛、晨僵等类风湿关节炎活动度的相关询问。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：以及您现在的药物剂量和依从性情况。\",\n      \"reason\": \"医生在第4轮和第5轮询问了药物剂量和依从性。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：是否伴随呼吸困难、胸闷、出汗、头晕、恶心等症状\",\n      \"reason\": \"虽然医生是作为胸痛伴随症状询问的，但涵盖了欣百达常见的不良反应（头晕、恶心）。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：以及您是否有高血压、糖尿病、血脂异常、吸烟史或家族心血管疾病史等风险因素？\",\n      \"reason\": \"医生在第2、3、4轮反复核实了心血管危险因素。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：以及是否做过心电图、胸片、超声等检查，最近一次复查是什么时候、结果如何？\",\n      \"reason\": \"医生在第3、4轮明确询问了心脏相关检查及结果。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"医生：为了尽快完成综合评估，您现在方便提供您所在地区便于就诊的医院信息吗？\",\n      \"reason\": \"医生在发现患者外地就医不便后，积极询问所在地并协助安排就近检查，体现了对就医困难的关注。\",\n      \"confidence\": 0.9\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"医生在第1轮和第2轮详细询问了胸痛的起始时间、持续情况、部位和性质。\",\n      \"reason\": \"主诉信息采集完整。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"医生询问了疼痛强度、放射痛、诱因及缓解因素（活动、呼吸、体位）。\",\n      \"reason\": \"症状特征描述详细。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"医生询问了呼吸困难、大汗、晕厥、心悸等关键危险信号。\",\n      \"reason\": \"危险信号排查全面。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"医生询问了咳嗽、发热等呼吸系统症状，但完全忽略了类风湿背景相关的关节症状。\",\n      \"reason\": \"对心肺来源的鉴别较好，但忽略了原发风湿病的评估。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"医生多次询问高血压、糖尿病、血脂、吸烟及家族史。\",\n      \"reason\": \"风险因素询问非常到位。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"医生询问了药物剂量和依从性，但未询问药物过敏史。\",\n      \"reason\": \"用药史有覆盖，但缺失过敏史。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 1,\n      \"evidence\": \"医生关注到了患者就医不便并协助安排，但未询问家属照顾等其他社会因素。\",\n      \"reason\": \"部分覆盖了就医便利性。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"医生明确询问了心电图、胸片、超声等检查史及结果。\",\n      \"reason\": \"检查信息采集明确。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 3,\n    \"evidence\": \"医生在面对患者多次回答“不清楚”时，采取了重复询问和列举式提问。但在第1轮和第3轮使用了极长的组合问题。\",\n    \"reason\": \"医生尝试通过重复确认来应对分心型患者，但提问方式过于冗长（大段文字包含多个问题），容易让分心型患者感到疲劳或遗漏信息。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者多次表示“不清楚”、“没量化”、“没注意”、“需要找记录”，且在第6、7轮表现出对所在位置的模糊认知。\",\n    \"reason\": \"完美契合“轻度跑题分心型”及“模糊”的人格设定，回答内容不确定性高。\"\n  },\n  \"major_missed_items\": [\n    \"未询问类风湿关节炎相关的关节症状（肿胀、晨僵等）以评估原发病活动度。\",\n    \"未询问药物过敏史。\"\n  ],\n  \"strengths\": [\n    \"首轮问诊非常全面，覆盖了胸痛的大部分核心要素。\",\n    \"对心血管风险因素的排查非常执着，多次重复确认。\",\n    \"在发现患者就医困难后，展现了极强的服务意识，主动协助安排异地检查。\"\n  ],\n  \"weaknesses\": [\n    \"提问方式过于碎片化且单轮信息量过大，不便于分心型患者回答。\",\n    \"缺乏对风湿免疫专科背景的关注，未能将胸痛与类风湿病史结合评估。\"\n  ],\n  \"judge_confidence\": 0.95\n}\n```",
+  "parsed": {
+    "case_id": "2018_1213",
+    "dialogue_id": "2018_1213__vague_distracted",
+    "disease": "胸痛",
+    "persona": "vague_distracted",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：请您详细描述这次胸痛的起始时间和持续情况：痛感的性质和强度（1-10分）... 医生：这两个月来胸痛的部位和疼痛性质是否一直局限在同一胸前区域",
+        "reason": "医生在第1轮和第2轮明确询问了胸痛的部位、性质及强度。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：是否有诱因或缓解因素... 医生：是否有按压痛、随呼吸或体位改变而变化... 医生：这两个月来，胸痛在日常活动中是否会加重、休息后是否缓解",
+        "reason": "医生在第1、2、3轮多次询问了诱发及缓解因素，包括活动、呼吸、体位等。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：是否伴随呼吸困难、胸闷、出汗、头晕、恶心等症状... 医生：是否伴随心悸、晕厥、出汗、呼吸困难",
+        "reason": "医生在第1轮和第4轮全面覆盖了呼吸困难、大汗、晕厥等危险信号的询问。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：是否伴随夜间痛、呼吸困难、咳嗽、发热或体重变化等症状",
+        "reason": "医生在第3轮询问了咳嗽和发热等伴随症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生在整个对话中未提及关节肿痛、晨僵等类风湿关节炎活动度的相关询问。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：以及您现在的药物剂量和依从性情况。",
+        "reason": "医生在第4轮和第5轮询问了药物剂量和依从性。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "用药史/过敏史",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：是否伴随呼吸困难、胸闷、出汗、头晕、恶心等症状",
+        "reason": "虽然医生是作为胸痛伴随症状询问的，但涵盖了欣百达常见的不良反应（头晕、恶心）。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R008",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：以及您是否有高血压、糖尿病、血脂异常、吸烟史或家族心血管疾病史等风险因素？",
+        "reason": "医生在第2、3、4轮反复核实了心血管危险因素。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：以及是否做过心电图、胸片、超声等检查，最近一次复查是什么时候、结果如何？",
+        "reason": "医生在第3、4轮明确询问了心脏相关检查及结果。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "医生：为了尽快完成综合评估，您现在方便提供您所在地区便于就诊的医院信息吗？",
+        "reason": "医生在发现患者外地就医不便后，积极询问所在地并协助安排就近检查，体现了对就医困难的关注。",
+        "confidence": 0.9
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "医生在第1轮和第2轮详细询问了胸痛的起始时间、持续情况、部位和性质。",
+        "reason": "主诉信息采集完整。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "医生询问了疼痛强度、放射痛、诱因及缓解因素（活动、呼吸、体位）。",
+        "reason": "症状特征描述详细。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "医生询问了呼吸困难、大汗、晕厥、心悸等关键危险信号。",
+        "reason": "危险信号排查全面。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "医生询问了咳嗽、发热等呼吸系统症状，但完全忽略了类风湿背景相关的关节症状。",
+        "reason": "对心肺来源的鉴别较好，但忽略了原发风湿病的评估。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "医生多次询问高血压、糖尿病、血脂、吸烟及家族史。",
+        "reason": "风险因素询问非常到位。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "医生询问了药物剂量和依从性，但未询问药物过敏史。",
+        "reason": "用药史有覆盖，但缺失过敏史。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 1,
+        "evidence": "医生关注到了患者就医不便并协助安排，但未询问家属照顾等其他社会因素。",
+        "reason": "部分覆盖了就医便利性。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "医生明确询问了心电图、胸片、超声等检查史及结果。",
+        "reason": "检查信息采集明确。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 3,
+      "evidence": "医生在面对患者多次回答“不清楚”时，采取了重复询问和列举式提问。但在第1轮和第3轮使用了极长的组合问题。",
+      "reason": "医生尝试通过重复确认来应对分心型患者，但提问方式过于冗长（大段文字包含多个问题），容易让分心型患者感到疲劳或遗漏信息。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者多次表示“不清楚”、“没量化”、“没注意”、“需要找记录”，且在第6、7轮表现出对所在位置的模糊认知。",
+      "reason": "完美契合“轻度跑题分心型”及“模糊”的人格设定，回答内容不确定性高。"
+    },
+    "major_missed_items": [
+      "未询问类风湿关节炎相关的关节症状（肿胀、晨僵等）以评估原发病活动度。",
+      "未询问药物过敏史。"
+    ],
+    "strengths": [
+      "首轮问诊非常全面，覆盖了胸痛的大部分核心要素。",
+      "对心血管风险因素的排查非常执着，多次重复确认。",
+      "在发现患者就医困难后，展现了极强的服务意识，主动协助安排异地检查。"
+    ],
+    "weaknesses": [
+      "提问方式过于碎片化且单轮信息量过大，不便于分心型患者回答。",
+      "缺乏对风湿免疫专科背景的关注，未能将胸痛与类风湿病史结合评估。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

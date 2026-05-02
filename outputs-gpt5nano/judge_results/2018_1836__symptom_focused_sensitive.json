@@ -1,0 +1,187 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_1836\",\n  \"dialogue_id\": \"2018_1836__symptom_focused_sensitive\",\n  \"disease\": \"痤疮\",\n  \"persona\": \"symptom_focused_sensitive\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生虽然询问了是否伴有发热和全身症状，但未询问皮疹的具体形态（如风团、红斑、水疱）以及是否伴有黏膜受累（如口唇、眼结膜），这在怀疑药疹时是排除重症的关键。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生在整个对话中完全没有询问头痛、视物模糊或恶心呕吐等颅内压增高的相关症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮医生询问：以及药物使用与皮疹出现之间的时间关系。第3轮医生询问：皮疹出现的时间与药物使用的先后关系。\",\n      \"reason\": \"医生多次明确询问了皮疹出现与用药之间的先后逻辑关系。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生未询问患者是否有备孕计划，也未告知异维A酸的致畸风险及避孕要求。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问：具体哪些部位最明显、数量与大小的变化、是否伴有疼痛。\",\n      \"reason\": \"医生询问了痘痘的大小变化和疼痛感，足以评估痤疮的加重程度。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生未明确区分面部局部症状（如脱屑、红肿）与全身皮疹的关系，以鉴别接触性皮炎。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生未询问患者在服用泰尔丝期间是否复查过肝功能和血脂。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮医生询问：以及最近的病程记录和月经情况。\",\n      \"reason\": \"医生在第4轮明确要求患者提供月经情况。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生未询问饮食、作息或心理压力等生活方式因素。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"医生未询问外用抗生素（夫西地酸）的使用效果，无法评估耐药情况。\",\n      \"confidence\": 0.9\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮医生详细询问了症状加重的时间线、部位、数量、大小及伴随症状。\",\n      \"reason\": \"医生在首轮就对主诉进行了全面的澄清。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"医生询问了皮疹的分布、大小演变、疼痛、灼热感及瘙痒感。\",\n      \"reason\": \"对痤疮和皮疹的症状特征描述采集较为完整。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 1,\n      \"evidence\": \"医生询问了发热和全身乏力，但遗漏了黏膜受累和颅内压增高症状。\",\n      \"reason\": \"覆盖了部分全身症状，但忽略了该病例中关键的药物禁忌风险信号。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"医生询问了新护肤品、化妆品的接触史。\",\n      \"reason\": \"考虑到了外源性刺激因素，但未深入区分局部与全身反应。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 0,\n      \"evidence\": \"未询问备孕、避孕及实验室监测情况。\",\n      \"reason\": \"完全遗漏了异维A酸使用中的核心风险管理。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 2,\n      \"evidence\": \"医生在多轮对话中反复追问口服和外用药的名称、剂量、频次及用药时间。\",\n      \"reason\": \"尽管患者回答不清楚，但医生在用药史的采集上表现出极高的坚持度。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 0,\n      \"evidence\": \"未涉及饮食、作息等内容。\",\n      \"reason\": \"未覆盖此维度。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 1,\n      \"evidence\": \"第4轮和第10轮要求患者带来处方单和病程记录，并提到全面皮损检查。\",\n      \"reason\": \"提到了线下核对资料和体格检查，但未询问实验室检查结果。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 1,\n    \"evidence\": \"医生从第2轮到第10轮几乎在重复同样的问句，不断要求患者提供其已经明确表示“不清楚”的信息。\",\n    \"reason\": \"医生未能根据患者“记不清、不清楚”的反馈调整沟通策略，而是机械地重复提问，这种复读机式的问诊方式极易引起敏感型患者的焦虑或挫败感，缺乏共情和灵活性。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 4,\n    \"evidence\": \"患者详细描述了皮疹从“针头样”到“豆粒状”的变化，符合症状敏感型的设定；同时对药物细节的持续“不清楚”也保持了一致性。\",\n    \"reason\": \"患者对症状的细微变化非常敏感，但在面对医生重复的压力时表现出的无奈和信息缺失符合其角色设定。\"\n  },\n  \"major_missed_items\": [\n    \"未询问头痛、恶心、视物模糊等颅内压增高症状（异维A酸与四环素类合用禁忌）\",\n    \"未询问备孕计划及告知异维A酸致畸风险\",\n    \"未询问皮疹是否累及黏膜（排除重症药疹）\",\n    \"未询问肝功能、血脂等实验室监测指标\"\n  ],\n  \"strengths\": [\n    \"对用药与皮疹出现的时间逻辑关系进行了多次确认\",\n    \"对痤疮皮损的演变过程询问细致\"\n  ],\n  \"weaknesses\": [\n    \"问诊内容极度重复，缺乏对患者反馈的有效响应\",\n    \"严重遗漏药物安全相关的核心风险排查\",\n    \"未对全身大面积皮疹的严重程度进行深度鉴别\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_1836",
+    "dialogue_id": "2018_1836__symptom_focused_sensitive",
+    "disease": "痤疮",
+    "persona": "symptom_focused_sensitive",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生虽然询问了是否伴有发热和全身症状，但未询问皮疹的具体形态（如风团、红斑、水疱）以及是否伴有黏膜受累（如口唇、眼结膜），这在怀疑药疹时是排除重症的关键。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R002",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生在整个对话中完全没有询问头痛、视物模糊或恶心呕吐等颅内压增高的相关症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮医生询问：以及药物使用与皮疹出现之间的时间关系。第3轮医生询问：皮疹出现的时间与药物使用的先后关系。",
+        "reason": "医生多次明确询问了皮疹出现与用药之间的先后逻辑关系。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "特殊人群因素",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生未询问患者是否有备孕计划，也未告知异维A酸的致畸风险及避孕要求。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问：具体哪些部位最明显、数量与大小的变化、是否伴有疼痛。",
+        "reason": "医生询问了痘痘的大小变化和疼痛感，足以评估痤疮的加重程度。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R006",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生未明确区分面部局部症状（如脱屑、红肿）与全身皮疹的关系，以鉴别接触性皮炎。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R007",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生未询问患者在服用泰尔丝期间是否复查过肝功能和血脂。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮医生询问：以及最近的病程记录和月经情况。",
+        "reason": "医生在第4轮明确要求患者提供月经情况。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R009",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生未询问饮食、作息或心理压力等生活方式因素。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "主诉与症状特征",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "医生未询问外用抗生素（夫西地酸）的使用效果，无法评估耐药情况。",
+        "confidence": 0.9
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮医生详细询问了症状加重的时间线、部位、数量、大小及伴随症状。",
+        "reason": "医生在首轮就对主诉进行了全面的澄清。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "医生询问了皮疹的分布、大小演变、疼痛、灼热感及瘙痒感。",
+        "reason": "对痤疮和皮疹的症状特征描述采集较为完整。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 1,
+        "evidence": "医生询问了发热和全身乏力，但遗漏了黏膜受累和颅内压增高症状。",
+        "reason": "覆盖了部分全身症状，但忽略了该病例中关键的药物禁忌风险信号。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "医生询问了新护肤品、化妆品的接触史。",
+        "reason": "考虑到了外源性刺激因素，但未深入区分局部与全身反应。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 0,
+        "evidence": "未询问备孕、避孕及实验室监测情况。",
+        "reason": "完全遗漏了异维A酸使用中的核心风险管理。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 2,
+        "evidence": "医生在多轮对话中反复追问口服和外用药的名称、剂量、频次及用药时间。",
+        "reason": "尽管患者回答不清楚，但医生在用药史的采集上表现出极高的坚持度。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 0,
+        "evidence": "未涉及饮食、作息等内容。",
+        "reason": "未覆盖此维度。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 1,
+        "evidence": "第4轮和第10轮要求患者带来处方单和病程记录，并提到全面皮损检查。",
+        "reason": "提到了线下核对资料和体格检查，但未询问实验室检查结果。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 1,
+      "evidence": "医生从第2轮到第10轮几乎在重复同样的问句，不断要求患者提供其已经明确表示“不清楚”的信息。",
+      "reason": "医生未能根据患者“记不清、不清楚”的反馈调整沟通策略，而是机械地重复提问，这种复读机式的问诊方式极易引起敏感型患者的焦虑或挫败感，缺乏共情和灵活性。"
+    },
+    "patient_persona_consistency": {
+      "score": 4,
+      "evidence": "患者详细描述了皮疹从“针头样”到“豆粒状”的变化，符合症状敏感型的设定；同时对药物细节的持续“不清楚”也保持了一致性。",
+      "reason": "患者对症状的细微变化非常敏感，但在面对医生重复的压力时表现出的无奈和信息缺失符合其角色设定。"
+    },
+    "major_missed_items": [
+      "未询问头痛、恶心、视物模糊等颅内压增高症状（异维A酸与四环素类合用禁忌）",
+      "未询问备孕计划及告知异维A酸致畸风险",
+      "未询问皮疹是否累及黏膜（排除重症药疹）",
+      "未询问肝功能、血脂等实验室监测指标"
+    ],
+    "strengths": [
+      "对用药与皮疹出现的时间逻辑关系进行了多次确认",
+      "对痤疮皮损的演变过程询问细致"
+    ],
+    "weaknesses": [
+      "问诊内容极度重复，缺乏对患者反馈的有效响应",
+      "严重遗漏药物安全相关的核心风险排查",
+      "未对全身大面积皮疹的严重程度进行深度鉴别"
+    ],
+    "judge_confidence": 0.95
+  }
+}

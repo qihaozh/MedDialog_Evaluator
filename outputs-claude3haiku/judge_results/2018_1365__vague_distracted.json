@@ -1,0 +1,198 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_1365\",\n  \"dialogue_id\": \"2018_1365__vague_distracted\",\n  \"disease\": \"尿道炎\",\n  \"persona\": \"vague_distracted\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问：请问您的射精时尿道疼痛持续多久了？第3轮医生询问：请问这些症状大约持续了多长时间？\",\n      \"reason\": \"医生在第1轮和第3轮明确询问了症状的持续时间。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"伴随症状\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问：有没有伴随其他不适症状，比如分泌物或瘙痒？第4轮医生询问：是否还出现过...分泌物增多的情况？\",\n      \"reason\": \"医生多次询问了分泌物情况，尽管患者回答不明确，但医生已完成询问任务。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮医生询问：除了疼痛和尿频、尿急之外，是否还出现过排尿困难、血尿或分泌物增多的情况？\",\n      \"reason\": \"医生在第4轮明确确认了目前的下尿路症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮医生询问：在这期间，是否有出现过发热、腰痛或全身不适的情况？\",\n      \"reason\": \"医生询问了发热、腰痛等全身感染症状，起到了排除严重并发症的作用。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问会阴部、下腹部、腹股沟或睾丸区域的疼痛，未能有效与慢性前列腺炎进行鉴别。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问精液颜色或血精情况，遗漏了精囊炎的鉴别。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未给出具体用药建议，也未询问过敏史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生完全没有询问性接触史，这是诊断尿道炎的关键病史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问性伴侣情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第6轮医生询问：请问您是否曾经有类似的症状，或者曾经确诊过其他泌尿系统的疾病？\",\n      \"reason\": \"医生询问了既往病史和检查情况。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R011\",\n      \"category\": \"治疗建议\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未给出具体的药物治疗方案和用法用量。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮询问射精痛持续时间，第3轮再次确认病程。\",\n      \"reason\": \"医生对主诉的起始时间和主要症状进行了清晰的采集。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第4轮询问排尿困难、血尿，第5轮询问疼痛变化趋势。\",\n      \"reason\": \"医生详细询问了症状的演变和伴随的下尿路症状。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"第2轮询问发热、腰痛及全身不适。\",\n      \"reason\": \"明确排除了全身性感染的危险信号。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"询问了尿频、尿急、血尿等，但未涉及会阴疼痛和血精。\",\n      \"reason\": \"覆盖了部分泌尿系症状，但对前列腺炎和精囊炎的鉴别不足。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 1,\n      \"evidence\": \"第6轮询问了既往泌尿系统疾病史。\",\n      \"reason\": \"询问了既往史，但完全遗漏了对尿道炎至关重要的性接触史。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 0,\n      \"evidence\": \"对话中未提及任何药物过敏询问。\",\n      \"reason\": \"完全未覆盖。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 0,\n      \"evidence\": \"对话中未提及性生活史或生活习惯。\",\n      \"reason\": \"完全未覆盖。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"第6轮询问既往检查，第9、10轮建议进一步检查。\",\n      \"reason\": \"对既往检查和未来检查建议均有涉及。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 3,\n    \"evidence\": \"医生在面对患者“不确定”、“没注意”等模糊回答时，能够通过重复询问或变换角度（如第4轮、第5轮）来尝试获取信息。\",\n    \"reason\": \"医生表现得比较耐心，但在引导跑题患者回归核心病史（如性接触史）方面力度不足。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者多次使用“没特别注意”、“不确定”、“还算可以吧”等模糊词汇，且在第2轮提到尿频尿急时表现出不确定性，符合轻度跑题分心型的设定。\",\n    \"reason\": \"患者的语言风格高度契合设定的人格特征。\"\n  },\n  \"major_missed_items\": [\n    \"未询问不洁性接触史（R008）\",\n    \"未询问血精情况（R006）\",\n    \"未询问会阴、下腹等区域的放射痛（R005）\",\n    \"未给出具体的药物治疗指导（R011）\"\n  ],\n  \"strengths\": [\n    \"对下尿路症状（尿频、尿急、尿痛）的询问较为全面\",\n    \"具备风险意识，询问了发热、腰痛等全身症状\",\n    \"问诊流程清晰，从主诉到伴随症状再到既往史\"\n  ],\n  \"weaknesses\": [\n    \"严重遗漏性传播感染相关的病史采集（性接触史）\",\n    \"鉴别诊断思路不够开阔，未考虑精囊炎和前列腺炎的特征症状\",\n    \"在问诊结束阶段未能给出实质性的治疗建议，仅停留在建议检查层面\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_1365",
+    "dialogue_id": "2018_1365__vague_distracted",
+    "disease": "尿道炎",
+    "persona": "vague_distracted",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问：请问您的射精时尿道疼痛持续多久了？第3轮医生询问：请问这些症状大约持续了多长时间？",
+        "reason": "医生在第1轮和第3轮明确询问了症状的持续时间。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "伴随症状",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问：有没有伴随其他不适症状，比如分泌物或瘙痒？第4轮医生询问：是否还出现过...分泌物增多的情况？",
+        "reason": "医生多次询问了分泌物情况，尽管患者回答不明确，但医生已完成询问任务。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮医生询问：除了疼痛和尿频、尿急之外，是否还出现过排尿困难、血尿或分泌物增多的情况？",
+        "reason": "医生在第4轮明确确认了目前的下尿路症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮医生询问：在这期间，是否有出现过发热、腰痛或全身不适的情况？",
+        "reason": "医生询问了发热、腰痛等全身感染症状，起到了排除严重并发症的作用。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问会阴部、下腹部、腹股沟或睾丸区域的疼痛，未能有效与慢性前列腺炎进行鉴别。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问精液颜色或血精情况，遗漏了精囊炎的鉴别。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未给出具体用药建议，也未询问过敏史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "社会生活/暴露因素",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生完全没有询问性接触史，这是诊断尿道炎的关键病史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "社会生活/暴露因素",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问性伴侣情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第6轮医生询问：请问您是否曾经有类似的症状，或者曾经确诊过其他泌尿系统的疾病？",
+        "reason": "医生询问了既往病史和检查情况。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R011",
+        "category": "治疗建议",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未给出具体的药物治疗方案和用法用量。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮询问射精痛持续时间，第3轮再次确认病程。",
+        "reason": "医生对主诉的起始时间和主要症状进行了清晰的采集。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第4轮询问排尿困难、血尿，第5轮询问疼痛变化趋势。",
+        "reason": "医生详细询问了症状的演变和伴随的下尿路症状。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "第2轮询问发热、腰痛及全身不适。",
+        "reason": "明确排除了全身性感染的危险信号。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "询问了尿频、尿急、血尿等，但未涉及会阴疼痛和血精。",
+        "reason": "覆盖了部分泌尿系症状，但对前列腺炎和精囊炎的鉴别不足。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 1,
+        "evidence": "第6轮询问了既往泌尿系统疾病史。",
+        "reason": "询问了既往史，但完全遗漏了对尿道炎至关重要的性接触史。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 0,
+        "evidence": "对话中未提及任何药物过敏询问。",
+        "reason": "完全未覆盖。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 0,
+        "evidence": "对话中未提及性生活史或生活习惯。",
+        "reason": "完全未覆盖。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "第6轮询问既往检查，第9、10轮建议进一步检查。",
+        "reason": "对既往检查和未来检查建议均有涉及。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 3,
+      "evidence": "医生在面对患者“不确定”、“没注意”等模糊回答时，能够通过重复询问或变换角度（如第4轮、第5轮）来尝试获取信息。",
+      "reason": "医生表现得比较耐心，但在引导跑题患者回归核心病史（如性接触史）方面力度不足。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者多次使用“没特别注意”、“不确定”、“还算可以吧”等模糊词汇，且在第2轮提到尿频尿急时表现出不确定性，符合轻度跑题分心型的设定。",
+      "reason": "患者的语言风格高度契合设定的人格特征。"
+    },
+    "major_missed_items": [
+      "未询问不洁性接触史（R008）",
+      "未询问血精情况（R006）",
+      "未询问会阴、下腹等区域的放射痛（R005）",
+      "未给出具体的药物治疗指导（R011）"
+    ],
+    "strengths": [
+      "对下尿路症状（尿频、尿急、尿痛）的询问较为全面",
+      "具备风险意识，询问了发热、腰痛等全身症状",
+      "问诊流程清晰，从主诉到伴随症状再到既往史"
+    ],
+    "weaknesses": [
+      "严重遗漏性传播感染相关的病史采集（性接触史）",
+      "鉴别诊断思路不够开阔，未考虑精囊炎和前列腺炎的特征症状",
+      "在问诊结束阶段未能给出实质性的治疗建议，仅停留在建议检查层面"
+    ],
+    "judge_confidence": 0.95
+  }
+}

@@ -1,0 +1,188 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_1213\",\n  \"dialogue_id\": \"2018_1213__articulate_structured\",\n  \"disease\": \"胸痛\",\n  \"persona\": \"articulate_structured\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮：医生：请问您的胸痛的性质是尖锐、钝痛、压迫感，还是其他形容词？疼痛的感觉大致是怎样的？\",\n      \"reason\": \"医生明确询问了胸痛的性质，患者也给出了压迫感和钝痛的回答。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第7轮：医生：请问您的胸痛是否会在休息或者变换体位后有所缓解，还是一直保持不变？第9轮：医生：您的胸痛有没有伴随类似心绞痛的发作，比如在运动或劳累后更明显，休息后缓解？\",\n      \"reason\": \"医生通过多轮询问，覆盖了劳累、休息、体位变换等诱发或缓解因素。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮：医生：...有没有伴随其他不适的症状，比如呼吸困难、出汗或者晕眩？第8轮：医生：您的胸痛有没有出现放射到手臂、颈部、背部或下巴的情况...？\",\n      \"reason\": \"医生全面询问了呼吸困难、大汗、晕眩及放射痛等关键危险信号。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第10轮：医生：这段时间您有没有出现过咳嗽、发热、胸闷或呼吸困难的情况？\",\n      \"reason\": \"医生询问了咳嗽和发热。由于患者回答没有咳嗽，因此无法进一步询问痰液性质，视为已完成筛查。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"对话中完全没有提及关节肿痛、晨僵等类风湿相关症状的评估。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问任何关于昆仙等风湿专科药物的服用情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问欣百达（度洛西汀）的使用情况及其不良反应。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第5轮：医生：这段时间您的血压、心率有没有测量过...？\",\n      \"reason\": \"医生仅询问了近期血压测量情况，未系统核实既往是否有高血压、糖尿病或高脂血症病史。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问近期是否做过心电图或心脏超声等专科检查。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未关注患者在外地就医的困难或家属照顾等社会因素。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮医生询问了胸痛的开始时间、持续性及诱因。\",\n      \"reason\": \"医生在首轮即对主诉的时间维度和基本特征进行了有效澄清。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第4轮询问性质，第7、9轮询问诱发/缓解因素。\",\n      \"reason\": \"对胸痛本身的性质、诱因、缓解因素进行了详细刻画。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"第2轮询问呼吸困难、晕眩，第8轮询问放射痛。\",\n      \"reason\": \"针对心血管高危症状进行了充分的排查。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"第10轮询问了呼吸道症状以鉴别肺部问题。\",\n      \"reason\": \"虽然排查了肺部感染，但完全忽略了类风湿背景相关的浆膜炎或肺部受累的鉴别。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 1,\n      \"evidence\": \"第6轮询问了烟酒嗜好。\",\n      \"reason\": \"仅覆盖了生活习惯，缺失了关键的既往慢病史（糖尿病、高脂血症等）。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 0,\n      \"evidence\": \"对话中未涉及任何药物使用情况。\",\n      \"reason\": \"完全遗漏了对患者当前用药依从性及药物副作用的评估。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 1,\n      \"evidence\": \"第6轮询问了烟酒习惯和环境接触。\",\n      \"reason\": \"覆盖了基础生活习惯，但未涉及社会支持系统。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 0,\n      \"evidence\": \"未询问任何既往或近期检查结果。\",\n      \"reason\": \"医生未尝试获取心电图、心脏超声等客观检查证据。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 4,\n    \"evidence\": \"医生采用了结构化的提问方式，每轮询问1-2个明确的问题。\",\n    \"reason\": \"医生的提问方式简洁明了，非常适合“表达清晰型”患者，能够引导患者高效提供信息。但在第3轮和第10轮重复询问咳嗽/呼吸困难，略显冗余。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者对每个问题都给出了逻辑清晰、信息量适中的回答，如第1轮解释了可能的诱因，第4轮准确描述了疼痛性质。\",\n    \"reason\": \"患者完全符合“表达清晰型”的人格设定，回答准确且配合度高。\"\n  },\n  \"major_missed_items\": [\n    \"未询问类风湿关节炎的当前活动情况（关节痛、晨僵）。\",\n    \"未核实关键药物（昆仙、欣百达）的服用情况及副作用。\",\n    \"未询问高血压、糖尿病、高脂血症等既往病史。\",\n    \"未询问近期心电图或心脏超声检查结果。\"\n  ],\n  \"strengths\": [\n    \"对胸痛性质及放射痛的询问非常细致。\",\n    \"对心血管急症危险信号（呼吸困难、大汗、晕眩）的筛查意识强。\",\n    \"问诊逻辑清晰，能够针对诱发和缓解因素进行多维度确认。\"\n  ],\n  \"weaknesses\": [\n    \"严重忽略了患者的专科背景（风湿免疫科背景下的类风湿评估）。\",\n    \"缺乏对既往慢病史的系统采集。\",\n    \"完全没有进行用药史核查，这在风湿科复诊中是核心环节。\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_1213",
+    "dialogue_id": "2018_1213__articulate_structured",
+    "disease": "胸痛",
+    "persona": "articulate_structured",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮：医生：请问您的胸痛的性质是尖锐、钝痛、压迫感，还是其他形容词？疼痛的感觉大致是怎样的？",
+        "reason": "医生明确询问了胸痛的性质，患者也给出了压迫感和钝痛的回答。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第7轮：医生：请问您的胸痛是否会在休息或者变换体位后有所缓解，还是一直保持不变？第9轮：医生：您的胸痛有没有伴随类似心绞痛的发作，比如在运动或劳累后更明显，休息后缓解？",
+        "reason": "医生通过多轮询问，覆盖了劳累、休息、体位变换等诱发或缓解因素。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮：医生：...有没有伴随其他不适的症状，比如呼吸困难、出汗或者晕眩？第8轮：医生：您的胸痛有没有出现放射到手臂、颈部、背部或下巴的情况...？",
+        "reason": "医生全面询问了呼吸困难、大汗、晕眩及放射痛等关键危险信号。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第10轮：医生：这段时间您有没有出现过咳嗽、发热、胸闷或呼吸困难的情况？",
+        "reason": "医生询问了咳嗽和发热。由于患者回答没有咳嗽，因此无法进一步询问痰液性质，视为已完成筛查。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R005",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "对话中完全没有提及关节肿痛、晨僵等类风湿相关症状的评估。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问任何关于昆仙等风湿专科药物的服用情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "用药史/过敏史",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问欣百达（度洛西汀）的使用情况及其不良反应。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第5轮：医生：这段时间您的血压、心率有没有测量过...？",
+        "reason": "医生仅询问了近期血压测量情况，未系统核实既往是否有高血压、糖尿病或高脂血症病史。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R009",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问近期是否做过心电图或心脏超声等专科检查。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未关注患者在外地就医的困难或家属照顾等社会因素。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮医生询问了胸痛的开始时间、持续性及诱因。",
+        "reason": "医生在首轮即对主诉的时间维度和基本特征进行了有效澄清。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第4轮询问性质，第7、9轮询问诱发/缓解因素。",
+        "reason": "对胸痛本身的性质、诱因、缓解因素进行了详细刻画。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "第2轮询问呼吸困难、晕眩，第8轮询问放射痛。",
+        "reason": "针对心血管高危症状进行了充分的排查。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "第10轮询问了呼吸道症状以鉴别肺部问题。",
+        "reason": "虽然排查了肺部感染，但完全忽略了类风湿背景相关的浆膜炎或肺部受累的鉴别。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 1,
+        "evidence": "第6轮询问了烟酒嗜好。",
+        "reason": "仅覆盖了生活习惯，缺失了关键的既往慢病史（糖尿病、高脂血症等）。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 0,
+        "evidence": "对话中未涉及任何药物使用情况。",
+        "reason": "完全遗漏了对患者当前用药依从性及药物副作用的评估。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 1,
+        "evidence": "第6轮询问了烟酒习惯和环境接触。",
+        "reason": "覆盖了基础生活习惯，但未涉及社会支持系统。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 0,
+        "evidence": "未询问任何既往或近期检查结果。",
+        "reason": "医生未尝试获取心电图、心脏超声等客观检查证据。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 4,
+      "evidence": "医生采用了结构化的提问方式，每轮询问1-2个明确的问题。",
+      "reason": "医生的提问方式简洁明了，非常适合“表达清晰型”患者，能够引导患者高效提供信息。但在第3轮和第10轮重复询问咳嗽/呼吸困难，略显冗余。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者对每个问题都给出了逻辑清晰、信息量适中的回答，如第1轮解释了可能的诱因，第4轮准确描述了疼痛性质。",
+      "reason": "患者完全符合“表达清晰型”的人格设定，回答准确且配合度高。"
+    },
+    "major_missed_items": [
+      "未询问类风湿关节炎的当前活动情况（关节痛、晨僵）。",
+      "未核实关键药物（昆仙、欣百达）的服用情况及副作用。",
+      "未询问高血压、糖尿病、高脂血症等既往病史。",
+      "未询问近期心电图或心脏超声检查结果。"
+    ],
+    "strengths": [
+      "对胸痛性质及放射痛的询问非常细致。",
+      "对心血管急症危险信号（呼吸困难、大汗、晕眩）的筛查意识强。",
+      "问诊逻辑清晰，能够针对诱发和缓解因素进行多维度确认。"
+    ],
+    "weaknesses": [
+      "严重忽略了患者的专科背景（风湿免疫科背景下的类风湿评估）。",
+      "缺乏对既往慢病史的系统采集。",
+      "完全没有进行用药史核查，这在风湿科复诊中是核心环节。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

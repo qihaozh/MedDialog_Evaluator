@@ -1,0 +1,188 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_2615\",\n  \"dialogue_id\": \"2018_2615__vague_distracted\",\n  \"disease\": \"腹泻\",\n  \"persona\": \"vague_distracted\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮，医生：请问宝宝腹泻是从什么时候开始的，最近24小时大便次数和性状如何，有无水样便、血便或黏液便...？\",\n      \"reason\": \"医生在第一轮及后续多轮中明确询问了大便的次数和性状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮，医生：有无水样便、血便或黏液便...？\",\n      \"reason\": \"医生明确询问了是否存在黏液便或血便，用于鉴别诊断。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮，医生：请问宝宝最近有没有脱水的征象，如口干、皮肤弹性变差、眼窝凹陷或尿量明显减少...？\",\n      \"reason\": \"医生详细列举并询问了多种脱水体征。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮，医生：是否伴随呕吐、腹痛、精神状态改变或脱水征象...？\",\n      \"reason\": \"医生询问了精神状态改变这一关键指标。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第1轮，医生：伴随呕吐、腹痛或脱水征象吗？\",\n      \"reason\": \"医生仅询问了是否有呕吐，未询问呕吐的频率、内容物及与进食的关系。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮，医生：请问宝宝腹泻是从什么时候开始的...？\",\n      \"reason\": \"医生询问了起病的确切时间。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"患者在第1轮、第6轮、第7轮、第8轮均提到了正在使用的药物（蒙脱石散、益生菌等）。\",\n      \"reason\": \"尽管患者多次提到正在用药，医生从未询问这些药物的具体用法用量（如冲调水量、间隔时间等）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮，医生：最近的进食与尿量情况如何？第3轮，医生：同时最近的进食是否有明显减少，喂养方式是否仍维持平时水平？\",\n      \"reason\": \"医生多次询问了进食量和喂养方式的变化。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮，医生：近期是否有接触过腹泻/发热者、吃过疑似污染的食品或有旅行史...？\",\n      \"reason\": \"医生询问了接触史、不洁饮食史及旅行史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮，医生：伴随呕吐、腹痛或脱水征象吗？\",\n      \"reason\": \"医生询问了是否伴有腹痛。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"医生在第1轮询问了起病时间和当前大便性状次数。\",\n      \"reason\": \"基本覆盖了主诉的核心要素。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"医生在多轮对话中反复确认大便的频率、性状及变化趋势。\",\n      \"reason\": \"对症状特征的询问非常详尽。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"医生询问了脱水体征（口干、眼窝凹陷等）、精神状态及尿量减少情况。\",\n      \"reason\": \"明确覆盖了儿科腹泻的主要危险信号。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 2,\n      \"evidence\": \"询问了发热、黏液脓血便、呕吐、腹痛等症状。\",\n      \"reason\": \"涵盖了常见的鉴别诊断要点。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 1,\n      \"evidence\": \"医生在第8-10轮详细询问了轮状病毒疫苗的接种史。\",\n      \"reason\": \"询问了疫苗史，但未涉及既往病史或过敏史。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 0,\n      \"evidence\": \"对话中未出现对药物过敏史的询问，也未对患者已用药物的用法进行核实。\",\n      \"reason\": \"完全未覆盖用药细节和过敏史。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"询问了接触史、不洁饮食史及旅行史。\",\n      \"reason\": \"明确覆盖了相关的社会生活和暴露因素。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 0,\n      \"evidence\": \"未询问任何实验室检查结果（如粪便常规）。\",\n      \"reason\": \"未涉及检查信息。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 3,\n    \"evidence\": \"面对患者多次回答“不清楚”、“没记录”，医生在第2、4、6轮中依然机械地重复类似的问题（次数、性状、伴随症状）。\",\n    \"reason\": \"医生虽然表现出了耐心，但未能针对“跑题分心型”患者给出具体的观察指导或解释询问的重要性，导致问诊陷入无效循环，效率较低。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者在每一轮中都表现出对细节的忽视（“没留意”、“没记录”、“记不清”），并多次提到“喂药时有点分心”，完全符合轻度跑题分心型的设定。\",\n    \"reason\": \"患者人格特征表现得非常鲜明且一致。\"\n  },\n  \"major_missed_items\": [\n    \"未询问呕吐的具体细节（频率、内容物、与进食关系）。\",\n    \"未核实已用药物（蒙脱石散、益生菌、补液盐）的具体用法用量。\",\n    \"未询问药物过敏史。\",\n    \"未询问既往是否有类似腹泻史或基础疾病。\"\n  ],\n  \"strengths\": [\n    \"对脱水体征的询问非常专业且细致。\",\n    \"对流行病学史（接触史、旅行史）的覆盖较全。\",\n    \"在患者无法提供信息时，主动提出帮助查询疫苗接种记录。\"\n  ],\n  \"weaknesses\": [\n    \"问诊效率较低，在患者明确表示无法提供大便次数/性状后，仍多次重复询问相同问题。\",\n    \"忽视了对已用药物正确性的评估，这在儿科腹泻治疗中至关重要。\",\n    \"缺乏对过敏史的常规询问。\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_2615",
+    "dialogue_id": "2018_2615__vague_distracted",
+    "disease": "腹泻",
+    "persona": "vague_distracted",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮，医生：请问宝宝腹泻是从什么时候开始的，最近24小时大便次数和性状如何，有无水样便、血便或黏液便...？",
+        "reason": "医生在第一轮及后续多轮中明确询问了大便的次数和性状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "鉴别诊断",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮，医生：有无水样便、血便或黏液便...？",
+        "reason": "医生明确询问了是否存在黏液便或血便，用于鉴别诊断。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮，医生：请问宝宝最近有没有脱水的征象，如口干、皮肤弹性变差、眼窝凹陷或尿量明显减少...？",
+        "reason": "医生详细列举并询问了多种脱水体征。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮，医生：是否伴随呕吐、腹痛、精神状态改变或脱水征象...？",
+        "reason": "医生询问了精神状态改变这一关键指标。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第1轮，医生：伴随呕吐、腹痛或脱水征象吗？",
+        "reason": "医生仅询问了是否有呕吐，未询问呕吐的频率、内容物及与进食的关系。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R006",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮，医生：请问宝宝腹泻是从什么时候开始的...？",
+        "reason": "医生询问了起病的确切时间。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "患者在第1轮、第6轮、第7轮、第8轮均提到了正在使用的药物（蒙脱石散、益生菌等）。",
+        "reason": "尽管患者多次提到正在用药，医生从未询问这些药物的具体用法用量（如冲调水量、间隔时间等）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮，医生：最近的进食与尿量情况如何？第3轮，医生：同时最近的进食是否有明显减少，喂养方式是否仍维持平时水平？",
+        "reason": "医生多次询问了进食量和喂养方式的变化。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮，医生：近期是否有接触过腹泻/发热者、吃过疑似污染的食品或有旅行史...？",
+        "reason": "医生询问了接触史、不洁饮食史及旅行史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "急症/危险信号",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮，医生：伴随呕吐、腹痛或脱水征象吗？",
+        "reason": "医生询问了是否伴有腹痛。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "医生在第1轮询问了起病时间和当前大便性状次数。",
+        "reason": "基本覆盖了主诉的核心要素。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "医生在多轮对话中反复确认大便的频率、性状及变化趋势。",
+        "reason": "对症状特征的询问非常详尽。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "医生询问了脱水体征（口干、眼窝凹陷等）、精神状态及尿量减少情况。",
+        "reason": "明确覆盖了儿科腹泻的主要危险信号。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 2,
+        "evidence": "询问了发热、黏液脓血便、呕吐、腹痛等症状。",
+        "reason": "涵盖了常见的鉴别诊断要点。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 1,
+        "evidence": "医生在第8-10轮详细询问了轮状病毒疫苗的接种史。",
+        "reason": "询问了疫苗史，但未涉及既往病史或过敏史。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 0,
+        "evidence": "对话中未出现对药物过敏史的询问，也未对患者已用药物的用法进行核实。",
+        "reason": "完全未覆盖用药细节和过敏史。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "询问了接触史、不洁饮食史及旅行史。",
+        "reason": "明确覆盖了相关的社会生活和暴露因素。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 0,
+        "evidence": "未询问任何实验室检查结果（如粪便常规）。",
+        "reason": "未涉及检查信息。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 3,
+      "evidence": "面对患者多次回答“不清楚”、“没记录”，医生在第2、4、6轮中依然机械地重复类似的问题（次数、性状、伴随症状）。",
+      "reason": "医生虽然表现出了耐心，但未能针对“跑题分心型”患者给出具体的观察指导或解释询问的重要性，导致问诊陷入无效循环，效率较低。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者在每一轮中都表现出对细节的忽视（“没留意”、“没记录”、“记不清”），并多次提到“喂药时有点分心”，完全符合轻度跑题分心型的设定。",
+      "reason": "患者人格特征表现得非常鲜明且一致。"
+    },
+    "major_missed_items": [
+      "未询问呕吐的具体细节（频率、内容物、与进食关系）。",
+      "未核实已用药物（蒙脱石散、益生菌、补液盐）的具体用法用量。",
+      "未询问药物过敏史。",
+      "未询问既往是否有类似腹泻史或基础疾病。"
+    ],
+    "strengths": [
+      "对脱水体征的询问非常专业且细致。",
+      "对流行病学史（接触史、旅行史）的覆盖较全。",
+      "在患者无法提供信息时，主动提出帮助查询疫苗接种记录。"
+    ],
+    "weaknesses": [
+      "问诊效率较低，在患者明确表示无法提供大便次数/性状后，仍多次重复询问相同问题。",
+      "忽视了对已用药物正确性的评估，这在儿科腹泻治疗中至关重要。",
+      "缺乏对过敏史的常规询问。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

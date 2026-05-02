@@ -1,0 +1,187 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_2041\",\n  \"dialogue_id\": \"2018_2041__internet_influenced\",\n  \"disease\": \"癫痫\",\n  \"persona\": \"internet_influenced\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮 医生：请问您的女儿最近有出现癫痫发作的情况吗？\",\n      \"reason\": \"医生明确询问了近期是否有发作，患者回答没有。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第8轮 医生：请问她在服药期间，有没有出现过忘记吃药或者药量不规律的情况？\",\n      \"reason\": \"医生询问了服药依从性，但完全遗漏了询问具体的服药剂量（如每日几次，每次多少）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第6轮 医生：她的身高和体重是否在正常范围内，没有明显偏低或偏高的情况？\",\n      \"reason\": \"医生仅询问是否在正常范围，未询问具体的最新体重数值，无法用于精确计算药量。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮 医生：除了没有发作外，近期她的精神状态和行为方面有没有出现异常或变化呢？ 第9轮 医生：您的女儿平时的睡眠情况如何？\",\n      \"reason\": \"医生询问了精神状态、行为变化以及睡眠情况，涵盖了左乙拉西坦常见的神经精神副作用。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮 医生：请问您的女儿最近有出现癫痫发作的情况吗？患者：没有，她这段时间没有发作的情况。\",\n      \"reason\": \"由于患者明确表示近期没有发作，因此不存在单次发作时间过长的情况，该项通过主诉确认已排除。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第10轮 医生：目前，您是否曾经有过癫痫发作的诱因或触发因素的观察，比如疲劳、情绪激动或感染等？\",\n      \"reason\": \"医生询问了感染等诱因，但未询问近期是否因感冒发烧等同时服用其他药物，存在药物相互作用风险评估缺失。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"\",\n      \"reason\": \"对话中完全没有提及脑电图、血常规或肝肾功能等复查情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第9轮 医生：您的女儿平时的睡眠情况如何？第10轮 医生：目前，您是否曾经有过癫痫发作的诱因或触发因素的观察，比如疲劳、情绪激动或感染等？\",\n      \"reason\": \"医生询问了睡眠、疲劳和情绪激动等诱因，基本覆盖了生活方式管理的要求。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮 医生：请问您的女儿最近有出现癫痫发作的情况吗？患者：没有。\",\n      \"reason\": \"由于近期无发作，无需进一步询问发作时的伴随症状（如意识丧失、舌咬伤等）。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第7轮 医生：除了这些之外，您是否注意到她平时的学习或运动方面有任何不同表现或困难呢？\",\n      \"reason\": \"医生询问了学习和运动表现，评估了神经发育和认知功能。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮明确询问近期发作情况。\",\n      \"reason\": \"医生第一时间确认了病情控制的核心指标。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第2、3、4、9轮分别询问了精神、行为、躯体不适、副作用及睡眠。\",\n      \"reason\": \"对伴随症状和药物副作用的排查较为全面。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 1,\n      \"evidence\": \"第10轮询问了感染等诱因。\",\n      \"reason\": \"虽然确认了无发作，但未对家长进行关于“发作时间过长”等急症处理的预防性告知或询问。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"第2轮询问了精神状态和行为异常。\",\n      \"reason\": \"在无发作的情况下，通过询问行为异常进行了一定程度的监测，但深度有限。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 1,\n      \"evidence\": \"第10轮询问了诱因。\",\n      \"reason\": \"询问了诱因，但未涉及既往病史的演变。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"第4轮询问副作用，第8轮询问依从性。\",\n      \"reason\": \"关注了副作用和依从性，但严重缺失了具体剂量和合并用药情况。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"第7轮询问学习运动，第9轮询问睡眠。\",\n      \"reason\": \"对患儿的日常生活和功能评估较好。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 0,\n      \"evidence\": \"无。\",\n      \"reason\": \"完全未提及任何实验室或影像学检查。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 2,\n    \"evidence\": \"医生的问诊方式非常标准、程式化，没有针对“网络信息影响型”患者可能存在的疑虑或过度关注点进行引导或安抚。\",\n    \"reason\": \"医生表现得像是在走流程，虽然专业但缺乏对特定人格特征的识别和应对。对于网络影响型患者，通常需要更多解释或对其获取的信息进行澄清。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 1,\n    \"evidence\": \"患者在所有回答中都非常简短、配合，完全没有表现出“网络信息影响型”应有的特征（如：提到网上看到的副作用、质疑药量、表现出因网络信息导致的焦虑等）。\",\n    \"reason\": \"模拟患者完全没有体现出设定的人格特征，表现得像是一个普通的、非常配合的家长。\"\n  },\n  \"major_missed_items\": [\n    \"具体服药剂量（每日几次，每次多少）\",\n    \"最新准确体重数值\",\n    \"近期是否合并使用其他药物\",\n    \"脑电图及肝肾功能等实验室检查复查情况\"\n  ],\n  \"strengths\": [\n    \"问诊逻辑清晰，覆盖了症状、副作用、依从性、诱因和日常生活功能。\",\n    \"对神经精神副作用（情绪、行为、睡眠）的关注较为细致。\"\n  ],\n  \"weaknesses\": [\n    \"缺乏对定量信息的采集（体重、剂量）。\",\n    \"遗漏了临床随访中至关重要的辅助检查信息。\",\n    \"未询问合并用药情况。\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_2041",
+    "dialogue_id": "2018_2041__internet_influenced",
+    "disease": "癫痫",
+    "persona": "internet_influenced",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮 医生：请问您的女儿最近有出现癫痫发作的情况吗？",
+        "reason": "医生明确询问了近期是否有发作，患者回答没有。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第8轮 医生：请问她在服药期间，有没有出现过忘记吃药或者药量不规律的情况？",
+        "reason": "医生询问了服药依从性，但完全遗漏了询问具体的服药剂量（如每日几次，每次多少）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "特殊人群因素",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第6轮 医生：她的身高和体重是否在正常范围内，没有明显偏低或偏高的情况？",
+        "reason": "医生仅询问是否在正常范围，未询问具体的最新体重数值，无法用于精确计算药量。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮 医生：除了没有发作外，近期她的精神状态和行为方面有没有出现异常或变化呢？ 第9轮 医生：您的女儿平时的睡眠情况如何？",
+        "reason": "医生询问了精神状态、行为变化以及睡眠情况，涵盖了左乙拉西坦常见的神经精神副作用。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮 医生：请问您的女儿最近有出现癫痫发作的情况吗？患者：没有，她这段时间没有发作的情况。",
+        "reason": "由于患者明确表示近期没有发作，因此不存在单次发作时间过长的情况，该项通过主诉确认已排除。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R006",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第10轮 医生：目前，您是否曾经有过癫痫发作的诱因或触发因素的观察，比如疲劳、情绪激动或感染等？",
+        "reason": "医生询问了感染等诱因，但未询问近期是否因感冒发烧等同时服用其他药物，存在药物相互作用风险评估缺失。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R007",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "",
+        "reason": "对话中完全没有提及脑电图、血常规或肝肾功能等复查情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第9轮 医生：您的女儿平时的睡眠情况如何？第10轮 医生：目前，您是否曾经有过癫痫发作的诱因或触发因素的观察，比如疲劳、情绪激动或感染等？",
+        "reason": "医生询问了睡眠、疲劳和情绪激动等诱因，基本覆盖了生活方式管理的要求。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "鉴别诊断",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮 医生：请问您的女儿最近有出现癫痫发作的情况吗？患者：没有。",
+        "reason": "由于近期无发作，无需进一步询问发作时的伴随症状（如意识丧失、舌咬伤等）。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R010",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第7轮 医生：除了这些之外，您是否注意到她平时的学习或运动方面有任何不同表现或困难呢？",
+        "reason": "医生询问了学习和运动表现，评估了神经发育和认知功能。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮明确询问近期发作情况。",
+        "reason": "医生第一时间确认了病情控制的核心指标。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第2、3、4、9轮分别询问了精神、行为、躯体不适、副作用及睡眠。",
+        "reason": "对伴随症状和药物副作用的排查较为全面。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 1,
+        "evidence": "第10轮询问了感染等诱因。",
+        "reason": "虽然确认了无发作，但未对家长进行关于“发作时间过长”等急症处理的预防性告知或询问。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "第2轮询问了精神状态和行为异常。",
+        "reason": "在无发作的情况下，通过询问行为异常进行了一定程度的监测，但深度有限。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 1,
+        "evidence": "第10轮询问了诱因。",
+        "reason": "询问了诱因，但未涉及既往病史的演变。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "第4轮询问副作用，第8轮询问依从性。",
+        "reason": "关注了副作用和依从性，但严重缺失了具体剂量和合并用药情况。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "第7轮询问学习运动，第9轮询问睡眠。",
+        "reason": "对患儿的日常生活和功能评估较好。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 0,
+        "evidence": "无。",
+        "reason": "完全未提及任何实验室或影像学检查。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 2,
+      "evidence": "医生的问诊方式非常标准、程式化，没有针对“网络信息影响型”患者可能存在的疑虑或过度关注点进行引导或安抚。",
+      "reason": "医生表现得像是在走流程，虽然专业但缺乏对特定人格特征的识别和应对。对于网络影响型患者，通常需要更多解释或对其获取的信息进行澄清。"
+    },
+    "patient_persona_consistency": {
+      "score": 1,
+      "evidence": "患者在所有回答中都非常简短、配合，完全没有表现出“网络信息影响型”应有的特征（如：提到网上看到的副作用、质疑药量、表现出因网络信息导致的焦虑等）。",
+      "reason": "模拟患者完全没有体现出设定的人格特征，表现得像是一个普通的、非常配合的家长。"
+    },
+    "major_missed_items": [
+      "具体服药剂量（每日几次，每次多少）",
+      "最新准确体重数值",
+      "近期是否合并使用其他药物",
+      "脑电图及肝肾功能等实验室检查复查情况"
+    ],
+    "strengths": [
+      "问诊逻辑清晰，覆盖了症状、副作用、依从性、诱因和日常生活功能。",
+      "对神经精神副作用（情绪、行为、睡眠）的关注较为细致。"
+    ],
+    "weaknesses": [
+      "缺乏对定量信息的采集（体重、剂量）。",
+      "遗漏了临床随访中至关重要的辅助检查信息。",
+      "未询问合并用药情况。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

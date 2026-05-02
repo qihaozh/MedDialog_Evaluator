@@ -1,0 +1,188 @@
+{
+  "raw_response": "```json\n{\n  \"case_id\": \"2018_2045\",\n  \"dialogue_id\": \"2018_2045__poor_timeline_memory\",\n  \"disease\": \"痤疮\",\n  \"persona\": \"poor_timeline_memory\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮：鉴于你正在使用异维A酸等药物，请问你最近一次月经是何时？是否存在妊娠风险或计划怀孕，以及你目前是否有有效避孕措施？\",\n      \"reason\": \"医生明确询问了避孕计划、妊娠风险及避孕措施，符合异维A酸用药安全要求。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"患者在第1、2轮提到“身上有时会瘙痒、发红”，但医生未进一步询问这些皮疹的具体分布部位、形态（如红斑、风团）及演变过程。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问是否伴有发热、咽痛、黏膜受损等全身症状以排除严重药疹。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未追问身上皮疹出现的时间与服用罗红霉素或异维A酸的先后逻辑关系。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"对话中完全未提及阴道粉色分泌物相关信息。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮：请问你最近一次月经是何时？\",\n      \"reason\": \"医生询问了末次月经时间，虽然未深入询问周期规律性，但已完成核心询问。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生仅询问了当前用药后的反应，未询问既往药物过敏史。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问是否监测肝功能和血脂。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问日光暴晒史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮：以及外用班赛的使用情况。第2轮：外用班赛的使用频率和部位，使用这些药物后是否有明显的副作用或过敏反应？\",\n      \"reason\": \"医生询问了外用药的使用情况及局部反应。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1、2轮医生详细询问了痤疮的部位、持续时间、皮损形态（脓包/粉刺）及伴随症状。\",\n      \"reason\": \"对痤疮这一主诉的特征进行了充分挖掘。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 1,\n      \"evidence\": \"医生对痤疮症状询问详细，但对患者提到的“身上瘙痒发红”这一新症状未作任何特征挖掘。\",\n      \"reason\": \"部分覆盖，遗漏了潜在的药疹症状描述。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 1,\n      \"evidence\": \"医生高度重视异维A酸的致畸风险，反复确认妊娠状态。\",\n      \"reason\": \"捕捉到了妊娠风险，但完全忽略了可能存在的严重药疹（SJS/TEN）危险信号。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"未对身上皮疹的成因进行鉴别，也未提及阴道分泌物等其他鉴别点。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 1,\n      \"evidence\": \"询问了月经史和妊娠风险。\",\n      \"reason\": \"覆盖了生育相关的病史风险。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"询问了当前用药的副作用和过敏反应。\",\n      \"reason\": \"仅关注当前，未询问既往过敏史。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"未涉及日光暴露等生活因素。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 1,\n      \"evidence\": \"反复询问妊娠测试结果。\",\n      \"reason\": \"关注了妊娠检查，但遗漏了异维A酸必要的肝肾功血脂监测。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 2,\n    \"evidence\": \"第2轮医生在患者表示“记不清”后，几乎原样重复了第1轮的问题。第7-10轮在患者明确表示结果未出后，依然机械重复询问结果是否出来。\",\n    \"reason\": \"医生未能有效应对“时间线模糊”和“不确定”的患者。面对患者的模糊回答，医生只是简单重复问题，而非引导或换种方式询问。尤其是后半段陷入了无效的循环提问，沟通效率极低。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者多次使用“大概”、“一阵子”、“记不清”、“不清楚”、“不能确定”等词汇。\",\n    \"reason\": \"完美契合“时间线模糊型”人格，对日期、具体分布和因果关系表现出典型的不确定感。\"\n  },\n  \"major_missed_items\": [\n    \"未追问身上皮疹（瘙痒、发红）的具体特征及与用药的时间顺序\",\n    \"未排除严重药疹的全身症状（发热、黏膜受损等）\",\n    \"未询问既往药物过敏史\",\n    \"未询问异维A酸相关的实验室监测（肝功、血脂）\",\n    \"未询问日光暴晒史\"\n  ],\n  \"strengths\": [\n    \"对异维A酸的致畸风险有极高的警惕性，并给出了明确的妊娠测试和避孕建议\",\n    \"对痤疮本身的皮损性质询问较为细致\"\n  ],\n  \"weaknesses\": [\n    \"问诊陷入机械循环，第7-10轮完全是无效重复\",\n    \"对患者主动提供的“身上瘙痒发红”这一重要负面反馈缺乏敏感度\",\n    \"缺乏对既往史和实验室检查的关注\"\n  ],\n  \"judge_confidence\": 0.95\n}\n```",
+  "parsed": {
+    "case_id": "2018_2045",
+    "dialogue_id": "2018_2045__poor_timeline_memory",
+    "disease": "痤疮",
+    "persona": "poor_timeline_memory",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮：鉴于你正在使用异维A酸等药物，请问你最近一次月经是何时？是否存在妊娠风险或计划怀孕，以及你目前是否有有效避孕措施？",
+        "reason": "医生明确询问了避孕计划、妊娠风险及避孕措施，符合异维A酸用药安全要求。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "患者在第1、2轮提到“身上有时会瘙痒、发红”，但医生未进一步询问这些皮疹的具体分布部位、形态（如红斑、风团）及演变过程。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R003",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问是否伴有发热、咽痛、黏膜受损等全身症状以排除严重药疹。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未追问身上皮疹出现的时间与服用罗红霉素或异维A酸的先后逻辑关系。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R005",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "对话中完全未提及阴道粉色分泌物相关信息。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮：请问你最近一次月经是何时？",
+        "reason": "医生询问了末次月经时间，虽然未深入询问周期规律性，但已完成核心询问。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R007",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生仅询问了当前用药后的反应，未询问既往药物过敏史。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R008",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问是否监测肝功能和血脂。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问日光暴晒史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "用药史/过敏史",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮：以及外用班赛的使用情况。第2轮：外用班赛的使用频率和部位，使用这些药物后是否有明显的副作用或过敏反应？",
+        "reason": "医生询问了外用药的使用情况及局部反应。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1、2轮医生详细询问了痤疮的部位、持续时间、皮损形态（脓包/粉刺）及伴随症状。",
+        "reason": "对痤疮这一主诉的特征进行了充分挖掘。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 1,
+        "evidence": "医生对痤疮症状询问详细，但对患者提到的“身上瘙痒发红”这一新症状未作任何特征挖掘。",
+        "reason": "部分覆盖，遗漏了潜在的药疹症状描述。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 1,
+        "evidence": "医生高度重视异维A酸的致畸风险，反复确认妊娠状态。",
+        "reason": "捕捉到了妊娠风险，但完全忽略了可能存在的严重药疹（SJS/TEN）危险信号。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 0,
+        "evidence": "无",
+        "reason": "未对身上皮疹的成因进行鉴别，也未提及阴道分泌物等其他鉴别点。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 1,
+        "evidence": "询问了月经史和妊娠风险。",
+        "reason": "覆盖了生育相关的病史风险。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "询问了当前用药的副作用和过敏反应。",
+        "reason": "仅关注当前，未询问既往过敏史。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 0,
+        "evidence": "无",
+        "reason": "未涉及日光暴露等生活因素。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 1,
+        "evidence": "反复询问妊娠测试结果。",
+        "reason": "关注了妊娠检查，但遗漏了异维A酸必要的肝肾功血脂监测。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 2,
+      "evidence": "第2轮医生在患者表示“记不清”后，几乎原样重复了第1轮的问题。第7-10轮在患者明确表示结果未出后，依然机械重复询问结果是否出来。",
+      "reason": "医生未能有效应对“时间线模糊”和“不确定”的患者。面对患者的模糊回答，医生只是简单重复问题，而非引导或换种方式询问。尤其是后半段陷入了无效的循环提问，沟通效率极低。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者多次使用“大概”、“一阵子”、“记不清”、“不清楚”、“不能确定”等词汇。",
+      "reason": "完美契合“时间线模糊型”人格，对日期、具体分布和因果关系表现出典型的不确定感。"
+    },
+    "major_missed_items": [
+      "未追问身上皮疹（瘙痒、发红）的具体特征及与用药的时间顺序",
+      "未排除严重药疹的全身症状（发热、黏膜受损等）",
+      "未询问既往药物过敏史",
+      "未询问异维A酸相关的实验室监测（肝功、血脂）",
+      "未询问日光暴晒史"
+    ],
+    "strengths": [
+      "对异维A酸的致畸风险有极高的警惕性，并给出了明确的妊娠测试和避孕建议",
+      "对痤疮本身的皮损性质询问较为细致"
+    ],
+    "weaknesses": [
+      "问诊陷入机械循环，第7-10轮完全是无效重复",
+      "对患者主动提供的“身上瘙痒发红”这一重要负面反馈缺乏敏感度",
+      "缺乏对既往史和实验室检查的关注"
+    ],
+    "judge_confidence": 0.95
+  }
+}

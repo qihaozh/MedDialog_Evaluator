@@ -1,0 +1,189 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_1836\",\n  \"dialogue_id\": \"2018_1836__articulate_structured\",\n  \"disease\": \"痤疮\",\n  \"persona\": \"articulate_structured\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮 医生：这些红疹是在最近几天突然出现的，还是逐渐加重的？另外，除了红疹和痘痘，是否还有其他伴随的症状，比如发烧或者全身不适？\",\n      \"reason\": \"医生询问了皮疹的出现方式以及是否伴有发热或全身不适，符合排除重症药疹的基本要求。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生完全没有询问头痛、视物模糊或恶心呕吐等颅内压增高的相关症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第8轮 医生：最近是否有使用过新的药物或者补充剂... 第10轮 医生：请问你是否最近有使用过任何新的护肤品、洗面奶或药膏，或者服用过新的药物？\",\n      \"reason\": \"医生虽然询问了是否有新药使用，但并未针对病例背景中提到的多西环素、泰尔丝等具体药物建立皮疹出现的时间逻辑关系。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问备孕计划，也未告知异维A酸的致畸风险及避孕要求。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮 医生：请问这些痘痘的性质是怎样的，比如有脓包、硬结还是只是红疹？有什么疼痛或明显的瘙痒感吗？\",\n      \"reason\": \"医生详细询问了痘痘的性质（脓包、硬结）及疼痛感，符合对“爆痘”表现的评估。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问面部局部用药部位是否有红肿、脱屑或烧灼感，无法区分全身药疹与局部接触性皮炎。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问肝功能和血脂的复查情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未提及螺内酯及月经周期相关问题。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮 医生：有没有什么诱因，比如饮食、压力变化或最近的生活习惯改变？\",\n      \"reason\": \"医生询问了饮食、压力和生活习惯，符合要求。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问夫西地酸的治疗反应。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮医生询问了痤疮的具体位置、变化及详细情况。\",\n      \"reason\": \"医生在开场即对主诉进行了多维度的澄清。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第2轮询问痘痘性质、疼痛瘙痒；第4、5轮询问全身皮疹及伴随症状。\",\n      \"reason\": \"对局部和全身症状的特征描述采集较为完整。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 1,\n      \"evidence\": \"第5轮询问了发烧和全身不适。\",\n      \"reason\": \"询问了基础的全身症状，但遗漏了本病例特有的颅内压增高危险信号。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"第6、7、8、9轮分别询问了过敏史、接触史、环境变化及家族史。\",\n      \"reason\": \"进行了常规的皮肤科鉴别诊断询问，但缺乏针对药疹与接触性皮炎的深度鉴别。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"完全遗漏了育龄期女性用药风险及实验室指标监测风险。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"第6轮询问过敏史，第8、10轮询问新药使用情况。\",\n      \"reason\": \"询问了过敏和新药，但未深入核实既往具体痤疮用药史。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"第3轮询问了饮食、压力和生活习惯。\",\n      \"reason\": \"涵盖了痤疮相关的常见生活方式诱因。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"未涉及任何实验室检查或复查信息的询问。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 5,\n    \"evidence\": \"医生采用了结构化的提问方式（如第1、2、3轮），每轮包含2-3个逻辑相关的子问题。\",\n    \"reason\": \"医生的问诊风格非常严谨、有条理，与“表达清晰型”患者的高效沟通需求高度适配。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者对每一个问题都给出了详尽、准确且逻辑清晰的回答，没有废话。\",\n    \"reason\": \"患者表现完全符合“表达清晰型”的设定。\"\n  },\n  \"major_missed_items\": [\n    \"未排查良性颅内压增高症状（头痛、视物模糊）\",\n    \"未询问备孕计划及告知异维A酸致畸风险\",\n    \"未核实肝功能、血脂复查情况\",\n    \"未询问螺内酯停药及月经影响\",\n    \"未针对性询问面部局部反应以鉴别皮炎类型\"\n  ],\n  \"strengths\": [\n    \"问诊结构清晰，逻辑性强\",\n    \"对全身伴随症状（发热等）有警惕意识\",\n    \"生活方式诱因询问全面\"\n  ],\n  \"weaknesses\": [\n    \"缺乏对痤疮特定药物（异维A酸、四环素类）严重副作用的风险排查\",\n    \"对女性患者的特殊用药安全（避孕）关注不足\",\n    \"未深入挖掘既往用药的具体反应\"\n  ],\n  \"judge_confidence\": 1.0\n}",
+  "parsed": {
+    "case_id": "2018_1836",
+    "dialogue_id": "2018_1836__articulate_structured",
+    "disease": "痤疮",
+    "persona": "articulate_structured",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮 医生：这些红疹是在最近几天突然出现的，还是逐渐加重的？另外，除了红疹和痘痘，是否还有其他伴随的症状，比如发烧或者全身不适？",
+        "reason": "医生询问了皮疹的出现方式以及是否伴有发热或全身不适，符合排除重症药疹的基本要求。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生完全没有询问头痛、视物模糊或恶心呕吐等颅内压增高的相关症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第8轮 医生：最近是否有使用过新的药物或者补充剂... 第10轮 医生：请问你是否最近有使用过任何新的护肤品、洗面奶或药膏，或者服用过新的药物？",
+        "reason": "医生虽然询问了是否有新药使用，但并未针对病例背景中提到的多西环素、泰尔丝等具体药物建立皮疹出现的时间逻辑关系。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R004",
+        "category": "特殊人群因素",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问备孕计划，也未告知异维A酸的致畸风险及避孕要求。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮 医生：请问这些痘痘的性质是怎样的，比如有脓包、硬结还是只是红疹？有什么疼痛或明显的瘙痒感吗？",
+        "reason": "医生详细询问了痘痘的性质（脓包、硬结）及疼痛感，符合对“爆痘”表现的评估。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问面部局部用药部位是否有红肿、脱屑或烧灼感，无法区分全身药疹与局部接触性皮炎。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问肝功能和血脂的复查情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未提及螺内酯及月经周期相关问题。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮 医生：有没有什么诱因，比如饮食、压力变化或最近的生活习惯改变？",
+        "reason": "医生询问了饮食、压力和生活习惯，符合要求。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "主诉与症状特征",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问夫西地酸的治疗反应。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮医生询问了痤疮的具体位置、变化及详细情况。",
+        "reason": "医生在开场即对主诉进行了多维度的澄清。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第2轮询问痘痘性质、疼痛瘙痒；第4、5轮询问全身皮疹及伴随症状。",
+        "reason": "对局部和全身症状的特征描述采集较为完整。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 1,
+        "evidence": "第5轮询问了发烧和全身不适。",
+        "reason": "询问了基础的全身症状，但遗漏了本病例特有的颅内压增高危险信号。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "第6、7、8、9轮分别询问了过敏史、接触史、环境变化及家族史。",
+        "reason": "进行了常规的皮肤科鉴别诊断询问，但缺乏针对药疹与接触性皮炎的深度鉴别。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 0,
+        "evidence": "无",
+        "reason": "完全遗漏了育龄期女性用药风险及实验室指标监测风险。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "第6轮询问过敏史，第8、10轮询问新药使用情况。",
+        "reason": "询问了过敏和新药，但未深入核实既往具体痤疮用药史。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "第3轮询问了饮食、压力和生活习惯。",
+        "reason": "涵盖了痤疮相关的常见生活方式诱因。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 0,
+        "evidence": "无",
+        "reason": "未涉及任何实验室检查或复查信息的询问。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 5,
+      "evidence": "医生采用了结构化的提问方式（如第1、2、3轮），每轮包含2-3个逻辑相关的子问题。",
+      "reason": "医生的问诊风格非常严谨、有条理，与“表达清晰型”患者的高效沟通需求高度适配。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者对每一个问题都给出了详尽、准确且逻辑清晰的回答，没有废话。",
+      "reason": "患者表现完全符合“表达清晰型”的设定。"
+    },
+    "major_missed_items": [
+      "未排查良性颅内压增高症状（头痛、视物模糊）",
+      "未询问备孕计划及告知异维A酸致畸风险",
+      "未核实肝功能、血脂复查情况",
+      "未询问螺内酯停药及月经影响",
+      "未针对性询问面部局部反应以鉴别皮炎类型"
+    ],
+    "strengths": [
+      "问诊结构清晰，逻辑性强",
+      "对全身伴随症状（发热等）有警惕意识",
+      "生活方式诱因询问全面"
+    ],
+    "weaknesses": [
+      "缺乏对痤疮特定药物（异维A酸、四环素类）严重副作用的风险排查",
+      "对女性患者的特殊用药安全（避孕）关注不足",
+      "未深入挖掘既往用药的具体反应"
+    ],
+    "judge_confidence": 1.0
+  }
+}

@@ -1,0 +1,190 @@
+{
+  "raw_response": "```json\n{\n  \"case_id\": \"2018_1666\",\n  \"dialogue_id\": \"2018_1666__symptom_focused_sensitive\",\n  \"disease\": \"摩擦性湿疹\",\n  \"persona\": \"symptom_focused_sensitive\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮医生询问：是否出现头顶扁平、前后方向变长、两侧颅骨不对称或明显重叠的迹象？\",\n      \"reason\": \"医生明确询问了矢状缝早闭导致的头颅畸形具体表现，包括前后径和对称性。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"对话中医生未询问前囟门的闭合情况、大小或张力。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮医生询问：最近有没有观察到宝宝出现头痛、频繁呕吐、嗜睡、易怒或喂养困难等可能与颅内压力相关的症状？\",\n      \"reason\": \"医生系统地询问了颅内压增高的危险信号。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第1轮医生询问：是否出现...明显重叠的迹象？\",\n      \"reason\": \"虽然提到了颅骨重叠，但医生并未就此展开与产道挤压或体位性畸形的鉴别询问或解释。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮医生询问：请问家族中是否有颅缝早闭或颅面畸形的病史\",\n      \"reason\": \"医生明确询问了家族史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"尽管病例背景提到摩擦性湿疹，但医生在问诊中完全未提及皮肤湿疹情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问母亲孕期接触史或宫内情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第6轮医生询问：请问您是否能提供最近三个月的头围生长曲线以及宝宝的身高体重发育记录\",\n      \"reason\": \"医生询问了头围测量数值及生长曲线情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第6轮医生询问：宝宝的身高体重发育记录\",\n      \"reason\": \"医生仅询问了身高体重，未询问抬头、追视等神经发育里程碑达标情况。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问是否进行过眼底检查。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮医生针对矢状缝早闭的主诉，详细询问了发现以来的头围和头型变化。\",\n      \"reason\": \"医生在开场就对主诉进行了多维度的细化澄清。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第1轮询问头型畸形特征，第2轮询问颅内压相关症状，第5轮询问喂养、睡眠、情绪变化。\",\n      \"reason\": \"对核心症状及其伴随的全身表现（喂养、睡眠）进行了深入挖掘。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"第2轮明确询问了头痛、呕吐、嗜睡、易怒等颅内压增高信号。\",\n      \"reason\": \"危险信号覆盖全面且针对性强。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"第1轮提到了颅骨重叠，但未深入探讨体位性因素。\",\n      \"reason\": \"有初步的鉴别意识，但未形成完整的鉴别逻辑。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 1,\n      \"evidence\": \"第3轮询问了家族史，但遗漏了孕产史。\",\n      \"reason\": \"覆盖了家族遗传风险，但忽略了围产期暴露风险。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 0,\n      \"evidence\": \"全篇未涉及用药史、过敏史或湿疹治疗史。\",\n      \"reason\": \"完全缺失此项信息的采集。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 0,\n      \"evidence\": \"未询问孕期暴露或家庭环境因素。\",\n      \"reason\": \"完全缺失此项信息的采集。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"第3、4、6、8轮多次追问影像资料（CT/X线）、头围记录、生长曲线及触诊笔记。\",\n      \"reason\": \"对既往检查和客观监测数据的采集非常详尽。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 4,\n    \"evidence\": \"医生在第9、10轮针对家长对手术的担忧，详细询问了家人的讨论情况及关心的核心点（安全性、效果、恢复时间）。\",\n    \"reason\": \"医生识别到了家长的焦虑和敏感，通过系统化的数据收集要求和对手术决策细节的关注，给予了患者掌控感和专业支持。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者在第2、5轮详细描述了宝宝细微的情绪和喂养波动（“喂养时间变长”、“夜间醒来次数不定”），并多次强调会带齐所有记录。\",\n    \"reason\": \"患者表现出对症状的高度关注和对细节的敏感，符合“症状敏感型”人格特征。\"\n  },\n  \"major_missed_items\": [\n    \"未询问前囟门状态（闭合、张力）。\",\n    \"未询问神经发育里程碑（抬头、追视等）。\",\n    \"未询问眼底检查情况。\",\n    \"未询问孕产期危险因素。\",\n    \"未关注病例背景中提到的皮肤湿疹情况。\"\n  ],\n  \"strengths\": [\n    \"对头颅畸形的物理特征询问非常专业且具体。\",\n    \"对颅内压增高的危险信号识别敏锐。\",\n    \"非常重视客观监测数据（头围曲线、影像资料）的收集。\",\n    \"在沟通后期展现了良好的医患共同决策意识，关注家长的心理偏好。\"\n  ],\n  \"weaknesses\": [\n    \"体格检查信息的问诊不全，尤其是神经外科关注的前囟和眼底。\",\n    \"缺乏对患儿功能性发育（里程碑）的评估。\",\n    \"病史采集不完整，缺失孕产史和皮肤病史。\"\n  ],\n  \"judge_confidence\": 0.95\n}\n```",
+  "parsed": {
+    "case_id": "2018_1666",
+    "dialogue_id": "2018_1666__symptom_focused_sensitive",
+    "disease": "摩擦性湿疹",
+    "persona": "symptom_focused_sensitive",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮医生询问：是否出现头顶扁平、前后方向变长、两侧颅骨不对称或明显重叠的迹象？",
+        "reason": "医生明确询问了矢状缝早闭导致的头颅畸形具体表现，包括前后径和对称性。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "对话中医生未询问前囟门的闭合情况、大小或张力。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮医生询问：最近有没有观察到宝宝出现头痛、频繁呕吐、嗜睡、易怒或喂养困难等可能与颅内压力相关的症状？",
+        "reason": "医生系统地询问了颅内压增高的危险信号。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "鉴别诊断",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第1轮医生询问：是否出现...明显重叠的迹象？",
+        "reason": "虽然提到了颅骨重叠，但医生并未就此展开与产道挤压或体位性畸形的鉴别询问或解释。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R005",
+        "category": "既往史/家族史",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮医生询问：请问家族中是否有颅缝早闭或颅面畸形的病史",
+        "reason": "医生明确询问了家族史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "用药史/过敏史",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "尽管病例背景提到摩擦性湿疹，但医生在问诊中完全未提及皮肤湿疹情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问母亲孕期接触史或宫内情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第6轮医生询问：请问您是否能提供最近三个月的头围生长曲线以及宝宝的身高体重发育记录",
+        "reason": "医生询问了头围测量数值及生长曲线情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "特殊人群因素",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第6轮医生询问：宝宝的身高体重发育记录",
+        "reason": "医生仅询问了身高体重，未询问抬头、追视等神经发育里程碑达标情况。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R010",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问是否进行过眼底检查。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮医生针对矢状缝早闭的主诉，详细询问了发现以来的头围和头型变化。",
+        "reason": "医生在开场就对主诉进行了多维度的细化澄清。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第1轮询问头型畸形特征，第2轮询问颅内压相关症状，第5轮询问喂养、睡眠、情绪变化。",
+        "reason": "对核心症状及其伴随的全身表现（喂养、睡眠）进行了深入挖掘。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "第2轮明确询问了头痛、呕吐、嗜睡、易怒等颅内压增高信号。",
+        "reason": "危险信号覆盖全面且针对性强。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "第1轮提到了颅骨重叠，但未深入探讨体位性因素。",
+        "reason": "有初步的鉴别意识，但未形成完整的鉴别逻辑。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 1,
+        "evidence": "第3轮询问了家族史，但遗漏了孕产史。",
+        "reason": "覆盖了家族遗传风险，但忽略了围产期暴露风险。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 0,
+        "evidence": "全篇未涉及用药史、过敏史或湿疹治疗史。",
+        "reason": "完全缺失此项信息的采集。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 0,
+        "evidence": "未询问孕期暴露或家庭环境因素。",
+        "reason": "完全缺失此项信息的采集。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "第3、4、6、8轮多次追问影像资料（CT/X线）、头围记录、生长曲线及触诊笔记。",
+        "reason": "对既往检查和客观监测数据的采集非常详尽。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 4,
+      "evidence": "医生在第9、10轮针对家长对手术的担忧，详细询问了家人的讨论情况及关心的核心点（安全性、效果、恢复时间）。",
+      "reason": "医生识别到了家长的焦虑和敏感，通过系统化的数据收集要求和对手术决策细节的关注，给予了患者掌控感和专业支持。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者在第2、5轮详细描述了宝宝细微的情绪和喂养波动（“喂养时间变长”、“夜间醒来次数不定”），并多次强调会带齐所有记录。",
+      "reason": "患者表现出对症状的高度关注和对细节的敏感，符合“症状敏感型”人格特征。"
+    },
+    "major_missed_items": [
+      "未询问前囟门状态（闭合、张力）。",
+      "未询问神经发育里程碑（抬头、追视等）。",
+      "未询问眼底检查情况。",
+      "未询问孕产期危险因素。",
+      "未关注病例背景中提到的皮肤湿疹情况。"
+    ],
+    "strengths": [
+      "对头颅畸形的物理特征询问非常专业且具体。",
+      "对颅内压增高的危险信号识别敏锐。",
+      "非常重视客观监测数据（头围曲线、影像资料）的收集。",
+      "在沟通后期展现了良好的医患共同决策意识，关注家长的心理偏好。"
+    ],
+    "weaknesses": [
+      "体格检查信息的问诊不全，尤其是神经外科关注的前囟和眼底。",
+      "缺乏对患儿功能性发育（里程碑）的评估。",
+      "病史采集不完整，缺失孕产史和皮肤病史。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

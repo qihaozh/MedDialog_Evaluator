@@ -1,0 +1,189 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_1479\",\n  \"dialogue_id\": \"2018_1479__passive_brief\",\n  \"disease\": \"面部皮炎\",\n  \"persona\": \"passive_brief\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮：您的皮肤干燥和发红的情况，通常在用药或者接触某些护肤品后会加重吗？\",\n      \"reason\": \"医生询问了用药后症状（干燥、发红）的变化情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮：除了瘙痒之外，还有没有伴随其他不舒服的感觉，比如皮肤红肿、干燥、脱屑或者灼热感呢？\",\n      \"reason\": \"医生明确询问了瘙痒、灼热感等自觉症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮询问了脱屑，第6轮询问了水疱。\",\n      \"reason\": \"医生询问了脱屑和水疱，虽然未提及渗出和结痂，但已覆盖核心伴随症状。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第6轮：除了目前的症状外，您是否还感觉到脸部其他地方有肿胀、疼痛或出现水疱等情况？\",\n      \"reason\": \"医生询问了肿胀和疼痛，有效排查了严重感染或过敏反应。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第1轮仅询问了部位，患者回答脸颊。\",\n      \"reason\": \"医生未进一步追问具体的分布部位（如鼻唇沟、口周）或是否有阵发性潮红，不利于鉴别诊断。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"对话中完全没有提及五维甘草那敏胶囊和百癣夏塔热片等具体药物及其不良反应。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第7轮：最近有没有使用新的护肤品、洗面奶或者其他可能接触到的物品？\",\n      \"reason\": \"医生仅泛泛询问了新护肤品，未针对性询问激素类药膏、美白产品或敷面膜的情况。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮：此外，您平时是否注意到某些饮食或者环境变化可能影响这些症状？\",\n      \"reason\": \"医生询问了饮食和环境变化等诱发因素。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问过敏性鼻炎、哮喘或既往类似病史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第8轮：目前是否考虑过去医院皮肤科做个详细的检查或者采集一些样本确认一下原因呢？\",\n      \"reason\": \"医生是在建议未来去检查，而非询问既往是否做过真菌镜检或过敏原检测。\",\n      \"confidence\": 0.9\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮询问部位和变化，第2轮询问持续时间。\",\n      \"reason\": \"医生清晰地采集了主诉的部位、时长和基本演变。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第3轮询问瘙痒、红肿、干燥、脱屑、灼热感；第5轮询问症状的持续性。\",\n      \"reason\": \"对皮肤症状的性质和表现进行了多维度的询问。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"第6轮询问肿胀、疼痛和水疱。\",\n      \"reason\": \"明确排查了面部皮炎可能伴随的严重并发症信号。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"第1轮询问了部位，但缺乏对特定好发部位（如鼻唇沟）的细化。\",\n      \"reason\": \"虽然询问了部位，但深度不足以支持精确的鉴别诊断。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 0,\n      \"evidence\": \"无相关询问。\",\n      \"reason\": \"完全遗漏了既往过敏史和家族史的采集。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"第4轮询问了用药后的反应，第7轮询问了新接触物。\",\n      \"reason\": \"询问了用药后的症状变化，但未涉及具体药物名称及过敏史。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"第5轮询问了饮食和环境变化。\",\n      \"reason\": \"覆盖了常见的诱发和加重因素。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 1,\n      \"evidence\": \"第8轮询问了是否考虑去医院检查。\",\n      \"reason\": \"提及了检查建议，但未确认既往是否已完成相关检查。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 4,\n    \"evidence\": \"医生在第3、6、7轮使用了列举式的封闭性问题（如“是否有红肿、干燥、脱屑...”）。\",\n    \"reason\": \"针对被动简短型患者，医生通过提供选项和具体的症状描述，有效引导了患者提供更多信息，避免了对话陷入僵局。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者回答如“主要在脸颊，有的时候会瘙痒...”、“大概有一个多月了...”、“没有感觉到肿胀...”。\",\n    \"reason\": \"患者表现出明显的被动性，回答简短且仅针对医生的问题，从不主动扩展信息，完全符合设定。\"\n  },\n  \"major_missed_items\": [\n    \"未询问具体的皮疹分布细节（如鼻唇沟、口周等鉴别要点）。\",\n    \"未询问既往特定药物（五维甘草那敏、百癣夏塔热片）的使用反馈。\",\n    \"未询问激素类药膏或面膜使用史。\",\n    \"未询问过敏性鼻炎、哮喘等特应性体质相关病史。\",\n    \"未确认既往是否做过真菌镜检等辅助检查。\"\n  ],\n  \"strengths\": [\n    \"症状特征询问全面，涵盖了瘙痒、干燥、红肿等多个维度。\",\n    \"具备风险意识，主动排查了肿胀、疼痛等危险信号。\",\n    \"沟通方式适配患者人格，使用了较多引导性问题。\"\n  ],\n  \"weaknesses\": [\n    \"病史采集深度不足，尤其是既往史和用药细节严重缺失。\",\n    \"鉴别诊断意识较弱，未能通过部位细节缩小诊断范围。\",\n    \"对既往检查结果的确认存在遗漏。\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_1479",
+    "dialogue_id": "2018_1479__passive_brief",
+    "disease": "面部皮炎",
+    "persona": "passive_brief",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮：您的皮肤干燥和发红的情况，通常在用药或者接触某些护肤品后会加重吗？",
+        "reason": "医生询问了用药后症状（干燥、发红）的变化情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮：除了瘙痒之外，还有没有伴随其他不舒服的感觉，比如皮肤红肿、干燥、脱屑或者灼热感呢？",
+        "reason": "医生明确询问了瘙痒、灼热感等自觉症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮询问了脱屑，第6轮询问了水疱。",
+        "reason": "医生询问了脱屑和水疱，虽然未提及渗出和结痂，但已覆盖核心伴随症状。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R004",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第6轮：除了目前的症状外，您是否还感觉到脸部其他地方有肿胀、疼痛或出现水疱等情况？",
+        "reason": "医生询问了肿胀和疼痛，有效排查了严重感染或过敏反应。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第1轮仅询问了部位，患者回答脸颊。",
+        "reason": "医生未进一步追问具体的分布部位（如鼻唇沟、口周）或是否有阵发性潮红，不利于鉴别诊断。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R006",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "对话中完全没有提及五维甘草那敏胶囊和百癣夏塔热片等具体药物及其不良反应。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第7轮：最近有没有使用新的护肤品、洗面奶或者其他可能接触到的物品？",
+        "reason": "医生仅泛泛询问了新护肤品，未针对性询问激素类药膏、美白产品或敷面膜的情况。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R008",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮：此外，您平时是否注意到某些饮食或者环境变化可能影响这些症状？",
+        "reason": "医生询问了饮食和环境变化等诱发因素。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问过敏性鼻炎、哮喘或既往类似病史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "检查与就医信息",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第8轮：目前是否考虑过去医院皮肤科做个详细的检查或者采集一些样本确认一下原因呢？",
+        "reason": "医生是在建议未来去检查，而非询问既往是否做过真菌镜检或过敏原检测。",
+        "confidence": 0.9
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮询问部位和变化，第2轮询问持续时间。",
+        "reason": "医生清晰地采集了主诉的部位、时长和基本演变。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第3轮询问瘙痒、红肿、干燥、脱屑、灼热感；第5轮询问症状的持续性。",
+        "reason": "对皮肤症状的性质和表现进行了多维度的询问。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "第6轮询问肿胀、疼痛和水疱。",
+        "reason": "明确排查了面部皮炎可能伴随的严重并发症信号。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "第1轮询问了部位，但缺乏对特定好发部位（如鼻唇沟）的细化。",
+        "reason": "虽然询问了部位，但深度不足以支持精确的鉴别诊断。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 0,
+        "evidence": "无相关询问。",
+        "reason": "完全遗漏了既往过敏史和家族史的采集。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "第4轮询问了用药后的反应，第7轮询问了新接触物。",
+        "reason": "询问了用药后的症状变化，但未涉及具体药物名称及过敏史。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "第5轮询问了饮食和环境变化。",
+        "reason": "覆盖了常见的诱发和加重因素。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 1,
+        "evidence": "第8轮询问了是否考虑去医院检查。",
+        "reason": "提及了检查建议，但未确认既往是否已完成相关检查。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 4,
+      "evidence": "医生在第3、6、7轮使用了列举式的封闭性问题（如“是否有红肿、干燥、脱屑...”）。",
+      "reason": "针对被动简短型患者，医生通过提供选项和具体的症状描述，有效引导了患者提供更多信息，避免了对话陷入僵局。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者回答如“主要在脸颊，有的时候会瘙痒...”、“大概有一个多月了...”、“没有感觉到肿胀...”。",
+      "reason": "患者表现出明显的被动性，回答简短且仅针对医生的问题，从不主动扩展信息，完全符合设定。"
+    },
+    "major_missed_items": [
+      "未询问具体的皮疹分布细节（如鼻唇沟、口周等鉴别要点）。",
+      "未询问既往特定药物（五维甘草那敏、百癣夏塔热片）的使用反馈。",
+      "未询问激素类药膏或面膜使用史。",
+      "未询问过敏性鼻炎、哮喘等特应性体质相关病史。",
+      "未确认既往是否做过真菌镜检等辅助检查。"
+    ],
+    "strengths": [
+      "症状特征询问全面，涵盖了瘙痒、干燥、红肿等多个维度。",
+      "具备风险意识，主动排查了肿胀、疼痛等危险信号。",
+      "沟通方式适配患者人格，使用了较多引导性问题。"
+    ],
+    "weaknesses": [
+      "病史采集深度不足，尤其是既往史和用药细节严重缺失。",
+      "鉴别诊断意识较弱，未能通过部位细节缩小诊断范围。",
+      "对既往检查结果的确认存在遗漏。"
+    ],
+    "judge_confidence": 0.95
+  }
+}

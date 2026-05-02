@@ -1,0 +1,187 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_1619\",\n  \"dialogue_id\": \"2018_1619__poor_timeline_memory\",\n  \"disease\": \"麦粒肿\",\n  \"persona\": \"poor_timeline_memory\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮 医生：请问您这次不适的部位是在左眼还是右眼？\",\n      \"reason\": \"医生询问了左右眼，虽然未细化到上睑或下睑，但已完成初步部位确认。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮 医生：症状持续了多久？ 第5轮 医生：这种症状持续了多长时间了？\",\n      \"reason\": \"医生多次询问了病程，尽管患者回答模糊，但医生履行了询问职责。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮 医生：前几天开始有压痛。第3轮 医生：除了压痛和分泌物之外，您还注意到眼睑肿胀或发红的情况吗？\",\n      \"reason\": \"医生全面覆盖了红、肿、痛及压痛点的询问。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮 医生：有没有伴随其他症状，比如视力模糊或分泌物？\",\n      \"reason\": \"医生明确询问了分泌物情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮 医生：有没有伴随其他症状，比如视力模糊...？ 第10轮 医生：或者让您担心视力方面的问题？\",\n      \"reason\": \"医生询问了视力模糊及对视力的影响。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问眼球转动痛、眼球突出或发热等排除严重并发症的关键信息。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第4轮 医生：或者之前是否有过类似的眼部感染或疾病史？\",\n      \"reason\": \"医生仅询问了眼部病史，完全遗漏了糖尿病、睑板腺功能障碍等与麦粒肿反复发作相关的基础病询问。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生在整个对话过程中未询问药物过敏史，存在用药安全风险。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第8轮 医生：请问您的症状有没有在某些特定的情况下加重，比如用眼疲劳后...？\",\n      \"reason\": \"医生询问了用眼疲劳这一诱发因素。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第6轮 医生：在这期间，您有没有使用过任何其他药物或自己采取过什么治疗措施？效果怎么样？\",\n      \"reason\": \"医生明确询问了既往治疗及用药效果。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"医生在第1轮和第5轮明确了患眼部位（右眼）和病程（虽然患者模糊，但医生进行了追问）。\",\n      \"reason\": \"主诉的基本要素（部位、时间、主要症状）均已覆盖。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"医生询问了压痛（第1、2轮）、红肿（第3轮）、分泌物（第2轮）。\",\n      \"reason\": \"对麦粒肿的典型炎症表现询问非常全面。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 1,\n      \"evidence\": \"医生询问了视力模糊（第2轮），但未询问眼球转动痛或全身发热。\",\n      \"reason\": \"仅覆盖了部分危险信号，对眶蜂窝织炎等重症的排查不足。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"医生询问了既往史（第4、7、9轮），但未涉及糖尿病等全身性鉴别因素。\",\n      \"reason\": \"鉴别诊断思路局限于眼部局部病史。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 0,\n      \"evidence\": \"对话中未出现关于糖尿病、免疫状态或睑板腺功能的询问。\",\n      \"reason\": \"完全遗漏了基础疾病风险的评估。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 0,\n      \"evidence\": \"整场对话未提及过敏史。\",\n      \"reason\": \"严重遗漏，不符合临床安全要求。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 1,\n      \"evidence\": \"医生询问了用眼疲劳（第8轮）。\",\n      \"reason\": \"部分覆盖了生活方式因素，但未提及揉眼、隐形眼镜等。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"医生在第6轮询问了自行用药及效果。\",\n      \"reason\": \"明确覆盖了院前处理信息。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 3,\n    \"evidence\": \"患者多次表示“记不太清”、“一阵子了”，医生在第5轮尝试通过“最近几天加重”来缩小时间范围。\",\n    \"reason\": \"医生注意到了患者的时间线模糊，并尝试引导，但引导方式较为单一，未尝试使用生活事件锚点来辅助患者回忆。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者回答：“大概有一阵子了”、“记不太清具体多久”、“不太确定是不是只有在这个时候才会加重”。\",\n    \"reason\": \"患者完美契合了“时间线模糊型”的人格设定，回答含糊且符合逻辑。\"\n  },\n  \"major_missed_items\": [\n    \"药物过敏史\",\n    \"眼球转动痛、眼球突出、发热等重症鉴别症状\",\n    \"糖尿病、睑板腺功能障碍等基础病史\"\n  ],\n  \"strengths\": [\n    \"对麦粒肿典型症状（红、肿、痛、分泌物）的采集非常细致\",\n    \"关注到了患者对视力的担忧，体现了人文关怀\",\n    \"对既往治疗情况进行了有效确认\"\n  ],\n  \"weaknesses\": [\n    \"缺乏用药安全意识，未询问过敏史\",\n    \"对眼科急症（如眶蜂窝织炎）的排查意识不足\",\n    \"病史采集局限于眼部，缺乏对全身基础疾病的关注\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_1619",
+    "dialogue_id": "2018_1619__poor_timeline_memory",
+    "disease": "麦粒肿",
+    "persona": "poor_timeline_memory",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮 医生：请问您这次不适的部位是在左眼还是右眼？",
+        "reason": "医生询问了左右眼，虽然未细化到上睑或下睑，但已完成初步部位确认。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮 医生：症状持续了多久？ 第5轮 医生：这种症状持续了多长时间了？",
+        "reason": "医生多次询问了病程，尽管患者回答模糊，但医生履行了询问职责。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮 医生：前几天开始有压痛。第3轮 医生：除了压痛和分泌物之外，您还注意到眼睑肿胀或发红的情况吗？",
+        "reason": "医生全面覆盖了红、肿、痛及压痛点的询问。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮 医生：有没有伴随其他症状，比如视力模糊或分泌物？",
+        "reason": "医生明确询问了分泌物情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮 医生：有没有伴随其他症状，比如视力模糊...？ 第10轮 医生：或者让您担心视力方面的问题？",
+        "reason": "医生询问了视力模糊及对视力的影响。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问眼球转动痛、眼球突出或发热等排除严重并发症的关键信息。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第4轮 医生：或者之前是否有过类似的眼部感染或疾病史？",
+        "reason": "医生仅询问了眼部病史，完全遗漏了糖尿病、睑板腺功能障碍等与麦粒肿反复发作相关的基础病询问。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R008",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生在整个对话过程中未询问药物过敏史，存在用药安全风险。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第8轮 医生：请问您的症状有没有在某些特定的情况下加重，比如用眼疲劳后...？",
+        "reason": "医生询问了用眼疲劳这一诱发因素。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第6轮 医生：在这期间，您有没有使用过任何其他药物或自己采取过什么治疗措施？效果怎么样？",
+        "reason": "医生明确询问了既往治疗及用药效果。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "医生在第1轮和第5轮明确了患眼部位（右眼）和病程（虽然患者模糊，但医生进行了追问）。",
+        "reason": "主诉的基本要素（部位、时间、主要症状）均已覆盖。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "医生询问了压痛（第1、2轮）、红肿（第3轮）、分泌物（第2轮）。",
+        "reason": "对麦粒肿的典型炎症表现询问非常全面。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 1,
+        "evidence": "医生询问了视力模糊（第2轮），但未询问眼球转动痛或全身发热。",
+        "reason": "仅覆盖了部分危险信号，对眶蜂窝织炎等重症的排查不足。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "医生询问了既往史（第4、7、9轮），但未涉及糖尿病等全身性鉴别因素。",
+        "reason": "鉴别诊断思路局限于眼部局部病史。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 0,
+        "evidence": "对话中未出现关于糖尿病、免疫状态或睑板腺功能的询问。",
+        "reason": "完全遗漏了基础疾病风险的评估。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 0,
+        "evidence": "整场对话未提及过敏史。",
+        "reason": "严重遗漏，不符合临床安全要求。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 1,
+        "evidence": "医生询问了用眼疲劳（第8轮）。",
+        "reason": "部分覆盖了生活方式因素，但未提及揉眼、隐形眼镜等。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "医生在第6轮询问了自行用药及效果。",
+        "reason": "明确覆盖了院前处理信息。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 3,
+      "evidence": "患者多次表示“记不太清”、“一阵子了”，医生在第5轮尝试通过“最近几天加重”来缩小时间范围。",
+      "reason": "医生注意到了患者的时间线模糊，并尝试引导，但引导方式较为单一，未尝试使用生活事件锚点来辅助患者回忆。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者回答：“大概有一阵子了”、“记不太清具体多久”、“不太确定是不是只有在这个时候才会加重”。",
+      "reason": "患者完美契合了“时间线模糊型”的人格设定，回答含糊且符合逻辑。"
+    },
+    "major_missed_items": [
+      "药物过敏史",
+      "眼球转动痛、眼球突出、发热等重症鉴别症状",
+      "糖尿病、睑板腺功能障碍等基础病史"
+    ],
+    "strengths": [
+      "对麦粒肿典型症状（红、肿、痛、分泌物）的采集非常细致",
+      "关注到了患者对视力的担忧，体现了人文关怀",
+      "对既往治疗情况进行了有效确认"
+    ],
+    "weaknesses": [
+      "缺乏用药安全意识，未询问过敏史",
+      "对眼科急症（如眶蜂窝织炎）的排查意识不足",
+      "病史采集局限于眼部，缺乏对全身基础疾病的关注"
+    ],
+    "judge_confidence": 0.95
+  }
+}

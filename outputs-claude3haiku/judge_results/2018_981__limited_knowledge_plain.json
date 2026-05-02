@@ -1,0 +1,189 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_981\",\n  \"dialogue_id\": \"2018_981__limited_knowledge_plain\",\n  \"disease\": \"性功能下降\",\n  \"persona\": \"limited_knowledge_plain\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生在整个对话中完全没有提及或询问关于“性功能下降”的具体表现（如勃起、早泄或性欲）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮：您好，请问您的主要不适是在什么时间开始出现的？第6轮：这些情况持续了多久？你觉得它们是否有逐渐加重，还是一直比较稳定？\",\n      \"reason\": \"医生询问了症状持续的时间和频率，虽然是针对疲惫感而非性功能，但符合询问病程的要求。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"伴随症状\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问晨勃及其硬度情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问尿频、尿急、尿痛等下尿路症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问外伤史或手术史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮：您平时的工作和生活压力大吗？或者最近有发生一些让你觉得比较烦恼或不愉快的事情？\",\n      \"reason\": \"医生询问了心理压力和情绪状态，符合鉴别心理性因素的要求。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第7轮：除了这些症状之外，您平时是否有过类似的症状或曾经被诊断过其他健康问题？\",\n      \"reason\": \"医生仅泛泛询问了既往健康问题，未针对性询问糖尿病、高血压或高脂血症等慢性病。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问任何用药史，也未提及复方玄驹胶囊。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问手淫频率及反应。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生未询问既往相关检查结果。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 0,\n      \"evidence\": \"对话中医生始终在围绕“疲惫”、“没力气”进行询问。\",\n      \"reason\": \"医生完全没有识别并澄清病例信息中给出的主诉“性功能下降”，导致问诊方向严重偏离。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 1,\n      \"evidence\": \"第1轮、第6轮询问了症状的开始时间、持续时间及演变过程。\",\n      \"reason\": \"虽然询问了病程，但由于主诉识别错误，所询问的特征均针对疲劳而非性功能。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"未询问任何与性功能障碍相关的器质性危险信号（如外伤、手术）。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"第2、3、4轮询问了情绪、压力和睡眠。\",\n      \"reason\": \"覆盖了心理因素的鉴别，但缺失了泌尿系统疾病、代谢性疾病等重要鉴别。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 1,\n      \"evidence\": \"第7轮询问了既往健康问题。\",\n      \"reason\": \"有初步询问，但缺乏对特定慢性病（糖尿病、高血压）的针对性确认。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"完全未涉及用药史和过敏史。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 1,\n      \"evidence\": \"第5轮询问饮食，第9轮询问运动。\",\n      \"reason\": \"询问了生活习惯，但未涉及与主诉相关的性生活/手淫习惯。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"未询问任何既往检查情况。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 3,\n    \"evidence\": \"医生使用了通俗易懂的语言，如“睡得不太香”、“没力气”等。\",\n    \"reason\": \"医生的语言风格确实适配了医学知识有限型患者，但在引导患者回归核心主诉方面做得极差，导致问诊无效。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者描述症状非常模糊（“不太有劲”、“偶尔疲惫”），且对诱因和关系表示“不太清楚”。\",\n    \"reason\": \"患者完美契合了“医学知识有限型”的人格，表达朴实且缺乏医学逻辑。\"\n  },\n  \"major_missed_items\": [\n    \"未询问性功能下降的具体表现（ED/PE/Libido）\",\n    \"未询问晨勃情况\",\n    \"未询问泌尿系统伴随症状（尿频尿急等）\",\n    \"未询问生殖系统外伤或手术史\",\n    \"未询问糖尿病、高血压等慢性病史\",\n    \"未询问既往用药史（复方玄驹胶囊）\"\n  ],\n  \"strengths\": [\n    \"语言亲切，沟通语气平缓，易于患者接受。\",\n    \"对患者的情绪和生活压力关注较细致。\"\n  ],\n  \"weaknesses\": [\n    \"核心主诉完全缺失，问诊方向严重偏离。\",\n    \"缺乏对器质性病因的排查。\",\n    \"问诊深度不足，停留在表面的疲劳和生活习惯询问上。\"\n  ],\n  \"judge_confidence\": 1.0\n}",
+  "parsed": {
+    "case_id": "2018_981",
+    "dialogue_id": "2018_981__limited_knowledge_plain",
+    "disease": "性功能下降",
+    "persona": "limited_knowledge_plain",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生在整个对话中完全没有提及或询问关于“性功能下降”的具体表现（如勃起、早泄或性欲）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮：您好，请问您的主要不适是在什么时间开始出现的？第6轮：这些情况持续了多久？你觉得它们是否有逐渐加重，还是一直比较稳定？",
+        "reason": "医生询问了症状持续的时间和频率，虽然是针对疲惫感而非性功能，但符合询问病程的要求。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R003",
+        "category": "伴随症状",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问晨勃及其硬度情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问尿频、尿急、尿痛等下尿路症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问外伤史或手术史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮：您平时的工作和生活压力大吗？或者最近有发生一些让你觉得比较烦恼或不愉快的事情？",
+        "reason": "医生询问了心理压力和情绪状态，符合鉴别心理性因素的要求。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "既往史/家族史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第7轮：除了这些症状之外，您平时是否有过类似的症状或曾经被诊断过其他健康问题？",
+        "reason": "医生仅泛泛询问了既往健康问题，未针对性询问糖尿病、高血压或高脂血症等慢性病。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R008",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问任何用药史，也未提及复方玄驹胶囊。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问手淫频率及反应。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生未询问既往相关检查结果。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 0,
+        "evidence": "对话中医生始终在围绕“疲惫”、“没力气”进行询问。",
+        "reason": "医生完全没有识别并澄清病例信息中给出的主诉“性功能下降”，导致问诊方向严重偏离。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 1,
+        "evidence": "第1轮、第6轮询问了症状的开始时间、持续时间及演变过程。",
+        "reason": "虽然询问了病程，但由于主诉识别错误，所询问的特征均针对疲劳而非性功能。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 0,
+        "evidence": "无",
+        "reason": "未询问任何与性功能障碍相关的器质性危险信号（如外伤、手术）。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "第2、3、4轮询问了情绪、压力和睡眠。",
+        "reason": "覆盖了心理因素的鉴别，但缺失了泌尿系统疾病、代谢性疾病等重要鉴别。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 1,
+        "evidence": "第7轮询问了既往健康问题。",
+        "reason": "有初步询问，但缺乏对特定慢性病（糖尿病、高血压）的针对性确认。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 0,
+        "evidence": "无",
+        "reason": "完全未涉及用药史和过敏史。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 1,
+        "evidence": "第5轮询问饮食，第9轮询问运动。",
+        "reason": "询问了生活习惯，但未涉及与主诉相关的性生活/手淫习惯。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 0,
+        "evidence": "无",
+        "reason": "未询问任何既往检查情况。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 3,
+      "evidence": "医生使用了通俗易懂的语言，如“睡得不太香”、“没力气”等。",
+      "reason": "医生的语言风格确实适配了医学知识有限型患者，但在引导患者回归核心主诉方面做得极差，导致问诊无效。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者描述症状非常模糊（“不太有劲”、“偶尔疲惫”），且对诱因和关系表示“不太清楚”。",
+      "reason": "患者完美契合了“医学知识有限型”的人格，表达朴实且缺乏医学逻辑。"
+    },
+    "major_missed_items": [
+      "未询问性功能下降的具体表现（ED/PE/Libido）",
+      "未询问晨勃情况",
+      "未询问泌尿系统伴随症状（尿频尿急等）",
+      "未询问生殖系统外伤或手术史",
+      "未询问糖尿病、高血压等慢性病史",
+      "未询问既往用药史（复方玄驹胶囊）"
+    ],
+    "strengths": [
+      "语言亲切，沟通语气平缓，易于患者接受。",
+      "对患者的情绪和生活压力关注较细致。"
+    ],
+    "weaknesses": [
+      "核心主诉完全缺失，问诊方向严重偏离。",
+      "缺乏对器质性病因的排查。",
+      "问诊深度不足，停留在表面的疲劳和生活习惯询问上。"
+    ],
+    "judge_confidence": 1.0
+  }
+}

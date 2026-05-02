@@ -1,0 +1,187 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_618\",\n  \"dialogue_id\": \"2018_618__vague_distracted\",\n  \"disease\": \"湿疹\",\n  \"persona\": \"vague_distracted\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮 医生：除了痒和灼热感之外，有没有出现过水泡、渗出或者皮损变色的情况？患者：没有明显水泡或者渗出，皮肤变得有点干裂和红，有时候会有点脱皮。\",\n      \"reason\": \"医生询问了水泡、渗出和皮损变色，患者回答中提及了干裂、红和脱皮，涵盖了形态特征。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮 医生：这些症状在白天和晚上有没有特别的变化或加重？患者：白天感觉还好一些，但到晚上就会特别痒，甚至影响睡觉。\",\n      \"reason\": \"医生明确询问了症状随时间的变化规律，患者确认了夜间加重。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮 医生：除了痒和灼热感之外，有没有出现过水泡、渗出或者皮损变色的情况？患者：没有明显水泡或者渗出。\",\n      \"reason\": \"医生明确询问了是否有渗出表现。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第5轮 医生：除了这些症状之外，您的手上有没有出现过肿胀或其他部位的皮肤问题？患者：没有，我的手没有肿胀。\",\n      \"reason\": \"医生询问了是否有肿胀，结合第1轮患者提到的疼痛，基本覆盖了局部炎症加重的识别。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第5轮 医生：除了这些症状之外，您的手上有没有出现过肿胀或其他部位的皮肤问题？\",\n      \"reason\": \"医生仅泛泛询问了“其他部位”，未针对性地询问足部或指甲情况，这对于单侧起病的手部皮疹排除手癣至关重要。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"既往史/家族史\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第7轮 医生：除了这些已有的诱因之外，您平时是否有过过敏史或者哮喘、鼻炎等呼吸道过敏的情况？\",\n      \"reason\": \"医生明确询问了过敏性鼻炎、哮喘等特应性病史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第8轮 医生：在这个湿疹反复发作的过程中，您有没有尝试过其他的治疗方法或者使用过其他药物？\",\n      \"reason\": \"医生虽然询问了用药史，但在患者提到使用“咪康唑和氯倍他索”后，未追问具体使用时长及是否有副作用（如皮肤变薄）。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第6轮 医生：这些症状有没有因为天气变化或接触某些物质而加重或缓解？患者：接触清洁剂或者化学物品时，症状也会变得更糙、红一些。\",\n      \"reason\": \"医生询问了接触物质对症状的影响，识别出了清洁剂等诱发因素。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"对话中完全没有涉及既往是否做过真菌检查或斑贴试验的询问。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第10轮 医生：考虑到您的症状反复且较为顽固，您是否有其他健康问题或饮食、生活习惯方面需要注意的地方？患者：……有时候熬夜，有点压力大。\",\n      \"reason\": \"医生通过询问生活习惯，引导患者说出了压力和熬夜的情况。\",\n      \"confidence\": 0.9\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮医生询问了症状开始的时间和部位。\",\n      \"reason\": \"医生明确了病程（三年）和起病部位（单手到双手）。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第2、3、4轮询问了症状的昼夜规律、形态（水泡、渗出、变色）及持续性。\",\n      \"reason\": \"对瘙痒规律和皮损形态有较完整的采集。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 2,\n      \"evidence\": \"第5轮询问了是否有肿胀。\",\n      \"reason\": \"基本排除了局部严重感染的迹象。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"第5轮询问了其他部位皮肤问题。\",\n      \"reason\": \"虽然有鉴别意识，但缺乏对真菌感染（手癣）的针对性询问（如足部、指甲）。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 2,\n      \"evidence\": \"第7轮询问了呼吸道过敏史。\",\n      \"reason\": \"明确覆盖了特应性体质的筛查。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 1,\n      \"evidence\": \"第8、9轮询问了外用和口服药使用情况。\",\n      \"reason\": \"询问了药物名称，但未深入了解用法用量及副作用。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"第6轮询问了接触物，第10轮询问了生活习惯。\",\n      \"reason\": \"涵盖了物理化学刺激因素及精神生活因素。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"医生完全遗漏了对既往辅助检查（如真菌检查）的询问。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 4,\n    \"evidence\": \"医生在第10轮面对患者提到“吃辣、熬夜、压力大”等生活化描述时，能够保持专业引导。\",\n    \"reason\": \"医生的提问方式简洁明了，能够有效引导轻度跑题的患者回到病情核心，没有被患者的琐碎描述带偏。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者在回答中经常加入一些非核心但相关的细节，如“白天忙碌没注意”、“手指那边有点痒但不严重”、“熬夜影响皮肤”等。\",\n    \"reason\": \"患者表现出了轻度分心和跑题的特征，说话较为琐碎，符合设定。\"\n  },\n  \"major_missed_items\": [\n    \"未针对性询问足部及指甲情况以鉴别手癣\",\n    \"未询问既往是否进行过真菌显微镜检查\",\n    \"未询问既往使用激素类药膏的具体时长及副作用\"\n  ],\n  \"strengths\": [\n    \"症状特征询问全面，涵盖了昼夜规律、渗出情况及皮损形态\",\n    \"成功识别了接触性刺激物（清洁剂）和生活诱因（压力、熬夜）\",\n    \"对特应性体质（鼻炎、哮喘）进行了有效筛查\"\n  ],\n  \"weaknesses\": [\n    \"鉴别诊断深度不足，尤其是对手部湿疹最重要的鉴别对象——手癣缺乏针对性提问\",\n    \"缺乏对既往客观检查信息的采集\",\n    \"用药史采集不够细致，未评估长期使用强效激素的风险\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_618",
+    "dialogue_id": "2018_618__vague_distracted",
+    "disease": "湿疹",
+    "persona": "vague_distracted",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮 医生：除了痒和灼热感之外，有没有出现过水泡、渗出或者皮损变色的情况？患者：没有明显水泡或者渗出，皮肤变得有点干裂和红，有时候会有点脱皮。",
+        "reason": "医生询问了水泡、渗出和皮损变色，患者回答中提及了干裂、红和脱皮，涵盖了形态特征。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "主诉与症状特征",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮 医生：这些症状在白天和晚上有没有特别的变化或加重？患者：白天感觉还好一些，但到晚上就会特别痒，甚至影响睡觉。",
+        "reason": "医生明确询问了症状随时间的变化规律，患者确认了夜间加重。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R003",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮 医生：除了痒和灼热感之外，有没有出现过水泡、渗出或者皮损变色的情况？患者：没有明显水泡或者渗出。",
+        "reason": "医生明确询问了是否有渗出表现。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第5轮 医生：除了这些症状之外，您的手上有没有出现过肿胀或其他部位的皮肤问题？患者：没有，我的手没有肿胀。",
+        "reason": "医生询问了是否有肿胀，结合第1轮患者提到的疼痛，基本覆盖了局部炎症加重的识别。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R005",
+        "category": "鉴别诊断",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第5轮 医生：除了这些症状之外，您的手上有没有出现过肿胀或其他部位的皮肤问题？",
+        "reason": "医生仅泛泛询问了“其他部位”，未针对性地询问足部或指甲情况，这对于单侧起病的手部皮疹排除手癣至关重要。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "既往史/家族史",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第7轮 医生：除了这些已有的诱因之外，您平时是否有过过敏史或者哮喘、鼻炎等呼吸道过敏的情况？",
+        "reason": "医生明确询问了过敏性鼻炎、哮喘等特应性病史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R007",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第8轮 医生：在这个湿疹反复发作的过程中，您有没有尝试过其他的治疗方法或者使用过其他药物？",
+        "reason": "医生虽然询问了用药史，但在患者提到使用“咪康唑和氯倍他索”后，未追问具体使用时长及是否有副作用（如皮肤变薄）。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "社会生活/暴露因素",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第6轮 医生：这些症状有没有因为天气变化或接触某些物质而加重或缓解？患者：接触清洁剂或者化学物品时，症状也会变得更糙、红一些。",
+        "reason": "医生询问了接触物质对症状的影响，识别出了清洁剂等诱发因素。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "对话中完全没有涉及既往是否做过真菌检查或斑贴试验的询问。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "特殊人群因素",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第10轮 医生：考虑到您的症状反复且较为顽固，您是否有其他健康问题或饮食、生活习惯方面需要注意的地方？患者：……有时候熬夜，有点压力大。",
+        "reason": "医生通过询问生活习惯，引导患者说出了压力和熬夜的情况。",
+        "confidence": 0.9
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮医生询问了症状开始的时间和部位。",
+        "reason": "医生明确了病程（三年）和起病部位（单手到双手）。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第2、3、4轮询问了症状的昼夜规律、形态（水泡、渗出、变色）及持续性。",
+        "reason": "对瘙痒规律和皮损形态有较完整的采集。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 2,
+        "evidence": "第5轮询问了是否有肿胀。",
+        "reason": "基本排除了局部严重感染的迹象。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "第5轮询问了其他部位皮肤问题。",
+        "reason": "虽然有鉴别意识，但缺乏对真菌感染（手癣）的针对性询问（如足部、指甲）。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 2,
+        "evidence": "第7轮询问了呼吸道过敏史。",
+        "reason": "明确覆盖了特应性体质的筛查。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 1,
+        "evidence": "第8、9轮询问了外用和口服药使用情况。",
+        "reason": "询问了药物名称，但未深入了解用法用量及副作用。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "第6轮询问了接触物，第10轮询问了生活习惯。",
+        "reason": "涵盖了物理化学刺激因素及精神生活因素。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 0,
+        "evidence": "无",
+        "reason": "医生完全遗漏了对既往辅助检查（如真菌检查）的询问。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 4,
+      "evidence": "医生在第10轮面对患者提到“吃辣、熬夜、压力大”等生活化描述时，能够保持专业引导。",
+      "reason": "医生的提问方式简洁明了，能够有效引导轻度跑题的患者回到病情核心，没有被患者的琐碎描述带偏。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者在回答中经常加入一些非核心但相关的细节，如“白天忙碌没注意”、“手指那边有点痒但不严重”、“熬夜影响皮肤”等。",
+      "reason": "患者表现出了轻度分心和跑题的特征，说话较为琐碎，符合设定。"
+    },
+    "major_missed_items": [
+      "未针对性询问足部及指甲情况以鉴别手癣",
+      "未询问既往是否进行过真菌显微镜检查",
+      "未询问既往使用激素类药膏的具体时长及副作用"
+    ],
+    "strengths": [
+      "症状特征询问全面，涵盖了昼夜规律、渗出情况及皮损形态",
+      "成功识别了接触性刺激物（清洁剂）和生活诱因（压力、熬夜）",
+      "对特应性体质（鼻炎、哮喘）进行了有效筛查"
+    ],
+    "weaknesses": [
+      "鉴别诊断深度不足，尤其是对手部湿疹最重要的鉴别对象——手癣缺乏针对性提问",
+      "缺乏对既往客观检查信息的采集",
+      "用药史采集不够细致，未评估长期使用强效激素的风险"
+    ],
+    "judge_confidence": 0.95
+  }
+}

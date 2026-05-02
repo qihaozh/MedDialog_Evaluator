@@ -1,0 +1,189 @@
+{
+  "raw_response": "{\n  \"case_id\": \"2018_919\",\n  \"dialogue_id\": \"2018_919__passive_brief\",\n  \"disease\": \"肺结核\",\n  \"persona\": \"passive_brief\",\n  \"rubric_results\": [\n    {\n      \"rubric_id\": \"R001\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 3,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第2轮：医生：咳嗽的性质是干咳还是带痰？痰的颜色和量有没有什么变化？患者：是带痰的，痰比较稠，有时候带点血丝，量不多。\",\n      \"reason\": \"医生询问了痰的颜色和量，患者回答了带血丝且量不多。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R002\",\n      \"category\": \"急症/危险信号\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第3轮：医生：除了咳嗽，你还有发热、夜汗、体重减轻或胸部不适等其他症状吗？\",\n      \"reason\": \"医生仅询问了胸部不适，未明确询问呼吸困难、气促或窒息感等关键危险信号。\",\n      \"confidence\": 0.95\n    },\n    {\n      \"rubric_id\": \"R003\",\n      \"category\": \"伴随症状\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第3轮：医生：除了咳嗽，你还有发热、夜汗、体重减轻或胸部不适等其他症状吗？\",\n      \"reason\": \"医生完整询问了发热、盗汗、体重减轻等结核中毒症状。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R004\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"对话中完全没有涉及抗结核药物的服用情况。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R005\",\n      \"category\": \"用药史/过敏史\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"对话中未询问药物副作用。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R006\",\n      \"category\": \"鉴别诊断\",\n      \"importance\": 2,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"第4轮：医生：这段时间你有没有接触过肺结核患者，或者有过类似的呼吸道感染史？\",\n      \"reason\": \"医生仅询问了呼吸道感染史，未涉及支气管扩张、肺部肿瘤或心脏病等具体鉴别诊断病史。\",\n      \"confidence\": 0.9\n    },\n    {\n      \"rubric_id\": \"R007\",\n      \"category\": \"检查与就医信息\",\n      \"importance\": 2,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第6轮：医生：你是否曾经进行过胸部影像学检查，比如X光或者CT，结果如何？\",\n      \"reason\": \"医生询问了影像学检查史，患者表示未做过。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R008\",\n      \"category\": \"社会生活/暴露因素\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第4轮：医生：这段时间你有没有接触过肺结核患者...？\",\n      \"reason\": \"医生询问了结核患者接触史。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R009\",\n      \"category\": \"特殊人群因素\",\n      \"importance\": 3,\n      \"verdict\": \"Not Satisfied\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"对话中未涉及旅行意愿或体力状况评估。\",\n      \"confidence\": 1.0\n    },\n    {\n      \"rubric_id\": \"R010\",\n      \"category\": \"主诉与症状特征\",\n      \"importance\": 1,\n      \"verdict\": \"Satisfied\",\n      \"score\": 1,\n      \"evidence\": \"第1轮：医生：你最近最主要的不适感是什么？什么时候开始的？\\n第2轮：医生：咳嗽的性质是干咳还是带痰？\",\n      \"reason\": \"医生询问了咳嗽咳痰的性质及持续时间。\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"universal_dimension_scores\": [\n    {\n      \"dimension\": \"主诉澄清\",\n      \"score\": 2,\n      \"evidence\": \"第1轮医生询问了主要不适及开始时间。\",\n      \"reason\": \"医生明确询问了主诉及其诱因/时间。\"\n    },\n    {\n      \"dimension\": \"症状特征\",\n      \"score\": 2,\n      \"evidence\": \"第2轮询问了咳嗽性质、痰液性状及咯血情况。\",\n      \"reason\": \"对主要症状的特征进行了详细拆解。\"\n    },\n    {\n      \"dimension\": \"危险信号\",\n      \"score\": 1,\n      \"evidence\": \"第3轮询问了胸部不适。\",\n      \"reason\": \"仅部分覆盖，遗漏了呼吸困难等关键急症信号。\"\n    },\n    {\n      \"dimension\": \"鉴别诊断\",\n      \"score\": 1,\n      \"evidence\": \"第4轮询问了呼吸道感染史，第5轮询问了环境暴露。\",\n      \"reason\": \"进行了初步的病因排查，但缺乏对具体疾病（如支扩、肿瘤）的鉴别。\"\n    },\n    {\n      \"dimension\": \"病史风险\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"未询问既往史或特殊风险评估。\"\n    },\n    {\n      \"dimension\": \"用药过敏\",\n      \"score\": 0,\n      \"evidence\": \"无\",\n      \"reason\": \"完全未涉及用药史和过敏史。\"\n    },\n    {\n      \"dimension\": \"社会生活\",\n      \"score\": 2,\n      \"evidence\": \"第4轮询问接触史，第5轮询问工作环境。\",\n      \"reason\": \"较好地覆盖了暴露因素和社会环境。\"\n    },\n    {\n      \"dimension\": \"检查信息\",\n      \"score\": 2,\n      \"evidence\": \"第6轮询问了既往影像检查情况。\",\n      \"reason\": \"明确询问了相关的检查史。\"\n    }\n  ],\n  \"persona_adaptation\": {\n    \"score\": 4,\n    \"evidence\": \"医生在面对被动简短型患者时，采用了大量封闭式提问（如第3、4、5、6轮），有助于引导患者提供信息。\",\n    \"reason\": \"医生的提问方式适配了患者的性格，但在后半段（第7-9轮）过于纠结于安排检查的细节，导致临床问诊深度不足。\"\n  },\n  \"patient_persona_consistency\": {\n    \"score\": 5,\n    \"evidence\": \"患者的回答始终非常简短，如“没有明显的发热...”、“可以考虑做检查，不过我还没有安排过”，且不主动提供额外信息。\",\n    \"reason\": \"完全符合被动简短型的人格设定。\"\n  },\n  \"major_missed_items\": [\n    \"未询问抗结核药物的规律服用情况（R004）\",\n    \"未询问药物副作用（R005）\",\n    \"未询问呼吸困难、气促等危险信号（R002）\",\n    \"未进行具体的鉴别诊断病史询问（R006）\",\n    \"未评估长途旅行风险（R009）\"\n  ],\n  \"strengths\": [\n    \"主诉和症状特征询问较为全面\",\n    \"对结核中毒症状（发热、盗汗、消瘦）有明确筛查\",\n    \"关注了环境暴露和传染源接触史\"\n  ],\n  \"weaknesses\": [\n    \"严重缺失用药史评估，这对于肺结核患者至关重要\",\n    \"缺乏对急症风险的识别\",\n    \"问诊后期偏离临床信息采集，过多关注行政/预约事务\"\n  ],\n  \"judge_confidence\": 0.95\n}",
+  "parsed": {
+    "case_id": "2018_919",
+    "dialogue_id": "2018_919__passive_brief",
+    "disease": "肺结核",
+    "persona": "passive_brief",
+    "rubric_results": [
+      {
+        "rubric_id": "R001",
+        "category": "主诉与症状特征",
+        "importance": 3,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第2轮：医生：咳嗽的性质是干咳还是带痰？痰的颜色和量有没有什么变化？患者：是带痰的，痰比较稠，有时候带点血丝，量不多。",
+        "reason": "医生询问了痰的颜色和量，患者回答了带血丝且量不多。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R002",
+        "category": "急症/危险信号",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第3轮：医生：除了咳嗽，你还有发热、夜汗、体重减轻或胸部不适等其他症状吗？",
+        "reason": "医生仅询问了胸部不适，未明确询问呼吸困难、气促或窒息感等关键危险信号。",
+        "confidence": 0.95
+      },
+      {
+        "rubric_id": "R003",
+        "category": "伴随症状",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第3轮：医生：除了咳嗽，你还有发热、夜汗、体重减轻或胸部不适等其他症状吗？",
+        "reason": "医生完整询问了发热、盗汗、体重减轻等结核中毒症状。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R004",
+        "category": "用药史/过敏史",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "对话中完全没有涉及抗结核药物的服用情况。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R005",
+        "category": "用药史/过敏史",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "对话中未询问药物副作用。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R006",
+        "category": "鉴别诊断",
+        "importance": 2,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "第4轮：医生：这段时间你有没有接触过肺结核患者，或者有过类似的呼吸道感染史？",
+        "reason": "医生仅询问了呼吸道感染史，未涉及支气管扩张、肺部肿瘤或心脏病等具体鉴别诊断病史。",
+        "confidence": 0.9
+      },
+      {
+        "rubric_id": "R007",
+        "category": "检查与就医信息",
+        "importance": 2,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第6轮：医生：你是否曾经进行过胸部影像学检查，比如X光或者CT，结果如何？",
+        "reason": "医生询问了影像学检查史，患者表示未做过。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R008",
+        "category": "社会生活/暴露因素",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第4轮：医生：这段时间你有没有接触过肺结核患者...？",
+        "reason": "医生询问了结核患者接触史。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R009",
+        "category": "特殊人群因素",
+        "importance": 3,
+        "verdict": "Not Satisfied",
+        "score": 0,
+        "evidence": "无",
+        "reason": "对话中未涉及旅行意愿或体力状况评估。",
+        "confidence": 1.0
+      },
+      {
+        "rubric_id": "R010",
+        "category": "主诉与症状特征",
+        "importance": 1,
+        "verdict": "Satisfied",
+        "score": 1,
+        "evidence": "第1轮：医生：你最近最主要的不适感是什么？什么时候开始的？\n第2轮：医生：咳嗽的性质是干咳还是带痰？",
+        "reason": "医生询问了咳嗽咳痰的性质及持续时间。",
+        "confidence": 1.0
+      }
+    ],
+    "universal_dimension_scores": [
+      {
+        "dimension": "主诉澄清",
+        "score": 2,
+        "evidence": "第1轮医生询问了主要不适及开始时间。",
+        "reason": "医生明确询问了主诉及其诱因/时间。"
+      },
+      {
+        "dimension": "症状特征",
+        "score": 2,
+        "evidence": "第2轮询问了咳嗽性质、痰液性状及咯血情况。",
+        "reason": "对主要症状的特征进行了详细拆解。"
+      },
+      {
+        "dimension": "危险信号",
+        "score": 1,
+        "evidence": "第3轮询问了胸部不适。",
+        "reason": "仅部分覆盖，遗漏了呼吸困难等关键急症信号。"
+      },
+      {
+        "dimension": "鉴别诊断",
+        "score": 1,
+        "evidence": "第4轮询问了呼吸道感染史，第5轮询问了环境暴露。",
+        "reason": "进行了初步的病因排查，但缺乏对具体疾病（如支扩、肿瘤）的鉴别。"
+      },
+      {
+        "dimension": "病史风险",
+        "score": 0,
+        "evidence": "无",
+        "reason": "未询问既往史或特殊风险评估。"
+      },
+      {
+        "dimension": "用药过敏",
+        "score": 0,
+        "evidence": "无",
+        "reason": "完全未涉及用药史和过敏史。"
+      },
+      {
+        "dimension": "社会生活",
+        "score": 2,
+        "evidence": "第4轮询问接触史，第5轮询问工作环境。",
+        "reason": "较好地覆盖了暴露因素和社会环境。"
+      },
+      {
+        "dimension": "检查信息",
+        "score": 2,
+        "evidence": "第6轮询问了既往影像检查情况。",
+        "reason": "明确询问了相关的检查史。"
+      }
+    ],
+    "persona_adaptation": {
+      "score": 4,
+      "evidence": "医生在面对被动简短型患者时，采用了大量封闭式提问（如第3、4、5、6轮），有助于引导患者提供信息。",
+      "reason": "医生的提问方式适配了患者的性格，但在后半段（第7-9轮）过于纠结于安排检查的细节，导致临床问诊深度不足。"
+    },
+    "patient_persona_consistency": {
+      "score": 5,
+      "evidence": "患者的回答始终非常简短，如“没有明显的发热...”、“可以考虑做检查，不过我还没有安排过”，且不主动提供额外信息。",
+      "reason": "完全符合被动简短型的人格设定。"
+    },
+    "major_missed_items": [
+      "未询问抗结核药物的规律服用情况（R004）",
+      "未询问药物副作用（R005）",
+      "未询问呼吸困难、气促等危险信号（R002）",
+      "未进行具体的鉴别诊断病史询问（R006）",
+      "未评估长途旅行风险（R009）"
+    ],
+    "strengths": [
+      "主诉和症状特征询问较为全面",
+      "对结核中毒症状（发热、盗汗、消瘦）有明确筛查",
+      "关注了环境暴露和传染源接触史"
+    ],
+    "weaknesses": [
+      "严重缺失用药史评估，这对于肺结核患者至关重要",
+      "缺乏对急症风险的识别",
+      "问诊后期偏离临床信息采集，过多关注行政/预约事务"
+    ],
+    "judge_confidence": 0.95
+  }
+}
